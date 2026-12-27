@@ -1,0 +1,2090 @@
+{
+  "slug": "2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-2",
+  "titleVi": "2.1 Biểu đồ thân - lá, biểu đồ đường và biểu đồ cột",
+  "totalBlocks": 36,
+  "blocks": [
+    {
+      "id": "page_28539d2b-16e2-4356-9ba8-9fcceaa27765_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">2.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs</span>",
+      "vi": "<span class=\"os-number\">2.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Biểu đồ thân - lá, biểu đồ đường và biểu đồ cột</span>",
+      "enClean": "2.1 Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs",
+      "viClean": "2.1 Biểu đồ thân - lá, biểu đồ đường và biểu đồ cột"
+    },
+    {
+      "id": "id6999853",
+      "type": "paragraph",
+      "en": "One simple graph, the <strong>stem-and-leaf graph</strong> or <strong>stemplot</strong>, comes from the field of exploratory data analysis. It is a good choice when the data sets are small. To create the plot, divide each observation of data into a stem and a leaf. The leaf consists of a <strong>final significant digit</strong>. For example, 23 has stem two and leaf three. The number 432 has stem 43 and leaf two. Likewise, the number 5,432 has stem 543 and leaf two. The decimal 9.3 has stem nine and leaf three. Write the stems in a vertical line from smallest to largest. Draw a vertical line to the right of the stems. Then write the leaves in increasing order next to their corresponding stem.",
+      "vi": "Một loại biểu đồ đơn giản là <strong>biểu đồ thân - lá</strong> (stemplot)<strong></strong>, có nguồn gốc từ lĩnh vực phân tích dữ liệu khám phá. Đây là lựa chọn phù hợp khi tập dữ liệu có kích thước nhỏ. Để lập biểu đồ, hãy chia mỗi quan sát dữ liệu thành phần thân và phần lá. Phần lá gồm <strong>chữ số có nghĩa cuối cùng</strong>. Ví dụ, số 23 có phần thân là 2 và phần lá là 3. Số 432 có phần thân là 43 và phần lá là 2. Tương tự, số 5.432 có phần thân là 543 và phần lá là 2. Số thập phân 9,3 có phần thân là 9 và phần lá là 3. Viết các phần thân theo một cột dọc, từ nhỏ nhất đến lớn nhất. Kẻ một đường thẳng đứng bên phải cột thân. Sau đó, viết các phần lá theo thứ tự tăng dần bên cạnh phần thân tương ứng.",
+      "enClean": "One simple graph, the stem-and-leaf graph or stemplot, comes from the field of exploratory data analysis. It is a good choice when the data sets are small. To create the plot, divide each observation of data into a stem and a leaf. The leaf consists of a final significant digit. For example, 23 has stem two and leaf three. The number 432 has stem 43 and leaf two. Likewise, the number 5,432 has stem 543 and leaf two. The decimal 9.3 has stem nine and leaf three. Write the stems in a vertical line from smallest to largest. Draw a vertical line to the right of the stems. Then write the leaves in increasing order next to their corresponding stem.",
+      "viClean": "Một loại biểu đồ đơn giản là biểu đồ thân - lá (stemplot), có nguồn gốc từ lĩnh vực phân tích dữ liệu khám phá. Đây là lựa chọn phù hợp khi tập dữ liệu có kích thước nhỏ. Để lập biểu đồ, hãy chia mỗi quan sát dữ liệu thành phần thân và phần lá. Phần lá gồm chữ số có nghĩa cuối cùng. Ví dụ, số 23 có phần thân là 2 và phần lá là 3. Số 432 có phần thân là 43 và phần lá là 2. Tương tự, số 5.432 có phần thân là 543 và phần lá là 2. Số thập phân 9,3 có phần thân là 9 và phần lá là 3. Viết các phần thân theo một cột dọc, từ nhỏ nhất đến lớn nhất. Kẻ một đường thẳng đứng bên phải cột thân. Sau đó, viết các phần lá theo thứ tự tăng dần bên cạnh phần thân tương ứng."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">2.1</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">2.1</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 2.1",
+      "viClean": "Ví dụ 2.1"
+    },
+    {
+      "id": "element-948",
+      "type": "paragraph",
+      "en": "For Professor Dean's spring pre-calculus class, scores for the first exam were as follows (smallest to largest):\n<span data-type=\"newline\"><br></span>\n 33; 42; 49; 49; 53; 55; 55; 61; 63; 67; 68; 68; 69; 69; 72; 73; 74; 78; 80; 83; 88; 88; 88; 90; 92; 94; 94; 94; 94; 96; 100",
+      "vi": "Điểm bài kiểm tra thứ nhất của lớp tiền giải tích học kỳ xuân do Giáo sư Dean giảng dạy như sau (từ nhỏ nhất đến lớn nhất):\n<span data-type=\"newline\"><br></span>\n 33; 42; 49; 49; 53; 55; 55; 61; 63; 67; 68; 68; 69; 69; 72; 73; 74; 78; 80; 83; 88; 88; 88; 90; 92; 94; 94; 94; 94; 96; 100",
+      "enClean": "For Professor Dean's spring pre-calculus class, scores for the first exam were as follows (smallest to largest): 33; 42; 49; 49; 53; 55; 55; 61; 63; 67; 68; 68; 69; 69; 72; 73; 74; 78; 80; 83; 88; 88; 88; 90; 92; 94; 94; 94; 94; 96; 100",
+      "viClean": "Điểm bài kiểm tra thứ nhất của lớp tiền giải tích học kỳ xuân do Giáo sư Dean giảng dạy như sau (từ nhỏ nhất đến lớn nhất): 33; 42; 49; 49; 53; 55; 55; 61; 63; 67; 68; 68; 69; 69; 72; 73; 74; 78; 80; 83; 88; 88; 88; 90; 92; 94; 94; 94; 94; 96; 100"
+    },
+    {
+      "id": "element-185",
+      "type": "table",
+      "number": "2.1",
+      "numberVi": "Bảng 2.1",
+      "numberEn": "Table 2.1",
+      "titleVi": "Biểu đồ thân - lá",
+      "titleEn": "Stem-and-Leaf Graph",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"element-185\" data-summary=\"Table displaying stem in first column and leaf in second column for the values listed above.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Thân</th> <th scope=\"col\" class=\"vn\">Lá</th> </tr> </thead><tbody> <tr> <td class=\"vn\">3</td><td class=\"vn\">3</td> </tr> <tr> <td class=\"vn\">4</td><td class=\"vn\">2 9 9</td> </tr> <tr> <td class=\"vn\">5</td><td class=\"vn\">3 5 5</td> </tr> <tr> <td class=\"vn\">6</td><td class=\"vn\">1 3 7 8 8 9 9</td> </tr> <tr> <td class=\"vn\">7</td><td class=\"vn\">2 3 4 8</td> </tr> <tr> <td class=\"vn\">8</td><td class=\"vn\">0 3 8 8 8</td> </tr> <tr> <td class=\"vn\">9</td><td class=\"vn\">0 2 4 4 4 4 6</td> </tr> <tr> <td class=\"vn\">10</td><td class=\"vn\">0</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-185\" data-summary=\"Table displaying stem in first column and leaf in second column for the values listed above.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Stem</th> <th scope=\"col\" class=\"eng\">Leaf</th> </tr> </thead><tbody> <tr> <td class=\"eng\">3</td><td class=\"eng\">3</td> </tr> <tr> <td class=\"eng\">4</td><td class=\"eng\">2 9 9</td> </tr> <tr> <td class=\"eng\">5</td><td class=\"eng\">3 5 5</td> </tr> <tr> <td class=\"eng\">6</td><td class=\"eng\">1 3 7 8 8 9 9</td> </tr> <tr> <td class=\"eng\">7</td><td class=\"eng\">2 3 4 8</td> </tr> <tr> <td class=\"eng\">8</td><td class=\"eng\">0 3 8 8 8</td> </tr> <tr> <td class=\"eng\">9</td><td class=\"eng\">0 2 4 4 4 4 6</td> </tr> <tr> <td class=\"eng\">10</td><td class=\"eng\">0</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-185\" data-summary=\"Table displaying stem in first column and leaf in second column for the values listed above.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Thân</div><div class=\"th-en\">Stem</div></th> <th><div class=\"th-vi\">Lá</div><div class=\"th-en\">Leaf</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td><td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td><td><div class=\"cell-vi\">2 9 9</div><div class=\"cell-en\">2 9 9</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td><td><div class=\"cell-vi\">3 5 5</div><div class=\"cell-en\">3 5 5</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td><td><div class=\"cell-vi\">1 3 7 8 8 9 9</div><div class=\"cell-en\">1 3 7 8 8 9 9</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td><td><div class=\"cell-vi\">2 3 4 8</div><div class=\"cell-en\">2 3 4 8</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td><td><div class=\"cell-vi\">0 3 8 8 8</div><div class=\"cell-en\">0 3 8 8 8</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td><td><div class=\"cell-vi\">0 2 4 4 4 4 6</div><div class=\"cell-en\">0 2 4 4 4 4 6</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td><td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Stem",
+          "vi": "Thân",
+          "enHtml": "Stem",
+          "viHtml": "Thân"
+        },
+        {
+          "en": "Leaf",
+          "vi": "Lá",
+          "enHtml": "Leaf",
+          "viHtml": "Lá"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "2 9 9",
+            "vi": "2 9 9",
+            "enHtml": "2 9 9",
+            "viHtml": "2 9 9"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "3 5 5",
+            "vi": "3 5 5",
+            "enHtml": "3 5 5",
+            "viHtml": "3 5 5"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "1 3 7 8 8 9 9",
+            "vi": "1 3 7 8 8 9 9",
+            "enHtml": "1 3 7 8 8 9 9",
+            "viHtml": "1 3 7 8 8 9 9"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "2 3 4 8",
+            "vi": "2 3 4 8",
+            "enHtml": "2 3 4 8",
+            "viHtml": "2 3 4 8"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "0 3 8 8 8",
+            "vi": "0 3 8 8 8",
+            "enHtml": "0 3 8 8 8",
+            "viHtml": "0 3 8 8 8"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "0 2 4 4 4 4 6",
+            "vi": "0 2 4 4 4 4 6",
+            "enHtml": "0 2 4 4 4 4 6",
+            "viHtml": "0 2 4 4 4 4 6"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "element-541",
+      "type": "paragraph",
+      "en": "The stemplot shows that most scores fell in the 60s, 70s, 80s, and 90s.  Eight out of the 31 scores or approximately 26% <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mn>8</mn><mrow><mn>31</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math></span> were in the 90s or 100, a fairly high number of As.",
+      "vi": "Biểu đồ thân - lá cho thấy phần lớn điểm số nằm trong các khoảng từ 60 đến 69, 70 đến 79, 80 đến 89 và 90 đến 99. Có tám trong số 31 điểm, tương đương khoảng 26% <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mn>8</mn><mrow><mn>31</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math></span>, nằm trong khoảng từ 90 đến 99 hoặc đạt 100; đây là số điểm A khá cao.",
+      "enClean": "The stemplot shows that most scores fell in the 60s, 70s, 80s, and 90s. Eight out of the 31 scores or approximately 26% ((8)/(31)) were in the 90s or 100, a fairly high number of As.",
+      "viClean": "Biểu đồ thân - lá cho thấy phần lớn điểm số nằm trong các khoảng từ 60 đến 69, 70 đến 79, 80 đến 89 và 90 đến 99. Có tám trong số 31 điểm, tương đương khoảng 26% ((8)/(31)), nằm trong khoảng từ 90 đến 99 hoặc đạt 100; đây là số điểm A khá cao."
+    },
+    {
+      "id": "fs-idp6114880",
+      "type": "callout",
+      "titleVi": "Thử làm 2.1",
+      "titleEn": "Try It 2.1",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp3142256\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm28250320\"><div class=\"os-problem-container\"> <p id=\"fs-idp29192512-vn\" class=\"vn\">Điểm số của đội bóng rổ Park City trong 30 trận gần nhất như sau (từ nhỏ nhất đến lớn nhất): <span data-type=\"newline\"><br></span> 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61 <span data-type=\"newline\"><br></span>Lập biểu đồ thân - lá cho dữ liệu.</p></div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp3142256\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm28250320\"><div class=\"os-problem-container\"> <p id=\"fs-idp29192512\" class=\"eng\">For the Park City basketball team, scores for the last 30 games were as follows (smallest to largest): <span data-type=\"newline\"><br></span> 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61 <span data-type=\"newline\"><br></span>Construct a stem plot for the data.</p></div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp3142256\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm28250320\"><div class=\"os-problem-container\"> <p id=\"fs-idp29192512\" class=\"eng sub-en\">For the Park City basketball team, scores for the last 30 games were as follows (smallest to largest): <span data-type=\"newline\"><br></span> 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61 <span data-type=\"newline\"><br></span>Construct a stem plot for the data.</p><p id=\"fs-idp29192512-vn\" class=\"vn sub-vi\">Điểm số của đội bóng rổ Park City trong 30 trận gần nhất như sau (từ nhỏ nhất đến lớn nhất): <span data-type=\"newline\"><br></span> 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61 <span data-type=\"newline\"><br></span>Lập biểu đồ thân - lá cho dữ liệu.</p></div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "For the Park City basketball team, scores for the last 30 games were as follows (smallest to largest):\n<span data-type=\"newline\"><br></span>\n 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61\n<span data-type=\"newline\"><br></span>Construct a stem plot for the data.",
+          "vi": "Điểm số của đội bóng rổ Park City trong 30 trận gần nhất như sau (từ nhỏ nhất đến lớn nhất):\n<span data-type=\"newline\"><br></span>\n 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61\n<span data-type=\"newline\"><br></span>Lập biểu đồ thân - lá cho dữ liệu.",
+          "enClean": "For the Park City basketball team, scores for the last 30 games were as follows (smallest to largest): 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61 Construct a stem plot for the data.",
+          "viClean": "Điểm số của đội bóng rổ Park City trong 30 trận gần nhất như sau (từ nhỏ nhất đến lớn nhất): 32; 32; 33; 34; 38; 40; 42; 42; 43; 44; 46; 47; 47; 48; 48; 48; 49; 50; 50; 51; 52; 52; 52; 53; 54; 56; 57; 57; 60; 61 Lập biểu đồ thân - lá cho dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "eip-522",
+      "type": "paragraph",
+      "en": "The stemplot is a quick way to graph data and gives an exact picture of the data. You want to look for an overall pattern and any outliers. An <span data-type=\"term\" id=\"term-00001\" group-by=\"o\">outlier</span> is an observation of data that does not fit the rest of the data. It is sometimes called an <strong>extreme value.</strong> When you graph an outlier, it will appear not to fit the pattern of the graph. Some outliers are due to mistakes (for example, writing down 50 instead of 500) while others may indicate that something unusual is happening. It takes some background information to explain outliers, so we will cover them in more detail later.",
+      "vi": "Biểu đồ thân - lá là một cách nhanh chóng để biểu diễn dữ liệu và cho thấy chính xác dữ liệu. Bạn cần tìm kiếm quy luật tổng thể và bất kỳ giá trị ngoại lai nào. <span data-type=\"term\" id=\"term-00001\" group-by=\"o\">Giá trị ngoại lai</span> là một quan sát dữ liệu không phù hợp với phần còn lại của dữ liệu. Đôi khi, điểm này còn được gọi là <strong>giá trị cực đoan.</strong> Khi biểu diễn một giá trị ngoại lai trên đồ thị, điểm đó sẽ có vẻ không phù hợp với quy luật của đồ thị. Một số giá trị ngoại lai xuất hiện do sai sót (ví dụ, ghi 50 thay vì 500), trong khi những điểm khác có thể cho thấy một điều bất thường đang xảy ra. Cần có một số thông tin nền để giải thích các giá trị ngoại lai, vì vậy chúng ta sẽ tìm hiểu kỹ hơn về chúng ở phần sau.",
+      "enClean": "The stemplot is a quick way to graph data and gives an exact picture of the data. You want to look for an overall pattern and any outliers. An outlier is an observation of data that does not fit the rest of the data. It is sometimes called an extreme value. When you graph an outlier, it will appear not to fit the pattern of the graph. Some outliers are due to mistakes (for example, writing down 50 instead of 500) while others may indicate that something unusual is happening. It takes some background information to explain outliers, so we will cover them in more detail later.",
+      "viClean": "Biểu đồ thân - lá là một cách nhanh chóng để biểu diễn dữ liệu và cho thấy chính xác dữ liệu. Bạn cần tìm kiếm quy luật tổng thể và bất kỳ giá trị ngoại lai nào. Giá trị ngoại lai là một quan sát dữ liệu không phù hợp với phần còn lại của dữ liệu. Đôi khi, điểm này còn được gọi là giá trị cực đoan. Khi biểu diễn một giá trị ngoại lai trên đồ thị, điểm đó sẽ có vẻ không phù hợp với quy luật của đồ thị. Một số giá trị ngoại lai xuất hiện do sai sót (ví dụ, ghi 50 thay vì 500), trong khi những điểm khác có thể cho thấy một điều bất thường đang xảy ra. Cần có một số thông tin nền để giải thích các giá trị ngoại lai, vì vậy chúng ta sẽ tìm hiểu kỹ hơn về chúng ở phần sau."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">2.2</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">2.2</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 2.2",
+      "viClean": "Ví dụ 2.2"
+    },
+    {
+      "id": "element-534",
+      "type": "paragraph",
+      "en": "The data are the distances (in kilometers) from a home to local supermarkets. Create a stemplot using the data:\n<span data-type=\"newline\"><br></span>1.1; 1.5; 2.3; 2.5; 2.7; 3.2; 3.3; 3.3; 3.5; 3.8; 4.0; 4.2; 4.5; 4.5; 4.7; 4.8; 5.5; 5.6; 6.5; 6.7; 12.3",
+      "vi": "Dữ liệu là khoảng cách (tính bằng kilômét) từ nhà đến các siêu thị trong khu vực. Hãy lập biểu đồ thân - lá từ dữ liệu sau:\n<span data-type=\"newline\"><br></span>1,1; 1,5; 2,3; 2,5; 2,7; 3,2; 3,3; 3,3; 3,5; 3,8; 4,0; 4,2; 4,5; 4,5; 4,7; 4,8; 5,5; 5,6; 6,5; 6,7; 12,3",
+      "enClean": "The data are the distances (in kilometers) from a home to local supermarkets. Create a stemplot using the data: 1.1; 1.5; 2.3; 2.5; 2.7; 3.2; 3.3; 3.3; 3.5; 3.8; 4.0; 4.2; 4.5; 4.5; 4.7; 4.8; 5.5; 5.6; 6.5; 6.7; 12.3",
+      "viClean": "Dữ liệu là khoảng cách (tính bằng kilômét) từ nhà đến các siêu thị trong khu vực. Hãy lập biểu đồ thân - lá từ dữ liệu sau: 1,1; 1,5; 2,3; 2,5; 2,7; 3,2; 3,3; 3,3; 3,5; 3,8; 4,0; 4,2; 4,5; 4,5; 4,7; 4,8; 5,5; 5,6; 6,5; 6,7; 12,3"
+    },
+    {
+      "id": "id8567884",
+      "type": "paragraph",
+      "number": "2.2",
+      "en": "Question 2.2. Do the data seem to have any concentration of values?",
+      "vi": "Câu 2.2. Các giá trị trong dữ liệu có vẻ tập trung ở khu vực nào không?",
+      "enClean": "Question 2.2. Do the data seem to have any concentration of values?",
+      "viClean": "Câu 2.2. Các giá trị trong dữ liệu có vẻ tập trung ở khu vực nào không?"
+    },
+    {
+      "id": "id8559724",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\"><div class=\"os-note-body\"> <p id=\"fs-idp145995424\" class=\"\">Các lá nằm ở bên phải dấu thập phân.</p> </div></p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p id=\"fs-idp145995424\" class=\"\">The leaves are to the right of the decimal.</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p id=\"fs-idp145995424\" class=\"eng sub-en\">The leaves are to the right of the decimal.</p><p class=\"vn sub-vi\"><div class=\"os-note-body\"> <p id=\"fs-idp145995424\" class=\"\">Các lá nằm ở bên phải dấu thập phân.</p> </div></p></div></section>",
+      "paragraphs": [
+        {
+          "en": "<p id=\"fs-idp145995424\" class=\"\">The leaves are to the right of the decimal.</p>",
+          "vi": "<div class=\"os-note-body\"> <p id=\"fs-idp145995424\" class=\"\">Các lá nằm ở bên phải dấu thập phân.</p> </div>",
+          "enClean": "The leaves are to the right of the decimal.",
+          "viClean": "Các lá nằm ở bên phải dấu thập phân."
+        }
+      ]
+    },
+    {
+      "id": "id8559734",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">Giá trị 12,3 có thể là một giá trị ngoại lai. Các giá trị có vẻ tập trung ở mức ba và bốn kilômét.</p>\n<div class=\"os-table\" id=\"element-533\"><table data-id=\"element-533\" data-summary=\"This is a Stem-Leaf graph with stems 1, 2, 3, 4, 5, 6, 12 and leaves to the right of the decimal point.\"> <thead> <tr> <th scope=\"col\" class=\"\">Thân</th> <th scope=\"col\" class=\"\">Lá</th> </tr> </thead> <tbody> <tr> <td class=\"\">1</td><td class=\"\">1&nbsp;5</td> </tr> <tr> <td class=\"\">2</td><td class=\"\">3&nbsp;5&nbsp;7</td> </tr> <tr> <td class=\"\">3</td><td class=\"\">2&nbsp;3&nbsp;3&nbsp;5&nbsp;8</td> </tr> <tr> <td class=\"\">4</td><td class=\"\">0&nbsp;2&nbsp;5&nbsp;5&nbsp;7&nbsp;8</td> </tr> <tr> <td class=\"\">5</td><td class=\"\">5&nbsp;6</td> </tr> <tr> <td class=\"\">6</td><td class=\"\">5&nbsp;7</td> </tr> <tr> <td class=\"\">7</td><td class=\"\"> </td></tr> <tr> <td class=\"\">8</td><td class=\"\"> </td></tr> <tr> <td class=\"\">9</td><td class=\"\"> </td></tr> <tr> <td class=\"\">10</td><td class=\"\"> </td></tr> <tr> <td class=\"\">11</td><td class=\"\"> </td></tr> <tr> <td class=\"\">12</td><td class=\"\">3</td> </tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.2</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>The value 12.3 may be an outlier. Values appear to concentrate at three and four kilometers.</p>\n<div class=\"os-table\" id=\"element-533\"><table data-id=\"element-533\" data-summary=\"This is a Stem-Leaf graph with stems 1, 2, 3, 4, 5, 6, 12 and leaves to the right of the decimal point.\">\n  <thead>\n<tr>\n<th scope=\"col\" class=\"\">Stem</th>\n<th scope=\"col\" class=\"\">Leaf</th>\n</tr>\n</thead>\n  <tbody>\n<tr>\n<td class=\"\">1</td><td class=\"\">1&nbsp;5</td>\n</tr>\n<tr>\n<td class=\"\">2</td><td class=\"\">3&nbsp;5&nbsp;7</td>\n</tr>\n<tr>\n<td class=\"\">3</td><td class=\"\">2&nbsp;3&nbsp;3&nbsp;5&nbsp;8</td>\n</tr>\n<tr>\n<td class=\"\">4</td><td class=\"\">0&nbsp;2&nbsp;5&nbsp;5&nbsp;7&nbsp;8</td>\n</tr>\n<tr>\n<td class=\"\">5</td><td class=\"\">5&nbsp;6</td>\n</tr>\n<tr>\n<td class=\"\">6</td><td class=\"\">5&nbsp;7</td>\n</tr>\n<tr>\n<td class=\"\">7</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">8</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">9</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">10</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">11</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">12</td><td class=\"\">3</td>\n</tr>\n</tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">2.2</span>\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-divider\"> </span>\n</div>\n</div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">The value 12.3 may be an outlier. Values appear to concentrate at three and four kilometers.</p><p class=\"vn sub-vi\">Giá trị 12,3 có thể là một giá trị ngoại lai. Các giá trị có vẻ tập trung ở mức ba và bốn kilômét.</p>\n<div class=\"eng sub-en\"><div class=\"os-table\" id=\"element-533\"><table data-id=\"element-533\" data-summary=\"This is a Stem-Leaf graph with stems 1, 2, 3, 4, 5, 6, 12 and leaves to the right of the decimal point.\">\n  <thead>\n<tr>\n<th scope=\"col\" class=\"\">Stem</th>\n<th scope=\"col\" class=\"\">Leaf</th>\n</tr>\n</thead>\n  <tbody>\n<tr>\n<td class=\"\">1</td><td class=\"\">1&nbsp;5</td>\n</tr>\n<tr>\n<td class=\"\">2</td><td class=\"\">3&nbsp;5&nbsp;7</td>\n</tr>\n<tr>\n<td class=\"\">3</td><td class=\"\">2&nbsp;3&nbsp;3&nbsp;5&nbsp;8</td>\n</tr>\n<tr>\n<td class=\"\">4</td><td class=\"\">0&nbsp;2&nbsp;5&nbsp;5&nbsp;7&nbsp;8</td>\n</tr>\n<tr>\n<td class=\"\">5</td><td class=\"\">5&nbsp;6</td>\n</tr>\n<tr>\n<td class=\"\">6</td><td class=\"\">5&nbsp;7</td>\n</tr>\n<tr>\n<td class=\"\">7</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">8</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">9</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">10</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">11</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">12</td><td class=\"\">3</td>\n</tr>\n</tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">2.2</span>\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-divider\"> </span>\n</div>\n</div></div><div class=\"vn sub-vi\"><div class=\"os-table\" id=\"element-533\"><table data-id=\"element-533\" data-summary=\"This is a Stem-Leaf graph with stems 1, 2, 3, 4, 5, 6, 12 and leaves to the right of the decimal point.\"> <thead> <tr> <th scope=\"col\" class=\"\">Thân</th> <th scope=\"col\" class=\"\">Lá</th> </tr> </thead> <tbody> <tr> <td class=\"\">1</td><td class=\"\">1&nbsp;5</td> </tr> <tr> <td class=\"\">2</td><td class=\"\">3&nbsp;5&nbsp;7</td> </tr> <tr> <td class=\"\">3</td><td class=\"\">2&nbsp;3&nbsp;3&nbsp;5&nbsp;8</td> </tr> <tr> <td class=\"\">4</td><td class=\"\">0&nbsp;2&nbsp;5&nbsp;5&nbsp;7&nbsp;8</td> </tr> <tr> <td class=\"\">5</td><td class=\"\">5&nbsp;6</td> </tr> <tr> <td class=\"\">6</td><td class=\"\">5&nbsp;7</td> </tr> <tr> <td class=\"\">7</td><td class=\"\"> </td></tr> <tr> <td class=\"\">8</td><td class=\"\"> </td></tr> <tr> <td class=\"\">9</td><td class=\"\"> </td></tr> <tr> <td class=\"\">10</td><td class=\"\"> </td></tr> <tr> <td class=\"\">11</td><td class=\"\"> </td></tr> <tr> <td class=\"\">12</td><td class=\"\">3</td> </tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.2</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "The value 12.3 may be an outlier. Values appear to concentrate at three and four kilometers.",
+          "vi": "Giá trị 12,3 có thể là một giá trị ngoại lai. Các giá trị có vẻ tập trung ở mức ba và bốn kilômét.",
+          "enClean": "The value 12.3 may be an outlier. Values appear to concentrate at three and four kilometers.",
+          "viClean": "Giá trị 12,3 có thể là một giá trị ngoại lai. Các giá trị có vẻ tập trung ở mức ba và bốn kilômét."
+        },
+        {
+          "en": "<div class=\"os-table\" id=\"element-533\"><table data-id=\"element-533\" data-summary=\"This is a Stem-Leaf graph with stems 1, 2, 3, 4, 5, 6, 12 and leaves to the right of the decimal point.\">\n  <thead>\n<tr>\n<th scope=\"col\" class=\"\">Stem</th>\n<th scope=\"col\" class=\"\">Leaf</th>\n</tr>\n</thead>\n  <tbody>\n<tr>\n<td class=\"\">1</td><td class=\"\">1&nbsp;5</td>\n</tr>\n<tr>\n<td class=\"\">2</td><td class=\"\">3&nbsp;5&nbsp;7</td>\n</tr>\n<tr>\n<td class=\"\">3</td><td class=\"\">2&nbsp;3&nbsp;3&nbsp;5&nbsp;8</td>\n</tr>\n<tr>\n<td class=\"\">4</td><td class=\"\">0&nbsp;2&nbsp;5&nbsp;5&nbsp;7&nbsp;8</td>\n</tr>\n<tr>\n<td class=\"\">5</td><td class=\"\">5&nbsp;6</td>\n</tr>\n<tr>\n<td class=\"\">6</td><td class=\"\">5&nbsp;7</td>\n</tr>\n<tr>\n<td class=\"\">7</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">8</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">9</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">10</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">11</td><td class=\"\">\n</td></tr>\n<tr>\n<td class=\"\">12</td><td class=\"\">3</td>\n</tr>\n</tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">2.2</span>\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-divider\"> </span>\n</div>\n</div>",
+          "vi": "<div class=\"os-table\" id=\"element-533\"><table data-id=\"element-533\" data-summary=\"This is a Stem-Leaf graph with stems 1, 2, 3, 4, 5, 6, 12 and leaves to the right of the decimal point.\"> <thead> <tr> <th scope=\"col\" class=\"\">Thân</th> <th scope=\"col\" class=\"\">Lá</th> </tr> </thead> <tbody> <tr> <td class=\"\">1</td><td class=\"\">1&nbsp;5</td> </tr> <tr> <td class=\"\">2</td><td class=\"\">3&nbsp;5&nbsp;7</td> </tr> <tr> <td class=\"\">3</td><td class=\"\">2&nbsp;3&nbsp;3&nbsp;5&nbsp;8</td> </tr> <tr> <td class=\"\">4</td><td class=\"\">0&nbsp;2&nbsp;5&nbsp;5&nbsp;7&nbsp;8</td> </tr> <tr> <td class=\"\">5</td><td class=\"\">5&nbsp;6</td> </tr> <tr> <td class=\"\">6</td><td class=\"\">5&nbsp;7</td> </tr> <tr> <td class=\"\">7</td><td class=\"\"> </td></tr> <tr> <td class=\"\">8</td><td class=\"\"> </td></tr> <tr> <td class=\"\">9</td><td class=\"\"> </td></tr> <tr> <td class=\"\">10</td><td class=\"\"> </td></tr> <tr> <td class=\"\">11</td><td class=\"\"> </td></tr> <tr> <td class=\"\">12</td><td class=\"\">3</td> </tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.2</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div>",
+          "enClean": "Stem Leaf 11 5 23 5 7 32 3 3 5 8 40 2 5 5 7 8 55 6 65 7 7 8 9 10 11 123 Table 2.2",
+          "viClean": "Thân Lá 11 5 23 5 7 32 3 3 5 8 40 2 5 5 7 8 55 6 65 7 7 8 9 10 11 123 Bảng 2.2"
+        }
+      ]
+    },
+    {
+      "id": "fs-idp4001472",
+      "type": "callout",
+      "titleVi": "Thử làm 2.2",
+      "titleEn": "Try It 2.2",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40603312\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm28790944\"><div class=\"os-problem-container\"> <p id=\"fs-idp73770272-vn\" class=\"vn\">Dữ liệu sau đây cho biết khoảng cách (tính bằng dặm) từ nhà của các sinh viên môn thống kê sống ngoài khuôn viên trường đến trường đại học. Hãy lập biểu đồ thân - lá từ dữ liệu này và xác định các giá trị ngoại lai, nếu có:</p> <p id=\"fs-idp20460656-vn\" class=\"vn\">0,5; 0,7; 1,1; 1,2; 1,2; 1,3; 1,3; 1,5; 1,5; 1,7; 1,7; 1,8; 1,9; 2,0; 2,2; 2,5; 2,6; 2,8; 2,8; 2,8; 3,5; 3,8; 4,4; 4,8; 4,9; 5,2; 5,5; 5,7; 5,8; 8,0 </p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40603312\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm28790944\"><div class=\"os-problem-container\"> <p id=\"fs-idp73770272\" class=\"eng\">The following data show the distances (in miles) from the homes of off-campus statistics students to the college. Create a stem plot using the data and identify any outliers:</p> <p id=\"fs-idp20460656\" class=\"eng\">0.5; 0.7; 1.1; 1.2; 1.2; 1.3; 1.3; 1.5; 1.5; 1.7; 1.7; 1.8; 1.9; 2.0; 2.2; 2.5; 2.6; 2.8; 2.8; 2.8; 3.5; 3.8; 4.4; 4.8; 4.9; 5.2; 5.5; 5.7; 5.8; 8.0 </p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40603312\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm28790944\"><div class=\"os-problem-container\"> <p id=\"fs-idp73770272\" class=\"eng sub-en\">The following data show the distances (in miles) from the homes of off-campus statistics students to the college. Create a stem plot using the data and identify any outliers:</p><p id=\"fs-idp73770272-vn\" class=\"vn sub-vi\">Dữ liệu sau đây cho biết khoảng cách (tính bằng dặm) từ nhà của các sinh viên môn thống kê sống ngoài khuôn viên trường đến trường đại học. Hãy lập biểu đồ thân - lá từ dữ liệu này và xác định các giá trị ngoại lai, nếu có:</p> <p id=\"fs-idp20460656\" class=\"eng sub-en\">0.5; 0.7; 1.1; 1.2; 1.2; 1.3; 1.3; 1.5; 1.5; 1.7; 1.7; 1.8; 1.9; 2.0; 2.2; 2.5; 2.6; 2.8; 2.8; 2.8; 3.5; 3.8; 4.4; 4.8; 4.9; 5.2; 5.5; 5.7; 5.8; 8.0 </p><p id=\"fs-idp20460656-vn\" class=\"vn sub-vi\">0,5; 0,7; 1,1; 1,2; 1,2; 1,3; 1,3; 1,5; 1,5; 1,7; 1,7; 1,8; 1,9; 2,0; 2,2; 2,5; 2,6; 2,8; 2,8; 2,8; 3,5; 3,8; 4,4; 4,8; 4,9; 5,2; 5,5; 5,7; 5,8; 8,0 </p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The following data show the distances (in miles) from the homes of off-campus statistics students to the college. Create a stem plot using the data and identify any outliers:",
+          "vi": "Dữ liệu sau đây cho biết khoảng cách (tính bằng dặm) từ nhà của các sinh viên môn thống kê sống ngoài khuôn viên trường đến trường đại học. Hãy lập biểu đồ thân - lá từ dữ liệu này và xác định các giá trị ngoại lai, nếu có:",
+          "enClean": "The following data show the distances (in miles) from the homes of off-campus statistics students to the college. Create a stem plot using the data and identify any outliers:",
+          "viClean": "Dữ liệu sau đây cho biết khoảng cách (tính bằng dặm) từ nhà của các sinh viên môn thống kê sống ngoài khuôn viên trường đến trường đại học. Hãy lập biểu đồ thân - lá từ dữ liệu này và xác định các giá trị ngoại lai, nếu có:"
+        },
+        {
+          "en": "0.5; 0.7; 1.1; 1.2; 1.2; 1.3; 1.3; 1.5; 1.5; 1.7; 1.7; 1.8; 1.9; 2.0; 2.2; 2.5; 2.6; 2.8; 2.8; 2.8; 3.5; 3.8; 4.4; 4.8; 4.9; 5.2; 5.5; 5.7; 5.8; 8.0",
+          "vi": "0,5; 0,7; 1,1; 1,2; 1,2; 1,3; 1,3; 1,5; 1,5; 1,7; 1,7; 1,8; 1,9; 2,0; 2,2; 2,5; 2,6; 2,8; 2,8; 2,8; 3,5; 3,8; 4,4; 4,8; 4,9; 5,2; 5,5; 5,7; 5,8; 8,0",
+          "enClean": "0.5; 0.7; 1.1; 1.2; 1.2; 1.3; 1.3; 1.5; 1.5; 1.7; 1.7; 1.8; 1.9; 2.0; 2.2; 2.5; 2.6; 2.8; 2.8; 2.8; 3.5; 3.8; 4.4; 4.8; 4.9; 5.2; 5.5; 5.7; 5.8; 8.0",
+          "viClean": "0,5; 0,7; 1,1; 1,2; 1,2; 1,3; 1,3; 1,5; 1,5; 1,7; 1,7; 1,8; 1,9; 2,0; 2,2; 2,5; 2,6; 2,8; 2,8; 2,8; 3,5; 3,8; 4,4; 4,8; 4,9; 5,2; 5,5; 5,7; 5,8; 8,0"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">2.3</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">2.3</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 2.3",
+      "viClean": "Ví dụ 2.3"
+    },
+    {
+      "id": "fs-idp99219856",
+      "type": "paragraph",
+      "number": "2.3",
+      "en": "Question 2.3. A <strong>side-by-side stem-and-leaf plot</strong> allows a comparison of the two data sets in two columns. In a side-by-side stem-and-leaf plot, two sets of leaves share the same stem. The leaves are to the left and the right of the stems. <a href=\"#M01_Ch02_tbl005\" class=\"autogenerated-content\" aria-label=\"View Table 2.3\">Table 2.3</a> and <a href=\"#M01_Ch02_tbl006\" class=\"autogenerated-content\" aria-label=\"View Table 2.4\">Table 2.4</a> show the ages of presidents at their inauguration and at their death. Construct a side-by-side stem-and-leaf plot using this data.",
+      "vi": "Câu 2.3. <strong>Biểu đồ thân - lá song song</strong> cho phép so sánh hai tập dữ liệu trong hai cột. Trong biểu đồ thân - lá song song, hai tập lá dùng chung một thân. Các lá nằm ở bên trái và bên phải thân. <a href=\"#M01_Ch02_tbl005\" class=\"autogenerated-content\" aria-label=\"View Table 2.3\">Bảng 2.3</a> và <a href=\"#M01_Ch02_tbl006\" class=\"autogenerated-content\" aria-label=\"View Table 2.4\">Bảng 2.4</a> cho biết tuổi của các tổng thống khi nhậm chức và khi qua đời. Hãy lập biểu đồ thân - lá song song từ dữ liệu này.",
+      "enClean": "Question 2.3. A side-by-side stem-and-leaf plot allows a comparison of the two data sets in two columns. In a side-by-side stem-and-leaf plot, two sets of leaves share the same stem. The leaves are to the left and the right of the stems. Table 2.3 and Table 2.4 show the ages of presidents at their inauguration and at their death. Construct a side-by-side stem-and-leaf plot using this data.",
+      "viClean": "Câu 2.3. Biểu đồ thân - lá song song cho phép so sánh hai tập dữ liệu trong hai cột. Trong biểu đồ thân - lá song song, hai tập lá dùng chung một thân. Các lá nằm ở bên trái và bên phải thân. Bảng 2.3 và Bảng 2.4 cho biết tuổi của các tổng thống khi nhậm chức và khi qua đời. Hãy lập biểu đồ thân - lá song song từ dữ liệu này."
+    },
+    {
+      "id": "M01_Ch02_tbl005",
+      "type": "table",
+      "number": "2.3",
+      "numberVi": "Bảng 2.3",
+      "numberEn": "Table 2.3",
+      "titleVi": "Độ tuổi của các tổng thống khi nhậm chức",
+      "titleEn": "Presidential Ages at Inauguration",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M01_Ch02_tbl005\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr><th scope=\"col\" class=\"vn\">Tổng thống</th><th scope=\"col\" class=\"vn\">Tuổi</th><th scope=\"col\" class=\"vn\">Tổng thống</th><th scope=\"col\" class=\"vn\">Tuổi</th><th scope=\"col\" class=\"vn\">Tổng thống</th><th scope=\"col\" class=\"vn\">Tuổi</th></tr> </thead><tbody> <tr><td class=\"vn\">Washington</td><td class=\"vn\">57</td><td class=\"vn\">Lincoln</td><td class=\"vn\">52</td><td class=\"vn\">Hoover</td><td class=\"vn\">54</td></tr> <tr><td class=\"vn\">J. Adams</td><td class=\"vn\">61</td><td class=\"vn\">A. Johnson</td><td class=\"vn\">56</td><td class=\"vn\">F. Roosevelt</td><td class=\"vn\">51</td></tr> <tr><td class=\"vn\">Jefferson</td><td class=\"vn\">57</td><td class=\"vn\">Grant</td><td class=\"vn\">46</td><td class=\"vn\">Truman</td><td class=\"vn\">60</td></tr> <tr><td class=\"vn\">Madison</td><td class=\"vn\">57</td><td class=\"vn\">Hayes</td><td class=\"vn\">54</td><td class=\"vn\">Eisenhower</td><td class=\"vn\">62</td></tr> <tr><td class=\"vn\">Monroe</td><td class=\"vn\">58</td><td class=\"vn\">Garfield</td><td class=\"vn\">49</td><td class=\"vn\">Kennedy</td><td class=\"vn\">43</td></tr> <tr><td class=\"vn\">J. Q. Adams</td><td class=\"vn\">57</td><td class=\"vn\">Arthur</td><td class=\"vn\">51</td><td class=\"vn\">L. Johnson</td><td class=\"vn\">55</td></tr> <tr><td class=\"vn\">Jackson</td><td class=\"vn\">61</td><td class=\"vn\">Cleveland</td><td class=\"vn\">47</td><td class=\"vn\">Nixon</td><td class=\"vn\">56</td></tr> <tr><td class=\"vn\">Van Buren</td><td class=\"vn\">54</td><td class=\"vn\">B. Harrison</td><td class=\"vn\">55</td><td class=\"vn\">Ford</td><td class=\"vn\">61</td></tr> <tr><td class=\"vn\">W. H. Harrison</td><td class=\"vn\">68</td><td class=\"vn\">Cleveland</td><td class=\"vn\">55</td><td class=\"vn\">Carter</td><td class=\"vn\">52</td></tr> <tr><td class=\"vn\">Tyler</td><td class=\"vn\">51</td><td class=\"vn\">McKinley</td><td class=\"vn\">54</td><td class=\"vn\">Reagan</td><td class=\"vn\">69</td></tr> <tr><td class=\"vn\">Polk</td><td class=\"vn\">49</td><td class=\"vn\">T. Roosevelt</td><td class=\"vn\">42</td><td class=\"vn\">G.H.W. Bush</td><td class=\"vn\">64</td></tr> <tr><td class=\"vn\">Taylor</td><td class=\"vn\">64</td><td class=\"vn\">Taft</td><td class=\"vn\">51</td><td class=\"vn\">Clinton</td><td class=\"vn\">47</td></tr> <tr><td class=\"vn\">Fillmore</td><td class=\"vn\">50</td><td class=\"vn\">Wilson</td><td class=\"vn\">56</td><td class=\"vn\">G. W. Bush</td><td class=\"vn\">54</td></tr> <tr><td class=\"vn\">Pierce</td><td class=\"vn\">48</td><td class=\"vn\">Harding</td><td class=\"vn\">55</td><td class=\"vn\">Obama</td><td class=\"vn\">47</td></tr> <tr><td class=\"vn\">Buchanan</td><td class=\"vn\">65</td><td class=\"vn\">Coolidge</td><td class=\"vn\">51</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M01_Ch02_tbl005\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr><th scope=\"col\" class=\"eng\">President</th><th scope=\"col\" class=\"eng\">Age</th><th scope=\"col\" class=\"eng\">President</th><th scope=\"col\" class=\"eng\">Age</th><th scope=\"col\" class=\"eng\">President</th><th scope=\"col\" class=\"eng\">Age</th></tr> </thead><tbody> <tr><td class=\"eng\">Washington</td><td class=\"eng\">57</td><td class=\"eng\">Lincoln</td><td class=\"eng\">52</td><td class=\"eng\">Hoover</td><td class=\"eng\">54</td></tr> <tr><td class=\"eng\">J. Adams</td><td class=\"eng\">61</td><td class=\"eng\">A. Johnson</td><td class=\"eng\">56</td><td class=\"eng\">F. Roosevelt</td><td class=\"eng\">51</td></tr> <tr><td class=\"eng\">Jefferson</td><td class=\"eng\">57</td><td class=\"eng\">Grant</td><td class=\"eng\">46</td><td class=\"eng\">Truman</td><td class=\"eng\">60</td></tr> <tr><td class=\"eng\">Madison</td><td class=\"eng\">57</td><td class=\"eng\">Hayes</td><td class=\"eng\">54</td><td class=\"eng\">Eisenhower</td><td class=\"eng\">62</td></tr> <tr><td class=\"eng\">Monroe</td><td class=\"eng\">58</td><td class=\"eng\">Garfield</td><td class=\"eng\">49</td><td class=\"eng\">Kennedy</td><td class=\"eng\">43</td></tr> <tr><td class=\"eng\">J. Q. Adams</td><td class=\"eng\">57</td><td class=\"eng\">Arthur</td><td class=\"eng\">51</td><td class=\"eng\">L. Johnson</td><td class=\"eng\">55</td></tr> <tr><td class=\"eng\">Jackson</td><td class=\"eng\">61</td><td class=\"eng\">Cleveland</td><td class=\"eng\">47</td><td class=\"eng\">Nixon</td><td class=\"eng\">56</td></tr> <tr><td class=\"eng\">Van Buren</td><td class=\"eng\">54</td><td class=\"eng\">B. Harrison</td><td class=\"eng\">55</td><td class=\"eng\">Ford</td><td class=\"eng\">61</td></tr> <tr><td class=\"eng\">W. H. Harrison</td><td class=\"eng\">68</td><td class=\"eng\">Cleveland</td><td class=\"eng\">55</td><td class=\"eng\">Carter</td><td class=\"eng\">52</td></tr> <tr><td class=\"eng\">Tyler</td><td class=\"eng\">51</td><td class=\"eng\">McKinley</td><td class=\"eng\">54</td><td class=\"eng\">Reagan</td><td class=\"eng\">69</td></tr> <tr><td class=\"eng\">Polk</td><td class=\"eng\">49</td><td class=\"eng\">T. Roosevelt</td><td class=\"eng\">42</td><td class=\"eng\">G.H.W. Bush</td><td class=\"eng\">64</td></tr> <tr><td class=\"eng\">Taylor</td><td class=\"eng\">64</td><td class=\"eng\">Taft</td><td class=\"eng\">51</td><td class=\"eng\">Clinton</td><td class=\"eng\">47</td></tr> <tr><td class=\"eng\">Fillmore</td><td class=\"eng\">50</td><td class=\"eng\">Wilson</td><td class=\"eng\">56</td><td class=\"eng\">G. W. Bush</td><td class=\"eng\">54</td></tr> <tr><td class=\"eng\">Pierce</td><td class=\"eng\">48</td><td class=\"eng\">Harding</td><td class=\"eng\">55</td><td class=\"eng\">Obama</td><td class=\"eng\">47</td></tr> <tr><td class=\"eng\">Buchanan</td><td class=\"eng\">65</td><td class=\"eng\">Coolidge</td><td class=\"eng\">51</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M01_Ch02_tbl005\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr><th><div class=\"th-vi\">Tổng thống</div><div class=\"th-en\">President</div></th><th><div class=\"th-vi\">Tuổi</div><div class=\"th-en\">Age</div></th><th><div class=\"th-vi\">Tổng thống</div><div class=\"th-en\">President</div></th><th><div class=\"th-vi\">Tuổi</div><div class=\"th-en\">Age</div></th><th><div class=\"th-vi\">Tổng thống</div><div class=\"th-en\">President</div></th><th><div class=\"th-vi\">Tuổi</div><div class=\"th-en\">Age</div></th></tr> </thead><tbody> <tr><td><div class=\"cell-vi\">Washington</div><div class=\"cell-en\">Washington</div></td><td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td><td><div class=\"cell-vi\">Lincoln</div><div class=\"cell-en\">Lincoln</div></td><td><div class=\"cell-vi\">52</div><div class=\"cell-en\">52</div></td><td><div class=\"cell-vi\">Hoover</div><div class=\"cell-en\">Hoover</div></td><td><div class=\"cell-vi\">54</div><div class=\"cell-en\">54</div></td></tr> <tr><td><div class=\"cell-vi\">J. Adams</div><div class=\"cell-en\">J. Adams</div></td><td><div class=\"cell-vi\">61</div><div class=\"cell-en\">61</div></td><td><div class=\"cell-vi\">A. Johnson</div><div class=\"cell-en\">A. Johnson</div></td><td><div class=\"cell-vi\">56</div><div class=\"cell-en\">56</div></td><td><div class=\"cell-vi\">F. Roosevelt</div><div class=\"cell-en\">F. Roosevelt</div></td><td><div class=\"cell-vi\">51</div><div class=\"cell-en\">51</div></td></tr> <tr><td><div class=\"cell-vi\">Jefferson</div><div class=\"cell-en\">Jefferson</div></td><td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td><td><div class=\"cell-vi\">Grant</div><div class=\"cell-en\">Grant</div></td><td><div class=\"cell-vi\">46</div><div class=\"cell-en\">46</div></td><td><div class=\"cell-vi\">Truman</div><div class=\"cell-en\">Truman</div></td><td><div class=\"cell-vi\">60</div><div class=\"cell-en\">60</div></td></tr> <tr><td><div class=\"cell-vi\">Madison</div><div class=\"cell-en\">Madison</div></td><td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td><td><div class=\"cell-vi\">Hayes</div><div class=\"cell-en\">Hayes</div></td><td><div class=\"cell-vi\">54</div><div class=\"cell-en\">54</div></td><td><div class=\"cell-vi\">Eisenhower</div><div class=\"cell-en\">Eisenhower</div></td><td><div class=\"cell-vi\">62</div><div class=\"cell-en\">62</div></td></tr> <tr><td><div class=\"cell-vi\">Monroe</div><div class=\"cell-en\">Monroe</div></td><td><div class=\"cell-vi\">58</div><div class=\"cell-en\">58</div></td><td><div class=\"cell-vi\">Garfield</div><div class=\"cell-en\">Garfield</div></td><td><div class=\"cell-vi\">49</div><div class=\"cell-en\">49</div></td><td><div class=\"cell-vi\">Kennedy</div><div class=\"cell-en\">Kennedy</div></td><td><div class=\"cell-vi\">43</div><div class=\"cell-en\">43</div></td></tr> <tr><td><div class=\"cell-vi\">J. Q. Adams</div><div class=\"cell-en\">J. Q. Adams</div></td><td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td><td><div class=\"cell-vi\">Arthur</div><div class=\"cell-en\">Arthur</div></td><td><div class=\"cell-vi\">51</div><div class=\"cell-en\">51</div></td><td><div class=\"cell-vi\">L. Johnson</div><div class=\"cell-en\">L. Johnson</div></td><td><div class=\"cell-vi\">55</div><div class=\"cell-en\">55</div></td></tr> <tr><td><div class=\"cell-vi\">Jackson</div><div class=\"cell-en\">Jackson</div></td><td><div class=\"cell-vi\">61</div><div class=\"cell-en\">61</div></td><td><div class=\"cell-vi\">Cleveland</div><div class=\"cell-en\">Cleveland</div></td><td><div class=\"cell-vi\">47</div><div class=\"cell-en\">47</div></td><td><div class=\"cell-vi\">Nixon</div><div class=\"cell-en\">Nixon</div></td><td><div class=\"cell-vi\">56</div><div class=\"cell-en\">56</div></td></tr> <tr><td><div class=\"cell-vi\">Van Buren</div><div class=\"cell-en\">Van Buren</div></td><td><div class=\"cell-vi\">54</div><div class=\"cell-en\">54</div></td><td><div class=\"cell-vi\">B. Harrison</div><div class=\"cell-en\">B. Harrison</div></td><td><div class=\"cell-vi\">55</div><div class=\"cell-en\">55</div></td><td><div class=\"cell-vi\">Ford</div><div class=\"cell-en\">Ford</div></td><td><div class=\"cell-vi\">61</div><div class=\"cell-en\">61</div></td></tr> <tr><td><div class=\"cell-vi\">W. H. Harrison</div><div class=\"cell-en\">W. H. Harrison</div></td><td><div class=\"cell-vi\">68</div><div class=\"cell-en\">68</div></td><td><div class=\"cell-vi\">Cleveland</div><div class=\"cell-en\">Cleveland</div></td><td><div class=\"cell-vi\">55</div><div class=\"cell-en\">55</div></td><td><div class=\"cell-vi\">Carter</div><div class=\"cell-en\">Carter</div></td><td><div class=\"cell-vi\">52</div><div class=\"cell-en\">52</div></td></tr> <tr><td><div class=\"cell-vi\">Tyler</div><div class=\"cell-en\">Tyler</div></td><td><div class=\"cell-vi\">51</div><div class=\"cell-en\">51</div></td><td><div class=\"cell-vi\">McKinley</div><div class=\"cell-en\">McKinley</div></td><td><div class=\"cell-vi\">54</div><div class=\"cell-en\">54</div></td><td><div class=\"cell-vi\">Reagan</div><div class=\"cell-en\">Reagan</div></td><td><div class=\"cell-vi\">69</div><div class=\"cell-en\">69</div></td></tr> <tr><td><div class=\"cell-vi\">Polk</div><div class=\"cell-en\">Polk</div></td><td><div class=\"cell-vi\">49</div><div class=\"cell-en\">49</div></td><td><div class=\"cell-vi\">T. Roosevelt</div><div class=\"cell-en\">T. Roosevelt</div></td><td><div class=\"cell-vi\">42</div><div class=\"cell-en\">42</div></td><td><div class=\"cell-vi\">G.H.W. Bush</div><div class=\"cell-en\">G.H.W. Bush</div></td><td><div class=\"cell-vi\">64</div><div class=\"cell-en\">64</div></td></tr> <tr><td><div class=\"cell-vi\">Taylor</div><div class=\"cell-en\">Taylor</div></td><td><div class=\"cell-vi\">64</div><div class=\"cell-en\">64</div></td><td><div class=\"cell-vi\">Taft</div><div class=\"cell-en\">Taft</div></td><td><div class=\"cell-vi\">51</div><div class=\"cell-en\">51</div></td><td><div class=\"cell-vi\">Clinton</div><div class=\"cell-en\">Clinton</div></td><td><div class=\"cell-vi\">47</div><div class=\"cell-en\">47</div></td></tr> <tr><td><div class=\"cell-vi\">Fillmore</div><div class=\"cell-en\">Fillmore</div></td><td><div class=\"cell-vi\">50</div><div class=\"cell-en\">50</div></td><td><div class=\"cell-vi\">Wilson</div><div class=\"cell-en\">Wilson</div></td><td><div class=\"cell-vi\">56</div><div class=\"cell-en\">56</div></td><td><div class=\"cell-vi\">G. W. Bush</div><div class=\"cell-en\">G. W. Bush</div></td><td><div class=\"cell-vi\">54</div><div class=\"cell-en\">54</div></td></tr> <tr><td><div class=\"cell-vi\">Pierce</div><div class=\"cell-en\">Pierce</div></td><td><div class=\"cell-vi\">48</div><div class=\"cell-en\">48</div></td><td><div class=\"cell-vi\">Harding</div><div class=\"cell-en\">Harding</div></td><td><div class=\"cell-vi\">55</div><div class=\"cell-en\">55</div></td><td><div class=\"cell-vi\">Obama</div><div class=\"cell-en\">Obama</div></td><td><div class=\"cell-vi\">47</div><div class=\"cell-en\">47</div></td></tr> <tr><td><div class=\"cell-vi\">Buchanan</div><div class=\"cell-en\">Buchanan</div></td><td><div class=\"cell-vi\">65</div><div class=\"cell-en\">65</div></td><td><div class=\"cell-vi\">Coolidge</div><div class=\"cell-en\">Coolidge</div></td><td><div class=\"cell-vi\">51</div><div class=\"cell-en\">51</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "President",
+          "vi": "Tổng thống",
+          "enHtml": "President",
+          "viHtml": "Tổng thống"
+        },
+        {
+          "en": "Age",
+          "vi": "Tuổi",
+          "enHtml": "Age",
+          "viHtml": "Tuổi"
+        },
+        {
+          "en": "President",
+          "vi": "Tổng thống",
+          "enHtml": "President",
+          "viHtml": "Tổng thống"
+        },
+        {
+          "en": "Age",
+          "vi": "Tuổi",
+          "enHtml": "Age",
+          "viHtml": "Tuổi"
+        },
+        {
+          "en": "President",
+          "vi": "Tổng thống",
+          "enHtml": "President",
+          "viHtml": "Tổng thống"
+        },
+        {
+          "en": "Age",
+          "vi": "Tuổi",
+          "enHtml": "Age",
+          "viHtml": "Tuổi"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Washington",
+            "vi": "Washington",
+            "enHtml": "Washington",
+            "viHtml": "Washington"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "Lincoln",
+            "vi": "Lincoln",
+            "enHtml": "Lincoln",
+            "viHtml": "Lincoln"
+          },
+          {
+            "en": "52",
+            "vi": "52",
+            "enHtml": "52",
+            "viHtml": "52"
+          },
+          {
+            "en": "Hoover",
+            "vi": "Hoover",
+            "enHtml": "Hoover",
+            "viHtml": "Hoover"
+          },
+          {
+            "en": "54",
+            "vi": "54",
+            "enHtml": "54",
+            "viHtml": "54"
+          }
+        ],
+        [
+          {
+            "en": "J. Adams",
+            "vi": "J. Adams",
+            "enHtml": "J. Adams",
+            "viHtml": "J. Adams"
+          },
+          {
+            "en": "61",
+            "vi": "61",
+            "enHtml": "61",
+            "viHtml": "61"
+          },
+          {
+            "en": "A. Johnson",
+            "vi": "A. Johnson",
+            "enHtml": "A. Johnson",
+            "viHtml": "A. Johnson"
+          },
+          {
+            "en": "56",
+            "vi": "56",
+            "enHtml": "56",
+            "viHtml": "56"
+          },
+          {
+            "en": "F. Roosevelt",
+            "vi": "F. Roosevelt",
+            "enHtml": "F. Roosevelt",
+            "viHtml": "F. Roosevelt"
+          },
+          {
+            "en": "51",
+            "vi": "51",
+            "enHtml": "51",
+            "viHtml": "51"
+          }
+        ],
+        [
+          {
+            "en": "Jefferson",
+            "vi": "Jefferson",
+            "enHtml": "Jefferson",
+            "viHtml": "Jefferson"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "Grant",
+            "vi": "Grant",
+            "enHtml": "Grant",
+            "viHtml": "Grant"
+          },
+          {
+            "en": "46",
+            "vi": "46",
+            "enHtml": "46",
+            "viHtml": "46"
+          },
+          {
+            "en": "Truman",
+            "vi": "Truman",
+            "enHtml": "Truman",
+            "viHtml": "Truman"
+          },
+          {
+            "en": "60",
+            "vi": "60",
+            "enHtml": "60",
+            "viHtml": "60"
+          }
+        ],
+        [
+          {
+            "en": "Madison",
+            "vi": "Madison",
+            "enHtml": "Madison",
+            "viHtml": "Madison"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "Hayes",
+            "vi": "Hayes",
+            "enHtml": "Hayes",
+            "viHtml": "Hayes"
+          },
+          {
+            "en": "54",
+            "vi": "54",
+            "enHtml": "54",
+            "viHtml": "54"
+          },
+          {
+            "en": "Eisenhower",
+            "vi": "Eisenhower",
+            "enHtml": "Eisenhower",
+            "viHtml": "Eisenhower"
+          },
+          {
+            "en": "62",
+            "vi": "62",
+            "enHtml": "62",
+            "viHtml": "62"
+          }
+        ],
+        [
+          {
+            "en": "Monroe",
+            "vi": "Monroe",
+            "enHtml": "Monroe",
+            "viHtml": "Monroe"
+          },
+          {
+            "en": "58",
+            "vi": "58",
+            "enHtml": "58",
+            "viHtml": "58"
+          },
+          {
+            "en": "Garfield",
+            "vi": "Garfield",
+            "enHtml": "Garfield",
+            "viHtml": "Garfield"
+          },
+          {
+            "en": "49",
+            "vi": "49",
+            "enHtml": "49",
+            "viHtml": "49"
+          },
+          {
+            "en": "Kennedy",
+            "vi": "Kennedy",
+            "enHtml": "Kennedy",
+            "viHtml": "Kennedy"
+          },
+          {
+            "en": "43",
+            "vi": "43",
+            "enHtml": "43",
+            "viHtml": "43"
+          }
+        ],
+        [
+          {
+            "en": "J. Q. Adams",
+            "vi": "J. Q. Adams",
+            "enHtml": "J. Q. Adams",
+            "viHtml": "J. Q. Adams"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "Arthur",
+            "vi": "Arthur",
+            "enHtml": "Arthur",
+            "viHtml": "Arthur"
+          },
+          {
+            "en": "51",
+            "vi": "51",
+            "enHtml": "51",
+            "viHtml": "51"
+          },
+          {
+            "en": "L. Johnson",
+            "vi": "L. Johnson",
+            "enHtml": "L. Johnson",
+            "viHtml": "L. Johnson"
+          },
+          {
+            "en": "55",
+            "vi": "55",
+            "enHtml": "55",
+            "viHtml": "55"
+          }
+        ],
+        [
+          {
+            "en": "Jackson",
+            "vi": "Jackson",
+            "enHtml": "Jackson",
+            "viHtml": "Jackson"
+          },
+          {
+            "en": "61",
+            "vi": "61",
+            "enHtml": "61",
+            "viHtml": "61"
+          },
+          {
+            "en": "Cleveland",
+            "vi": "Cleveland",
+            "enHtml": "Cleveland",
+            "viHtml": "Cleveland"
+          },
+          {
+            "en": "47",
+            "vi": "47",
+            "enHtml": "47",
+            "viHtml": "47"
+          },
+          {
+            "en": "Nixon",
+            "vi": "Nixon",
+            "enHtml": "Nixon",
+            "viHtml": "Nixon"
+          },
+          {
+            "en": "56",
+            "vi": "56",
+            "enHtml": "56",
+            "viHtml": "56"
+          }
+        ],
+        [
+          {
+            "en": "Van Buren",
+            "vi": "Van Buren",
+            "enHtml": "Van Buren",
+            "viHtml": "Van Buren"
+          },
+          {
+            "en": "54",
+            "vi": "54",
+            "enHtml": "54",
+            "viHtml": "54"
+          },
+          {
+            "en": "B. Harrison",
+            "vi": "B. Harrison",
+            "enHtml": "B. Harrison",
+            "viHtml": "B. Harrison"
+          },
+          {
+            "en": "55",
+            "vi": "55",
+            "enHtml": "55",
+            "viHtml": "55"
+          },
+          {
+            "en": "Ford",
+            "vi": "Ford",
+            "enHtml": "Ford",
+            "viHtml": "Ford"
+          },
+          {
+            "en": "61",
+            "vi": "61",
+            "enHtml": "61",
+            "viHtml": "61"
+          }
+        ],
+        [
+          {
+            "en": "W. H. Harrison",
+            "vi": "W. H. Harrison",
+            "enHtml": "W. H. Harrison",
+            "viHtml": "W. H. Harrison"
+          },
+          {
+            "en": "68",
+            "vi": "68",
+            "enHtml": "68",
+            "viHtml": "68"
+          },
+          {
+            "en": "Cleveland",
+            "vi": "Cleveland",
+            "enHtml": "Cleveland",
+            "viHtml": "Cleveland"
+          },
+          {
+            "en": "55",
+            "vi": "55",
+            "enHtml": "55",
+            "viHtml": "55"
+          },
+          {
+            "en": "Carter",
+            "vi": "Carter",
+            "enHtml": "Carter",
+            "viHtml": "Carter"
+          },
+          {
+            "en": "52",
+            "vi": "52",
+            "enHtml": "52",
+            "viHtml": "52"
+          }
+        ],
+        [
+          {
+            "en": "Tyler",
+            "vi": "Tyler",
+            "enHtml": "Tyler",
+            "viHtml": "Tyler"
+          },
+          {
+            "en": "51",
+            "vi": "51",
+            "enHtml": "51",
+            "viHtml": "51"
+          },
+          {
+            "en": "McKinley",
+            "vi": "McKinley",
+            "enHtml": "McKinley",
+            "viHtml": "McKinley"
+          },
+          {
+            "en": "54",
+            "vi": "54",
+            "enHtml": "54",
+            "viHtml": "54"
+          },
+          {
+            "en": "Reagan",
+            "vi": "Reagan",
+            "enHtml": "Reagan",
+            "viHtml": "Reagan"
+          },
+          {
+            "en": "69",
+            "vi": "69",
+            "enHtml": "69",
+            "viHtml": "69"
+          }
+        ],
+        [
+          {
+            "en": "Polk",
+            "vi": "Polk",
+            "enHtml": "Polk",
+            "viHtml": "Polk"
+          },
+          {
+            "en": "49",
+            "vi": "49",
+            "enHtml": "49",
+            "viHtml": "49"
+          },
+          {
+            "en": "T. Roosevelt",
+            "vi": "T. Roosevelt",
+            "enHtml": "T. Roosevelt",
+            "viHtml": "T. Roosevelt"
+          },
+          {
+            "en": "42",
+            "vi": "42",
+            "enHtml": "42",
+            "viHtml": "42"
+          },
+          {
+            "en": "G.H.W. Bush",
+            "vi": "G.H.W. Bush",
+            "enHtml": "G.H.W. Bush",
+            "viHtml": "G.H.W. Bush"
+          },
+          {
+            "en": "64",
+            "vi": "64",
+            "enHtml": "64",
+            "viHtml": "64"
+          }
+        ],
+        [
+          {
+            "en": "Taylor",
+            "vi": "Taylor",
+            "enHtml": "Taylor",
+            "viHtml": "Taylor"
+          },
+          {
+            "en": "64",
+            "vi": "64",
+            "enHtml": "64",
+            "viHtml": "64"
+          },
+          {
+            "en": "Taft",
+            "vi": "Taft",
+            "enHtml": "Taft",
+            "viHtml": "Taft"
+          },
+          {
+            "en": "51",
+            "vi": "51",
+            "enHtml": "51",
+            "viHtml": "51"
+          },
+          {
+            "en": "Clinton",
+            "vi": "Clinton",
+            "enHtml": "Clinton",
+            "viHtml": "Clinton"
+          },
+          {
+            "en": "47",
+            "vi": "47",
+            "enHtml": "47",
+            "viHtml": "47"
+          }
+        ],
+        [
+          {
+            "en": "Fillmore",
+            "vi": "Fillmore",
+            "enHtml": "Fillmore",
+            "viHtml": "Fillmore"
+          },
+          {
+            "en": "50",
+            "vi": "50",
+            "enHtml": "50",
+            "viHtml": "50"
+          },
+          {
+            "en": "Wilson",
+            "vi": "Wilson",
+            "enHtml": "Wilson",
+            "viHtml": "Wilson"
+          },
+          {
+            "en": "56",
+            "vi": "56",
+            "enHtml": "56",
+            "viHtml": "56"
+          },
+          {
+            "en": "G. W. Bush",
+            "vi": "G. W. Bush",
+            "enHtml": "G. W. Bush",
+            "viHtml": "G. W. Bush"
+          },
+          {
+            "en": "54",
+            "vi": "54",
+            "enHtml": "54",
+            "viHtml": "54"
+          }
+        ],
+        [
+          {
+            "en": "Pierce",
+            "vi": "Pierce",
+            "enHtml": "Pierce",
+            "viHtml": "Pierce"
+          },
+          {
+            "en": "48",
+            "vi": "48",
+            "enHtml": "48",
+            "viHtml": "48"
+          },
+          {
+            "en": "Harding",
+            "vi": "Harding",
+            "enHtml": "Harding",
+            "viHtml": "Harding"
+          },
+          {
+            "en": "55",
+            "vi": "55",
+            "enHtml": "55",
+            "viHtml": "55"
+          },
+          {
+            "en": "Obama",
+            "vi": "Obama",
+            "enHtml": "Obama",
+            "viHtml": "Obama"
+          },
+          {
+            "en": "47",
+            "vi": "47",
+            "enHtml": "47",
+            "viHtml": "47"
+          }
+        ],
+        [
+          {
+            "en": "Buchanan",
+            "vi": "Buchanan",
+            "enHtml": "Buchanan",
+            "viHtml": "Buchanan"
+          },
+          {
+            "en": "65",
+            "vi": "65",
+            "enHtml": "65",
+            "viHtml": "65"
+          },
+          {
+            "en": "Coolidge",
+            "vi": "Coolidge",
+            "enHtml": "Coolidge",
+            "viHtml": "Coolidge"
+          },
+          {
+            "en": "51",
+            "vi": "51",
+            "enHtml": "51",
+            "viHtml": "51"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "M01_Ch02_tbl006",
+      "type": "table",
+      "number": "2.4",
+      "numberVi": "Bảng 2.4",
+      "numberEn": "Table 2.4",
+      "titleVi": "Tuổi của các tổng thống khi qua đời",
+      "titleEn": "Presidential Age at Death",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M01_Ch02_tbl006\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr><th scope=\"col\" class=\"vn\">Tổng thống</th><th scope=\"col\" class=\"vn\">Tuổi</th><th scope=\"col\" class=\"vn\">Tổng thống</th><th scope=\"col\" class=\"vn\">Tuổi</th><th scope=\"col\" class=\"vn\">Tổng thống</th><th scope=\"col\" class=\"vn\">Tuổi</th></tr> </thead><tbody> <tr><td class=\"vn\">Washington</td><td class=\"vn\">67</td><td class=\"vn\">Lincoln</td><td class=\"vn\">56</td><td class=\"vn\">Hoover</td><td class=\"vn\">90</td></tr> <tr><td class=\"vn\">J. Adams</td><td class=\"vn\">90</td><td class=\"vn\">A. Johnson</td><td class=\"vn\">66</td><td class=\"vn\">F. Roosevelt</td><td class=\"vn\">63</td></tr> <tr><td class=\"vn\">Jefferson</td><td class=\"vn\">83</td><td class=\"vn\">Grant</td><td class=\"vn\">63</td><td class=\"vn\">Truman</td><td class=\"vn\">88</td></tr> <tr><td class=\"vn\">Madison</td><td class=\"vn\">85</td><td class=\"vn\">Hayes</td><td class=\"vn\">70</td><td class=\"vn\">Eisenhower</td><td class=\"vn\">78</td></tr> <tr><td class=\"vn\">Monroe</td><td class=\"vn\">73</td><td class=\"vn\">Garfield</td><td class=\"vn\">49</td><td class=\"vn\">Kennedy</td><td class=\"vn\">46</td></tr> <tr><td class=\"vn\">J. Q. Adams</td><td class=\"vn\">80</td><td class=\"vn\">Arthur</td><td class=\"vn\">56</td><td class=\"vn\">L. Johnson</td><td class=\"vn\">64</td></tr> <tr><td class=\"vn\">Jackson</td><td class=\"vn\">78</td><td class=\"vn\">Cleveland</td><td class=\"vn\">71</td><td class=\"vn\">Nixon</td><td class=\"vn\">81</td></tr> <tr><td class=\"vn\">Van Buren</td><td class=\"vn\">79</td><td class=\"vn\">B. Harrison</td><td class=\"vn\">67</td><td class=\"vn\">Ford</td><td class=\"vn\">93</td></tr> <tr><td class=\"vn\">W. H. Harrison</td><td class=\"vn\">68</td><td class=\"vn\">Cleveland</td><td class=\"vn\">71</td><td class=\"vn\">Reagan</td><td class=\"vn\">93</td></tr> <tr><td class=\"vn\">Tyler</td><td class=\"vn\">71</td><td class=\"vn\">McKinley</td><td class=\"vn\">58</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> <tr><td class=\"vn\">Polk</td><td class=\"vn\">53</td><td class=\"vn\">T. Roosevelt</td><td class=\"vn\">60</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> <tr><td class=\"vn\">Taylor</td><td class=\"vn\">65</td><td class=\"vn\">Taft</td><td class=\"vn\">72</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> <tr><td class=\"vn\">Fillmore</td><td class=\"vn\">74</td><td class=\"vn\">Wilson</td><td class=\"vn\">67</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> <tr><td class=\"vn\">Pierce</td><td class=\"vn\">64</td><td class=\"vn\">Harding</td><td class=\"vn\">57</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> <tr><td class=\"vn\">Buchanan</td><td class=\"vn\">77</td><td class=\"vn\">Coolidge</td><td class=\"vn\">60</td><td class=\"vn\"></td><td class=\"vn\"></td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M01_Ch02_tbl006\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr><th scope=\"col\" class=\"eng\">President</th><th scope=\"col\" class=\"eng\">Age</th><th scope=\"col\" class=\"eng\">President</th><th scope=\"col\" class=\"eng\">Age</th><th scope=\"col\" class=\"eng\">President</th><th scope=\"col\" class=\"eng\">Age</th></tr> </thead><tbody> <tr><td class=\"eng\">Washington</td><td class=\"eng\">67</td><td class=\"eng\">Lincoln</td><td class=\"eng\">56</td><td class=\"eng\">Hoover</td><td class=\"eng\">90</td></tr> <tr><td class=\"eng\">J. Adams</td><td class=\"eng\">90</td><td class=\"eng\">A. Johnson</td><td class=\"eng\">66</td><td class=\"eng\">F. Roosevelt</td><td class=\"eng\">63</td></tr> <tr><td class=\"eng\">Jefferson</td><td class=\"eng\">83</td><td class=\"eng\">Grant</td><td class=\"eng\">63</td><td class=\"eng\">Truman</td><td class=\"eng\">88</td></tr> <tr><td class=\"eng\">Madison</td><td class=\"eng\">85</td><td class=\"eng\">Hayes</td><td class=\"eng\">70</td><td class=\"eng\">Eisenhower</td><td class=\"eng\">78</td></tr> <tr><td class=\"eng\">Monroe</td><td class=\"eng\">73</td><td class=\"eng\">Garfield</td><td class=\"eng\">49</td><td class=\"eng\">Kennedy</td><td class=\"eng\">46</td></tr> <tr><td class=\"eng\">J. Q. Adams</td><td class=\"eng\">80</td><td class=\"eng\">Arthur</td><td class=\"eng\">56</td><td class=\"eng\">L. Johnson</td><td class=\"eng\">64</td></tr> <tr><td class=\"eng\">Jackson</td><td class=\"eng\">78</td><td class=\"eng\">Cleveland</td><td class=\"eng\">71</td><td class=\"eng\">Nixon</td><td class=\"eng\">81</td></tr> <tr><td class=\"eng\">Van Buren</td><td class=\"eng\">79</td><td class=\"eng\">B. Harrison</td><td class=\"eng\">67</td><td class=\"eng\">Ford</td><td class=\"eng\">93</td></tr> <tr><td class=\"eng\">W. H. Harrison</td><td class=\"eng\">68</td><td class=\"eng\">Cleveland</td><td class=\"eng\">71</td><td class=\"eng\">Reagan</td><td class=\"eng\">93</td></tr> <tr><td class=\"eng\">Tyler</td><td class=\"eng\">71</td><td class=\"eng\">McKinley</td><td class=\"eng\">58</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> <tr><td class=\"eng\">Polk</td><td class=\"eng\">53</td><td class=\"eng\">T. Roosevelt</td><td class=\"eng\">60</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> <tr><td class=\"eng\">Taylor</td><td class=\"eng\">65</td><td class=\"eng\">Taft</td><td class=\"eng\">72</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> <tr><td class=\"eng\">Fillmore</td><td class=\"eng\">74</td><td class=\"eng\">Wilson</td><td class=\"eng\">67</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> <tr><td class=\"eng\">Pierce</td><td class=\"eng\">64</td><td class=\"eng\">Harding</td><td class=\"eng\">57</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> <tr><td class=\"eng\">Buchanan</td><td class=\"eng\">77</td><td class=\"eng\">Coolidge</td><td class=\"eng\">60</td><td class=\"eng\"></td><td class=\"eng\"></td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M01_Ch02_tbl006\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr><th><div class=\"th-vi\">Tổng thống</div><div class=\"th-en\">President</div></th><th><div class=\"th-vi\">Tuổi</div><div class=\"th-en\">Age</div></th><th><div class=\"th-vi\">Tổng thống</div><div class=\"th-en\">President</div></th><th><div class=\"th-vi\">Tuổi</div><div class=\"th-en\">Age</div></th><th><div class=\"th-vi\">Tổng thống</div><div class=\"th-en\">President</div></th><th><div class=\"th-vi\">Tuổi</div><div class=\"th-en\">Age</div></th></tr> </thead><tbody> <tr><td><div class=\"cell-vi\">Washington</div><div class=\"cell-en\">Washington</div></td><td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td><td><div class=\"cell-vi\">Lincoln</div><div class=\"cell-en\">Lincoln</div></td><td><div class=\"cell-vi\">56</div><div class=\"cell-en\">56</div></td><td><div class=\"cell-vi\">Hoover</div><div class=\"cell-en\">Hoover</div></td><td><div class=\"cell-vi\">90</div><div class=\"cell-en\">90</div></td></tr> <tr><td><div class=\"cell-vi\">J. Adams</div><div class=\"cell-en\">J. Adams</div></td><td><div class=\"cell-vi\">90</div><div class=\"cell-en\">90</div></td><td><div class=\"cell-vi\">A. Johnson</div><div class=\"cell-en\">A. Johnson</div></td><td><div class=\"cell-vi\">66</div><div class=\"cell-en\">66</div></td><td><div class=\"cell-vi\">F. Roosevelt</div><div class=\"cell-en\">F. Roosevelt</div></td><td><div class=\"cell-vi\">63</div><div class=\"cell-en\">63</div></td></tr> <tr><td><div class=\"cell-vi\">Jefferson</div><div class=\"cell-en\">Jefferson</div></td><td><div class=\"cell-vi\">83</div><div class=\"cell-en\">83</div></td><td><div class=\"cell-vi\">Grant</div><div class=\"cell-en\">Grant</div></td><td><div class=\"cell-vi\">63</div><div class=\"cell-en\">63</div></td><td><div class=\"cell-vi\">Truman</div><div class=\"cell-en\">Truman</div></td><td><div class=\"cell-vi\">88</div><div class=\"cell-en\">88</div></td></tr> <tr><td><div class=\"cell-vi\">Madison</div><div class=\"cell-en\">Madison</div></td><td><div class=\"cell-vi\">85</div><div class=\"cell-en\">85</div></td><td><div class=\"cell-vi\">Hayes</div><div class=\"cell-en\">Hayes</div></td><td><div class=\"cell-vi\">70</div><div class=\"cell-en\">70</div></td><td><div class=\"cell-vi\">Eisenhower</div><div class=\"cell-en\">Eisenhower</div></td><td><div class=\"cell-vi\">78</div><div class=\"cell-en\">78</div></td></tr> <tr><td><div class=\"cell-vi\">Monroe</div><div class=\"cell-en\">Monroe</div></td><td><div class=\"cell-vi\">73</div><div class=\"cell-en\">73</div></td><td><div class=\"cell-vi\">Garfield</div><div class=\"cell-en\">Garfield</div></td><td><div class=\"cell-vi\">49</div><div class=\"cell-en\">49</div></td><td><div class=\"cell-vi\">Kennedy</div><div class=\"cell-en\">Kennedy</div></td><td><div class=\"cell-vi\">46</div><div class=\"cell-en\">46</div></td></tr> <tr><td><div class=\"cell-vi\">J. Q. Adams</div><div class=\"cell-en\">J. Q. Adams</div></td><td><div class=\"cell-vi\">80</div><div class=\"cell-en\">80</div></td><td><div class=\"cell-vi\">Arthur</div><div class=\"cell-en\">Arthur</div></td><td><div class=\"cell-vi\">56</div><div class=\"cell-en\">56</div></td><td><div class=\"cell-vi\">L. Johnson</div><div class=\"cell-en\">L. Johnson</div></td><td><div class=\"cell-vi\">64</div><div class=\"cell-en\">64</div></td></tr> <tr><td><div class=\"cell-vi\">Jackson</div><div class=\"cell-en\">Jackson</div></td><td><div class=\"cell-vi\">78</div><div class=\"cell-en\">78</div></td><td><div class=\"cell-vi\">Cleveland</div><div class=\"cell-en\">Cleveland</div></td><td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td><td><div class=\"cell-vi\">Nixon</div><div class=\"cell-en\">Nixon</div></td><td><div class=\"cell-vi\">81</div><div class=\"cell-en\">81</div></td></tr> <tr><td><div class=\"cell-vi\">Van Buren</div><div class=\"cell-en\">Van Buren</div></td><td><div class=\"cell-vi\">79</div><div class=\"cell-en\">79</div></td><td><div class=\"cell-vi\">B. Harrison</div><div class=\"cell-en\">B. Harrison</div></td><td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td><td><div class=\"cell-vi\">Ford</div><div class=\"cell-en\">Ford</div></td><td><div class=\"cell-vi\">93</div><div class=\"cell-en\">93</div></td></tr> <tr><td><div class=\"cell-vi\">W. H. Harrison</div><div class=\"cell-en\">W. H. Harrison</div></td><td><div class=\"cell-vi\">68</div><div class=\"cell-en\">68</div></td><td><div class=\"cell-vi\">Cleveland</div><div class=\"cell-en\">Cleveland</div></td><td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td><td><div class=\"cell-vi\">Reagan</div><div class=\"cell-en\">Reagan</div></td><td><div class=\"cell-vi\">93</div><div class=\"cell-en\">93</div></td></tr> <tr><td><div class=\"cell-vi\">Tyler</div><div class=\"cell-en\">Tyler</div></td><td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td><td><div class=\"cell-vi\">McKinley</div><div class=\"cell-en\">McKinley</div></td><td><div class=\"cell-vi\">58</div><div class=\"cell-en\">58</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> <tr><td><div class=\"cell-vi\">Polk</div><div class=\"cell-en\">Polk</div></td><td><div class=\"cell-vi\">53</div><div class=\"cell-en\">53</div></td><td><div class=\"cell-vi\">T. Roosevelt</div><div class=\"cell-en\">T. Roosevelt</div></td><td><div class=\"cell-vi\">60</div><div class=\"cell-en\">60</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> <tr><td><div class=\"cell-vi\">Taylor</div><div class=\"cell-en\">Taylor</div></td><td><div class=\"cell-vi\">65</div><div class=\"cell-en\">65</div></td><td><div class=\"cell-vi\">Taft</div><div class=\"cell-en\">Taft</div></td><td><div class=\"cell-vi\">72</div><div class=\"cell-en\">72</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> <tr><td><div class=\"cell-vi\">Fillmore</div><div class=\"cell-en\">Fillmore</div></td><td><div class=\"cell-vi\">74</div><div class=\"cell-en\">74</div></td><td><div class=\"cell-vi\">Wilson</div><div class=\"cell-en\">Wilson</div></td><td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> <tr><td><div class=\"cell-vi\">Pierce</div><div class=\"cell-en\">Pierce</div></td><td><div class=\"cell-vi\">64</div><div class=\"cell-en\">64</div></td><td><div class=\"cell-vi\">Harding</div><div class=\"cell-en\">Harding</div></td><td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> <tr><td><div class=\"cell-vi\">Buchanan</div><div class=\"cell-en\">Buchanan</div></td><td><div class=\"cell-vi\">77</div><div class=\"cell-en\">77</div></td><td><div class=\"cell-vi\">Coolidge</div><div class=\"cell-en\">Coolidge</div></td><td><div class=\"cell-vi\">60</div><div class=\"cell-en\">60</div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "President",
+          "vi": "Tổng thống",
+          "enHtml": "President",
+          "viHtml": "Tổng thống"
+        },
+        {
+          "en": "Age",
+          "vi": "Tuổi",
+          "enHtml": "Age",
+          "viHtml": "Tuổi"
+        },
+        {
+          "en": "President",
+          "vi": "Tổng thống",
+          "enHtml": "President",
+          "viHtml": "Tổng thống"
+        },
+        {
+          "en": "Age",
+          "vi": "Tuổi",
+          "enHtml": "Age",
+          "viHtml": "Tuổi"
+        },
+        {
+          "en": "President",
+          "vi": "Tổng thống",
+          "enHtml": "President",
+          "viHtml": "Tổng thống"
+        },
+        {
+          "en": "Age",
+          "vi": "Tuổi",
+          "enHtml": "Age",
+          "viHtml": "Tuổi"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Washington",
+            "vi": "Washington",
+            "enHtml": "Washington",
+            "viHtml": "Washington"
+          },
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "Lincoln",
+            "vi": "Lincoln",
+            "enHtml": "Lincoln",
+            "viHtml": "Lincoln"
+          },
+          {
+            "en": "56",
+            "vi": "56",
+            "enHtml": "56",
+            "viHtml": "56"
+          },
+          {
+            "en": "Hoover",
+            "vi": "Hoover",
+            "enHtml": "Hoover",
+            "viHtml": "Hoover"
+          },
+          {
+            "en": "90",
+            "vi": "90",
+            "enHtml": "90",
+            "viHtml": "90"
+          }
+        ],
+        [
+          {
+            "en": "J. Adams",
+            "vi": "J. Adams",
+            "enHtml": "J. Adams",
+            "viHtml": "J. Adams"
+          },
+          {
+            "en": "90",
+            "vi": "90",
+            "enHtml": "90",
+            "viHtml": "90"
+          },
+          {
+            "en": "A. Johnson",
+            "vi": "A. Johnson",
+            "enHtml": "A. Johnson",
+            "viHtml": "A. Johnson"
+          },
+          {
+            "en": "66",
+            "vi": "66",
+            "enHtml": "66",
+            "viHtml": "66"
+          },
+          {
+            "en": "F. Roosevelt",
+            "vi": "F. Roosevelt",
+            "enHtml": "F. Roosevelt",
+            "viHtml": "F. Roosevelt"
+          },
+          {
+            "en": "63",
+            "vi": "63",
+            "enHtml": "63",
+            "viHtml": "63"
+          }
+        ],
+        [
+          {
+            "en": "Jefferson",
+            "vi": "Jefferson",
+            "enHtml": "Jefferson",
+            "viHtml": "Jefferson"
+          },
+          {
+            "en": "83",
+            "vi": "83",
+            "enHtml": "83",
+            "viHtml": "83"
+          },
+          {
+            "en": "Grant",
+            "vi": "Grant",
+            "enHtml": "Grant",
+            "viHtml": "Grant"
+          },
+          {
+            "en": "63",
+            "vi": "63",
+            "enHtml": "63",
+            "viHtml": "63"
+          },
+          {
+            "en": "Truman",
+            "vi": "Truman",
+            "enHtml": "Truman",
+            "viHtml": "Truman"
+          },
+          {
+            "en": "88",
+            "vi": "88",
+            "enHtml": "88",
+            "viHtml": "88"
+          }
+        ],
+        [
+          {
+            "en": "Madison",
+            "vi": "Madison",
+            "enHtml": "Madison",
+            "viHtml": "Madison"
+          },
+          {
+            "en": "85",
+            "vi": "85",
+            "enHtml": "85",
+            "viHtml": "85"
+          },
+          {
+            "en": "Hayes",
+            "vi": "Hayes",
+            "enHtml": "Hayes",
+            "viHtml": "Hayes"
+          },
+          {
+            "en": "70",
+            "vi": "70",
+            "enHtml": "70",
+            "viHtml": "70"
+          },
+          {
+            "en": "Eisenhower",
+            "vi": "Eisenhower",
+            "enHtml": "Eisenhower",
+            "viHtml": "Eisenhower"
+          },
+          {
+            "en": "78",
+            "vi": "78",
+            "enHtml": "78",
+            "viHtml": "78"
+          }
+        ],
+        [
+          {
+            "en": "Monroe",
+            "vi": "Monroe",
+            "enHtml": "Monroe",
+            "viHtml": "Monroe"
+          },
+          {
+            "en": "73",
+            "vi": "73",
+            "enHtml": "73",
+            "viHtml": "73"
+          },
+          {
+            "en": "Garfield",
+            "vi": "Garfield",
+            "enHtml": "Garfield",
+            "viHtml": "Garfield"
+          },
+          {
+            "en": "49",
+            "vi": "49",
+            "enHtml": "49",
+            "viHtml": "49"
+          },
+          {
+            "en": "Kennedy",
+            "vi": "Kennedy",
+            "enHtml": "Kennedy",
+            "viHtml": "Kennedy"
+          },
+          {
+            "en": "46",
+            "vi": "46",
+            "enHtml": "46",
+            "viHtml": "46"
+          }
+        ],
+        [
+          {
+            "en": "J. Q. Adams",
+            "vi": "J. Q. Adams",
+            "enHtml": "J. Q. Adams",
+            "viHtml": "J. Q. Adams"
+          },
+          {
+            "en": "80",
+            "vi": "80",
+            "enHtml": "80",
+            "viHtml": "80"
+          },
+          {
+            "en": "Arthur",
+            "vi": "Arthur",
+            "enHtml": "Arthur",
+            "viHtml": "Arthur"
+          },
+          {
+            "en": "56",
+            "vi": "56",
+            "enHtml": "56",
+            "viHtml": "56"
+          },
+          {
+            "en": "L. Johnson",
+            "vi": "L. Johnson",
+            "enHtml": "L. Johnson",
+            "viHtml": "L. Johnson"
+          },
+          {
+            "en": "64",
+            "vi": "64",
+            "enHtml": "64",
+            "viHtml": "64"
+          }
+        ],
+        [
+          {
+            "en": "Jackson",
+            "vi": "Jackson",
+            "enHtml": "Jackson",
+            "viHtml": "Jackson"
+          },
+          {
+            "en": "78",
+            "vi": "78",
+            "enHtml": "78",
+            "viHtml": "78"
+          },
+          {
+            "en": "Cleveland",
+            "vi": "Cleveland",
+            "enHtml": "Cleveland",
+            "viHtml": "Cleveland"
+          },
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "Nixon",
+            "vi": "Nixon",
+            "enHtml": "Nixon",
+            "viHtml": "Nixon"
+          },
+          {
+            "en": "81",
+            "vi": "81",
+            "enHtml": "81",
+            "viHtml": "81"
+          }
+        ],
+        [
+          {
+            "en": "Van Buren",
+            "vi": "Van Buren",
+            "enHtml": "Van Buren",
+            "viHtml": "Van Buren"
+          },
+          {
+            "en": "79",
+            "vi": "79",
+            "enHtml": "79",
+            "viHtml": "79"
+          },
+          {
+            "en": "B. Harrison",
+            "vi": "B. Harrison",
+            "enHtml": "B. Harrison",
+            "viHtml": "B. Harrison"
+          },
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "Ford",
+            "vi": "Ford",
+            "enHtml": "Ford",
+            "viHtml": "Ford"
+          },
+          {
+            "en": "93",
+            "vi": "93",
+            "enHtml": "93",
+            "viHtml": "93"
+          }
+        ],
+        [
+          {
+            "en": "W. H. Harrison",
+            "vi": "W. H. Harrison",
+            "enHtml": "W. H. Harrison",
+            "viHtml": "W. H. Harrison"
+          },
+          {
+            "en": "68",
+            "vi": "68",
+            "enHtml": "68",
+            "viHtml": "68"
+          },
+          {
+            "en": "Cleveland",
+            "vi": "Cleveland",
+            "enHtml": "Cleveland",
+            "viHtml": "Cleveland"
+          },
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "Reagan",
+            "vi": "Reagan",
+            "enHtml": "Reagan",
+            "viHtml": "Reagan"
+          },
+          {
+            "en": "93",
+            "vi": "93",
+            "enHtml": "93",
+            "viHtml": "93"
+          }
+        ],
+        [
+          {
+            "en": "Tyler",
+            "vi": "Tyler",
+            "enHtml": "Tyler",
+            "viHtml": "Tyler"
+          },
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "McKinley",
+            "vi": "McKinley",
+            "enHtml": "McKinley",
+            "viHtml": "McKinley"
+          },
+          {
+            "en": "58",
+            "vi": "58",
+            "enHtml": "58",
+            "viHtml": "58"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Polk",
+            "vi": "Polk",
+            "enHtml": "Polk",
+            "viHtml": "Polk"
+          },
+          {
+            "en": "53",
+            "vi": "53",
+            "enHtml": "53",
+            "viHtml": "53"
+          },
+          {
+            "en": "T. Roosevelt",
+            "vi": "T. Roosevelt",
+            "enHtml": "T. Roosevelt",
+            "viHtml": "T. Roosevelt"
+          },
+          {
+            "en": "60",
+            "vi": "60",
+            "enHtml": "60",
+            "viHtml": "60"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Taylor",
+            "vi": "Taylor",
+            "enHtml": "Taylor",
+            "viHtml": "Taylor"
+          },
+          {
+            "en": "65",
+            "vi": "65",
+            "enHtml": "65",
+            "viHtml": "65"
+          },
+          {
+            "en": "Taft",
+            "vi": "Taft",
+            "enHtml": "Taft",
+            "viHtml": "Taft"
+          },
+          {
+            "en": "72",
+            "vi": "72",
+            "enHtml": "72",
+            "viHtml": "72"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Fillmore",
+            "vi": "Fillmore",
+            "enHtml": "Fillmore",
+            "viHtml": "Fillmore"
+          },
+          {
+            "en": "74",
+            "vi": "74",
+            "enHtml": "74",
+            "viHtml": "74"
+          },
+          {
+            "en": "Wilson",
+            "vi": "Wilson",
+            "enHtml": "Wilson",
+            "viHtml": "Wilson"
+          },
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Pierce",
+            "vi": "Pierce",
+            "enHtml": "Pierce",
+            "viHtml": "Pierce"
+          },
+          {
+            "en": "64",
+            "vi": "64",
+            "enHtml": "64",
+            "viHtml": "64"
+          },
+          {
+            "en": "Harding",
+            "vi": "Harding",
+            "enHtml": "Harding",
+            "viHtml": "Harding"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Buchanan",
+            "vi": "Buchanan",
+            "enHtml": "Buchanan",
+            "viHtml": "Buchanan"
+          },
+          {
+            "en": "77",
+            "vi": "77",
+            "enHtml": "77",
+            "viHtml": "77"
+          },
+          {
+            "en": "Coolidge",
+            "vi": "Coolidge",
+            "enHtml": "Coolidge",
+            "viHtml": "Coolidge"
+          },
+          {
+            "en": "60",
+            "vi": "60",
+            "enHtml": "60",
+            "viHtml": "60"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idp9770768",
+      "type": "callout",
+      "titleVi": "Thử làm 2.3",
+      "titleEn": "Try It 2.3",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp35107968\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm2063072\"><div class=\"os-problem-container\"> <p id=\"fs-idm4586448-vn\" class=\"vn\">Bảng cho biết số trận thắng và thua của đội Atlanta Hawks trong 42 mùa giải. Hãy lập biểu đồ thân - lá song song cho số trận thắng và thua này.</p> <div class=\"os-table\" id=\"fs-idm25873440\"><table data-id=\"fs-idm25873440\" data-summary=\"..\"><thead> <tr> <th scope=\"col\" class=\"vn\">Số trận thua</th> <th scope=\"col\" class=\"vn\">Số trận thắng</th> <th scope=\"col\" class=\"vn\">Mùa giải</th> <th scope=\"col\" class=\"vn\">Số trận thua</th> <th scope=\"col\" class=\"vn\">Số trận thắng</th> <th scope=\"col\" class=\"vn\">Mùa giải</th> </tr> </thead><tbody> <tr> <td class=\"vn\">34</td> <td class=\"vn\">48</td> <td class=\"vn\">1</td> <td class=\"vn\">41</td> <td class=\"vn\">41</td> <td class=\"vn\">22</td> </tr> <tr> <td class=\"vn\">34</td> <td class=\"vn\">48</td> <td class=\"vn\">2</td> <td class=\"vn\">39</td> <td class=\"vn\">43</td> <td class=\"vn\">23</td> </tr> <tr> <td class=\"vn\">46</td> <td class=\"vn\">36</td> <td class=\"vn\">3</td> <td class=\"vn\">44</td> <td class=\"vn\">38</td> <td class=\"vn\">24</td> </tr> <tr> <td class=\"vn\">46</td> <td class=\"vn\">36</td> <td class=\"vn\">4</td> <td class=\"vn\">39</td> <td class=\"vn\">43</td> <td class=\"vn\">25</td> </tr> <tr> <td class=\"vn\">36</td> <td class=\"vn\">46</td> <td class=\"vn\">5</td> <td class=\"vn\">25</td> <td class=\"vn\">57</td> <td class=\"vn\">26</td> </tr> <tr> <td class=\"vn\">47</td> <td class=\"vn\">35</td> <td class=\"vn\">6</td> <td class=\"vn\">40</td> <td class=\"vn\">42</td> <td class=\"vn\">27</td> </tr> <tr> <td class=\"vn\">51</td> <td class=\"vn\">31</td> <td class=\"vn\">7</td> <td class=\"vn\">36</td> <td class=\"vn\">46</td> <td class=\"vn\">28</td> </tr> <tr> <td class=\"vn\">53</td> <td class=\"vn\">29</td> <td class=\"vn\">8</td> <td class=\"vn\">26</td> <td class=\"vn\">56</td> <td class=\"vn\">29</td> </tr> <tr> <td class=\"vn\">51</td> <td class=\"vn\">31</td> <td class=\"vn\">9</td> <td class=\"vn\">32</td> <td class=\"vn\">50</td> <td class=\"vn\">30</td> </tr> <tr> <td class=\"vn\">41</td> <td class=\"vn\">41</td> <td class=\"vn\">10</td> <td class=\"vn\">19</td> <td class=\"vn\">31</td> <td class=\"vn\">31</td> </tr> <tr> <td class=\"vn\">36</td> <td class=\"vn\">46</td> <td class=\"vn\">11</td> <td class=\"vn\">54</td> <td class=\"vn\">28</td> <td class=\"vn\">32</td> </tr> <tr> <td class=\"vn\">32</td> <td class=\"vn\">50</td> <td class=\"vn\">12</td> <td class=\"vn\">57</td> <td class=\"vn\">25</td> <td class=\"vn\">33</td> </tr> <tr> <td class=\"vn\">51</td> <td class=\"vn\">31</td> <td class=\"vn\">13</td> <td class=\"vn\">49</td> <td class=\"vn\">33</td> <td class=\"vn\">34</td> </tr> <tr> <td class=\"vn\">40</td> <td class=\"vn\">42</td> <td class=\"vn\">14</td> <td class=\"vn\">47</td> <td class=\"vn\">35</td> <td class=\"vn\">35</td> </tr> <tr> <td class=\"vn\">39</td> <td class=\"vn\">43</td> <td class=\"vn\">15</td> <td class=\"vn\">54</td> <td class=\"vn\">28</td> <td class=\"vn\">36</td> </tr> <tr> <td class=\"vn\">42</td> <td class=\"vn\">40</td> <td class=\"vn\">16</td> <td class=\"vn\">69</td> <td class=\"vn\">13</td> <td class=\"vn\">37</td> </tr> <tr> <td class=\"vn\">48</td> <td class=\"vn\">34</td> <td class=\"vn\">17</td> <td class=\"vn\">56</td> <td class=\"vn\">26</td> <td class=\"vn\">38</td> </tr> <tr> <td class=\"vn\">32</td> <td class=\"vn\">50</td> <td class=\"vn\">18</td> <td class=\"vn\">52</td> <td class=\"vn\">30</td> <td class=\"vn\">39</td> </tr> <tr> <td class=\"vn\">25</td> <td class=\"vn\">57</td> <td class=\"vn\">19</td> <td class=\"vn\">45</td> <td class=\"vn\">37</td> <td class=\"vn\">40</td> </tr> <tr> <td class=\"vn\">32</td> <td class=\"vn\">50</td> <td class=\"vn\">20</td> <td class=\"vn\">35</td> <td class=\"vn\">47</td> <td class=\"vn\">41</td> </tr> <tr> <td class=\"vn\">30</td> <td class=\"vn\">52</td> <td class=\"vn\">21</td> <td class=\"vn\">29</td> <td class=\"vn\">53</td> <td class=\"vn\">42</td> </tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp35107968\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm2063072\"><div class=\"os-problem-container\"> <p id=\"fs-idm4586448\" class=\"eng\">The table shows the number of wins and losses the Atlanta Hawks have had in 42 seasons. Create a side-by-side stemand-leaf plot of these wins and losses.</p> <div class=\"os-table\" id=\"fs-idm25873440\"><table data-id=\"fs-idm25873440\" data-summary=\"..\"><thead> <tr> <th scope=\"col\" class=\"eng\">Losses</th> <th scope=\"col\" class=\"eng\">Wins</th> <th scope=\"col\" class=\"eng\">Season</th> <th scope=\"col\" class=\"eng\">Losses</th> <th scope=\"col\" class=\"eng\">Wins</th> <th scope=\"col\" class=\"eng\">Season</th> </tr> </thead><tbody> <tr> <td class=\"eng\">34</td> <td class=\"eng\">48</td> <td class=\"eng\">1</td> <td class=\"eng\">41</td> <td class=\"eng\">41</td> <td class=\"eng\">22</td> </tr> <tr> <td class=\"eng\">34</td> <td class=\"eng\">48</td> <td class=\"eng\">2</td> <td class=\"eng\">39</td> <td class=\"eng\">43</td> <td class=\"eng\">23</td> </tr> <tr> <td class=\"eng\">46</td> <td class=\"eng\">36</td> <td class=\"eng\">3</td> <td class=\"eng\">44</td> <td class=\"eng\">38</td> <td class=\"eng\">24</td> </tr> <tr> <td class=\"eng\">46</td> <td class=\"eng\">36</td> <td class=\"eng\">4</td> <td class=\"eng\">39</td> <td class=\"eng\">43</td> <td class=\"eng\">25</td> </tr> <tr> <td class=\"eng\">36</td> <td class=\"eng\">46</td> <td class=\"eng\">5</td> <td class=\"eng\">25</td> <td class=\"eng\">57</td> <td class=\"eng\">26</td> </tr> <tr> <td class=\"eng\">47</td> <td class=\"eng\">35</td> <td class=\"eng\">6</td> <td class=\"eng\">40</td> <td class=\"eng\">42</td> <td class=\"eng\">27</td> </tr> <tr> <td class=\"eng\">51</td> <td class=\"eng\">31</td> <td class=\"eng\">7</td> <td class=\"eng\">36</td> <td class=\"eng\">46</td> <td class=\"eng\">28</td> </tr> <tr> <td class=\"eng\">53</td> <td class=\"eng\">29</td> <td class=\"eng\">8</td> <td class=\"eng\">26</td> <td class=\"eng\">56</td> <td class=\"eng\">29</td> </tr> <tr> <td class=\"eng\">51</td> <td class=\"eng\">31</td> <td class=\"eng\">9</td> <td class=\"eng\">32</td> <td class=\"eng\">50</td> <td class=\"eng\">30</td> </tr> <tr> <td class=\"eng\">41</td> <td class=\"eng\">41</td> <td class=\"eng\">10</td> <td class=\"eng\">19</td> <td class=\"eng\">31</td> <td class=\"eng\">31</td> </tr> <tr> <td class=\"eng\">36</td> <td class=\"eng\">46</td> <td class=\"eng\">11</td> <td class=\"eng\">54</td> <td class=\"eng\">28</td> <td class=\"eng\">32</td> </tr> <tr> <td class=\"eng\">32</td> <td class=\"eng\">50</td> <td class=\"eng\">12</td> <td class=\"eng\">57</td> <td class=\"eng\">25</td> <td class=\"eng\">33</td> </tr> <tr> <td class=\"eng\">51</td> <td class=\"eng\">31</td> <td class=\"eng\">13</td> <td class=\"eng\">49</td> <td class=\"eng\">33</td> <td class=\"eng\">34</td> </tr> <tr> <td class=\"eng\">40</td> <td class=\"eng\">42</td> <td class=\"eng\">14</td> <td class=\"eng\">47</td> <td class=\"eng\">35</td> <td class=\"eng\">35</td> </tr> <tr> <td class=\"eng\">39</td> <td class=\"eng\">43</td> <td class=\"eng\">15</td> <td class=\"eng\">54</td> <td class=\"eng\">28</td> <td class=\"eng\">36</td> </tr> <tr> <td class=\"eng\">42</td> <td class=\"eng\">40</td> <td class=\"eng\">16</td> <td class=\"eng\">69</td> <td class=\"eng\">13</td> <td class=\"eng\">37</td> </tr> <tr> <td class=\"eng\">48</td> <td class=\"eng\">34</td> <td class=\"eng\">17</td> <td class=\"eng\">56</td> <td class=\"eng\">26</td> <td class=\"eng\">38</td> </tr> <tr> <td class=\"eng\">32</td> <td class=\"eng\">50</td> <td class=\"eng\">18</td> <td class=\"eng\">52</td> <td class=\"eng\">30</td> <td class=\"eng\">39</td> </tr> <tr> <td class=\"eng\">25</td> <td class=\"eng\">57</td> <td class=\"eng\">19</td> <td class=\"eng\">45</td> <td class=\"eng\">37</td> <td class=\"eng\">40</td> </tr> <tr> <td class=\"eng\">32</td> <td class=\"eng\">50</td> <td class=\"eng\">20</td> <td class=\"eng\">35</td> <td class=\"eng\">47</td> <td class=\"eng\">41</td> </tr> <tr> <td class=\"eng\">30</td> <td class=\"eng\">52</td> <td class=\"eng\">21</td> <td class=\"eng\">29</td> <td class=\"eng\">53</td> <td class=\"eng\">42</td> </tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp35107968\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm2063072\"><div class=\"os-problem-container\"> <p id=\"fs-idm4586448\" class=\"eng sub-en\">The table shows the number of wins and losses the Atlanta Hawks have had in 42 seasons. Create a side-by-side stemand-leaf plot of these wins and losses.</p><p id=\"fs-idm4586448-vn\" class=\"vn sub-vi\">Bảng cho biết số trận thắng và thua của đội Atlanta Hawks trong 42 mùa giải. Hãy lập biểu đồ thân - lá song song cho số trận thắng và thua này.</p> <div class=\"os-table\" id=\"fs-idm25873440\"><table data-id=\"fs-idm25873440\" data-summary=\"..\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Losses</th><th scope=\"col\" class=\"vn visible\">Số trận thua</th> <th scope=\"col\" class=\"eng hidden\">Wins</th><th scope=\"col\" class=\"vn visible\">Số trận thắng</th> <th scope=\"col\" class=\"eng hidden\">Season</th><th scope=\"col\" class=\"vn visible\">Mùa giải</th> <th scope=\"col\" class=\"eng hidden\">Losses</th><th scope=\"col\" class=\"vn visible\">Số trận thua</th> <th scope=\"col\" class=\"eng hidden\">Wins</th><th scope=\"col\" class=\"vn visible\">Số trận thắng</th> <th scope=\"col\" class=\"eng hidden\">Season</th><th scope=\"col\" class=\"vn visible\">Mùa giải</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">34</td><td class=\"vn visible\">34</td> <td class=\"eng hidden\">48</td><td class=\"vn visible\">48</td> <td class=\"eng hidden\">1</td><td class=\"vn visible\">1</td> <td class=\"eng hidden\">41</td><td class=\"vn visible\">41</td> <td class=\"eng hidden\">41</td><td class=\"vn visible\">41</td> <td class=\"eng hidden\">22</td><td class=\"vn visible\">22</td> </tr> <tr> <td class=\"eng hidden\">34</td><td class=\"vn visible\">34</td> <td class=\"eng hidden\">48</td><td class=\"vn visible\">48</td> <td class=\"eng hidden\">2</td><td class=\"vn visible\">2</td> <td class=\"eng hidden\">39</td><td class=\"vn visible\">39</td> <td class=\"eng hidden\">43</td><td class=\"vn visible\">43</td> <td class=\"eng hidden\">23</td><td class=\"vn visible\">23</td> </tr> <tr> <td class=\"eng hidden\">46</td><td class=\"vn visible\">46</td> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> <td class=\"eng hidden\">3</td><td class=\"vn visible\">3</td> <td class=\"eng hidden\">44</td><td class=\"vn visible\">44</td> <td class=\"eng hidden\">38</td><td class=\"vn visible\">38</td> <td class=\"eng hidden\">24</td><td class=\"vn visible\">24</td> </tr> <tr> <td class=\"eng hidden\">46</td><td class=\"vn visible\">46</td> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> <td class=\"eng hidden\">4</td><td class=\"vn visible\">4</td> <td class=\"eng hidden\">39</td><td class=\"vn visible\">39</td> <td class=\"eng hidden\">43</td><td class=\"vn visible\">43</td> <td class=\"eng hidden\">25</td><td class=\"vn visible\">25</td> </tr> <tr> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> <td class=\"eng hidden\">46</td><td class=\"vn visible\">46</td> <td class=\"eng hidden\">5</td><td class=\"vn visible\">5</td> <td class=\"eng hidden\">25</td><td class=\"vn visible\">25</td> <td class=\"eng hidden\">57</td><td class=\"vn visible\">57</td> <td class=\"eng hidden\">26</td><td class=\"vn visible\">26</td> </tr> <tr> <td class=\"eng hidden\">47</td><td class=\"vn visible\">47</td> <td class=\"eng hidden\">35</td><td class=\"vn visible\">35</td> <td class=\"eng hidden\">6</td><td class=\"vn visible\">6</td> <td class=\"eng hidden\">40</td><td class=\"vn visible\">40</td> <td class=\"eng hidden\">42</td><td class=\"vn visible\">42</td> <td class=\"eng hidden\">27</td><td class=\"vn visible\">27</td> </tr> <tr> <td class=\"eng hidden\">51</td><td class=\"vn visible\">51</td> <td class=\"eng hidden\">31</td><td class=\"vn visible\">31</td> <td class=\"eng hidden\">7</td><td class=\"vn visible\">7</td> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> <td class=\"eng hidden\">46</td><td class=\"vn visible\">46</td> <td class=\"eng hidden\">28</td><td class=\"vn visible\">28</td> </tr> <tr> <td class=\"eng hidden\">53</td><td class=\"vn visible\">53</td> <td class=\"eng hidden\">29</td><td class=\"vn visible\">29</td> <td class=\"eng hidden\">8</td><td class=\"vn visible\">8</td> <td class=\"eng hidden\">26</td><td class=\"vn visible\">26</td> <td class=\"eng hidden\">56</td><td class=\"vn visible\">56</td> <td class=\"eng hidden\">29</td><td class=\"vn visible\">29</td> </tr> <tr> <td class=\"eng hidden\">51</td><td class=\"vn visible\">51</td> <td class=\"eng hidden\">31</td><td class=\"vn visible\">31</td> <td class=\"eng hidden\">9</td><td class=\"vn visible\">9</td> <td class=\"eng hidden\">32</td><td class=\"vn visible\">32</td> <td class=\"eng hidden\">50</td><td class=\"vn visible\">50</td> <td class=\"eng hidden\">30</td><td class=\"vn visible\">30</td> </tr> <tr> <td class=\"eng hidden\">41</td><td class=\"vn visible\">41</td> <td class=\"eng hidden\">41</td><td class=\"vn visible\">41</td> <td class=\"eng hidden\">10</td><td class=\"vn visible\">10</td> <td class=\"eng hidden\">19</td><td class=\"vn visible\">19</td> <td class=\"eng hidden\">31</td><td class=\"vn visible\">31</td> <td class=\"eng hidden\">31</td><td class=\"vn visible\">31</td> </tr> <tr> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> <td class=\"eng hidden\">46</td><td class=\"vn visible\">46</td> <td class=\"eng hidden\">11</td><td class=\"vn visible\">11</td> <td class=\"eng hidden\">54</td><td class=\"vn visible\">54</td> <td class=\"eng hidden\">28</td><td class=\"vn visible\">28</td> <td class=\"eng hidden\">32</td><td class=\"vn visible\">32</td> </tr> <tr> <td class=\"eng hidden\">32</td><td class=\"vn visible\">32</td> <td class=\"eng hidden\">50</td><td class=\"vn visible\">50</td> <td class=\"eng hidden\">12</td><td class=\"vn visible\">12</td> <td class=\"eng hidden\">57</td><td class=\"vn visible\">57</td> <td class=\"eng hidden\">25</td><td class=\"vn visible\">25</td> <td class=\"eng hidden\">33</td><td class=\"vn visible\">33</td> </tr> <tr> <td class=\"eng hidden\">51</td><td class=\"vn visible\">51</td> <td class=\"eng hidden\">31</td><td class=\"vn visible\">31</td> <td class=\"eng hidden\">13</td><td class=\"vn visible\">13</td> <td class=\"eng hidden\">49</td><td class=\"vn visible\">49</td> <td class=\"eng hidden\">33</td><td class=\"vn visible\">33</td> <td class=\"eng hidden\">34</td><td class=\"vn visible\">34</td> </tr> <tr> <td class=\"eng hidden\">40</td><td class=\"vn visible\">40</td> <td class=\"eng hidden\">42</td><td class=\"vn visible\">42</td> <td class=\"eng hidden\">14</td><td class=\"vn visible\">14</td> <td class=\"eng hidden\">47</td><td class=\"vn visible\">47</td> <td class=\"eng hidden\">35</td><td class=\"vn visible\">35</td> <td class=\"eng hidden\">35</td><td class=\"vn visible\">35</td> </tr> <tr> <td class=\"eng hidden\">39</td><td class=\"vn visible\">39</td> <td class=\"eng hidden\">43</td><td class=\"vn visible\">43</td> <td class=\"eng hidden\">15</td><td class=\"vn visible\">15</td> <td class=\"eng hidden\">54</td><td class=\"vn visible\">54</td> <td class=\"eng hidden\">28</td><td class=\"vn visible\">28</td> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> </tr> <tr> <td class=\"eng hidden\">42</td><td class=\"vn visible\">42</td> <td class=\"eng hidden\">40</td><td class=\"vn visible\">40</td> <td class=\"eng hidden\">16</td><td class=\"vn visible\">16</td> <td class=\"eng hidden\">69</td><td class=\"vn visible\">69</td> <td class=\"eng hidden\">13</td><td class=\"vn visible\">13</td> <td class=\"eng hidden\">37</td><td class=\"vn visible\">37</td> </tr> <tr> <td class=\"eng hidden\">48</td><td class=\"vn visible\">48</td> <td class=\"eng hidden\">34</td><td class=\"vn visible\">34</td> <td class=\"eng hidden\">17</td><td class=\"vn visible\">17</td> <td class=\"eng hidden\">56</td><td class=\"vn visible\">56</td> <td class=\"eng hidden\">26</td><td class=\"vn visible\">26</td> <td class=\"eng hidden\">38</td><td class=\"vn visible\">38</td> </tr> <tr> <td class=\"eng hidden\">32</td><td class=\"vn visible\">32</td> <td class=\"eng hidden\">50</td><td class=\"vn visible\">50</td> <td class=\"eng hidden\">18</td><td class=\"vn visible\">18</td> <td class=\"eng hidden\">52</td><td class=\"vn visible\">52</td> <td class=\"eng hidden\">30</td><td class=\"vn visible\">30</td> <td class=\"eng hidden\">39</td><td class=\"vn visible\">39</td> </tr> <tr> <td class=\"eng hidden\">25</td><td class=\"vn visible\">25</td> <td class=\"eng hidden\">57</td><td class=\"vn visible\">57</td> <td class=\"eng hidden\">19</td><td class=\"vn visible\">19</td> <td class=\"eng hidden\">45</td><td class=\"vn visible\">45</td> <td class=\"eng hidden\">37</td><td class=\"vn visible\">37</td> <td class=\"eng hidden\">40</td><td class=\"vn visible\">40</td> </tr> <tr> <td class=\"eng hidden\">32</td><td class=\"vn visible\">32</td> <td class=\"eng hidden\">50</td><td class=\"vn visible\">50</td> <td class=\"eng hidden\">20</td><td class=\"vn visible\">20</td> <td class=\"eng hidden\">35</td><td class=\"vn visible\">35</td> <td class=\"eng hidden\">47</td><td class=\"vn visible\">47</td> <td class=\"eng hidden\">41</td><td class=\"vn visible\">41</td> </tr> <tr> <td class=\"eng hidden\">30</td><td class=\"vn visible\">30</td> <td class=\"eng hidden\">52</td><td class=\"vn visible\">52</td> <td class=\"eng hidden\">21</td><td class=\"vn visible\">21</td> <td class=\"eng hidden\">29</td><td class=\"vn visible\">29</td> <td class=\"eng hidden\">53</td><td class=\"vn visible\">53</td> <td class=\"eng hidden\">42</td><td class=\"vn visible\">42</td> </tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The table shows the number of wins and losses the Atlanta Hawks have had in 42 seasons. Create a side-by-side stemand-leaf plot of these wins and losses.",
+          "vi": "Bảng cho biết số trận thắng và thua của đội Atlanta Hawks trong 42 mùa giải. Hãy lập biểu đồ thân - lá song song cho số trận thắng và thua này.",
+          "enClean": "The table shows the number of wins and losses the Atlanta Hawks have had in 42 seasons. Create a side-by-side stemand-leaf plot of these wins and losses.",
+          "viClean": "Bảng cho biết số trận thắng và thua của đội Atlanta Hawks trong 42 mùa giải. Hãy lập biểu đồ thân - lá song song cho số trận thắng và thua này."
+        }
+      ]
+    },
+    {
+      "id": "eip-313",
+      "type": "paragraph",
+      "en": "Another type of graph that is useful for specific data values is a <strong>line graph</strong>. In the particular line graph shown in <a href=\"#example4\" class=\"autogenerated-content\" aria-label=\"Go to Example 2.4\">Example 2.4</a>, the <strong><em data-effect=\"italics\">x</em>-axis</strong> (horizontal axis) consists of <strong>data values</strong> and the <strong><em data-effect=\"italics\">y</em>-axis</strong> (vertical axis) consists of <strong>frequency points</strong>. The frequency points are connected  using line segments.",
+      "vi": "Một loại đồ thị khác hữu ích khi biểu diễn các giá trị dữ liệu cụ thể là <strong>biểu đồ đường</strong>. Trong biểu đồ đường cụ thể được trình bày ở <a href=\"#example4\" class=\"autogenerated-content\" aria-label=\"Go to Example 2.4\">Ví dụ 2.4</a>, <strong>trục <em data-effect=\"italics\">x</em></strong> (trục nằm ngang) biểu diễn <strong>các giá trị dữ liệu</strong>, còn <strong>trục <em data-effect=\"italics\">y</em></strong> (trục thẳng đứng) biểu diễn <strong>các điểm tần số</strong>. Các điểm tần số được nối với nhau bằng những đoạn thẳng.",
+      "enClean": "Another type of graph that is useful for specific data values is a line graph. In the particular line graph shown in Example 2.4, the x-axis (horizontal axis) consists of data values and the y-axis (vertical axis) consists of frequency points. The frequency points are connected using line segments.",
+      "viClean": "Một loại đồ thị khác hữu ích khi biểu diễn các giá trị dữ liệu cụ thể là biểu đồ đường. Trong biểu đồ đường cụ thể được trình bày ở Ví dụ 2.4, trục x (trục nằm ngang) biểu diễn các giá trị dữ liệu, còn trục y (trục thẳng đứng) biểu diễn các điểm tần số. Các điểm tần số được nối với nhau bằng những đoạn thẳng."
+    },
+    {
+      "id": "example4",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">2.4</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">2.4</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 2.4",
+      "viClean": "Ví dụ 2.4"
+    },
+    {
+      "id": "eip-682",
+      "type": "paragraph",
+      "en": "In a survey, 40 parents were asked how many times per week a teenager must be reminded to do their chores. The results are shown in <a href=\"#M01_Ch02_tbl008\" class=\"autogenerated-content\" aria-label=\"View Table 2.7\">Table 2.7</a> and in <a href=\"#M01_Ch02_fig001\" class=\"autogenerated-content\" aria-label=\"View Figure 2.2\">Figure 2.2</a>.",
+      "vi": "Trong một cuộc khảo sát, 40 phụ huynh được hỏi rằng mỗi tuần họ phải nhắc con ở tuổi thiếu niên làm việc nhà bao nhiêu lần. Kết quả được trình bày trong <a href=\"#M01_Ch02_tbl008\" class=\"autogenerated-content\" aria-label=\"View Table 2.7\">Bảng 2.7</a> và <a href=\"#M01_Ch02_fig001\" class=\"autogenerated-content\" aria-label=\"View Figure 2.2\">Hình 2.2</a>.",
+      "enClean": "In a survey, 40 parents were asked how many times per week a teenager must be reminded to do their chores. The results are shown in Table 2.7 and in Figure 2.2.",
+      "viClean": "Trong một cuộc khảo sát, 40 phụ huynh được hỏi rằng mỗi tuần họ phải nhắc con ở tuổi thiếu niên làm việc nhà bao nhiêu lần. Kết quả được trình bày trong Bảng 2.7 và Hình 2.2."
+    },
+    {
+      "id": "M01_Ch02_tbl008",
+      "type": "table",
+      "number": "2.7",
+      "numberVi": "Bảng 2.7",
+      "numberEn": "Table 2.7",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M01_Ch02_tbl008\" data-summary=\"The first column of the table consists of the number of times a teenager must be reminded to do his/her chores and the second column consists of frequency.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Số lần nhắc nhở thanh thiếu niên</th> <th scope=\"col\" class=\"vn\">Tần số</th> </tr> </thead><tbody> <tr> <td class=\"vn\">0</td><td class=\"vn\">2</td> </tr> <tr> <td class=\"vn\">1</td><td class=\"vn\">5</td> </tr> <tr> <td class=\"vn\">2</td><td class=\"vn\">8</td> </tr> <tr> <td class=\"vn\">3</td><td class=\"vn\">14</td> </tr> <tr> <td class=\"vn\">4</td><td class=\"vn\">7</td> </tr> <tr> <td class=\"vn\">5</td><td class=\"vn\">4</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M01_Ch02_tbl008\" data-summary=\"The first column of the table consists of the number of times a teenager must be reminded to do his/her chores and the second column consists of frequency.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Number of times teenager is reminded</th> <th scope=\"col\" class=\"eng\">Frequency</th> </tr> </thead><tbody> <tr> <td class=\"eng\">0</td><td class=\"eng\">2</td> </tr> <tr> <td class=\"eng\">1</td><td class=\"eng\">5</td> </tr> <tr> <td class=\"eng\">2</td><td class=\"eng\">8</td> </tr> <tr> <td class=\"eng\">3</td><td class=\"eng\">14</td> </tr> <tr> <td class=\"eng\">4</td><td class=\"eng\">7</td> </tr> <tr> <td class=\"eng\">5</td><td class=\"eng\">4</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M01_Ch02_tbl008\" data-summary=\"The first column of the table consists of the number of times a teenager must be reminded to do his/her chores and the second column consists of frequency.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Số lần nhắc nhở thanh thiếu niên</div><div class=\"th-en\">Number of times teenager is reminded</div></th> <th><div class=\"th-vi\">Tần số</div><div class=\"th-en\">Frequency</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td><td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> </tr> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td><td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td><td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td><td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td><td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td><td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Number of times teenager is reminded",
+          "vi": "Số lần nhắc nhở thanh thiếu niên",
+          "enHtml": "Number of times teenager is reminded",
+          "viHtml": "Số lần nhắc nhở thanh thiếu niên"
+        },
+        {
+          "en": "Frequency",
+          "vi": "Tần số",
+          "enHtml": "Frequency",
+          "viHtml": "Tần số"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ],
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "M01_Ch02_fig001",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-2-1-1.vi.webp",
+      "number": "2.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "fs-idm28536512",
+      "type": "callout",
+      "titleVi": "Thử làm 2.4",
+      "titleEn": "Try It 2.4",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm95574864\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp19862832\"><div class=\"os-problem-container\"> <p id=\"fs-idp28849584-vn\" class=\"vn\">Trong một cuộc khảo sát, 40 người được hỏi mỗi năm họ mang xe ô tô đến xưởng sửa chữa bao nhiêu lần. Kết quả được trình bày trong <a href=\"#M01_Ch02_tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 2.8\">Bảng 2.8</a>. Hãy lập biểu đồ đường.</p> <div class=\"os-table\" id=\"M01_Ch02_tbl009\"><table data-id=\"M01_Ch02_tbl009\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"vn\">Số lần mang xe đến xưởng</th><th scope=\"col\" class=\"vn\">Tần số</th></tr> </thead><tbody> <tr><td class=\"vn\">0</td><td class=\"vn\">7</td></tr> <tr><td class=\"vn\">1</td><td class=\"vn\">10</td></tr> <tr><td class=\"vn\">2</td><td class=\"vn\">14</td></tr> <tr><td class=\"vn\">3</td><td class=\"vn\">9</td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm95574864\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp19862832\"><div class=\"os-problem-container\"> <p id=\"fs-idp28849584\" class=\"eng\">In a survey, 40 people were asked how many times per year they had their car in the shop for repairs. The results are shown in <a href=\"#M01_Ch02_tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 2.8\">Table 2.8</a>. Construct a line graph.</p> <div class=\"os-table\" id=\"M01_Ch02_tbl009\"><table data-id=\"M01_Ch02_tbl009\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"eng\">Number of times in shop</th><th scope=\"col\" class=\"eng\">Frequency</th></tr> </thead><tbody> <tr><td class=\"eng\">0</td><td class=\"eng\">7</td></tr> <tr><td class=\"eng\">1</td><td class=\"eng\">10</td></tr> <tr><td class=\"eng\">2</td><td class=\"eng\">14</td></tr> <tr><td class=\"eng\">3</td><td class=\"eng\">9</td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm95574864\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp19862832\"><div class=\"os-problem-container\"> <p id=\"fs-idp28849584\" class=\"eng sub-en\">In a survey, 40 people were asked how many times per year they had their car in the shop for repairs. The results are shown in <a href=\"#M01_Ch02_tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 2.8\">Table 2.8</a>. Construct a line graph.</p><p id=\"fs-idp28849584-vn\" class=\"vn sub-vi\">Trong một cuộc khảo sát, 40 người được hỏi mỗi năm họ mang xe ô tô đến xưởng sửa chữa bao nhiêu lần. Kết quả được trình bày trong <a href=\"#M01_Ch02_tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 2.8\">Bảng 2.8</a>. Hãy lập biểu đồ đường.</p> <div class=\"os-table\" id=\"M01_Ch02_tbl009\"><table data-id=\"M01_Ch02_tbl009\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"eng hidden\">Number of times in shop</th><th scope=\"col\" class=\"vn visible\">Số lần mang xe đến xưởng</th><th scope=\"col\" class=\"eng hidden\">Frequency</th><th scope=\"col\" class=\"vn visible\">Tần số</th></tr> </thead><tbody> <tr><td class=\"eng hidden\">0</td><td class=\"vn visible\">0</td><td class=\"eng hidden\">7</td><td class=\"vn visible\">7</td></tr> <tr><td class=\"eng hidden\">1</td><td class=\"vn visible\">1</td><td class=\"eng hidden\">10</td><td class=\"vn visible\">10</td></tr> <tr><td class=\"eng hidden\">2</td><td class=\"vn visible\">2</td><td class=\"eng hidden\">14</td><td class=\"vn visible\">14</td></tr> <tr><td class=\"eng hidden\">3</td><td class=\"vn visible\">3</td><td class=\"eng hidden\">9</td><td class=\"vn visible\">9</td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "In a survey, 40 people were asked how many times per year they had their car in the shop for repairs. The results are shown in <a href=\"#M01_Ch02_tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 2.8\">Table 2.8</a>. Construct a line graph.",
+          "vi": "Trong một cuộc khảo sát, 40 người được hỏi mỗi năm họ mang xe ô tô đến xưởng sửa chữa bao nhiêu lần. Kết quả được trình bày trong <a href=\"#M01_Ch02_tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 2,8\">Bảng 2.8</a>. Hãy lập biểu đồ đường.",
+          "enClean": "In a survey, 40 people were asked how many times per year they had their car in the shop for repairs. The results are shown in Table 2.8. Construct a line graph.",
+          "viClean": "Trong một cuộc khảo sát, 40 người được hỏi mỗi năm họ mang xe ô tô đến xưởng sửa chữa bao nhiêu lần. Kết quả được trình bày trong Bảng 2.8. Hãy lập biểu đồ đường."
+        }
+      ]
+    },
+    {
+      "id": "eip-136",
+      "type": "paragraph",
+      "en": "<strong>Bar graphs</strong> consist of bars that are separated from each other. The bars can be rectangles or they can be rectangular boxes (used in three-dimensional plots), and they can be vertical or horizontal. The <strong>bar graph</strong> shown in <a href=\"#example5\" class=\"autogenerated-content\" aria-label=\"Go to Example 2.5\">Example 2.5</a> has age groups represented on the <strong><em data-effect=\"italics\">x</em>-axis</strong> and proportions on the <strong><em data-effect=\"italics\">y</em>-axis</strong>.",
+      "vi": "<strong>Biểu đồ cột</strong> gồm các cột tách rời nhau. Các cột có thể là hình chữ nhật hoặc các khối hộp chữ nhật (được dùng trong biểu đồ ba chiều), và có thể nằm theo chiều dọc hoặc chiều ngang. <strong>Biểu đồ cột</strong> trong <a href=\"#example5\" class=\"autogenerated-content\" aria-label=\"Go to Example 2.5\">Ví dụ 2.5</a> biểu diễn các nhóm tuổi trên <strong>trục <em data-effect=\"italics\">x</em></strong> và tỷ lệ trên <strong>trục <em data-effect=\"italics\">y</em></strong>.",
+      "enClean": "Bar graphs consist of bars that are separated from each other. The bars can be rectangles or they can be rectangular boxes (used in three-dimensional plots), and they can be vertical or horizontal. The bar graph shown in Example 2.5 has age groups represented on the x-axis and proportions on the y-axis.",
+      "viClean": "Biểu đồ cột gồm các cột tách rời nhau. Các cột có thể là hình chữ nhật hoặc các khối hộp chữ nhật (được dùng trong biểu đồ ba chiều), và có thể nằm theo chiều dọc hoặc chiều ngang. Biểu đồ cột trong Ví dụ 2.5 biểu diễn các nhóm tuổi trên trục x và tỷ lệ trên trục y."
+    },
+    {
+      "id": "example5",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">2.5</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">2.5</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 2.5",
+      "viClean": "Ví dụ 2.5"
+    },
+    {
+      "id": "fs-idp99169968",
+      "type": "paragraph",
+      "number": "2.9",
+      "en": "Question 2.9. The percentage of U.S.-based TikTok users by age is shown in <a href=\"#M01_Ch02_tbl010\" class=\"autogenerated-content\" aria-label=\"View Table 2.9\">Table 2.9</a>. Construct a bar graph using this data.",
+      "vi": "Câu 2.9. Tỷ lệ người dùng TikTok tại Hoa Kỳ theo độ tuổi được trình bày trong <a href=\"#M01_Ch02_tbl010\" class=\"autogenerated-content\" aria-label=\"View Table 2.9\">Bảng 2.9</a>. Hãy lập biểu đồ cột từ dữ liệu này.",
+      "enClean": "Question 2.9. The percentage of U.S.-based TikTok users by age is shown in Table 2.9. Construct a bar graph using this data.",
+      "viClean": "Câu 2.9. Tỷ lệ người dùng TikTok tại Hoa Kỳ theo độ tuổi được trình bày trong Bảng 2.9. Hãy lập biểu đồ cột từ dữ liệu này."
+    },
+    {
+      "id": "M01_Ch02_tbl010",
+      "type": "table",
+      "number": "2.9",
+      "numberVi": "Bảng 2.9",
+      "numberEn": "Table 2.9",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M01_Ch02_tbl010\" data-summary=\"The information is from Facebook. The first row of the table displays age groups, the second row displays number of Facebook users and the third row displays percentages.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Nhóm tuổi</th> <th scope=\"col\" class=\"vn\">Tỷ lệ (%) người dùng TikTok</th> </tr> </thead><tbody> <tr> <td class=\"vn\">10–19</td> <td class=\"vn\">32,5%</td> </tr> <tr> <td class=\"vn\">20–29</td> <td class=\"vn\">29,5%</td> </tr> <tr> <td class=\"vn\">30–39</td> <td class=\"vn\">16,4%</td> </tr> <tr> <td class=\"vn\">40–49</td> <td class=\"vn\">13,9%</td> </tr> <tr> <td class=\"vn\">50+</td> <td class=\"vn\">7,1%</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M01_Ch02_tbl010\" data-summary=\"The information is from Facebook. The first row of the table displays age groups, the second row displays number of Facebook users and the third row displays percentages.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Age groups</th> <th scope=\"col\" class=\"eng\">Proportion (%) of TikTok users</th> </tr> </thead><tbody> <tr> <td class=\"eng\">10–19</td> <td class=\"eng\">32.5%</td> </tr> <tr> <td class=\"eng\">20–29</td> <td class=\"eng\">29.5%</td> </tr> <tr> <td class=\"eng\">30–39</td> <td class=\"eng\">16.4%</td> </tr> <tr> <td class=\"eng\">40–49</td> <td class=\"eng\">13.9%</td> </tr> <tr> <td class=\"eng\">50+</td> <td class=\"eng\">7.1%</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M01_Ch02_tbl010\" data-summary=\"The information is from Facebook. The first row of the table displays age groups, the second row displays number of Facebook users and the third row displays percentages.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Nhóm tuổi</div><div class=\"th-en\">Age groups</div></th> <th><div class=\"th-vi\">Tỷ lệ (%) người dùng TikTok</div><div class=\"th-en\">Proportion (%) of TikTok users</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">10–19</div><div class=\"cell-en\">10–19</div></td> <td><div class=\"cell-vi\">32,5%</div><div class=\"cell-en\">32.5%</div></td> </tr> <tr> <td><div class=\"cell-vi\">20–29</div><div class=\"cell-en\">20–29</div></td> <td><div class=\"cell-vi\">29,5%</div><div class=\"cell-en\">29.5%</div></td> </tr> <tr> <td><div class=\"cell-vi\">30–39</div><div class=\"cell-en\">30–39</div></td> <td><div class=\"cell-vi\">16,4%</div><div class=\"cell-en\">16.4%</div></td> </tr> <tr> <td><div class=\"cell-vi\">40–49</div><div class=\"cell-en\">40–49</div></td> <td><div class=\"cell-vi\">13,9%</div><div class=\"cell-en\">13.9%</div></td> </tr> <tr> <td><div class=\"cell-vi\">50+</div><div class=\"cell-en\">50+</div></td> <td><div class=\"cell-vi\">7,1%</div><div class=\"cell-en\">7.1%</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Age groups",
+          "vi": "Nhóm tuổi",
+          "enHtml": "Age groups",
+          "viHtml": "Nhóm tuổi"
+        },
+        {
+          "en": "Proportion (%) of TikTok users",
+          "vi": "Tỷ lệ (%) người dùng TikTok",
+          "enHtml": "Proportion (%) of TikTok users",
+          "viHtml": "Tỷ lệ (%) người dùng TikTok"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "10–19",
+            "vi": "10–19",
+            "enHtml": "10–19",
+            "viHtml": "10–19"
+          },
+          {
+            "en": "32.5%",
+            "vi": "32,5%",
+            "enHtml": "32.5%",
+            "viHtml": "32,5%"
+          }
+        ],
+        [
+          {
+            "en": "20–29",
+            "vi": "20–29",
+            "enHtml": "20–29",
+            "viHtml": "20–29"
+          },
+          {
+            "en": "29.5%",
+            "vi": "29,5%",
+            "enHtml": "29.5%",
+            "viHtml": "29,5%"
+          }
+        ],
+        [
+          {
+            "en": "30–39",
+            "vi": "30–39",
+            "enHtml": "30–39",
+            "viHtml": "30–39"
+          },
+          {
+            "en": "16.4%",
+            "vi": "16,4%",
+            "enHtml": "16.4%",
+            "viHtml": "16,4%"
+          }
+        ],
+        [
+          {
+            "en": "40–49",
+            "vi": "40–49",
+            "enHtml": "40–49",
+            "viHtml": "40–49"
+          },
+          {
+            "en": "13.9%",
+            "vi": "13,9%",
+            "enHtml": "13.9%",
+            "viHtml": "13,9%"
+          }
+        ],
+        [
+          {
+            "en": "50+",
+            "vi": "50+",
+            "enHtml": "50+",
+            "viHtml": "50+"
+          },
+          {
+            "en": "7.1%",
+            "vi": "7,1%",
+            "enHtml": "7.1%",
+            "viHtml": "7,1%"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idp32850832",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><div class=\"os-figure\" id=\"fs-idm25485824\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm25485824\"><span data-type=\"media\" id=\"bar_graph_Facebook\" data-alt=\"Bar graph of age groups against percentage of TikTok users. The percentage ranges from 0 to 35 in intervals of 5.\"><button type=\"button\" aria-label=\"Click to enlarge image\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-2-1-2.webp\" src=\"assets/introductory-statistics-2e/img-2-1-2.vi.webp\" data-media-type=\"image/png\" alt=\"Bar graph of age groups against percentage of TikTok users. The percentage ranges from 0 to 35 in intervals of 5.\" width=\"1108\" height=\"608\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span><span class=\"os-number\">2.3</span></figcaption></figure></div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><div class=\"os-figure\" id=\"fs-idm25485824\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm25485824\"><span data-type=\"media\" id=\"bar_graph_Facebook\" data-alt=\"Bar graph of age groups against percentage of TikTok users. The percentage ranges from 0 to 35 in intervals of 5.\"><button type=\"button\" aria-label=\"Click to enlarge image\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-2-1-2.webp\" src=\"assets/introductory-statistics-2e/img-2-1-2.webp\" data-media-type=\"image/png\" alt=\"Bar graph of age groups against percentage of TikTok users. The percentage ranges from 0 to 35 in intervals of 5.\" width=\"1108\" height=\"608\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"><span class=\"os-title-label\">Figure </span><span class=\"os-number\">2.3</span></figcaption></figure></div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><div class=\"os-figure\" id=\"fs-idm25485824\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm25485824\"><span data-type=\"media\" id=\"bar_graph_Facebook\" data-alt=\"Bar graph of age groups against percentage of TikTok users. The percentage ranges from 0 to 35 in intervals of 5.\"><button type=\"button\" aria-label=\"Click to enlarge image\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-2-1-2.webp\" src=\"assets/introductory-statistics-2e/img-2-1-2.vi.webp\" data-media-type=\"image/png\" alt=\"Bar graph of age groups against percentage of TikTok users. The percentage ranges from 0 to 35 in intervals of 5.\" width=\"1108\" height=\"608\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng sub-en\"><span class=\"os-title-label\">Figure </span><span class=\"os-number\">2.3</span></figcaption><figcaption class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Hình </span><span class=\"os-number\">2.3</span></figcaption></figure></div></div></section>",
+      "paragraphs": []
+    },
+    {
+      "id": "fs-idp2492880",
+      "type": "callout",
+      "titleVi": "Thử làm 2.5",
+      "titleEn": "Try It 2.5",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm47906688\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm7708128\"><div class=\"os-problem-container\"> <p id=\"fs-idp6746384-vn\" class=\"vn\">Dân số ở Park City gồm trẻ em, người trưởng thành trong độ tuổi lao động và người nghỉ hưu. <a href=\"#M01_Ch02_tbl011\" class=\"autogenerated-content\" aria-label=\"View Table 2.10\">Bảng 2.10</a> trình bày ba nhóm tuổi, số người trong thị trấn thuộc mỗi nhóm tuổi và tỷ lệ (%) người thuộc mỗi nhóm. Hãy lập biểu đồ cột thể hiện các tỷ lệ.</p> <div class=\"os-table\" id=\"M01_Ch02_tbl011\"><table data-id=\"M01_Ch02_tbl011\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"vn\">Nhóm tuổi</th><th scope=\"col\" class=\"vn\">Số người</th><th scope=\"col\" class=\"vn\">Tỷ lệ tổng thể</th></tr> </thead><tbody> <tr><td class=\"vn\">Trẻ em</td> <td class=\"vn\">67.059</td> <td class=\"vn\">19%</td></tr> <tr><td class=\"vn\">Người trưởng thành trong độ tuổi lao động</td> <td class=\"vn\">152.198</td> <td class=\"vn\">43%</td></tr> <tr><td class=\"vn\">Người nghỉ hưu</td> <td class=\"vn\">131.662</td> <td class=\"vn\">38%</td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm47906688\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm7708128\"><div class=\"os-problem-container\"> <p id=\"fs-idp6746384\" class=\"eng\">The population in Park City is made up of children, working-age adults, and retirees. <a href=\"#M01_Ch02_tbl011\" class=\"autogenerated-content\" aria-label=\"View Table 2.10\">Table 2.10</a> shows the three age groups, the number of people in the town from each age group, and the proportion (%) of people in each age group. Construct a bar graph showing the proportions.</p> <div class=\"os-table\" id=\"M01_Ch02_tbl011\"><table data-id=\"M01_Ch02_tbl011\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"eng\">Age groups</th><th scope=\"col\" class=\"eng\">Number of people</th><th scope=\"col\" class=\"eng\">Proportion of population</th></tr> </thead><tbody> <tr><td class=\"eng\">Children</td> <td class=\"eng\">67,059</td> <td class=\"eng\">19%</td></tr> <tr><td class=\"eng\">Working-age adults</td> <td class=\"eng\">152,198</td> <td class=\"eng\">43%</td></tr> <tr><td class=\"eng\">Retirees</td> <td class=\"eng\">131,662</td> <td class=\"eng\">38%</td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm47906688\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm7708128\"><div class=\"os-problem-container\"> <p id=\"fs-idp6746384\" class=\"eng sub-en\">The population in Park City is made up of children, working-age adults, and retirees. <a href=\"#M01_Ch02_tbl011\" class=\"autogenerated-content\" aria-label=\"View Table 2.10\">Table 2.10</a> shows the three age groups, the number of people in the town from each age group, and the proportion (%) of people in each age group. Construct a bar graph showing the proportions.</p><p id=\"fs-idp6746384-vn\" class=\"vn sub-vi\">Dân số ở Park City gồm trẻ em, người trưởng thành trong độ tuổi lao động và người nghỉ hưu. <a href=\"#M01_Ch02_tbl011\" class=\"autogenerated-content\" aria-label=\"View Table 2.10\">Bảng 2.10</a> trình bày ba nhóm tuổi, số người trong thị trấn thuộc mỗi nhóm tuổi và tỷ lệ (%) người thuộc mỗi nhóm. Hãy lập biểu đồ cột thể hiện các tỷ lệ.</p> <div class=\"os-table\" id=\"M01_Ch02_tbl011\"><table data-id=\"M01_Ch02_tbl011\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"eng hidden\">Age groups</th><th scope=\"col\" class=\"vn visible\">Nhóm tuổi</th><th scope=\"col\" class=\"eng hidden\">Number of people</th><th scope=\"col\" class=\"vn visible\">Số người</th><th scope=\"col\" class=\"eng hidden\">Proportion of population</th><th scope=\"col\" class=\"vn visible\">Tỷ lệ tổng thể</th></tr> </thead><tbody> <tr><td class=\"eng hidden\">Children</td><td class=\"vn visible\">Trẻ em</td> <td class=\"eng hidden\">67,059</td><td class=\"vn visible\">67.059</td> <td class=\"eng hidden\">19%</td><td class=\"vn visible\">19%</td></tr> <tr><td class=\"eng hidden\">Working-age adults</td><td class=\"vn visible\">Người trưởng thành trong độ tuổi lao động</td> <td class=\"eng hidden\">152,198</td><td class=\"vn visible\">152.198</td> <td class=\"eng hidden\">43%</td><td class=\"vn visible\">43%</td></tr> <tr><td class=\"eng hidden\">Retirees</td><td class=\"vn visible\">Người nghỉ hưu</td> <td class=\"eng hidden\">131,662</td><td class=\"vn visible\">131.662</td> <td class=\"eng hidden\">38%</td><td class=\"vn visible\">38%</td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The population in Park City is made up of children, working-age adults, and retirees. <a href=\"#M01_Ch02_tbl011\" class=\"autogenerated-content\" aria-label=\"View Table 2.10\">Table 2.10</a> shows the three age groups, the number of people in the town from each age group, and the proportion (%) of people in each age group. Construct a bar graph showing the proportions.",
+          "vi": "Dân số ở Park City gồm trẻ em, người trưởng thành trong độ tuổi lao động và người nghỉ hưu. <a href=\"#M01_Ch02_tbl011\" class=\"autogenerated-content\" aria-label=\"View Table 2,10\">Bảng 2.10</a> trình bày ba nhóm tuổi, số người trong thị trấn thuộc mỗi nhóm tuổi và tỷ lệ (%) người thuộc mỗi nhóm. Hãy lập biểu đồ cột thể hiện các tỷ lệ.",
+          "enClean": "The population in Park City is made up of children, working-age adults, and retirees. Table 2.10 shows the three age groups, the number of people in the town from each age group, and the proportion (%) of people in each age group. Construct a bar graph showing the proportions.",
+          "viClean": "Dân số ở Park City gồm trẻ em, người trưởng thành trong độ tuổi lao động và người nghỉ hưu. Bảng 2.10 trình bày ba nhóm tuổi, số người trong thị trấn thuộc mỗi nhóm tuổi và tỷ lệ (%) người thuộc mỗi nhóm. Hãy lập biểu đồ cột thể hiện các tỷ lệ."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">2.6</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">2.6</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 2.6",
+      "viClean": "Ví dụ 2.6"
+    },
+    {
+      "id": "fs-idm19535184",
+      "type": "paragraph",
+      "number": "2.11",
+      "en": "Question 2.11. The columns in <a href=\"#M01_Ch02_tbl012\" class=\"autogenerated-content\" aria-label=\"View Table 2.11\">Table 2.11</a> show the projected data for the year 2030 for the number and percentages of high school graduates by geographic region in the United States.  Create a bar graph for this data with the geographic region (qualitative data) on the <em data-effect=\"italics\">x</em>-axis and the percentage of high school data (quantitative data) on the <em data-effect=\"italics\">y</em>-axis.",
+      "vi": "Câu 2.11. Các cột trong <a href=\"#M01_Ch02_tbl012\" class=\"autogenerated-content\" aria-label=\"View Table 2.11\">Bảng 2.11</a> thể hiện dữ liệu dự báo cho năm 2030 về số lượng và tỷ lệ phần trăm học sinh tốt nghiệp trung học phổ thông theo khu vực địa lý tại Hoa Kỳ. Hãy lập biểu đồ cột cho dữ liệu này, với khu vực địa lý (dữ liệu định tính) trên trục <em data-effect=\"italics\">x</em> và tỷ lệ phần trăm dữ liệu học sinh trung học phổ thông (dữ liệu định lượng) trên trục <em data-effect=\"italics\">y</em>.",
+      "enClean": "Question 2.11. The columns in Table 2.11 show the projected data for the year 2030 for the number and percentages of high school graduates by geographic region in the United States. Create a bar graph for this data with the geographic region (qualitative data) on the x-axis and the percentage of high school data (quantitative data) on the y-axis.",
+      "viClean": "Câu 2.11. Các cột trong Bảng 2.11 thể hiện dữ liệu dự báo cho năm 2030 về số lượng và tỷ lệ phần trăm học sinh tốt nghiệp trung học phổ thông theo khu vực địa lý tại Hoa Kỳ. Hãy lập biểu đồ cột cho dữ liệu này, với khu vực địa lý (dữ liệu định tính) trên trục x và tỷ lệ phần trăm dữ liệu học sinh trung học phổ thông (dữ liệu định lượng) trên trục y."
+    },
+    {
+      "id": "M01_Ch02_tbl012",
+      "type": "table",
+      "number": "2.11",
+      "numberVi": "Bảng 2.11",
+      "numberEn": "Table 2.11",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M01_Ch02_tbl012\" data-summary=\"The table shows Race and Ethnicity in the first column, Advanced Placement Examinee Population in the second column and Overall Student Population in the third column.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Khu vực</th> <th scope=\"col\" class=\"vn\">Số học sinh tốt nghiệp</th> <th scope=\"col\" class=\"vn\">Tỷ lệ học sinh tốt nghiệp</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Đông Bắc</td> <td class=\"vn\">517.720</td> <td class=\"vn\">16,1%</td> </tr> <tr> <td class=\"vn\">Trung Tây</td> <td class=\"vn\">695.170</td> <td class=\"vn\">21,6%</td> </tr> <tr> <td class=\"vn\">Miền Nam</td> <td class=\"vn\">1.253.540</td> <td class=\"vn\">39,0%</td> </tr> <tr> <td class=\"vn\">Miền Tây</td> <td class=\"vn\">749.400</td> <td class=\"vn\">23,3%</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M01_Ch02_tbl012\" data-summary=\"The table shows Race and Ethnicity in the first column, Advanced Placement Examinee Population in the second column and Overall Student Population in the third column.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Region</th> <th scope=\"col\" class=\"eng\">Number of Graduates</th> <th scope=\"col\" class=\"eng\">Percentage of Graduates</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Northeast</td> <td class=\"eng\">517,720</td> <td class=\"eng\">16.1%</td> </tr> <tr> <td class=\"eng\">Midwest</td> <td class=\"eng\">695,170</td> <td class=\"eng\">21.6%</td> </tr> <tr> <td class=\"eng\">South</td> <td class=\"eng\">1,253,540</td> <td class=\"eng\">39.0%</td> </tr> <tr> <td class=\"eng\">West</td> <td class=\"eng\">749,400</td> <td class=\"eng\">23.3%</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M01_Ch02_tbl012\" data-summary=\"The table shows Race and Ethnicity in the first column, Advanced Placement Examinee Population in the second column and Overall Student Population in the third column.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Khu vực</div><div class=\"th-en\">Region</div></th> <th><div class=\"th-vi\">Số học sinh tốt nghiệp</div><div class=\"th-en\">Number of Graduates</div></th> <th><div class=\"th-vi\">Tỷ lệ học sinh tốt nghiệp</div><div class=\"th-en\">Percentage of Graduates</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Đông Bắc</div><div class=\"cell-en\">Northeast</div></td> <td><div class=\"cell-vi\">517.720</div><div class=\"cell-en\">517,720</div></td> <td><div class=\"cell-vi\">16,1%</div><div class=\"cell-en\">16.1%</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trung Tây</div><div class=\"cell-en\">Midwest</div></td> <td><div class=\"cell-vi\">695.170</div><div class=\"cell-en\">695,170</div></td> <td><div class=\"cell-vi\">21,6%</div><div class=\"cell-en\">21.6%</div></td> </tr> <tr> <td><div class=\"cell-vi\">Miền Nam</div><div class=\"cell-en\">South</div></td> <td><div class=\"cell-vi\">1.253.540</div><div class=\"cell-en\">1,253,540</div></td> <td><div class=\"cell-vi\">39,0%</div><div class=\"cell-en\">39.0%</div></td> </tr> <tr> <td><div class=\"cell-vi\">Miền Tây</div><div class=\"cell-en\">West</div></td> <td><div class=\"cell-vi\">749.400</div><div class=\"cell-en\">749,400</div></td> <td><div class=\"cell-vi\">23,3%</div><div class=\"cell-en\">23.3%</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Region",
+          "vi": "Khu vực",
+          "enHtml": "Region",
+          "viHtml": "Khu vực"
+        },
+        {
+          "en": "Number of Graduates",
+          "vi": "Số học sinh tốt nghiệp",
+          "enHtml": "Number of Graduates",
+          "viHtml": "Số học sinh tốt nghiệp"
+        },
+        {
+          "en": "Percentage of Graduates",
+          "vi": "Tỷ lệ học sinh tốt nghiệp",
+          "enHtml": "Percentage of Graduates",
+          "viHtml": "Tỷ lệ học sinh tốt nghiệp"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Northeast",
+            "vi": "Đông Bắc",
+            "enHtml": "Northeast",
+            "viHtml": "Đông Bắc"
+          },
+          {
+            "en": "517,720",
+            "vi": "517.720",
+            "enHtml": "517,720",
+            "viHtml": "517.720"
+          },
+          {
+            "en": "16.1%",
+            "vi": "16,1%",
+            "enHtml": "16.1%",
+            "viHtml": "16,1%"
+          }
+        ],
+        [
+          {
+            "en": "Midwest",
+            "vi": "Trung Tây",
+            "enHtml": "Midwest",
+            "viHtml": "Trung Tây"
+          },
+          {
+            "en": "695,170",
+            "vi": "695.170",
+            "enHtml": "695,170",
+            "viHtml": "695.170"
+          },
+          {
+            "en": "21.6%",
+            "vi": "21,6%",
+            "enHtml": "21.6%",
+            "viHtml": "21,6%"
+          }
+        ],
+        [
+          {
+            "en": "South",
+            "vi": "Miền Nam",
+            "enHtml": "South",
+            "viHtml": "Miền Nam"
+          },
+          {
+            "en": "1,253,540",
+            "vi": "1.253.540",
+            "enHtml": "1,253,540",
+            "viHtml": "1.253.540"
+          },
+          {
+            "en": "39.0%",
+            "vi": "39,0%",
+            "enHtml": "39.0%",
+            "viHtml": "39,0%"
+          }
+        ],
+        [
+          {
+            "en": "West",
+            "vi": "Miền Tây",
+            "enHtml": "West",
+            "viHtml": "Miền Tây"
+          },
+          {
+            "en": "749,400",
+            "vi": "749.400",
+            "enHtml": "749,400",
+            "viHtml": "749.400"
+          },
+          {
+            "en": "23.3%",
+            "vi": "23,3%",
+            "enHtml": "23.3%",
+            "viHtml": "23,3%"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idp30402432",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><div class=\"os-figure\" id=\"M01_Ch02_fig003\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"M01_Ch02_fig003\"><span data-type=\"media\" id=\"bar_graph_Ap_Examinee\" data-alt=\"Bar graph of geographic region against percentage of graduates. Percent of graduates ranges from 0 to 45 in intervals of 5.\"><button type=\"button\" aria-label=\"Click to enlarge image\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-2-1-3.webp\" src=\"assets/introductory-statistics-2e/img-2-1-3.vi.webp\" data-media-type=\"image/png\" alt=\"Bar graph of geographic region against percentage of graduates. Percent of graduates ranges from 0 to 45 in intervals of 5.\" width=\"1038\" height=\"771\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span><span class=\"os-number\">2.4</span></figcaption></figure></div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><div class=\"os-figure\" id=\"M01_Ch02_fig003\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"M01_Ch02_fig003\"><span data-type=\"media\" id=\"bar_graph_Ap_Examinee\" data-alt=\"Bar graph of geographic region against percentage of graduates. Percent of graduates ranges from 0 to 45 in intervals of 5.\"><button type=\"button\" aria-label=\"Click to enlarge image\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-2-1-3.webp\" src=\"assets/introductory-statistics-2e/img-2-1-3.webp\" data-media-type=\"image/png\" alt=\"Bar graph of geographic region against percentage of graduates. Percent of graduates ranges from 0 to 45 in intervals of 5.\" width=\"1038\" height=\"771\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"><span class=\"os-title-label\">Figure </span><span class=\"os-number\">2.4</span></figcaption></figure></div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><div class=\"os-figure\" id=\"M01_Ch02_fig003\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"M01_Ch02_fig003\"><span data-type=\"media\" id=\"bar_graph_Ap_Examinee\" data-alt=\"Bar graph of geographic region against percentage of graduates. Percent of graduates ranges from 0 to 45 in intervals of 5.\"><button type=\"button\" aria-label=\"Click to enlarge image\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-2-1-3.webp\" src=\"assets/introductory-statistics-2e/img-2-1-3.vi.webp\" data-media-type=\"image/png\" alt=\"Bar graph of geographic region against percentage of graduates. Percent of graduates ranges from 0 to 45 in intervals of 5.\" width=\"1038\" height=\"771\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng sub-en\"><span class=\"os-title-label\">Figure </span><span class=\"os-number\">2.4</span></figcaption><figcaption class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Hình </span><span class=\"os-number\">2.4</span></figcaption></figure></div></div></section>",
+      "paragraphs": []
+    },
+    {
+      "id": "fs-idp41522672",
+      "type": "callout",
+      "titleVi": "Thử làm 2.6",
+      "titleEn": "Try It 2.6",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm43065520\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp3652336\"><div class=\"os-problem-container\"> <p id=\"fs-idp31379616-vn\" class=\"vn\">Park City được chia thành sáu khu vực bầu cử. Bảng cho biết tỷ lệ phần trăm tổng số cử tri đã đăng ký cư trú tại mỗi khu vực, cũng như tỷ lệ phần trăm tổng dân số cư trú tại mỗi khu vực. Hãy lập biểu đồ cột thể hiện số cử tri đã đăng ký theo từng khu vực.</p><div class=\"os-table\" id=\"M01_Ch02_tbl013\"><table data-id=\"M01_Ch02_tbl013\" data-summary=\"\"><colgroup><col data-align=\"center\"><col><col></colgroup><thead> <tr><th scope=\"col\" class=\"vn\">Khu vực</th><th scope=\"col\" class=\"vn\">Số cử tri đã đăng ký</th><th scope=\"col\" class=\"vn\">Dân số toàn thành phố</th></tr> </thead><tbody> <tr><td class=\"vn\">1</td><td class=\"vn\">15,5%</td><td class=\"vn\">19,4%</td></tr> <tr><td class=\"vn\">2</td><td class=\"vn\">12,2%</td><td class=\"vn\">15,6%</td></tr> <tr><td class=\"vn\">3</td><td class=\"vn\">9,8%</td><td class=\"vn\">9,0%</td></tr> <tr><td class=\"vn\">4</td><td class=\"vn\">17,4%</td><td class=\"vn\">18,5%</td></tr> <tr><td class=\"vn\">5</td><td class=\"vn\">22,8%</td><td class=\"vn\">20,7%</td></tr> <tr><td class=\"vn\">6</td><td class=\"vn\">22,3%</td><td class=\"vn\">16,8%</td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm43065520\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp3652336\"><div class=\"os-problem-container\"> <p id=\"fs-idp31379616\" class=\"eng\">Park city is broken down into six voting districts. The table shows the percent of the total registered voter population that lives in each district as well as the percent total of the entire population that lives in each district. Construct a bar graph that shows the registered voter population by district.</p><div class=\"os-table\" id=\"M01_Ch02_tbl013\"><table data-id=\"M01_Ch02_tbl013\" data-summary=\"\"><colgroup><col data-align=\"center\"><col><col></colgroup><thead> <tr><th scope=\"col\" class=\"eng\">District</th><th scope=\"col\" class=\"eng\">Registered voter population</th><th scope=\"col\" class=\"eng\">Overall city population</th></tr> </thead><tbody> <tr><td class=\"eng\">1</td><td class=\"eng\">15.5%</td><td class=\"eng\">19.4%</td></tr> <tr><td class=\"eng\">2</td><td class=\"eng\">12.2%</td><td class=\"eng\">15.6%</td></tr> <tr><td class=\"eng\">3</td><td class=\"eng\">9.8%</td><td class=\"eng\">9.0%</td></tr> <tr><td class=\"eng\">4</td><td class=\"eng\">17.4%</td><td class=\"eng\">18.5%</td></tr> <tr><td class=\"eng\">5</td><td class=\"eng\">22.8%</td><td class=\"eng\">20.7%</td></tr> <tr><td class=\"eng\">6</td><td class=\"eng\">22.3%</td><td class=\"eng\">16.8%</td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm43065520\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp3652336\"><div class=\"os-problem-container\"> <p id=\"fs-idp31379616\" class=\"eng sub-en\">Park city is broken down into six voting districts. The table shows the percent of the total registered voter population that lives in each district as well as the percent total of the entire population that lives in each district. Construct a bar graph that shows the registered voter population by district.</p><p id=\"fs-idp31379616-vn\" class=\"vn sub-vi\">Park City được chia thành sáu khu vực bầu cử. Bảng cho biết tỷ lệ phần trăm tổng số cử tri đã đăng ký cư trú tại mỗi khu vực, cũng như tỷ lệ phần trăm tổng dân số cư trú tại mỗi khu vực. Hãy lập biểu đồ cột thể hiện số cử tri đã đăng ký theo từng khu vực.</p><div class=\"os-table\" id=\"M01_Ch02_tbl013\"><table data-id=\"M01_Ch02_tbl013\" data-summary=\"\"><colgroup><col data-align=\"center\"><col><col></colgroup><thead> <tr><th scope=\"col\" class=\"eng hidden\">District</th><th scope=\"col\" class=\"vn visible\">Khu vực</th><th scope=\"col\" class=\"eng hidden\">Registered voter population</th><th scope=\"col\" class=\"vn visible\">Số cử tri đã đăng ký</th><th scope=\"col\" class=\"eng hidden\">Overall city population</th><th scope=\"col\" class=\"vn visible\">Dân số toàn thành phố</th></tr> </thead><tbody> <tr><td class=\"eng hidden\">1</td><td class=\"vn visible\">1</td><td class=\"eng hidden\">15.5%</td><td class=\"vn visible\">15,5%</td><td class=\"eng hidden\">19.4%</td><td class=\"vn visible\">19,4%</td></tr> <tr><td class=\"eng hidden\">2</td><td class=\"vn visible\">2</td><td class=\"eng hidden\">12.2%</td><td class=\"vn visible\">12,2%</td><td class=\"eng hidden\">15.6%</td><td class=\"vn visible\">15,6%</td></tr> <tr><td class=\"eng hidden\">3</td><td class=\"vn visible\">3</td><td class=\"eng hidden\">9.8%</td><td class=\"vn visible\">9,8%</td><td class=\"eng hidden\">9.0%</td><td class=\"vn visible\">9,0%</td></tr> <tr><td class=\"eng hidden\">4</td><td class=\"vn visible\">4</td><td class=\"eng hidden\">17.4%</td><td class=\"vn visible\">17,4%</td><td class=\"eng hidden\">18.5%</td><td class=\"vn visible\">18,5%</td></tr> <tr><td class=\"eng hidden\">5</td><td class=\"vn visible\">5</td><td class=\"eng hidden\">22.8%</td><td class=\"vn visible\">22,8%</td><td class=\"eng hidden\">20.7%</td><td class=\"vn visible\">20,7%</td></tr> <tr><td class=\"eng hidden\">6</td><td class=\"vn visible\">6</td><td class=\"eng hidden\">22.3%</td><td class=\"vn visible\">22,3%</td><td class=\"eng hidden\">16.8%</td><td class=\"vn visible\">16,8%</td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">2.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">2.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Park city is broken down into six voting districts. The table shows the percent of the total registered voter population that lives in each district as well as the percent total of the entire population that lives in each district. Construct a bar graph that shows the registered voter population by district.",
+          "vi": "Park City được chia thành sáu khu vực bầu cử. Bảng cho biết tỷ lệ phần trăm tổng số cử tri đã đăng ký cư trú tại mỗi khu vực, cũng như tỷ lệ phần trăm tổng dân số cư trú tại mỗi khu vực. Hãy lập biểu đồ cột thể hiện số cử tri đã đăng ký theo từng khu vực.",
+          "enClean": "Park city is broken down into six voting districts. The table shows the percent of the total registered voter population that lives in each district as well as the percent total of the entire population that lives in each district. Construct a bar graph that shows the registered voter population by district.",
+          "viClean": "Park City được chia thành sáu khu vực bầu cử. Bảng cho biết tỷ lệ phần trăm tổng số cử tri đã đăng ký cư trú tại mỗi khu vực, cũng như tỷ lệ phần trăm tổng dân số cư trú tại mỗi khu vực. Hãy lập biểu đồ cột thể hiện số cử tri đã đăng ký theo từng khu vực."
+        }
+      ]
+    }
+  ]
+}

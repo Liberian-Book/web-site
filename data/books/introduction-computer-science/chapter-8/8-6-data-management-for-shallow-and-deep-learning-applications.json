@@ -1,0 +1,901 @@
+{
+  "slug": "8-6-data-management-for-shallow-and-deep-learning-applications",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-8",
+  "titleVi": "8.6 Quản lý dữ liệu cho ứng dụng học nông và học sâu",
+  "totalBlocks": 88,
+  "blocks": [
+    {
+      "id": "page_3f1b759b-5dec-4721-9c75-37f3e2c58b24_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">8.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Data Management for Shallow and Deep Learning Applications</span>",
+      "vi": "<span class=\"os-number\">8.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Quản lý dữ liệu cho ứng dụng học nông và học sâu</span>",
+      "enClean": "8.6 Data Management for Shallow and Deep Learning Applications",
+      "viClean": "8.6 Quản lý dữ liệu cho ứng dụng học nông và học sâu"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Define big data and explain its related functionality",
+          "vi": "Định nghĩa dữ liệu lớn và giải thích các chức năng liên quan"
+        },
+        {
+          "en": "Discuss big data analytics and its impact on computer systems",
+          "vi": "Thảo luận về phân tích dữ liệu lớn và tác động của lĩnh vực này đến các hệ thống máy tính"
+        },
+        {
+          "en": "Identify and describe the tools that are used to perform shallow machine learning",
+          "vi": "Xác định và mô tả các công cụ được sử dụng để thực hiện học máy nông"
+        },
+        {
+          "en": "Describe cognitive analytics and artificial intelligence",
+          "vi": "Mô tả phân tích nhận thức và trí tuệ nhân tạo"
+        },
+        {
+          "en": "Identify the tools that are used to perform deep learning",
+          "vi": "Xác định các công cụ được sử dụng để thực hiện học sâu"
+        },
+        {
+          "en": "Explain massively parallel processing (MPP) database management systems",
+          "vi": "Giải thích các hệ quản trị cơ sở dữ liệu xử lý song song quy mô lớn (MPP)"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "In the last few years, the amount of data has increased exponentially in many businesses to be big data. Storing, analyzing, and retrieving data has become complex and challenging. Traditional databases and storage cannot deal with big data, which creates new software and hardware business opportunities. Data integration aims to provide a unified view and/or unified access over heterogeneous, and possibly distributed, data sources. Process integration deals with the sequencing of tasks in a business process but also governs data flows in these processes. Both data and processes are considered in data integration. The emergence of BI and analytics <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"t\">trigger</span>ed the need to consolidate data into a data warehouse.",
+      "vi": "Trong vài năm gần đây, lượng dữ liệu tại nhiều doanh nghiệp đã tăng theo cấp số nhân, trở thành dữ liệu lớn. Việc lưu trữ, phân tích và truy xuất dữ liệu ngày càng phức tạp và đầy thách thức. Cơ sở dữ liệu và bộ lưu trữ truyền thống không thể xử lý dữ liệu lớn, tạo ra những cơ hội kinh doanh mới trong lĩnh vực phần mềm và phần cứng. Tích hợp dữ liệu nhằm cung cấp một góc nhìn thống nhất và/hoặc khả năng truy cập thống nhất trên các nguồn dữ liệu không đồng nhất và có thể phân tán. Tích hợp quy trình xử lý việc sắp xếp thứ tự các tác vụ trong một quy trình nghiệp vụ, đồng thời điều phối luồng dữ liệu trong các quy trình này. Tích hợp dữ liệu xem xét cả dữ liệu lẫn quy trình. Sự xuất hiện của BI và phân tích đã <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"t\">kích hoạt</span> nhu cầu hợp nhất dữ liệu vào một kho dữ liệu.",
+      "enClean": "In the last few years, the amount of data has increased exponentially in many businesses to be big data. Storing, analyzing, and retrieving data has become complex and challenging. Traditional databases and storage cannot deal with big data, which creates new software and hardware business opportunities. Data integration aims to provide a unified view and/or unified access over heterogeneous, and possibly distributed, data sources. Process integration deals with the sequencing of tasks in a business process but also governs data flows in these processes. Both data and processes are considered in data integration. The emergence of BI and analytics triggered the need to consolidate data into a data warehouse.",
+      "viClean": "Trong vài năm gần đây, lượng dữ liệu tại nhiều doanh nghiệp đã tăng theo cấp số nhân, trở thành dữ liệu lớn. Việc lưu trữ, phân tích và truy xuất dữ liệu ngày càng phức tạp và đầy thách thức. Cơ sở dữ liệu và bộ lưu trữ truyền thống không thể xử lý dữ liệu lớn, tạo ra những cơ hội kinh doanh mới trong lĩnh vực phần mềm và phần cứng. Tích hợp dữ liệu nhằm cung cấp một góc nhìn thống nhất và/hoặc khả năng truy cập thống nhất trên các nguồn dữ liệu không đồng nhất và có thể phân tán. Tích hợp quy trình xử lý việc sắp xếp thứ tự các tác vụ trong một quy trình nghiệp vụ, đồng thời điều phối luồng dữ liệu trong các quy trình này. Tích hợp dữ liệu xem xét cả dữ liệu lẫn quy trình. Sự xuất hiện của BI và phân tích đã kích hoạt nhu cầu hợp nhất dữ liệu vào một kho dữ liệu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Big Data",
+      "vi": "Dữ liệu lớn",
+      "enClean": "Big Data",
+      "viClean": "Dữ liệu lớn"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The term <em data-effect=\"italics\">big data</em> has been in use since the early 1990s and the term was credited to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"c\">computer scientist</span> <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"J\">John R. Mashey</span> who is considered the father of big data. Big data is a high volume of data in the shape of structure, semistructured, or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"u\">unstructured data</span>. Every minute, more than 300,000 tweets are created, Netflix subscribers stream more than 70,000 hours of video at once, Apple users download 30,000 apps, and Instagram users like almost two million photos. In this section, we study the five Vs of big data, big data examples, new sources of data, data and process integration, data quality, and data governance, as well as the privacy, security, and ethical use of data.",
+      "vi": "Thuật ngữ <em data-effect=\"italics\">dữ liệu lớn</em> đã được sử dụng từ đầu những năm 1990 và được ghi nhận là do <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"c\">nhà khoa học máy tính</span> <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"J\">John R. Mashey</span> đề xướng; ông được xem là cha đẻ của dữ liệu lớn. Dữ liệu lớn là khối lượng dữ liệu rất lớn, có dạng dữ liệu có cấu trúc, bán cấu trúc hoặc <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"u\">dữ liệu phi cấu trúc</span>. Mỗi phút, có hơn 300.000 bài đăng trên Twitter được tạo ra, người đăng ký Netflix xem trực tuyến hơn 70.000 giờ video, người dùng Apple tải xuống 30.000 ứng dụng và người dùng Instagram thích gần hai triệu bức ảnh. Trong mục này, chúng ta tìm hiểu năm chữ V của dữ liệu lớn, các ví dụ về dữ liệu lớn, những nguồn dữ liệu mới, việc tích hợp dữ liệu và quy trình, chất lượng dữ liệu và quản trị dữ liệu, cũng như quyền riêng tư, bảo mật và việc sử dụng dữ liệu có đạo đức.",
+      "enClean": "The term big data has been in use since the early 1990s and the term was credited to computer scientist John R. Mashey who is considered the father of big data. Big data is a high volume of data in the shape of structure, semistructured, or unstructured data. Every minute, more than 300,000 tweets are created, Netflix subscribers stream more than 70,000 hours of video at once, Apple users download 30,000 apps, and Instagram users like almost two million photos. In this section, we study the five Vs of big data, big data examples, new sources of data, data and process integration, data quality, and data governance, as well as the privacy, security, and ethical use of data.",
+      "viClean": "Thuật ngữ dữ liệu lớn đã được sử dụng từ đầu những năm 1990 và được ghi nhận là do nhà khoa học máy tính John R. Mashey đề xướng; ông được xem là cha đẻ của dữ liệu lớn. Dữ liệu lớn là khối lượng dữ liệu rất lớn, có dạng dữ liệu có cấu trúc, bán cấu trúc hoặc dữ liệu phi cấu trúc. Mỗi phút, có hơn 300.000 bài đăng trên Twitter được tạo ra, người đăng ký Netflix xem trực tuyến hơn 70.000 giờ video, người dùng Apple tải xuống 30.000 ứng dụng và người dùng Instagram thích gần hai triệu bức ảnh. Trong mục này, chúng ta tìm hiểu năm chữ V của dữ liệu lớn, các ví dụ về dữ liệu lớn, những nguồn dữ liệu mới, việc tích hợp dữ liệu và quy trình, chất lượng dữ liệu và quản trị dữ liệu, cũng như quyền riêng tư, bảo mật và việc sử dụng dữ liệu có đạo đức."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "The Five Vs of Big Data",
+      "vi": "Năm chữ V của dữ liệu lớn",
+      "enClean": "The Five Vs of Big Data",
+      "viClean": "Năm chữ V của dữ liệu lớn"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Big data helps the decision-makers to improve their decisions, which in turn improves the quality of their products and services. Big data has many characteristics. Researchers defined the scope of big data as five Vs (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.24\">Figure 8.24</a>):",
+      "vi": "Dữ liệu lớn giúp những người ra quyết định cải thiện các quyết định của mình, qua đó nâng cao chất lượng sản phẩm và dịch vụ. Dữ liệu lớn có nhiều đặc điểm. Các nhà nghiên cứu xác định phạm vi của dữ liệu lớn qua năm chữ V (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.24\">Hình 8.24</a>):",
+      "enClean": "Big data helps the decision-makers to improve their decisions, which in turn improves the quality of their products and services. Big data has many characteristics. Researchers defined the scope of big data as five Vs (Figure 8.24):",
+      "viClean": "Dữ liệu lớn giúp những người ra quyết định cải thiện các quyết định của mình, qua đó nâng cao chất lượng sản phẩm và dịch vụ. Dữ liệu lớn có nhiều đặc điểm. Các nhà nghiên cứu xác định phạm vi của dữ liệu lớn qua năm chữ V (Hình 8.24):"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\"><span data-type=\"term\" id=\"term-00005\" group-by=\"v\">khối lượng</span>: lượng dữ liệu; còn được gọi là dữ liệu ở trạng thái lưu trữ</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00006\" group-by=\"v\">tốc độ</span>: tốc độ dữ liệu được tiếp nhận và truyền đi; dữ liệu đang dịch chuyển</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00007\" group-by=\"v\">tính đa dạng</span>: phạm vi các kiểu dữ liệu và nguồn dữ liệu được sử dụng; dữ liệu ở nhiều dạng khác nhau</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00008\" group-by=\"v\">tính xác thực</span>: mức độ không chắc chắn của dữ liệu; dữ liệu còn đáng nghi ngờ</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00009\" group-by=\"v\">giá trị</span>: giá trị thực tế thu được khi xét tổng chi phí sở hữu (TCO) và tỷ suất hoàn vốn (ROI) của dữ liệu</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\"><span data-type=\"term\" id=\"term-00005\" group-by=\"v\">volume</span>: the amount of data; also referred to as data at rest</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00006\" group-by=\"v\">velocity</span>: the speed at which data comes in and goes out; data in motion</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00007\" group-by=\"v\">variety</span>: the range of data types and sources that are used; data in its many forms</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00008\" group-by=\"v\">veracity</span>: the uncertainty of the data; data in doubt</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00009\" group-by=\"v\">value</span>: the actual value derived using the total cost of ownership (TCO) and return on investment (ROI) of the data</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00005\" group-by=\"v\">volume</span>: the amount of data; also referred to as data at rest</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00005\" group-by=\"v\">khối lượng</span>: lượng dữ liệu; còn được gọi là dữ liệu ở trạng thái lưu trữ</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00006\" group-by=\"v\">velocity</span>: the speed at which data comes in and goes out; data in motion</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00006\" group-by=\"v\">tốc độ</span>: tốc độ dữ liệu được tiếp nhận và truyền đi; dữ liệu đang dịch chuyển</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00007\" group-by=\"v\">variety</span>: the range of data types and sources that are used; data in its many forms</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00007\" group-by=\"v\">tính đa dạng</span>: phạm vi các kiểu dữ liệu và nguồn dữ liệu được sử dụng; dữ liệu ở nhiều dạng khác nhau</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00008\" group-by=\"v\">veracity</span>: the uncertainty of the data; data in doubt</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00008\" group-by=\"v\">tính xác thực</span>: mức độ không chắc chắn của dữ liệu; dữ liệu còn đáng nghi ngờ</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00009\" group-by=\"v\">value</span>: the actual value derived using the total cost of ownership (TCO) and return on investment (ROI) of the data</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00009\" group-by=\"v\">giá trị</span>: giá trị thực tế thu được khi xét tổng chi phí sở hữu (TCO) và tỷ suất hoàn vốn (ROI) của dữ liệu</li> </ul>",
+      "items": [
+        {
+          "en": "volume: the amount of data; also referred to as data at rest",
+          "vi": "khối lượng: lượng dữ liệu; còn được gọi là dữ liệu ở trạng thái lưu trữ"
+        },
+        {
+          "en": "velocity: the speed at which data comes in and goes out; data in motion",
+          "vi": "tốc độ: tốc độ dữ liệu được tiếp nhận và truyền đi; dữ liệu đang dịch chuyển"
+        },
+        {
+          "en": "variety: the range of data types and sources that are used; data in its many forms",
+          "vi": "tính đa dạng: phạm vi các kiểu dữ liệu và nguồn dữ liệu được sử dụng; dữ liệu ở nhiều dạng khác nhau"
+        },
+        {
+          "en": "veracity: the uncertainty of the data; data in doubt",
+          "vi": "tính xác thực: mức độ không chắc chắn của dữ liệu; dữ liệu còn đáng nghi ngờ"
+        },
+        {
+          "en": "value: the actual value derived using the total cost of ownership (TCO) and return on investment (ROI) of the data",
+          "vi": "giá trị: giá trị thực tế thu được khi xét tổng chi phí sở hữu (TCO) và tỷ suất hoàn vốn (ROI) của dữ liệu"
+        }
+      ]
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-6-1.vi.webp",
+      "number": "8.24",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Năm chữ V của dữ liệu lớn là khối lượng, tốc độ, tính đa dạng, tính xác thực và giá trị. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The five Vs of big data are volume, velocity, variety, veracity, and value. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "New Sources of Data",
+      "vi": "Các nguồn dữ liệu mới",
+      "enClean": "New Sources of Data",
+      "viClean": "Các nguồn dữ liệu mới"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "IoT sources become more numerous and diverse every day. Other sources of data are network data, publicly available data, macroeconomic data, textual data, audio, images, videos, fingerprint, location (GPS), geospatial, RFID data, and many more. We will cover the IoT in more details in <a href=\"../chapter-13/13-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 13 Hybrid Multicloud Digital Solutions Development\" data-page-slug=\"13-introduction\" data-page-uuid=\"766949ac-0a42-4d11-8d0b-feab8a429c3f\" data-page-fragment=\"\">Chapter 13 Hybrid Multicloud Digital Solutions Development</a>.",
+      "vi": "Các nguồn dữ liệu IoT ngày càng nhiều và đa dạng. Những nguồn dữ liệu khác gồm dữ liệu mạng, dữ liệu công khai, dữ liệu kinh tế vĩ mô, dữ liệu văn bản, âm thanh, ảnh, video, dấu vân tay, vị trí (GPS), dữ liệu không gian địa lý, dữ liệu RFID và nhiều loại khác. Chúng ta sẽ tìm hiểu chi tiết hơn về IoT trong <a href=\"../chapter-13/13-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 13 Hybrid Multicloud Digital Solutions Development\" data-page-slug=\"13-introduction\" data-page-uuid=\"766949ac-0a42-4d11-8d0b-feab8a429c3f\" data-page-fragment=\"\">Chương 13: Phát triển giải pháp số đa đám mây lai</a>.",
+      "enClean": "IoT sources become more numerous and diverse every day. Other sources of data are network data, publicly available data, macroeconomic data, textual data, audio, images, videos, fingerprint, location (GPS), geospatial, RFID data, and many more. We will cover the IoT in more details in Chapter 13 Hybrid Multicloud Digital Solutions Development.",
+      "viClean": "Các nguồn dữ liệu IoT ngày càng nhiều và đa dạng. Những nguồn dữ liệu khác gồm dữ liệu mạng, dữ liệu công khai, dữ liệu kinh tế vĩ mô, dữ liệu văn bản, âm thanh, ảnh, video, dấu vân tay, vị trí (GPS), dữ liệu không gian địa lý, dữ liệu RFID và nhiều loại khác. Chúng ta sẽ tìm hiểu chi tiết hơn về IoT trong Chương 13: Phát triển giải pháp số đa đám mây lai."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Data and Process Integration",
+      "vi": "Tích hợp dữ liệu và quy trình",
+      "enClean": "Data and Process Integration",
+      "viClean": "Tích hợp dữ liệu và quy trình"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Traditionally, a business has various departments that have independent data and systems (i.e., silo) from each other. Departments such as human resources and accounting did not integrate and do not share available resources, which makes it hard to answer queries or check updates. To start the convergence of analytical and operational data requires <span data-type=\"term\" id=\"term-00011\" group-by=\"d\">data integration</span>, which provides a consistent view of all organization data. There are different data integration patterns such as data consolidation, data federation, and data propagation. The use of ETL to capture data from multiple sources and integrate it into a single store such as a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"d\">data warehouse</span> is <span data-type=\"term\" id=\"term-00013\" group-by=\"d\">data consolidation</span>. The use of enterprise information integration (EII) to provide a unified view over data sources is <span data-type=\"term\" id=\"term-00014\" group-by=\"d\">data federation</span>. The use of enterprise application integration (EAI) corresponding to the synchronous or asynchronous propagation of updates in a source system to a target system is <span data-type=\"term\" id=\"term-00015\" group-by=\"d\">data propagation</span>.",
+      "vi": "Theo cách truyền thống, một doanh nghiệp có nhiều phòng ban với dữ liệu và hệ thống độc lập (tức các ốc đảo dữ liệu) với nhau. Các phòng ban như nhân sự và kế toán không tích hợp cũng như không chia sẻ tài nguyên sẵn có, khiến việc trả lời truy vấn hoặc kiểm tra cập nhật trở nên khó khăn. Để bắt đầu hội tụ dữ liệu phân tích và dữ liệu vận hành, cần có <span data-type=\"term\" id=\"term-00011\" group-by=\"d\">tích hợp dữ liệu</span>, qua đó cung cấp một góc nhìn nhất quán về toàn bộ dữ liệu của tổ chức. Có nhiều mẫu tích hợp dữ liệu khác nhau, chẳng hạn như hợp nhất dữ liệu, liên hợp dữ liệu và lan truyền dữ liệu. Việc sử dụng ETL để thu thập dữ liệu từ nhiều nguồn và tích hợp dữ liệu vào một kho lưu trữ duy nhất, chẳng hạn như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"d\">kho dữ liệu</span>, được gọi là <span data-type=\"term\" id=\"term-00013\" group-by=\"d\">hợp nhất dữ liệu</span>. Việc sử dụng tích hợp thông tin doanh nghiệp (EII) để cung cấp góc nhìn thống nhất về các nguồn dữ liệu được gọi là <span data-type=\"term\" id=\"term-00014\" group-by=\"d\">liên hợp dữ liệu</span>. Việc sử dụng tích hợp ứng dụng doanh nghiệp (EAI) để lan truyền đồng bộ hoặc bất đồng bộ các cập nhật từ hệ thống nguồn sang hệ thống đích được gọi là <span data-type=\"term\" id=\"term-00015\" group-by=\"d\">lan truyền dữ liệu</span>.",
+      "enClean": "Traditionally, a business has various departments that have independent data and systems (i.e., silo) from each other. Departments such as human resources and accounting did not integrate and do not share available resources, which makes it hard to answer queries or check updates. To start the convergence of analytical and operational data requires data integration, which provides a consistent view of all organization data. There are different data integration patterns such as data consolidation, data federation, and data propagation. The use of ETL to capture data from multiple sources and integrate it into a single store such as a data warehouse is data consolidation. The use of enterprise information integration (EII) to provide a unified view over data sources is data federation. The use of enterprise application integration (EAI) corresponding to the synchronous or asynchronous propagation of updates in a source system to a target system is data propagation.",
+      "viClean": "Theo cách truyền thống, một doanh nghiệp có nhiều phòng ban với dữ liệu và hệ thống độc lập (tức các ốc đảo dữ liệu) với nhau. Các phòng ban như nhân sự và kế toán không tích hợp cũng như không chia sẻ tài nguyên sẵn có, khiến việc trả lời truy vấn hoặc kiểm tra cập nhật trở nên khó khăn. Để bắt đầu hội tụ dữ liệu phân tích và dữ liệu vận hành, cần có tích hợp dữ liệu, qua đó cung cấp một góc nhìn nhất quán về toàn bộ dữ liệu của tổ chức. Có nhiều mẫu tích hợp dữ liệu khác nhau, chẳng hạn như hợp nhất dữ liệu, liên hợp dữ liệu và lan truyền dữ liệu. Việc sử dụng ETL để thu thập dữ liệu từ nhiều nguồn và tích hợp dữ liệu vào một kho lưu trữ duy nhất, chẳng hạn như kho dữ liệu, được gọi là hợp nhất dữ liệu. Việc sử dụng tích hợp thông tin doanh nghiệp (EII) để cung cấp góc nhìn thống nhất về các nguồn dữ liệu được gọi là liên hợp dữ liệu. Việc sử dụng tích hợp ứng dụng doanh nghiệp (EAI) để lan truyền đồng bộ hoặc bất đồng bộ các cập nhật từ hệ thống nguồn sang hệ thống đích được gọi là lan truyền dữ liệu."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "A more recent approach to data integration is <span data-type=\"term\" id=\"term-00016\" group-by=\"d\">data virtualization</span>, which is a technique that hides the physical location of data and uses data integration patterns to produce a unified data view. The aim is not only to integrate the data, but also to integrate the process. Process integration aims to integrate the procedures within the business process to improve performance. The main challenge of combining traditional data types with new data types is integrating the diverse data types in such a way that they can be processed and analyzed efficiently.",
+      "vi": "Một phương pháp tích hợp dữ liệu mới hơn là <span data-type=\"term\" id=\"term-00016\" group-by=\"d\">ảo hóa dữ liệu</span>, một kỹ thuật ẩn vị trí vật lý của dữ liệu và sử dụng các mẫu tích hợp dữ liệu để tạo ra một khung nhìn dữ liệu thống nhất. Mục tiêu không chỉ là tích hợp dữ liệu mà còn tích hợp quy trình. Tích hợp quy trình nhằm kết hợp các thủ tục trong quy trình nghiệp vụ để cải thiện hiệu năng. Thách thức chính khi kết hợp các kiểu dữ liệu truyền thống với kiểu dữ liệu mới là tích hợp nhiều kiểu dữ liệu đa dạng sao cho chúng có thể được xử lý và phân tích hiệu quả.",
+      "enClean": "A more recent approach to data integration is data virtualization, which is a technique that hides the physical location of data and uses data integration patterns to produce a unified data view. The aim is not only to integrate the data, but also to integrate the process. Process integration aims to integrate the procedures within the business process to improve performance. The main challenge of combining traditional data types with new data types is integrating the diverse data types in such a way that they can be processed and analyzed efficiently.",
+      "viClean": "Một phương pháp tích hợp dữ liệu mới hơn là ảo hóa dữ liệu, một kỹ thuật ẩn vị trí vật lý của dữ liệu và sử dụng các mẫu tích hợp dữ liệu để tạo ra một khung nhìn dữ liệu thống nhất. Mục tiêu không chỉ là tích hợp dữ liệu mà còn tích hợp quy trình. Tích hợp quy trình nhằm kết hợp các thủ tục trong quy trình nghiệp vụ để cải thiện hiệu năng. Thách thức chính khi kết hợp các kiểu dữ liệu truyền thống với kiểu dữ liệu mới là tích hợp nhiều kiểu dữ liệu đa dạng sao cho chúng có thể được xử lý và phân tích hiệu quả."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Data Quality and Master Data Management",
+      "vi": "Chất lượng dữ liệu và quản lý dữ liệu chủ",
+      "enClean": "Data Quality and Master Data Management",
+      "viClean": "Chất lượng dữ liệu và quản lý dữ liệu chủ"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "Data quality involves various criteria to assess the quality of a dataset. We need to guarantee a high-quality level to achieve accurate results (GIGO). A <span data-type=\"term\" id=\"term-00017\" group-by=\"d\">data quality dimension</span> includes accuracy, completeness, consistency, and accessibility. The causes of data quality issues are often deeply rooted within core organizational processes and culture. Data preprocessing activities are corrective measures for dealing with data quality issues. Transparent and well-defined collaboration between <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"d\">data steward</span>s and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"d\">data owner</span>s is key to sustainably improving data quality. Data integration can both improve and hamper data quality (e.g., environments where different integration approaches have been combined, leading to a jungle of systems). The series of processes, policies, standards, and tools to help organizations define and provide a single point of reference for all data that are mastered is <span data-type=\"term\" id=\"term-00020\" group-by=\"m\">master data management (MDM)</span>. Setting up an MDM initiative involves many steps and tools, including data source identification, mapping out the systems architecture, constructing data transformation, cleansing and normalization rules, providing data storage capabilities, monitoring, and governance facilities. MDM is the generic term of enterprise data management (EDM). EDM is a data management platform for validating the customer data; it is mainly associated with securities data.",
+      "vi": "Chất lượng dữ liệu được đánh giá dựa trên nhiều tiêu chí. Cần bảo đảm dữ liệu có chất lượng cao để đạt được kết quả chính xác (GIGO). <span data-type=\"term\" id=\"term-00017\" group-by=\"d\">Chiều chất lượng dữ liệu</span> bao gồm độ chính xác, tính đầy đủ, tính nhất quán và khả năng tiếp cận. Nguyên nhân của các vấn đề về chất lượng dữ liệu thường bắt nguồn sâu xa từ các quy trình cốt lõi và văn hóa của tổ chức. Các hoạt động tiền xử lý dữ liệu là những biện pháp khắc phục vấn đề về chất lượng dữ liệu. Sự hợp tác minh bạch và được xác định rõ giữa <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"d\">người phụ trách dữ liệu</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"d\">chủ sở hữu dữ liệu</span> là yếu tố then chốt để cải thiện chất lượng dữ liệu một cách bền vững. Tích hợp dữ liệu có thể vừa cải thiện, vừa làm giảm chất lượng dữ liệu (chẳng hạn, trong môi trường kết hợp nhiều phương pháp tích hợp khác nhau, dẫn đến một hệ thống chắp vá). Tập hợp các quy trình, chính sách, tiêu chuẩn và công cụ giúp tổ chức xác định và cung cấp một điểm tham chiếu duy nhất cho tất cả dữ liệu được quản lý tập trung được gọi là <span data-type=\"term\" id=\"term-00020\" group-by=\"m\">quản lý dữ liệu chủ (MDM)</span>. Việc triển khai sáng kiến MDM bao gồm nhiều bước và công cụ, như xác định nguồn dữ liệu, lập sơ đồ kiến trúc hệ thống, xây dựng quy tắc chuyển đổi, làm sạch và chuẩn hóa dữ liệu, cung cấp khả năng lưu trữ dữ liệu, giám sát và quản trị. MDM là thuật ngữ chung cho quản lý dữ liệu doanh nghiệp (EDM). EDM là nền tảng quản lý dữ liệu dùng để xác thực dữ liệu khách hàng; thuật ngữ này chủ yếu gắn với dữ liệu chứng khoán.",
+      "enClean": "Data quality involves various criteria to assess the quality of a dataset. We need to guarantee a high-quality level to achieve accurate results (GIGO). A data quality dimension includes accuracy, completeness, consistency, and accessibility. The causes of data quality issues are often deeply rooted within core organizational processes and culture. Data preprocessing activities are corrective measures for dealing with data quality issues. Transparent and well-defined collaboration between data stewards and data owners is key to sustainably improving data quality. Data integration can both improve and hamper data quality (e.g., environments where different integration approaches have been combined, leading to a jungle of systems). The series of processes, policies, standards, and tools to help organizations define and provide a single point of reference for all data that are mastered is master data management (MDM). Setting up an MDM initiative involves many steps and tools, including data source identification, mapping out the systems architecture, constructing data transformation, cleansing and normalization rules, providing data storage capabilities, monitoring, and governance facilities. MDM is the generic term of enterprise data management (EDM). EDM is a data management platform for validating the customer data; it is mainly associated with securities data.",
+      "viClean": "Chất lượng dữ liệu được đánh giá dựa trên nhiều tiêu chí. Cần bảo đảm dữ liệu có chất lượng cao để đạt được kết quả chính xác (GIGO). Chiều chất lượng dữ liệu bao gồm độ chính xác, tính đầy đủ, tính nhất quán và khả năng tiếp cận. Nguyên nhân của các vấn đề về chất lượng dữ liệu thường bắt nguồn sâu xa từ các quy trình cốt lõi và văn hóa của tổ chức. Các hoạt động tiền xử lý dữ liệu là những biện pháp khắc phục vấn đề về chất lượng dữ liệu. Sự hợp tác minh bạch và được xác định rõ giữa người phụ trách dữ liệu và chủ sở hữu dữ liệu là yếu tố then chốt để cải thiện chất lượng dữ liệu một cách bền vững. Tích hợp dữ liệu có thể vừa cải thiện, vừa làm giảm chất lượng dữ liệu (chẳng hạn, trong môi trường kết hợp nhiều phương pháp tích hợp khác nhau, dẫn đến một hệ thống chắp vá). Tập hợp các quy trình, chính sách, tiêu chuẩn và công cụ giúp tổ chức xác định và cung cấp một điểm tham chiếu duy nhất cho tất cả dữ liệu được quản lý tập trung được gọi là quản lý dữ liệu chủ (MDM). Việc triển khai sáng kiến MDM bao gồm nhiều bước và công cụ, như xác định nguồn dữ liệu, lập sơ đồ kiến trúc hệ thống, xây dựng quy tắc chuyển đổi, làm sạch và chuẩn hóa dữ liệu, cung cấp khả năng lưu trữ dữ liệu, giám sát và quản trị. MDM là thuật ngữ chung cho quản lý dữ liệu doanh nghiệp (EDM). EDM là nền tảng quản lý dữ liệu dùng để xác thực dữ liệu khách hàng; thuật ngữ này chủ yếu gắn với dữ liệu chứng khoán."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Data Governance",
+      "vi": "Quản trị dữ liệu",
+      "enClean": "Data Governance",
+      "viClean": "Quản trị dữ liệu"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Organizations are increasingly implementing company-wide data governance initiatives to govern and oversee data quality and data integration. In data governance, an organization aims to set up a company-wide controlled and supported approach toward data quality that is accompanied by data quality management processes (i.e., managing data as an asset rather than a liability). Different khungs and standards have been introduced for data governance. A well-articulated data governance program is a good starting point. Approaches include centralized (i.e., central department of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"d\">data scientist</span>s handling all analytics requests), decentralized (i.e., all data scientists are directly assigned to business units), and mixed (i.e., centrally coordinated center of analytical excellence with analytics organized at the business unit level). Businesses should aim for top-down, data-driven culture to catalyze trickledown effects. The board of directors and senior management should be actively involved in analytical model building, implementation, and monitoring processes.",
+      "vi": "Các tổ chức ngày càng triển khai những sáng kiến quản trị dữ liệu trên toàn doanh nghiệp nhằm quản lý và giám sát chất lượng cũng như việc tích hợp dữ liệu. Trong quản trị dữ liệu, tổ chức hướng tới thiết lập một phương pháp tiếp cận được kiểm soát và hỗ trợ trên toàn doanh nghiệp nhằm bảo đảm chất lượng dữ liệu, đi kèm với các quy trình quản lý chất lượng dữ liệu (tức là xem dữ liệu như một tài sản thay vì một gánh nặng). Nhiều khung và tiêu chuẩn đã được đưa ra cho lĩnh vực quản trị dữ liệu. Một chương trình quản trị dữ liệu được xây dựng rõ ràng là điểm khởi đầu phù hợp. Các phương pháp tiếp cận bao gồm tập trung (tức là một bộ phận trung tâm gồm các <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"d\">nhà khoa học dữ liệu</span> xử lý mọi yêu cầu phân tích), phi tập trung (tức là các nhà khoa học dữ liệu được phân công trực tiếp cho các đơn vị kinh doanh) và kết hợp (tức là trung tâm chuyên môn phân tích được điều phối tập trung, trong khi hoạt động phân tích được tổ chức ở cấp đơn vị kinh doanh). Doanh nghiệp nên hướng tới xây dựng văn hóa dựa trên dữ liệu từ trên xuống để thúc đẩy hiệu ứng lan tỏa. Hội đồng quản trị và ban lãnh đạo cấp cao cần chủ động tham gia vào các quy trình xây dựng, triển khai và giám sát mô hình phân tích.",
+      "enClean": "Organizations are increasingly implementing company-wide data governance initiatives to govern and oversee data quality and data integration. In data governance, an organization aims to set up a company-wide controlled and supported approach toward data quality that is accompanied by data quality management processes (i.e., managing data as an asset rather than a liability). Different khungs and standards have been introduced for data governance. A well-articulated data governance program is a good starting point. Approaches include centralized (i.e., central department of data scientists handling all analytics requests), decentralized (i.e., all data scientists are directly assigned to business units), and mixed (i.e., centrally coordinated center of analytical excellence with analytics organized at the business unit level). Businesses should aim for top-down, data-driven culture to catalyze trickledown effects. The board of directors and senior management should be actively involved in analytical model building, implementation, and monitoring processes.",
+      "viClean": "Các tổ chức ngày càng triển khai những sáng kiến quản trị dữ liệu trên toàn doanh nghiệp nhằm quản lý và giám sát chất lượng cũng như việc tích hợp dữ liệu. Trong quản trị dữ liệu, tổ chức hướng tới thiết lập một phương pháp tiếp cận được kiểm soát và hỗ trợ trên toàn doanh nghiệp nhằm bảo đảm chất lượng dữ liệu, đi kèm với các quy trình quản lý chất lượng dữ liệu (tức là xem dữ liệu như một tài sản thay vì một gánh nặng). Nhiều khung và tiêu chuẩn đã được đưa ra cho lĩnh vực quản trị dữ liệu. Một chương trình quản trị dữ liệu được xây dựng rõ ràng là điểm khởi đầu phù hợp. Các phương pháp tiếp cận bao gồm tập trung (tức là một bộ phận trung tâm gồm các nhà khoa học dữ liệu xử lý mọi yêu cầu phân tích), phi tập trung (tức là các nhà khoa học dữ liệu được phân công trực tiếp cho các đơn vị kinh doanh) và kết hợp (tức là trung tâm chuyên môn phân tích được điều phối tập trung, trong khi hoạt động phân tích được tổ chức ở cấp đơn vị kinh doanh). Doanh nghiệp nên hướng tới xây dựng văn hóa dựa trên dữ liệu từ trên xuống để thúc đẩy hiệu ứng lan tỏa. Hội đồng quản trị và ban lãnh đạo cấp cao cần chủ động tham gia vào các quy trình xây dựng, triển khai và giám sát mô hình phân tích."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "Data governance has different standards such as Total Data Quality Management (TDQM), Capability Maturity Model Integration (CMMI), Data Management Body of Knowledge (DMBOK), Control Objectives for Information and Related Technology (COBIT), and Information Technology Infrastructure Library (ITIL). TDQM is a model that defines, measures, and improves the quality of the data in the organization. CMMI is a model that helps organizations to improve the reliability by decreasing risks in services and products by developing the system behaviors. DMBOK is a collection of best practices for each data management process such as data modeling, data quality, documentation, data security, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"m\">metadata</span>. COBIT is a khung that helps organizations that are looking to improve and monitor their <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"d\">data management</span> system. ITIL is a khung that improves efficiency to achieve the predictable services using standardized design.",
+      "vi": "Quản trị dữ liệu có nhiều tiêu chuẩn khác nhau, chẳng hạn như Quản lý tổng thể chất lượng dữ liệu (TDQM), Tích hợp mô hình trưởng thành năng lực (CMMI), Bộ kiến thức về quản lý dữ liệu (DMBOK), Các mục tiêu kiểm soát đối với thông tin và công nghệ liên quan (COBIT) và Thư viện hạ tầng công nghệ thông tin (ITIL). TDQM là mô hình xác định, đo lường và cải thiện chất lượng dữ liệu trong tổ chức. CMMI là mô hình giúp các tổ chức nâng cao độ tin cậy bằng cách giảm thiểu rủi ro trong dịch vụ và sản phẩm thông qua việc phát triển các hành vi của hệ thống. DMBOK là tập hợp các thực hành tốt nhất cho từng quy trình quản lý dữ liệu, chẳng hạn như mô hình hóa dữ liệu, chất lượng dữ liệu, tài liệu hóa, bảo mật dữ liệu và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"m\">siêu dữ liệu</span>. COBIT là khung giúp các tổ chức muốn cải thiện và giám sát hệ thống <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"d\">quản lý dữ liệu</span> của mình. ITIL là khung nâng cao hiệu quả để cung cấp các dịch vụ có tính dự đoán được thông qua thiết kế tiêu chuẩn hóa.",
+      "enClean": "Data governance has different standards such as Total Data Quality Management (TDQM), Capability Maturity Model Integration (CMMI), Data Management Body of Knowledge (DMBOK), Control Objectives for Information and Related Technology (COBIT), and Information Technology Infrastructure Library (ITIL). TDQM is a model that defines, measures, and improves the quality of the data in the organization. CMMI is a model that helps organizations to improve the reliability by decreasing risks in services and products by developing the system behaviors. DMBOK is a collection of best practices for each data management process such as data modeling, data quality, documentation, data security, and metadata. COBIT is a khung that helps organizations that are looking to improve and monitor their data management system. ITIL is a khung that improves efficiency to achieve the predictable services using standardized design.",
+      "viClean": "Quản trị dữ liệu có nhiều tiêu chuẩn khác nhau, chẳng hạn như Quản lý tổng thể chất lượng dữ liệu (TDQM), Tích hợp mô hình trưởng thành năng lực (CMMI), Bộ kiến thức về quản lý dữ liệu (DMBOK), Các mục tiêu kiểm soát đối với thông tin và công nghệ liên quan (COBIT) và Thư viện hạ tầng công nghệ thông tin (ITIL). TDQM là mô hình xác định, đo lường và cải thiện chất lượng dữ liệu trong tổ chức. CMMI là mô hình giúp các tổ chức nâng cao độ tin cậy bằng cách giảm thiểu rủi ro trong dịch vụ và sản phẩm thông qua việc phát triển các hành vi của hệ thống. DMBOK là tập hợp các thực hành tốt nhất cho từng quy trình quản lý dữ liệu, chẳng hạn như mô hình hóa dữ liệu, chất lượng dữ liệu, tài liệu hóa, bảo mật dữ liệu và siêu dữ liệu. COBIT là khung giúp các tổ chức muốn cải thiện và giám sát hệ thống quản lý dữ liệu của mình. ITIL là khung nâng cao hiệu quả để cung cấp các dịch vụ có tính dự đoán được thông qua thiết kế tiêu chuẩn hóa."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Privacy and Security of Data",
+      "vi": "Quyền riêng tư và bảo mật dữ liệu",
+      "enClean": "Privacy and Security of Data",
+      "viClean": "Quyền riêng tư và bảo mật dữ liệu"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "The concept of <span data-type=\"term\" id=\"term-00024\" group-by=\"d\">data security</span> pertains to the following concerns: guaranteeing data integrity and data availability (i.e., ensuring that data are accurate and available when needed), authentication (i.e., verifying the identity of a user), access control (i.e., controlling who has access to data and what actions they can perform), guaranteeing confidentiality (i.e., ensuring that data are kept confidential and are not disclosed to unauthorized users), auditing (i.e., tracking all access and activity related to data), and vulnerabilities (i.e., identifying vulnerabilities in systems and data). To better understand privacy, we should start with the RACI (responsible, accountable, consulted, and informed). <em data-effect=\"italics\">Responsible</em> defines who is responsible for developing the data. <em data-effect=\"italics\">Accountable</em> defines the people who decide what should be done with the data. <em data-effect=\"italics\">Consulted</em> defines domain expertise to advise the data scientist. <em data-effect=\"italics\">Informed</em> defines a set of people who should be up-to-date on the working process.",
+      "vi": "Khái niệm <span data-type=\"term\" id=\"term-00024\" group-by=\"d\">bảo mật dữ liệu</span> liên quan đến các vấn đề sau: đảm bảo tính toàn vẹn và tính sẵn sàng của dữ liệu (tức là đảm bảo dữ liệu chính xác và luôn có thể truy cập khi cần), xác thực (tức là xác minh danh tính người dùng), kiểm soát truy cập (tức là kiểm soát ai có quyền truy cập dữ liệu và họ có thể thực hiện những hành động nào), đảm bảo tính bảo mật (tức là đảm bảo dữ liệu được giữ kín và không bị tiết lộ cho người dùng không được cấp quyền), kiểm toán (tức là theo dõi mọi hoạt động truy cập và hoạt động liên quan đến dữ liệu) và các lỗ hổng (tức là xác định các lỗ hổng trong hệ thống và dữ liệu). Để hiểu rõ hơn về quyền riêng tư, trước hết chúng ta cần tìm hiểu RACI (chịu trách nhiệm thực hiện, chịu trách nhiệm giải trình, được tham vấn và được thông báo). <em data-effect=\"italics\">Chịu trách nhiệm thực hiện</em> xác định ai chịu trách nhiệm phát triển dữ liệu. <em data-effect=\"italics\">Chịu trách nhiệm giải trình</em> xác định những người quyết định việc cần làm với dữ liệu. <em data-effect=\"italics\">Được tham vấn</em> xác định những người có chuyên môn về miền để cố vấn cho nhà khoa học dữ liệu. <em data-effect=\"italics\">Được thông báo</em> xác định nhóm người cần được cập nhật về quy trình làm việc.",
+      "enClean": "The concept of data security pertains to the following concerns: guaranteeing data integrity and data availability (i.e., ensuring that data are accurate and available when needed), authentication (i.e., verifying the identity of a user), access control (i.e., controlling who has access to data and what actions they can perform), guaranteeing confidentiality (i.e., ensuring that data are kept confidential and are not disclosed to unauthorized users), auditing (i.e., tracking all access and activity related to data), and vulnerabilities (i.e., identifying vulnerabilities in systems and data). To better understand privacy, we should start with the RACI (responsible, accountable, consulted, and informed). Responsible defines who is responsible for developing the data. Accountable defines the people who decide what should be done with the data. Consulted defines domain expertise to advise the data scientist. Informed defines a set of people who should be up-to-date on the working process.",
+      "viClean": "Khái niệm bảo mật dữ liệu liên quan đến các vấn đề sau: đảm bảo tính toàn vẹn và tính sẵn sàng của dữ liệu (tức là đảm bảo dữ liệu chính xác và luôn có thể truy cập khi cần), xác thực (tức là xác minh danh tính người dùng), kiểm soát truy cập (tức là kiểm soát ai có quyền truy cập dữ liệu và họ có thể thực hiện những hành động nào), đảm bảo tính bảo mật (tức là đảm bảo dữ liệu được giữ kín và không bị tiết lộ cho người dùng không được cấp quyền), kiểm toán (tức là theo dõi mọi hoạt động truy cập và hoạt động liên quan đến dữ liệu) và các lỗ hổng (tức là xác định các lỗ hổng trong hệ thống và dữ liệu). Để hiểu rõ hơn về quyền riêng tư, trước hết chúng ta cần tìm hiểu RACI (chịu trách nhiệm thực hiện, chịu trách nhiệm giải trình, được tham vấn và được thông báo). Chịu trách nhiệm thực hiện xác định ai chịu trách nhiệm phát triển dữ liệu. Chịu trách nhiệm giải trình xác định những người quyết định việc cần làm với dữ liệu. Được tham vấn xác định những người có chuyên môn về miền để cố vấn cho nhà khoa học dữ liệu. Được thông báo xác định nhóm người cần được cập nhật về quy trình làm việc."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "To access internal data, a data scientist should file a data access request to specify the target data and the length of time needed for access. There are many available privacy regulations such as the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"G\">General Data Protection Regulation (GDPR)</span>, Privacy Act of 1974, Health Insurance Portability and Accountability Act (HIPAA) of 1996, the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"E\">Electronic Communications Privacy Act (ECPA) of 1986</span>, and the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"P\">Privacy Shield</span>. The Privacy Shield is a khung for exchanges of personal data between the European Union and the United States.",
+      "vi": "Để truy cập dữ liệu nội bộ, nhà khoa học dữ liệu cần gửi yêu cầu truy cập dữ liệu, trong đó nêu rõ dữ liệu đích và khoảng thời gian cần truy cập. Có nhiều quy định về quyền riêng tư hiện hành, chẳng hạn như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"G\">Quy định chung về bảo vệ dữ liệu (GDPR)</span>, Đạo luật Quyền riêng tư năm 1974, Đạo luật về khả năng chuyển đổi và trách nhiệm giải trình bảo hiểm y tế (HIPAA) năm 1996, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"E\">Đạo luật Quyền riêng tư Truyền thông Điện tử (ECPA) năm 1986</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"P\">Khung Lá chắn Quyền riêng tư</span>. Khung Lá chắn Quyền riêng tư là khung phục vụ việc trao đổi dữ liệu cá nhân giữa Liên minh châu Âu và Hoa Kỳ.",
+      "enClean": "To access internal data, a data scientist should file a data access request to specify the target data and the length of time needed for access. There are many available privacy regulations such as the General Data Protection Regulation (GDPR), Privacy Act of 1974, Health Insurance Portability and Accountability Act (HIPAA) of 1996, the Electronic Communications Privacy Act (ECPA) of 1986, and the Privacy Shield. The Privacy Shield is a khung for exchanges of personal data between the European Union and the United States.",
+      "viClean": "Để truy cập dữ liệu nội bộ, nhà khoa học dữ liệu cần gửi yêu cầu truy cập dữ liệu, trong đó nêu rõ dữ liệu đích và khoảng thời gian cần truy cập. Có nhiều quy định về quyền riêng tư hiện hành, chẳng hạn như Quy định chung về bảo vệ dữ liệu (GDPR), Đạo luật Quyền riêng tư năm 1974, Đạo luật về khả năng chuyển đổi và trách nhiệm giải trình bảo hiểm y tế (HIPAA) năm 1996, Đạo luật Quyền riêng tư Truyền thông Điện tử (ECPA) năm 1986 và Khung Lá chắn Quyền riêng tư. Khung Lá chắn Quyền riêng tư là khung phục vụ việc trao đổi dữ liệu cá nhân giữa Liên minh châu Âu và Hoa Kỳ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Big Data Analytics",
+      "vi": "Phân tích dữ liệu lớn",
+      "enClean": "Big Data Analytics",
+      "viClean": "Phân tích dữ liệu lớn"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "While storage and computing needs have grown by leaps and bounds in the last several decades, traditional <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"h\">hardware</span> has not advanced enough to keep up. Enterprise data no longer fits neatly into standard storage, and the computational power required to handle most big data analytics tasks may take weeks or months, or may be impossible to complete. To overcome this deficiency, many new technologies have evolved to include multiple computers working together, distributing the database to thousands of commodity servers. When a network of computers is connected and works together to accomplish the same task, the computers form a cluster. A <span data-type=\"term\" id=\"term-00029\" group-by=\"c\">cluster</span> can be thought of as a single computer but can dramatically improve the performance, availability, and scalability over a single, more powerful machine at a lower cost by using commodity hardware.",
+      "vi": "Mặc dù nhu cầu về bộ lưu trữ và điện toán đã tăng mạnh trong vài thập kỷ qua, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"h\">phần cứng</span> truyền thống vẫn chưa phát triển đủ để đáp ứng. Dữ liệu doanh nghiệp không còn vừa vặn với các bộ lưu trữ tiêu chuẩn, và việc xử lý phần lớn các tác vụ phân tích dữ liệu lớn có thể cần đến vài tuần hoặc vài tháng, thậm chí không thể hoàn thành, do đòi hỏi năng lực tính toán rất lớn. Để khắc phục hạn chế này, nhiều công nghệ mới đã ra đời, cho phép nhiều máy tính phối hợp hoạt động và phân tán cơ sở dữ liệu trên hàng nghìn máy chủ phổ thông. Khi một mạng máy tính được kết nối và phối hợp để thực hiện cùng một tác vụ, các máy tính đó tạo thành một cụm máy tính. Có thể xem một <span data-type=\"term\" id=\"term-00029\" group-by=\"c\">cụm máy tính</span> như một máy tính đơn lẻ; tuy nhiên, nhờ sử dụng phần cứng phổ thông, cụm máy tính có thể cải thiện đáng kể hiệu năng, tính sẵn sàng và khả năng mở rộng so với một máy đơn lẻ mạnh hơn, với chi phí thấp hơn.",
+      "enClean": "While storage and computing needs have grown by leaps and bounds in the last several decades, traditional hardware has not advanced enough to keep up. Enterprise data no longer fits neatly into standard storage, and the computational power required to handle most big data analytics tasks may take weeks or months, or may be impossible to complete. To overcome this deficiency, many new technologies have evolved to include multiple computers working together, distributing the database to thousands of commodity servers. When a network of computers is connected and works together to accomplish the same task, the computers form a cluster. A cluster can be thought of as a single computer but can dramatically improve the performance, availability, and scalability over a single, more powerful machine at a lower cost by using commodity hardware.",
+      "viClean": "Mặc dù nhu cầu về bộ lưu trữ và điện toán đã tăng mạnh trong vài thập kỷ qua, phần cứng truyền thống vẫn chưa phát triển đủ để đáp ứng. Dữ liệu doanh nghiệp không còn vừa vặn với các bộ lưu trữ tiêu chuẩn, và việc xử lý phần lớn các tác vụ phân tích dữ liệu lớn có thể cần đến vài tuần hoặc vài tháng, thậm chí không thể hoàn thành, do đòi hỏi năng lực tính toán rất lớn. Để khắc phục hạn chế này, nhiều công nghệ mới đã ra đời, cho phép nhiều máy tính phối hợp hoạt động và phân tán cơ sở dữ liệu trên hàng nghìn máy chủ phổ thông. Khi một mạng máy tính được kết nối và phối hợp để thực hiện cùng một tác vụ, các máy tính đó tạo thành một cụm máy tính. Có thể xem một cụm máy tính như một máy tính đơn lẻ; tuy nhiên, nhờ sử dụng phần cứng phổ thông, cụm máy tính có thể cải thiện đáng kể hiệu năng, tính sẵn sàng và khả năng mở rộng so với một máy đơn lẻ mạnh hơn, với chi phí thấp hơn."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Các khái niệm trong thực tiễn",
+      "titleEn": "Concepts In Practice",
+      "subtitleVi": "Dữ liệu riêng tư và phân tích dữ liệu",
+      "subtitleEn": "Private Data and Analytics",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00014-vn\" class=\"vn\">Tất cả các trang mạng xã hội và công cụ tìm kiếm đều sử dụng quản lý dữ liệu cho các ứng dụng học máy và học sâu. Hiện nay, có những quan ngại lớn về việc sử dụng dữ liệu riêng tư để phân tích, hỗ trợ bán hàng có mục tiêu hoặc phát tán tin giả đến một nhóm khách hàng được lựa chọn. Việc kiểm soát cách sử dụng dữ liệu riêng tư là thiết yếu, nhằm ngăn dữ liệu bị thao túng và sử dụng sai mục đích vì nhiều lý do khác nhau. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"D\">Tuân thủ quy định về dữ liệu</span> nhằm giải quyết chính vấn đề này; nhiều quy định đã được ban hành tại Vương quốc Anh và châu Âu thông qua Quy định chung về bảo vệ dữ liệu (GDPR). Tình hình tương tự cũng đang diễn ra tại Hoa Kỳ, nơi một số bang đã ban hành quy định, đặc biệt là California.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00014\" class=\"eng\">All social media and search engine websites use data management for machine and deep learning applications. Today there are major concerns related to the use of private data to perform analytics and support targeted sales or broadcast fake news to select customers. Being able to control the use of private data is essential so it does not get manipulated and end up being misused for various reasons. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"D\">Data compliance</span> is attempting to address this very problem and various regulations have already been put in place in the United Kingdom and Europe via the GDPR regulations. The same is happening in the United States, with regulations being put in place in some states including California in particular.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00014\" class=\"eng sub-en\">All social media and search engine websites use data management for machine and deep learning applications. Today there are major concerns related to the use of private data to perform analytics and support targeted sales or broadcast fake news to select customers. Being able to control the use of private data is essential so it does not get manipulated and end up being misused for various reasons. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"D\">Data compliance</span> is attempting to address this very problem and various regulations have already been put in place in the United Kingdom and Europe via the GDPR regulations. The same is happening in the United States, with regulations being put in place in some states including California in particular.</p><p id=\"para-00014-vn\" class=\"vn sub-vi\">Tất cả các trang mạng xã hội và công cụ tìm kiếm đều sử dụng quản lý dữ liệu cho các ứng dụng học máy và học sâu. Hiện nay, có những quan ngại lớn về việc sử dụng dữ liệu riêng tư để phân tích, hỗ trợ bán hàng có mục tiêu hoặc phát tán tin giả đến một nhóm khách hàng được lựa chọn. Việc kiểm soát cách sử dụng dữ liệu riêng tư là thiết yếu, nhằm ngăn dữ liệu bị thao túng và sử dụng sai mục đích vì nhiều lý do khác nhau. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"D\">Tuân thủ quy định về dữ liệu</span> nhằm giải quyết chính vấn đề này; nhiều quy định đã được ban hành tại Vương quốc Anh và châu Âu thông qua Quy định chung về bảo vệ dữ liệu (GDPR). Tình hình tương tự cũng đang diễn ra tại Hoa Kỳ, nơi một số bang đã ban hành quy định, đặc biệt là California.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "All social media and search engine websites use data management for machine and deep learning applications. Today there are major concerns related to the use of private data to perform analytics and support targeted sales or broadcast fake news to select customers. Being able to control the use of private data is essential so it does not get manipulated and end up being misused for various reasons. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"D\">Data compliance</span> is attempting to address this very problem and various regulations have already been put in place in the United Kingdom and Europe via the GDPR regulations. The same is happening in the United States, with regulations being put in place in some states including California in particular.",
+          "vi": "Tất cả các trang mạng xã hội và công cụ tìm kiếm đều sử dụng quản lý dữ liệu cho các ứng dụng học máy và học sâu. Hiện nay, có những quan ngại lớn về việc sử dụng dữ liệu riêng tư để phân tích, hỗ trợ bán hàng có mục tiêu hoặc phát tán tin giả đến một nhóm khách hàng được lựa chọn. Việc kiểm soát cách sử dụng dữ liệu riêng tư là thiết yếu, nhằm ngăn dữ liệu bị thao túng và sử dụng sai mục đích vì nhiều lý do khác nhau. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"D\">Tuân thủ quy định về dữ liệu</span> nhằm giải quyết chính vấn đề này; nhiều quy định đã được ban hành tại Vương quốc Anh và châu Âu thông qua Quy định chung về bảo vệ dữ liệu (GDPR). Tình hình tương tự cũng đang diễn ra tại Hoa Kỳ, nơi một số bang đã ban hành quy định, đặc biệt là California.",
+          "enClean": "All social media and search engine websites use data management for machine and deep learning applications. Today there are major concerns related to the use of private data to perform analytics and support targeted sales or broadcast fake news to select customers. Being able to control the use of private data is essential so it does not get manipulated and end up being misused for various reasons. Data compliance is attempting to address this very problem and various regulations have already been put in place in the United Kingdom and Europe via the GDPR regulations. The same is happening in the United States, with regulations being put in place in some states including California in particular.",
+          "viClean": "Tất cả các trang mạng xã hội và công cụ tìm kiếm đều sử dụng quản lý dữ liệu cho các ứng dụng học máy và học sâu. Hiện nay, có những quan ngại lớn về việc sử dụng dữ liệu riêng tư để phân tích, hỗ trợ bán hàng có mục tiêu hoặc phát tán tin giả đến một nhóm khách hàng được lựa chọn. Việc kiểm soát cách sử dụng dữ liệu riêng tư là thiết yếu, nhằm ngăn dữ liệu bị thao túng và sử dụng sai mục đích vì nhiều lý do khác nhau. Tuân thủ quy định về dữ liệu nhằm giải quyết chính vấn đề này; nhiều quy định đã được ban hành tại Vương quốc Anh và châu Âu thông qua Quy định chung về bảo vệ dữ liệu (GDPR). Tình hình tương tự cũng đang diễn ra tại Hoa Kỳ, nơi một số bang đã ban hành quy định, đặc biệt là California."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Analytics Process Model",
+      "vi": "Mô hình quy trình phân tích dữ liệu",
+      "enClean": "Analytics Process Model",
+      "viClean": "Mô hình quy trình phân tích dữ liệu"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "An <span data-type=\"term\" id=\"term-00031\" group-by=\"a\">analytics process model</span> provides a statistical analysis using a set of processes to solve system problems and find a new market opportunity. There are many sample applications for analyzing data such as risk analytics (e.g., credit scoring, fraud detection), marketing analytics (i.e., using data to evaluate the success of marketing strategies), response modeling (i.e., statistical platform to model the relationship between the customers’ responses and the predicted values), customer segmentation (i.e., dividing the customers into groups with each group sharing the same characteristics to improve the marketing strategy), recommender systems (i.e., a filtering system that provides suggestions for products based on customer rating), and text analytics (i.e., identifying a pattern to understand the data).",
+      "vi": "<span data-type=\"term\" id=\"term-00031\" group-by=\"a\">Mô hình quy trình phân tích dữ liệu</span> cung cấp phương pháp phân tích thống kê dựa trên một tập hợp các quy trình nhằm giải quyết các bài toán của hệ thống và tìm kiếm cơ hội thị trường mới. Có nhiều ứng dụng mẫu để phân tích dữ liệu, chẳng hạn như phân tích rủi ro (ví dụ: chấm điểm tín dụng, phát hiện gian lận), phân tích tiếp thị (tức là sử dụng dữ liệu để đánh giá mức độ thành công của các chiến lược tiếp thị), mô hình hóa phản hồi (tức là nền tảng thống kê dùng để mô hình hóa quan hệ giữa phản hồi của khách hàng và các giá trị dự đoán), phân khúc khách hàng (tức là chia khách hàng thành các nhóm, trong đó mỗi nhóm có chung đặc điểm, nhằm cải thiện chiến lược tiếp thị), hệ thống gợi ý (tức là hệ thống lọc đưa ra đề xuất sản phẩm dựa trên đánh giá của khách hàng) và phân tích văn bản (tức là xác định mẫu để hiểu dữ liệu).",
+      "enClean": "An analytics process model provides a statistical analysis using a set of processes to solve system problems and find a new market opportunity. There are many sample applications for analyzing data such as risk analytics (e.g., credit scoring, fraud detection), marketing analytics (i.e., using data to evaluate the success of marketing strategies), response modeling (i.e., statistical platform to model the relationship between the customers’ responses and the predicted values), customer segmentation (i.e., dividing the customers into groups with each group sharing the same characteristics to improve the marketing strategy), recommender systems (i.e., a filtering system that provides suggestions for products based on customer rating), and text analytics (i.e., identifying a pattern to understand the data).",
+      "viClean": "Mô hình quy trình phân tích dữ liệu cung cấp phương pháp phân tích thống kê dựa trên một tập hợp các quy trình nhằm giải quyết các bài toán của hệ thống và tìm kiếm cơ hội thị trường mới. Có nhiều ứng dụng mẫu để phân tích dữ liệu, chẳng hạn như phân tích rủi ro (ví dụ: chấm điểm tín dụng, phát hiện gian lận), phân tích tiếp thị (tức là sử dụng dữ liệu để đánh giá mức độ thành công của các chiến lược tiếp thị), mô hình hóa phản hồi (tức là nền tảng thống kê dùng để mô hình hóa quan hệ giữa phản hồi của khách hàng và các giá trị dự đoán), phân khúc khách hàng (tức là chia khách hàng thành các nhóm, trong đó mỗi nhóm có chung đặc điểm, nhằm cải thiện chiến lược tiếp thị), hệ thống gợi ý (tức là hệ thống lọc đưa ra đề xuất sản phẩm dựa trên đánh giá của khách hàng) và phân tích văn bản (tức là xác định mẫu để hiểu dữ liệu)."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Creating a viable data management infrastructure for analytics applications involves much more than just building a simple machine learning model. It requires an understanding of how all the parts of the enterprise’s ecosystem work together—where/how the data flows into the data team, the environment where the data are processed/transformed, the enterprise’s conventions for visualizing/presenting data, and how the model output will be converted as input for some other enterprise applications. The main goal is to build a process that is easy to maintain and where models are iterated on, the performance is reproducible, and a model’s output can be easily understood and visualized for other stakeholders so that they may make informed business decisions. Achieving those goals requires selecting the right tools as well as an understanding of what others in the industry are doing along with best practices. <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.25\">Figure 8.25</a> shows the three-stage process of the analytics process model, which we discuss next.",
+      "vi": "Việc xây dựng hạ tầng quản lý dữ liệu khả thi cho các ứng dụng phân tích dữ liệu đòi hỏi nhiều hơn việc chỉ tạo một mô hình học máy đơn giản. Công việc này đòi hỏi phải hiểu cách mọi thành phần trong hệ sinh thái của doanh nghiệp phối hợp với nhau: dữ liệu đi vào nhóm dữ liệu theo luồng nào và bằng cách nào; môi trường xử lý, chuyển đổi dữ liệu; quy ước của doanh nghiệp về trực quan hóa, trình bày dữ liệu; và cách đầu ra của mô hình được chuyển đổi thành đầu vào cho các ứng dụng khác của doanh nghiệp. Mục tiêu chính là xây dựng một quy trình dễ bảo trì, trong đó các mô hình được lặp lại và cải tiến, hiệu năng có thể tái lập, đồng thời đầu ra của mô hình có thể dễ dàng được các bên liên quan khác hiểu và trực quan hóa để đưa ra quyết định kinh doanh dựa trên thông tin đầy đủ. Để đạt được các mục tiêu đó, cần lựa chọn công cụ phù hợp, đồng thời hiểu những gì các đơn vị khác trong ngành đang thực hiện cũng như các thực hành tốt nhất. <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.25\">Hình 8.25</a> minh họa quy trình ba giai đoạn của mô hình quy trình phân tích dữ liệu, nội dung sẽ được trình bày tiếp theo.",
+      "enClean": "Creating a viable data management infrastructure for analytics applications involves much more than just building a simple machine learning model. It requires an understanding of how all the parts of the enterprise’s ecosystem work together—where/how the data flows into the data team, the environment where the data are processed/transformed, the enterprise’s conventions for visualizing/presenting data, and how the model output will be converted as input for some other enterprise applications. The main goal is to build a process that is easy to maintain and where models are iterated on, the performance is reproducible, and a model’s output can be easily understood and visualized for other stakeholders so that they may make informed business decisions. Achieving those goals requires selecting the right tools as well as an understanding of what others in the industry are doing along with best practices. Figure 8.25 shows the three-stage process of the analytics process model, which we discuss next.",
+      "viClean": "Việc xây dựng hạ tầng quản lý dữ liệu khả thi cho các ứng dụng phân tích dữ liệu đòi hỏi nhiều hơn việc chỉ tạo một mô hình học máy đơn giản. Công việc này đòi hỏi phải hiểu cách mọi thành phần trong hệ sinh thái của doanh nghiệp phối hợp với nhau: dữ liệu đi vào nhóm dữ liệu theo luồng nào và bằng cách nào; môi trường xử lý, chuyển đổi dữ liệu; quy ước của doanh nghiệp về trực quan hóa, trình bày dữ liệu; và cách đầu ra của mô hình được chuyển đổi thành đầu vào cho các ứng dụng khác của doanh nghiệp. Mục tiêu chính là xây dựng một quy trình dễ bảo trì, trong đó các mô hình được lặp lại và cải tiến, hiệu năng có thể tái lập, đồng thời đầu ra của mô hình có thể dễ dàng được các bên liên quan khác hiểu và trực quan hóa để đưa ra quyết định kinh doanh dựa trên thông tin đầy đủ. Để đạt được các mục tiêu đó, cần lựa chọn công cụ phù hợp, đồng thời hiểu những gì các đơn vị khác trong ngành đang thực hiện cũng như các thực hành tốt nhất. Hình 8.25 minh họa quy trình ba giai đoạn của mô hình quy trình phân tích dữ liệu, nội dung sẽ được trình bày tiếp theo."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-6-2.vi.webp",
+      "number": "8.25",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Mô hình quy trình phân tích dữ liệu gồm ba giai đoạn. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The three-stages of the analytics process model are shown. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Data Preprocessing",
+      "vi": "Tiền xử lý dữ liệu",
+      "enClean": "Data Preprocessing",
+      "viClean": "Tiền xử lý dữ liệu"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "To preprocess the data, a data scientist may use denormalizing, the merging process, sampling, exploratory analysis, missing values, and outlier detection and handling. The process of merging several normalized data tables into an aggregated, denormalized data table is called <span data-type=\"term\" id=\"term-00032\" group-by=\"d\">denormalizing</span>. The <span data-type=\"term\" id=\"term-00033\" group-by=\"m\">merging process</span> involves selecting information from different tables about a specific entity and then copying it to an aggregated table. Selecting a subset of historical data to build an analytical model is called <span data-type=\"term\" id=\"term-00034\" group-by=\"s\">sampling</span>. The process of summarizing and visualizing data for initial insight is called <span data-type=\"term\" id=\"term-00035\" group-by=\"e\">exploratory analysis</span>. Filling the empty field or deleting it involves resolving a <span data-type=\"term\" id=\"term-00036\" group-by=\"m\">missing value</span>. An <span data-type=\"term\" id=\"term-00037\" group-by=\"o\">outlier</span> is a value outside the population that should be detected in order to apply the handling process on it.",
+      "vi": "Để tiền xử lý dữ liệu, nhà khoa học dữ liệu có thể thực hiện phi chuẩn hóa, quá trình hợp nhất, lấy mẫu, phân tích khám phá, xử lý giá trị thiếu, cũng như phát hiện và xử lý giá trị ngoại lai. Quá trình hợp nhất một số bảng dữ liệu đã chuẩn hóa thành một bảng dữ liệu tổng hợp, phi chuẩn hóa được gọi là <span data-type=\"term\" id=\"term-00032\" group-by=\"d\">phi chuẩn hóa</span>. <span data-type=\"term\" id=\"term-00033\" group-by=\"m\">Quá trình hợp nhất</span> bao gồm việc chọn thông tin về một thực thể cụ thể từ các bảng khác nhau, sau đó sao chép thông tin đó vào một bảng tổng hợp. Việc chọn một tập con dữ liệu lịch sử để xây dựng mô hình phân tích được gọi là <span data-type=\"term\" id=\"term-00034\" group-by=\"s\">lấy mẫu</span>. Quá trình tóm tắt và trực quan hóa dữ liệu để có được những nhận định ban đầu được gọi là <span data-type=\"term\" id=\"term-00035\" group-by=\"e\">phân tích khám phá</span>. Việc điền vào trường trống hoặc xóa trường đó là cách xử lý <span data-type=\"term\" id=\"term-00036\" group-by=\"m\">giá trị thiếu</span>. <span data-type=\"term\" id=\"term-00037\" group-by=\"o\">Giá trị ngoại lai</span> là một giá trị nằm ngoài phạm vi của tập hợp; cần phát hiện giá trị này để áp dụng quy trình xử lý phù hợp.",
+      "enClean": "To preprocess the data, a data scientist may use denormalizing, the merging process, sampling, exploratory analysis, missing values, and outlier detection and handling. The process of merging several normalized data tables into an aggregated, denormalized data table is called denormalizing. The merging process involves selecting information from different tables about a specific entity and then copying it to an aggregated table. Selecting a subset of historical data to build an analytical model is called sampling. The process of summarizing and visualizing data for initial insight is called exploratory analysis. Filling the empty field or deleting it involves resolving a missing value. An outlier is a value outside the population that should be detected in order to apply the handling process on it.",
+      "viClean": "Để tiền xử lý dữ liệu, nhà khoa học dữ liệu có thể thực hiện phi chuẩn hóa, quá trình hợp nhất, lấy mẫu, phân tích khám phá, xử lý giá trị thiếu, cũng như phát hiện và xử lý giá trị ngoại lai. Quá trình hợp nhất một số bảng dữ liệu đã chuẩn hóa thành một bảng dữ liệu tổng hợp, phi chuẩn hóa được gọi là phi chuẩn hóa. Quá trình hợp nhất bao gồm việc chọn thông tin về một thực thể cụ thể từ các bảng khác nhau, sau đó sao chép thông tin đó vào một bảng tổng hợp. Việc chọn một tập con dữ liệu lịch sử để xây dựng mô hình phân tích được gọi là lấy mẫu. Quá trình tóm tắt và trực quan hóa dữ liệu để có được những nhận định ban đầu được gọi là phân tích khám phá. Việc điền vào trường trống hoặc xóa trường đó là cách xử lý giá trị thiếu. Giá trị ngoại lai là một giá trị nằm ngoài phạm vi của tập hợp; cần phát hiện giá trị này để áp dụng quy trình xử lý phù hợp."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Types of Analytics",
+      "vi": "Các loại phân tích dữ liệu",
+      "enClean": "Types of Analytics",
+      "viClean": "Các loại phân tích dữ liệu"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "After finishing the preprocessing, the analytic step will start (<a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 8.26\">Figure 8.26</a>). This step aims to extract a decision model from the preprocessed data. To build such a model, there are many models, such as predictive analytics, evaluating predictive models, descriptive analytics, and social network analytics.",
+      "vi": "Sau khi hoàn tất tiền xử lý, bước phân tích sẽ bắt đầu (<a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 8.26\">Hình 8.26</a>). Bước này nhằm trích xuất mô hình ra quyết định từ dữ liệu đã qua tiền xử lý. Có nhiều loại mô hình có thể được xây dựng, chẳng hạn như mô hình phân tích dự báo, mô hình đánh giá dự báo, mô hình phân tích mô tả và mô hình phân tích mạng xã hội.",
+      "enClean": "After finishing the preprocessing, the analytic step will start (Figure 8.26). This step aims to extract a decision model from the preprocessed data. To build such a model, there are many models, such as predictive analytics, evaluating predictive models, descriptive analytics, and social network analytics.",
+      "viClean": "Sau khi hoàn tất tiền xử lý, bước phân tích sẽ bắt đầu (Hình 8.26). Bước này nhằm trích xuất mô hình ra quyết định từ dữ liệu đã qua tiền xử lý. Có nhiều loại mô hình có thể được xây dựng, chẳng hạn như mô hình phân tích dự báo, mô hình đánh giá dự báo, mô hình phân tích mô tả và mô hình phân tích mạng xã hội."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-6-3.vi.webp",
+      "number": "8.26",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Có thể sử dụng nhiều kỹ thuật để phân tích dữ liệu nhằm đưa ra quyết định kinh doanh. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Many techniques can be used to analyze data in order to make a business decision. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Predicting the target measure of interest using regression (e.g., linear regression, logistic regression) and classification (e.g., decision trees) is <span data-type=\"term\" id=\"term-00038\" group-by=\"p\">predictive analysis</span>. Evaluating predictive models splits up the dataset with specific performance measures. Patterns of customer behavior (e.g., association rules, sequence rules, and clustering) are considered <span data-type=\"term\" id=\"term-00039\" group-by=\"d\">descriptive analytics</span>.",
+      "vi": "Việc dự đoán đại lượng đích cần quan tâm bằng hồi quy (ví dụ: hồi quy tuyến tính, hồi quy logistic) và phân loại (ví dụ: cây quyết định) được gọi là <span data-type=\"term\" id=\"term-00038\" group-by=\"p\">phân tích dự báo</span>. Đánh giá mô hình dự báo bao gồm việc chia tập dữ liệu theo các thước đo hiệu năng cụ thể. Các mẫu hành vi của khách hàng (ví dụ: luật kết hợp, luật tuần tự và phân cụm) được xem là <span data-type=\"term\" id=\"term-00039\" group-by=\"d\">phân tích mô tả</span>.",
+      "enClean": "Predicting the target measure of interest using regression (e.g., linear regression, logistic regression) and classification (e.g., decision trees) is predictive analysis. Evaluating predictive models splits up the dataset with specific performance measures. Patterns of customer behavior (e.g., association rules, sequence rules, and clustering) are considered descriptive analytics.",
+      "viClean": "Việc dự đoán đại lượng đích cần quan tâm bằng hồi quy (ví dụ: hồi quy tuyến tính, hồi quy logistic) và phân loại (ví dụ: cây quyết định) được gọi là phân tích dự báo. Đánh giá mô hình dự báo bao gồm việc chia tập dữ liệu theo các thước đo hiệu năng cụ thể. Các mẫu hành vi của khách hàng (ví dụ: luật kết hợp, luật tuần tự và phân cụm) được xem là phân tích mô tả."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Các vấn đề toàn cầu trong công nghệ",
+      "titleEn": "Global Issues in Technology",
+      "subtitleVi": "Phân tích dự báo",
+      "subtitleEn": "Predictive Analytics",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00020-vn\" class=\"vn\">Phân tích dự báo là tập hợp các kỹ thuật sử dụng dữ liệu, thống kê và học máy để đưa ra dự đoán về các sự kiện và/hoặc hành vi trong tương lai. Những dự đoán này cần dựa trên dữ liệu chính xác và không thiên lệch để tạo ra giá trị. Khi chuyển sang công nghệ trí tuệ nhân tạo tạo sinh (GenAI), sử dụng dữ liệu hiện có để tạo ra <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"l\">mô hình ngôn ngữ lớn</span>, các vấn đề liên quan đến khả năng sử dụng dữ liệu thiên lệch để huấn luyện những mô hình này đang trở nên cấp thiết. Nghiên cứu gần đây tập trung vào tính công bằng trong các quyết định của mô hình được huấn luyện bằng dữ liệu thiên lệch, đồng thời nghiên cứu thiết kế các phương pháp tăng tính minh bạch của quá trình ra quyết định tự động để dễ dàng phát hiện và “khắc phục” các vấn đề thiên lệch bằng cách loại bỏ chúng.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00020\" class=\"eng\">Predictive analytics is a set of techniques that uses data, statistics, and machine learning to make predictions about future events and/or behaviors. These predictions rely on data being accurate and unbiased to provide value. As we move toward generative artificial intelligence (GenAI) technology that makes use of existing data to create <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"l\">large language models</span>, issues associated with the possibility of using biased data to train these models are becoming critical. Recent research is focusing on fairness in the decisions taken by models trained with biased data, and on designing methods to increase the transparency of automated decision-making processes so that possible bias issues may be easily spotted and “fixed” by removing bias.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00020\" class=\"eng sub-en\">Predictive analytics is a set of techniques that uses data, statistics, and machine learning to make predictions about future events and/or behaviors. These predictions rely on data being accurate and unbiased to provide value. As we move toward generative artificial intelligence (GenAI) technology that makes use of existing data to create <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"l\">large language models</span>, issues associated with the possibility of using biased data to train these models are becoming critical. Recent research is focusing on fairness in the decisions taken by models trained with biased data, and on designing methods to increase the transparency of automated decision-making processes so that possible bias issues may be easily spotted and “fixed” by removing bias.</p><p id=\"para-00020-vn\" class=\"vn sub-vi\">Phân tích dự báo là tập hợp các kỹ thuật sử dụng dữ liệu, thống kê và học máy để đưa ra dự đoán về các sự kiện và/hoặc hành vi trong tương lai. Những dự đoán này cần dựa trên dữ liệu chính xác và không thiên lệch để tạo ra giá trị. Khi chuyển sang công nghệ trí tuệ nhân tạo tạo sinh (GenAI), sử dụng dữ liệu hiện có để tạo ra <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"l\">mô hình ngôn ngữ lớn</span>, các vấn đề liên quan đến khả năng sử dụng dữ liệu thiên lệch để huấn luyện những mô hình này đang trở nên cấp thiết. Nghiên cứu gần đây tập trung vào tính công bằng trong các quyết định của mô hình được huấn luyện bằng dữ liệu thiên lệch, đồng thời nghiên cứu thiết kế các phương pháp tăng tính minh bạch của quá trình ra quyết định tự động để dễ dàng phát hiện và “khắc phục” các vấn đề thiên lệch bằng cách loại bỏ chúng.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Predictive analytics is a set of techniques that uses data, statistics, and machine learning to make predictions about future events and/or behaviors. These predictions rely on data being accurate and unbiased to provide value. As we move toward generative artificial intelligence (GenAI) technology that makes use of existing data to create <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"l\">large language models</span>, issues associated with the possibility of using biased data to train these models are becoming critical. Recent research is focusing on fairness in the decisions taken by models trained with biased data, and on designing methods to increase the transparency of automated decision-making processes so that possible bias issues may be easily spotted and “fixed” by removing bias.",
+          "vi": "Phân tích dự báo là tập hợp các kỹ thuật sử dụng dữ liệu, thống kê và học máy để đưa ra dự đoán về các sự kiện và/hoặc hành vi trong tương lai. Những dự đoán này cần dựa trên dữ liệu chính xác và không thiên lệch để tạo ra giá trị. Khi chuyển sang công nghệ trí tuệ nhân tạo tạo sinh (GenAI), sử dụng dữ liệu hiện có để tạo ra <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"l\">mô hình ngôn ngữ lớn</span>, các vấn đề liên quan đến khả năng sử dụng dữ liệu thiên lệch để huấn luyện những mô hình này đang trở nên cấp thiết. Nghiên cứu gần đây tập trung vào tính công bằng trong các quyết định của mô hình được huấn luyện bằng dữ liệu thiên lệch, đồng thời nghiên cứu thiết kế các phương pháp tăng tính minh bạch của quá trình ra quyết định tự động để dễ dàng phát hiện và “khắc phục” các vấn đề thiên lệch bằng cách loại bỏ chúng.",
+          "enClean": "Predictive analytics is a set of techniques that uses data, statistics, and machine learning to make predictions about future events and/or behaviors. These predictions rely on data being accurate and unbiased to provide value. As we move toward generative artificial intelligence (GenAI) technology that makes use of existing data to create large language models, issues associated with the possibility of using biased data to train these models are becoming critical. Recent research is focusing on fairness in the decisions taken by models trained with biased data, and on designing methods to increase the transparency of automated decision-making processes so that possible bias issues may be easily spotted and “fixed” by removing bias.",
+          "viClean": "Phân tích dự báo là tập hợp các kỹ thuật sử dụng dữ liệu, thống kê và học máy để đưa ra dự đoán về các sự kiện và/hoặc hành vi trong tương lai. Những dự đoán này cần dựa trên dữ liệu chính xác và không thiên lệch để tạo ra giá trị. Khi chuyển sang công nghệ trí tuệ nhân tạo tạo sinh (GenAI), sử dụng dữ liệu hiện có để tạo ra mô hình ngôn ngữ lớn, các vấn đề liên quan đến khả năng sử dụng dữ liệu thiên lệch để huấn luyện những mô hình này đang trở nên cấp thiết. Nghiên cứu gần đây tập trung vào tính công bằng trong các quyết định của mô hình được huấn luyện bằng dữ liệu thiên lệch, đồng thời nghiên cứu thiết kế các phương pháp tăng tính minh bạch của quá trình ra quyết định tự động để dễ dàng phát hiện và “khắc phục” các vấn đề thiên lệch bằng cách loại bỏ chúng."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Postprocessing of Analytical Models",
+      "vi": "Hậu xử lý các mô hình phân tích",
+      "enClean": "Postprocessing of Analytical Models",
+      "viClean": "Hậu xử lý các mô hình phân tích"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "The last step is the postprocessing step, and the first activities in this step are interpretation and validation. Business experts validate the data and detect any unknown pattern. In addition, sensitivity analysis takes place in postprocessing to verify the robustness of the created model. After that, experts approve the deployment of the model and the production activity can start. Finally, the expert applies the backtesting activity to be sure the model produces the correct output.",
+      "vi": "Bước cuối cùng là hậu xử lý; các hoạt động đầu tiên trong bước này là diễn giải và thẩm định. Các chuyên gia kinh doanh thẩm định dữ liệu và phát hiện những mẫu chưa biết. Ngoài ra, phân tích độ nhạy được thực hiện trong giai đoạn hậu xử lý để xác minh độ vững chắc của mô hình đã tạo. Sau đó, các chuyên gia phê duyệt việc triển khai mô hình và hoạt động đưa vào sản xuất có thể bắt đầu. Cuối cùng, chuyên gia tiến hành kiểm thử ngược để bảo đảm mô hình tạo ra đầu ra chính xác.",
+      "enClean": "The last step is the postprocessing step, and the first activities in this step are interpretation and validation. Business experts validate the data and detect any unknown pattern. In addition, sensitivity analysis takes place in postprocessing to verify the robustness of the created model. After that, experts approve the deployment of the model and the production activity can start. Finally, the expert applies the backtesting activity to be sure the model produces the correct output.",
+      "viClean": "Bước cuối cùng là hậu xử lý; các hoạt động đầu tiên trong bước này là diễn giải và thẩm định. Các chuyên gia kinh doanh thẩm định dữ liệu và phát hiện những mẫu chưa biết. Ngoài ra, phân tích độ nhạy được thực hiện trong giai đoạn hậu xử lý để xác minh độ vững chắc của mô hình đã tạo. Sau đó, các chuyên gia phê duyệt việc triển khai mô hình và hoạt động đưa vào sản xuất có thể bắt đầu. Cuối cùng, chuyên gia tiến hành kiểm thử ngược để bảo đảm mô hình tạo ra đầu ra chính xác."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Evaluating Analytics",
+      "vi": "Đánh giá hoạt động phân tích",
+      "enClean": "Evaluating Analytics",
+      "viClean": "Đánh giá hoạt động phân tích"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "Analytics models should solve the business problem for which it was developed (business relevance) and should be acceptable statically (statistical performance and validity). The analytical model should be understandable to the decision-maker (interpretability) and operationally efficient. Measuring the model performance uses TCO and ROI. The <span data-type=\"term\" id=\"term-00041\" group-by=\"t\">total cost of ownership (TCO)</span> represents the cost of owning and operating the analytical model over time. The calculation of <span data-type=\"term\" id=\"term-00042\" group-by=\"r\">return on investment (ROI)</span> determines the ratio of net profits divided by the investment of resources.",
+      "vi": "Các mô hình phân tích cần giải quyết bài toán kinh doanh mà chúng được phát triển để xử lý (mức độ phù hợp với kinh doanh) và cần được chấp nhận về mặt thống kê (hiệu năng và tính hợp lệ thống kê). Mô hình phân tích cần dễ hiểu đối với người ra quyết định (khả năng diễn giải) và có hiệu quả về mặt vận hành. Hiệu năng của mô hình được đo bằng TCO và ROI. <span data-type=\"term\" id=\"term-00041\" group-by=\"t\">Tổng chi phí sở hữu (TCO)</span> là chi phí sở hữu và vận hành mô hình phân tích theo thời gian. Việc tính <span data-type=\"term\" id=\"term-00042\" group-by=\"r\">tỷ suất hoàn vốn (ROI)</span> xác định tỷ lệ giữa lợi nhuận ròng và khoản đầu tư tài nguyên.",
+      "enClean": "Analytics models should solve the business problem for which it was developed (business relevance) and should be acceptable statically (statistical performance and validity). The analytical model should be understandable to the decision-maker (interpretability) and operationally efficient. Measuring the model performance uses TCO and ROI. The total cost of ownership (TCO) represents the cost of owning and operating the analytical model over time. The calculation of return on investment (ROI) determines the ratio of net profits divided by the investment of resources.",
+      "viClean": "Các mô hình phân tích cần giải quyết bài toán kinh doanh mà chúng được phát triển để xử lý (mức độ phù hợp với kinh doanh) và cần được chấp nhận về mặt thống kê (hiệu năng và tính hợp lệ thống kê). Mô hình phân tích cần dễ hiểu đối với người ra quyết định (khả năng diễn giải) và có hiệu quả về mặt vận hành. Hiệu năng của mô hình được đo bằng TCO và ROI. Tổng chi phí sở hữu (TCO) là chi phí sở hữu và vận hành mô hình phân tích theo thời gian. Việc tính tỷ suất hoàn vốn (ROI) xác định tỷ lệ giữa lợi nhuận ròng và khoản đầu tư tài nguyên."
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Hãy suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Học máy",
+      "subtitleEn": "Machine Learning",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00023-vn\" class=\"vn\">Bạn được cung cấp một tập dữ liệu về các bệnh nhân mắc một bệnh lý cụ thể và được yêu cầu xây dựng mô hình dự đoán có thể dùng để đánh giá việc xét nghiệm những người mới nhằm xác định họ có mắc bệnh lý này hay không.</p> <p id=\"para-00025-vn\" class=\"vn\">Bạn sẽ sử dụng học máy nông hay học sâu để giải quyết bài toán này? Hãy giải thích về tập dữ liệu và logic bạn dùng để giải quyết bài toán chăm sóc sức khỏe.</p> <!--<para id=\"para-00026\">[Answer: Student answers may vary but should point to shallow learning.]</para>--> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00023\" class=\"eng\">You are given a dataset that pertains to hospital patients affected with a particular condition and you are asked to create a predictive model that could be used to assess testing new individuals for this condition.</p> <p id=\"para-00025\" class=\"eng\">Would you use shallow or deep machine learning to solve this problem? Explain your dataset and logic for solving the health-care problem.</p> <!--<para id=\"para-00026\">[Answer: Student answers may vary but should point to shallow learning.]</para>--> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00023\" class=\"eng sub-en\">You are given a dataset that pertains to hospital patients affected with a particular condition and you are asked to create a predictive model that could be used to assess testing new individuals for this condition.</p><p id=\"para-00023-vn\" class=\"vn sub-vi\">Bạn được cung cấp một tập dữ liệu về các bệnh nhân mắc một bệnh lý cụ thể và được yêu cầu xây dựng mô hình dự đoán có thể dùng để đánh giá việc xét nghiệm những người mới nhằm xác định họ có mắc bệnh lý này hay không.</p> <p id=\"para-00025\" class=\"eng sub-en\">Would you use shallow or deep machine learning to solve this problem? Explain your dataset and logic for solving the health-care problem.</p><p id=\"para-00025-vn\" class=\"vn sub-vi\">Bạn sẽ sử dụng học máy nông hay học sâu để giải quyết bài toán này? Hãy giải thích về tập dữ liệu và logic bạn dùng để giải quyết bài toán chăm sóc sức khỏe.</p> <!--<para id=\"para-00026\">[Answer: Student answers may vary but should point to shallow learning.]</para>--> </div></section>",
+      "paragraphs": [
+        {
+          "en": "You are given a dataset that pertains to hospital patients affected with a particular condition and you are asked to create a predictive model that could be used to assess testing new individuals for this condition.",
+          "vi": "Bạn được cung cấp một tập dữ liệu về các bệnh nhân mắc một bệnh lý cụ thể và được yêu cầu xây dựng mô hình dự đoán có thể dùng để đánh giá việc xét nghiệm những người mới nhằm xác định họ có mắc bệnh lý này hay không.",
+          "enClean": "You are given a dataset that pertains to hospital patients affected with a particular condition and you are asked to create a predictive model that could be used to assess testing new individuals for this condition.",
+          "viClean": "Bạn được cung cấp một tập dữ liệu về các bệnh nhân mắc một bệnh lý cụ thể và được yêu cầu xây dựng mô hình dự đoán có thể dùng để đánh giá việc xét nghiệm những người mới nhằm xác định họ có mắc bệnh lý này hay không."
+        },
+        {
+          "en": "Would you use shallow or deep machine learning to solve this problem? Explain your dataset and logic for solving the health-care problem.",
+          "vi": "Bạn sẽ sử dụng học máy nông hay học sâu để giải quyết bài toán này? Hãy giải thích về tập dữ liệu và logic bạn dùng để giải quyết bài toán chăm sóc sức khỏe.",
+          "enClean": "Would you use shallow or deep machine learning to solve this problem? Explain your dataset and logic for solving the health-care problem.",
+          "viClean": "Bạn sẽ sử dụng học máy nông hay học sâu để giải quyết bài toán này? Hãy giải thích về tập dữ liệu và logic bạn dùng để giải quyết bài toán chăm sóc sức khỏe."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Big Data Analytics Khungs for Shallow Machine Learning",
+      "vi": "Khung phân tích dữ liệu lớn cho học máy nông",
+      "enClean": "Big Data Analytics Khungs for Shallow Machine Learning",
+      "viClean": "Khung phân tích dữ liệu lớn cho học máy nông"
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Big data analytics creates a model from a set of data, and to learn from the data, we need machine learning (ML) algorithms. This section discusses <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"M\">MapReduce</span>, Hadoop khung, SQL on Hadoop, Apache Spark khung, streaming big data analytics, on-premises versus cloud solutions, and searching unstructured data and enterprise search.",
+      "vi": "Phân tích dữ liệu lớn tạo ra mô hình từ một tập dữ liệu; để học từ dữ liệu, chúng ta cần các thuật toán học máy (ML). Mục này thảo luận về <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"M\">MapReduce</span>, khung Hadoop, SQL trên Hadoop, khung Apache Spark, phân tích dữ liệu lớn dạng luồng, các giải pháp tại chỗ so với trên đám mây, cũng như tìm kiếm dữ liệu phi cấu trúc và tìm kiếm doanh nghiệp.",
+      "enClean": "Big data analytics creates a model from a set of data, and to learn from the data, we need machine learning (ML) algorithms. This section discusses MapReduce, Hadoop khung, SQL on Hadoop, Apache Spark khung, streaming big data analytics, on-premises versus cloud solutions, and searching unstructured data and enterprise search.",
+      "viClean": "Phân tích dữ liệu lớn tạo ra mô hình từ một tập dữ liệu; để học từ dữ liệu, chúng ta cần các thuật toán học máy (ML). Mục này thảo luận về MapReduce, khung Hadoop, SQL trên Hadoop, khung Apache Spark, phân tích dữ liệu lớn dạng luồng, các giải pháp tại chỗ so với trên đám mây, cũng như tìm kiếm dữ liệu phi cấu trúc và tìm kiếm doanh nghiệp."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "MapReduce",
+      "vi": "MapReduce",
+      "enClean": "MapReduce",
+      "viClean": "MapReduce"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "MapReduce is a two-step computational approach for processing large (multiterabyte or greater) datasets distributed across large clusters of commodity hardware in a reliable, fault-tolerant way (<a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.27\">Figure 8.27</a>). The first step is distributing data across multiple computers (Map) with each performing a computation on its slice of the data in parallel. The next step combines those results in a pair-wise manner (Reduce).",
+      "vi": "MapReduce là một phương pháp tính toán gồm hai bước, dùng để xử lý các tập dữ liệu lớn (từ nhiều terabyte trở lên) được phân tán trên các cụm máy tính lớn sử dụng phần cứng phổ thông, theo cách đáng tin cậy và có khả năng chịu lỗi (<a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.27\">Hình 8.27</a>). Bước đầu tiên là phân phối dữ liệu trên nhiều máy tính (Map), mỗi máy tính thực hiện song song phép tính trên phần dữ liệu được giao. Bước tiếp theo kết hợp các kết quả đó theo từng cặp (Reduce).",
+      "enClean": "MapReduce is a two-step computational approach for processing large (multiterabyte or greater) datasets distributed across large clusters of commodity hardware in a reliable, fault-tolerant way (Figure 8.27). The first step is distributing data across multiple computers (Map) with each performing a computation on its slice of the data in parallel. The next step combines those results in a pair-wise manner (Reduce).",
+      "viClean": "MapReduce là một phương pháp tính toán gồm hai bước, dùng để xử lý các tập dữ liệu lớn (từ nhiều terabyte trở lên) được phân tán trên các cụm máy tính lớn sử dụng phần cứng phổ thông, theo cách đáng tin cậy và có khả năng chịu lỗi (Hình 8.27). Bước đầu tiên là phân phối dữ liệu trên nhiều máy tính (Map), mỗi máy tính thực hiện song song phép tính trên phần dữ liệu được giao. Bước tiếp theo kết hợp các kết quả đó theo từng cặp (Reduce)."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-6-4.vi.webp",
+      "number": "8.27",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Sau giai đoạn đầu vào dữ liệu, Map sẽ chạy trước, tiếp đến là Reduce để tạo ra đầu ra. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "After the data input stage, Map will start then Reduce to produce the output. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Hadoop Khung",
+      "vi": "Khung Hadoop",
+      "enClean": "Hadoop Khung",
+      "viClean": "Khung Hadoop"
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00044\" group-by=\"H\">Hadoop</span> is distributed data infrastructures that leverage clusters to store and process massive amounts of data. An open-source software khung used for distributed storage and processing of big datasets can be set up over a cluster of computers built from normal, commodity <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00045\" group-by=\"h\">hardware</span>. Many vendors such as Amazon, Cloudera, Dell, Oracle, and Microsoft offer their implementation of a Hadoop stack.",
+      "vi": "<span data-type=\"term\" id=\"term-00044\" group-by=\"H\">Hadoop</span> là hạ tầng dữ liệu phân tán, tận dụng các cụm máy tính để lưu trữ và xử lý khối lượng dữ liệu khổng lồ. Đây là một khung mã nguồn mở dùng để lưu trữ phân tán và xử lý các tập dữ liệu lớn; khung này có thể được thiết lập trên một cụm máy tính được xây dựng từ phần cứng phổ thông. Nhiều nhà cung cấp như Amazon, Cloudera, Dell, Oracle và Microsoft cung cấp cách triển khai ngăn xếp Hadoop của riêng họ.",
+      "enClean": "Hadoop is distributed data infrastructures that leverage clusters to store and process massive amounts of data. An open-source software khung used for distributed storage and processing of big datasets can be set up over a cluster of computers built from normal, commodity hardware. Many vendors such as Amazon, Cloudera, Dell, Oracle, and Microsoft offer their implementation of a Hadoop stack.",
+      "viClean": "Hadoop là hạ tầng dữ liệu phân tán, tận dụng các cụm máy tính để lưu trữ và xử lý khối lượng dữ liệu khổng lồ. Đây là một khung mã nguồn mở dùng để lưu trữ phân tán và xử lý các tập dữ liệu lớn; khung này có thể được thiết lập trên một cụm máy tính được xây dựng từ phần cứng phổ thông. Nhiều nhà cung cấp như Amazon, Cloudera, Dell, Oracle và Microsoft cung cấp cách triển khai ngăn xếp Hadoop của riêng họ."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "Hadoop leverages distribution and consists of three main components:",
+      "vi": "Hadoop tận dụng tính phân tán và gồm ba thành phần chính:",
+      "enClean": "Hadoop leverages distribution and consists of three main components:",
+      "viClean": "Hadoop tận dụng tính phân tán và gồm ba thành phần chính:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Hệ thống tập tin phân tán Hadoop (HDFS): Cách lưu trữ và theo dõi dữ liệu trên nhiều ổ đĩa cứng vật lý được phân tán</li> <li class=\"vn\">MapReduce: Khung xử lý dữ liệu trên các bộ xử lý phân tán</li> <li class=\"vn\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"Y\">Yet Another Resource Negotiator (YARN)</span>: Khung quản lý cụm máy tính, điều phối việc phân phối mức sử dụng CPU, bộ nhớ và cấp phát băng thông mạng giữa các máy tính phân tán</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">Hadoop Distributed File System (HDFS): A way to store and keep track of data across multiple (distributed) physical hard drives</li> <li class=\"eng\">MapReduce: A khung for processing data across distributed processors</li> <li class=\"eng\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"Y\">Yet Another Resource Negotiator (YARN)</span>: A cluster management khung that orchestrates the distribution of CPU usage, memory, and network bandwidth allocation across distributed computers</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Hadoop Distributed File System (HDFS): A way to store and keep track of data across multiple (distributed) physical hard drives</li><li class=\"vn sub-vi\">Hệ thống tập tin phân tán Hadoop (HDFS): Cách lưu trữ và theo dõi dữ liệu trên nhiều ổ đĩa cứng vật lý được phân tán</li> <li class=\"eng sub-en\">MapReduce: A khung for processing data across distributed processors</li><li class=\"vn sub-vi\">MapReduce: Khung xử lý dữ liệu trên các bộ xử lý phân tán</li> <li class=\"eng sub-en\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"Y\">Yet Another Resource Negotiator (YARN)</span>: A cluster management khung that orchestrates the distribution of CPU usage, memory, and network bandwidth allocation across distributed computers</li><li class=\"vn sub-vi\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"Y\">Yet Another Resource Negotiator (YARN)</span>: Khung quản lý cụm máy tính, điều phối việc phân phối mức sử dụng CPU, bộ nhớ và cấp phát băng thông mạng giữa các máy tính phân tán</li> </ul>",
+      "items": [
+        {
+          "en": "Hadoop Distributed File System (HDFS): A way to store and keep track of data across multiple (distributed) physical hard drives",
+          "vi": "Hệ thống tập tin phân tán Hadoop (HDFS): Cách lưu trữ và theo dõi dữ liệu trên nhiều ổ đĩa cứng vật lý được phân tán"
+        },
+        {
+          "en": "MapReduce: A khung for processing data across distributed processors",
+          "vi": "MapReduce: Khung xử lý dữ liệu trên các bộ xử lý phân tán"
+        },
+        {
+          "en": "Yet Another Resource Negotiator (YARN): A cluster management khung that orchestrates the distribution of CPU usage, memory, and network bandwidth allocation across distributed computers",
+          "vi": "Yet Another Resource Negotiator (YARN): Khung quản lý cụm máy tính, điều phối việc phân phối mức sử dụng CPU, bộ nhớ và cấp phát băng thông mạng giữa các máy tính phân tán"
+        }
+      ]
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "Hadoop is built for iterative computations. It scans massive amounts of data in a single operation from disk, distributes the processing across multiple nodes, and stores the results back on disk. Hadoop is typically used to generate complex analytics models or high-volume data storage applications, such as retrospective and predictive analytics that involve analyzing past data to identify trends, machine learning and pattern matching that involve using algorithms to automatically identify patterns and trends in data, customer segmentation and churn analysis that involve dividing customers into groups based on shared characteristics or behaviors and using this information to better understand their needs and preferences, and active archives that involve storing data in a way that allows it to be easily accessed and used for analytics purposes.",
+      "vi": "Hadoop được xây dựng để thực hiện các phép tính lặp. Hệ thống quét lượng dữ liệu khổng lồ trên đĩa trong một thao tác duy nhất, phân phối quá trình xử lý trên nhiều nút và lưu kết quả trở lại đĩa. Hadoop thường được dùng để tạo các mô hình phân tích phức tạp hoặc các ứng dụng lưu trữ dữ liệu có khối lượng lớn, chẳng hạn như phân tích hồi cứu và phân tích dự báo, trong đó dữ liệu quá khứ được phân tích để xác định xu hướng; học máy và so khớp mẫu, trong đó các thuật toán được sử dụng để tự động xác định mẫu và xu hướng trong dữ liệu; phân khúc khách hàng và phân tích tình trạng rời bỏ, trong đó khách hàng được chia thành các nhóm dựa trên đặc điểm hoặc hành vi chung, rồi sử dụng thông tin này để hiểu rõ hơn nhu cầu và sở thích của họ; và kho lưu trữ dữ liệu hoạt động, trong đó dữ liệu được lưu theo cách cho phép dễ dàng truy cập và sử dụng cho mục đích phân tích.",
+      "enClean": "Hadoop is built for iterative computations. It scans massive amounts of data in a single operation from disk, distributes the processing across multiple nodes, and stores the results back on disk. Hadoop is typically used to generate complex analytics models or high-volume data storage applications, such as retrospective and predictive analytics that involve analyzing past data to identify trends, machine learning and pattern matching that involve using algorithms to automatically identify patterns and trends in data, customer segmentation and churn analysis that involve dividing customers into groups based on shared characteristics or behaviors and using this information to better understand their needs and preferences, and active archives that involve storing data in a way that allows it to be easily accessed and used for analytics purposes.",
+      "viClean": "Hadoop được xây dựng để thực hiện các phép tính lặp. Hệ thống quét lượng dữ liệu khổng lồ trên đĩa trong một thao tác duy nhất, phân phối quá trình xử lý trên nhiều nút và lưu kết quả trở lại đĩa. Hadoop thường được dùng để tạo các mô hình phân tích phức tạp hoặc các ứng dụng lưu trữ dữ liệu có khối lượng lớn, chẳng hạn như phân tích hồi cứu và phân tích dự báo, trong đó dữ liệu quá khứ được phân tích để xác định xu hướng; học máy và so khớp mẫu, trong đó các thuật toán được sử dụng để tự động xác định mẫu và xu hướng trong dữ liệu; phân khúc khách hàng và phân tích tình trạng rời bỏ, trong đó khách hàng được chia thành các nhóm dựa trên đặc điểm hoặc hành vi chung, rồi sử dụng thông tin này để hiểu rõ hơn nhu cầu và sở thích của họ; và kho lưu trữ dữ liệu hoạt động, trong đó dữ liệu được lưu theo cách cho phép dễ dàng truy cập và sử dụng cho mục đích phân tích."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "SQL on Hadoop",
+      "vi": "SQL trên Hadoop",
+      "enClean": "SQL on Hadoop",
+      "viClean": "SQL trên Hadoop"
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "Because of the complexity of MapReduce in a database query, many industries create other solutions. In 2007, Hadoop included the first version of Hbase as a data storage platform. HBase offers a simplified structure and query language for big data. Similar to an RDBMS, HBase organizes data in tables with rows and columns. Yahoo developed <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00047\" group-by=\"P\">Pig</span>, which is a high-level platform for creating programs that run on Hadoop, and its language is Pig Latin, which uses MapReduce underneath. It somewhat resembles the querying facilities of SQL. Facebook developed Hive, which is a data warehouse solution offering SQL querying facilities on top of Hadoop. It converts SQL-like queries to a MapReduce pipeline. It also offers a JDBC and ODBC interface and can run on top of HDFS as well as other file systems.",
+      "vi": "Do MapReduce có độ phức tạp cao khi dùng trong truy vấn cơ sở dữ liệu, nhiều ngành đã tạo ra các giải pháp khác. Năm 2007, Hadoop tích hợp phiên bản đầu tiên của HBase làm nền tảng lưu trữ dữ liệu. HBase cung cấp cấu trúc và ngôn ngữ truy vấn đơn giản hóa cho dữ liệu lớn. Tương tự hệ quản trị cơ sở dữ liệu quan hệ, HBase tổ chức dữ liệu thành các bảng gồm hàng và cột. Yahoo phát triển <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00047\" group-by=\"P\">Pig</span>, một nền tảng bậc cao để tạo các chương trình chạy trên Hadoop; ngôn ngữ của nền tảng này là Pig Latin, sử dụng MapReduce ở bên dưới. Ngôn ngữ này phần nào giống các chức năng truy vấn của SQL. Facebook phát triển Hive, một giải pháp kho dữ liệu cung cấp chức năng truy vấn SQL trên Hadoop. Hive chuyển các truy vấn tương tự SQL thành một quy trình xử lý MapReduce. Hive cũng cung cấp giao diện JDBC và ODBC, đồng thời có thể chạy trên HDFS cũng như các hệ thống tập tin khác.",
+      "enClean": "Because of the complexity of MapReduce in a database query, many industries create other solutions. In 2007, Hadoop included the first version of Hbase as a data storage platform. HBase offers a simplified structure and query language for big data. Similar to an RDBMS, HBase organizes data in tables with rows and columns. Yahoo developed Pig, which is a high-level platform for creating programs that run on Hadoop, and its language is Pig Latin, which uses MapReduce underneath. It somewhat resembles the querying facilities of SQL. Facebook developed Hive, which is a data warehouse solution offering SQL querying facilities on top of Hadoop. It converts SQL-like queries to a MapReduce pipeline. It also offers a JDBC and ODBC interface and can run on top of HDFS as well as other file systems.",
+      "viClean": "Do MapReduce có độ phức tạp cao khi dùng trong truy vấn cơ sở dữ liệu, nhiều ngành đã tạo ra các giải pháp khác. Năm 2007, Hadoop tích hợp phiên bản đầu tiên của HBase làm nền tảng lưu trữ dữ liệu. HBase cung cấp cấu trúc và ngôn ngữ truy vấn đơn giản hóa cho dữ liệu lớn. Tương tự hệ quản trị cơ sở dữ liệu quan hệ, HBase tổ chức dữ liệu thành các bảng gồm hàng và cột. Yahoo phát triển Pig, một nền tảng bậc cao để tạo các chương trình chạy trên Hadoop; ngôn ngữ của nền tảng này là Pig Latin, sử dụng MapReduce ở bên dưới. Ngôn ngữ này phần nào giống các chức năng truy vấn của SQL. Facebook phát triển Hive, một giải pháp kho dữ liệu cung cấp chức năng truy vấn SQL trên Hadoop. Hive chuyển các truy vấn tương tự SQL thành một quy trình xử lý MapReduce. Hive cũng cung cấp giao diện JDBC và ODBC, đồng thời có thể chạy trên HDFS cũng như các hệ thống tập tin khác."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Apache Spark Khung",
+      "vi": "Khung Apache Spark",
+      "enClean": "Apache Spark Khung",
+      "viClean": "Khung Apache Spark"
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "MapReduce processes data in batches; therefore, it is not suitable for processing real-time data. Apache Spark is a parallel data processing tool that is optimized for speed and efficiency by processing data in-memory. It operates under the same MapReduce principle but runs much faster by completing most of the computation in memory and only writing to disk when memory is full or the computation is complete.",
+      "vi": "MapReduce xử lý dữ liệu theo lô; do đó, phương pháp này không phù hợp để xử lý dữ liệu theo thời gian thực. Apache Spark là công cụ xử lý dữ liệu song song, được tối ưu hóa về tốc độ và hiệu quả bằng cách xử lý dữ liệu trong bộ nhớ. Công cụ này hoạt động theo cùng nguyên lý MapReduce nhưng chạy nhanh hơn nhiều nhờ thực hiện phần lớn phép tính trong bộ nhớ và chỉ ghi dữ liệu ra đĩa khi bộ nhớ đầy hoặc khi phép tính hoàn tất.",
+      "enClean": "MapReduce processes data in batches; therefore, it is not suitable for processing real-time data. Apache Spark is a parallel data processing tool that is optimized for speed and efficiency by processing data in-memory. It operates under the same MapReduce principle but runs much faster by completing most of the computation in memory and only writing to disk when memory is full or the computation is complete.",
+      "viClean": "MapReduce xử lý dữ liệu theo lô; do đó, phương pháp này không phù hợp để xử lý dữ liệu theo thời gian thực. Apache Spark là công cụ xử lý dữ liệu song song, được tối ưu hóa về tốc độ và hiệu quả bằng cách xử lý dữ liệu trong bộ nhớ. Công cụ này hoạt động theo cùng nguyên lý MapReduce nhưng chạy nhanh hơn nhiều nhờ thực hiện phần lớn phép tính trong bộ nhớ và chỉ ghi dữ liệu ra đĩa khi bộ nhớ đầy hoặc khi phép tính hoàn tất."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Streaming Big Data Analytics",
+      "vi": "Phân tích dữ liệu lớn theo luồng",
+      "enClean": "Streaming Big Data Analytics",
+      "viClean": "Phân tích dữ liệu lớn theo luồng"
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "Data streams come from devices, sensors, websites, social media, and applications. Streaming analytics performs an analytic process on streaming data, which is useful for real-time flow of data. There are many big data streaming analytics platforms such as Amazon Kinesis Data Firehose, which is a streaming data service to capture, process, and store data streams at any scale. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00048\" group-by=\"A\">Array of Things (AoT)</span> is an open-source network that collects and returns urban data in real time. Azure Stream Analytics is a real-time analytics event-processing engine to analyze big data streaming from multiple sources.",
+      "vi": "Luồng dữ liệu đến từ các thiết bị, cảm biến, trang web, mạng xã hội và ứng dụng. Phân tích dữ liệu luồng thực hiện một quy trình phân tích trên dữ liệu truyền liên tục, hữu ích cho việc xử lý luồng dữ liệu theo thời gian thực. Có nhiều nền tảng phân tích dữ liệu lớn dạng luồng, chẳng hạn như Amazon Kinesis Data Firehose, một dịch vụ dữ liệu luồng dùng để thu thập, xử lý và lưu trữ các luồng dữ liệu ở mọi quy mô. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00048\" group-by=\"A\">Array of Things (AoT)</span> là một mạng mã nguồn mở thu thập và trả về dữ liệu đô thị theo thời gian thực. Azure Stream Analytics là một công cụ xử lý sự kiện phân tích theo thời gian thực, dùng để phân tích dữ liệu lớn được truyền liên tục từ nhiều nguồn.",
+      "enClean": "Data streams come from devices, sensors, websites, social media, and applications. Streaming analytics performs an analytic process on streaming data, which is useful for real-time flow of data. There are many big data streaming analytics platforms such as Amazon Kinesis Data Firehose, which is a streaming data service to capture, process, and store data streams at any scale. The Array of Things (AoT) is an open-source network that collects and returns urban data in real time. Azure Stream Analytics is a real-time analytics event-processing engine to analyze big data streaming from multiple sources.",
+      "viClean": "Luồng dữ liệu đến từ các thiết bị, cảm biến, trang web, mạng xã hội và ứng dụng. Phân tích dữ liệu luồng thực hiện một quy trình phân tích trên dữ liệu truyền liên tục, hữu ích cho việc xử lý luồng dữ liệu theo thời gian thực. Có nhiều nền tảng phân tích dữ liệu lớn dạng luồng, chẳng hạn như Amazon Kinesis Data Firehose, một dịch vụ dữ liệu luồng dùng để thu thập, xử lý và lưu trữ các luồng dữ liệu ở mọi quy mô. Array of Things (AoT) là một mạng mã nguồn mở thu thập và trả về dữ liệu đô thị theo thời gian thực. Azure Stream Analytics là một công cụ xử lý sự kiện phân tích theo thời gian thực, dùng để phân tích dữ liệu lớn được truyền liên tục từ nhiều nguồn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "On-Premises vs. Cloud Solutions",
+      "vi": "Giải pháp tại chỗ và giải pháp đám mây",
+      "enClean": "On-Premises vs. Cloud Solutions",
+      "viClean": "Giải pháp tại chỗ và giải pháp đám mây"
+    },
+    {
+      "id": "para-00035",
+      "type": "paragraph",
+      "en": "Another innovation that has completely transformed enterprise big data analytics capabilities is the rise of cloud services. Before cloud services were available, businesses had to buy on-premises data storage and analytics solutions from software and hardware vendors, pay up front for perpetual software license fees and annual hardware maintenance, pay service fees along with the costs of things such as power, cooling, security, disaster protection, and IT staff for building and maintaining the on-premises infrastructure. Even when it was technically possible to store and process big data, most businesses found it cost prohibitive to do so at scale. Scaling with on-premises infrastructure also requires an extensive design and procurement process, which takes a long time to implement and requires substantial up-front capital. Many potentially valuable data collection and analytics possibilities were ignored as a result. Some key benefits of cloud computing include scalability, flexibility, cost savings, reliability, and disaster recovery.",
+      "vi": "Một đổi mới khác đã làm thay đổi hoàn toàn năng lực phân tích dữ liệu lớn của doanh nghiệp là sự phát triển của các dịch vụ đám mây. Trước khi có các dịch vụ đám mây, doanh nghiệp phải mua giải pháp phân tích và lưu trữ dữ liệu tại chỗ từ các nhà cung cấp phần mềm và phần cứng; trả trước phí giấy phép phần mềm vĩnh viễn và chi phí bảo trì phần cứng hằng năm; đồng thời thanh toán phí dịch vụ cùng các chi phí như điện năng, làm mát, bảo mật, bảo vệ trước thảm họa và nhân sự công nghệ thông tin để xây dựng, duy trì hạ tầng tại chỗ. Ngay cả khi việc lưu trữ và xử lý dữ liệu lớn khả thi về mặt kỹ thuật, hầu hết doanh nghiệp vẫn cho rằng triển khai ở quy mô lớn quá tốn kém. Việc mở rộng quy mô bằng hạ tầng tại chỗ cũng đòi hỏi một quy trình thiết kế và mua sắm phức tạp, mất nhiều thời gian triển khai và cần khoản vốn đầu tư ban đầu đáng kể. Do đó, nhiều cơ hội thu thập và phân tích dữ liệu có tiềm năng tạo ra giá trị đã bị bỏ qua. Một số lợi ích chính của điện toán đám mây gồm khả năng mở rộng, tính linh hoạt, tiết kiệm chi phí, độ tin cậy và khôi phục sau thảm họa.",
+      "enClean": "Another innovation that has completely transformed enterprise big data analytics capabilities is the rise of cloud services. Before cloud services were available, businesses had to buy on-premises data storage and analytics solutions from software and hardware vendors, pay up front for perpetual software license fees and annual hardware maintenance, pay service fees along with the costs of things such as power, cooling, security, disaster protection, and IT staff for building and maintaining the on-premises infrastructure. Even when it was technically possible to store and process big data, most businesses found it cost prohibitive to do so at scale. Scaling with on-premises infrastructure also requires an extensive design and procurement process, which takes a long time to implement and requires substantial up-front capital. Many potentially valuable data collection and analytics possibilities were ignored as a result. Some key benefits of cloud computing include scalability, flexibility, cost savings, reliability, and disaster recovery.",
+      "viClean": "Một đổi mới khác đã làm thay đổi hoàn toàn năng lực phân tích dữ liệu lớn của doanh nghiệp là sự phát triển của các dịch vụ đám mây. Trước khi có các dịch vụ đám mây, doanh nghiệp phải mua giải pháp phân tích và lưu trữ dữ liệu tại chỗ từ các nhà cung cấp phần mềm và phần cứng; trả trước phí giấy phép phần mềm vĩnh viễn và chi phí bảo trì phần cứng hằng năm; đồng thời thanh toán phí dịch vụ cùng các chi phí như điện năng, làm mát, bảo mật, bảo vệ trước thảm họa và nhân sự công nghệ thông tin để xây dựng, duy trì hạ tầng tại chỗ. Ngay cả khi việc lưu trữ và xử lý dữ liệu lớn khả thi về mặt kỹ thuật, hầu hết doanh nghiệp vẫn cho rằng triển khai ở quy mô lớn quá tốn kém. Việc mở rộng quy mô bằng hạ tầng tại chỗ cũng đòi hỏi một quy trình thiết kế và mua sắm phức tạp, mất nhiều thời gian triển khai và cần khoản vốn đầu tư ban đầu đáng kể. Do đó, nhiều cơ hội thu thập và phân tích dữ liệu có tiềm năng tạo ra giá trị đã bị bỏ qua. Một số lợi ích chính của điện toán đám mây gồm khả năng mở rộng, tính linh hoạt, tiết kiệm chi phí, độ tin cậy và khôi phục sau thảm họa."
+    },
+    {
+      "id": "note-00004",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00036-vn\" class=\"vn\">Doanh nghiệp có thể giảm đáng kể chi phí và nâng cao hiệu quả hoạt động nhờ các dịch vụ đám mây, vì họ có thể phát triển và sản xuất sản phẩm nhanh hơn bằng các tài nguyên đám mây sẵn có, được tích hợp khả năng mở rộng. Dịch vụ đám mây loại bỏ chi phí trả trước và thời gian cần thiết để xây dựng hạ tầng tại chỗ. Các dịch vụ này cũng hạ thấp rào cản trong việc áp dụng công cụ dữ liệu lớn, qua đó phổ cập hoạt động phân tích dữ liệu lớn cho các doanh nghiệp nhỏ và vừa. Việc sử dụng dịch vụ đám mây cho phép các công ty khởi nghiệp và doanh nghiệp nhỏ nhanh chóng phát triển, mở rộng quy mô các giải pháp, nhờ đó có thể cạnh tranh với những tổ chức lớn hơn. Bạn có thể <a href=\"https://openstax.org/r/76CloudServices\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to discover how companies and their data scientists use the cloud\">tìm hiểu cách các công ty và nhà khoa học dữ liệu của họ sử dụng đám mây</a> để triển khai các giải pháp khoa học dữ liệu vào môi trường sản xuất hoặc mở rộng năng lực điện toán.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00036\" class=\"eng\">Businesses can significantly reduce costs and improve operational efficiencies with cloud services because they can develop and produce their products more quickly with the out-of-the-box cloud resources with built-in scalability. Cloud services remove the up-front costs and time commitment to build on-premises infrastructure. Cloud services also lower the barriers to adopt big data tools, which has the effect of democratizing big data analytics for small and midsize businesses. Using Cloud services allows start-up and small companies to develop and scale solutions quickly, making it possible for them to compete with larger organizations. You can <a href=\"https://openstax.org/r/76CloudServices\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to discover how companies and their data scientists use the cloud\">discover how companies and their data scientists use the cloud</a> to deploy data science solutions to production or to expand computing power.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00036\" class=\"eng sub-en\">Businesses can significantly reduce costs and improve operational efficiencies with cloud services because they can develop and produce their products more quickly with the out-of-the-box cloud resources with built-in scalability. Cloud services remove the up-front costs and time commitment to build on-premises infrastructure. Cloud services also lower the barriers to adopt big data tools, which has the effect of democratizing big data analytics for small and midsize businesses. Using Cloud services allows start-up and small companies to develop and scale solutions quickly, making it possible for them to compete with larger organizations. You can <a href=\"https://openstax.org/r/76CloudServices\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to discover how companies and their data scientists use the cloud\">discover how companies and their data scientists use the cloud</a> to deploy data science solutions to production or to expand computing power.</p><p id=\"para-00036-vn\" class=\"vn sub-vi\">Doanh nghiệp có thể giảm đáng kể chi phí và nâng cao hiệu quả hoạt động nhờ các dịch vụ đám mây, vì họ có thể phát triển và sản xuất sản phẩm nhanh hơn bằng các tài nguyên đám mây sẵn có, được tích hợp khả năng mở rộng. Dịch vụ đám mây loại bỏ chi phí trả trước và thời gian cần thiết để xây dựng hạ tầng tại chỗ. Các dịch vụ này cũng hạ thấp rào cản trong việc áp dụng công cụ dữ liệu lớn, qua đó phổ cập hoạt động phân tích dữ liệu lớn cho các doanh nghiệp nhỏ và vừa. Việc sử dụng dịch vụ đám mây cho phép các công ty khởi nghiệp và doanh nghiệp nhỏ nhanh chóng phát triển, mở rộng quy mô các giải pháp, nhờ đó có thể cạnh tranh với những tổ chức lớn hơn. Bạn có thể <a href=\"https://openstax.org/r/76CloudServices\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to discover how companies and their data scientists use the cloud\">tìm hiểu cách các công ty và nhà khoa học dữ liệu của họ sử dụng đám mây</a> để triển khai các giải pháp khoa học dữ liệu vào môi trường sản xuất hoặc mở rộng năng lực điện toán.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Businesses can significantly reduce costs and improve operational efficiencies with cloud services because they can develop and produce their products more quickly with the out-of-the-box cloud resources with built-in scalability. Cloud services remove the up-front costs and time commitment to build on-premises infrastructure. Cloud services also lower the barriers to adopt big data tools, which has the effect of democratizing big data analytics for small and midsize businesses. Using Cloud services allows start-up and small companies to develop and scale solutions quickly, making it possible for them to compete with larger organizations. You can <a href=\"https://openstax.org/r/76CloudServices\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to discover how companies and their data scientists use the cloud\">discover how companies and their data scientists use the cloud</a> to deploy data science solutions to production or to expand computing power.",
+          "vi": "Doanh nghiệp có thể giảm đáng kể chi phí và nâng cao hiệu quả hoạt động nhờ các dịch vụ đám mây, vì họ có thể phát triển và sản xuất sản phẩm nhanh hơn bằng các tài nguyên đám mây sẵn có, được tích hợp khả năng mở rộng. Dịch vụ đám mây loại bỏ chi phí trả trước và thời gian cần thiết để xây dựng hạ tầng tại chỗ. Các dịch vụ này cũng hạ thấp rào cản trong việc áp dụng công cụ dữ liệu lớn, qua đó phổ cập hoạt động phân tích dữ liệu lớn cho các doanh nghiệp nhỏ và vừa. Việc sử dụng dịch vụ đám mây cho phép các công ty khởi nghiệp và doanh nghiệp nhỏ nhanh chóng phát triển, mở rộng quy mô các giải pháp, nhờ đó có thể cạnh tranh với những tổ chức lớn hơn. Bạn có thể <a href=\"https://openstax.org/r/76CloudServices\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to discover how companies and their data scientists use the cloud\">tìm hiểu cách các công ty và nhà khoa học dữ liệu của họ sử dụng đám mây</a> để triển khai các giải pháp khoa học dữ liệu vào môi trường sản xuất hoặc mở rộng năng lực điện toán.",
+          "enClean": "Businesses can significantly reduce costs and improve operational efficiencies with cloud services because they can develop and produce their products more quickly with the out-of-the-box cloud resources with built-in scalability. Cloud services remove the up-front costs and time commitment to build on-premises infrastructure. Cloud services also lower the barriers to adopt big data tools, which has the effect of democratizing big data analytics for small and midsize businesses. Using Cloud services allows start-up and small companies to develop and scale solutions quickly, making it possible for them to compete with larger organizations. You can discover how companies and their data scientists use the cloud to deploy data science solutions to production or to expand computing power.",
+          "viClean": "Doanh nghiệp có thể giảm đáng kể chi phí và nâng cao hiệu quả hoạt động nhờ các dịch vụ đám mây, vì họ có thể phát triển và sản xuất sản phẩm nhanh hơn bằng các tài nguyên đám mây sẵn có, được tích hợp khả năng mở rộng. Dịch vụ đám mây loại bỏ chi phí trả trước và thời gian cần thiết để xây dựng hạ tầng tại chỗ. Các dịch vụ này cũng hạ thấp rào cản trong việc áp dụng công cụ dữ liệu lớn, qua đó phổ cập hoạt động phân tích dữ liệu lớn cho các doanh nghiệp nhỏ và vừa. Việc sử dụng dịch vụ đám mây cho phép các công ty khởi nghiệp và doanh nghiệp nhỏ nhanh chóng phát triển, mở rộng quy mô các giải pháp, nhờ đó có thể cạnh tranh với những tổ chức lớn hơn. Bạn có thể tìm hiểu cách các công ty và nhà khoa học dữ liệu của họ sử dụng đám mây để triển khai các giải pháp khoa học dữ liệu vào môi trường sản xuất hoặc mở rộng năng lực điện toán."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Searching Unstructured Data and Enterprise Search",
+      "vi": "Tìm kiếm dữ liệu phi cấu trúc và tìm kiếm doanh nghiệp",
+      "enClean": "Searching Unstructured Data and Enterprise Search",
+      "viClean": "Tìm kiếm dữ liệu phi cấu trúc và tìm kiếm doanh nghiệp"
+    },
+    {
+      "id": "para-00037",
+      "type": "paragraph",
+      "en": "Searching for information in documents using retrieval models that specify matching functions and query representation is <span data-type=\"term\" id=\"term-00049\" group-by=\"i\">information retrieval</span>. Enterprises use a variety of retrieval models for intranet, web search, and analysis such as keyword queries that use a keyword to retrieve documents, Boolean queries that use logical operators to retrieve the documents, phrase queries that perform exact phase retrieval, proximity queries that check how close to each other within a record multiple entities are, wild card queries that support matching expressions, and natural language queries that try to formulate answers to a specific question from retrieved results. Searching <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00050\" group-by=\"u\">unstructured data</span> is challenging. A <span data-type=\"term\" id=\"term-00051\" group-by=\"f\">full-text search</span> is selecting individual text documents from a collection of documents according to the presence of a single or a combination of search terms in the document. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00052\" group-by=\"I\">Index</span>ing full-text documents is the process of adding an index for every search term that consists of term and pointer, with each pointer referring to a document that contains the term. Web search engines search a web database and gather information related to a specific term. An <span data-type=\"term\" id=\"term-00053\" group-by=\"e\">enterprise search</span> is the process of making content stemming from the databases by offering tools that can be used within the enterprise.",
+      "vi": "Việc tìm kiếm thông tin trong tài liệu bằng các mô hình truy hồi xác định hàm so khớp và cách biểu diễn truy vấn được gọi là <span data-type=\"term\" id=\"term-00049\" group-by=\"i\">truy hồi thông tin</span>. Các doanh nghiệp sử dụng nhiều mô hình truy hồi cho mạng nội bộ, tìm kiếm trên web và phân tích, chẳng hạn như truy vấn từ khóa dùng từ khóa để truy hồi tài liệu; truy vấn Boolean dùng các toán tử logic để truy hồi tài liệu; truy vấn cụm từ thực hiện truy hồi chính xác theo cụm từ; truy vấn khoảng cách kiểm tra khoảng cách giữa nhiều thực thể trong một bản ghi; truy vấn ký tự đại diện hỗ trợ so khớp biểu thức; và truy vấn ngôn ngữ tự nhiên cố gắng tạo câu trả lời cho một câu hỏi cụ thể từ các kết quả truy hồi. Tìm kiếm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00050\" group-by=\"u\">dữ liệu phi cấu trúc</span> là một thách thức. <span data-type=\"term\" id=\"term-00051\" group-by=\"f\">Tìm kiếm toàn văn</span> là việc chọn các tài liệu văn bản riêng lẻ từ một tập hợp tài liệu dựa trên sự xuất hiện của một hoặc một tổ hợp từ khóa tìm kiếm trong tài liệu. Lập <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00052\" group-by=\"I\">chỉ số</span> cho tài liệu toàn văn là quá trình tạo một chỉ số cho mỗi từ khóa tìm kiếm; chỉ số này gồm từ khóa và con trỏ, trong đó mỗi con trỏ trỏ đến một tài liệu chứa từ khóa đó. Các công cụ tìm kiếm trên web tìm kiếm trong cơ sở dữ liệu web và thu thập thông tin liên quan đến một từ khóa cụ thể. <span data-type=\"term\" id=\"term-00053\" group-by=\"e\">Tìm kiếm doanh nghiệp</span> là quá trình cung cấp các công cụ có thể sử dụng trong doanh nghiệp để tìm kiếm nội dung lấy từ các cơ sở dữ liệu.",
+      "enClean": "Searching for information in documents using retrieval models that specify matching functions and query representation is information retrieval. Enterprises use a variety of retrieval models for intranet, web search, and analysis such as keyword queries that use a keyword to retrieve documents, Boolean queries that use logical operators to retrieve the documents, phrase queries that perform exact phase retrieval, proximity queries that check how close to each other within a record multiple entities are, wild card queries that support matching expressions, and natural language queries that try to formulate answers to a specific question from retrieved results. Searching unstructured data is challenging. A full-text search is selecting individual text documents from a collection of documents according to the presence of a single or a combination of search terms in the document. Indexing full-text documents is the process of adding an index for every search term that consists of term and pointer, with each pointer referring to a document that contains the term. Web search engines search a web database and gather information related to a specific term. An enterprise search is the process of making content stemming from the databases by offering tools that can be used within the enterprise.",
+      "viClean": "Việc tìm kiếm thông tin trong tài liệu bằng các mô hình truy hồi xác định hàm so khớp và cách biểu diễn truy vấn được gọi là truy hồi thông tin. Các doanh nghiệp sử dụng nhiều mô hình truy hồi cho mạng nội bộ, tìm kiếm trên web và phân tích, chẳng hạn như truy vấn từ khóa dùng từ khóa để truy hồi tài liệu; truy vấn Boolean dùng các toán tử logic để truy hồi tài liệu; truy vấn cụm từ thực hiện truy hồi chính xác theo cụm từ; truy vấn khoảng cách kiểm tra khoảng cách giữa nhiều thực thể trong một bản ghi; truy vấn ký tự đại diện hỗ trợ so khớp biểu thức; và truy vấn ngôn ngữ tự nhiên cố gắng tạo câu trả lời cho một câu hỏi cụ thể từ các kết quả truy hồi. Tìm kiếm dữ liệu phi cấu trúc là một thách thức. Tìm kiếm toàn văn là việc chọn các tài liệu văn bản riêng lẻ từ một tập hợp tài liệu dựa trên sự xuất hiện của một hoặc một tổ hợp từ khóa tìm kiếm trong tài liệu. Lập chỉ số cho tài liệu toàn văn là quá trình tạo một chỉ số cho mỗi từ khóa tìm kiếm; chỉ số này gồm từ khóa và con trỏ, trong đó mỗi con trỏ trỏ đến một tài liệu chứa từ khóa đó. Các công cụ tìm kiếm trên web tìm kiếm trong cơ sở dữ liệu web và thu thập thông tin liên quan đến một từ khóa cụ thể. Tìm kiếm doanh nghiệp là quá trình cung cấp các công cụ có thể sử dụng trong doanh nghiệp để tìm kiếm nội dung lấy từ các cơ sở dữ liệu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Cognitive Analytics and Artificial Intelligence",
+      "vi": "Phân tích nhận thức và trí tuệ nhân tạo",
+      "enClean": "Cognitive Analytics and Artificial Intelligence",
+      "viClean": "Phân tích nhận thức và trí tuệ nhân tạo"
+    },
+    {
+      "id": "para-00038",
+      "type": "paragraph",
+      "en": "The technology that tries to simulate a human’s way of solving problems (e.g., Siri and Alexa) is called <span data-type=\"term\" id=\"term-00054\" group-by=\"c\">cognitive computing</span>. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00055\" group-by=\"A\">Artificial intelligence (AI)</span> is a system that creates intelligent ways to solve problems that previously required human interaction.",
+      "vi": "Công nghệ mô phỏng cách con người giải quyết bài toán (ví dụ: Siri và Alexa) được gọi là <span data-type=\"term\" id=\"term-00054\" group-by=\"c\">điện toán nhận thức</span>. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00055\" group-by=\"A\">Trí tuệ nhân tạo (AI)</span> là một hệ thống tạo ra những cách thức thông minh để giải quyết các bài toán trước đây cần đến sự tương tác của con người.",
+      "enClean": "The technology that tries to simulate a human’s way of solving problems (e.g., Siri and Alexa) is called cognitive computing. Artificial intelligence (AI) is a system that creates intelligent ways to solve problems that previously required human interaction.",
+      "viClean": "Công nghệ mô phỏng cách con người giải quyết bài toán (ví dụ: Siri và Alexa) được gọi là điện toán nhận thức. Trí tuệ nhân tạo (AI) là một hệ thống tạo ra những cách thức thông minh để giải quyết các bài toán trước đây cần đến sự tương tác của con người."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Cognitive Computing",
+      "vi": "Điện toán nhận thức",
+      "enClean": "Cognitive Computing",
+      "viClean": "Điện toán nhận thức"
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "Three components must interact to achieve AI (<a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 8.28\">Figure 8.28</a>): syntax (structure), semantics (meaning), and inference (reasoning/planning). Human intelligence requires that these three components rely on some form of data management and relate to deep learning of other brain functions such as restricted Boltzmann machines, stacked autoencoder, and deep belief networks. Restricted Boltzmann machines are artificial networks that can learn a probability distribution using a set of input. Stacked autoencoder is an artificial network used to learn unlabeled data through efficient coding. Deep belief networks are intelligent networks used to invent a solution for a specific problem when the traditional intelligent network could not solve it.",
+      "vi": "Để đạt được trí tuệ nhân tạo, ba thành phần phải tương tác với nhau (<a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 8.28\">Hình 8.28</a>): cú pháp (cấu trúc), ngữ nghĩa (ý nghĩa) và suy luận (lập luận/lập kế hoạch). Trí tuệ con người đòi hỏi ba thành phần này dựa vào một dạng quản lý dữ liệu nào đó và có liên hệ với việc học sâu các chức năng khác của não bộ, chẳng hạn như máy Boltzmann hạn chế, bộ mã hóa tự động xếp chồng và mạng niềm tin sâu. Máy Boltzmann hạn chế là các mạng nhân tạo có khả năng học phân phối xác suất từ một tập hợp đầu vào. Bộ mã hóa tự động xếp chồng là mạng nhân tạo được dùng để học dữ liệu chưa gán nhãn thông qua mã hóa hiệu quả. Mạng niềm tin sâu là các mạng thông minh được dùng để tìm ra giải pháp cho một bài toán cụ thể khi mạng thông minh truyền thống không thể giải quyết bài toán đó.",
+      "enClean": "Three components must interact to achieve AI (Figure 8.28): syntax (structure), semantics (meaning), and inference (reasoning/planning). Human intelligence requires that these three components rely on some form of data management and relate to deep learning of other brain functions such as restricted Boltzmann machines, stacked autoencoder, and deep belief networks. Restricted Boltzmann machines are artificial networks that can learn a probability distribution using a set of input. Stacked autoencoder is an artificial network used to learn unlabeled data through efficient coding. Deep belief networks are intelligent networks used to invent a solution for a specific problem when the traditional intelligent network could not solve it.",
+      "viClean": "Để đạt được trí tuệ nhân tạo, ba thành phần phải tương tác với nhau (Hình 8.28): cú pháp (cấu trúc), ngữ nghĩa (ý nghĩa) và suy luận (lập luận/lập kế hoạch). Trí tuệ con người đòi hỏi ba thành phần này dựa vào một dạng quản lý dữ liệu nào đó và có liên hệ với việc học sâu các chức năng khác của não bộ, chẳng hạn như máy Boltzmann hạn chế, bộ mã hóa tự động xếp chồng và mạng niềm tin sâu. Máy Boltzmann hạn chế là các mạng nhân tạo có khả năng học phân phối xác suất từ một tập hợp đầu vào. Bộ mã hóa tự động xếp chồng là mạng nhân tạo được dùng để học dữ liệu chưa gán nhãn thông qua mã hóa hiệu quả. Mạng niềm tin sâu là các mạng thông minh được dùng để tìm ra giải pháp cho một bài toán cụ thể khi mạng thông minh truyền thống không thể giải quyết bài toán đó."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-6-5.vi.webp",
+      "number": "8.28",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Các thành phần của trí tuệ nhân tạo gồm cú pháp, ngữ nghĩa và suy luận. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Components of artificial intelligence include syntax, semantics, and inference. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Sample AI Applications",
+      "vi": "Một số ứng dụng trí tuệ nhân tạo",
+      "enClean": "Sample AI Applications",
+      "viClean": "Một số ứng dụng trí tuệ nhân tạo"
+    },
+    {
+      "id": "para-00040",
+      "type": "paragraph",
+      "en": "Amazon provides various ML services. They allow developers to integrate Cloud ML into mobile and other applications. Amazon Lex allows users to incorporate voice input into applications (extension of Amazon’s Echo product) so that users can ask questions about everything from the weather to news and streaming music. Amazon Polly is the opposite of Lex; Polly turns text into speech in 27 languages. Amazon Rekognition, which is at the cutting edge of deep learning applications, takes an image as input and returns a textual description of the items that it sees in that image by performing detailed facial analysis and comparisons.",
+      "vi": "Amazon cung cấp nhiều dịch vụ học máy. Các dịch vụ này cho phép nhà phát triển tích hợp học máy trên đám mây vào ứng dụng di động và các ứng dụng khác. Amazon Lex cho phép người dùng tích hợp đầu vào bằng giọng nói vào ứng dụng (mở rộng sản phẩm Echo của Amazon), để người dùng có thể hỏi về mọi thứ, từ thời tiết, tin tức đến nhạc trực tuyến. Amazon Polly có chức năng ngược lại với Lex: Polly chuyển văn bản thành giọng nói bằng 27 ngôn ngữ. Amazon Rekognition, một ứng dụng tiên tiến của học sâu, nhận ảnh làm đầu vào và trả về mô tả bằng văn bản về các đối tượng trong ảnh bằng cách phân tích và so sánh khuôn mặt một cách chi tiết.",
+      "enClean": "Amazon provides various ML services. They allow developers to integrate Cloud ML into mobile and other applications. Amazon Lex allows users to incorporate voice input into applications (extension of Amazon’s Echo product) so that users can ask questions about everything from the weather to news and streaming music. Amazon Polly is the opposite of Lex; Polly turns text into speech in 27 languages. Amazon Rekognition, which is at the cutting edge of deep learning applications, takes an image as input and returns a textual description of the items that it sees in that image by performing detailed facial analysis and comparisons.",
+      "viClean": "Amazon cung cấp nhiều dịch vụ học máy. Các dịch vụ này cho phép nhà phát triển tích hợp học máy trên đám mây vào ứng dụng di động và các ứng dụng khác. Amazon Lex cho phép người dùng tích hợp đầu vào bằng giọng nói vào ứng dụng (mở rộng sản phẩm Echo của Amazon), để người dùng có thể hỏi về mọi thứ, từ thời tiết, tin tức đến nhạc trực tuyến. Amazon Polly có chức năng ngược lại với Lex: Polly chuyển văn bản thành giọng nói bằng 27 ngôn ngữ. Amazon Rekognition, một ứng dụng tiên tiến của học sâu, nhận ảnh làm đầu vào và trả về mô tả bằng văn bản về các đối tượng trong ảnh bằng cách phân tích và so sánh khuôn mặt một cách chi tiết."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Reinforcement and Transfer Learning",
+      "vi": "Học tăng cường và học chuyển giao",
+      "enClean": "Reinforcement and Transfer Learning",
+      "viClean": "Học tăng cường và học chuyển giao"
+    },
+    {
+      "id": "para-00041",
+      "type": "paragraph",
+      "en": "The machine learning method based on encouraging desired behaviors and removing undesired behaviors is called <span data-type=\"term\" id=\"term-00056\" group-by=\"r\">reinforcement</span>. The machine learning method based on reusing the result of a specific task to start a new task is called <span data-type=\"term\" id=\"term-00057\" group-by=\"t\">transfer learning</span>. A <span data-type=\"term\" id=\"term-00058\" group-by=\"d\">deep learning network</span> is a type of machine learning method based on artificial neural networks (<a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 8.29\">Figure 8.29</a>). Artificial neural networks simulate the network of neurons to make a computer learn and make decisions like the human brain does (e.g., recurrent neural networks or RNNs, which are an artificial neural network, uses time series data). There are various classes of deep learning networks such as:",
+      "vi": "Phương pháp học máy dựa trên việc khuyến khích các hành vi mong muốn và loại bỏ các hành vi không mong muốn được gọi là <span data-type=\"term\" id=\"term-00056\" group-by=\"r\">học tăng cường</span>. Phương pháp học máy dựa trên việc tái sử dụng kết quả của một tác vụ cụ thể để bắt đầu một tác vụ mới được gọi là <span data-type=\"term\" id=\"term-00057\" group-by=\"t\">học chuyển giao</span>. <span data-type=\"term\" id=\"term-00058\" group-by=\"d\">Mạng học sâu</span> là một loại phương pháp học máy dựa trên mạng nơ-ron nhân tạo (<a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 8.29\">Hình 8.29</a>). Mạng nơ-ron nhân tạo mô phỏng mạng lưới nơ-ron để giúp máy tính học và đưa ra quyết định như bộ não con người (ví dụ: mạng nơ-ron hồi tiếp, hay RNN, là một loại mạng nơ-ron nhân tạo sử dụng dữ liệu chuỗi thời gian). Có nhiều loại mạng học sâu, chẳng hạn như:",
+      "enClean": "The machine learning method based on encouraging desired behaviors and removing undesired behaviors is called reinforcement. The machine learning method based on reusing the result of a specific task to start a new task is called transfer learning. A deep learning network is a type of machine learning method based on artificial neural networks (Figure 8.29). Artificial neural networks simulate the network of neurons to make a computer learn and make decisions like the human brain does (e.g., recurrent neural networks or RNNs, which are an artificial neural network, uses time series data). There are various classes of deep learning networks such as:",
+      "viClean": "Phương pháp học máy dựa trên việc khuyến khích các hành vi mong muốn và loại bỏ các hành vi không mong muốn được gọi là học tăng cường. Phương pháp học máy dựa trên việc tái sử dụng kết quả của một tác vụ cụ thể để bắt đầu một tác vụ mới được gọi là học chuyển giao. Mạng học sâu là một loại phương pháp học máy dựa trên mạng nơ-ron nhân tạo (Hình 8.29). Mạng nơ-ron nhân tạo mô phỏng mạng lưới nơ-ron để giúp máy tính học và đưa ra quyết định như bộ não con người (ví dụ: mạng nơ-ron hồi tiếp, hay RNN, là một loại mạng nơ-ron nhân tạo sử dụng dữ liệu chuỗi thời gian). Có nhiều loại mạng học sâu, chẳng hạn như:"
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"vn\">Các khung học sâu trên đám mây, chẳng hạn như Microsoft Cognitive Toolkit, một bộ công cụ mã nguồn mở dành cho học sâu phân tán ở cấp độ thương mại</li> <li class=\"vn\">Các ứng dụng hệ thống Google TensorFlow phục vụ điện toán mạng nơ-ron và học sâu, chẳng hạn như nhận dạng chữ số viết tay và các dịch vụ nhận thức</li> <li class=\"vn\">Các thư viện phần mềm dự đoán dành cho ứng dụng nhận thức, chẳng hạn như Keras, một thư viện phần mềm mã nguồn mở cung cấp giao diện Python cho mạng nơ-ron nhân tạo</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng\">Cloud-based deep learning khungs such as Microsoft Cognitive Toolkit, which is an open-source toolkit for commercial-grade distributed deep learning</li> <li class=\"eng\">Google TensorFlow system applications for neural network computing and deep learning such as handwritten digit recognition and cognitive services</li> <li class=\"eng\">Predictive software libraries for cognitive applications such as Keras, which is an open-source software library that provides a Python interface for artificial neural networks</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Cloud-based deep learning khungs such as Microsoft Cognitive Toolkit, which is an open-source toolkit for commercial-grade distributed deep learning</li><li class=\"vn sub-vi\">Các khung học sâu trên đám mây, chẳng hạn như Microsoft Cognitive Toolkit, một bộ công cụ mã nguồn mở dành cho học sâu phân tán ở cấp độ thương mại</li> <li class=\"eng sub-en\">Google TensorFlow system applications for neural network computing and deep learning such as handwritten digit recognition and cognitive services</li><li class=\"vn sub-vi\">Các ứng dụng hệ thống Google TensorFlow phục vụ điện toán mạng nơ-ron và học sâu, chẳng hạn như nhận dạng chữ số viết tay và các dịch vụ nhận thức</li> <li class=\"eng sub-en\">Predictive software libraries for cognitive applications such as Keras, which is an open-source software library that provides a Python interface for artificial neural networks</li><li class=\"vn sub-vi\">Các thư viện phần mềm dự đoán dành cho ứng dụng nhận thức, chẳng hạn như Keras, một thư viện phần mềm mã nguồn mở cung cấp giao diện Python cho mạng nơ-ron nhân tạo</li> </ul>",
+      "items": [
+        {
+          "en": "Cloud-based deep learning khungs such as Microsoft Cognitive Toolkit, which is an open-source toolkit for commercial-grade distributed deep learning",
+          "vi": "Các khung học sâu trên đám mây, chẳng hạn như Microsoft Cognitive Toolkit, một bộ công cụ mã nguồn mở dành cho học sâu phân tán ở cấp độ thương mại"
+        },
+        {
+          "en": "Google TensorFlow system applications for neural network computing and deep learning such as handwritten digit recognition and cognitive services",
+          "vi": "Các ứng dụng hệ thống Google TensorFlow phục vụ điện toán mạng nơ-ron và học sâu, chẳng hạn như nhận dạng chữ số viết tay và các dịch vụ nhận thức"
+        },
+        {
+          "en": "Predictive software libraries for cognitive applications such as Keras, which is an open-source software library that provides a Python interface for artificial neural networks",
+          "vi": "Các thư viện phần mềm dự đoán dành cho ứng dụng nhận thức, chẳng hạn như Keras, một thư viện phần mềm mã nguồn mở cung cấp giao diện Python cho mạng nơ-ron nhân tạo"
+        }
+      ]
+    },
+    {
+      "id": "fig-00006",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-6-6.vi.webp",
+      "number": "8.29",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Quá trình học sâu sử dụng mạng nơ-ron nhân tạo. (nguồn ảnh: chỉnh sửa từ tác phẩm “NeuralNetwork” của Loxaxs/Wikimedia Commons, CC0)",
+      "captionEn": "The deep learning process uses artificial neural networks. (credit: modification of \"NeuralNetwork\" by Loxaxs/Wikimedia Commons, CC0)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Cognitive Analytics Khungs for Deep Machine Learning",
+      "vi": "Các khung phân tích nhận thức cho học sâu",
+      "enClean": "Cognitive Analytics Khungs for Deep Machine Learning",
+      "viClean": "Các khung phân tích nhận thức cho học sâu"
+    },
+    {
+      "id": "para-00042",
+      "type": "paragraph",
+      "en": "In this section, we introduce examples of Cognitive analytics khungs for deep machine learning applications such as Spark MLlib, Amazon Machine Learning Platform and MXNet, Google TensorFlow, Azure Machine Learning Platform, and Microsoft Cognitive Toolkit.",
+      "vi": "Trong mục này, chúng ta giới thiệu các ví dụ về khung phân tích nhận thức dành cho ứng dụng học sâu, chẳng hạn như Spark MLlib, nền tảng học máy Amazon và MXNet, Google TensorFlow, nền tảng học máy Azure và Microsoft Cognitive Toolkit.",
+      "enClean": "In this section, we introduce examples of Cognitive analytics khungs for deep machine learning applications such as Spark MLlib, Amazon Machine Learning Platform and MXNet, Google TensorFlow, Azure Machine Learning Platform, and Microsoft Cognitive Toolkit.",
+      "viClean": "Trong mục này, chúng ta giới thiệu các ví dụ về khung phân tích nhận thức dành cho ứng dụng học sâu, chẳng hạn như Spark MLlib, nền tảng học máy Amazon và MXNet, Google TensorFlow, nền tảng học máy Azure và Microsoft Cognitive Toolkit."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Spark MLlib",
+      "vi": "Spark MLlib",
+      "enClean": "Spark MLlib",
+      "viClean": "Spark MLlib"
+    },
+    {
+      "id": "para-00043",
+      "type": "paragraph",
+      "en": "Spark ML includes a High-level API (Spark Machine Learning Library of MLlib) for creating ML pipelines. Data can be fed into data frames, and the library enables the quick creation of a machine learning processing pipeline by combining transformers and estimators.",
+      "vi": "Spark ML bao gồm một API bậc cao (Thư viện học máy MLlib của Spark) để tạo các quy trình xử lý ML. Dữ liệu có thể được đưa vào các khung dữ liệu; thư viện này cho phép nhanh chóng tạo quy trình xử lý học máy bằng cách kết hợp các bộ biến đổi và bộ ước lượng.",
+      "enClean": "Spark ML includes a High-level API (Spark Machine Learning Library of MLlib) for creating ML pipelines. Data can be fed into data frames, and the library enables the quick creation of a machine learning processing pipeline by combining transformers and estimators.",
+      "viClean": "Spark ML bao gồm một API bậc cao (Thư viện học máy MLlib của Spark) để tạo các quy trình xử lý ML. Dữ liệu có thể được đưa vào các khung dữ liệu; thư viện này cho phép nhanh chóng tạo quy trình xử lý học máy bằng cách kết hợp các bộ biến đổi và bộ ước lượng."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "MXNet",
+      "vi": "MXNet",
+      "enClean": "MXNet",
+      "viClean": "MXNet"
+    },
+    {
+      "id": "para-00044",
+      "type": "paragraph",
+      "en": "MXNet is an open-source library for distributed parallel machine learning that was developed at Carnegie Mellon University, the University of Washington, and Stanford University. MXNet can be programmed with Python, Julia, R, Go, Matlab, or C++ and runs on many different platforms including clusters and GPUs; it is also now the deep learning khung of choice for Amazon.",
+      "vi": "MXNet là một thư viện mã nguồn mở dành cho học máy song song phân tán, được phát triển tại Đại học Carnegie Mellon, Đại học Washington và Đại học Stanford. Có thể lập trình MXNet bằng Python, Julia, R, Go, Matlab hoặc C++; MXNet chạy trên nhiều nền tảng khác nhau, bao gồm các cụm máy tính và GPU. Hiện nay, đây cũng là khung học sâu được Amazon lựa chọn.",
+      "enClean": "MXNet is an open-source library for distributed parallel machine learning that was developed at Carnegie Mellon University, the University of Washington, and Stanford University. MXNet can be programmed with Python, Julia, R, Go, Matlab, or C++ and runs on many different platforms including clusters and GPUs; it is also now the deep learning khung of choice for Amazon.",
+      "viClean": "MXNet là một thư viện mã nguồn mở dành cho học máy song song phân tán, được phát triển tại Đại học Carnegie Mellon, Đại học Washington và Đại học Stanford. Có thể lập trình MXNet bằng Python, Julia, R, Go, Matlab hoặc C++; MXNet chạy trên nhiều nền tảng khác nhau, bao gồm các cụm máy tính và GPU. Hiện nay, đây cũng là khung học sâu được Amazon lựa chọn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Google TensorFlow",
+      "vi": "Google TensorFlow",
+      "enClean": "Google TensorFlow",
+      "viClean": "Google TensorFlow"
+    },
+    {
+      "id": "para-00045",
+      "type": "paragraph",
+      "en": "Google’s TensorFlow is a frequently discussed and used deep learning toolkit; if you have installed the Amazon Deep Learning AMI, you already have TensorFlow installed, and you can begin experimenting right away.",
+      "vi": "TensorFlow của Google là bộ công cụ học sâu thường được thảo luận và sử dụng. Nếu đã cài đặt Amazon Deep Learning AMI, bạn đã có TensorFlow và có thể bắt đầu thử nghiệm ngay.",
+      "enClean": "Google’s TensorFlow is a frequently discussed and used deep learning toolkit; if you have installed the Amazon Deep Learning AMI, you already have TensorFlow installed, and you can begin experimenting right away.",
+      "viClean": "TensorFlow của Google là bộ công cụ học sâu thường được thảo luận và sử dụng. Nếu đã cài đặt Amazon Deep Learning AMI, bạn đã có TensorFlow và có thể bắt đầu thử nghiệm ngay."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Azure Machine Learning Platform and Microsoft Cognitive Toolkit",
+      "vi": "Nền tảng học máy Azure và Bộ công cụ nhận thức Microsoft",
+      "enClean": "Azure Machine Learning Platform and Microsoft Cognitive Toolkit",
+      "viClean": "Nền tảng học máy Azure và Bộ công cụ nhận thức Microsoft"
+    },
+    {
+      "id": "para-00046",
+      "type": "paragraph",
+      "en": "The Microsoft Cognitive Toolkit software is available for download in a variety of formats so that deep learning examples can be run on Azure as clusters of Docker containers (i.e., multiple nodes joined using a special configuration).",
+      "vi": "Phần mềm Bộ công cụ nhận thức Microsoft có thể được tải xuống dưới nhiều định dạng khác nhau, cho phép chạy các ví dụ học sâu trên Azure dưới dạng các cụm container Docker (tức là nhiều nút được kết nối bằng một cấu hình đặc biệt).",
+      "enClean": "The Microsoft Cognitive Toolkit software is available for download in a variety of formats so that deep learning examples can be run on Azure as clusters of Docker containers (i.e., multiple nodes joined using a special configuration).",
+      "viClean": "Phần mềm Bộ công cụ nhận thức Microsoft có thể được tải xuống dưới nhiều định dạng khác nhau, cho phép chạy các ví dụ học sâu trên Azure dưới dạng các cụm container Docker (tức là nhiều nút được kết nối bằng một cấu hình đặc biệt)."
+    },
+    {
+      "id": "note-00005",
+      "type": "callout",
+      "titleVi": "Điểm nhấn trong ngành",
+      "titleEn": "Industry Spotlight",
+      "subtitleVi": "MPP là nhân vật quan trọng tại NYSE",
+      "subtitleEn": "MPP Is NYSE VIP",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00047-vn\" class=\"vn\">Sở Giao dịch Chứng khoán New York (NYSE) tiếp nhận từ 4 đến 5 TB dữ liệu mỗi ngày và thực hiện các phân tích phức tạp, giám sát thị trường, lập kế hoạch năng lực và theo dõi. Trước đây, sở sử dụng một cơ sở dữ liệu truyền thống không thể xử lý khối lượng công việc; việc nạp dữ liệu mất nhiều giờ và tốc độ truy vấn thấp. Chuyển sang cơ sở dữ liệu MPP đã giúp giảm tám giờ thời gian chạy phân tích hằng ngày.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00047\">The New York Stock Exchange (NYSE) receives 4 to 5 TB of data daily and conducts complex analytics, market surveillance, capacity planning, and monitoring. It had been using a traditional database that could not handle the workload; it took hours to load and had poor query speed. Moving to an MPP database reduced their daily analysis run time by eight hours.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00047\" class=\"eng sub-en\">The New York Stock Exchange (NYSE) receives 4 to 5 TB of data daily and conducts complex analytics, market surveillance, capacity planning, and monitoring. It had been using a traditional database that could not handle the workload; it took hours to load and had poor query speed. Moving to an MPP database reduced their daily analysis run time by eight hours.</p><p id=\"para-00047-vn\" class=\"vn sub-vi\">Sở Giao dịch Chứng khoán New York (NYSE) tiếp nhận từ 4 đến 5 TB dữ liệu mỗi ngày và thực hiện các phân tích phức tạp, giám sát thị trường, lập kế hoạch năng lực và theo dõi. Trước đây, sở sử dụng một cơ sở dữ liệu truyền thống không thể xử lý khối lượng công việc; việc nạp dữ liệu mất nhiều giờ và tốc độ truy vấn thấp. Chuyển sang cơ sở dữ liệu MPP đã giúp giảm tám giờ thời gian chạy phân tích hằng ngày.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The New York Stock Exchange (NYSE) receives 4 to 5 TB of data daily and conducts complex analytics, market surveillance, capacity planning, and monitoring. It had been using a traditional database that could not handle the workload; it took hours to load and had poor query speed. Moving to an MPP database reduced their daily analysis run time by eight hours.",
+          "vi": "Sở Giao dịch Chứng khoán New York (NYSE) tiếp nhận từ 4 đến 5 TB dữ liệu mỗi ngày và thực hiện các phân tích phức tạp, giám sát thị trường, lập kế hoạch năng lực và theo dõi. Trước đây, sở sử dụng một cơ sở dữ liệu truyền thống không thể xử lý khối lượng công việc; việc nạp dữ liệu mất nhiều giờ và tốc độ truy vấn thấp. Chuyển sang cơ sở dữ liệu MPP đã giúp giảm tám giờ thời gian chạy phân tích hằng ngày.",
+          "enClean": "The New York Stock Exchange (NYSE) receives 4 to 5 TB of data daily and conducts complex analytics, market surveillance, capacity planning, and monitoring. It had been using a traditional database that could not handle the workload; it took hours to load and had poor query speed. Moving to an MPP database reduced their daily analysis run time by eight hours.",
+          "viClean": "Sở Giao dịch Chứng khoán New York (NYSE) tiếp nhận từ 4 đến 5 TB dữ liệu mỗi ngày và thực hiện các phân tích phức tạp, giám sát thị trường, lập kế hoạch năng lực và theo dõi. Trước đây, sở sử dụng một cơ sở dữ liệu truyền thống không thể xử lý khối lượng công việc; việc nạp dữ liệu mất nhiều giờ và tốc độ truy vấn thấp. Chuyển sang cơ sở dữ liệu MPP đã giúp giảm tám giờ thời gian chạy phân tích hằng ngày."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Massively Parallel Processing (MPP) Databases",
+      "vi": "Cơ sở dữ liệu xử lý song song quy mô lớn",
+      "enClean": "Massively Parallel Processing (MPP) Databases",
+      "viClean": "Cơ sở dữ liệu xử lý song song quy mô lớn"
+    },
+    {
+      "id": "para-00048",
+      "type": "paragraph",
+      "en": "Similar to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00059\" group-by=\"M\">MapReduce</span>, massively <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"p\">parallel processing</span> (MPP) databases are referred to as NewSQL as opposed to NoSQL. MPP distributes data processing across multiple nodes, and the nodes process the data in parallel for faster speed. Unlike Hadoop, MPP is used in RDBMS and utilizes a “share-nothing” architecture. Each node processes its own slice of the data using multicore processors, making them many times faster than traditional RDBMS. Some MPP databases, such as Pivotal Greenplum, have mature machine learning libraries that allow for in-database analytics. In an MPP system, all the nodes are interconnected and data could be exchanged across the network.<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 3\" data-type=\"footnote-link\">3</a></sup> However, as with traditional RDBMS, most MPP databases do not support unstructured data, and even <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"s\">structured data</span> will require some processing to fit the MPP infrastructure. Therefore, it takes additional time and resources to set up the data pipeline for an MPP database. Because MPP databases are ACID-compliant and deliver much faster speed than traditional RDBMS, they are usually employed in high-end enterprise data warehousing solutions such as Amazon Redshift, which is a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"d\">data warehouse</span> cloud platform for Amazon Web Services, and Pivotal Greenplum, which is a big data technology based on MPP architecture combined with an open-source database.",
+      "vi": "Tương tự <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00059\" group-by=\"M\">MapReduce</span>, cơ sở dữ liệu xử lý <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"p\">song song</span> quy mô lớn (MPP) được gọi là NewSQL, đối lập với NoSQL. MPP phân tán việc xử lý dữ liệu trên nhiều nút, và các nút xử lý dữ liệu song song để đạt tốc độ cao hơn. Khác với Hadoop, MPP được sử dụng trong hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) và áp dụng kiến trúc “không chia sẻ”. Mỗi nút xử lý phần dữ liệu riêng của mình bằng các bộ xử lý đa lõi, nhờ đó nhanh hơn nhiều lần so với RDBMS truyền thống. Một số cơ sở dữ liệu MPP, chẳng hạn như Pivotal Greenplum, có các thư viện học máy hoàn thiện, cho phép phân tích dữ liệu ngay trong cơ sở dữ liệu. Trong hệ thống MPP, tất cả các nút được kết nối với nhau và dữ liệu có thể được trao đổi qua <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"d\">mạng</span>.<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 3\" data-type=\"footnote-link\">3</a></sup> Tuy nhiên, cũng như RDBMS truyền thống, phần lớn cơ sở dữ liệu MPP không hỗ trợ dữ liệu phi cấu trúc, và ngay cả <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"s\">dữ liệu có cấu trúc</span> cũng cần được xử lý để phù hợp với hạ tầng MPP. Do đó, cần thêm thời gian và tài nguyên để thiết lập quy trình dữ liệu cho cơ sở dữ liệu MPP. Vì cơ sở dữ liệu MPP tuân thủ ACID và có tốc độ cao hơn nhiều so với RDBMS truyền thống, chúng thường được dùng trong các giải pháp kho dữ liệu doanh nghiệp cao cấp, chẳng hạn như Amazon Redshift, một nền tảng kho dữ liệu trên đám mây dành cho Amazon Web Services, và Pivotal Greenplum, một công nghệ dữ liệu lớn dựa trên kiến trúc MPP kết hợp với cơ sở dữ liệu mã nguồn mở.",
+      "enClean": "Similar to MapReduce, massively parallel processing (MPP) databases are referred to as NewSQL as opposed to NoSQL. MPP distributes data processing across multiple nodes, and the nodes process the data in parallel for faster speed. Unlike Hadoop, MPP is used in RDBMS and utilizes a “share-nothing” architecture. Each node processes its own slice of the data using multicore processors, making them many times faster than traditional RDBMS. Some MPP databases, such as Pivotal Greenplum, have mature machine learning libraries that allow for in-database analytics. In an MPP system, all the nodes are interconnected and data could be exchanged across the network.3 However, as with traditional RDBMS, most MPP databases do not support unstructured data, and even structured data will require some processing to fit the MPP infrastructure. Therefore, it takes additional time and resources to set up the data pipeline for an MPP database. Because MPP databases are ACID-compliant and deliver much faster speed than traditional RDBMS, they are usually employed in high-end enterprise data warehousing solutions such as Amazon Redshift, which is a data warehouse cloud platform for Amazon Web Services, and Pivotal Greenplum, which is a big data technology based on MPP architecture combined with an open-source database.",
+      "viClean": "Tương tự MapReduce, cơ sở dữ liệu xử lý song song quy mô lớn (MPP) được gọi là NewSQL, đối lập với NoSQL. MPP phân tán việc xử lý dữ liệu trên nhiều nút, và các nút xử lý dữ liệu song song để đạt tốc độ cao hơn. Khác với Hadoop, MPP được sử dụng trong hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) và áp dụng kiến trúc “không chia sẻ”. Mỗi nút xử lý phần dữ liệu riêng của mình bằng các bộ xử lý đa lõi, nhờ đó nhanh hơn nhiều lần so với RDBMS truyền thống. Một số cơ sở dữ liệu MPP, chẳng hạn như Pivotal Greenplum, có các thư viện học máy hoàn thiện, cho phép phân tích dữ liệu ngay trong cơ sở dữ liệu. Trong hệ thống MPP, tất cả các nút được kết nối với nhau và dữ liệu có thể được trao đổi qua mạng.3 Tuy nhiên, cũng như RDBMS truyền thống, phần lớn cơ sở dữ liệu MPP không hỗ trợ dữ liệu phi cấu trúc, và ngay cả dữ liệu có cấu trúc cũng cần được xử lý để phù hợp với hạ tầng MPP. Do đó, cần thêm thời gian và tài nguyên để thiết lập quy trình dữ liệu cho cơ sở dữ liệu MPP. Vì cơ sở dữ liệu MPP tuân thủ ACID và có tốc độ cao hơn nhiều so với RDBMS truyền thống, chúng thường được dùng trong các giải pháp kho dữ liệu doanh nghiệp cao cấp, chẳng hạn như Amazon Redshift, một nền tảng kho dữ liệu trên đám mây dành cho Amazon Web Services, và Pivotal Greenplum, một công nghệ dữ liệu lớn dựa trên kiến trúc MPP kết hợp với cơ sở dữ liệu mã nguồn mở."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">3</a><span data-type=\"footnote-ref-content\" class=\"vn\">IBM, “Parallel processing technologies,” cập nhật lần cuối ngày 21 tháng 3 năm 2023. Có tại <a href=\"https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" aria-label=\"Go to https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" data-bare-link=\"true\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing</a></span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">3</a><span data-type=\"footnote-ref-content\" class=\"eng\">IBM. Parallel processing technologies. Last updated March 21, 2023. Available at <a href=\"https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" aria-label=\"Go to https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" data-bare-link=\"true\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing</a>.</span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">3</a><span data-type=\"footnote-ref-content\" class=\"eng sub-en\">IBM. Parallel processing technologies. Last updated March 21, 2023. Available at <a href=\"https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" aria-label=\"Go to https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" data-bare-link=\"true\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing</a>.</span><span data-type=\"footnote-ref-content\" class=\"vn sub-vi\">IBM, “Parallel processing technologies,” cập nhật lần cuối ngày 21 tháng 3 năm 2023. Có tại <a href=\"https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" aria-label=\"Go to https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" data-bare-link=\"true\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing</a></span></li></ul>",
+      "items": [
+        {
+          "en": "IBM. Parallel processing technologies. Last updated March 21, 2023. Available at https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing.",
+          "vi": "IBM, “Parallel processing technologies,” cập nhật lần cuối ngày 21 tháng 3 năm 2023. Có tại https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1356 @@
+{
+  "slug": "7-5-central-limit-theorem-cookie-recipes",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-7",
+  "titleVi": "7.5 Định lý giới hạn trung tâm: Công thức làm bánh quy",
+  "totalBlocks": 20,
+  "blocks": [
+    {
+      "id": "page_92e5097b-a96a-4d0f-b6b5-265617f78bb8_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">7.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Central Limit Theorem (Cookie Recipes)</span>",
+      "vi": "7.5 Định lý giới hạn trung tâm: Công thức làm bánh quy",
+      "enClean": "7.5 Central Limit Theorem (Cookie Recipes)",
+      "viClean": "7.5 Định lý giới hạn trung tâm: Công thức làm bánh quy"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Central Limit Theorem (Cookie Recipes)</span>",
+      "vi": "<span class=\"os-subtitle-label\">Định lý giới hạn trung tâm (công thức làm bánh quy)</span>",
+      "enClean": "Central Limit Theorem (Cookie Recipes)",
+      "viClean": "Định lý giới hạn trung tâm (công thức làm bánh quy)"
+    },
+    {
+      "id": "id5609695",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id5609702",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcomes",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcomes",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\">Sinh viên sẽ trình bày và so sánh các tính chất của định lý giới hạn trung tâm.</li></ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\">The student will demonstrate and compare properties of the central limit theorem.</li></ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\">The student will demonstrate and compare properties of the central limit theorem.</li><li class=\"vn sub-vi\">Sinh viên sẽ trình bày và so sánh các tính chất của định lý giới hạn trung tâm.</li></ul>",
+      "items": [
+        {
+          "en": "The student will demonstrate and compare properties of the central limit theorem.",
+          "vi": "Sinh viên sẽ trình bày và so sánh các tính chất của định lý giới hạn trung tâm."
+        }
+      ]
+    },
+    {
+      "id": "element-743",
+      "type": "paragraph",
+      "en": "Given",
+      "vi": "Cho",
+      "enClean": "Given",
+      "viClean": "Cho"
+    },
+    {
+      "id": "element-743-body",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em><span class=\"\"> = length of time (in days) that a cookie recipe lasted at the Olmstead Homestead. (Assume that each of the different recipes makes the same quantity of cookies.)</span>",
+      "vi": "<em data-effect=\"italics\">X</em> = khoảng thời gian (tính bằng ngày) mà một công thức làm bánh quy dùng được tại Trang trại Olmstead. (Giả sử mỗi công thức khác nhau đều làm ra cùng một lượng bánh quy.)",
+      "enClean": "X = length of time (in days) that a cookie recipe lasted at the Olmstead Homestead. (Assume that each of the different recipes makes the same quantity of cookies.)",
+      "viClean": "X = khoảng thời gian (tính bằng ngày) mà một công thức làm bánh quy dùng được tại Trang trại Olmstead. (Giả sử mỗi công thức khác nhau đều làm ra cùng một lượng bánh quy.)"
+    },
+    {
+      "id": "tableones23",
+      "type": "table",
+      "number": "7.4",
+      "numberVi": "Bảng 7.4",
+      "numberEn": "Table 7.4",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"tableones23\" data-summary=\"This table presents recipe data in the first column and X length of days data in the second column of 15 rows. These two columns repeat three more times in the same table.\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"vn\">Số hiệu công thức</th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"vn\"> </th><th data-align=\"center\" scope=\"col\" class=\"vn\">Công thức số</th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"vn\"> </th><th data-align=\"center\" scope=\"col\" class=\"vn\">Công thức số</th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"vn\"> </th><th data-align=\"center\" scope=\"col\" class=\"vn\">Công thức số</th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"vn\">1</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">16</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">31</td> <td data-align=\"center\" class=\"vn\">3</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">46</td> <td data-align=\"center\" class=\"vn\">2</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">2</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">17</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">32</td> <td data-align=\"center\" class=\"vn\">4</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">47</td> <td data-align=\"center\" class=\"vn\">2</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">3</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">18</td> <td data-align=\"center\" class=\"vn\">4</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">33</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">48</td> <td data-align=\"center\" class=\"vn\">11</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">4</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">19</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">34</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">49</td> <td data-align=\"center\" class=\"vn\">5</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">5</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">20</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">35</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">50</td> <td data-align=\"center\" class=\"vn\">5</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">6</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">21</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">36</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">51</td> <td data-align=\"center\" class=\"vn\">4</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">7</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">22</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">37</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">52</td> <td data-align=\"center\" class=\"vn\">6</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">8</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">23</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">38</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">53</td> <td data-align=\"center\" class=\"vn\">5</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">9</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">24</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">39</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">54</td> <td data-align=\"center\" class=\"vn\">1</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">10</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">25</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">40</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">55</td> <td data-align=\"center\" class=\"vn\">1</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">11</td> <td data-align=\"center\" class=\"vn\">5</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">26</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">41</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">56</td> <td data-align=\"center\" class=\"vn\">2</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">12</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">27</td> <td data-align=\"center\" class=\"vn\">4</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">42</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">57</td> <td data-align=\"center\" class=\"vn\">4</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">13</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">28</td> <td data-align=\"center\" class=\"vn\">1</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">43</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">58</td> <td data-align=\"center\" class=\"vn\">3</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">14</td> <td data-align=\"center\" class=\"vn\">3</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">29</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">44</td> <td data-align=\"center\" class=\"vn\">6</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">59</td> <td data-align=\"center\" class=\"vn\">6</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">15</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">30</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">45</td> <td data-align=\"center\" class=\"vn\">2</td> <td class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">60</td> <td data-align=\"center\" class=\"vn\">5</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"tableones23\" data-summary=\"This table presents recipe data in the first column and X length of days data in the second column of 15 rows. These two columns repeat three more times in the same table.\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"eng\">Recipe #</th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"eng\"> </th><th data-align=\"center\" scope=\"col\" class=\"eng\">Recipe #</th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"eng\"> </th><th data-align=\"center\" scope=\"col\" class=\"eng\">Recipe #</th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"eng\"> </th><th data-align=\"center\" scope=\"col\" class=\"eng\">Recipe #</th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">X</em></th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"eng\">1</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">16</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">31</td> <td data-align=\"center\" class=\"eng\">3</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">46</td> <td data-align=\"center\" class=\"eng\">2</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">2</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">17</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">32</td> <td data-align=\"center\" class=\"eng\">4</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">47</td> <td data-align=\"center\" class=\"eng\">2</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">3</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">18</td> <td data-align=\"center\" class=\"eng\">4</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">33</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">48</td> <td data-align=\"center\" class=\"eng\">11</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">4</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">19</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">34</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">49</td> <td data-align=\"center\" class=\"eng\">5</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">5</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">20</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">35</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">50</td> <td data-align=\"center\" class=\"eng\">5</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">6</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">21</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">36</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">51</td> <td data-align=\"center\" class=\"eng\">4</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">7</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">22</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">37</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">52</td> <td data-align=\"center\" class=\"eng\">6</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">8</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">23</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">38</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">53</td> <td data-align=\"center\" class=\"eng\">5</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">9</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">24</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">39</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">54</td> <td data-align=\"center\" class=\"eng\">1</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">10</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">25</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">40</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">55</td> <td data-align=\"center\" class=\"eng\">1</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">11</td> <td data-align=\"center\" class=\"eng\">5</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">26</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">41</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">56</td> <td data-align=\"center\" class=\"eng\">2</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">12</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">27</td> <td data-align=\"center\" class=\"eng\">4</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">42</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">57</td> <td data-align=\"center\" class=\"eng\">4</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">13</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">28</td> <td data-align=\"center\" class=\"eng\">1</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">43</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">58</td> <td data-align=\"center\" class=\"eng\">3</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">14</td> <td data-align=\"center\" class=\"eng\">3</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">29</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">44</td> <td data-align=\"center\" class=\"eng\">6</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">59</td> <td data-align=\"center\" class=\"eng\">6</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">15</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">30</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">45</td> <td data-align=\"center\" class=\"eng\">2</td> <td class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">60</td> <td data-align=\"center\" class=\"eng\">5</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"tableones23\" data-summary=\"This table presents recipe data in the first column and X length of days data in the second column of 15 rows. These two columns repeat three more times in the same table.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Số hiệu công thức</div><div class=\"th-en\">Recipe #</div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">X</em></div></th> <th><div class=\"th-vi\"> </div><div class=\"th-en\"> </div></th><th><div class=\"th-vi\">Công thức số</div><div class=\"th-en\">Recipe #</div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">X</em></div></th> <th><div class=\"th-vi\"> </div><div class=\"th-en\"> </div></th><th><div class=\"th-vi\">Công thức số</div><div class=\"th-en\">Recipe #</div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">X</em></div></th> <th><div class=\"th-vi\"> </div><div class=\"th-en\"> </div></th><th><div class=\"th-vi\">Công thức số</div><div class=\"th-en\">Recipe #</div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">X</em></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">16</div><div class=\"cell-en\">16</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">31</div><div class=\"cell-en\">31</div></td> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">46</div><div class=\"cell-en\">46</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">17</div><div class=\"cell-en\">17</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">32</div><div class=\"cell-en\">32</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">47</div><div class=\"cell-en\">47</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">18</div><div class=\"cell-en\">18</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">33</div><div class=\"cell-en\">33</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">48</div><div class=\"cell-en\">48</div></td> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">19</div><div class=\"cell-en\">19</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">34</div><div class=\"cell-en\">34</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">49</div><div class=\"cell-en\">49</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">20</div><div class=\"cell-en\">20</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">35</div><div class=\"cell-en\">35</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">50</div><div class=\"cell-en\">50</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">21</div><div class=\"cell-en\">21</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">36</div><div class=\"cell-en\">36</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">51</div><div class=\"cell-en\">51</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">22</div><div class=\"cell-en\">22</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">37</div><div class=\"cell-en\">37</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">52</div><div class=\"cell-en\">52</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">23</div><div class=\"cell-en\">23</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">38</div><div class=\"cell-en\">38</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">53</div><div class=\"cell-en\">53</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">24</div><div class=\"cell-en\">24</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">39</div><div class=\"cell-en\">39</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">54</div><div class=\"cell-en\">54</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">25</div><div class=\"cell-en\">25</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">40</div><div class=\"cell-en\">40</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">55</div><div class=\"cell-en\">55</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">26</div><div class=\"cell-en\">26</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">41</div><div class=\"cell-en\">41</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">56</div><div class=\"cell-en\">56</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> </tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">27</div><div class=\"cell-en\">27</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">42</div><div class=\"cell-en\">42</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> </tr> <tr> <td><div class=\"cell-vi\">13</div><div class=\"cell-en\">13</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">28</div><div class=\"cell-en\">28</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">43</div><div class=\"cell-en\">43</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">58</div><div class=\"cell-en\">58</div></td> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> </tr> <tr> <td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">29</div><div class=\"cell-en\">29</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">44</div><div class=\"cell-en\">44</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">59</div><div class=\"cell-en\">59</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> </tr> <tr> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">30</div><div class=\"cell-en\">30</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">45</div><div class=\"cell-en\">45</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">60</div><div class=\"cell-en\">60</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Recipe #",
+          "vi": "Số hiệu công thức",
+          "enHtml": "Recipe #",
+          "viHtml": "Số hiệu công thức"
+        },
+        {
+          "en": "X",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">X</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "",
+          "vi": "",
+          "enHtml": "",
+          "viHtml": ""
+        },
+        {
+          "en": "Recipe #",
+          "vi": "Công thức số",
+          "enHtml": "Recipe #",
+          "viHtml": "Công thức số"
+        },
+        {
+          "en": "X",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">X</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "",
+          "vi": "",
+          "enHtml": "",
+          "viHtml": ""
+        },
+        {
+          "en": "Recipe #",
+          "vi": "Công thức số",
+          "enHtml": "Recipe #",
+          "viHtml": "Công thức số"
+        },
+        {
+          "en": "X",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">X</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "",
+          "vi": "",
+          "enHtml": "",
+          "viHtml": ""
+        },
+        {
+          "en": "Recipe #",
+          "vi": "Công thức số",
+          "enHtml": "Recipe #",
+          "viHtml": "Công thức số"
+        },
+        {
+          "en": "X",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">X</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "16",
+            "vi": "16",
+            "enHtml": "16",
+            "viHtml": "16"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "31",
+            "vi": "31",
+            "enHtml": "31",
+            "viHtml": "31"
+          },
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "46",
+            "vi": "46",
+            "enHtml": "46",
+            "viHtml": "46"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "17",
+            "vi": "17",
+            "enHtml": "17",
+            "viHtml": "17"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "32",
+            "vi": "32",
+            "enHtml": "32",
+            "viHtml": "32"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "47",
+            "vi": "47",
+            "enHtml": "47",
+            "viHtml": "47"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "18",
+            "vi": "18",
+            "enHtml": "18",
+            "viHtml": "18"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "33",
+            "vi": "33",
+            "enHtml": "33",
+            "viHtml": "33"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "48",
+            "vi": "48",
+            "enHtml": "48",
+            "viHtml": "48"
+          },
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "19",
+            "vi": "19",
+            "enHtml": "19",
+            "viHtml": "19"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "34",
+            "vi": "34",
+            "enHtml": "34",
+            "viHtml": "34"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "49",
+            "vi": "49",
+            "enHtml": "49",
+            "viHtml": "49"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "20",
+            "vi": "20",
+            "enHtml": "20",
+            "viHtml": "20"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "35",
+            "vi": "35",
+            "enHtml": "35",
+            "viHtml": "35"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "50",
+            "vi": "50",
+            "enHtml": "50",
+            "viHtml": "50"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "21",
+            "vi": "21",
+            "enHtml": "21",
+            "viHtml": "21"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "36",
+            "vi": "36",
+            "enHtml": "36",
+            "viHtml": "36"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "51",
+            "vi": "51",
+            "enHtml": "51",
+            "viHtml": "51"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "22",
+            "vi": "22",
+            "enHtml": "22",
+            "viHtml": "22"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "37",
+            "vi": "37",
+            "enHtml": "37",
+            "viHtml": "37"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "52",
+            "vi": "52",
+            "enHtml": "52",
+            "viHtml": "52"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "23",
+            "vi": "23",
+            "enHtml": "23",
+            "viHtml": "23"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "38",
+            "vi": "38",
+            "enHtml": "38",
+            "viHtml": "38"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "53",
+            "vi": "53",
+            "enHtml": "53",
+            "viHtml": "53"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "24",
+            "vi": "24",
+            "enHtml": "24",
+            "viHtml": "24"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "39",
+            "vi": "39",
+            "enHtml": "39",
+            "viHtml": "39"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "54",
+            "vi": "54",
+            "enHtml": "54",
+            "viHtml": "54"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "25",
+            "vi": "25",
+            "enHtml": "25",
+            "viHtml": "25"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "40",
+            "vi": "40",
+            "enHtml": "40",
+            "viHtml": "40"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "55",
+            "vi": "55",
+            "enHtml": "55",
+            "viHtml": "55"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "26",
+            "vi": "26",
+            "enHtml": "26",
+            "viHtml": "26"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "41",
+            "vi": "41",
+            "enHtml": "41",
+            "viHtml": "41"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "56",
+            "vi": "56",
+            "enHtml": "56",
+            "viHtml": "56"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "27",
+            "vi": "27",
+            "enHtml": "27",
+            "viHtml": "27"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "42",
+            "vi": "42",
+            "enHtml": "42",
+            "viHtml": "42"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          }
+        ],
+        [
+          {
+            "en": "13",
+            "vi": "13",
+            "enHtml": "13",
+            "viHtml": "13"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "28",
+            "vi": "28",
+            "enHtml": "28",
+            "viHtml": "28"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "43",
+            "vi": "43",
+            "enHtml": "43",
+            "viHtml": "43"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "58",
+            "vi": "58",
+            "enHtml": "58",
+            "viHtml": "58"
+          },
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          }
+        ],
+        [
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          },
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "29",
+            "vi": "29",
+            "enHtml": "29",
+            "viHtml": "29"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "44",
+            "vi": "44",
+            "enHtml": "44",
+            "viHtml": "44"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "59",
+            "vi": "59",
+            "enHtml": "59",
+            "viHtml": "59"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          }
+        ],
+        [
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "30",
+            "vi": "30",
+            "enHtml": "30",
+            "viHtml": "30"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "45",
+            "vi": "45",
+            "enHtml": "45",
+            "viHtml": "45"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "60",
+            "vi": "60",
+            "enHtml": "60",
+            "viHtml": "60"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "element-538",
+      "type": "paragraph",
+      "en": "Calculate the following:",
+      "vi": "Tính các đại lượng sau:",
+      "enClean": "Calculate the following:",
+      "viClean": "Tính các đại lượng sau:"
+    },
+    {
+      "id": "list-2396953",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-2396953\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\"><em data-effect=\"italics\">μ<sub>x</sub></em> = _______</li> <li class=\"vn\"><em data-effect=\"italics\">σ<sub>x</sub></em> = _______</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-2396953\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\"><em data-effect=\"italics\">μ<sub>x</sub></em> = _______</li> <li class=\"eng\"><em data-effect=\"italics\">σ<sub>x</sub></em> = _______</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-2396953\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">μ<sub>x</sub></em> = _______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">μ<sub>x</sub></em> = _______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">σ<sub>x</sub></em> = _______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">σ<sub>x</sub></em> = _______</li> </ol>",
+      "items": [
+        {
+          "en": "μx = _______",
+          "vi": "μx = _______"
+        },
+        {
+          "en": "σx = _______",
+          "vi": "σx = _______"
+        }
+      ]
+    },
+    {
+      "id": "element-453",
+      "type": "paragraph",
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "list-98698565",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-98698565\" class=\"reader-content-list\"><li><span class=\"vn\">Hoàn thành bảng:</span><div class=\"os-table\" id=\"Ch07_lab2_tbl002\"><table data-id=\"Ch07_lab2_tbl002\" data-summary=\"Partially filled table with samples (4) in columns and 5 blank rows plus a blank Means row.\"><thead> <tr> <th scope=\"col\" class=\"vn\"> </th><th scope=\"col\" class=\"vn\">Mẫu 1</th> <th scope=\"col\" class=\"vn\">Mẫu 2</th> <th scope=\"col\" class=\"vn\">Mẫu 3</th> <th scope=\"col\" class=\"vn\">Mẫu 4</th> <th scope=\"col\" class=\"vn\">Trung bình mẫu của các nhóm khác:</th> </tr> </thead><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Trung bình:</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">7.5</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li><span class=\"vn\">Tính các giá trị sau:</span><ol id=\"eip-idp136101696\" type=\"a\"> <li class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li> <li class=\"vn\"> <em data-effect=\"italics\">s</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = _______</li></ol> </li> <li><span class=\"vn\">Một lần nữa, hãy dùng bộ tạo số ngẫu nhiên để chọn ngẫu nhiên bốn mẫu từ tổng thể. Lần này, chọn các mẫu có kích thước </span><em data-effect=\"italics\">n</em><span class=\"vn\"> = 10. Ghi các mẫu vào </span><a href=\"#Ch07_lab2_tbl003\" class=\"autogenerated-content\" aria-label=\"View Table 7.6\">Bảng 7.6</a><span class=\"vn\">. Như trước, với mỗi mẫu, hãy tính trung bình đến hàng phần mười gần nhất. Ghi kết quả vào các chỗ trống được cung cấp. Ghi lại trung bình mẫu của các nhóm còn lại trong lớp.</span><div class=\"os-table\" id=\"Ch07_lab2_tbl003\"><table data-id=\"Ch07_lab2_tbl003\" data-summary=\"Same as the above table except with 10 blank rows and a means row.\"><thead> <tr> <th scope=\"col\" class=\"vn\"> </th><th scope=\"col\" class=\"vn\">Mẫu 1</th> <th scope=\"col\" class=\"vn\">Mẫu 2</th> <th scope=\"col\" class=\"vn\">Mẫu 3</th> <th scope=\"col\" class=\"vn\">Mẫu 4</th> <th scope=\"col\" class=\"vn\">Trung bình mẫu từ các nhóm khác</th> </tr> </thead><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Trung bình:</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">7.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li><span class=\"vn\">Hãy tính các giá trị sau:</span><ol id=\"element-8475643\" type=\"a\"> <li class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"vn\"><em data-effect=\"italics\">S</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = ______</li></ol></li> <li><span class=\"vn\">Đối với tổng thể ban đầu, hãy lập biểu đồ tần số. Chia dữ liệu thành các khoảng lớp có độ rộng một ngày. Phác họa biểu đồ bằng thước kẻ và bút chì. Chia thang đo các trục.</span><span data-type=\"newline\"><br></span> <div class=\"os-figure\" id=\"id6597795\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597795\"><span data-type=\"media\" id=\"id6597799\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"><button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-1.webp\" src=\"assets/introductory-statistics-2e/img-7-5-1.vi.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button> </span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">7.13</span></figcaption></figure></div></li> <li class=\"vn\">Hãy vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-98698565\" class=\"reader-content-list\"><li><span class=\"eng\"> Complete the table: </span><div class=\"os-table\" id=\"Ch07_lab2_tbl002\"><table data-id=\"Ch07_lab2_tbl002\" data-summary=\"Partially filled table with samples (4) in columns and 5 blank rows plus a blank Means row.\"><thead> <tr> <th scope=\"col\" class=\"eng\"> </th><th scope=\"col\" class=\"eng\">Sample 1</th> <th scope=\"col\" class=\"eng\">Sample 2</th> <th scope=\"col\" class=\"eng\">Sample 3</th> <th scope=\"col\" class=\"eng\">Sample 4</th> <th scope=\"col\" class=\"eng\">Sample means from other groups:</th> </tr> </thead><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Means:</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">7.5</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> <li><span class=\"eng\">Calculate the following: </span><ol id=\"eip-idp136101696\" type=\"a\"> <li class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li> <li class=\"eng\"> <em data-effect=\"italics\">s</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = _______</li></ol> </li> <li><span class=\"eng\">Again, use a random number generator to randomly select four samples from the population. This time, make the samples of size </span><em data-effect=\"italics\">n</em><span class=\"eng\"> = 10. Record the samples in </span><a href=\"#Ch07_lab2_tbl003\" class=\"autogenerated-content\" aria-label=\"View Table 7.6\">Table 7.6</a><span class=\"eng\">. As before, for each sample, calculate the mean to the nearest tenth. Record them in the spaces provided. Record the sample means for the rest of the class. </span><div class=\"os-table\" id=\"Ch07_lab2_tbl003\"><table data-id=\"Ch07_lab2_tbl003\" data-summary=\"Same as the above table except with 10 blank rows and a means row.\"><thead> <tr> <th scope=\"col\" class=\"eng\"> </th><th scope=\"col\" class=\"eng\">Sample 1</th> <th scope=\"col\" class=\"eng\">Sample 2</th> <th scope=\"col\" class=\"eng\">Sample 3</th> <th scope=\"col\" class=\"eng\">Sample 4</th> <th scope=\"col\" class=\"eng\">Sample means from other groups</th> </tr> </thead><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Means:</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">7.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> <li><span class=\"eng\">Calculate the following: </span><ol id=\"element-8475643\" type=\"a\"> <li class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng\"><em data-effect=\"italics\">s</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = ______</li></ol></li> <li><span class=\"eng\">For the original population, construct a histogram. Make intervals with a bar width of one day. Sketch the graph using a ruler and pencil. Scale the axes.</span><span data-type=\"newline\"><br></span> <div class=\"os-figure\" id=\"id6597795\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597795\"><span data-type=\"media\" id=\"id6597799\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"><button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-1.webp\" src=\"assets/introductory-statistics-2e/img-7-5-1.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button> </span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">7.13</span> </figcaption></figure></div></li> <li class=\"eng\">Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-98698565\" class=\"reader-content-list\"><li><span class=\"eng sub-en\"> Complete the table: </span><span class=\"vn sub-vi\">Hoàn thành bảng:</span><div class=\"os-table\" id=\"Ch07_lab2_tbl002\"><table data-id=\"Ch07_lab2_tbl002\" data-summary=\"Partially filled table with samples (4) in columns and 5 blank rows plus a blank Means row.\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\"> </th><th scope=\"col\" class=\"vn visible\"> </th><th scope=\"col\" class=\"eng hidden\">Sample 1</th><th scope=\"col\" class=\"vn visible\">Mẫu 1</th> <th scope=\"col\" class=\"eng hidden\">Sample 2</th><th scope=\"col\" class=\"vn visible\">Mẫu 2</th> <th scope=\"col\" class=\"eng hidden\">Sample 3</th><th scope=\"col\" class=\"vn visible\">Mẫu 3</th> <th scope=\"col\" class=\"eng hidden\">Sample 4</th><th scope=\"col\" class=\"vn visible\">Mẫu 4</th> <th scope=\"col\" class=\"eng hidden\">Sample means from other groups:</th><th scope=\"col\" class=\"vn visible\">Trung bình mẫu của các nhóm khác:</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">Means:</td><td class=\"vn visible\">Trung bình:</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">7.5</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">7.5</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li><span class=\"eng sub-en\">Calculate the following: </span><span class=\"vn sub-vi\">Tính các giá trị sau:</span><ol id=\"eip-idp136101696\" type=\"a\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li> <li class=\"eng sub-en\"> <em data-effect=\"italics\">s</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = _______</li><li class=\"vn sub-vi\"> <em data-effect=\"italics\">s</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = _______</li></ol> </li> <li><span class=\"eng sub-en\">Again, use a random number generator to randomly select four samples from the population. This time, make the samples of size <em data-effect=\"italics\">n</em> = 10. Record the samples in <a href=\"#Ch07_lab2_tbl003\" class=\"autogenerated-content\" aria-label=\"View Table 7.6\">Table 7.6</a>. As before, for each sample, calculate the mean to the nearest tenth. Record them in the spaces provided. Record the sample means for the rest of the class. </span><span class=\"vn sub-vi\">Một lần nữa, hãy dùng bộ tạo số ngẫu nhiên để chọn ngẫu nhiên bốn mẫu từ tổng thể. Lần này, chọn các mẫu có kích thước <em data-effect=\"italics\">n</em> = 10. Ghi các mẫu vào <a href=\"#Ch07_lab2_tbl003\" class=\"autogenerated-content\" aria-label=\"View Table 7.6\">Bảng 7.6</a>. Như trước, với mỗi mẫu, hãy tính trung bình đến hàng phần mười gần nhất. Ghi kết quả vào các chỗ trống được cung cấp. Ghi lại trung bình mẫu của các nhóm còn lại trong lớp.</span><div class=\"os-table\" id=\"Ch07_lab2_tbl003\"><table data-id=\"Ch07_lab2_tbl003\" data-summary=\"Same as the above table except with 10 blank rows and a means row.\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\"> </th><th scope=\"col\" class=\"vn visible\"> </th><th scope=\"col\" class=\"eng hidden\">Sample 1</th><th scope=\"col\" class=\"vn visible\">Mẫu 1</th> <th scope=\"col\" class=\"eng hidden\">Sample 2</th><th scope=\"col\" class=\"vn visible\">Mẫu 2</th> <th scope=\"col\" class=\"eng hidden\">Sample 3</th><th scope=\"col\" class=\"vn visible\">Mẫu 3</th> <th scope=\"col\" class=\"eng hidden\">Sample 4</th><th scope=\"col\" class=\"vn visible\">Mẫu 4</th> <th scope=\"col\" class=\"eng hidden\">Sample means from other groups</th><th scope=\"col\" class=\"vn visible\">Trung bình mẫu từ các nhóm khác</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">Means:</td><td class=\"vn visible\">Trung bình:</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td><td class=\"vn visible\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ____</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">7.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">7.6</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li><span class=\"eng sub-en\">Calculate the following: </span><span class=\"vn sub-vi\">Hãy tính các giá trị sau:</span><ol id=\"element-8475643\" type=\"a\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">s</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">S</em><sub><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></sub> = ______</li></ol></li> <li><span class=\"eng sub-en\">For the original population, construct a histogram. Make intervals with a bar width of one day. Sketch the graph using a ruler and pencil. Scale the axes.</span><span class=\"vn sub-vi\">Đối với tổng thể ban đầu, hãy lập biểu đồ tần số. Chia dữ liệu thành các khoảng lớp có độ rộng một ngày. Phác họa biểu đồ bằng thước kẻ và bút chì. Chia thang đo các trục.</span><span data-type=\"newline\"><br></span> <div class=\"os-figure\" id=\"id6597795\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597795\"><span data-type=\"media\" id=\"id6597799\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"><button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-1.webp\" src=\"assets/introductory-statistics-2e/img-7-5-1.vi.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button> </span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">7.13</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">7.13</span></figcaption></figure></div></li> <li class=\"eng sub-en\">Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.</li><li class=\"vn sub-vi\">Hãy vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong.</li> </ol>",
+      "items": [
+        {
+          "en": "Complete the table: Sample 1 Sample 2 Sample 3 Sample 4 Sample means from other groups: Means: x¯ = ____ x¯ = ____ x¯ = ____ x¯ = ____ Table 7.5",
+          "vi": "Hoàn thành bảng: Mẫu 1 Mẫu 2 Mẫu 3 Mẫu 4 Trung bình mẫu của các nhóm khác: Trung bình: x¯ = ____ x¯ = ____ x¯ = ____ x¯ = ____ Bảng 7.5"
+        },
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các giá trị sau:"
+        },
+        {
+          "en": "Again, use a random number generator to randomly select four samples from the population. This time, make the samples of size n = 10. Record the samples in Table 7.6. As before, for each sample, calculate the mean to the nearest tenth. Record them in the spaces provided. Record the sample means for the rest of the class. Sample 1 Sample 2 Sample 3 Sample 4 Sample means from other groups Means: x¯ = ____ x¯ = ____ x¯ = ____ x¯ = ____ Table 7.6",
+          "vi": "Một lần nữa, hãy dùng bộ tạo số ngẫu nhiên để chọn ngẫu nhiên bốn mẫu từ tổng thể. Lần này, chọn các mẫu có kích thước n = 10. Ghi các mẫu vào Bảng 7.6. Như trước, với mỗi mẫu, hãy tính trung bình đến hàng phần mười gần nhất. Ghi kết quả vào các chỗ trống được cung cấp. Ghi lại trung bình mẫu của các nhóm còn lại trong lớp. Mẫu 1 Mẫu 2 Mẫu 3 Mẫu 4 Trung bình mẫu từ các nhóm khác Trung bình: x¯ = ____ x¯ = ____ x¯ = ____ x¯ = ____ Bảng 7.6"
+        },
+        {
+          "en": "Calculate the following:",
+          "vi": "Hãy tính các giá trị sau:"
+        },
+        {
+          "en": "For the original population, construct a histogram. Make intervals with a bar width of one day. Sketch the graph using a ruler and pencil. Scale the axes. Figure 7.13",
+          "vi": "Đối với tổng thể ban đầu, hãy lập biểu đồ tần số. Chia dữ liệu thành các khoảng lớp có độ rộng một ngày. Phác họa biểu đồ bằng thước kẻ và bút chì. Chia thang đo các trục. Hình 7.13"
+        },
+        {
+          "en": "Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.",
+          "vi": "Hãy vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Repeat the Procedure for <em data-effect=\"italics\">n</em> = 5",
+      "vi": "Lặp lại quy trình với <em data-effect=\"italics\">n</em> = 5",
+      "enClean": "Repeat the Procedure for n = 5",
+      "viClean": "Lặp lại quy trình với n = 5"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li><span class=\"vn\">Đối với mẫu gồm </span><em data-effect=\"italics\">n</em><span class=\"vn\"> = 5 ngày được lấy trung bình cùng nhau, hãy lập biểu đồ tần số của các giá trị trung bình (các giá trị trung bình của bạn cùng với các giá trị trung bình của những nhóm khác). Chia dữ liệu thành các khoảng lớp có độ rộng </span><math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow></math><span class=\"vn\"> một ngày. Phác họa biểu đồ bằng thước kẻ và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"id6597892\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597892\"><span data-type=\"media\" id=\"id6597897\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"><button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-2.webp\" src=\"assets/introductory-statistics-2e/img-7-5-2.vi.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">7.14</span></figcaption></figure></div></li> <li class=\"vn\">Hãy vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong.</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li><span class=\"eng\">For the sample of </span><em data-effect=\"italics\">n</em><span class=\"eng\"> = 5 days averaged together, construct a histogram of the averages (your means together with the means of the other groups). Make intervals with bar widths of </span><math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow></math><span class=\"eng\"> a day. Sketch the graph using a ruler and pencil. Scale the axes. </span><div class=\"os-figure\" id=\"id6597892\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597892\"><span data-type=\"media\" id=\"id6597897\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"><button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-2.webp\" src=\"assets/introductory-statistics-2e/img-7-5-2.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">7.14</span> </figcaption></figure></div></li> <li class=\"eng\">Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li><span class=\"eng sub-en\">For the sample of <em data-effect=\"italics\">n</em> = 5 days averaged together, construct a histogram of the averages (your means together with the means of the other groups). Make intervals with bar widths of </span><span class=\"vn sub-vi\">Đối với mẫu gồm <em data-effect=\"italics\">n</em> = 5 ngày được lấy trung bình cùng nhau, hãy lập biểu đồ tần số của các giá trị trung bình (các giá trị trung bình của bạn cùng với các giá trị trung bình của những nhóm khác). Chia dữ liệu thành các khoảng lớp có độ rộng </span><math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow></math><span class=\"eng sub-en\"> a day. Sketch the graph using a ruler and pencil. Scale the axes. </span><span class=\"vn sub-vi\"> một ngày. Phác họa biểu đồ bằng thước kẻ và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"id6597892\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597892\"><span data-type=\"media\" id=\"id6597897\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"><button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-2.webp\" src=\"assets/introductory-statistics-2e/img-7-5-2.vi.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">7.14</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">7.14</span></figcaption></figure></div></li> <li class=\"eng sub-en\">Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.</li><li class=\"vn sub-vi\">Hãy vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong.</li> </ol>",
+      "items": [
+        {
+          "en": "For the sample of n = 5 days averaged together, construct a histogram of the averages (your means together with the means of the other groups). Make intervals with bar widths of (1)/(2) a day. Sketch the graph using a ruler and pencil. Scale the axes. Figure 7.14",
+          "vi": "Đối với mẫu gồm n = 5 ngày được lấy trung bình cùng nhau, hãy lập biểu đồ tần số của các giá trị trung bình (các giá trị trung bình của bạn cùng với các giá trị trung bình của những nhóm khác). Chia dữ liệu thành các khoảng lớp có độ rộng (1)/(2) một ngày. Phác họa biểu đồ bằng thước kẻ và bút chì. Chia thang đo các trục. Hình 7.14"
+        },
+        {
+          "en": "Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.",
+          "vi": "Hãy vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Repeat the Procedure for <em data-effect=\"italics\">n</em> = 10",
+      "vi": "Lặp lại quy trình với <em data-effect=\"italics\">n</em> = 10",
+      "enClean": "Repeat the Procedure for n = 10",
+      "viClean": "Lặp lại quy trình với n = 10"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li><span class=\"vn\">Đối với mẫu gồm </span><em data-effect=\"italics\">n</em><span class=\"vn\"> = 10 ngày được lấy trung bình cùng nhau, hãy lập biểu đồ tần số của các giá trị trung bình (các trung bình của bạn cùng với trung bình của các nhóm khác). Chia thành các khoảng lớp có độ rộng cột bằng </span><math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow></math><span class=\"vn\"> một ngày. Phác họa đồ thị bằng thước và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"id6597991\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597991\"><span data-type=\"media\" id=\"id6597997\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"> <button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-3.webp\" src=\"assets/introductory-statistics-2e/img-7-5-3.vi.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button> </span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">7.15</span></figcaption></figure></div></li> <li class=\"vn\">Vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong.</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li><span class=\"eng\">For the sample of </span><em data-effect=\"italics\">n</em><span class=\"eng\"> = 10 days averaged together, construct a histogram of the averages (your means together with the means of the other groups). Make intervals with bar widths of </span><math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow></math><span class=\"eng\"> a day. Sketch the graph using a ruler and pencil. Scale the axes.</span><div class=\"os-figure\" id=\"id6597991\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597991\"><span data-type=\"media\" id=\"id6597997\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"> <button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-3.webp\" src=\"assets/introductory-statistics-2e/img-7-5-3.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button> </span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">7.15</span> </figcaption></figure></div></li> <li class=\"eng\">Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li><span class=\"eng sub-en\">For the sample of <em data-effect=\"italics\">n</em> = 10 days averaged together, construct a histogram of the averages (your means together with the means of the other groups). Make intervals with bar widths of </span><span class=\"vn sub-vi\">Đối với mẫu gồm <em data-effect=\"italics\">n</em> = 10 ngày được lấy trung bình cùng nhau, hãy lập biểu đồ tần số của các giá trị trung bình (các trung bình của bạn cùng với trung bình của các nhóm khác). Chia thành các khoảng lớp có độ rộng cột bằng </span><math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow></math><span class=\"eng sub-en\"> a day. Sketch the graph using a ruler and pencil. Scale the axes.</span><span class=\"vn sub-vi\"> một ngày. Phác họa đồ thị bằng thước và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"id6597991\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6597991\"><span data-type=\"media\" id=\"id6597997\" data-alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\"> <button type=\"button\" aria-label=\"Click to enlarge image of This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-7-5-3.webp\" src=\"assets/introductory-statistics-2e/img-7-5-3.vi.webp\" data-media-type=\"image/png\" alt=\"This is a blank graph template. The horizontal axis is labeled Time (days) and the vertical axis is labeled Frequency.\" width=\"688\" height=\"363\" loading=\"lazy\"></button> </span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">7.15</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">7.15</span></figcaption></figure></div></li> <li class=\"eng sub-en\">Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.</li><li class=\"vn sub-vi\">Vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong.</li> </ol>",
+      "items": [
+        {
+          "en": "For the sample of n = 10 days averaged together, construct a histogram of the averages (your means together with the means of the other groups). Make intervals with bar widths of (1)/(2) a day. Sketch the graph using a ruler and pencil. Scale the axes. Figure 7.15",
+          "vi": "Đối với mẫu gồm n = 10 ngày được lấy trung bình cùng nhau, hãy lập biểu đồ tần số của các giá trị trung bình (các trung bình của bạn cùng với trung bình của các nhóm khác). Chia thành các khoảng lớp có độ rộng cột bằng (1)/(2) một ngày. Phác họa đồ thị bằng thước và bút chì. Chia thang đo các trục. Hình 7.15"
+        },
+        {
+          "en": "Draw a smooth curve through the tops of the bars of the histogram. Use one to two complete sentences to describe the general shape of the curve.",
+          "vi": "Vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Dùng một đến hai câu hoàn chỉnh để mô tả hình dạng tổng quát của đường cong."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"vn\">So sánh ba biểu đồ tần số bạn đã lập: một biểu đồ cho tổng thể và hai biểu đồ cho trung bình mẫu. Trong ba đến năm câu, hãy mô tả những điểm tương đồng và khác biệt.</li> <li data-mark-suffix=\".\"><span class=\"vn\">Nêu các phân phối lý thuyết của trung bình mẫu theo định lý giới hạn trung tâm.</span><ol id=\"list-239875697325\" type=\"a\"> <li class=\"vn\"><em data-effect=\"italics\">N</em> = 5: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li> <li class=\"vn\"><em data-effect=\"italics\">N</em> = 10: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li> </ol></li> <li data-mark-suffix=\".\" class=\"vn\">Trung bình mẫu với <em data-effect=\"italics\">n</em> = 5 và <em data-effect=\"italics\">n</em> = 10 có “gần” với trung bình lý thuyết <em data-effect=\"italics\">μ<sub>x</sub></em> không? Giải thích vì sao.</li> <li data-mark-suffix=\".\" class=\"vn\">Phân phối nào trong hai phân phối của các trung bình mẫu có độ lệch chuẩn nhỏ hơn? Vì sao?</li> <li data-mark-suffix=\".\" class=\"vn\">Khi <em data-effect=\"italics\">n</em> thay đổi, tại sao hình dạng của phân phối dữ liệu lại thay đổi? Hãy dùng một đến hai câu hoàn chỉnh để giải thích điều gì đã xảy ra.</li> </ol>",
+      "listHtmlEn": "<ol data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng\">Compare the three histograms you have made, the one for the population and the two for the sample means. In three to five sentences, describe the similarities and differences.</li> <li data-mark-suffix=\".\"><span class=\"eng\">State the theoretical (according to the clt) distributions for the sample means. </span><ol id=\"list-239875697325\" type=\"a\"> <li class=\"eng\"><em data-effect=\"italics\">n</em> = 5: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = 10: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li> </ol></li> <li data-mark-suffix=\".\" class=\"eng\">Are the sample means for <em data-effect=\"italics\">n</em> = 5 and <em data-effect=\"italics\">n</em> = 10 “close” to the theoretical mean, <em data-effect=\"italics\">μ<sub>x</sub></em>? Explain why or why not.</li> <li data-mark-suffix=\".\" class=\"eng\">Which of the two distributions of sample means has the smaller standard deviation? Why?</li> <li data-mark-suffix=\".\" class=\"eng\">As <em data-effect=\"italics\">n</em> changed, why did the shape of the distribution of the data change? Use one to two complete sentences to explain what happened.</li> </ol>",
+      "listHtmlBilingual": "<ol data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng sub-en\">Compare the three histograms you have made, the one for the population and the two for the sample means. In three to five sentences, describe the similarities and differences.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">So sánh ba biểu đồ tần số bạn đã lập: một biểu đồ cho tổng thể và hai biểu đồ cho trung bình mẫu. Trong ba đến năm câu, hãy mô tả những điểm tương đồng và khác biệt.</li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">State the theoretical (according to the clt) distributions for the sample means. </span><span class=\"vn sub-vi\">Nêu các phân phối lý thuyết của trung bình mẫu theo định lý giới hạn trung tâm.</span><ol id=\"list-239875697325\" type=\"a\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = 5: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">N</em> = 5: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = 10: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">N</em> = 10: <math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> ~ _____(_____,_____)</li> </ol></li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Are the sample means for <em data-effect=\"italics\">n</em> = 5 and <em data-effect=\"italics\">n</em> = 10 “close” to the theoretical mean, <em data-effect=\"italics\">μ<sub>x</sub></em>? Explain why or why not.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Trung bình mẫu với <em data-effect=\"italics\">n</em> = 5 và <em data-effect=\"italics\">n</em> = 10 có “gần” với trung bình lý thuyết <em data-effect=\"italics\">μ<sub>x</sub></em> không? Giải thích vì sao.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Which of the two distributions of sample means has the smaller standard deviation? Why?</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Phân phối nào trong hai phân phối của các trung bình mẫu có độ lệch chuẩn nhỏ hơn? Vì sao?</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">As <em data-effect=\"italics\">n</em> changed, why did the shape of the distribution of the data change? Use one to two complete sentences to explain what happened.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Khi <em data-effect=\"italics\">n</em> thay đổi, tại sao hình dạng của phân phối dữ liệu lại thay đổi? Hãy dùng một đến hai câu hoàn chỉnh để giải thích điều gì đã xảy ra.</li> </ol>",
+      "items": [
+        {
+          "en": "Compare the three histograms you have made, the one for the population and the two for the sample means. In three to five sentences, describe the similarities and differences.",
+          "vi": "So sánh ba biểu đồ tần số bạn đã lập: một biểu đồ cho tổng thể và hai biểu đồ cho trung bình mẫu. Trong ba đến năm câu, hãy mô tả những điểm tương đồng và khác biệt."
+        },
+        {
+          "en": "State the theoretical (according to the clt) distributions for the sample means.",
+          "vi": "Nêu các phân phối lý thuyết của trung bình mẫu theo định lý giới hạn trung tâm."
+        },
+        {
+          "en": "Are the sample means for n = 5 and n = 10 “close” to the theoretical mean, μx? Explain why or why not.",
+          "vi": "Trung bình mẫu với n = 5 và n = 10 có “gần” với trung bình lý thuyết μx không? Giải thích vì sao."
+        },
+        {
+          "en": "Which of the two distributions of sample means has the smaller standard deviation? Why?",
+          "vi": "Phân phối nào trong hai phân phối của các trung bình mẫu có độ lệch chuẩn nhỏ hơn? Vì sao?"
+        },
+        {
+          "en": "As n changed, why did the shape of the distribution of the data change? Use one to two complete sentences to explain what happened.",
+          "vi": "Khi n thay đổi, tại sao hình dạng của phân phối dữ liệu lại thay đổi? Hãy dùng một đến hai câu hoàn chỉnh để giải thích điều gì đã xảy ra."
+        }
+      ]
+    }
+  ]
+}

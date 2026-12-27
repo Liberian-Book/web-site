@@ -1,0 +1,486 @@
+{
+  "slug": "10-1-patterns-management",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-10",
+  "titleVi": "10.1 Quản lý mẫu thiết kế",
+  "totalBlocks": 43,
+  "blocks": [
+    {
+      "id": "page_204935e9-9c8e-4c9e-b997-d8f1dc342f9b_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">10.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Patterns Management</span>",
+      "vi": "<span class=\"os-number\">10.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Quản lý mẫu</span>",
+      "enClean": "10.1 Patterns Management",
+      "viClean": "10.1 Quản lý mẫu"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Understand how to apply patterns at various levels of scope",
+          "vi": "Hiểu cách áp dụng các mẫu ở nhiều phạm vi khác nhau"
+        },
+        {
+          "en": "Organize patterns in hierarchies and leverage pattern catalogs and pattern languages",
+          "vi": "Tổ chức các mẫu theo hệ thống phân cấp, đồng thời khai thác danh mục mẫu và ngôn ngữ mẫu"
+        },
+        {
+          "en": "Relate to the current state of patterns management",
+          "vi": "Nắm được tình hình hiện tại của việc quản lý mẫu"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "A pattern documents a recurring problem and provides a reusable template in the form of a problem-solution pair within a given context. A pattern is not only a pairing of problem and solution, it provides the rationale that binds the problem and the solution together. Each pattern deals with a specific recurring problem in the design or implementation of a business solution. Patterns can be used to construct architectures at various levels of scope to guarantee specific properties. Patterns also capture existing, well-proven experience in solution development and help promote good design practice.",
+      "vi": "Một mẫu ghi lại một bài toán lặp lại và cung cấp một khuôn mẫu có thể tái sử dụng dưới dạng cặp bài toán–giải pháp trong một ngữ cảnh nhất định. Mẫu không chỉ là sự kết hợp giữa bài toán và giải pháp mà còn đưa ra cơ sở lý giải gắn kết chúng. Mỗi mẫu xử lý một bài toán cụ thể thường xuyên phát sinh trong quá trình thiết kế hoặc triển khai một giải pháp kinh doanh. Có thể sử dụng các mẫu để xây dựng kiến trúc ở nhiều phạm vi khác nhau nhằm bảo đảm các thuộc tính cụ thể. Các mẫu cũng ghi lại kinh nghiệm phát triển giải pháp đã được xác minh qua thực tiễn, đồng thời góp phần thúc đẩy thực hành thiết kế tốt.",
+      "enClean": "A pattern documents a recurring problem and provides a reusable template in the form of a problem-solution pair within a given context. A pattern is not only a pairing of problem and solution, it provides the rationale that binds the problem and the solution together. Each pattern deals with a specific recurring problem in the design or implementation of a business solution. Patterns can be used to construct architectures at various levels of scope to guarantee specific properties. Patterns also capture existing, well-proven experience in solution development and help promote good design practice.",
+      "viClean": "Một mẫu ghi lại một bài toán lặp lại và cung cấp một khuôn mẫu có thể tái sử dụng dưới dạng cặp bài toán–giải pháp trong một ngữ cảnh nhất định. Mẫu không chỉ là sự kết hợp giữa bài toán và giải pháp mà còn đưa ra cơ sở lý giải gắn kết chúng. Mỗi mẫu xử lý một bài toán cụ thể thường xuyên phát sinh trong quá trình thiết kế hoặc triển khai một giải pháp kinh doanh. Có thể sử dụng các mẫu để xây dựng kiến trúc ở nhiều phạm vi khác nhau nhằm bảo đảm các thuộc tính cụ thể. Các mẫu cũng ghi lại kinh nghiệm phát triển giải pháp đã được xác minh qua thực tiễn, đồng thời góp phần thúc đẩy thực hành thiết kế tốt."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Pattern Hierarchy",
+      "vi": "Phân cấp mẫu",
+      "enClean": "Pattern Hierarchy",
+      "viClean": "Phân cấp mẫu"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Patterns range from abstract to concrete. Abstract patterns represent concepts without physical references (i.e., are not available to the senses). Concrete refers to objects that are available to the senses. For example, freedom is abstract, but the book (on freedom) is concrete.",
+      "vi": "Các mẫu trải dài từ trừu tượng đến cụ thể. Mẫu trừu tượng thể hiện các khái niệm không có tham chiếu vật lý (tức là không thể cảm nhận bằng giác quan). Cụ thể dùng để chỉ những đối tượng có thể cảm nhận bằng giác quan. Ví dụ, tự do là khái niệm trừu tượng, còn cuốn sách (viết về tự do) là vật thể cụ thể.",
+      "enClean": "Patterns range from abstract to concrete. Abstract patterns represent concepts without physical references (i.e., are not available to the senses). Concrete refers to objects that are available to the senses. For example, freedom is abstract, but the book (on freedom) is concrete.",
+      "viClean": "Các mẫu trải dài từ trừu tượng đến cụ thể. Mẫu trừu tượng thể hiện các khái niệm không có tham chiếu vật lý (tức là không thể cảm nhận bằng giác quan). Cụ thể dùng để chỉ những đối tượng có thể cảm nhận bằng giác quan. Ví dụ, tự do là khái niệm trừu tượng, còn cuốn sách (viết về tự do) là vật thể cụ thể."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Design-centric patterns are organized in a <span data-type=\"term\" id=\"term-00002\" group-by=\"p\">pattern hierarchy</span> that includes architectural styles, architectural patterns, and design patterns. An abstract pattern located at the top of the pattern hierarchy is called an <span data-type=\"term\" id=\"term-00003\" group-by=\"a\">architectural style</span>; it captures a set of characteristics and features that make a structure identifiable. Styles are designed to capture knowledge of effective design for achieving specified goals within a particular context. An architectural pattern conforms to specific architectural styles and embodies architecture design decisions that are applicable to recurring design problems. They provide parameterized templates that can be adapted to provide solutions that are suitable to different development context. Design patterns conform to specific architectural patterns and provide granular design <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"c\">component</span>s to articulate them.",
+      "vi": "Các mẫu tập trung vào thiết kế được tổ chức thành một <span data-type=\"term\" id=\"term-00002\" group-by=\"p\">phân cấp mẫu</span>, bao gồm các phong cách kiến trúc, mẫu kiến trúc và mẫu thiết kế. Mẫu trừu tượng nằm ở vị trí cao nhất trong phân cấp mẫu được gọi là <span data-type=\"term\" id=\"term-00003\" group-by=\"a\">phong cách kiến trúc</span>; nó nắm bắt một tập hợp các đặc điểm và tính năng giúp nhận diện một cấu trúc. Các phong cách được thiết kế để ghi nhận tri thức về thiết kế hiệu quả nhằm đạt được những mục tiêu đã xác định trong một ngữ cảnh cụ thể. Mẫu kiến trúc tuân theo các phong cách kiến trúc cụ thể và thể hiện những quyết định thiết kế kiến trúc có thể áp dụng cho các bài toán thiết kế lặp lại. Chúng cung cấp các khuôn mẫu tham số hóa có thể điều chỉnh để đưa ra giải pháp phù hợp với những ngữ cảnh phát triển khác nhau. Mẫu thiết kế tuân theo các mẫu kiến trúc cụ thể và cung cấp các <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"c\">thành phần</span> thiết kế chi tiết để cụ thể hóa chúng.",
+      "enClean": "Design-centric patterns are organized in a pattern hierarchy that includes architectural styles, architectural patterns, and design patterns. An abstract pattern located at the top of the pattern hierarchy is called an architectural style; it captures a set of characteristics and features that make a structure identifiable. Styles are designed to capture knowledge of effective design for achieving specified goals within a particular context. An architectural pattern conforms to specific architectural styles and embodies architecture design decisions that are applicable to recurring design problems. They provide parameterized templates that can be adapted to provide solutions that are suitable to different development context. Design patterns conform to specific architectural patterns and provide granular design components to articulate them.",
+      "viClean": "Các mẫu tập trung vào thiết kế được tổ chức thành một phân cấp mẫu, bao gồm các phong cách kiến trúc, mẫu kiến trúc và mẫu thiết kế. Mẫu trừu tượng nằm ở vị trí cao nhất trong phân cấp mẫu được gọi là phong cách kiến trúc; nó nắm bắt một tập hợp các đặc điểm và tính năng giúp nhận diện một cấu trúc. Các phong cách được thiết kế để ghi nhận tri thức về thiết kế hiệu quả nhằm đạt được những mục tiêu đã xác định trong một ngữ cảnh cụ thể. Mẫu kiến trúc tuân theo các phong cách kiến trúc cụ thể và thể hiện những quyết định thiết kế kiến trúc có thể áp dụng cho các bài toán thiết kế lặp lại. Chúng cung cấp các khuôn mẫu tham số hóa có thể điều chỉnh để đưa ra giải pháp phù hợp với những ngữ cảnh phát triển khác nhau. Mẫu thiết kế tuân theo các mẫu kiến trúc cụ thể và cung cấp các thành phần thiết kế chi tiết để cụ thể hóa chúng."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Once a technology stack that picks specific technologies that should be used to implement the solution has been selected, design-centric patterns can be implemented. Each technology stack has a corresponding implementation-centric pattern hierarchy<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup> that includes implementation styles, implementation patterns, and idioms. An <span data-type=\"term\" id=\"term-00006\" group-by=\"i\">idiom</span> is a phrase or expression whose meaning cannot be inferred from the literal definitions of its individual words, but instead is understood through common usage within a language.",
+      "vi": "Sau khi đã chọn ngăn xếp công nghệ gồm các công nghệ cụ thể sẽ được sử dụng để triển khai giải pháp, có thể triển khai các mẫu tập trung vào thiết kế. Mỗi ngăn xếp công nghệ có một phân cấp mẫu tập trung vào triển khai tương ứng<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup>, bao gồm các phong cách triển khai, mẫu triển khai và thành ngữ. <span data-type=\"term\" id=\"term-00006\" group-by=\"i\">Thành ngữ</span> là một cụm từ hoặc biểu thức có ý nghĩa không thể suy ra từ định nghĩa theo nghĩa đen của từng từ cấu thành, mà được hiểu thông qua cách sử dụng phổ biến trong một ngôn ngữ.",
+      "enClean": "Once a technology stack that picks specific technologies that should be used to implement the solution has been selected, design-centric patterns can be implemented. Each technology stack has a corresponding implementation-centric pattern hierarchy2 that includes implementation styles, implementation patterns, and idioms. An idiom is a phrase or expression whose meaning cannot be inferred from the literal definitions of its individual words, but instead is understood through common usage within a language.",
+      "viClean": "Sau khi đã chọn ngăn xếp công nghệ gồm các công nghệ cụ thể sẽ được sử dụng để triển khai giải pháp, có thể triển khai các mẫu tập trung vào thiết kế. Mỗi ngăn xếp công nghệ có một phân cấp mẫu tập trung vào triển khai tương ứng2, bao gồm các phong cách triển khai, mẫu triển khai và thành ngữ. Thành ngữ là một cụm từ hoặc biểu thức có ý nghĩa không thể suy ra từ định nghĩa theo nghĩa đen của từng từ cấu thành, mà được hiểu thông qua cách sử dụng phổ biến trong một ngôn ngữ."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Solution architects create several complex processes to successfully implement a business solution. These steps are:",
+      "vi": "Các kiến trúc sư giải pháp tạo ra một số quy trình phức tạp để triển khai thành công một giải pháp kinh doanh. Các bước này gồm:",
+      "enClean": "Solution architects create several complex processes to successfully implement a business solution. These steps are:",
+      "viClean": "Các kiến trúc sư giải pháp tạo ra một số quy trình phức tạp để triển khai thành công một giải pháp kinh doanh. Các bước này gồm:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Nghiên cứu các phần tử công nghệ có thể được áp dụng để giải quyết một bài toán cụ thể.</li> <li class=\"vn\">Đề xuất tổ hợp các khối cấu thành để đưa ra phương án khắc phục tốt nhất có thể cho bài toán.</li> <li class=\"vn\">Thiết kế giải pháp và quản lý việc triển khai.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">Study the elements of technology that can be applied to solve a specific problem.</li> <li class=\"eng\">Propose a combination of building blocks for the best possible fix to the problem.</li> <li class=\"eng\">Design a solution and manage the implementation.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Study the elements of technology that can be applied to solve a specific problem.</li><li class=\"vn sub-vi\">Nghiên cứu các phần tử công nghệ có thể được áp dụng để giải quyết một bài toán cụ thể.</li> <li class=\"eng sub-en\">Propose a combination of building blocks for the best possible fix to the problem.</li><li class=\"vn sub-vi\">Đề xuất tổ hợp các khối cấu thành để đưa ra phương án khắc phục tốt nhất có thể cho bài toán.</li> <li class=\"eng sub-en\">Design a solution and manage the implementation.</li><li class=\"vn sub-vi\">Thiết kế giải pháp và quản lý việc triển khai.</li> </ol>",
+      "items": [
+        {
+          "en": "Study the elements of technology that can be applied to solve a specific problem.",
+          "vi": "Nghiên cứu các phần tử công nghệ có thể được áp dụng để giải quyết một bài toán cụ thể."
+        },
+        {
+          "en": "Propose a combination of building blocks for the best possible fix to the problem.",
+          "vi": "Đề xuất tổ hợp các khối cấu thành để đưa ra phương án khắc phục tốt nhất có thể cho bài toán."
+        },
+        {
+          "en": "Design a solution and manage the implementation.",
+          "vi": "Thiết kế giải pháp và quản lý việc triển khai."
+        }
+      ]
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "After the solution architect finalizes the design and implementation of the solution, the enterprise architects verify that the information technology strategy is aligned with the enterprise mission by analyzing the business properties. Enterprise and solution architects use pattern hierarchies to create best practices for business and technical architectures that guide the implementation of solutions to business problems. Generalization and information hiding are used to keep more abstract patterns at the top of the hierarchy. The technology that allows the management of architecture results from decades of research in patterns management and frameworks used to plan and deliver solutions that meet business and technology strategies.",
+      "vi": "Sau khi kiến trúc sư giải pháp hoàn tất thiết kế và triển khai giải pháp, các kiến trúc sư doanh nghiệp xác minh rằng chiến lược CNTT phù hợp với sứ mệnh của doanh nghiệp bằng cách phân tích các thuộc tính kinh doanh. Kiến trúc sư doanh nghiệp và kiến trúc sư giải pháp sử dụng phân cấp mẫu để xây dựng các thực hành tốt nhất cho kiến trúc nghiệp vụ và kiến trúc kỹ thuật, qua đó định hướng việc triển khai các giải pháp cho bài toán kinh doanh. Khái quát hóa và che giấu thông tin được sử dụng để giữ các mẫu trừu tượng hơn ở cấp cao nhất trong hệ thống phân cấp. Công nghệ cho phép quản lý các kết quả kiến trúc là thành quả của nhiều thập kỷ nghiên cứu về quản lý mẫu và các khung được sử dụng để lập kế hoạch và cung cấp giải pháp đáp ứng các chiến lược kinh doanh và công nghệ.",
+      "enClean": "After the solution architect finalizes the design and implementation of the solution, the enterprise architects verify that the information technology strategy is aligned with the enterprise mission by analyzing the business properties. Enterprise and solution architects use pattern hierarchies to create best practices for business and technical architectures that guide the implementation of solutions to business problems. Generalization and information hiding are used to keep more abstract patterns at the top of the hierarchy. The technology that allows the management of architecture results from decades of research in patterns management and frameworks used to plan and deliver solutions that meet business and technology strategies.",
+      "viClean": "Sau khi kiến trúc sư giải pháp hoàn tất thiết kế và triển khai giải pháp, các kiến trúc sư doanh nghiệp xác minh rằng chiến lược CNTT phù hợp với sứ mệnh của doanh nghiệp bằng cách phân tích các thuộc tính kinh doanh. Kiến trúc sư doanh nghiệp và kiến trúc sư giải pháp sử dụng phân cấp mẫu để xây dựng các thực hành tốt nhất cho kiến trúc nghiệp vụ và kiến trúc kỹ thuật, qua đó định hướng việc triển khai các giải pháp cho bài toán kinh doanh. Khái quát hóa và che giấu thông tin được sử dụng để giữ các mẫu trừu tượng hơn ở cấp cao nhất trong hệ thống phân cấp. Công nghệ cho phép quản lý các kết quả kiến trúc là thành quả của nhiều thập kỷ nghiên cứu về quản lý mẫu và các khung được sử dụng để lập kế hoạch và cung cấp giải pháp đáp ứng các chiến lược kinh doanh và công nghệ."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Công nghệ trong đời sống hằng ngày",
+      "titleEn": "Technology in Everyday Life",
+      "subtitleVi": "Các mẫu trong đời sống hằng ngày",
+      "subtitleEn": "Patterns in Everyday Life",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00008-vn\" class=\"vn\">Các mẫu giúp chúng ta tổ chức các hoạt động trong cuộc sống. Chẳng hạn, bằng cách sử dụng các mẫu, chúng ta có thể thiết lập các hoạt động hằng ngày bằng những mẫu quy trình như “bắt đầu ngày mới”, rồi phân rã mẫu này thành các mẫu quy trình cụ thể hơn như thức dậy, ăn sáng và chuẩn bị đi làm. Các hành động cụ thể tương ứng với những mẫu hoạt động này không bao giờ diễn ra giống hệt nhau mỗi ngày.</p> <p id=\"para-00009-vn\" class=\"vn\">Hiểu biết về các mẫu giúp ích cho mọi người trong đời sống hằng ngày như thế nào? Hãy đưa ra một vài kịch bản minh họa để giải thích quan điểm của bạn. Các kịch bản không nên chỉ giới hạn ở việc tích hợp các mẫu phần mềm, mà cần mô tả những tình huống trong đó mọi người có thể tham khảo các mẫu để phân tích các tình huống thực tế.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00008\" class=\"eng\">Patterns help us to organize our life activities. For example, using patterns, we can establish our daily activities using process patterns such as “start my day” and decompose this pattern into more specific process patterns such as waking up, eating breakfast, and getting ready for work. It is never the case that specific actions that correspond to these activity patterns occur the same way every day.</p> <p id=\"para-00009\" class=\"eng\">How does the knowledge of patterns help people in everyday life? Provide a couple of illustrative scenarios to explain your opinion. Your scenarios should not be limited to integrating software patterns but rather describe scenarios where people can refer to patterns to analyze real-life situations.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00008\" class=\"eng sub-en\">Patterns help us to organize our life activities. For example, using patterns, we can establish our daily activities using process patterns such as “start my day” and decompose this pattern into more specific process patterns such as waking up, eating breakfast, and getting ready for work. It is never the case that specific actions that correspond to these activity patterns occur the same way every day.</p><p id=\"para-00008-vn\" class=\"vn sub-vi\">Các mẫu giúp chúng ta tổ chức các hoạt động trong cuộc sống. Chẳng hạn, bằng cách sử dụng các mẫu, chúng ta có thể thiết lập các hoạt động hằng ngày bằng những mẫu quy trình như “bắt đầu ngày mới”, rồi phân rã mẫu này thành các mẫu quy trình cụ thể hơn như thức dậy, ăn sáng và chuẩn bị đi làm. Các hành động cụ thể tương ứng với những mẫu hoạt động này không bao giờ diễn ra giống hệt nhau mỗi ngày.</p> <p id=\"para-00009\" class=\"eng sub-en\">How does the knowledge of patterns help people in everyday life? Provide a couple of illustrative scenarios to explain your opinion. Your scenarios should not be limited to integrating software patterns but rather describe scenarios where people can refer to patterns to analyze real-life situations.</p><p id=\"para-00009-vn\" class=\"vn sub-vi\">Hiểu biết về các mẫu giúp ích cho mọi người trong đời sống hằng ngày như thế nào? Hãy đưa ra một vài kịch bản minh họa để giải thích quan điểm của bạn. Các kịch bản không nên chỉ giới hạn ở việc tích hợp các mẫu phần mềm, mà cần mô tả những tình huống trong đó mọi người có thể tham khảo các mẫu để phân tích các tình huống thực tế.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Patterns help us to organize our life activities. For example, using patterns, we can establish our daily activities using process patterns such as “start my day” and decompose this pattern into more specific process patterns such as waking up, eating breakfast, and getting ready for work. It is never the case that specific actions that correspond to these activity patterns occur the same way every day.",
+          "vi": "Các mẫu giúp chúng ta tổ chức các hoạt động trong cuộc sống. Chẳng hạn, bằng cách sử dụng các mẫu, chúng ta có thể thiết lập các hoạt động hằng ngày bằng những mẫu quy trình như “bắt đầu ngày mới”, rồi phân rã mẫu này thành các mẫu quy trình cụ thể hơn như thức dậy, ăn sáng và chuẩn bị đi làm. Các hành động cụ thể tương ứng với những mẫu hoạt động này không bao giờ diễn ra giống hệt nhau mỗi ngày.",
+          "enClean": "Patterns help us to organize our life activities. For example, using patterns, we can establish our daily activities using process patterns such as “start my day” and decompose this pattern into more specific process patterns such as waking up, eating breakfast, and getting ready for work. It is never the case that specific actions that correspond to these activity patterns occur the same way every day.",
+          "viClean": "Các mẫu giúp chúng ta tổ chức các hoạt động trong cuộc sống. Chẳng hạn, bằng cách sử dụng các mẫu, chúng ta có thể thiết lập các hoạt động hằng ngày bằng những mẫu quy trình như “bắt đầu ngày mới”, rồi phân rã mẫu này thành các mẫu quy trình cụ thể hơn như thức dậy, ăn sáng và chuẩn bị đi làm. Các hành động cụ thể tương ứng với những mẫu hoạt động này không bao giờ diễn ra giống hệt nhau mỗi ngày."
+        },
+        {
+          "en": "How does the knowledge of patterns help people in everyday life? Provide a couple of illustrative scenarios to explain your opinion. Your scenarios should not be limited to integrating software patterns but rather describe scenarios where people can refer to patterns to analyze real-life situations.",
+          "vi": "Hiểu biết về các mẫu giúp ích cho mọi người trong đời sống hằng ngày như thế nào? Hãy đưa ra một vài kịch bản minh họa để giải thích quan điểm của bạn. Các kịch bản không nên chỉ giới hạn ở việc tích hợp các mẫu phần mềm, mà cần mô tả những tình huống trong đó mọi người có thể tham khảo các mẫu để phân tích các tình huống thực tế.",
+          "enClean": "How does the knowledge of patterns help people in everyday life? Provide a couple of illustrative scenarios to explain your opinion. Your scenarios should not be limited to integrating software patterns but rather describe scenarios where people can refer to patterns to analyze real-life situations.",
+          "viClean": "Hiểu biết về các mẫu giúp ích cho mọi người trong đời sống hằng ngày như thế nào? Hãy đưa ra một vài kịch bản minh họa để giải thích quan điểm của bạn. Các kịch bản không nên chỉ giới hạn ở việc tích hợp các mẫu phần mềm, mà cần mô tả những tình huống trong đó mọi người có thể tham khảo các mẫu để phân tích các tình huống thực tế."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Analysis and Design Model Patterns",
+      "vi": "Các mẫu mô hình phân tích và thiết kế",
+      "enClean": "Analysis and Design Model Patterns",
+      "viClean": "Các mẫu mô hình phân tích và thiết kế"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "A blueprint is a high-level plan used in the development stage, and an <span data-type=\"term\" id=\"term-00008\" group-by=\"e\">enterprise architecture (EA)</span> is a conceptual blueprint that defines the structure and operation of organizations. Design modeling provides a variety of different views of the system like architecture plans for the enterprise. Examples of a design-centric architectural style are <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"m\">microservice</span>s. An example of a corresponding implementation-centric implementation style is REST Services. When the problem appears, an architectural pattern embodies architectural design decisions that are applicable to a recurring design problem parameterized to account for different solution development contexts.",
+      "vi": "Bản thiết kế là kế hoạch cấp cao được sử dụng trong giai đoạn phát triển, còn <span data-type=\"term\" id=\"term-00008\" group-by=\"e\">kiến trúc doanh nghiệp</span> là bản thiết kế mang tính khái niệm, xác định cấu trúc và hoạt động của các tổ chức. Mô hình hóa thiết kế cung cấp nhiều khung nhìn khác nhau về hệ thống, tương tự như các kế hoạch kiến trúc dành cho doanh nghiệp. Ví dụ về phong cách kiến trúc lấy thiết kế làm trung tâm là các <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"m\">vi dịch vụ</span>. Dịch vụ REST là ví dụ về phong cách triển khai tương ứng lấy triển khai làm trung tâm. Khi bài toán xuất hiện, mẫu kiến trúc thể hiện các quyết định thiết kế kiến trúc có thể áp dụng cho một bài toán thiết kế lặp lại; các quyết định này được tham số hóa để phù hợp với những bối cảnh phát triển giải pháp khác nhau.",
+      "enClean": "A blueprint is a high-level plan used in the development stage, and an enterprise architecture (EA) is a conceptual blueprint that defines the structure and operation of organizations. Design modeling provides a variety of different views of the system like architecture plans for the enterprise. Examples of a design-centric architectural style are microservices. An example of a corresponding implementation-centric implementation style is REST Services. When the problem appears, an architectural pattern embodies architectural design decisions that are applicable to a recurring design problem parameterized to account for different solution development contexts.",
+      "viClean": "Bản thiết kế là kế hoạch cấp cao được sử dụng trong giai đoạn phát triển, còn kiến trúc doanh nghiệp là bản thiết kế mang tính khái niệm, xác định cấu trúc và hoạt động của các tổ chức. Mô hình hóa thiết kế cung cấp nhiều khung nhìn khác nhau về hệ thống, tương tự như các kế hoạch kiến trúc dành cho doanh nghiệp. Ví dụ về phong cách kiến trúc lấy thiết kế làm trung tâm là các vi dịch vụ. Dịch vụ REST là ví dụ về phong cách triển khai tương ứng lấy triển khai làm trung tâm. Khi bài toán xuất hiện, mẫu kiến trúc thể hiện các quyết định thiết kế kiến trúc có thể áp dụng cho một bài toán thiết kế lặp lại; các quyết định này được tham số hóa để phù hợp với những bối cảnh phát triển giải pháp khác nhau."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "A design pattern relates to common design structures and practices that enable the creation of reusable software. An example of a design pattern is a <em data-effect=\"italics\">singleton</em>. A <span data-type=\"term\" id=\"term-00010\" group-by=\"s\">singleton</span> restricts the instantiation of a class and ensures that only one instance of the class exists (e.g., a scoreboard object in a game should be derived from a singleton class to ensure that there is only one scoreboard object and one set of scores for the players at any given time). The enterprise architecture scope includes:",
+      "vi": "Mẫu thiết kế liên quan đến các cấu trúc và phương thức thiết kế phổ biến, cho phép tạo ra phần mềm có thể tái sử dụng. Một ví dụ về mẫu thiết kế là <em data-effect=\"italics\">mẫu singleton</em>. <span data-type=\"term\" id=\"term-00010\" group-by=\"s\">Mẫu singleton</span> hạn chế việc khởi tạo đối tượng của một tầng và bảo đảm chỉ tồn tại một phiên bản của tầng đó (ví dụ: trong trò chơi, đối tượng bảng điểm nên được tạo từ một tầng singleton để bảo đảm tại mọi thời điểm chỉ có một đối tượng bảng điểm và một tập hợp điểm số dành cho người chơi). Phạm vi kiến trúc doanh nghiệp bao gồm:",
+      "enClean": "A design pattern relates to common design structures and practices that enable the creation of reusable software. An example of a design pattern is a singleton. A singleton restricts the instantiation of a class and ensures that only one instance of the class exists (e.g., a scoreboard object in a game should be derived from a singleton class to ensure that there is only one scoreboard object and one set of scores for the players at any given time). The enterprise architecture scope includes:",
+      "viClean": "Mẫu thiết kế liên quan đến các cấu trúc và phương thức thiết kế phổ biến, cho phép tạo ra phần mềm có thể tái sử dụng. Một ví dụ về mẫu thiết kế là mẫu singleton. Mẫu singleton hạn chế việc khởi tạo đối tượng của một tầng và bảo đảm chỉ tồn tại một phiên bản của tầng đó (ví dụ: trong trò chơi, đối tượng bảng điểm nên được tạo từ một tầng singleton để bảo đảm tại mọi thời điểm chỉ có một đối tượng bảng điểm và một tập hợp điểm số dành cho người chơi). Phạm vi kiến trúc doanh nghiệp bao gồm:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Phạm vi doanh nghiệp: các mẫu cấp cao hơn có thể áp dụng cho cấu trúc tổng thể của doanh nghiệp</li> <li class=\"vn\">Phạm vi giải pháp: mẫu có thể áp dụng cho một giải pháp hoặc hệ thống đơn lẻ</li> <li class=\"vn\">Phạm vi miền: mẫu có thể áp dụng cho một miền cụ thể</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">Enterprise scope: higher-level patterns that can be applied to the overall structure of the enterprise</li> <li class=\"eng\">Solution scope: the pattern that can be applied to a single solution or system</li> <li class=\"eng\">Domain scope: the pattern that can be applied to a specific domain</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Enterprise scope: higher-level patterns that can be applied to the overall structure of the enterprise</li><li class=\"vn sub-vi\">Phạm vi doanh nghiệp: các mẫu cấp cao hơn có thể áp dụng cho cấu trúc tổng thể của doanh nghiệp</li> <li class=\"eng sub-en\">Solution scope: the pattern that can be applied to a single solution or system</li><li class=\"vn sub-vi\">Phạm vi giải pháp: mẫu có thể áp dụng cho một giải pháp hoặc hệ thống đơn lẻ</li> <li class=\"eng sub-en\">Domain scope: the pattern that can be applied to a specific domain</li><li class=\"vn sub-vi\">Phạm vi miền: mẫu có thể áp dụng cho một miền cụ thể</li> </ul>",
+      "items": [
+        {
+          "en": "Enterprise scope: higher-level patterns that can be applied to the overall structure of the enterprise",
+          "vi": "Phạm vi doanh nghiệp: các mẫu cấp cao hơn có thể áp dụng cho cấu trúc tổng thể của doanh nghiệp"
+        },
+        {
+          "en": "Solution scope: the pattern that can be applied to a single solution or system",
+          "vi": "Phạm vi giải pháp: mẫu có thể áp dụng cho một giải pháp hoặc hệ thống đơn lẻ"
+        },
+        {
+          "en": "Domain scope: the pattern that can be applied to a specific domain",
+          "vi": "Phạm vi miền: mẫu có thể áp dụng cho một miền cụ thể"
+        }
+      ]
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "A pattern hierarchy applies at all levels of scope, but variants of the higher-level patterns add additional embedded patterns that may be documented as a given enterprise architecture (EA) model, which gets described more specifically at the portfolio or system levels. This is similar to the map of the city being part of the map of a region within the map of the world, as shown in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 10.2\">Figure 10.2</a>.",
+      "vi": "Phân cấp mẫu được áp dụng ở mọi cấp độ phạm vi, nhưng các biến thể của mẫu cấp cao hơn bổ sung những mẫu lồng ghép. Các mẫu này có thể được ghi lại dưới dạng một mô hình kiến trúc doanh nghiệp; mô hình được mô tả cụ thể hơn ở cấp danh mục hoặc cấp hệ thống. Điều này tương tự như bản đồ một thành phố là một phần của bản đồ khu vực, vốn nằm trong bản đồ thế giới, như minh họa trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 10.2\">Hình 10.2</a>.",
+      "enClean": "A pattern hierarchy applies at all levels of scope, but variants of the higher-level patterns add additional embedded patterns that may be documented as a given enterprise architecture (EA) model, which gets described more specifically at the portfolio or system levels. This is similar to the map of the city being part of the map of a region within the map of the world, as shown in Figure 10.2.",
+      "viClean": "Phân cấp mẫu được áp dụng ở mọi cấp độ phạm vi, nhưng các biến thể của mẫu cấp cao hơn bổ sung những mẫu lồng ghép. Các mẫu này có thể được ghi lại dưới dạng một mô hình kiến trúc doanh nghiệp; mô hình được mô tả cụ thể hơn ở cấp danh mục hoặc cấp hệ thống. Điều này tương tự như bản đồ một thành phố là một phần của bản đồ khu vực, vốn nằm trong bản đồ thế giới, như minh họa trong Hình 10.2."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-1.vi.webp",
+      "number": "10.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Bản thiết kế thể hiện các cấp độ doanh nghiệp theo hướng từ trên xuống: doanh nghiệp, danh mục, hệ thống và hệ thống con. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "A blueprint shows top-down enterprise levels: enterprise, portfolio, system, and subsystem. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Implementation Patterns",
+      "vi": "Các mẫu triển khai",
+      "enClean": "Implementation Patterns",
+      "viClean": "Các mẫu triển khai"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "In object-oriented programming languages such as Java, a singleton class can have only one object at a time. The purpose of a singleton class is to restrict the number of object creations to only one, which ensures access control to resources. A Java singleton class (<a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 10.3\">Figure 10.3</a>) is a corresponding implementation-centric example of an idiom that implements a singleton design pattern and allows one instance of a Java class to exist, as in <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 10.4\">Figure 10.4</a>.",
+      "vi": "Trong các ngôn ngữ lập trình hướng đối tượng như Java, tại một thời điểm, một tầng singleton chỉ có thể có một đối tượng. Lớp singleton nhằm hạn chế số lượng đối tượng được tạo ra chỉ còn một, qua đó bảo đảm khả năng kiểm soát truy cập vào tài nguyên. Lớp singleton Java (<a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 10.3\">Hình 10.3</a>) là ví dụ tương ứng lấy triển khai làm trung tâm về một thành ngữ hiện thực hóa mẫu thiết kế singleton và cho phép chỉ một phiên bản của tầng Java tồn tại, như trong <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 10.4\">Hình 10.4</a>.",
+      "enClean": "In object-oriented programming languages such as Java, a singleton class can have only one object at a time. The purpose of a singleton class is to restrict the number of object creations to only one, which ensures access control to resources. A Java singleton class (Figure 10.3) is a corresponding implementation-centric example of an idiom that implements a singleton design pattern and allows one instance of a Java class to exist, as in Figure 10.4.",
+      "viClean": "Trong các ngôn ngữ lập trình hướng đối tượng như Java, tại một thời điểm, một tầng singleton chỉ có thể có một đối tượng. Lớp singleton nhằm hạn chế số lượng đối tượng được tạo ra chỉ còn một, qua đó bảo đảm khả năng kiểm soát truy cập vào tài nguyên. Lớp singleton Java (Hình 10.3) là ví dụ tương ứng lấy triển khai làm trung tâm về một thành ngữ hiện thực hóa mẫu thiết kế singleton và cho phép chỉ một phiên bản của tầng Java tồn tại, như trong Hình 10.4."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-2.vi.webp",
+      "number": "10.3",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Lớp SingletonPatternDemo truy cập lớp singleton Java SingleObject bằng phương thức getInstance() để trả về đối tượng. Phương thức showMessage sẽ in thông điệp. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The SingletonPatternDemo class accesses the Java singleton class SingleObject using the getInstance() method to return the object. showMessage will print the message. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-3.webp",
+      "number": "10.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Lớp singleton Java là một ví dụ tương ứng, tập trung vào triển khai, về một thành ngữ hiện thực hóa mẫu thiết kế singleton và cho phép chỉ tồn tại một phiên bản của lớp Java. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "A Java singleton class is a corresponding implementation-centric example of an idiom that implements a singleton design pattern and allows one instance of a Java class to exist. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Các vấn đề toàn cầu trong công nghệ",
+      "titleEn": "Global Issues in Technology",
+      "subtitleVi": "Các mẫu giải pháp",
+      "subtitleEn": "Patterns of Solutions",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00014-vn\" class=\"vn\">Các bài toán và nhu cầu về giải pháp thay đổi tùy theo khu vực nơi mọi người sinh sống. Ví dụ, những khu vực đang phát triển về kinh tế như châu Phi hoặc một số vùng ở Trung Đông không có mạng cáp quang tiên tiến như mạng được triển khai ở châu Âu, nơi đã có những khoản đầu tư đáng kể vào cơ sở hạ tầng. Sự chênh lệch này không chỉ ảnh hưởng đến khả năng truy cập Internet mà còn tác động đến tiềm năng phát triển của giáo dục, công nghệ và hệ thống chăm sóc sức khỏe. Vì vậy, các giải pháp cho những bài toán này được thiết kế phù hợp với nhu cầu riêng của từng khu vực. Việc đáp ứng những nhu cầu đó có thể đòi hỏi phát triển các giải pháp thay thế như Internet vệ tinh hoặc mạng băng thông rộng di động để cung cấp kết nối. Tuy nhiên, các giải pháp này cần có chi phí hợp lý và khả năng mở rộng để đáp ứng nhu cầu của người dân.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00014\" class=\"eng\">Problems and the need for solutions vary depending on the region of the world where people are located. For example, economically developing regions like Africa or parts of the Middle East do not have fiber-optic networks as sophisticated as the ones deployed in Europe, where extensive investments in infrastructure have been made. This disparity impacts not only access to the Internet but also the potential for growth in education, technology, and health-care systems. As a result, solutions to these problems are tailored to address the unique needs in these regions. Addressing these needs might involve developing alternative solutions like satellite Internet or mobile broadband networks, which can provide connectivity. However, these solutions need to be cost-effective and scalable to ensure they meet the population’s needs.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00014\" class=\"eng sub-en\">Problems and the need for solutions vary depending on the region of the world where people are located. For example, economically developing regions like Africa or parts of the Middle East do not have fiber-optic networks as sophisticated as the ones deployed in Europe, where extensive investments in infrastructure have been made. This disparity impacts not only access to the Internet but also the potential for growth in education, technology, and health-care systems. As a result, solutions to these problems are tailored to address the unique needs in these regions. Addressing these needs might involve developing alternative solutions like satellite Internet or mobile broadband networks, which can provide connectivity. However, these solutions need to be cost-effective and scalable to ensure they meet the population’s needs.</p><p id=\"para-00014-vn\" class=\"vn sub-vi\">Các bài toán và nhu cầu về giải pháp thay đổi tùy theo khu vực nơi mọi người sinh sống. Ví dụ, những khu vực đang phát triển về kinh tế như châu Phi hoặc một số vùng ở Trung Đông không có mạng cáp quang tiên tiến như mạng được triển khai ở châu Âu, nơi đã có những khoản đầu tư đáng kể vào cơ sở hạ tầng. Sự chênh lệch này không chỉ ảnh hưởng đến khả năng truy cập Internet mà còn tác động đến tiềm năng phát triển của giáo dục, công nghệ và hệ thống chăm sóc sức khỏe. Vì vậy, các giải pháp cho những bài toán này được thiết kế phù hợp với nhu cầu riêng của từng khu vực. Việc đáp ứng những nhu cầu đó có thể đòi hỏi phát triển các giải pháp thay thế như Internet vệ tinh hoặc mạng băng thông rộng di động để cung cấp kết nối. Tuy nhiên, các giải pháp này cần có chi phí hợp lý và khả năng mở rộng để đáp ứng nhu cầu của người dân.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Problems and the need for solutions vary depending on the region of the world where people are located. For example, economically developing regions like Africa or parts of the Middle East do not have fiber-optic networks as sophisticated as the ones deployed in Europe, where extensive investments in infrastructure have been made. This disparity impacts not only access to the Internet but also the potential for growth in education, technology, and health-care systems. As a result, solutions to these problems are tailored to address the unique needs in these regions. Addressing these needs might involve developing alternative solutions like satellite Internet or mobile broadband networks, which can provide connectivity. However, these solutions need to be cost-effective and scalable to ensure they meet the population’s needs.",
+          "vi": "Các bài toán và nhu cầu về giải pháp thay đổi tùy theo khu vực nơi mọi người sinh sống. Ví dụ, những khu vực đang phát triển về kinh tế như châu Phi hoặc một số vùng ở Trung Đông không có mạng cáp quang tiên tiến như mạng được triển khai ở châu Âu, nơi đã có những khoản đầu tư đáng kể vào cơ sở hạ tầng. Sự chênh lệch này không chỉ ảnh hưởng đến khả năng truy cập Internet mà còn tác động đến tiềm năng phát triển của giáo dục, công nghệ và hệ thống chăm sóc sức khỏe. Vì vậy, các giải pháp cho những bài toán này được thiết kế phù hợp với nhu cầu riêng của từng khu vực. Việc đáp ứng những nhu cầu đó có thể đòi hỏi phát triển các giải pháp thay thế như Internet vệ tinh hoặc mạng băng thông rộng di động để cung cấp kết nối. Tuy nhiên, các giải pháp này cần có chi phí hợp lý và khả năng mở rộng để đáp ứng nhu cầu của người dân.",
+          "enClean": "Problems and the need for solutions vary depending on the region of the world where people are located. For example, economically developing regions like Africa or parts of the Middle East do not have fiber-optic networks as sophisticated as the ones deployed in Europe, where extensive investments in infrastructure have been made. This disparity impacts not only access to the Internet but also the potential for growth in education, technology, and health-care systems. As a result, solutions to these problems are tailored to address the unique needs in these regions. Addressing these needs might involve developing alternative solutions like satellite Internet or mobile broadband networks, which can provide connectivity. However, these solutions need to be cost-effective and scalable to ensure they meet the population’s needs.",
+          "viClean": "Các bài toán và nhu cầu về giải pháp thay đổi tùy theo khu vực nơi mọi người sinh sống. Ví dụ, những khu vực đang phát triển về kinh tế như châu Phi hoặc một số vùng ở Trung Đông không có mạng cáp quang tiên tiến như mạng được triển khai ở châu Âu, nơi đã có những khoản đầu tư đáng kể vào cơ sở hạ tầng. Sự chênh lệch này không chỉ ảnh hưởng đến khả năng truy cập Internet mà còn tác động đến tiềm năng phát triển của giáo dục, công nghệ và hệ thống chăm sóc sức khỏe. Vì vậy, các giải pháp cho những bài toán này được thiết kế phù hợp với nhu cầu riêng của từng khu vực. Việc đáp ứng những nhu cầu đó có thể đòi hỏi phát triển các giải pháp thay thế như Internet vệ tinh hoặc mạng băng thông rộng di động để cung cấp kết nối. Tuy nhiên, các giải pháp này cần có chi phí hợp lý và khả năng mở rộng để đáp ứng nhu cầu của người dân."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Pattern Catalogs",
+      "vi": "Danh mục mẫu",
+      "enClean": "Pattern Catalogs",
+      "viClean": "Danh mục mẫu"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "From a top-down standpoint (e.g., enterprise, portfolio, or project), architecture may appear in different levels of focus. The architecture areas span the whole enterprise and include various domains of architecture, such as business, information, application, and technology domains. The enterprise domains in the three standpoints are illustrated in <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 10.5\">Figure 10.5</a>.",
+      "vi": "Từ góc nhìn từ trên xuống (ví dụ: doanh nghiệp, danh mục hoặc dự án), kiến trúc có thể được xem xét ở các mức độ tập trung khác nhau. Các miền kiến trúc bao quát toàn bộ doanh nghiệp và gồm nhiều miền kiến trúc, chẳng hạn như miền kinh doanh, thông tin, ứng dụng và công nghệ. Các miền doanh nghiệp trong ba góc nhìn được minh họa ở <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 10.5\">Hình 10.5</a>.",
+      "enClean": "From a top-down standpoint (e.g., enterprise, portfolio, or project), architecture may appear in different levels of focus. The architecture areas span the whole enterprise and include various domains of architecture, such as business, information, application, and technology domains. The enterprise domains in the three standpoints are illustrated in Figure 10.5.",
+      "viClean": "Từ góc nhìn từ trên xuống (ví dụ: doanh nghiệp, danh mục hoặc dự án), kiến trúc có thể được xem xét ở các mức độ tập trung khác nhau. Các miền kiến trúc bao quát toàn bộ doanh nghiệp và gồm nhiều miền kiến trúc, chẳng hạn như miền kinh doanh, thông tin, ứng dụng và công nghệ. Các miền doanh nghiệp trong ba góc nhìn được minh họa ở Hình 10.5."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-4.vi.webp",
+      "number": "10.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Các miền kiến trúc bao quát toàn bộ doanh nghiệp và gồm nhiều miền kiến trúc, chẳng hạn như miền kinh doanh, thông tin, ứng dụng và công nghệ. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The architecture areas span across the whole enterprise and include various domains of architecture, such as business, information, application, and technology domains. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Patterns may be described using a pattern taxonomy and stored in a pattern repository or catalog. A <span data-type=\"term\" id=\"term-00011\" group-by=\"p\">pattern catalog</span> is a collection of patterns that are organized according to specific characteristics and according to how the relationships between them are defined. <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 10.6\">Figure 10.6</a> illustrates the general structure of a pattern catalog. A pattern catalog allows the bookkeeping of clusters of patterns at various levels of specialization (i.e., analysis and design model patterns versus implementation patterns).",
+      "vi": "Các mẫu có thể được mô tả bằng hệ phân loại mẫu và lưu trong kho lưu trữ mẫu hoặc danh mục mẫu. <span data-type=\"term\" id=\"term-00011\" group-by=\"p\">Danh mục mẫu</span> là tập hợp các mẫu được sắp xếp theo những đặc điểm cụ thể và theo cách xác định mối quan hệ giữa chúng. <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 10.6\">Hình 10.6</a> minh họa cấu trúc tổng quát của một danh mục mẫu. Danh mục mẫu cho phép ghi chép và quản lý các cụm mẫu ở nhiều mức độ chuyên biệt hóa khác nhau (tức là các mẫu mô hình phân tích và thiết kế so với các mẫu triển khai).",
+      "enClean": "Patterns may be described using a pattern taxonomy and stored in a pattern repository or catalog. A pattern catalog is a collection of patterns that are organized according to specific characteristics and according to how the relationships between them are defined. Figure 10.6 illustrates the general structure of a pattern catalog. A pattern catalog allows the bookkeeping of clusters of patterns at various levels of specialization (i.e., analysis and design model patterns versus implementation patterns).",
+      "viClean": "Các mẫu có thể được mô tả bằng hệ phân loại mẫu và lưu trong kho lưu trữ mẫu hoặc danh mục mẫu. Danh mục mẫu là tập hợp các mẫu được sắp xếp theo những đặc điểm cụ thể và theo cách xác định mối quan hệ giữa chúng. Hình 10.6 minh họa cấu trúc tổng quát của một danh mục mẫu. Danh mục mẫu cho phép ghi chép và quản lý các cụm mẫu ở nhiều mức độ chuyên biệt hóa khác nhau (tức là các mẫu mô hình phân tích và thiết kế so với các mẫu triển khai)."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-5.vi.webp",
+      "number": "10.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Cấu trúc tổng quát của một danh mục mẫu cho phép ghi chép và quản lý các cụm mẫu. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The general structure of a pattern catalog allows the bookkeeping of clusters. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "One example of a business architecture pattern that includes a generalization of business service composition and a pattern used to describe the sequencing of business services is <span data-type=\"term\" id=\"term-00012\" group-by=\"b\">business service orchestration</span>. If the data does not include data presentation, then business service orchestration provides additional logic to process this kind of data. Another example of a business architecture pattern that focuses on the observed sequence of messages exchanged by peer services when performing a unit of work is called <span data-type=\"term\" id=\"term-00013\" group-by=\"b\">business service choreography</span>. <a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 10.7\">Figure 10.7</a> illustrates how various business architecture design patterns (e.g., exchange, shipment, order, and payment) may be combined via inheritance and composition to create a “buyer-seller” design pattern.",
+      "vi": "Một ví dụ về mẫu kiến trúc nghiệp vụ bao gồm khái quát hóa việc kết hợp dịch vụ nghiệp vụ và một mẫu dùng để mô tả trình tự các dịch vụ nghiệp vụ là <span data-type=\"term\" id=\"term-00012\" group-by=\"b\">điều phối dịch vụ nghiệp vụ</span>. Nếu dữ liệu không bao gồm phần trình bày dữ liệu, thì điều phối dịch vụ nghiệp vụ cung cấp logic bổ sung để xử lý loại dữ liệu này. Một ví dụ khác về mẫu kiến trúc nghiệp vụ tập trung vào trình tự thông điệp được quan sát thấy khi các dịch vụ ngang hàng trao đổi với nhau trong quá trình thực hiện một đơn vị công việc được gọi là <span data-type=\"term\" id=\"term-00013\" group-by=\"b\">phối hợp dịch vụ nghiệp vụ dạng biên đạo</span>. <a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 10.7\">Hình 10.7</a> minh họa cách kết hợp nhiều mẫu thiết kế kiến trúc nghiệp vụ khác nhau (ví dụ: trao đổi, giao hàng, đơn đặt hàng và thanh toán) thông qua kế thừa và kết hợp để tạo ra mẫu thiết kế “người mua–người bán”.",
+      "enClean": "One example of a business architecture pattern that includes a generalization of business service composition and a pattern used to describe the sequencing of business services is business service orchestration. If the data does not include data presentation, then business service orchestration provides additional logic to process this kind of data. Another example of a business architecture pattern that focuses on the observed sequence of messages exchanged by peer services when performing a unit of work is called business service choreography. Figure 10.7 illustrates how various business architecture design patterns (e.g., exchange, shipment, order, and payment) may be combined via inheritance and composition to create a “buyer-seller” design pattern.",
+      "viClean": "Một ví dụ về mẫu kiến trúc nghiệp vụ bao gồm khái quát hóa việc kết hợp dịch vụ nghiệp vụ và một mẫu dùng để mô tả trình tự các dịch vụ nghiệp vụ là điều phối dịch vụ nghiệp vụ. Nếu dữ liệu không bao gồm phần trình bày dữ liệu, thì điều phối dịch vụ nghiệp vụ cung cấp logic bổ sung để xử lý loại dữ liệu này. Một ví dụ khác về mẫu kiến trúc nghiệp vụ tập trung vào trình tự thông điệp được quan sát thấy khi các dịch vụ ngang hàng trao đổi với nhau trong quá trình thực hiện một đơn vị công việc được gọi là phối hợp dịch vụ nghiệp vụ dạng biên đạo. Hình 10.7 minh họa cách kết hợp nhiều mẫu thiết kế kiến trúc nghiệp vụ khác nhau (ví dụ: trao đổi, giao hàng, đơn đặt hàng và thanh toán) thông qua kế thừa và kết hợp để tạo ra mẫu thiết kế “người mua–người bán”."
+    },
+    {
+      "id": "fig-00006",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-6.vi.webp",
+      "number": "10.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Các mẫu thiết kế kiến trúc nghiệp vụ khác nhau, chẳng hạn như trao đổi, giao hàng, đơn đặt hàng và thanh toán, được kết hợp thông qua kế thừa và kết hợp để tạo ra mẫu thiết kế người mua–người bán. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Various business architecture design patterns, such as exchange, shipment, order, and payment, are combined via inheritance and composition to create a buyer-seller design pattern. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00018-vn\" class=\"vn\">Đọc bài viết <a href=\"https://openstax.org/r/76OrchChoreo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to comparing orchestration and choreography\">so sánh điều phối và biên đạo</a> này để tìm hiểu thêm về ưu điểm và nhược điểm của cả hai.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00018\" class=\"eng\">Read this article <a href=\"https://openstax.org/r/76OrchChoreo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to comparing orchestration and choreography\">comparing orchestration and choreography</a> to learn more about the advantages and disadvantages of both of them.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00018\" class=\"eng sub-en\">Read this article <a href=\"https://openstax.org/r/76OrchChoreo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to comparing orchestration and choreography\">comparing orchestration and choreography</a> to learn more about the advantages and disadvantages of both of them.</p><p id=\"para-00018-vn\" class=\"vn sub-vi\">Đọc bài viết <a href=\"https://openstax.org/r/76OrchChoreo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to comparing orchestration and choreography\">so sánh điều phối và biên đạo</a> này để tìm hiểu thêm về ưu điểm và nhược điểm của cả hai.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Read this article <a href=\"https://openstax.org/r/76OrchChoreo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to comparing orchestration and choreography\">comparing orchestration and choreography</a> to learn more about the advantages and disadvantages of both of them.",
+          "vi": "Đọc bài viết <a href=\"https://openstax.org/r/76OrchChoreo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to comparing orchestration and choreography\">so sánh điều phối và biên đạo</a> này để tìm hiểu thêm về ưu điểm và nhược điểm của cả hai.",
+          "enClean": "Read this article comparing orchestration and choreography to learn more about the advantages and disadvantages of both of them.",
+          "viClean": "Đọc bài viết so sánh điều phối và biên đạo này để tìm hiểu thêm về ưu điểm và nhược điểm của cả hai."
+        }
+      ]
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Implementation patterns are typically specific to technology stacks that are selected as part of the specialization of a solution design (i.e., a transition from analysis and design model to implementation architecture). <a href=\"#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 10.8\">Figure 10.8</a> illustrates how a pattern catalog is used to select the patterns and eventually create and deploy software engineering products at different project levels.",
+      "vi": "Các mẫu triển khai thường gắn với những ngăn xếp công nghệ cụ thể được lựa chọn trong quá trình chuyên biệt hóa thiết kế giải pháp (tức là chuyển từ mô hình phân tích và thiết kế sang kiến trúc triển khai). <a href=\"#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 10.8\">Hình 10.8</a> minh họa cách sử dụng danh mục mẫu để lựa chọn các mẫu, rồi tạo và triển khai các sản phẩm kỹ thuật phần mềm ở những cấp độ dự án khác nhau.",
+      "enClean": "Implementation patterns are typically specific to technology stacks that are selected as part of the specialization of a solution design (i.e., a transition from analysis and design model to implementation architecture). Figure 10.8 illustrates how a pattern catalog is used to select the patterns and eventually create and deploy software engineering products at different project levels.",
+      "viClean": "Các mẫu triển khai thường gắn với những ngăn xếp công nghệ cụ thể được lựa chọn trong quá trình chuyên biệt hóa thiết kế giải pháp (tức là chuyển từ mô hình phân tích và thiết kế sang kiến trúc triển khai). Hình 10.8 minh họa cách sử dụng danh mục mẫu để lựa chọn các mẫu, rồi tạo và triển khai các sản phẩm kỹ thuật phần mềm ở những cấp độ dự án khác nhau."
+    },
+    {
+      "id": "fig-00007",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-7.vi.webp",
+      "number": "10.8",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Có thể dùng danh mục mẫu để lựa chọn mẫu dựa trên kiến trúc và khung nhìn giải pháp cho các góc nhìn doanh nghiệp. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "A pattern catalog can be used to select the pattern based on the architecture and solution view for the enterprise perspectives. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Pattern Languages",
+      "vi": "Ngôn ngữ mẫu",
+      "enClean": "Pattern Languages",
+      "viClean": "Ngôn ngữ mẫu"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "As we learned in <a href=\"../chapter-9/9-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 9 Software Engineering\" data-page-slug=\"9-introduction\" data-page-uuid=\"85931f44-a298-43bf-b990-34335a4a3890\" data-page-fragment=\"\">Chapter 9 Software Engineering</a>, a <span data-type=\"term\" id=\"term-00014\" group-by=\"p\">pattern language</span> provides a connected view of how to apply one pattern in the presence of another.",
+      "vi": "Như đã tìm hiểu trong <a href=\"../chapter-9/9-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 9 Software Engineering\" data-page-slug=\"9-introduction\" data-page-uuid=\"85931f44-a298-43bf-b990-34335a4a3890\" data-page-fragment=\"\">Chương 9 Kỹ thuật phần mềm</a>, <span data-type=\"term\" id=\"term-00014\" group-by=\"p\">ngôn ngữ mẫu</span> cung cấp một khung nhìn kết nối về cách áp dụng một mẫu khi có một mẫu khác hiện diện.",
+      "enClean": "As we learned in Chapter 9 Software Engineering, a pattern language provides a connected view of how to apply one pattern in the presence of another.",
+      "viClean": "Như đã tìm hiểu trong Chương 9 Kỹ thuật phần mềm, ngôn ngữ mẫu cung cấp một khung nhìn kết nối về cách áp dụng một mẫu khi có một mẫu khác hiện diện."
+    },
+    {
+      "id": "note-00004",
+      "type": "callout",
+      "titleVi": "Các khái niệm trong thực tiễn",
+      "titleEn": "Concepts In Practice",
+      "subtitleVi": "Mọi bài toán về mẫu có giống nhau không?",
+      "subtitleEn": "Are All Pattern Problems the Same?",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00021-vn\" class=\"vn\">Việc phân loại các mẫu phần mềm là một bài toán tương tự như phân loại các mẫu trong xây dựng. Chẳng hạn, bạn cần xem xét từng phòng trong một tòa nhà và mô tả chức năng của phòng đó (ví dụ: nhà bếp, phòng ngủ), cùng với các mẫu liên quan cụ thể như thiết bị gia dụng, đồ nội thất, cửa ra vào và khóa. Như bạn có thể nhớ, các mẫu thiết kế được mô tả bằng các khuôn mẫu. Danh mục mẫu cấp doanh nghiệp phức tạp hơn vì cần xem xét mức độ chuyên biệt hóa của các mẫu, tức là chúng áp dụng ở cấp doanh nghiệp, danh mục hay dự án. Do đó, khi xây dựng danh mục mẫu cấp doanh nghiệp, cần cân nhắc nhiều đặc điểm, bao gồm miền áp dụng, phạm vi và mức độ trừu tượng.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00021\" class=\"eng\">Classifying software patterns is a similar problem to classifying patterns for buildings. For example, you would have to consider each room in a building and describe its role (e.g., kitchen, bedroom) along with specific related patterns, such as appliances, furniture, doors, and locks. As you may recall, design patterns are described using pattern templates. Enterprise pattern catalogs are more complex as they need to consider the degree of specialization of patterns; that is, whether they apply to the enterprise, portfolio, or project level. Therefore, there are many characteristics that must be considered when creating an enterprise pattern catalog, including the domain of applicability, scope, and level of abstraction.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00021\" class=\"eng sub-en\">Classifying software patterns is a similar problem to classifying patterns for buildings. For example, you would have to consider each room in a building and describe its role (e.g., kitchen, bedroom) along with specific related patterns, such as appliances, furniture, doors, and locks. As you may recall, design patterns are described using pattern templates. Enterprise pattern catalogs are more complex as they need to consider the degree of specialization of patterns; that is, whether they apply to the enterprise, portfolio, or project level. Therefore, there are many characteristics that must be considered when creating an enterprise pattern catalog, including the domain of applicability, scope, and level of abstraction.</p><p id=\"para-00021-vn\" class=\"vn sub-vi\">Việc phân loại các mẫu phần mềm là một bài toán tương tự như phân loại các mẫu trong xây dựng. Chẳng hạn, bạn cần xem xét từng phòng trong một tòa nhà và mô tả chức năng của phòng đó (ví dụ: nhà bếp, phòng ngủ), cùng với các mẫu liên quan cụ thể như thiết bị gia dụng, đồ nội thất, cửa ra vào và khóa. Như bạn có thể nhớ, các mẫu thiết kế được mô tả bằng các khuôn mẫu. Danh mục mẫu cấp doanh nghiệp phức tạp hơn vì cần xem xét mức độ chuyên biệt hóa của các mẫu, tức là chúng áp dụng ở cấp doanh nghiệp, danh mục hay dự án. Do đó, khi xây dựng danh mục mẫu cấp doanh nghiệp, cần cân nhắc nhiều đặc điểm, bao gồm miền áp dụng, phạm vi và mức độ trừu tượng.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Classifying software patterns is a similar problem to classifying patterns for buildings. For example, you would have to consider each room in a building and describe its role (e.g., kitchen, bedroom) along with specific related patterns, such as appliances, furniture, doors, and locks. As you may recall, design patterns are described using pattern templates. Enterprise pattern catalogs are more complex as they need to consider the degree of specialization of patterns; that is, whether they apply to the enterprise, portfolio, or project level. Therefore, there are many characteristics that must be considered when creating an enterprise pattern catalog, including the domain of applicability, scope, and level of abstraction.",
+          "vi": "Việc phân loại các mẫu phần mềm là một bài toán tương tự như phân loại các mẫu trong xây dựng. Chẳng hạn, bạn cần xem xét từng phòng trong một tòa nhà và mô tả chức năng của phòng đó (ví dụ: nhà bếp, phòng ngủ), cùng với các mẫu liên quan cụ thể như thiết bị gia dụng, đồ nội thất, cửa ra vào và khóa. Như bạn có thể nhớ, các mẫu thiết kế được mô tả bằng các khuôn mẫu. Danh mục mẫu cấp doanh nghiệp phức tạp hơn vì cần xem xét mức độ chuyên biệt hóa của các mẫu, tức là chúng áp dụng ở cấp doanh nghiệp, danh mục hay dự án. Do đó, khi xây dựng danh mục mẫu cấp doanh nghiệp, cần cân nhắc nhiều đặc điểm, bao gồm miền áp dụng, phạm vi và mức độ trừu tượng.",
+          "enClean": "Classifying software patterns is a similar problem to classifying patterns for buildings. For example, you would have to consider each room in a building and describe its role (e.g., kitchen, bedroom) along with specific related patterns, such as appliances, furniture, doors, and locks. As you may recall, design patterns are described using pattern templates. Enterprise pattern catalogs are more complex as they need to consider the degree of specialization of patterns; that is, whether they apply to the enterprise, portfolio, or project level. Therefore, there are many characteristics that must be considered when creating an enterprise pattern catalog, including the domain of applicability, scope, and level of abstraction.",
+          "viClean": "Việc phân loại các mẫu phần mềm là một bài toán tương tự như phân loại các mẫu trong xây dựng. Chẳng hạn, bạn cần xem xét từng phòng trong một tòa nhà và mô tả chức năng của phòng đó (ví dụ: nhà bếp, phòng ngủ), cùng với các mẫu liên quan cụ thể như thiết bị gia dụng, đồ nội thất, cửa ra vào và khóa. Như bạn có thể nhớ, các mẫu thiết kế được mô tả bằng các khuôn mẫu. Danh mục mẫu cấp doanh nghiệp phức tạp hơn vì cần xem xét mức độ chuyên biệt hóa của các mẫu, tức là chúng áp dụng ở cấp doanh nghiệp, danh mục hay dự án. Do đó, khi xây dựng danh mục mẫu cấp doanh nghiệp, cần cân nhắc nhiều đặc điểm, bao gồm miền áp dụng, phạm vi và mức độ trừu tượng."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Current State of Patterns Management",
+      "vi": "Hiện trạng quản lý mẫu",
+      "enClean": "Current State of Patterns Management",
+      "viClean": "Hiện trạng quản lý mẫu"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "A series of “patterns” that create an organization chart for developing software is called <span data-type=\"term\" id=\"term-00015\" group-by=\"p\">patterns management</span>. In <span data-type=\"term\" id=\"term-00016\" group-by=\"s\">software engineering</span>, the detailed study of engineering to design, develop, and maintain software, Christopher Alexander, a well-known building architect, is regarded as the father of the Pattern Language movement. Eric Gamma, Martin Fowler, and several other contributors are all part of the large community that has been focusing on collecting and documenting software patterns over the past forty years. As a side note, the original wiki, the technology behind Wikipedia, resulted directly from Alexander’s work, according to its creator, Ward Cunningham. Christopher Alexander’s work has also influenced the development of <span data-type=\"term\" id=\"term-00017\" group-by=\"A\">Agile software development</span>, which is an interactive approach to software development in order to deliver value to customers, and Scrum, which is a management framework that helps the development team organize the work to reach a specific goal. A <span data-type=\"term\" id=\"term-00018\" group-by=\"f\">framework</span> is an implementation-specific skeletal subsystem for design work. A <span data-type=\"term\" id=\"term-00019\" group-by=\"s\">subsystem</span> is a set of collaborating <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"c\">component</span>s that perform a given task included in software systems, and it is a separate entity within a software architecture.",
+      "vi": "Một chuỗi “mẫu” tạo nên sơ đồ tổ chức cho hoạt động phát triển phần mềm được gọi là <span data-type=\"term\" id=\"term-00015\" group-by=\"p\">quản lý mẫu</span>. Trong <span data-type=\"term\" id=\"term-00016\" group-by=\"s\">kỹ thuật phần mềm</span>, tức lĩnh vực nghiên cứu chuyên sâu về kỹ thuật nhằm thiết kế, phát triển và bảo trì phần mềm, Christopher Alexander, một kiến trúc sư xây dựng nổi tiếng, được xem là cha đẻ của phong trào Ngôn ngữ mẫu. Eric Gamma, Martin Fowler và một số cộng tác viên khác đều thuộc cộng đồng rộng lớn đã tập trung thu thập và ghi chép các mẫu phần mềm trong bốn mươi năm qua. Xin nói thêm, theo Ward Cunningham, người tạo ra nó, wiki nguyên thủy (công nghệ đứng sau Wikipedia) là kết quả trực tiếp từ công trình của Alexander. Công trình của Christopher Alexander cũng ảnh hưởng đến sự phát triển của <span data-type=\"term\" id=\"term-00017\" group-by=\"A\">phát triển phần mềm Agile</span>, một phương thức phát triển phần mềm mang tính tương tác nhằm đem lại giá trị cho khách hàng, và Scrum, một khung quản lý giúp nhóm phát triển tổ chức công việc để đạt được mục tiêu cụ thể. <span data-type=\"term\" id=\"term-00018\" group-by=\"f\">Khung</span> là một hệ thống con khung xương được triển khai cụ thể nhằm phục vụ công việc thiết kế. <span data-type=\"term\" id=\"term-00019\" group-by=\"s\">Hệ thống con</span> là tập hợp các <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"c\">thành phần</span> phối hợp với nhau để thực hiện một nhiệm vụ nhất định trong các hệ thống phần mềm; đây là một thực thể riêng biệt trong kiến trúc phần mềm.",
+      "enClean": "A series of “patterns” that create an organization chart for developing software is called patterns management. In software engineering, the detailed study of engineering to design, develop, and maintain software, Christopher Alexander, a well-known building architect, is regarded as the father of the Pattern Language movement. Eric Gamma, Martin Fowler, and several other contributors are all part of the large community that has been focusing on collecting and documenting software patterns over the past forty years. As a side note, the original wiki, the technology behind Wikipedia, resulted directly from Alexander’s work, according to its creator, Ward Cunningham. Christopher Alexander’s work has also influenced the development of Agile software development, which is an interactive approach to software development in order to deliver value to customers, and Scrum, which is a management framework that helps the development team organize the work to reach a specific goal. A framework is an implementation-specific skeletal subsystem for design work. A subsystem is a set of collaborating components that perform a given task included in software systems, and it is a separate entity within a software architecture.",
+      "viClean": "Một chuỗi “mẫu” tạo nên sơ đồ tổ chức cho hoạt động phát triển phần mềm được gọi là quản lý mẫu. Trong kỹ thuật phần mềm, tức lĩnh vực nghiên cứu chuyên sâu về kỹ thuật nhằm thiết kế, phát triển và bảo trì phần mềm, Christopher Alexander, một kiến trúc sư xây dựng nổi tiếng, được xem là cha đẻ của phong trào Ngôn ngữ mẫu. Eric Gamma, Martin Fowler và một số cộng tác viên khác đều thuộc cộng đồng rộng lớn đã tập trung thu thập và ghi chép các mẫu phần mềm trong bốn mươi năm qua. Xin nói thêm, theo Ward Cunningham, người tạo ra nó, wiki nguyên thủy (công nghệ đứng sau Wikipedia) là kết quả trực tiếp từ công trình của Alexander. Công trình của Christopher Alexander cũng ảnh hưởng đến sự phát triển của phát triển phần mềm Agile, một phương thức phát triển phần mềm mang tính tương tác nhằm đem lại giá trị cho khách hàng, và Scrum, một khung quản lý giúp nhóm phát triển tổ chức công việc để đạt được mục tiêu cụ thể. Khung là một hệ thống con khung xương được triển khai cụ thể nhằm phục vụ công việc thiết kế. Hệ thống con là tập hợp các thành phần phối hợp với nhau để thực hiện một nhiệm vụ nhất định trong các hệ thống phần mềm; đây là một thực thể riêng biệt trong kiến trúc phần mềm."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "Enterprise architects use four architecture domains and architecture views to handle hybrid domains (e.g., an information systems architecture is as an architectural view that spans across the application and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"d\">data architecture</span>s and handles both control and data flows). Therefore, the applicability of patterns may be qualified according to the (combination of) domain(s) of architecture they apply to business architecture patterns or information systems patterns.",
+      "vi": "Các kiến trúc sư doanh nghiệp sử dụng bốn miền kiến trúc và các khung nhìn kiến trúc để xử lý những miền lai (ví dụ: kiến trúc hệ thống thông tin là một khung nhìn kiến trúc bao quát cả kiến trúc ứng dụng lẫn <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"d\">kiến trúc dữ liệu</span>, đồng thời xử lý cả luồng điều khiển và luồng dữ liệu). Vì vậy, có thể xác định phạm vi áp dụng của các mẫu dựa trên miền kiến trúc (hoặc sự kết hợp các miền) mà chúng áp dụng, chẳng hạn như các mẫu kiến trúc nghiệp vụ hoặc các mẫu hệ thống thông tin.",
+      "enClean": "Enterprise architects use four architecture domains and architecture views to handle hybrid domains (e.g., an information systems architecture is as an architectural view that spans across the application and data architectures and handles both control and data flows). Therefore, the applicability of patterns may be qualified according to the (combination of) domain(s) of architecture they apply to business architecture patterns or information systems patterns.",
+      "viClean": "Các kiến trúc sư doanh nghiệp sử dụng bốn miền kiến trúc và các khung nhìn kiến trúc để xử lý những miền lai (ví dụ: kiến trúc hệ thống thông tin là một khung nhìn kiến trúc bao quát cả kiến trúc ứng dụng lẫn kiến trúc dữ liệu, đồng thời xử lý cả luồng điều khiển và luồng dữ liệu). Vì vậy, có thể xác định phạm vi áp dụng của các mẫu dựa trên miền kiến trúc (hoặc sự kết hợp các miền) mà chúng áp dụng, chẳng hạn như các mẫu kiến trúc nghiệp vụ hoặc các mẫu hệ thống thông tin."
+    },
+    {
+      "id": "note-00005",
+      "type": "callout",
+      "titleVi": "Điểm nhấn trong ngành",
+      "titleEn": "Industry Spotlight",
+      "subtitleVi": "Các mẫu và ngành chăm sóc sức khỏe",
+      "subtitleEn": "Patterns and the Health-Care Industry",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00024-vn\" class=\"vn\">Phong cách kiến trúc và các phân cấp mẫu liên quan có vai trò quan trọng trong mọi ngành công nghiệp ngày nay. Chẳng hạn, trong miền chăm sóc sức khỏe có nhiều phong cách kiến trúc phần mềm khác nhau, giúp đáp ứng các loại nhu cầu nghiệp vụ đa dạng. Các phong cách này bao gồm kiến trúc y tế di động, kiến trúc quản lý điều tiết cảm xúc và kiến trúc phẫu thuật từ xa. Kiến trúc y tế di động hỗ trợ theo dõi bệnh nhân từ xa và bảo đảm trao đổi dữ liệu an toàn. Các hệ thống quản lý điều tiết cảm xúc theo dõi những mẫu cảm xúc của bệnh nhân, từ đó cho phép triển khai các biện pháp can thiệp sức khỏe tâm thần phù hợp với từng cá nhân. Dữ liệu thời gian thực và ngành robot học cho phép bác sĩ phẫu thuật điều trị bệnh nhân ở xa thông qua kiến trúc phẫu thuật từ xa. Mỗi phong cách kiến trúc này đều đóng vai trò thiết yếu trong việc nâng cao chất lượng cung cấp dịch vụ chăm sóc sức khỏe và hiệu quả vận hành.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00024\" class=\"eng\">Architectural styles and related pattern hierarchies are important in every industry today. For example, there are different styles of software architectures in health care that help address various types of business needs. These include mobile health architectures, emotion control management architectures, and remote-surgery architectures. Mobile health architectures enable remote patient monitoring and ensure secure data exchange. Emotion control management systems track emotional patterns in patients. This allows for personalized mental health interventions. Real-time data and robotics allow surgeons to operate on patients who are located far away through remote-surgery architecture. These architectural styles each play a critical role in enhancing health-care delivery and operational efficacy.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00024\" class=\"eng sub-en\">Architectural styles and related pattern hierarchies are important in every industry today. For example, there are different styles of software architectures in health care that help address various types of business needs. These include mobile health architectures, emotion control management architectures, and remote-surgery architectures. Mobile health architectures enable remote patient monitoring and ensure secure data exchange. Emotion control management systems track emotional patterns in patients. This allows for personalized mental health interventions. Real-time data and robotics allow surgeons to operate on patients who are located far away through remote-surgery architecture. These architectural styles each play a critical role in enhancing health-care delivery and operational efficacy.</p><p id=\"para-00024-vn\" class=\"vn sub-vi\">Phong cách kiến trúc và các phân cấp mẫu liên quan có vai trò quan trọng trong mọi ngành công nghiệp ngày nay. Chẳng hạn, trong miền chăm sóc sức khỏe có nhiều phong cách kiến trúc phần mềm khác nhau, giúp đáp ứng các loại nhu cầu nghiệp vụ đa dạng. Các phong cách này bao gồm kiến trúc y tế di động, kiến trúc quản lý điều tiết cảm xúc và kiến trúc phẫu thuật từ xa. Kiến trúc y tế di động hỗ trợ theo dõi bệnh nhân từ xa và bảo đảm trao đổi dữ liệu an toàn. Các hệ thống quản lý điều tiết cảm xúc theo dõi những mẫu cảm xúc của bệnh nhân, từ đó cho phép triển khai các biện pháp can thiệp sức khỏe tâm thần phù hợp với từng cá nhân. Dữ liệu thời gian thực và ngành robot học cho phép bác sĩ phẫu thuật điều trị bệnh nhân ở xa thông qua kiến trúc phẫu thuật từ xa. Mỗi phong cách kiến trúc này đều đóng vai trò thiết yếu trong việc nâng cao chất lượng cung cấp dịch vụ chăm sóc sức khỏe và hiệu quả vận hành.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Architectural styles and related pattern hierarchies are important in every industry today. For example, there are different styles of software architectures in health care that help address various types of business needs. These include mobile health architectures, emotion control management architectures, and remote-surgery architectures. Mobile health architectures enable remote patient monitoring and ensure secure data exchange. Emotion control management systems track emotional patterns in patients. This allows for personalized mental health interventions. Real-time data and robotics allow surgeons to operate on patients who are located far away through remote-surgery architecture. These architectural styles each play a critical role in enhancing health-care delivery and operational efficacy.",
+          "vi": "Phong cách kiến trúc và các phân cấp mẫu liên quan có vai trò quan trọng trong mọi ngành công nghiệp ngày nay. Chẳng hạn, trong miền chăm sóc sức khỏe có nhiều phong cách kiến trúc phần mềm khác nhau, giúp đáp ứng các loại nhu cầu nghiệp vụ đa dạng. Các phong cách này bao gồm kiến trúc y tế di động, kiến trúc quản lý điều tiết cảm xúc và kiến trúc phẫu thuật từ xa. Kiến trúc y tế di động hỗ trợ theo dõi bệnh nhân từ xa và bảo đảm trao đổi dữ liệu an toàn. Các hệ thống quản lý điều tiết cảm xúc theo dõi những mẫu cảm xúc của bệnh nhân, từ đó cho phép triển khai các biện pháp can thiệp sức khỏe tâm thần phù hợp với từng cá nhân. Dữ liệu thời gian thực và ngành robot học cho phép bác sĩ phẫu thuật điều trị bệnh nhân ở xa thông qua kiến trúc phẫu thuật từ xa. Mỗi phong cách kiến trúc này đều đóng vai trò thiết yếu trong việc nâng cao chất lượng cung cấp dịch vụ chăm sóc sức khỏe và hiệu quả vận hành.",
+          "enClean": "Architectural styles and related pattern hierarchies are important in every industry today. For example, there are different styles of software architectures in health care that help address various types of business needs. These include mobile health architectures, emotion control management architectures, and remote-surgery architectures. Mobile health architectures enable remote patient monitoring and ensure secure data exchange. Emotion control management systems track emotional patterns in patients. This allows for personalized mental health interventions. Real-time data and robotics allow surgeons to operate on patients who are located far away through remote-surgery architecture. These architectural styles each play a critical role in enhancing health-care delivery and operational efficacy.",
+          "viClean": "Phong cách kiến trúc và các phân cấp mẫu liên quan có vai trò quan trọng trong mọi ngành công nghiệp ngày nay. Chẳng hạn, trong miền chăm sóc sức khỏe có nhiều phong cách kiến trúc phần mềm khác nhau, giúp đáp ứng các loại nhu cầu nghiệp vụ đa dạng. Các phong cách này bao gồm kiến trúc y tế di động, kiến trúc quản lý điều tiết cảm xúc và kiến trúc phẫu thuật từ xa. Kiến trúc y tế di động hỗ trợ theo dõi bệnh nhân từ xa và bảo đảm trao đổi dữ liệu an toàn. Các hệ thống quản lý điều tiết cảm xúc theo dõi những mẫu cảm xúc của bệnh nhân, từ đó cho phép triển khai các biện pháp can thiệp sức khỏe tâm thần phù hợp với từng cá nhân. Dữ liệu thời gian thực và ngành robot học cho phép bác sĩ phẫu thuật điều trị bệnh nhân ở xa thông qua kiến trúc phẫu thuật từ xa. Mỗi phong cách kiến trúc này đều đóng vai trò thiết yếu trong việc nâng cao chất lượng cung cấp dịch vụ chăm sóc sức khỏe và hiệu quả vận hành."
+        }
+      ]
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "A more general view promotes the bookkeeping of architectures at various levels of abstraction as part of an <span data-type=\"term\" id=\"term-00022\" group-by=\"a\">architecture continuum</span>, representing a structure composed of building blocks to reuse architecture assets that conform to a pattern language. The corresponding specializations are then organized in a solution (architecture) continuum. In this case, architectures used at the enterprise level in the industry and specific organizations are derived from foundation and common systems architectures, as shown in <a href=\"#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 10.9\">Figure 10.9</a>, and then realized practically as solution architectures.",
+      "vi": "Một cách nhìn tổng quát hơn đề cao việc lập hồ sơ kiến trúc ở nhiều mức độ trừu tượng khác nhau, như một phần của <span data-type=\"term\" id=\"term-00022\" group-by=\"a\">chuỗi liên tục kiến trúc</span>. Phổ này biểu diễn một cấu trúc gồm các khối cấu thành được dùng lại để tái sử dụng tài sản kiến trúc tuân theo một ngôn ngữ mẫu. Sau đó, các chuyên biệt hóa tương ứng được tổ chức trong một chuỗi liên tục giải pháp (kiến trúc). Trong trường hợp này, các kiến trúc được sử dụng ở cấp doanh nghiệp trong ngành và tại các tổ chức cụ thể được hình thành từ các kiến trúc nền tảng và kiến trúc hệ thống chung, như minh họa trong <a href=\"#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 10.9\">Hình 10.9</a>, rồi được hiện thực hóa trong thực tế thành các kiến trúc giải pháp.",
+      "enClean": "A more general view promotes the bookkeeping of architectures at various levels of abstraction as part of an architecture continuum, representing a structure composed of building blocks to reuse architecture assets that conform to a pattern language. The corresponding specializations are then organized in a solution (architecture) continuum. In this case, architectures used at the enterprise level in the industry and specific organizations are derived from foundation and common systems architectures, as shown in Figure 10.9, and then realized practically as solution architectures.",
+      "viClean": "Một cách nhìn tổng quát hơn đề cao việc lập hồ sơ kiến trúc ở nhiều mức độ trừu tượng khác nhau, như một phần của chuỗi liên tục kiến trúc. Phổ này biểu diễn một cấu trúc gồm các khối cấu thành được dùng lại để tái sử dụng tài sản kiến trúc tuân theo một ngôn ngữ mẫu. Sau đó, các chuyên biệt hóa tương ứng được tổ chức trong một chuỗi liên tục giải pháp (kiến trúc). Trong trường hợp này, các kiến trúc được sử dụng ở cấp doanh nghiệp trong ngành và tại các tổ chức cụ thể được hình thành từ các kiến trúc nền tảng và kiến trúc hệ thống chung, như minh họa trong Hình 10.9, rồi được hiện thực hóa trong thực tế thành các kiến trúc giải pháp."
+    },
+    {
+      "id": "fig-00008",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-10-1-8.vi.webp",
+      "number": "10.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Kiến trúc nền tảng của Khung kiến trúc The Open Group (TOGAF) kết nối với các kiến trúc hệ thống chung, vốn kết nối với kiến trúc ngành và kiến trúc tổ chức. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The Open Group Architecture Framework (TOGAF) foundation architecture contacts common systems architectures, which contacts industry and organization architectures. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\" class=\"vn\">Có thể có nhiều mẫu hướng hiện thực cùng hiện thực hóa một mẫu hướng thiết kế nhất định.</span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\" class=\"eng\">There may be several implementation-centric patterns that realize a given design-centric pattern.</span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\" class=\"eng sub-en\">There may be several implementation-centric patterns that realize a given design-centric pattern.</span><span data-type=\"footnote-ref-content\" class=\"vn sub-vi\">Có thể có nhiều mẫu hướng hiện thực cùng hiện thực hóa một mẫu hướng thiết kế nhất định.</span></li></ul>",
+      "items": [
+        {
+          "en": "There may be several implementation-centric patterns that realize a given design-centric pattern.",
+          "vi": "Có thể có nhiều mẫu hướng hiện thực cùng hiện thực hóa một mẫu hướng thiết kế nhất định."
+        }
+      ]
+    }
+  ]
+}

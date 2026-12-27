@@ -1,0 +1,1107 @@
+{
+  "slug": "12-3-the-regression-equation",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-12",
+  "titleVi": "12.3 Phương trình hồi quy",
+  "totalBlocks": 65,
+  "blocks": [
+    {
+      "id": "page_fd60680f-dbb7-4a97-84b8-f352c3a6c141_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">12.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">The Regression Equation</span>",
+      "vi": "<span class=\"os-number\">12.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương trình hồi quy</span>",
+      "enClean": "12.3 The Regression Equation",
+      "viClean": "12.3 Phương trình hồi quy"
+    },
+    {
+      "id": "element-38111",
+      "type": "paragraph",
+      "en": "Data rarely fit a straight line exactly. Usually, you must be satisfied with rough\npredictions. Typically, you have a set of data whose scatter plot appears to <strong>\"fit\"</strong> a\nstraight line. This is called a <span data-type=\"term\" id=\"term-00001\" group-by=\"L\">Line of Best Fit</span> <strong>or</strong> <span data-type=\"term\" id=\"term-00002\" group-by=\"L\">Least-Squares Line</span>.",
+      "vi": "Dữ liệu hiếm khi nằm chính xác trên một đường thẳng. Thông thường, bạn cần chấp nhận các dự đoán gần đúng. Thường thì bạn có một tập dữ liệu mà biểu đồ phân tán có vẻ <strong>“khớp”</strong> với một đường thẳng. Đường này được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"L\">đường phù hợp nhất</span> <strong>hoặc</strong> <span data-type=\"term\" id=\"term-00002\" group-by=\"L\">đường bình phương tối thiểu</span>.",
+      "enClean": "Data rarely fit a straight line exactly. Usually, you must be satisfied with rough predictions. Typically, you have a set of data whose scatter plot appears to \"fit\" a straight line. This is called a Line of Best Fit or Least-Squares Line.",
+      "viClean": "Dữ liệu hiếm khi nằm chính xác trên một đường thẳng. Thông thường, bạn cần chấp nhận các dự đoán gần đúng. Thường thì bạn có một tập dữ liệu mà biểu đồ phân tán có vẻ “khớp” với một đường thẳng. Đường này được gọi là đường phù hợp nhất hoặc đường bình phương tối thiểu."
+    },
+    {
+      "id": "fs-idm66386384",
+      "type": "callout",
+      "titleVi": "Bài tập hợp tác",
+      "titleEn": "Collaborative Exercise",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"element-900-vn\" class=\"vn\">Nếu biết chiều dài ngón út (ngón ngắn nhất) của một người, bạn có nghĩ mình có thể dự đoán chiều cao của người đó không? Hãy thu thập dữ liệu từ lớp của bạn (chiều dài ngón út, tính bằng inch). Biến độc lập, <em data-effect=\"italics\">x</em>, là chiều dài ngón út và biến phụ thuộc, <em data-effect=\"italics\">y</em>, là chiều cao. Với mỗi tập dữ liệu, hãy biểu diễn các điểm trên giấy kẻ ô. Hãy vẽ đồ thị đủ lớn và <strong>dùng thước kẻ</strong>. Sau đó, bằng mắt, hãy vẽ một đường thẳng có vẻ “khớp” với dữ liệu. Trên đường thẳng đó, chọn hai điểm thuận tiện và dùng chúng để tìm hệ số góc. Tìm tung độ gốc <em data-effect=\"italics\">y</em> của đường thẳng bằng cách kéo dài đường thẳng sao cho nó cắt trục <em data-effect=\"italics\">y</em>. Dùng hệ số góc và tung độ gốc <em data-effect=\"italics\">y</em>, hãy viết phương trình “phù hợp nhất”. Bạn có nghĩ mọi người sẽ có cùng một phương trình không? Giải thích vì sao. Theo phương trình của bạn, chiều cao dự đoán của một người có ngón út dài 2,5 inch là bao nhiêu?</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"element-900\" class=\"eng\">If you know a person's pinky (smallest) finger length, do you think you could predict that person's height? Collect data from your class (pinky finger length, in inches). The independent variable, <em data-effect=\"italics\">x</em>, is pinky finger length and the dependent variable, <em data-effect=\"italics\">y</em>, is height. For each set of data, plot the points on graph paper. Make your graph big enough and <strong>use a ruler</strong>. Then \"by eye\" draw a line that appears to \"fit\" the data. For your line, pick two convenient points and use them to find the slope of the line. Find the <em data-effect=\"italics\">y</em>-intercept of the line by extending your line so it crosses the <em data-effect=\"italics\">y</em>-axis. Using the slopes and the <em data-effect=\"italics\">y</em>-intercepts, write your equation of \"best fit.\" Do you think everyone will have the same equation? Why or why not? According to your equation, what is the predicted height for a pinky length of 2.5 inches? </p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"element-900\" class=\"eng sub-en\">If you know a person's pinky (smallest) finger length, do you think you could predict that person's height? Collect data from your class (pinky finger length, in inches). The independent variable, <em data-effect=\"italics\">x</em>, is pinky finger length and the dependent variable, <em data-effect=\"italics\">y</em>, is height. For each set of data, plot the points on graph paper. Make your graph big enough and <strong>use a ruler</strong>. Then \"by eye\" draw a line that appears to \"fit\" the data. For your line, pick two convenient points and use them to find the slope of the line. Find the <em data-effect=\"italics\">y</em>-intercept of the line by extending your line so it crosses the <em data-effect=\"italics\">y</em>-axis. Using the slopes and the <em data-effect=\"italics\">y</em>-intercepts, write your equation of \"best fit.\" Do you think everyone will have the same equation? Why or why not? According to your equation, what is the predicted height for a pinky length of 2.5 inches? </p><p id=\"element-900-vn\" class=\"vn sub-vi\">Nếu biết chiều dài ngón út (ngón ngắn nhất) của một người, bạn có nghĩ mình có thể dự đoán chiều cao của người đó không? Hãy thu thập dữ liệu từ lớp của bạn (chiều dài ngón út, tính bằng inch). Biến độc lập, <em data-effect=\"italics\">x</em>, là chiều dài ngón út và biến phụ thuộc, <em data-effect=\"italics\">y</em>, là chiều cao. Với mỗi tập dữ liệu, hãy biểu diễn các điểm trên giấy kẻ ô. Hãy vẽ đồ thị đủ lớn và <strong>dùng thước kẻ</strong>. Sau đó, bằng mắt, hãy vẽ một đường thẳng có vẻ “khớp” với dữ liệu. Trên đường thẳng đó, chọn hai điểm thuận tiện và dùng chúng để tìm hệ số góc. Tìm tung độ gốc <em data-effect=\"italics\">y</em> của đường thẳng bằng cách kéo dài đường thẳng sao cho nó cắt trục <em data-effect=\"italics\">y</em>. Dùng hệ số góc và tung độ gốc <em data-effect=\"italics\">y</em>, hãy viết phương trình “phù hợp nhất”. Bạn có nghĩ mọi người sẽ có cùng một phương trình không? Giải thích vì sao. Theo phương trình của bạn, chiều cao dự đoán của một người có ngón út dài 2,5 inch là bao nhiêu?</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "If you know a person's pinky (smallest) finger length, do you think you could predict that\nperson's height? Collect data from your class (pinky finger length, in inches). The\nindependent variable, <em data-effect=\"italics\">x</em>, is pinky finger length and the dependent variable, <em data-effect=\"italics\">y</em>, is height. For each set of data, plot the points on graph paper. Make your graph big enough and <strong>use a ruler</strong>. Then \"by eye\" draw a line that appears to \"fit\" the data. For your line, pick two convenient points and use them to find the slope of the line. Find the <em data-effect=\"italics\">y</em>-intercept of the line by extending your line so it crosses the <em data-effect=\"italics\">y</em>-axis. Using the slopes and the <em data-effect=\"italics\">y</em>-intercepts, write your equation of \"best fit.\" Do you think everyone will have the same equation? Why or why not? According to your equation, what is the predicted height for a pinky length of 2.5 inches?",
+          "vi": "Nếu biết chiều dài ngón út (ngón ngắn nhất) của một người, bạn có nghĩ mình có thể dự đoán chiều cao của người đó không? Hãy thu thập dữ liệu từ lớp của bạn (chiều dài ngón út, tính bằng inch). Biến độc lập, <em data-effect=\"italics\">x</em>, là chiều dài ngón út và biến phụ thuộc, <em data-effect=\"italics\">y</em>, là chiều cao. Với mỗi tập dữ liệu, hãy biểu diễn các điểm trên giấy kẻ ô. Hãy vẽ đồ thị đủ lớn và <strong>dùng thước kẻ</strong>. Sau đó, bằng mắt, hãy vẽ một đường thẳng có vẻ “khớp” với dữ liệu. Trên đường thẳng đó, chọn hai điểm thuận tiện và dùng chúng để tìm hệ số góc. Tìm tung độ gốc <em data-effect=\"italics\">y</em> của đường thẳng bằng cách kéo dài đường thẳng sao cho nó cắt trục <em data-effect=\"italics\">y</em>. Dùng hệ số góc và tung độ gốc <em data-effect=\"italics\">y</em>, hãy viết phương trình “phù hợp nhất”. Bạn có nghĩ mọi người sẽ có cùng một phương trình không? Giải thích vì sao. Theo phương trình của bạn, chiều cao dự đoán của một người có ngón út dài 2,5 inch là bao nhiêu?",
+          "enClean": "If you know a person's pinky (smallest) finger length, do you think you could predict that person's height? Collect data from your class (pinky finger length, in inches). The independent variable, x, is pinky finger length and the dependent variable, y, is height. For each set of data, plot the points on graph paper. Make your graph big enough and use a ruler. Then \"by eye\" draw a line that appears to \"fit\" the data. For your line, pick two convenient points and use them to find the slope of the line. Find the y-intercept of the line by extending your line so it crosses the y-axis. Using the slopes and the y-intercepts, write your equation of \"best fit.\" Do you think everyone will have the same equation? Why or why not? According to your equation, what is the predicted height for a pinky length of 2.5 inches?",
+          "viClean": "Nếu biết chiều dài ngón út (ngón ngắn nhất) của một người, bạn có nghĩ mình có thể dự đoán chiều cao của người đó không? Hãy thu thập dữ liệu từ lớp của bạn (chiều dài ngón út, tính bằng inch). Biến độc lập, x, là chiều dài ngón út và biến phụ thuộc, y, là chiều cao. Với mỗi tập dữ liệu, hãy biểu diễn các điểm trên giấy kẻ ô. Hãy vẽ đồ thị đủ lớn và dùng thước kẻ. Sau đó, bằng mắt, hãy vẽ một đường thẳng có vẻ “khớp” với dữ liệu. Trên đường thẳng đó, chọn hai điểm thuận tiện và dùng chúng để tìm hệ số góc. Tìm tung độ gốc y của đường thẳng bằng cách kéo dài đường thẳng sao cho nó cắt trục y. Dùng hệ số góc và tung độ gốc y, hãy viết phương trình “phù hợp nhất”. Bạn có nghĩ mọi người sẽ có cùng một phương trình không? Giải thích vì sao. Theo phương trình của bạn, chiều cao dự đoán của một người có ngón út dài 2,5 inch là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "element-22",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.6</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">12.6</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 12.6",
+      "viClean": "Ví dụ 12.6"
+    },
+    {
+      "id": "element-998",
+      "type": "paragraph",
+      "en": "A random sample of 11 statistics students produced the following data, where <em data-effect=\"italics\">x</em> is the third exam score out of 80, and <em data-effect=\"italics\">y</em> is the final exam score out of 200. Can you predict the final exam score of a random student if you know the third exam score?",
+      "vi": "Một mẫu ngẫu nhiên gồm 11 sinh viên môn thống kê cho kết quả dữ liệu sau, trong đó <em data-effect=\"italics\">x</em> là điểm bài thi thứ ba trên thang điểm 80, còn <em data-effect=\"italics\">y</em> là điểm thi cuối kỳ trên thang điểm 200. Nếu biết điểm bài thi thứ ba, bạn có thể dự đoán điểm thi cuối kỳ của một sinh viên được chọn ngẫu nhiên không?",
+      "enClean": "A random sample of 11 statistics students produced the following data, where x is the third exam score out of 80, and y is the final exam score out of 200. Can you predict the final exam score of a random student if you know the third exam score?",
+      "viClean": "Một mẫu ngẫu nhiên gồm 11 sinh viên môn thống kê cho kết quả dữ liệu sau, trong đó x là điểm bài thi thứ ba trên thang điểm 80, còn y là điểm thi cuối kỳ trên thang điểm 200. Nếu biết điểm bài thi thứ ba, bạn có thể dự đoán điểm thi cuối kỳ của một sinh viên được chọn ngẫu nhiên không?"
+    },
+    {
+      "id": "element-50",
+      "type": "table",
+      "number": "12.3",
+      "numberVi": "Bảng 12.3",
+      "numberEn": "Table 12.3",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Bảng thể hiện điểm thi cuối kỳ dựa trên điểm bài thi thứ ba.",
+      "captionEn": "Table showing the scores on the final exam based on scores from the third exam.",
+      "tableHtmlVi": "<table data-id=\"element-50\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">x (điểm bài thi thứ ba)</th> <th scope=\"col\" class=\"vn\">y (điểm thi cuối kỳ)</th> </tr> </thead><tbody> <tr> <td class=\"vn\">65</td> <td class=\"vn\">175</td> </tr> <tr> <td class=\"vn\">67</td> <td class=\"vn\">133</td> </tr> <tr> <td class=\"vn\">71</td> <td class=\"vn\">185</td> </tr> <tr> <td class=\"vn\">71</td> <td class=\"vn\">163</td> </tr> <tr> <td class=\"vn\">66</td> <td class=\"vn\">126</td> </tr> <tr> <td class=\"vn\">75</td> <td class=\"vn\">198</td> </tr> <tr> <td class=\"vn\">67</td> <td class=\"vn\">153</td> </tr> <tr> <td class=\"vn\">70</td> <td class=\"vn\">163</td> </tr> <tr> <td class=\"vn\">71</td> <td class=\"vn\">159</td> </tr> <tr> <td class=\"vn\">69</td> <td class=\"vn\">151</td> </tr> <tr> <td class=\"vn\">69</td> <td class=\"vn\">159</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-50\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">x (third exam score)</th> <th scope=\"col\" class=\"eng\">y (final exam score)</th> </tr> </thead><tbody> <tr> <td class=\"eng\">65</td> <td class=\"eng\">175</td> </tr> <tr> <td class=\"eng\">67</td> <td class=\"eng\">133</td> </tr> <tr> <td class=\"eng\">71</td> <td class=\"eng\">185</td> </tr> <tr> <td class=\"eng\">71</td> <td class=\"eng\">163</td> </tr> <tr> <td class=\"eng\">66</td> <td class=\"eng\">126</td> </tr> <tr> <td class=\"eng\">75</td> <td class=\"eng\">198</td> </tr> <tr> <td class=\"eng\">67</td> <td class=\"eng\">153</td> </tr> <tr> <td class=\"eng\">70</td> <td class=\"eng\">163</td> </tr> <tr> <td class=\"eng\">71</td> <td class=\"eng\">159</td> </tr> <tr> <td class=\"eng\">69</td> <td class=\"eng\">151</td> </tr> <tr> <td class=\"eng\">69</td> <td class=\"eng\">159</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-50\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">x (điểm bài thi thứ ba)</div><div class=\"th-en\">x (third exam score)</div></th> <th><div class=\"th-vi\">y (điểm thi cuối kỳ)</div><div class=\"th-en\">y (final exam score)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">65</div><div class=\"cell-en\">65</div></td> <td><div class=\"cell-vi\">175</div><div class=\"cell-en\">175</div></td> </tr> <tr> <td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td> <td><div class=\"cell-vi\">133</div><div class=\"cell-en\">133</div></td> </tr> <tr> <td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td> <td><div class=\"cell-vi\">185</div><div class=\"cell-en\">185</div></td> </tr> <tr> <td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td> <td><div class=\"cell-vi\">163</div><div class=\"cell-en\">163</div></td> </tr> <tr> <td><div class=\"cell-vi\">66</div><div class=\"cell-en\">66</div></td> <td><div class=\"cell-vi\">126</div><div class=\"cell-en\">126</div></td> </tr> <tr> <td><div class=\"cell-vi\">75</div><div class=\"cell-en\">75</div></td> <td><div class=\"cell-vi\">198</div><div class=\"cell-en\">198</div></td> </tr> <tr> <td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td> <td><div class=\"cell-vi\">153</div><div class=\"cell-en\">153</div></td> </tr> <tr> <td><div class=\"cell-vi\">70</div><div class=\"cell-en\">70</div></td> <td><div class=\"cell-vi\">163</div><div class=\"cell-en\">163</div></td> </tr> <tr> <td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td> <td><div class=\"cell-vi\">159</div><div class=\"cell-en\">159</div></td> </tr> <tr> <td><div class=\"cell-vi\">69</div><div class=\"cell-en\">69</div></td> <td><div class=\"cell-vi\">151</div><div class=\"cell-en\">151</div></td> </tr> <tr> <td><div class=\"cell-vi\">69</div><div class=\"cell-en\">69</div></td> <td><div class=\"cell-vi\">159</div><div class=\"cell-en\">159</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "x (third exam score)",
+          "vi": "x (điểm bài thi thứ ba)",
+          "enHtml": "x (third exam score)",
+          "viHtml": "x (điểm bài thi thứ ba)"
+        },
+        {
+          "en": "y (final exam score)",
+          "vi": "y (điểm thi cuối kỳ)",
+          "enHtml": "y (final exam score)",
+          "viHtml": "y (điểm thi cuối kỳ)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "65",
+            "vi": "65",
+            "enHtml": "65",
+            "viHtml": "65"
+          },
+          {
+            "en": "175",
+            "vi": "175",
+            "enHtml": "175",
+            "viHtml": "175"
+          }
+        ],
+        [
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "133",
+            "vi": "133",
+            "enHtml": "133",
+            "viHtml": "133"
+          }
+        ],
+        [
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "185",
+            "vi": "185",
+            "enHtml": "185",
+            "viHtml": "185"
+          }
+        ],
+        [
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "163",
+            "vi": "163",
+            "enHtml": "163",
+            "viHtml": "163"
+          }
+        ],
+        [
+          {
+            "en": "66",
+            "vi": "66",
+            "enHtml": "66",
+            "viHtml": "66"
+          },
+          {
+            "en": "126",
+            "vi": "126",
+            "enHtml": "126",
+            "viHtml": "126"
+          }
+        ],
+        [
+          {
+            "en": "75",
+            "vi": "75",
+            "enHtml": "75",
+            "viHtml": "75"
+          },
+          {
+            "en": "198",
+            "vi": "198",
+            "enHtml": "198",
+            "viHtml": "198"
+          }
+        ],
+        [
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "153",
+            "vi": "153",
+            "enHtml": "153",
+            "viHtml": "153"
+          }
+        ],
+        [
+          {
+            "en": "70",
+            "vi": "70",
+            "enHtml": "70",
+            "viHtml": "70"
+          },
+          {
+            "en": "163",
+            "vi": "163",
+            "enHtml": "163",
+            "viHtml": "163"
+          }
+        ],
+        [
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "159",
+            "vi": "159",
+            "enHtml": "159",
+            "viHtml": "159"
+          }
+        ],
+        [
+          {
+            "en": "69",
+            "vi": "69",
+            "enHtml": "69",
+            "viHtml": "69"
+          },
+          {
+            "en": "151",
+            "vi": "151",
+            "enHtml": "151",
+            "viHtml": "151"
+          }
+        ],
+        [
+          {
+            "en": "69",
+            "vi": "69",
+            "enHtml": "69",
+            "viHtml": "69"
+          },
+          {
+            "en": "159",
+            "vi": "159",
+            "enHtml": "159",
+            "viHtml": "159"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "eip-idm440920048",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-3-1.vi.webp",
+      "number": "12.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán thể hiện điểm thi cuối kỳ dựa trên điểm bài thi thứ ba.",
+      "captionEn": "Scatter plot showing the scores on the final exam based on scores from the third exam."
+    },
+    {
+      "id": "fs-idp122176240",
+      "type": "callout",
+      "titleVi": "Thử làm 12.6",
+      "titleEn": "Try It 12.6",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-397\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-266\"><div class=\"os-problem-container\"> <p id=\"eip-937-vn\" class=\"vn\">Thợ lặn SCUBA có thời gian lặn tối đa không được vượt quá khi lặn đến các độ sâu khác nhau. Dữ liệu trong <a href=\"#eip-idm70490496\" class=\"autogenerated-content\" aria-label=\"View Table 12.4\">Bảng 12.4</a> cho biết các độ sâu khác nhau cùng thời gian lặn tối đa tính bằng phút. Hãy dùng máy tính để tìm đường hồi quy bình phương tối thiểu và dự đoán thời gian lặn tối đa ở độ sâu 110 feet.</p><div class=\"os-table\" id=\"eip-idm70490496\"><table data-id=\"eip-idm70490496\" data-summary=\"\"><thead><tr><th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">x</em> (độ sâu tính bằng feet)</th> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">Y</em> (thời gian lặn tối đa)</th></tr></thead><tbody> <tr><td class=\"vn\">50</td> <td class=\"vn\">80</td></tr> <tr><td class=\"vn\">60</td> <td class=\"vn\">55</td></tr> <tr><td class=\"vn\">70</td> <td class=\"vn\">45</td></tr> <tr><td class=\"vn\">80</td> <td class=\"vn\">35</td></tr> <tr><td class=\"vn\">90</td> <td class=\"vn\">25</td></tr> <tr><td class=\"vn\">100</td> <td class=\"vn\">22</td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-397\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-266\"><div class=\"os-problem-container\"> <p id=\"eip-937\" class=\"eng\">SCUBA divers have maximum dive times they cannot exceed when going to different depths. The data in <a href=\"#eip-idm70490496\" class=\"autogenerated-content\" aria-label=\"View Table 12.4\">Table 12.4</a> show different depths with the maximum dive times in minutes. Use your calculator to find the least squares regression line and predict the maximum dive time for 110 feet.</p><div class=\"os-table\" id=\"eip-idm70490496\"><table data-id=\"eip-idm70490496\" data-summary=\"\"><thead><tr><th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">X</em> (depth in feet)</th> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">Y</em> (maximum dive time)</th></tr></thead><tbody> <tr><td class=\"eng\">50</td> <td class=\"eng\">80</td></tr> <tr><td class=\"eng\">60</td> <td class=\"eng\">55</td></tr> <tr><td class=\"eng\">70</td> <td class=\"eng\">45</td></tr> <tr><td class=\"eng\">80</td> <td class=\"eng\">35</td></tr> <tr><td class=\"eng\">90</td> <td class=\"eng\">25</td></tr> <tr><td class=\"eng\">100</td> <td class=\"eng\">22</td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-397\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-266\"><div class=\"os-problem-container\"> <p id=\"eip-937\" class=\"eng sub-en\">SCUBA divers have maximum dive times they cannot exceed when going to different depths. The data in <a href=\"#eip-idm70490496\" class=\"autogenerated-content\" aria-label=\"View Table 12.4\">Table 12.4</a> show different depths with the maximum dive times in minutes. Use your calculator to find the least squares regression line and predict the maximum dive time for 110 feet.</p><p id=\"eip-937-vn\" class=\"vn sub-vi\">Thợ lặn SCUBA có thời gian lặn tối đa không được vượt quá khi lặn đến các độ sâu khác nhau. Dữ liệu trong <a href=\"#eip-idm70490496\" class=\"autogenerated-content\" aria-label=\"View Table 12.4\">Bảng 12.4</a> cho biết các độ sâu khác nhau cùng thời gian lặn tối đa tính bằng phút. Hãy dùng máy tính để tìm đường hồi quy bình phương tối thiểu và dự đoán thời gian lặn tối đa ở độ sâu 110 feet.</p><div class=\"os-table\" id=\"eip-idm70490496\"><table data-id=\"eip-idm70490496\" data-summary=\"\"><thead><tr><th scope=\"col\" class=\"eng hidden\"><em data-effect=\"italics\">X</em> (depth in feet)</th><th scope=\"col\" class=\"vn visible\"><em data-effect=\"italics\">x</em> (độ sâu tính bằng feet)</th> <th scope=\"col\" class=\"eng hidden\"><em data-effect=\"italics\">Y</em> (maximum dive time)</th><th scope=\"col\" class=\"vn visible\"><em data-effect=\"italics\">Y</em> (thời gian lặn tối đa)</th></tr></thead><tbody> <tr><td class=\"eng hidden\">50</td><td class=\"vn visible\">50</td> <td class=\"eng hidden\">80</td><td class=\"vn visible\">80</td></tr> <tr><td class=\"eng hidden\">60</td><td class=\"vn visible\">60</td> <td class=\"eng hidden\">55</td><td class=\"vn visible\">55</td></tr> <tr><td class=\"eng hidden\">70</td><td class=\"vn visible\">70</td> <td class=\"eng hidden\">45</td><td class=\"vn visible\">45</td></tr> <tr><td class=\"eng hidden\">80</td><td class=\"vn visible\">80</td> <td class=\"eng hidden\">35</td><td class=\"vn visible\">35</td></tr> <tr><td class=\"eng hidden\">90</td><td class=\"vn visible\">90</td> <td class=\"eng hidden\">25</td><td class=\"vn visible\">25</td></tr> <tr><td class=\"eng hidden\">100</td><td class=\"vn visible\">100</td> <td class=\"eng hidden\">22</td><td class=\"vn visible\">22</td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "SCUBA divers have maximum dive times they cannot exceed when going to different depths. The data in <a href=\"#eip-idm70490496\" class=\"autogenerated-content\" aria-label=\"View Table 12.4\">Table 12.4</a> show different depths with the maximum dive times in minutes. Use your calculator to find the least squares regression line and predict the maximum dive time for 110 feet.",
+          "vi": "Thợ lặn SCUBA có thời gian lặn tối đa không được vượt quá khi lặn đến các độ sâu khác nhau. Dữ liệu trong <a href=\"#eip-idm70490496\" class=\"autogenerated-content\" aria-label=\"View Table 12,4\">Bảng 12.4</a> cho biết các độ sâu khác nhau cùng thời gian lặn tối đa tính bằng phút. Hãy dùng máy tính để tìm đường hồi quy bình phương tối thiểu và dự đoán thời gian lặn tối đa ở độ sâu 110 feet.",
+          "enClean": "SCUBA divers have maximum dive times they cannot exceed when going to different depths. The data in Table 12.4 show different depths with the maximum dive times in minutes. Use your calculator to find the least squares regression line and predict the maximum dive time for 110 feet.",
+          "viClean": "Thợ lặn SCUBA có thời gian lặn tối đa không được vượt quá khi lặn đến các độ sâu khác nhau. Dữ liệu trong Bảng 12.4 cho biết các độ sâu khác nhau cùng thời gian lặn tối đa tính bằng phút. Hãy dùng máy tính để tìm đường hồi quy bình phương tối thiểu và dự đoán thời gian lặn tối đa ở độ sâu 110 feet."
+        }
+      ]
+    },
+    {
+      "id": "eip-892",
+      "type": "paragraph",
+      "en": "The third exam score, <em data-effect=\"italics\">x</em>, is the independent variable and the final exam score, <em data-effect=\"italics\">y</em>, is the dependent variable. We will plot a regression line that best \"fits\" the data. If each of you were to fit a line \"by eye,\" you would draw different lines. We can use what is called a <span data-type=\"term\" id=\"term-00003\" group-by=\"l\">least-squares regression line</span> to obtain the best fit line.",
+      "vi": "Điểm thi thứ ba, <em data-effect=\"italics\">x</em>, là biến số độc lập và điểm thi cuối kỳ, <em data-effect=\"italics\">y</em>, là biến số phụ thuộc. Ta sẽ vẽ một đường hồi quy phù hợp nhất với dữ liệu. Nếu mỗi người trong các bạn tự vẽ đường thẳng bằng mắt, các đường thẳng thu được sẽ khác nhau. Ta có thể dùng <span data-type=\"term\" id=\"term-00003\" group-by=\"l\">đường hồi quy bình phương tối thiểu</span> để xác định đường phù hợp nhất.",
+      "enClean": "The third exam score, x, is the independent variable and the final exam score, y, is the dependent variable. We will plot a regression line that best \"fits\" the data. If each of you were to fit a line \"by eye,\" you would draw different lines. We can use what is called a least-squares regression line to obtain the best fit line.",
+      "viClean": "Điểm thi thứ ba, x, là biến số độc lập và điểm thi cuối kỳ, y, là biến số phụ thuộc. Ta sẽ vẽ một đường hồi quy phù hợp nhất với dữ liệu. Nếu mỗi người trong các bạn tự vẽ đường thẳng bằng mắt, các đường thẳng thu được sẽ khác nhau. Ta có thể dùng đường hồi quy bình phương tối thiểu để xác định đường phù hợp nhất."
+    },
+    {
+      "id": "element-644",
+      "type": "paragraph",
+      "en": "Consider the following diagram. Each point of data is of the the form (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) and each point of the line of best fit using least-squares linear regression has the form (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">ŷ</em>).",
+      "vi": "Hãy xét sơ đồ sau. Mỗi điểm dữ liệu có dạng (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>), còn mỗi điểm trên đường phù hợp nhất được xác định bằng hồi quy tuyến tính bình phương tối thiểu có dạng (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">ŷ</em>).",
+      "enClean": "Consider the following diagram. Each point of data is of the the form (x, y) and each point of the line of best fit using least-squares linear regression has the form (x, ŷ).",
+      "viClean": "Hãy xét sơ đồ sau. Mỗi điểm dữ liệu có dạng (x, y), còn mỗi điểm trên đường phù hợp nhất được xác định bằng hồi quy tuyến tính bình phương tối thiểu có dạng (x, ŷ)."
+    },
+    {
+      "id": "element-51",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">ŷ</em> is read <strong>\"<em data-effect=\"italics\">y</em> hat\"</strong> and is the <strong>estimated value of <em data-effect=\"italics\">y</em></strong>. It is the value of <em data-effect=\"italics\">y</em> obtained using the regression line. It is not generally equal to <em data-effect=\"italics\">y</em> from data.",
+      "vi": "<em data-effect=\"italics\">ŷ</em> được đọc là <strong>“<em data-effect=\"italics\">y</em> mũ”</strong> và là <strong>giá trị ước lượng của <em data-effect=\"italics\">y</em></strong>. Đây là giá trị của <em data-effect=\"italics\">y</em> thu được từ đường hồi quy. Giá trị này nhìn chung không bằng <em data-effect=\"italics\">y</em> trong dữ liệu.",
+      "enClean": "The ŷ is read \"y hat\" and is the estimated value of y. It is the value of y obtained using the regression line. It is not generally equal to y from data.",
+      "viClean": "ŷ được đọc là “y mũ” và là giá trị ước lượng của y. Đây là giá trị của y thu được từ đường hồi quy. Giá trị này nhìn chung không bằng y trong dữ liệu."
+    },
+    {
+      "id": "linrgs_regeq2",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-3-2.vi.webp",
+      "number": "12.10",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "element-621",
+      "type": "paragraph",
+      "en": "The term <em data-effect=\"italics\">y</em><sub>0</sub> – <em data-effect=\"italics\">ŷ</em><sub>0</sub> = <em data-effect=\"italics\">ε</em><sub>0</sub> is called the <strong>\"error\" or</strong> <span data-type=\"term\" id=\"term-00004\" group-by=\"r\">residual</span>. It is not an error in the sense of a mistake. The <span data-type=\"term\" id=\"term-00005\" group-by=\"a\">absolute value of a residual</span> measures the vertical distance between the actual value of <em data-effect=\"italics\">y</em> and the estimated value of <em data-effect=\"italics\">y</em>. In other words, it measures the vertical distance between the actual data point and the predicted point on the line.",
+      "vi": "Biểu thức <em data-effect=\"italics\">y</em><sub>0</sub> – <em data-effect=\"italics\">ŷ</em><sub>0</sub> = <em data-effect=\"italics\">ε</em><sub>0</sub> được gọi là <strong>“sai số” hoặc</strong> <span data-type=\"term\" id=\"term-00004\" group-by=\"r\">phần dư</span>. Đây không phải là sai số theo nghĩa mắc lỗi. <span data-type=\"term\" id=\"term-00005\" group-by=\"a\">Giá trị tuyệt đối của phần dư</span> đo khoảng cách theo phương thẳng đứng giữa giá trị thực tế của <em data-effect=\"italics\">y</em> và giá trị ước lượng của <em data-effect=\"italics\">y</em>. Nói cách khác, nó đo khoảng cách theo phương thẳng đứng giữa điểm dữ liệu thực tế và điểm dự đoán trên đường thẳng.",
+      "enClean": "The term y0 – ŷ0 = ε0 is called the \"error\" or residual. It is not an error in the sense of a mistake. The absolute value of a residual measures the vertical distance between the actual value of y and the estimated value of y. In other words, it measures the vertical distance between the actual data point and the predicted point on the line.",
+      "viClean": "Biểu thức y0 – ŷ0 = ε0 được gọi là “sai số” hoặc phần dư. Đây không phải là sai số theo nghĩa mắc lỗi. Giá trị tuyệt đối của phần dư đo khoảng cách theo phương thẳng đứng giữa giá trị thực tế của y và giá trị ước lượng của y. Nói cách khác, nó đo khoảng cách theo phương thẳng đứng giữa điểm dữ liệu thực tế và điểm dự đoán trên đường thẳng."
+    },
+    {
+      "id": "eip-462",
+      "type": "paragraph",
+      "en": "If the observed data point lies above the line, the residual is positive, and the line underestimates the actual data value for <em data-effect=\"italics\">y</em>.  If the observed data point lies below the line, the residual is negative, and the line overestimates that actual data value for <em data-effect=\"italics\">y</em>.",
+      "vi": "Nếu điểm dữ liệu quan sát nằm phía trên đường thẳng, phần dư dương và đường thẳng ước lượng thấp hơn giá trị dữ liệu thực tế của <em data-effect=\"italics\">y</em>. Nếu điểm dữ liệu quan sát nằm phía dưới đường thẳng, phần dư âm và đường thẳng ước lượng cao hơn giá trị dữ liệu thực tế của <em data-effect=\"italics\">y</em>.",
+      "enClean": "If the observed data point lies above the line, the residual is positive, and the line underestimates the actual data value for y. If the observed data point lies below the line, the residual is negative, and the line overestimates that actual data value for y.",
+      "viClean": "Nếu điểm dữ liệu quan sát nằm phía trên đường thẳng, phần dư dương và đường thẳng ước lượng thấp hơn giá trị dữ liệu thực tế của y. Nếu điểm dữ liệu quan sát nằm phía dưới đường thẳng, phần dư âm và đường thẳng ước lượng cao hơn giá trị dữ liệu thực tế của y."
+    },
+    {
+      "id": "eip-104",
+      "type": "paragraph",
+      "en": "In the diagram in <a href=\"#linrgs_regeq2\" class=\"autogenerated-content\" aria-label=\"View Figure 12.10\">Figure 12.10</a>, <em data-effect=\"italics\">y</em><sub>0</sub> – <em data-effect=\"italics\">ŷ</em><sub>0</sub> = ε<sub>0</sub> is the residual for the point shown. Here the point lies above the line and the residual is positive.",
+      "vi": "Trong sơ đồ ở <a href=\"#linrgs_regeq2\" class=\"autogenerated-content\" aria-label=\"View Figure 12.10\">Hình 12.10</a>, <em data-effect=\"italics\">y</em><sub>0</sub> – <em data-effect=\"italics\">ŷ</em><sub>0</sub> = ε<sub>0</sub> là phần dư của điểm được thể hiện. Ở đây, điểm nằm phía trên đường thẳng nên phần dư dương.",
+      "enClean": "In the diagram in Figure 12.10, y0 – ŷ0 = ε0 is the residual for the point shown. Here the point lies above the line and the residual is positive.",
+      "viClean": "Trong sơ đồ ở Hình 12.10, y0 – ŷ0 = ε0 là phần dư của điểm được thể hiện. Ở đây, điểm nằm phía trên đường thẳng nên phần dư dương."
+    },
+    {
+      "id": "element-756",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">ε</em> = the Greek letter <strong>epsilon</strong>",
+      "vi": "<em data-effect=\"italics\">ε</em> = chữ cái Hy Lạp <strong>epsilon</strong>",
+      "enClean": "ε = the Greek letter epsilon",
+      "viClean": "ε = chữ cái Hy Lạp epsilon"
+    },
+    {
+      "id": "element-15",
+      "type": "paragraph",
+      "en": "For each data point, you can calculate the residuals or errors, <em data-effect=\"italics\">y</em><sub>i</sub> - <em data-effect=\"italics\">ŷ</em><sub>i</sub> = <em data-effect=\"italics\">ε</em><sub>i</sub> for <em data-effect=\"italics\">i</em> = 1, 2, 3, ..., 11.",
+      "vi": "Với mỗi điểm dữ liệu, bạn có thể tính phần dư hay sai số, <em data-effect=\"italics\">y</em><sub>i</sub> - <em data-effect=\"italics\">ŷ</em><sub>i</sub> = <em data-effect=\"italics\">ε</em><sub>i</sub>, với <em data-effect=\"italics\">i</em> = 1, 2, 3, ..., 11.",
+      "enClean": "For each data point, you can calculate the residuals or errors, yi - ŷi = εi for i = 1, 2, 3, ..., 11.",
+      "viClean": "Với mỗi điểm dữ liệu, bạn có thể tính phần dư hay sai số, yi - ŷi = εi, với i = 1, 2, 3, ..., 11."
+    },
+    {
+      "id": "element-670",
+      "type": "paragraph",
+      "en": "Each |<em data-effect=\"italics\">ε</em>| is a vertical distance.",
+      "vi": "Mỗi |<em data-effect=\"italics\">ε</em>| là một khoảng cách theo phương thẳng đứng.",
+      "enClean": "Each |ε| is a vertical distance.",
+      "viClean": "Mỗi |ε| là một khoảng cách theo phương thẳng đứng."
+    },
+    {
+      "id": "element-610",
+      "type": "paragraph",
+      "en": "For the example about the third exam scores and the final exam scores for the 11 statistics students, there are 11 data points. Therefore, there are 11 <em data-effect=\"italics\">ε</em> values. If you square each ε and add, you get",
+      "vi": "Trong ví dụ về điểm bài thi thứ ba và điểm số bài thi cuối kỳ của 11 sinh viên thống kê, có 11 điểm dữ liệu. Vì vậy, có 11 giá trị <em data-effect=\"italics\">ε</em>. Nếu bình phương từng ε rồi cộng lại, ta được",
+      "enClean": "For the example about the third exam scores and the final exam scores for the 11 statistics students, there are 11 data points. Therefore, there are 11 ε values. If you square each ε and add, you get",
+      "viClean": "Trong ví dụ về điểm bài thi thứ ba và điểm số bài thi cuối kỳ của 11 sinh viên thống kê, có 11 điểm dữ liệu. Vì vậy, có 11 giá trị ε. Nếu bình phương từng ε rồi cộng lại, ta được"
+    },
+    {
+      "id": "element-215",
+      "type": "paragraph",
+      "en": "This is called the <span data-type=\"term\" id=\"term-00006\" group-by=\"S\">Sum of Squared Errors (SSE)</span>.",
+      "vi": "Đại lượng này được gọi là <span data-type=\"term\" id=\"term-00006\" group-by=\"S\">tổng bình phương sai số (SSE)</span>.",
+      "enClean": "This is called the Sum of Squared Errors (SSE).",
+      "viClean": "Đại lượng này được gọi là tổng bình phương sai số (SSE)."
+    },
+    {
+      "id": "element-640",
+      "type": "paragraph",
+      "en": "Using calculus, you can determine the values of <em data-effect=\"italics\">a</em> and <em data-effect=\"italics\">b</em> that make the <strong>SSE</strong> a minimum. When you make the <strong>SSE</strong> a\nminimum, you have determined the points that are on the line of best fit. It turns out that\nthe line of best fit has the equation:",
+      "vi": "Dùng phép tính vi phân, bạn có thể xác định các giá trị <em data-effect=\"italics\">a</em> và <em data-effect=\"italics\">b</em> sao cho <strong>SSE</strong> đạt giá trị nhỏ nhất. Khi <strong>SSE</strong> đạt giá trị nhỏ nhất, bạn đã xác định được các điểm nằm trên đường phù hợp nhất. Hóa ra phương trình của đường phù hợp nhất là:",
+      "enClean": "Using calculus, you can determine the values of a and b that make the SSE a minimum. When you make the SSE a minimum, you have determined the points that are on the line of best fit. It turns out that the line of best fit has the equation:",
+      "viClean": "Dùng phép tính vi phân, bạn có thể xác định các giá trị a và b sao cho SSE đạt giá trị nhỏ nhất. Khi SSE đạt giá trị nhỏ nhất, bạn đã xác định được các điểm nằm trên đường phù hợp nhất. Hóa ra phương trình của đường phù hợp nhất là:"
+    },
+    {
+      "id": "element-716",
+      "type": "paragraph",
+      "en": "where <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>a</mi><mo>=</mo><mrow><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover><mo>−</mo><mrow><mi>b</mi><mo>⁢</mo><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></mrow></mrow></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>b</mi><mo>=</mo><mfrac><mrow><mi>Σ</mi><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>x</mi><mo>−</mo><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>y</mi><mo>−</mo><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mi>Σ</mi><mo>⁢</mo><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mi>x</mi><mo>−</mo><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mrow></mrow></math></span>.",
+      "vi": "Trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>a</mi><mo>=</mo><mrow><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover><mo>−</mo><mrow><mi>b</mi><mo>⁢</mo><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></mrow></mrow></mrow></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>b</mi><mo>=</mo><mfrac><mrow><mi>Σ</mi><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>x</mi><mo>−</mo><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>y</mi><mo>−</mo><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mi>Σ</mi><mo>⁢</mo><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mi>x</mi><mo>−</mo><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mrow></mrow></math></span>.",
+      "enClean": "where a=y¯−bx¯ and b=(Σ(x−x¯)(y−y¯))/(Σ(x−x¯)2).",
+      "viClean": "Trong đó a=y¯−bx¯ và b=(Σ(x−x¯)(y−y¯))/(Σ(x−x¯)2)."
+    },
+    {
+      "id": "element-153",
+      "type": "paragraph",
+      "en": "The sample means of the <em data-effect=\"italics\">x</em> values and the <em data-effect=\"italics\">y</em> values are <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover></mrow></math></span>, respectively. The best fit line always passes through the point <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"false\">(</mo><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>,</mo><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></math></span>.",
+      "vi": "Trung bình mẫu của các giá trị <em data-effect=\"italics\">x</em> và các giá trị <em data-effect=\"italics\">y</em> lần lượt là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover></mrow></math></span>. Đường phù hợp nhất luôn đi qua điểm <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"false\">(</mo><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>,</mo><mover accent=\"true\"><mi>y</mi><mo>¯</mo></mover></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></math></span>.",
+      "enClean": "The sample means of the x values and the y values are x¯ and y¯, respectively. The best fit line always passes through the point (x¯,y¯).",
+      "viClean": "Trung bình mẫu của các giá trị x và các giá trị y lần lượt là x¯ và y¯. Đường phù hợp nhất luôn đi qua điểm (x¯,y¯)."
+    },
+    {
+      "id": "element-414",
+      "type": "paragraph",
+      "en": "The slope <em data-effect=\"italics\">b</em> can be written as <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>b</mi><mo>=</mo><mrow><mi>r</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mfrac><mrow><msub><mi>s</mi><mi>y</mi></msub></mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></span> where <em data-effect=\"italics\">s</em><sub><em data-effect=\"italics\">y</em></sub> = the standard deviation of the <em data-effect=\"italics\">y</em> values and <em data-effect=\"italics\">s</em><sub><em data-effect=\"italics\">x</em></sub> = the standard deviation of the <em data-effect=\"italics\">x</em> values. <em data-effect=\"italics\">r</em> is the correlation\ncoefficient, which is discussed in the next section.",
+      "vi": "Hệ số góc <em data-effect=\"italics\">b</em> có thể được viết dưới dạng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>b</mi><mo>=</mo><mrow><mi>r</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mfrac><mrow><msub><mi>s</mi><mi>y</mi></msub></mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></span>, trong đó <em data-effect=\"italics\">s</em><sub><em data-effect=\"italics\">y</em></sub> = độ lệch chuẩn của các giá trị <em data-effect=\"italics\">y</em> và <em data-effect=\"italics\">s</em><sub><em data-effect=\"italics\">x</em></sub> = độ lệch chuẩn của các giá trị <em data-effect=\"italics\">x</em>. <em data-effect=\"italics\">r</em> là hệ số tương quan, được trình bày trong mục tiếp theo.",
+      "enClean": "The slope b can be written as b=r((sy)/(sx)) where sy = the standard deviation of the y values and sx = the standard deviation of the x values. r is the correlation coefficient, which is discussed in the next section.",
+      "viClean": "Hệ số góc b có thể được viết dưới dạng b=r((sy)/(sx)), trong đó sy = độ lệch chuẩn của các giá trị y và sx = độ lệch chuẩn của các giá trị x. r là hệ số tương quan, được trình bày trong mục tiếp theo."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Residuals Plots",
+      "vi": "Biểu đồ phần dư",
+      "enClean": "Residuals Plots",
+      "viClean": "Biểu đồ phần dư"
+    },
+    {
+      "id": "para-00001",
+      "type": "paragraph",
+      "en": "A residuals plot can be used to help determine if a set of (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) data is linearly correlated. For each data point used to create the correlation line, a residual <em data-effect=\"italics\">y</em> - <em data-effect=\"italics\">ŷ</em> can be calculated, where y is the observed value of the response variable and <em data-effect=\"italics\">ŷ</em> is the value predicted by the correlation line. The difference between these values is called the residual. A residuals plot shows the explanatory variable <em data-effect=\"italics\">x</em> on the horizontal axis and the residual for that value on the vertical axis. The residuals plot is often shown together with a scatter plot of the data. While a scatter plot of the data should resemble a straight line, a residuals plot should appear random, with no pattern and no outliers. It should also show constant error variance, meaning the residuals should not consistently increase (or decrease) as the explanatory variable <em data-effect=\"italics\">x</em> increases.",
+      "vi": "Có thể dùng biểu đồ phần dư để xác định liệu một tập dữ liệu (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) có tương quan tuyến tính hay không. Với mỗi điểm dữ liệu được dùng để tạo đường tương quan, ta có thể tính phần dư <em data-effect=\"italics\">y</em> - <em data-effect=\"italics\">ŷ</em>, trong đó y là giá trị quan sát của biến đáp ứng và <em data-effect=\"italics\">ŷ</em> là giá trị dự đoán theo đường tương quan. Hiệu giữa hai giá trị này được gọi là phần dư. Biểu đồ phần dư thể hiện biến giải thích <em data-effect=\"italics\">x</em> trên trục ngang và phần dư tương ứng với giá trị đó trên trục dọc. Biểu đồ phần dư thường được trình bày cùng với biểu đồ phân tán của dữ liệu. Trong khi biểu đồ phân tán của dữ liệu nên có dạng gần như một đường thẳng, biểu đồ phần dư nên có vẻ ngẫu nhiên, không có quy luật và không có giá trị ngoại lai. Biểu đồ cũng cần thể hiện phương sai sai số không đổi, nghĩa là phần dư không tăng (hoặc giảm) đều đặn khi biến giải thích <em data-effect=\"italics\">x</em> tăng.",
+      "enClean": "A residuals plot can be used to help determine if a set of (x, y) data is linearly correlated. For each data point used to create the correlation line, a residual y - ŷ can be calculated, where y is the observed value of the response variable and ŷ is the value predicted by the correlation line. The difference between these values is called the residual. A residuals plot shows the explanatory variable x on the horizontal axis and the residual for that value on the vertical axis. The residuals plot is often shown together with a scatter plot of the data. While a scatter plot of the data should resemble a straight line, a residuals plot should appear random, with no pattern and no outliers. It should also show constant error variance, meaning the residuals should not consistently increase (or decrease) as the explanatory variable x increases.",
+      "viClean": "Có thể dùng biểu đồ phần dư để xác định liệu một tập dữ liệu (x, y) có tương quan tuyến tính hay không. Với mỗi điểm dữ liệu được dùng để tạo đường tương quan, ta có thể tính phần dư y - ŷ, trong đó y là giá trị quan sát của biến đáp ứng và ŷ là giá trị dự đoán theo đường tương quan. Hiệu giữa hai giá trị này được gọi là phần dư. Biểu đồ phần dư thể hiện biến giải thích x trên trục ngang và phần dư tương ứng với giá trị đó trên trục dọc. Biểu đồ phần dư thường được trình bày cùng với biểu đồ phân tán của dữ liệu. Trong khi biểu đồ phân tán của dữ liệu nên có dạng gần như một đường thẳng, biểu đồ phần dư nên có vẻ ngẫu nhiên, không có quy luật và không có giá trị ngoại lai. Biểu đồ cũng cần thể hiện phương sai sai số không đổi, nghĩa là phần dư không tăng (hoặc giảm) đều đặn khi biến giải thích x tăng."
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "A residuals plot can be created using StatCrunch or a TI calculator. The plot should appear random. A box plot of the residuals is also helpful to verify that there are no outliers in the data. By observing the scatter plot of the data, the residuals plot, and the box plot of residuals, together with the linear correlation coefficient, we can usually determine if it is reasonable to conclude that the data are linearly correlated.",
+      "vi": "Có thể tạo biểu đồ phần dư bằng StatCrunch hoặc máy tính TI. Biểu đồ cần có vẻ ngẫu nhiên. Biểu đồ hộp của phần dư cũng hữu ích để xác minh rằng dữ liệu không có giá trị ngoại lai. Bằng cách quan sát biểu đồ phân tán của dữ liệu, biểu đồ phần dư và biểu đồ hộp của phần dư, kết hợp với hệ số tương quan tuyến tính, ta thường có thể xác định liệu kết luận rằng dữ liệu có tương quan tuyến tính có hợp lý hay không.",
+      "enClean": "A residuals plot can be created using StatCrunch or a TI calculator. The plot should appear random. A box plot of the residuals is also helpful to verify that there are no outliers in the data. By observing the scatter plot of the data, the residuals plot, and the box plot of residuals, together with the linear correlation coefficient, we can usually determine if it is reasonable to conclude that the data are linearly correlated.",
+      "viClean": "Có thể tạo biểu đồ phần dư bằng StatCrunch hoặc máy tính TI. Biểu đồ cần có vẻ ngẫu nhiên. Biểu đồ hộp của phần dư cũng hữu ích để xác minh rằng dữ liệu không có giá trị ngoại lai. Bằng cách quan sát biểu đồ phân tán của dữ liệu, biểu đồ phần dư và biểu đồ hộp của phần dư, kết hợp với hệ số tương quan tuyến tính, ta thường có thể xác định liệu kết luận rằng dữ liệu có tương quan tuyến tính có hợp lý hay không."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "EXAMPLE:",
+      "vi": "Ví dụ:",
+      "enClean": "EXAMPLE:",
+      "viClean": "Ví dụ:"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "A shop owner uses a straight-line regression to estimate the number of ice cream cones that would be sold in a day based on the temperature at noon. The owner has data for a 2-year period and chose nine days at random. A scatter plot of the data is shown, together with a residuals plot.",
+      "vi": "Một chủ cửa hàng dùng hồi quy đường thẳng để ước tính số lượng kem ốc quế bán được trong một ngày dựa trên nhiệt độ vào buổi trưa. Chủ cửa hàng có dữ liệu trong khoảng thời gian hai năm và chọn ngẫu nhiên chín ngày. Biểu đồ phân tán của dữ liệu được trình bày cùng với biểu đồ phần dư.",
+      "enClean": "A shop owner uses a straight-line regression to estimate the number of ice cream cones that would be sold in a day based on the temperature at noon. The owner has data for a 2-year period and chose nine days at random. A scatter plot of the data is shown, together with a residuals plot.",
+      "viClean": "Một chủ cửa hàng dùng hồi quy đường thẳng để ước tính số lượng kem ốc quế bán được trong một ngày dựa trên nhiệt độ vào buổi trưa. Chủ cửa hàng có dữ liệu trong khoảng thời gian hai năm và chọn ngẫu nhiên chín ngày. Biểu đồ phân tán của dữ liệu được trình bày cùng với biểu đồ phần dư."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "12.5",
+      "numberVi": "Bảng 12.5",
+      "numberEn": "Table 12.5",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Bảng thể hiện số lượng kem ốc quế đã bán trong chín ngày được chọn ngẫu nhiên và nhiệt độ vào buổi trưa của những ngày đó.",
+      "captionEn": "Table showing the number of ice cream cones sold on nine random days and the temperature at noon on those days.",
+      "tableHtmlVi": "<table data-summary=\"\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Nhiệt độ ° F</th> <th scope=\"col\" class=\"vn\">Số kem ốc quế đã bán</th> </tr> </thead><tbody> <tr> <td class=\"vn\">70</td> <td class=\"vn\">105</td> </tr> <tr> <td class=\"vn\">85</td> <td class=\"vn\">240</td> </tr> <tr> <td class=\"vn\">65</td> <td class=\"vn\">49</td> </tr> <tr> <td class=\"vn\">72</td> <td class=\"vn\">147</td> </tr> <tr> <td class=\"vn\">80</td> <td class=\"vn\">231</td> </tr> <tr> <td class=\"vn\">61</td> <td class=\"vn\">38</td> </tr> <tr> <td class=\"vn\">75</td> <td class=\"vn\">193</td> </tr> <tr> <td class=\"vn\">78</td> <td class=\"vn\">196</td> </tr> <tr> <td class=\"vn\">68</td> <td class=\"vn\">89</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Temperature ° F</th> <th scope=\"col\" class=\"eng\">Ice cream cones sold</th> </tr> </thead><tbody> <tr> <td class=\"eng\">70</td> <td class=\"eng\">105</td> </tr> <tr> <td class=\"eng\">85</td> <td class=\"eng\">240</td> </tr> <tr> <td class=\"eng\">65</td> <td class=\"eng\">49</td> </tr> <tr> <td class=\"eng\">72</td> <td class=\"eng\">147</td> </tr> <tr> <td class=\"eng\">80</td> <td class=\"eng\">231</td> </tr> <tr> <td class=\"eng\">61</td> <td class=\"eng\">38</td> </tr> <tr> <td class=\"eng\">75</td> <td class=\"eng\">193</td> </tr> <tr> <td class=\"eng\">78</td> <td class=\"eng\">196</td> </tr> <tr> <td class=\"eng\">68</td> <td class=\"eng\">89</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Nhiệt độ ° F</div><div class=\"th-en\">Temperature ° F</div></th> <th><div class=\"th-vi\">Số kem ốc quế đã bán</div><div class=\"th-en\">Ice cream cones sold</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">70</div><div class=\"cell-en\">70</div></td> <td><div class=\"cell-vi\">105</div><div class=\"cell-en\">105</div></td> </tr> <tr> <td><div class=\"cell-vi\">85</div><div class=\"cell-en\">85</div></td> <td><div class=\"cell-vi\">240</div><div class=\"cell-en\">240</div></td> </tr> <tr> <td><div class=\"cell-vi\">65</div><div class=\"cell-en\">65</div></td> <td><div class=\"cell-vi\">49</div><div class=\"cell-en\">49</div></td> </tr> <tr> <td><div class=\"cell-vi\">72</div><div class=\"cell-en\">72</div></td> <td><div class=\"cell-vi\">147</div><div class=\"cell-en\">147</div></td> </tr> <tr> <td><div class=\"cell-vi\">80</div><div class=\"cell-en\">80</div></td> <td><div class=\"cell-vi\">231</div><div class=\"cell-en\">231</div></td> </tr> <tr> <td><div class=\"cell-vi\">61</div><div class=\"cell-en\">61</div></td> <td><div class=\"cell-vi\">38</div><div class=\"cell-en\">38</div></td> </tr> <tr> <td><div class=\"cell-vi\">75</div><div class=\"cell-en\">75</div></td> <td><div class=\"cell-vi\">193</div><div class=\"cell-en\">193</div></td> </tr> <tr> <td><div class=\"cell-vi\">78</div><div class=\"cell-en\">78</div></td> <td><div class=\"cell-vi\">196</div><div class=\"cell-en\">196</div></td> </tr> <tr> <td><div class=\"cell-vi\">68</div><div class=\"cell-en\">68</div></td> <td><div class=\"cell-vi\">89</div><div class=\"cell-en\">89</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Temperature ° F",
+          "vi": "Nhiệt độ ° F",
+          "enHtml": "Temperature ° F",
+          "viHtml": "Nhiệt độ ° F"
+        },
+        {
+          "en": "Ice cream cones sold",
+          "vi": "Số kem ốc quế đã bán",
+          "enHtml": "Ice cream cones sold",
+          "viHtml": "Số kem ốc quế đã bán"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "70",
+            "vi": "70",
+            "enHtml": "70",
+            "viHtml": "70"
+          },
+          {
+            "en": "105",
+            "vi": "105",
+            "enHtml": "105",
+            "viHtml": "105"
+          }
+        ],
+        [
+          {
+            "en": "85",
+            "vi": "85",
+            "enHtml": "85",
+            "viHtml": "85"
+          },
+          {
+            "en": "240",
+            "vi": "240",
+            "enHtml": "240",
+            "viHtml": "240"
+          }
+        ],
+        [
+          {
+            "en": "65",
+            "vi": "65",
+            "enHtml": "65",
+            "viHtml": "65"
+          },
+          {
+            "en": "49",
+            "vi": "49",
+            "enHtml": "49",
+            "viHtml": "49"
+          }
+        ],
+        [
+          {
+            "en": "72",
+            "vi": "72",
+            "enHtml": "72",
+            "viHtml": "72"
+          },
+          {
+            "en": "147",
+            "vi": "147",
+            "enHtml": "147",
+            "viHtml": "147"
+          }
+        ],
+        [
+          {
+            "en": "80",
+            "vi": "80",
+            "enHtml": "80",
+            "viHtml": "80"
+          },
+          {
+            "en": "231",
+            "vi": "231",
+            "enHtml": "231",
+            "viHtml": "231"
+          }
+        ],
+        [
+          {
+            "en": "61",
+            "vi": "61",
+            "enHtml": "61",
+            "viHtml": "61"
+          },
+          {
+            "en": "38",
+            "vi": "38",
+            "enHtml": "38",
+            "viHtml": "38"
+          }
+        ],
+        [
+          {
+            "en": "75",
+            "vi": "75",
+            "enHtml": "75",
+            "viHtml": "75"
+          },
+          {
+            "en": "193",
+            "vi": "193",
+            "enHtml": "193",
+            "viHtml": "193"
+          }
+        ],
+        [
+          {
+            "en": "78",
+            "vi": "78",
+            "enHtml": "78",
+            "viHtml": "78"
+          },
+          {
+            "en": "196",
+            "vi": "196",
+            "enHtml": "196",
+            "viHtml": "196"
+          }
+        ],
+        [
+          {
+            "en": "68",
+            "vi": "68",
+            "enHtml": "68",
+            "viHtml": "68"
+          },
+          {
+            "en": "89",
+            "vi": "89",
+            "enHtml": "89",
+            "viHtml": "89"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-3-3.vi.webp",
+      "number": "12.11",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán của dữ liệu có dạng gần như một đường thẳng.",
+      "captionEn": "Scatter plot of the data looks like a straight line."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-3-4.vi.webp",
+      "number": "12.12",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phần dư có dạng ngẫu nhiên.",
+      "captionEn": "Residuals plot appears random."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Least Squares Criteria for Best Fit",
+      "vi": "Tiêu chí bình phương tối thiểu để tìm đường phù hợp nhất",
+      "enClean": "Least Squares Criteria for Best Fit",
+      "viClean": "Tiêu chí bình phương tối thiểu để tìm đường phù hợp nhất"
+    },
+    {
+      "id": "eip-996",
+      "type": "paragraph",
+      "en": "The process of fitting the best-fit line is called <strong>linear regression</strong>. The idea behind finding the best-fit line is based on the assumption that the data are scattered about a straight line. The criteria for the best fit line is that the sum of the squared errors (SSE) is minimized, that is, made as small as possible. Any other line you might choose would have a higher SSE than the best fit line. This best fit line is called the <strong> least-squares regression line </strong>.",
+      "vi": "Quá trình tìm đường phù hợp nhất được gọi là <strong>hồi quy tuyến tính</strong>. Ý tưởng tìm đường phù hợp nhất dựa trên giả định rằng dữ liệu phân bố xung quanh một đường thẳng. Tiêu chí để xác định đường phù hợp nhất là tổng bình phương sai số (SSE) được tối thiểu hóa, tức là nhỏ nhất có thể. Bất kỳ đường thẳng nào khác mà bạn chọn đều có SSE lớn hơn đường phù hợp nhất. Đường thẳng này được gọi là <strong>đường hồi quy bình phương tối thiểu</strong>.",
+      "enClean": "The process of fitting the best-fit line is called linear regression. The idea behind finding the best-fit line is based on the assumption that the data are scattered about a straight line. The criteria for the best fit line is that the sum of the squared errors (SSE) is minimized, that is, made as small as possible. Any other line you might choose would have a higher SSE than the best fit line. This best fit line is called the least-squares regression line .",
+      "viClean": "Quá trình tìm đường phù hợp nhất được gọi là hồi quy tuyến tính. Ý tưởng tìm đường phù hợp nhất dựa trên giả định rằng dữ liệu phân bố xung quanh một đường thẳng. Tiêu chí để xác định đường phù hợp nhất là tổng bình phương sai số (SSE) được tối thiểu hóa, tức là nhỏ nhất có thể. Bất kỳ đường thẳng nào khác mà bạn chọn đều có SSE lớn hơn đường phù hợp nhất. Đường thẳng này được gọi là đường hồi quy bình phương tối thiểu."
+    },
+    {
+      "id": "id1164273503037",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp15798576-vn\" class=\"vn\">Các bảng tính máy tính, phần mềm thống kê và nhiều máy tính cầm tay có thể nhanh chóng tính đường phù hợp nhất và tạo đồ thị. Nếu tính bằng tay, các phép tính thường khá tốn công. Hướng dẫn sử dụng máy tính TI-83, TI-83+ và TI-84+ để tìm đường phù hợp nhất và tạo biểu đồ phân tán được trình bày ở cuối mục này.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp15798576\" class=\"eng\">Computer spreadsheets, statistical software, and many calculators can quickly calculate the best-fit line and create the graphs. The calculations tend to be tedious if done by hand. Instructions to use the TI-83, TI-83+, and TI-84+ calculators to find the best-fit line and create a scatterplot are shown at the end of this section.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp15798576\" class=\"eng sub-en\">Computer spreadsheets, statistical software, and many calculators can quickly calculate the best-fit line and create the graphs. The calculations tend to be tedious if done by hand. Instructions to use the TI-83, TI-83+, and TI-84+ calculators to find the best-fit line and create a scatterplot are shown at the end of this section.</p><p id=\"fs-idp15798576-vn\" class=\"vn sub-vi\">Các bảng tính máy tính, phần mềm thống kê và nhiều máy tính cầm tay có thể nhanh chóng tính đường phù hợp nhất và tạo đồ thị. Nếu tính bằng tay, các phép tính thường khá tốn công. Hướng dẫn sử dụng máy tính TI-83, TI-83+ và TI-84+ để tìm đường phù hợp nhất và tạo biểu đồ phân tán được trình bày ở cuối mục này.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "Computer spreadsheets, statistical software, and many calculators can quickly calculate the best-fit line and create the graphs. The calculations tend to be tedious if done by hand. Instructions to use the TI-83, TI-83+, and TI-84+ calculators to find the best-fit line and create a scatterplot are shown at the end of this section.",
+          "vi": "Các bảng tính máy tính, phần mềm thống kê và nhiều máy tính cầm tay có thể nhanh chóng tính đường phù hợp nhất và tạo đồ thị. Nếu tính bằng tay, các phép tính thường khá tốn công. Hướng dẫn sử dụng máy tính TI-83, TI-83+ và TI-84+ để tìm đường phù hợp nhất và tạo biểu đồ phân tán được trình bày ở cuối mục này.",
+          "enClean": "Computer spreadsheets, statistical software, and many calculators can quickly calculate the best-fit line and create the graphs. The calculations tend to be tedious if done by hand. Instructions to use the TI-83, TI-83+, and TI-84+ calculators to find the best-fit line and create a scatterplot are shown at the end of this section.",
+          "viClean": "Các bảng tính máy tính, phần mềm thống kê và nhiều máy tính cầm tay có thể nhanh chóng tính đường phù hợp nhất và tạo đồ thị. Nếu tính bằng tay, các phép tính thường khá tốn công. Hướng dẫn sử dụng máy tính TI-83, TI-83+ và TI-84+ để tìm đường phù hợp nhất và tạo biểu đồ phân tán được trình bày ở cuối mục này."
+        }
+      ]
+    },
+    {
+      "id": "element-27",
+      "type": "paragraph",
+      "en": "THIRD EXAM vs FINAL EXAM EXAMPLE:",
+      "vi": "Ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ:",
+      "enClean": "THIRD EXAM vs FINAL EXAM EXAMPLE:",
+      "viClean": "Ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ:"
+    },
+    {
+      "id": "element-27-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\nThe graph of the line of best fit for the third-exam/final-exam example is as follows:</span>",
+      "vi": "Đồ thị của đường phù hợp nhất cho ví dụ về bài thi thứ ba và bài thi cuối kỳ như sau:",
+      "enClean": "The graph of the line of best fit for the third-exam/final-exam example is as follows:",
+      "viClean": "Đồ thị của đường phù hợp nhất cho ví dụ về bài thi thứ ba và bài thi cuối kỳ như sau:"
+    },
+    {
+      "id": "linrgs_regeq3",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-3-5.vi.webp",
+      "number": "12.13",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "element-689",
+      "type": "paragraph",
+      "en": "The least squares regression line (best-fit line) for the third-exam/final-exam example has the equation:",
+      "vi": "Đường hồi quy bình phương tối thiểu (đường phù hợp nhất) cho ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ có phương trình:",
+      "enClean": "The least squares regression line (best-fit line) for the third-exam/final-exam example has the equation:",
+      "viClean": "Đường hồi quy bình phương tối thiểu (đường phù hợp nhất) cho ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ có phương trình:"
+    },
+    {
+      "id": "eip-923",
+      "type": "callout",
+      "titleVi": "GHI NHỚ",
+      "titleEn": "REMINDER",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp965680-vn\" class=\"vn\">Hãy nhớ rằng, việc vẽ biểu đồ phân tán trước tiên luôn rất quan trọng. Nếu biểu đồ phân tán cho thấy có mối quan hệ tuyến tính giữa các biến số, thì việc dùng đường phù hợp nhất để dự đoán <em data-effect=\"italics\">y</em> khi biết <em data-effect=\"italics\">x</em> trong phạm vi các giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu là hợp lý, <strong>nhưng không nhất thiết hợp lý với các giá trị <em data-effect=\"italics\">x</em> nằm ngoài phạm vi đó.</strong> Bạn có thể dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 73 điểm ở bài thi thứ ba. Bạn KHÔNG nên dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 50 điểm ở bài thi thứ ba, vì 50 không nằm trong phạm vi các giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu, vốn nằm trong khoảng từ 65 đến 75.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp965680\" class=\"eng\">Remember, it is always important to plot a scatter diagram first. If the scatter plot indicates that there is a linear relationship between the variables, then it is reasonable to use a best fit line to make predictions for <em data-effect=\"italics\">y</em> given <em data-effect=\"italics\">x</em> within the domain of <em data-effect=\"italics\">x</em>-values in the sample data, <strong>but not necessarily for <em data-effect=\"italics\">x</em>-values outside that domain.</strong> You could use the line to predict the final exam score for a student who earned a grade of 73 on the third exam. You should NOT use the line to predict the final exam score for a student who earned a grade of 50 on the third exam, because 50 is not within the domain of the <em data-effect=\"italics\">x</em>-values in the sample data, which are between 65 and 75.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp965680\" class=\"eng sub-en\">Remember, it is always important to plot a scatter diagram first. If the scatter plot indicates that there is a linear relationship between the variables, then it is reasonable to use a best fit line to make predictions for <em data-effect=\"italics\">y</em> given <em data-effect=\"italics\">x</em> within the domain of <em data-effect=\"italics\">x</em>-values in the sample data, <strong>but not necessarily for <em data-effect=\"italics\">x</em>-values outside that domain.</strong> You could use the line to predict the final exam score for a student who earned a grade of 73 on the third exam. You should NOT use the line to predict the final exam score for a student who earned a grade of 50 on the third exam, because 50 is not within the domain of the <em data-effect=\"italics\">x</em>-values in the sample data, which are between 65 and 75.</p><p id=\"fs-idp965680-vn\" class=\"vn sub-vi\">Hãy nhớ rằng, việc vẽ biểu đồ phân tán trước tiên luôn rất quan trọng. Nếu biểu đồ phân tán cho thấy có mối quan hệ tuyến tính giữa các biến số, thì việc dùng đường phù hợp nhất để dự đoán <em data-effect=\"italics\">y</em> khi biết <em data-effect=\"italics\">x</em> trong phạm vi các giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu là hợp lý, <strong>nhưng không nhất thiết hợp lý với các giá trị <em data-effect=\"italics\">x</em> nằm ngoài phạm vi đó.</strong> Bạn có thể dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 73 điểm ở bài thi thứ ba. Bạn KHÔNG nên dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 50 điểm ở bài thi thứ ba, vì 50 không nằm trong phạm vi các giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu, vốn nằm trong khoảng từ 65 đến 75.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Remember, it is always important to plot a scatter diagram first. If the scatter plot indicates that there is a linear relationship between the variables, then it is reasonable to use a best fit line to make predictions for <em data-effect=\"italics\">y</em> given <em data-effect=\"italics\">x</em> within the domain of <em data-effect=\"italics\">x</em>-values in the sample data, <strong>but not necessarily for <em data-effect=\"italics\">x</em>-values outside that domain.</strong> You could use the line to predict the final exam score for a student who earned a grade of 73 on the third exam. You should NOT use the line to predict the final exam score for a student who earned a grade of 50 on the third exam, because 50 is not within the domain of the <em data-effect=\"italics\">x</em>-values in the sample data, which are between 65 and 75.",
+          "vi": "Hãy nhớ rằng, việc vẽ biểu đồ phân tán trước tiên luôn rất quan trọng. Nếu biểu đồ phân tán cho thấy có mối quan hệ tuyến tính giữa các biến số, thì việc dùng đường phù hợp nhất để dự đoán <em data-effect=\"italics\">y</em> khi biết <em data-effect=\"italics\">x</em> trong phạm vi các giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu là hợp lý, <strong>nhưng không nhất thiết hợp lý với các giá trị <em data-effect=\"italics\">x</em> nằm ngoài phạm vi đó.</strong> Bạn có thể dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 73 điểm ở bài thi thứ ba. Bạn KHÔNG nên dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 50 điểm ở bài thi thứ ba, vì 50 không nằm trong phạm vi các giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu, vốn nằm trong khoảng từ 65 đến 75.",
+          "enClean": "Remember, it is always important to plot a scatter diagram first. If the scatter plot indicates that there is a linear relationship between the variables, then it is reasonable to use a best fit line to make predictions for y given x within the domain of x-values in the sample data, but not necessarily for x-values outside that domain. You could use the line to predict the final exam score for a student who earned a grade of 73 on the third exam. You should NOT use the line to predict the final exam score for a student who earned a grade of 50 on the third exam, because 50 is not within the domain of the x-values in the sample data, which are between 65 and 75.",
+          "viClean": "Hãy nhớ rằng, việc vẽ biểu đồ phân tán trước tiên luôn rất quan trọng. Nếu biểu đồ phân tán cho thấy có mối quan hệ tuyến tính giữa các biến số, thì việc dùng đường phù hợp nhất để dự đoán y khi biết x trong phạm vi các giá trị x của dữ liệu mẫu là hợp lý, nhưng không nhất thiết hợp lý với các giá trị x nằm ngoài phạm vi đó. Bạn có thể dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 73 điểm ở bài thi thứ ba. Bạn KHÔNG nên dùng đường thẳng này để dự đoán điểm thi cuối kỳ của một sinh viên đạt 50 điểm ở bài thi thứ ba, vì 50 không nằm trong phạm vi các giá trị x của dữ liệu mẫu, vốn nằm trong khoảng từ 65 đến 75."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "UNDERSTANDING SLOPE",
+      "vi": "Tìm hiểu về hệ số góc",
+      "enClean": "UNDERSTANDING SLOPE",
+      "viClean": "Tìm hiểu về hệ số góc"
+    },
+    {
+      "id": "element-39",
+      "type": "paragraph",
+      "en": "The slope of the line, <em data-effect=\"italics\">b</em>, describes how changes in the variables are related. It is important to interpret the slope of the line in the context of the situation represented by the data. You should be able to write a sentence interpreting the slope in plain English.",
+      "vi": "Hệ số góc của đường thẳng, <em data-effect=\"italics\">b</em>, mô tả mối liên hệ giữa những thay đổi của các biến số. Việc diễn giải hệ số góc của đường thẳng trong bối cảnh tình huống mà dữ liệu thể hiện là rất quan trọng. Bạn cần có khả năng viết một câu diễn giải hệ số góc bằng ngôn ngữ thông thường.",
+      "enClean": "The slope of the line, b, describes how changes in the variables are related. It is important to interpret the slope of the line in the context of the situation represented by the data. You should be able to write a sentence interpreting the slope in plain English.",
+      "viClean": "Hệ số góc của đường thẳng, b, mô tả mối liên hệ giữa những thay đổi của các biến số. Việc diễn giải hệ số góc của đường thẳng trong bối cảnh tình huống mà dữ liệu thể hiện là rất quan trọng. Bạn cần có khả năng viết một câu diễn giải hệ số góc bằng ngôn ngữ thông thường."
+    },
+    {
+      "id": "element-725",
+      "type": "paragraph",
+      "en": "<strong>INTERPRETATION OF THE SLOPE:</strong> The slope of the best-fit line tells us how the dependent variable (<em data-effect=\"italics\">y</em>) changes for every one unit increase in the independent (<em data-effect=\"italics\">x</em>) variable, on average.",
+      "vi": "<strong>Diễn giải hệ số góc:</strong> Hệ số góc của đường phù hợp nhất cho biết giá trị trung bình của biến phụ thuộc (<em data-effect=\"italics\">y</em>) thay đổi như thế nào khi biến độc lập (<em data-effect=\"italics\">x</em>) tăng một đơn vị.",
+      "enClean": "INTERPRETATION OF THE SLOPE: The slope of the best-fit line tells us how the dependent variable (y) changes for every one unit increase in the independent (x) variable, on average.",
+      "viClean": "Diễn giải hệ số góc: Hệ số góc của đường phù hợp nhất cho biết giá trị trung bình của biến phụ thuộc (y) thay đổi như thế nào khi biến độc lập (x) tăng một đơn vị."
+    },
+    {
+      "id": "fs-idm33827856",
+      "type": "paragraph",
+      "en": "THIRD EXAM vs FINAL EXAM EXAMPLE",
+      "vi": "Ví dụ về bài thi thứ ba và bài thi cuối kỳ",
+      "enClean": "THIRD EXAM vs FINAL EXAM EXAMPLE",
+      "viClean": "Ví dụ về bài thi thứ ba và bài thi cuối kỳ"
+    },
+    {
+      "id": "fs-idm33827856-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">Slope: The slope of the line is </span><em data-effect=\"italics\">b</em><span class=\"\"> = 4.83.\n</span><span data-type=\"newline\"><br></span><span class=\"\">Interpretation: For a one-point increase in the score on the third exam, the final exam score increases by 4.83 points, on average.\n</span>",
+      "vi": "Hệ số góc: Hệ số góc của đường thẳng là <em data-effect=\"italics\">b</em> = 4,83.<span data-type=\"newline\"><br></span>Diễn giải: Khi điểm bài thi thứ ba tăng thêm một điểm, điểm bài thi cuối kỳ tăng trung bình 4,83 điểm.",
+      "enClean": "Slope: The slope of the line is b = 4.83. Interpretation: For a one-point increase in the score on the third exam, the final exam score increases by 4.83 points, on average.",
+      "viClean": "Hệ số góc: Hệ số góc của đường thẳng là b = 4,83.Diễn giải: Khi điểm bài thi thứ ba tăng thêm một điểm, điểm bài thi cuối kỳ tăng trung bình 4,83 điểm."
+    },
+    {
+      "id": "fs-idm68284544",
+      "type": "callout",
+      "titleVi": "Sử dụng máy tính TI-83, 83+, 84, 84+",
+      "titleEn": "Using the TI-83, 83+, 84, 84+ Calculator",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-772-vn\" class=\"vn\">Sử dụng kiểm định hồi quy tuyến tính <code data-type=\"code\">t LinRegTTest</code><span data-type=\"newline\" data-count=\"2\"><br><br></span></p><ol id=\"eip-480\" type=\"1\"><li class=\"vn\">Trong trình soạn thảo danh sách <code data-type=\"code\">STAT</code>, nhập dữ liệu X vào danh sách <code data-type=\"code\">L1</code> và dữ liệu Y vào danh sách <code data-type=\"code\">L2</code>, ghép cặp sao cho các giá trị (<em data-effect=\"italics\">x</em>,<em data-effect=\"italics\">y</em>) tương ứng nằm cạnh nhau trong các danh sách. (Nếu một cặp giá trị cụ thể được lặp lại, hãy nhập cặp đó số lần đúng bằng số lần xuất hiện trong dữ liệu.)</li> <li class=\"vn\">Trong menu <code data-type=\"code\">STAT TESTS</code>, dùng con trỏ cuộn xuống và chọn <code data-type=\"code\">LinRegTTest</code>. (Hãy cẩn thận chọn <code data-type=\"code\">LinRegTTest</code>, vì một số máy tính cũng có thể có mục khác tên là LinRegTInt.)</li> <li class=\"vn\">Trên màn hình nhập liệu LinRegTTest, nhập: Xlist: L1; Ylist: L2; Freq: 1</li> <li class=\"vn\">Ở dòng tiếp theo, tại lời nhắc <em data-effect=\"italics\">β</em> hoặc <em data-effect=\"italics\">ρ</em>, tô sáng “≠ 0” rồi nhấn ENTER</li> <li class=\"vn\">Để trống dòng “RegEq:”</li> <li class=\"vn\">Tô sáng Calculate rồi nhấn ENTER.</li> </ol><div class=\"os-figure\" id=\"linregttestscreens\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"linregttestscreens\"><span data-type=\"media\" id=\"id53013501\" data-alt=\"1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\"><button type=\"button\" aria-label=\"Click to enlarge image of 1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-3-6.webp\" src=\"assets/introductory-statistics-2e/img-12-3-6.vi.webp\" data-media-type=\"image/png\" alt=\"1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\" width=\"817\" height=\"576\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.14</span></figcaption></figure></div> <p id=\"eip-640-vn\" class=\"vn\">Màn hình kết quả có rất nhiều thông tin. Trước mắt, chúng ta sẽ tập trung vào một vài mục trong kết quả và sẽ quay lại các mục khác sau. <span data-type=\"newline\"><br></span>Dòng thứ hai ghi <em data-effect=\"italics\">y</em> = <em data-effect=\"italics\">a</em> + <em data-effect=\"italics\">bx</em>. Cuộn xuống để tìm các giá trị <em data-effect=\"italics\">a</em> = –173,513 và <em data-effect=\"italics\">b</em> = 4,8273; phương trình đường phù hợp nhất là <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83<em data-effect=\"italics\">x</em> <span data-type=\"newline\"><br></span>Hai mục ở cuối là <em data-effect=\"italics\">r</em><sub>2</sub> = 0,43969 và <em data-effect=\"italics\">r</em> = 0,663. Trước mắt, chỉ cần ghi nhớ vị trí của các giá trị này; chúng ta sẽ thảo luận về chúng trong hai mục tiếp theo.</p> <p id=\"eip-630-vn\" class=\"vn\">Vẽ biểu đồ phân tán và đường hồi quy<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><ol id=\"eip-763\" type=\"1\"><li class=\"vn\">Giả sử dữ liệu X đã được nhập vào danh sách L1 và dữ liệu Y vào danh sách L2</li> <li class=\"vn\">Nhấn 2nd STATPLOT ENTER để sử dụng Plot 1</li> <li class=\"vn\">Trên màn hình nhập liệu của PLOT 1, tô sáng <strong>Bật</strong> rồi nhấn ENTER</li> <li class=\"vn\">Ở mục TYPE, tô sáng biểu tượng đầu tiên, tức biểu đồ phân tán, rồi nhấn ENTER</li> <li class=\"vn\">Chỉ định Xlist: L1 và Ylist: L2</li> <li class=\"vn\">Ở mục Mark, bạn có thể tô sáng ký hiệu nào cũng được.</li> <li class=\"vn\">Nhấn phím ZOOM, sau đó nhấn số 9 (ứng với mục trình đơn “ZoomStat”); máy tính sẽ tự điều chỉnh cửa sổ hiển thị cho phù hợp với dữ liệu</li> <li class=\"vn\">Để vẽ đường phù hợp nhất, nhấn phím “Y=” rồi nhập phương trình –173,5 + 4,83X vào Y1. (Phím X nằm ngay bên trái phím STAT). Nhấn lại ZOOM 9 để vẽ đồ thị.</li> <li class=\"vn\">Tùy chọn: Nếu muốn thay đổi cửa sổ hiển thị, nhấn phím WINDOW. Nhập cửa sổ mong muốn bằng các giá trị Xmin, Xmax, Ymin, Ymax</li></ol></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-772\" class=\"eng\">Using the Linear Regression <code data-type=\"code\">T Test: LinRegTTest</code><span data-type=\"newline\" data-count=\"2\"><br><br></span></p><ol id=\"eip-480\" type=\"1\"><li class=\"eng\"> In the <code data-type=\"code\">STAT</code> list editor, enter the X data in list <code data-type=\"code\">L1</code> and the Y data in list <code data-type=\"code\">L2</code>, paired so that the corresponding (<em data-effect=\"italics\">x</em>,<em data-effect=\"italics\">y</em>) values are next to each other in the lists. (If a particular pair of values is repeated, enter it as many times as it appears in the data.)</li> <li class=\"eng\"> On the <code data-type=\"code\">STAT TESTS</code> menu, scroll down with the cursor to select the <code data-type=\"code\">LinRegTTest</code>. (Be careful to select <code data-type=\"code\">LinRegTTest</code>, as some calculators may also have a different item called LinRegTInt.)</li> <li class=\"eng\">On the LinRegTTest input screen enter: Xlist: L1 ; Ylist: L2 ; Freq: 1</li> <li class=\"eng\">On the next line, at the prompt <em data-effect=\"italics\">β</em> or <em data-effect=\"italics\">ρ</em>, highlight \"≠ 0\" and press ENTER</li> <li class=\"eng\">Leave the line for \"RegEq:\" blank</li> <li class=\"eng\">Highlight Calculate and press ENTER.</li> </ol><div class=\"os-figure\" id=\"linregttestscreens\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"linregttestscreens\"><span data-type=\"media\" id=\"id53013501\" data-alt=\"1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\"><button type=\"button\" aria-label=\"Click to enlarge image of 1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-3-6.webp\" src=\"assets/introductory-statistics-2e/img-12-3-6.webp\" data-media-type=\"image/png\" alt=\"1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\" width=\"817\" height=\"576\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.14</span> </figcaption></figure></div> <p id=\"eip-640\" class=\"eng\">The output screen contains a lot of information. For now we will focus on a few items from the output, and will return later to the other items. <span data-type=\"newline\"><br></span>The second line says <em data-effect=\"italics\">y</em> = <em data-effect=\"italics\">a</em> + <em data-effect=\"italics\">bx</em>. Scroll down to find the values <em data-effect=\"italics\">a</em> = –173.513, and <em data-effect=\"italics\">b</em> = 4.8273; the equation of the best fit line is <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83<em data-effect=\"italics\">x</em> <span data-type=\"newline\"><br></span>The two items at the bottom are <em data-effect=\"italics\">r</em><sub>2</sub> = 0.43969 and <em data-effect=\"italics\">r</em> = 0.663. For now, just note where to find these values; we will discuss them in the next two sections. </p> <p id=\"eip-630\" class=\"eng\">Graphing the Scatterplot and Regression Line<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><ol id=\"eip-763\" type=\"1\"><li class=\"eng\">We are assuming your X data is already entered in list L1 and your Y data is in list L2</li> <li class=\"eng\">Press 2nd STATPLOT ENTER to use Plot 1</li> <li class=\"eng\">On the input screen for PLOT 1, highlight <strong>On</strong>, and press ENTER</li> <li class=\"eng\">For TYPE: highlight the very first icon which is the scatterplot and press ENTER</li> <li class=\"eng\">Indicate Xlist: L1 and Ylist: L2</li> <li class=\"eng\">For Mark: it does not matter which symbol you highlight.</li> <li class=\"eng\"> Press the ZOOM key and then the number 9 (for menu item \"ZoomStat\") ; the calculator will fit the window to the data </li> <li class=\"eng\"> To graph the best-fit line, press the \"Y=\" key and type the equation –173.5 + 4.83X into equation Y1. (The X key is immediately left of the STAT key). Press ZOOM 9 again to graph it. </li> <li class=\"eng\">Optional: If you want to change the viewing window, press the WINDOW key. Enter your desired window using Xmin, Xmax, Ymin, Ymax</li></ol></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-772\" class=\"eng sub-en\">Using the Linear Regression <code data-type=\"code\">T Test: LinRegTTest</code><span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p id=\"eip-772-vn\" class=\"vn sub-vi\">Sử dụng kiểm định hồi quy tuyến tính <code data-type=\"code\">t LinRegTTest</code><span data-type=\"newline\" data-count=\"2\"><br><br></span></p><ol id=\"eip-480\" type=\"1\"><li class=\"eng sub-en\"> In the <code data-type=\"code\">STAT</code> list editor, enter the X data in list <code data-type=\"code\">L1</code> and the Y data in list <code data-type=\"code\">L2</code>, paired so that the corresponding (<em data-effect=\"italics\">x</em>,<em data-effect=\"italics\">y</em>) values are next to each other in the lists. (If a particular pair of values is repeated, enter it as many times as it appears in the data.)</li><li class=\"vn sub-vi\">Trong trình soạn thảo danh sách <code data-type=\"code\">STAT</code>, nhập dữ liệu X vào danh sách <code data-type=\"code\">L1</code> và dữ liệu Y vào danh sách <code data-type=\"code\">L2</code>, ghép cặp sao cho các giá trị (<em data-effect=\"italics\">x</em>,<em data-effect=\"italics\">y</em>) tương ứng nằm cạnh nhau trong các danh sách. (Nếu một cặp giá trị cụ thể được lặp lại, hãy nhập cặp đó số lần đúng bằng số lần xuất hiện trong dữ liệu.)</li> <li class=\"eng sub-en\"> On the <code data-type=\"code\">STAT TESTS</code> menu, scroll down with the cursor to select the <code data-type=\"code\">LinRegTTest</code>. (Be careful to select <code data-type=\"code\">LinRegTTest</code>, as some calculators may also have a different item called LinRegTInt.)</li><li class=\"vn sub-vi\">Trong menu <code data-type=\"code\">STAT TESTS</code>, dùng con trỏ cuộn xuống và chọn <code data-type=\"code\">LinRegTTest</code>. (Hãy cẩn thận chọn <code data-type=\"code\">LinRegTTest</code>, vì một số máy tính cũng có thể có mục khác tên là LinRegTInt.)</li> <li class=\"eng sub-en\">On the LinRegTTest input screen enter: Xlist: L1 ; Ylist: L2 ; Freq: 1</li><li class=\"vn sub-vi\">Trên màn hình nhập liệu LinRegTTest, nhập: Xlist: L1; Ylist: L2; Freq: 1</li> <li class=\"eng sub-en\">On the next line, at the prompt <em data-effect=\"italics\">β</em> or <em data-effect=\"italics\">ρ</em>, highlight \"≠ 0\" and press ENTER</li><li class=\"vn sub-vi\">Ở dòng tiếp theo, tại lời nhắc <em data-effect=\"italics\">β</em> hoặc <em data-effect=\"italics\">ρ</em>, tô sáng “≠ 0” rồi nhấn ENTER</li> <li class=\"eng sub-en\">Leave the line for \"RegEq:\" blank</li><li class=\"vn sub-vi\">Để trống dòng “RegEq:”</li> <li class=\"eng sub-en\">Highlight Calculate and press ENTER.</li><li class=\"vn sub-vi\">Tô sáng Calculate rồi nhấn ENTER.</li> </ol><div class=\"os-figure\" id=\"linregttestscreens\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"linregttestscreens\"><span data-type=\"media\" id=\"id53013501\" data-alt=\"1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\"><button type=\"button\" aria-label=\"Click to enlarge image of 1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-3-6.webp\" src=\"assets/introductory-statistics-2e/img-12-3-6.vi.webp\" data-media-type=\"image/png\" alt=\"1. Image of calculator input screen for LinRegTTest with input matching the instructions above. 2.Image of corresponding output calculator output screen for LinRegTTest: Output screen shows: Line 1. LinRegTTest; Line 2. y = a + bx; Line 3. beta does not equal 0 and rho does not equal 0; Line 4. t = 2.657560155; Line 5. df = 9; Line 6. a = 173.513363; Line 7. b = 4.827394209; Line 8. s = 16.41237711; Line 9. r squared = .4396931104; Line 10. r = .663093591\" width=\"817\" height=\"576\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.14</span> </figcaption><figcaption class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.14</span></figcaption></figure></div> <p id=\"eip-640\" class=\"eng sub-en\">The output screen contains a lot of information. For now we will focus on a few items from the output, and will return later to the other items. <span data-type=\"newline\"><br></span>The second line says <em data-effect=\"italics\">y</em> = <em data-effect=\"italics\">a</em> + <em data-effect=\"italics\">bx</em>. Scroll down to find the values <em data-effect=\"italics\">a</em> = –173.513, and <em data-effect=\"italics\">b</em> = 4.8273; the equation of the best fit line is <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83<em data-effect=\"italics\">x</em> <span data-type=\"newline\"><br></span>The two items at the bottom are <em data-effect=\"italics\">r</em><sub>2</sub> = 0.43969 and <em data-effect=\"italics\">r</em> = 0.663. For now, just note where to find these values; we will discuss them in the next two sections. </p><p id=\"eip-640-vn\" class=\"vn sub-vi\">Màn hình kết quả có rất nhiều thông tin. Trước mắt, chúng ta sẽ tập trung vào một vài mục trong kết quả và sẽ quay lại các mục khác sau. <span data-type=\"newline\"><br></span>Dòng thứ hai ghi <em data-effect=\"italics\">y</em> = <em data-effect=\"italics\">a</em> + <em data-effect=\"italics\">bx</em>. Cuộn xuống để tìm các giá trị <em data-effect=\"italics\">a</em> = –173,513 và <em data-effect=\"italics\">b</em> = 4,8273; phương trình đường phù hợp nhất là <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83<em data-effect=\"italics\">x</em> <span data-type=\"newline\"><br></span>Hai mục ở cuối là <em data-effect=\"italics\">r</em><sub>2</sub> = 0,43969 và <em data-effect=\"italics\">r</em> = 0,663. Trước mắt, chỉ cần ghi nhớ vị trí của các giá trị này; chúng ta sẽ thảo luận về chúng trong hai mục tiếp theo.</p> <p id=\"eip-630\" class=\"eng sub-en\">Graphing the Scatterplot and Regression Line<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p id=\"eip-630-vn\" class=\"vn sub-vi\">Vẽ biểu đồ phân tán và đường hồi quy<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><ol id=\"eip-763\" type=\"1\"><li class=\"eng sub-en\">We are assuming your X data is already entered in list L1 and your Y data is in list L2</li><li class=\"vn sub-vi\">Giả sử dữ liệu X đã được nhập vào danh sách L1 và dữ liệu Y vào danh sách L2</li> <li class=\"eng sub-en\">Press 2nd STATPLOT ENTER to use Plot 1</li><li class=\"vn sub-vi\">Nhấn 2nd STATPLOT ENTER để sử dụng Plot 1</li> <li class=\"eng sub-en\">On the input screen for PLOT 1, highlight <strong>On</strong>, and press ENTER</li><li class=\"vn sub-vi\">Trên màn hình nhập liệu của PLOT 1, tô sáng <strong>Bật</strong> rồi nhấn ENTER</li> <li class=\"eng sub-en\">For TYPE: highlight the very first icon which is the scatterplot and press ENTER</li><li class=\"vn sub-vi\">Ở mục TYPE, tô sáng biểu tượng đầu tiên, tức biểu đồ phân tán, rồi nhấn ENTER</li> <li class=\"eng sub-en\">Indicate Xlist: L1 and Ylist: L2</li><li class=\"vn sub-vi\">Chỉ định Xlist: L1 và Ylist: L2</li> <li class=\"eng sub-en\">For Mark: it does not matter which symbol you highlight.</li><li class=\"vn sub-vi\">Ở mục Mark, bạn có thể tô sáng ký hiệu nào cũng được.</li> <li class=\"eng sub-en\"> Press the ZOOM key and then the number 9 (for menu item \"ZoomStat\") ; the calculator will fit the window to the data </li><li class=\"vn sub-vi\">Nhấn phím ZOOM, sau đó nhấn số 9 (ứng với mục trình đơn “ZoomStat”); máy tính sẽ tự điều chỉnh cửa sổ hiển thị cho phù hợp với dữ liệu</li> <li class=\"eng sub-en\"> To graph the best-fit line, press the \"Y=\" key and type the equation –173.5 + 4.83X into equation Y1. (The X key is immediately left of the STAT key). Press ZOOM 9 again to graph it. </li><li class=\"vn sub-vi\">Để vẽ đường phù hợp nhất, nhấn phím “Y=” rồi nhập phương trình –173,5 + 4,83X vào Y1. (Phím X nằm ngay bên trái phím STAT). Nhấn lại ZOOM 9 để vẽ đồ thị.</li> <li class=\"eng sub-en\">Optional: If you want to change the viewing window, press the WINDOW key. Enter your desired window using Xmin, Xmax, Ymin, Ymax</li><li class=\"vn sub-vi\">Tùy chọn: Nếu muốn thay đổi cửa sổ hiển thị, nhấn phím WINDOW. Nhập cửa sổ mong muốn bằng các giá trị Xmin, Xmax, Ymin, Ymax</li></ol></div></section>",
+      "paragraphs": [
+        {
+          "en": "Using the Linear Regression <code data-type=\"code\">T Test: LinRegTTest</code><span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "Sử dụng kiểm định hồi quy tuyến tính <code data-type=\"code\">t LinRegTTest</code><span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "Using the Linear Regression T Test: LinRegTTest",
+          "viClean": "Sử dụng kiểm định hồi quy tuyến tính t LinRegTTest"
+        },
+        {
+          "en": "The output screen contains a lot of information. For now we will focus on a few items from the output, and will return later to the other items.\n<span data-type=\"newline\"><br></span>The second line says <em data-effect=\"italics\">y</em> = <em data-effect=\"italics\">a</em> + <em data-effect=\"italics\">bx</em>. Scroll down to find the values <em data-effect=\"italics\">a</em> = –173.513, and <em data-effect=\"italics\">b</em> = 4.8273; the equation of the best fit line is <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83<em data-effect=\"italics\">x</em>\n<span data-type=\"newline\"><br></span>The two items at the bottom are <em data-effect=\"italics\">r</em><sub>2</sub> = 0.43969 and <em data-effect=\"italics\">r</em> = 0.663. For now, just note where to find these values; we will discuss them in the next two sections.",
+          "vi": "Màn hình kết quả có rất nhiều thông tin. Trước mắt, chúng ta sẽ tập trung vào một vài mục trong kết quả và sẽ quay lại các mục khác sau.\n<span data-type=\"newline\"><br></span>Dòng thứ hai ghi <em data-effect=\"italics\">y</em> = <em data-effect=\"italics\">a</em> + <em data-effect=\"italics\">bx</em>. Cuộn xuống để tìm các giá trị <em data-effect=\"italics\">a</em> = –173,513 và <em data-effect=\"italics\">b</em> = 4,8273; phương trình đường phù hợp nhất là <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83<em data-effect=\"italics\">x</em>\n<span data-type=\"newline\"><br></span>Hai mục ở cuối là <em data-effect=\"italics\">r</em><sub>2</sub> = 0,43969 và <em data-effect=\"italics\">r</em> = 0,663. Trước mắt, chỉ cần ghi nhớ vị trí của các giá trị này; chúng ta sẽ thảo luận về chúng trong hai mục tiếp theo.",
+          "enClean": "The output screen contains a lot of information. For now we will focus on a few items from the output, and will return later to the other items. The second line says y = a + bx. Scroll down to find the values a = –173.513, and b = 4.8273; the equation of the best fit line is ŷ = –173.51 + 4.83x The two items at the bottom are r2 = 0.43969 and r = 0.663. For now, just note where to find these values; we will discuss them in the next two sections.",
+          "viClean": "Màn hình kết quả có rất nhiều thông tin. Trước mắt, chúng ta sẽ tập trung vào một vài mục trong kết quả và sẽ quay lại các mục khác sau. Dòng thứ hai ghi y = a + bx. Cuộn xuống để tìm các giá trị a = –173,513 và b = 4,8273; phương trình đường thẳng phù hợp nhất là ŷ = –173,51 + 4,83x Hai mục ở cuối là r2 = 0,43969 và r = 0,663. Trước mắt, chỉ cần ghi nhớ vị trí của các giá trị này; chúng ta sẽ thảo luận về chúng trong hai mục tiếp theo."
+        },
+        {
+          "en": "Graphing the Scatterplot and Regression Line<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "Vẽ biểu đồ phân tán và đường hồi quy<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "Graphing the Scatterplot and Regression Line",
+          "viClean": "Vẽ biểu đồ phân tán và đường hồi quy"
+        }
+      ],
+      "items": [
+        {
+          "en": "In the STAT list editor, enter the X data in list L1 and the Y data in list L2, paired so that the corresponding (x,y) values are next to each other in the lists. (If a particular pair of values is repeated, enter it as many times as it appears in the data.)",
+          "vi": "Trong trình soạn thảo danh sách STAT, nhập dữ liệu X vào danh sách L1 và dữ liệu Y vào danh sách L2, ghép cặp sao cho các giá trị (x,y) tương ứng nằm cạnh nhau trong các danh sách. (Nếu một cặp giá trị cụ thể được lặp lại, hãy nhập cặp đó số lần đúng bằng số lần xuất hiện trong dữ liệu.)"
+        },
+        {
+          "en": "On the STAT TESTS menu, scroll down with the cursor to select the LinRegTTest. (Be careful to select LinRegTTest, as some calculators may also have a different item called LinRegTInt.)",
+          "vi": "Trong menu STAT TESTS, dùng con trỏ cuộn xuống và chọn LinRegTTest. (Hãy cẩn thận chọn LinRegTTest, vì một số máy tính cũng có thể có mục khác tên là LinRegTInt.)"
+        },
+        {
+          "en": "On the LinRegTTest input screen enter: Xlist: L1 ; Ylist: L2 ; Freq: 1",
+          "vi": "Trên màn hình nhập liệu LinRegTTest, nhập: Xlist: L1; Ylist: L2; Freq: 1"
+        },
+        {
+          "en": "On the next line, at the prompt β or ρ, highlight \"≠ 0\" and press ENTER",
+          "vi": "Ở dòng tiếp theo, tại lời nhắc β hoặc ρ, tô sáng “≠ 0” rồi nhấn ENTER"
+        },
+        {
+          "en": "Leave the line for \"RegEq:\" blank",
+          "vi": "Để trống dòng “RegEq:”"
+        },
+        {
+          "en": "Highlight Calculate and press ENTER.",
+          "vi": "Tô sáng Calculate rồi nhấn ENTER."
+        },
+        {
+          "en": "We are assuming your X data is already entered in list L1 and your Y data is in list L2",
+          "vi": "Giả sử dữ liệu X đã được nhập vào danh sách L1 và dữ liệu Y vào danh sách L2"
+        },
+        {
+          "en": "Press 2nd STATPLOT ENTER to use Plot 1",
+          "vi": "Nhấn 2nd STATPLOT ENTER để sử dụng Plot 1"
+        },
+        {
+          "en": "On the input screen for PLOT 1, highlight On, and press ENTER",
+          "vi": "Trên màn hình nhập liệu của PLOT 1, tô sáng Bật rồi nhấn ENTER"
+        },
+        {
+          "en": "For TYPE: highlight the very first icon which is the scatterplot and press ENTER",
+          "vi": "Ở mục TYPE, tô sáng biểu tượng đầu tiên, tức biểu đồ phân tán, rồi nhấn ENTER"
+        },
+        {
+          "en": "Indicate Xlist: L1 and Ylist: L2",
+          "vi": "Chỉ định Xlist: L1 và Ylist: L2"
+        },
+        {
+          "en": "For Mark: it does not matter which symbol you highlight.",
+          "vi": "Ở mục Mark, bạn có thể tô sáng ký hiệu nào cũng được."
+        },
+        {
+          "en": "Press the ZOOM key and then the number 9 (for menu item \"ZoomStat\") ; the calculator will fit the window to the data",
+          "vi": "Nhấn phím ZOOM, sau đó nhấn số 9 (ứng với mục trình đơn “ZoomStat”); máy tính sẽ tự điều chỉnh cửa sổ hiển thị cho phù hợp với dữ liệu"
+        },
+        {
+          "en": "To graph the best-fit line, press the \"Y=\" key and type the equation –173.5 + 4.83X into equation Y1. (The X key is immediately left of the STAT key). Press ZOOM 9 again to graph it.",
+          "vi": "Để vẽ đường phù hợp nhất, nhấn phím “Y=” rồi nhập phương trình –173,5 + 4,83X vào Y1. (Phím X nằm ngay bên trái phím STAT). Nhấn lại ZOOM 9 để vẽ đồ thị."
+        },
+        {
+          "en": "Optional: If you want to change the viewing window, press the WINDOW key. Enter your desired window using Xmin, Xmax, Ymin, Ymax",
+          "vi": "Tùy chọn: Nếu muốn thay đổi cửa sổ hiển thị, nhấn phím WINDOW. Nhập cửa sổ mong muốn bằng các giá trị Xmin, Xmax, Ymin, Ymax"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm135623232",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm70635232-vn\" class=\"vn\">Một cách khác để vẽ đường thẳng sau khi tạo biểu đồ phân tán là sử dụng LinRegTTest.</p><ol id=\"eip-idm46438656\" type=\"1\"> <li class=\"vn\">Hãy đảm bảo bạn đã tạo biểu đồ phân tán. Kiểm tra biểu đồ trên màn hình.</li> <li class=\"vn\">Mở LinRegTTest và nhập các danh sách.</li> <li class=\"vn\">Tại RegEq: nhấn VARS rồi dùng phím mũi tên chuyển sang Y-VARS. Nhấn 1 để chọn 1:Function. Nhấn 1 để chọn 1:Y1. Sau đó dùng phím mũi tên xuống đến Calculate và tính đường phù hợp nhất.</li> <li class=\"vn\">Nhấn Y = (bạn sẽ thấy phương trình hồi quy).</li> <li class=\"vn\">Nhấn GRAPH. Đường thẳng sẽ được vẽ.\"</li> </ol> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm70635232\" class=\"eng\">Another way to graph the line after you create a scatter plot is to use LinRegTTest. </p><ol id=\"eip-idm46438656\" type=\"1\"> <li class=\"eng\">Make sure you have done the scatter plot. Check it on your screen.</li> <li class=\"eng\">Go to LinRegTTest and enter the lists.</li> <li class=\"eng\">At RegEq: press VARS and arrow over to Y-VARS. Press 1 for 1:Function. Press 1 for 1:Y1. Then arrow down to Calculate and do the calculation for the line of best fit.</li> <li class=\"eng\">Press Y = (you will see the regression equation).</li> <li class=\"eng\">Press GRAPH. The line will be drawn.\" </li> </ol> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm70635232\" class=\"eng sub-en\">Another way to graph the line after you create a scatter plot is to use LinRegTTest. </p><p id=\"fs-idm70635232-vn\" class=\"vn sub-vi\">Một cách khác để vẽ đường thẳng sau khi tạo biểu đồ phân tán là sử dụng LinRegTTest.</p><ol id=\"eip-idm46438656\" type=\"1\"> <li class=\"eng sub-en\">Make sure you have done the scatter plot. Check it on your screen.</li><li class=\"vn sub-vi\">Hãy đảm bảo bạn đã tạo biểu đồ phân tán. Kiểm tra biểu đồ trên màn hình.</li> <li class=\"eng sub-en\">Go to LinRegTTest and enter the lists.</li><li class=\"vn sub-vi\">Mở LinRegTTest và nhập các danh sách.</li> <li class=\"eng sub-en\">At RegEq: press VARS and arrow over to Y-VARS. Press 1 for 1:Function. Press 1 for 1:Y1. Then arrow down to Calculate and do the calculation for the line of best fit.</li><li class=\"vn sub-vi\">Tại RegEq: nhấn VARS rồi dùng phím mũi tên chuyển sang Y-VARS. Nhấn 1 để chọn 1:Function. Nhấn 1 để chọn 1:Y1. Sau đó dùng phím mũi tên xuống đến Calculate và tính đường phù hợp nhất.</li> <li class=\"eng sub-en\">Press Y = (you will see the regression equation).</li><li class=\"vn sub-vi\">Nhấn Y = (bạn sẽ thấy phương trình hồi quy).</li> <li class=\"eng sub-en\">Press GRAPH. The line will be drawn.\" </li><li class=\"vn sub-vi\">Nhấn GRAPH. Đường thẳng sẽ được vẽ.\"</li> </ol> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Another way to graph the line after you create a scatter plot is to use LinRegTTest.",
+          "vi": "Một cách khác để vẽ đường thẳng sau khi tạo biểu đồ phân tán là sử dụng LinRegTTest.",
+          "enClean": "Another way to graph the line after you create a scatter plot is to use LinRegTTest.",
+          "viClean": "Một cách khác để vẽ đường thẳng sau khi tạo biểu đồ phân tán là sử dụng LinRegTTest."
+        }
+      ],
+      "items": [
+        {
+          "en": "Make sure you have done the scatter plot. Check it on your screen.",
+          "vi": "Hãy đảm bảo bạn đã tạo biểu đồ phân tán. Kiểm tra biểu đồ trên màn hình."
+        },
+        {
+          "en": "Go to LinRegTTest and enter the lists.",
+          "vi": "Mở LinRegTTest và nhập các danh sách."
+        },
+        {
+          "en": "At RegEq: press VARS and arrow over to Y-VARS. Press 1 for 1:Function. Press 1 for 1:Y1. Then arrow down to Calculate and do the calculation for the line of best fit.",
+          "vi": "Tại RegEq: nhấn VARS rồi dùng phím mũi tên chuyển sang Y-VARS. Nhấn 1 để chọn 1:Function. Nhấn 1 để chọn 1:Y1. Sau đó dùng phím mũi tên xuống đến Calculate và tính đường phù hợp nhất."
+        },
+        {
+          "en": "Press Y = (you will see the regression equation).",
+          "vi": "Nhấn Y = (bạn sẽ thấy phương trình hồi quy)."
+        },
+        {
+          "en": "Press GRAPH. The line will be drawn.\"",
+          "vi": "Nhấn GRAPH. Đường thẳng sẽ được vẽ.\""
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "The Correlation Coefficient <em data-effect=\"italics\">r</em>",
+      "vi": "Hệ số tương quan <em data-effect=\"italics\">r</em>",
+      "enClean": "The Correlation Coefficient r",
+      "viClean": "Hệ số tương quan r"
+    },
+    {
+      "id": "element-12345",
+      "type": "paragraph",
+      "en": "Besides looking at the scatter plot and seeing that a line seems reasonable, how can you tell if the line is a good predictor? Use the correlation coefficient as another indicator (besides the scatterplot) of the strength of the relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>.",
+      "vi": "Ngoài việc xem biểu đồ phân tán và nhận thấy rằng một đường thẳng có vẻ phù hợp, làm thế nào để biết đường thẳng đó có khả năng dự đoán tốt hay không? Hãy dùng hệ số tương quan như một chỉ báo khác (bên cạnh biểu đồ phân tán) về mức độ chặt chẽ của mối quan hệ giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>.",
+      "enClean": "Besides looking at the scatter plot and seeing that a line seems reasonable, how can you tell if the line is a good predictor? Use the correlation coefficient as another indicator (besides the scatterplot) of the strength of the relationship between x and y.",
+      "viClean": "Ngoài việc xem biểu đồ phân tán và nhận thấy rằng một đường thẳng có vẻ phù hợp, làm thế nào để biết đường thẳng đó có khả năng dự đoán tốt hay không? Hãy dùng hệ số tương quan như một chỉ báo khác (bên cạnh biểu đồ phân tán) về mức độ chặt chẽ của mối quan hệ giữa x và y."
+    },
+    {
+      "id": "eip-357",
+      "type": "paragraph",
+      "en": "The <strong>correlation coefficient, <em data-effect=\"italics\">r</em>, </strong> developed by Karl Pearson in the early 1900s, is numerical and provides a measure of strength and direction of the linear association between the independent variable <em data-effect=\"italics\">x</em> and the dependent variable <em data-effect=\"italics\">y</em>.",
+      "vi": "<strong>Hệ số tương quan, <em data-effect=\"italics\">r</em>, </strong> do Karl Pearson phát triển vào đầu những năm 1900, là một đại lượng số đo mức độ chặt chẽ và chiều hướng của mối liên hệ tuyến tính giữa biến số độc lập <em data-effect=\"italics\">x</em> và biến số phụ thuộc <em data-effect=\"italics\">y</em>.",
+      "enClean": "The correlation coefficient, r, developed by Karl Pearson in the early 1900s, is numerical and provides a measure of strength and direction of the linear association between the independent variable x and the dependent variable y.",
+      "viClean": "Hệ số tương quan, r, do Karl Pearson phát triển vào đầu những năm 1900, là một đại lượng số đo mức độ chặt chẽ và chiều hướng của mối liên hệ tuyến tính giữa biến số độc lập x và biến số phụ thuộc y."
+    },
+    {
+      "id": "eip-344",
+      "type": "paragraph",
+      "en": "The correlation coefficient is calculated as",
+      "vi": "Hệ số tương quan được tính như sau",
+      "enClean": "The correlation coefficient is calculated as",
+      "viClean": "Hệ số tương quan được tính như sau"
+    },
+    {
+      "id": "element-363",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">n</em> = the number of data points.",
+      "vi": "Trong đó <em data-effect=\"italics\">n</em> = số điểm dữ liệu.",
+      "enClean": "where n = the number of data points.",
+      "viClean": "Trong đó n = số điểm dữ liệu."
+    },
+    {
+      "id": "element-447",
+      "type": "paragraph",
+      "en": "If you suspect a linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>, then <em data-effect=\"italics\">r</em> can measure how strong the linear relationship is.",
+      "vi": "Nếu bạn cho rằng có mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>, thì <em data-effect=\"italics\">r</em> có thể đo mức độ chặt chẽ của mối quan hệ tuyến tính đó.",
+      "enClean": "If you suspect a linear relationship between x and y, then r can measure how strong the linear relationship is.",
+      "viClean": "Nếu bạn cho rằng có mối quan hệ tuyến tính giữa x và y, thì r có thể đo mức độ chặt chẽ của mối quan hệ tuyến tính đó."
+    },
+    {
+      "id": "fs-idm19432640",
+      "type": "paragraph",
+      "en": "What the VALUE of <em data-effect=\"italics\">r</em> tells us:",
+      "vi": "Giá trị của <em data-effect=\"italics\">r</em> cho chúng ta biết điều gì:",
+      "enClean": "What the VALUE of r tells us:",
+      "viClean": "Giá trị của r cho chúng ta biết điều gì:"
+    },
+    {
+      "id": "eip-828",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-828\" class=\"reader-content-list\"><li class=\"vn\">Giá trị của <em data-effect=\"italics\">r</em> luôn nằm trong khoảng từ –1 đến +1: –1 ≤ <em data-effect=\"italics\">r</em> ≤ 1.</li> <li class=\"vn\">Độ lớn của hệ số tương quan <em data-effect=\"italics\">r</em> cho biết mức độ mạnh yếu của mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>. Giá trị <em data-effect=\"italics\">r</em> gần –1 hoặc +1 cho thấy mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> mạnh hơn.</li> <li class=\"vn\">Nếu <em data-effect=\"italics\">r</em> = 0 thì có khả năng không có tương quan tuyến tính. Tuy nhiên, cần xem biểu đồ phân tán, vì dữ liệu có dạng cong hoặc nằm ngang có thể có hệ số tương quan bằng 0.</li> <li class=\"vn\">Nếu <em data-effect=\"italics\">r</em> = 1 thì có tương quan dương hoàn hảo. Nếu <em data-effect=\"italics\">r</em> = –1 thì có tương quan âm hoàn hảo. Trong cả hai trường hợp, tất cả các điểm dữ liệu ban đầu đều nằm trên một đường thẳng. Dĩ nhiên, trong thực tế, điều này thường không xảy ra.</li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-828\" class=\"reader-content-list\"><li class=\"eng\">The value of <em data-effect=\"italics\">r</em> is always between –1 and +1: –1 ≤ <em data-effect=\"italics\">r</em> ≤ 1.</li> <li class=\"eng\">The size of the correlation <em data-effect=\"italics\">r</em> indicates the strength of the linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>. Values of <em data-effect=\"italics\">r</em> close to –1 or to +1 indicate a stronger linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>.</li> <li class=\"eng\">If <em data-effect=\"italics\">r</em> = 0 there is likely no linear correlation. It is important to view the scatterplot, however, because data that exhibit a curved or horizontal pattern may have a correlation of 0.</li> <li class=\"eng\">If <em data-effect=\"italics\">r</em> = 1, there is perfect positive correlation. If <em data-effect=\"italics\">r</em> = –1, there is perfect negative correlation. In both these cases, all of the original data points lie on a straight line. Of course,in the real world, this will not generally happen.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-828\" class=\"reader-content-list\"><li class=\"eng sub-en\">The value of <em data-effect=\"italics\">r</em> is always between –1 and +1: –1 ≤ <em data-effect=\"italics\">r</em> ≤ 1.</li><li class=\"vn sub-vi\">Giá trị của <em data-effect=\"italics\">r</em> luôn nằm trong khoảng từ –1 đến +1: –1 ≤ <em data-effect=\"italics\">r</em> ≤ 1.</li> <li class=\"eng sub-en\">The size of the correlation <em data-effect=\"italics\">r</em> indicates the strength of the linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>. Values of <em data-effect=\"italics\">r</em> close to –1 or to +1 indicate a stronger linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>.</li><li class=\"vn sub-vi\">Độ lớn của hệ số tương quan <em data-effect=\"italics\">r</em> cho biết mức độ mạnh yếu của mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>. Giá trị <em data-effect=\"italics\">r</em> gần –1 hoặc +1 cho thấy mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> mạnh hơn.</li> <li class=\"eng sub-en\">If <em data-effect=\"italics\">r</em> = 0 there is likely no linear correlation. It is important to view the scatterplot, however, because data that exhibit a curved or horizontal pattern may have a correlation of 0.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">r</em> = 0 thì có khả năng không có tương quan tuyến tính. Tuy nhiên, cần xem biểu đồ phân tán, vì dữ liệu có dạng cong hoặc nằm ngang có thể có hệ số tương quan bằng 0.</li> <li class=\"eng sub-en\">If <em data-effect=\"italics\">r</em> = 1, there is perfect positive correlation. If <em data-effect=\"italics\">r</em> = –1, there is perfect negative correlation. In both these cases, all of the original data points lie on a straight line. Of course,in the real world, this will not generally happen.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">r</em> = 1 thì có tương quan dương hoàn hảo. Nếu <em data-effect=\"italics\">r</em> = –1 thì có tương quan âm hoàn hảo. Trong cả hai trường hợp, tất cả các điểm dữ liệu ban đầu đều nằm trên một đường thẳng. Dĩ nhiên, trong thực tế, điều này thường không xảy ra.</li> </ul>",
+      "items": [
+        {
+          "en": "The value of r is always between –1 and +1: –1 ≤ r ≤ 1.",
+          "vi": "Giá trị của r luôn nằm trong khoảng từ –1 đến +1: –1 ≤ r ≤ 1."
+        },
+        {
+          "en": "The size of the correlation r indicates the strength of the linear relationship between x and y. Values of r close to –1 or to +1 indicate a stronger linear relationship between x and y.",
+          "vi": "Độ lớn của hệ số tương quan r cho biết mức độ mạnh yếu của mối quan hệ tuyến tính giữa x và y. Giá trị r gần –1 hoặc +1 cho thấy mối quan hệ tuyến tính giữa x và y mạnh hơn."
+        },
+        {
+          "en": "If r = 0 there is likely no linear correlation. It is important to view the scatterplot, however, because data that exhibit a curved or horizontal pattern may have a correlation of 0.",
+          "vi": "Nếu r = 0 thì có khả năng không có tương quan tuyến tính. Tuy nhiên, cần xem biểu đồ phân tán, vì dữ liệu có dạng cong hoặc nằm ngang có thể có hệ số tương quan bằng 0."
+        },
+        {
+          "en": "If r = 1, there is perfect positive correlation. If r = –1, there is perfect negative correlation. In both these cases, all of the original data points lie on a straight line. Of course,in the real world, this will not generally happen.",
+          "vi": "Nếu r = 1 thì có tương quan dương hoàn hảo. Nếu r = –1 thì có tương quan âm hoàn hảo. Trong cả hai trường hợp, tất cả các điểm dữ liệu ban đầu đều nằm trên một đường thẳng. Dĩ nhiên, trong thực tế, điều này thường không xảy ra."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp154948544",
+      "type": "paragraph",
+      "en": "What the SIGN of <em data-effect=\"italics\">r</em> tells us",
+      "vi": "Dấu của <em data-effect=\"italics\">r</em> cho chúng ta biết điều gì",
+      "enClean": "What the SIGN of r tells us",
+      "viClean": "Dấu của r cho chúng ta biết điều gì"
+    },
+    {
+      "id": "eip-269",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-269\" class=\"reader-content-list\"><li class=\"vn\">Giá trị dương của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng thì <em data-effect=\"italics\">y</em> có xu hướng tăng, còn khi <em data-effect=\"italics\">x</em> giảm thì <em data-effect=\"italics\">y</em> có xu hướng giảm <strong>(tương quan dương)</strong>.</li> <li class=\"vn\">Giá trị âm của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng thì <em data-effect=\"italics\">y</em> có xu hướng giảm, còn khi <em data-effect=\"italics\">x</em> giảm thì <em data-effect=\"italics\">y</em> có xu hướng tăng <strong>(tương quan âm)</strong>.</li> <li class=\"vn\">Dấu của <em data-effect=\"italics\">r</em> giống với dấu của hệ số góc <em data-effect=\"italics\">b</em> của đường phù hợp nhất.</li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-269\" class=\"reader-content-list\"><li class=\"eng\">A positive value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to increase and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to decrease <strong>(positive correlation)</strong>.</li> <li class=\"eng\">A negative value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to decrease and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to increase <strong>(negative correlation)</strong>.</li> <li class=\"eng\">The sign of <em data-effect=\"italics\">r</em> is the same as the sign of the slope, <em data-effect=\"italics\">b</em>, of the best-fit line.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-269\" class=\"reader-content-list\"><li class=\"eng sub-en\">A positive value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to increase and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to decrease <strong>(positive correlation)</strong>.</li><li class=\"vn sub-vi\">Giá trị dương của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng thì <em data-effect=\"italics\">y</em> có xu hướng tăng, còn khi <em data-effect=\"italics\">x</em> giảm thì <em data-effect=\"italics\">y</em> có xu hướng giảm <strong>(tương quan dương)</strong>.</li> <li class=\"eng sub-en\">A negative value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to decrease and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to increase <strong>(negative correlation)</strong>.</li><li class=\"vn sub-vi\">Giá trị âm của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng thì <em data-effect=\"italics\">y</em> có xu hướng giảm, còn khi <em data-effect=\"italics\">x</em> giảm thì <em data-effect=\"italics\">y</em> có xu hướng tăng <strong>(tương quan âm)</strong>.</li> <li class=\"eng sub-en\">The sign of <em data-effect=\"italics\">r</em> is the same as the sign of the slope, <em data-effect=\"italics\">b</em>, of the best-fit line.</li><li class=\"vn sub-vi\">Dấu của <em data-effect=\"italics\">r</em> giống với dấu của hệ số góc <em data-effect=\"italics\">b</em> của đường phù hợp nhất.</li> </ul>",
+      "items": [
+        {
+          "en": "A positive value of r means that when x increases, y tends to increase and when x decreases, y tends to decrease (positive correlation).",
+          "vi": "Giá trị dương của r có nghĩa là khi x tăng thì y có xu hướng tăng, còn khi x giảm thì y có xu hướng giảm (tương quan dương)."
+        },
+        {
+          "en": "A negative value of r means that when x increases, y tends to decrease and when x decreases, y tends to increase (negative correlation).",
+          "vi": "Giá trị âm của r có nghĩa là khi x tăng thì y có xu hướng giảm, còn khi x giảm thì y có xu hướng tăng (tương quan âm)."
+        },
+        {
+          "en": "The sign of r is the same as the sign of the slope, b, of the best-fit line.",
+          "vi": "Dấu của r giống với dấu của hệ số góc b của đường phù hợp nhất."
+        }
+      ]
+    },
+    {
+      "id": "eip-131",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> Strong correlation does not suggest that <em data-effect=\"italics\">x</em> causes <em data-effect=\"italics\">y</em> or <em data-effect=\"italics\">y</em> causes <em data-effect=\"italics\">x</em>. We say <strong>\"correlation does not imply causation.\"</strong> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> Strong correlation does not suggest that <em data-effect=\"italics\">x</em> causes <em data-effect=\"italics\">y</em> or <em data-effect=\"italics\">y</em> causes <em data-effect=\"italics\">x</em>. We say <strong>\"correlation does not imply causation.\"</strong> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> Strong correlation does not suggest that <em data-effect=\"italics\">x</em> causes <em data-effect=\"italics\">y</em> or <em data-effect=\"italics\">y</em> causes <em data-effect=\"italics\">x</em>. We say <strong>\"correlation does not imply causation.\"</strong> </div></section>",
+      "paragraphs": []
+    },
+    {
+      "id": "linrgs_facts_pics",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-3-7.vi.webp",
+      "number": "12.15",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "(a) Biểu đồ phân tán thể hiện dữ liệu có tương quan dương. 0 < r < 1 (b) Biểu đồ phân tán thể hiện dữ liệu có tương quan âm. –1 < r < 0 (c) Biểu đồ phân tán thể hiện dữ liệu không có tương quan. r = 0",
+      "captionEn": "(a) A scatter plot showing data with a positive correlation. 0 < r < 1 (b) A scatter plot showing data with a negative correlation. –1 < r < 0 (c) A scatter plot showing data with zero correlation. r = 0"
+    },
+    {
+      "id": "eip-696",
+      "type": "paragraph",
+      "en": "The formula for <em data-effect=\"italics\">r</em> looks formidable. However, computer spreadsheets, statistical software, and many calculators can quickly calculate <em data-effect=\"italics\">r</em>. The correlation coefficient <em data-effect=\"italics\">r</em> is the bottom item in the output screens for the LinRegTTest on the TI-83, TI-83+, or TI-84+ calculator (see previous section for instructions).",
+      "vi": "Công thức tính <em data-effect=\"italics\">r</em> trông khá phức tạp. Tuy nhiên, bảng tính máy tính, phần mềm thống kê và nhiều loại máy tính cầm tay có thể nhanh chóng tính được <em data-effect=\"italics\">r</em>. Hệ số tương quan <em data-effect=\"italics\">r</em> là giá trị ở dòng cuối trong màn hình kết quả của LinRegTTest trên máy tính TI-83, TI-83+ hoặc TI-84+ (xem phần trước để biết hướng dẫn).",
+      "enClean": "The formula for r looks formidable. However, computer spreadsheets, statistical software, and many calculators can quickly calculate r. The correlation coefficient r is the bottom item in the output screens for the LinRegTTest on the TI-83, TI-83+, or TI-84+ calculator (see previous section for instructions).",
+      "viClean": "Công thức tính r trông khá phức tạp. Tuy nhiên, bảng tính máy tính, phần mềm thống kê và nhiều loại máy tính cầm tay có thể nhanh chóng tính được r. Hệ số tương quan r là giá trị ở dòng cuối trong màn hình kết quả của LinRegTTest trên máy tính TI-83, TI-83+ hoặc TI-84+ (xem phần trước để biết hướng dẫn)."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "The Coefficient of Determination",
+      "vi": "Hệ số xác định",
+      "enClean": "The Coefficient of Determination",
+      "viClean": "Hệ số xác định"
+    },
+    {
+      "id": "eip-458",
+      "type": "paragraph",
+      "en": "<strong>The variable <em data-effect=\"italics\">r</em><sup>2</sup> is called the</strong> <span data-type=\"term\" id=\"term-00007\" group-by=\"c\">coefficient of determination</span> and is the square of the correlation coefficient, but is usually stated as a percent, rather than in decimal form. It has an interpretation in the context of the data:",
+      "vi": "<strong>Biến số <em data-effect=\"italics\">r</em><sup>2</sup> được gọi là</strong> <span data-type=\"term\" id=\"term-00007\" group-by=\"c\">hệ số xác định</span> và là bình phương của hệ số tương quan; tuy nhiên, hệ số này thường được biểu thị dưới dạng phần trăm thay vì số thập phân. Hệ số này có cách diễn giải trong ngữ cảnh của dữ liệu như sau:",
+      "enClean": "The variable r2 is called the coefficient of determination and is the square of the correlation coefficient, but is usually stated as a percent, rather than in decimal form. It has an interpretation in the context of the data:",
+      "viClean": "Biến số r2 được gọi là hệ số xác định và là bình phương của hệ số tương quan; tuy nhiên, hệ số này thường được biểu thị dưới dạng phần trăm thay vì số thập phân. Hệ số này có cách diễn giải trong ngữ cảnh của dữ liệu như sau:"
+    },
+    {
+      "id": "eip-728",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-728\" class=\"reader-content-list\"><li class=\"vn\"><math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, khi được biểu thị dưới dạng phần trăm, thể hiện tỷ lệ phần trăm sự biến thiên của biến phụ thuộc (được dự đoán) <em data-effect=\"italics\">y</em> có thể được giải thích bởi sự biến thiên của biến độc lập (biến giải thích) <em data-effect=\"italics\">x</em> thông qua đường hồi quy (đường phù hợp nhất).</li> <li class=\"vn\">1 – <math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, khi được biểu thị dưới dạng phần trăm, thể hiện tỷ lệ phần trăm sự biến thiên của <em data-effect=\"italics\">y</em> KHÔNG được giải thích bởi sự biến thiên của <em data-effect=\"italics\">x</em> thông qua đường hồi quy. Có thể hình dung điều này qua mức độ phân tán của các điểm dữ liệu quan sát quanh đường hồi quy.</li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-728\" class=\"reader-content-list\"><li class=\"eng\"><math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, when expressed as a percent, represents the percent of variation in the dependent (predicted) variable <em data-effect=\"italics\">y</em> that can be explained by variation in the independent (explanatory) variable <em data-effect=\"italics\">x</em> using the regression (best-fit) line.</li> <li class=\"eng\">1 – <math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, when expressed as a percentage, represents the percent of variation in <em data-effect=\"italics\">y</em> that is NOT explained by variation in <em data-effect=\"italics\">x</em> using the regression line. This can be seen as the scattering of the observed data points about the regression line.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-728\" class=\"reader-content-list\"><li class=\"eng sub-en\"><math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, when expressed as a percent, represents the percent of variation in the dependent (predicted) variable <em data-effect=\"italics\">y</em> that can be explained by variation in the independent (explanatory) variable <em data-effect=\"italics\">x</em> using the regression (best-fit) line.</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, khi được biểu thị dưới dạng phần trăm, thể hiện tỷ lệ phần trăm sự biến thiên của biến phụ thuộc (được dự đoán) <em data-effect=\"italics\">y</em> có thể được giải thích bởi sự biến thiên của biến độc lập (biến giải thích) <em data-effect=\"italics\">x</em> thông qua đường hồi quy (đường phù hợp nhất).</li> <li class=\"eng sub-en\">1 – <math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, when expressed as a percentage, represents the percent of variation in <em data-effect=\"italics\">y</em> that is NOT explained by variation in <em data-effect=\"italics\">x</em> using the regression line. This can be seen as the scattering of the observed data points about the regression line.</li><li class=\"vn sub-vi\">1 – <math display=\"inline\"><mrow><msup><mi>r</mi><mn>2</mn></msup></mrow></math>, khi được biểu thị dưới dạng phần trăm, thể hiện tỷ lệ phần trăm sự biến thiên của <em data-effect=\"italics\">y</em> KHÔNG được giải thích bởi sự biến thiên của <em data-effect=\"italics\">x</em> thông qua đường hồi quy. Có thể hình dung điều này qua mức độ phân tán của các điểm dữ liệu quan sát quanh đường hồi quy.</li> </ul>",
+      "items": [
+        {
+          "en": "r2, when expressed as a percent, represents the percent of variation in the dependent (predicted) variable y that can be explained by variation in the independent (explanatory) variable x using the regression (best-fit) line.",
+          "vi": "r2, khi được biểu thị dưới dạng phần trăm, thể hiện tỷ lệ phần trăm sự biến thiên của biến phụ thuộc (được dự đoán) y có thể được giải thích bởi sự biến thiên của biến độc lập (biến giải thích) x thông qua đường hồi quy (đường phù hợp nhất)."
+        },
+        {
+          "en": "1 – r2, when expressed as a percentage, represents the percent of variation in y that is NOT explained by variation in x using the regression line. This can be seen as the scattering of the observed data points about the regression line.",
+          "vi": "1 – r2, khi được biểu thị dưới dạng phần trăm, thể hiện tỷ lệ phần trăm sự biến thiên của y KHÔNG được giải thích bởi sự biến thiên của x thông qua đường hồi quy. Có thể hình dung điều này qua mức độ phân tán của các điểm dữ liệu quan sát quanh đường hồi quy."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp19642608",
+      "type": "paragraph",
+      "en": "Consider the <a href=\"#element-22\" aria-label=\"Go to third exam/final exam example\">third exam/final exam example</a> introduced in the previous section<span data-type=\"newline\"><br></span>",
+      "vi": "Xét <a href=\"#element-22\" aria-label=\"Go to third exam/final exam example\">ví dụ về bài thi thứ ba và bài thi cuối kỳ</a> được giới thiệu trong phần trước<span data-type=\"newline\"><br></span>",
+      "enClean": "Consider the third exam/final exam example introduced in the previous section",
+      "viClean": "Xét ví dụ về bài thi thứ ba và bài thi cuối kỳ được giới thiệu trong phần trước"
+    },
+    {
+      "id": "eip-624",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-624\" class=\"reader-content-list\"> <li class=\"vn\">Đường phù hợp nhất là: <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83x</li> <li class=\"vn\">Hệ số tương quan là <em data-effect=\"italics\">r</em> = 0,6631</li> <li class=\"vn\">Hệ số xác định là <em data-effect=\"italics\">r</em><sup>2</sup> = 0,6631<sup>²</sup> = 0,4397</li> <li class=\"vn\"><strong>Diễn giải <em data-effect=\"italics\">r</em><sup>2</sup> trong bối cảnh ví dụ này:</strong></li> <li class=\"vn\">Khoảng 44% sự biến thiên (0,4397 xấp xỉ bằng 0,44) trong điểm thi cuối kỳ có thể được giải thích bằng sự biến thiên của điểm bài thi thứ ba, khi sử dụng đường phù hợp nhất.</li> <li class=\"vn\">Do đó, khoảng 56% sự biến thiên (1 – 0,44 = 0,56) trong điểm thi cuối kỳ KHÔNG thể được giải thích bằng sự biến thiên của điểm thi lần thứ ba, khi sử dụng đường phù hợp nhất. (Điều này thể hiện qua sự phân tán của các điểm quanh đường thẳng.)</li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-624\" class=\"reader-content-list\"> <li class=\"eng\">The line of best fit is: <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83x</li> <li class=\"eng\">The correlation coefficient is <em data-effect=\"italics\">r</em> = 0.6631</li> <li class=\"eng\">The coefficient of determination is <em data-effect=\"italics\">r</em><sup>2</sup> = 0.6631<sup>2</sup> = 0.4397</li> <li class=\"eng\"><strong>Interpretation of <em data-effect=\"italics\">r</em><sup>2</sup> in the context of this example:</strong></li> <li class=\"eng\">Approximately 44% of the variation (0.4397 is approximately 0.44) in the final-exam grades can be explained by the variation in the grades on the third exam, using the best-fit regression line.</li> <li class=\"eng\">Therefore, approximately 56% of the variation (1 – 0.44 = 0.56) in the final exam grades can NOT be explained by the variation in the grades on the third exam, using the best-fit regression line. (This is seen as the scattering of the points about the line.)</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-624\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The line of best fit is: <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83x</li><li class=\"vn sub-vi\">Đường phù hợp nhất là: <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83x</li> <li class=\"eng sub-en\">The correlation coefficient is <em data-effect=\"italics\">r</em> = 0.6631</li><li class=\"vn sub-vi\">Hệ số tương quan là <em data-effect=\"italics\">r</em> = 0,6631</li> <li class=\"eng sub-en\">The coefficient of determination is <em data-effect=\"italics\">r</em><sup>2</sup> = 0.6631<sup>2</sup> = 0.4397</li><li class=\"vn sub-vi\">Hệ số xác định là <em data-effect=\"italics\">r</em><sup>2</sup> = 0,6631<sup>²</sup> = 0,4397</li> <li class=\"eng sub-en\"><strong>Interpretation of <em data-effect=\"italics\">r</em><sup>2</sup> in the context of this example:</strong></li><li class=\"vn sub-vi\"><strong>Diễn giải <em data-effect=\"italics\">r</em><sup>2</sup> trong bối cảnh ví dụ này:</strong></li> <li class=\"eng sub-en\">Approximately 44% of the variation (0.4397 is approximately 0.44) in the final-exam grades can be explained by the variation in the grades on the third exam, using the best-fit regression line.</li><li class=\"vn sub-vi\">Khoảng 44% sự biến thiên (0,4397 xấp xỉ bằng 0,44) trong điểm thi cuối kỳ có thể được giải thích bằng sự biến thiên của điểm bài thi thứ ba, khi sử dụng đường phù hợp nhất.</li> <li class=\"eng sub-en\">Therefore, approximately 56% of the variation (1 – 0.44 = 0.56) in the final exam grades can NOT be explained by the variation in the grades on the third exam, using the best-fit regression line. (This is seen as the scattering of the points about the line.)</li><li class=\"vn sub-vi\">Do đó, khoảng 56% sự biến thiên (1 – 0,44 = 0,56) trong điểm thi cuối kỳ KHÔNG thể được giải thích bằng sự biến thiên của điểm thi lần thứ ba, khi sử dụng đường phù hợp nhất. (Điều này thể hiện qua sự phân tán của các điểm quanh đường thẳng.)</li> </ul>",
+      "items": [
+        {
+          "en": "The line of best fit is: ŷ = –173.51 + 4.83x",
+          "vi": "Đường phù hợp nhất là: ŷ = –173,51 + 4,83x"
+        },
+        {
+          "en": "The correlation coefficient is r = 0.6631",
+          "vi": "Hệ số tương quan là r = 0,6631"
+        },
+        {
+          "en": "The coefficient of determination is r2 = 0.66312 = 0.4397",
+          "vi": "Hệ số xác định là r2 = 0,6631² = 0,4397"
+        },
+        {
+          "en": "Interpretation of r2 in the context of this example:",
+          "vi": "Diễn giải r2 trong bối cảnh ví dụ này:"
+        },
+        {
+          "en": "Approximately 44% of the variation (0.4397 is approximately 0.44) in the final-exam grades can be explained by the variation in the grades on the third exam, using the best-fit regression line.",
+          "vi": "Khoảng 44% sự biến thiên (0,4397 xấp xỉ bằng 0,44) trong điểm thi cuối kỳ có thể được giải thích bằng sự biến thiên của điểm bài thi thứ ba, khi sử dụng đường phù hợp nhất."
+        },
+        {
+          "en": "Therefore, approximately 56% of the variation (1 – 0.44 = 0.56) in the final exam grades can NOT be explained by the variation in the grades on the third exam, using the best-fit regression line. (This is seen as the scattering of the points about the line.)",
+          "vi": "Do đó, khoảng 56% sự biến thiên (1 – 0,44 = 0,56) trong điểm thi cuối kỳ KHÔNG thể được giải thích bằng sự biến thiên của điểm thi lần thứ ba, khi sử dụng đường phù hợp nhất. (Điều này thể hiện qua sự phân tán của các điểm quanh đường thẳng.)"
+        }
+      ]
+    }
+  ]
+}

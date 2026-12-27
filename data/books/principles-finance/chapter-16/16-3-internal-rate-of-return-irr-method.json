@@ -1,0 +1,812 @@
+{
+  "slug": "16-3-internal-rate-of-return-irr-method",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-16",
+  "titleVi": "16.3 Phương pháp tỷ suất hoàn vốn nội bộ",
+  "totalBlocks": 22,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">16.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Internal Rate of Return (IRR) Method</span>",
+      "vi": "<span class=\"os-number\">16.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương pháp tỷ suất hoàn vốn nội bộ (IRR)</span>",
+      "enClean": "16.3 Internal Rate of Return (IRR) Method",
+      "viClean": "16.3 Phương pháp tỷ suất hoàn vốn nội bộ (IRR)"
+    },
+    {
+      "id": "page_d3625624-4efc-4379-a4cc-8a69f7e32e1c_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">16.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Internal Rate of Return (IRR) Method</span>",
+      "vi": "<span class=\"os-number\">16.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương pháp tỷ suất hoàn vốn nội bộ (IRR)</span>",
+      "enClean": "16.3 Internal Rate of Return (IRR) Method",
+      "viClean": "16.3 Phương pháp tỷ suất hoàn vốn nội bộ (IRR)"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Define internal rate of return (IRR).",
+          "vi": "Định nghĩa tỷ suất hoàn vốn nội bộ (IRR)."
+        },
+        {
+          "en": "Calculate internal rate of return.",
+          "vi": "Tính tỷ suất hoàn vốn nội bộ."
+        },
+        {
+          "en": "List advantages and disadvantages of using the internal rate of return method.",
+          "vi": "Liệt kê những ưu điểm và nhược điểm của việc sử dụng phương pháp tỷ suất hoàn vốn nội bộ."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Internal Rate of Return (IRR) Calculation",
+      "vi": "Tính tỷ suất hoàn vốn nội bộ (IRR)",
+      "enClean": "Internal Rate of Return (IRR) Calculation",
+      "viClean": "Tính tỷ suất hoàn vốn nội bộ (IRR)"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "The <span data-type=\"term\" id=\"term-00001\" group-by=\"i\">internal rate of return (IRR)</span> is the discount rate that sets the present value of the cash inflows equal to the present value of the cash outflows. In considering whether Sam’s Sporting Goods should purchase the embroidery machine, the IRR method approaches the time value of money problem from a slightly different angle. Instead of using the company’s cost of attracting funds for the discount rate and solving for NPV, as we did in the first NPV equation, we set NPV equal to zero and solve for the discount rate to find the IRR:",
+      "vi": "<span data-type=\"term\" id=\"term-00001\" group-by=\"i\">Tỷ suất hoàn vốn nội bộ (IRR)</span> là lãi suất chiết khấu khiến giá trị hiện tại của các dòng tiền vào bằng giá trị hiện tại của các dòng tiền ra. Khi xem xét liệu Sam’s Sporting Goods có nên mua máy thêu hay không, phương pháp IRR tiếp cận bài toán giá trị thời gian của tiền theo một góc độ hơi khác. Thay vì sử dụng chi phí huy động vốn của công ty làm lãi suất chiết khấu rồi tính NPV như trong phương trình NPV đầu tiên, chúng ta đặt NPV bằng không và giải tìm lãi suất chiết khấu để xác định IRR:",
+      "enClean": "The internal rate of return (IRR) is the discount rate that sets the present value of the cash inflows equal to the present value of the cash outflows. In considering whether Sam’s Sporting Goods should purchase the embroidery machine, the IRR method approaches the time value of money problem from a slightly different angle. Instead of using the company’s cost of attracting funds for the discount rate and solving for NPV, as we did in the first NPV equation, we set NPV equal to zero and solve for the discount rate to find the IRR:",
+      "viClean": "Tỷ suất hoàn vốn nội bộ (IRR) là lãi suất chiết khấu khiến giá trị hiện tại của các dòng tiền vào bằng giá trị hiện tại của các dòng tiền ra. Khi xem xét liệu Sam’s Sporting Goods có nên mua máy thêu hay không, phương pháp IRR tiếp cận bài toán giá trị thời gian của tiền theo một góc độ hơi khác. Thay vì sử dụng chi phí huy động vốn của công ty làm lãi suất chiết khấu rồi tính NPV như trong phương trình NPV đầu tiên, chúng ta đặt NPV bằng không và giải tìm lãi suất chiết khấu để xác định IRR:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>NPV</mi><mo>=</mo><mfrac><mrow><mo>$</mo><mn>2,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>1</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mo>$</mo><mn>4,000</mn></mrow><mrow><mo>(</mo><msup><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi><mo>)</mo></mrow><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>3</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>4</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>5</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>6</mn></msup></mfrac><mo>-</mo><mo>$</mo><mn>16,000</mn><mo>=</mo><mn>0</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(16.3)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>NPV</mtext><mo>=</mo><mfrac><mrow><mn>2.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>1</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mn>4.000</mn><mtext>&#xA0;USD</mtext></mrow><mrow><mo>(</mo><msup><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi><mo>)</mo></mrow><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>3</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>4</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>5</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>6</mn></msup></mfrac><mo>-</mo><mn>16.000</mn><mtext>&#xA0;USD</mtext><mo>=</mo><mn>0</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(16.3)</div></div>",
+      "enClean": "NPV = $2,000/(((1 + i))^1) + $4,000/(((1 + i))^2) + $5,000/(((1 + i))^3) + $5,000/(((1 + i))^4) + $5,000/(((1 + i))^5) + $5,000/(((1 + i))^6) - $16,000 = 0",
+      "viClean": "NPV = (2.000 USD)/(((1 + i))^1) + (4.000 USD)/(((1 + i))^2) + (5.000 USD)/(((1 + i))^3) + (5.000 USD)/(((1 + i))^4) + (5.000 USD)/(((1 + i))^5) + (5.000 USD)/(((1 + i))^6) - 16.000 USD = 0"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The IRR is the discount rate at which the NPV profile graph crosses the horizontal axis. If the IRR is greater than the cost of capital, a project should be accepted. If the IRR is less than the cost of capital, a project should be rejected. The NPV profile graph for the embroidery machine crossed the horizontal axis at 14%. Therefore, if Sam’s Sporting Goods can attract capital for less than 14%, the IRR exceeds the cost of capital and the embroidery machine should be purchased. However, if it costs Sam’s more than 14% to attract capital, the embroidery machine should not be purchased.",
+      "vi": "IRR là lãi suất chiết khấu tại đó đường biểu diễn NPV cắt trục hoành. Nếu IRR cao hơn chi phí sử dụng vốn, dự án nên được chấp nhận. Nếu IRR thấp hơn chi phí sử dụng vốn, dự án nên bị từ chối. Đường biểu diễn NPV của máy thêu cắt trục hoành tại mức 14%. Vì vậy, nếu Sam’s Sporting Goods có thể huy động vốn với chi phí thấp hơn 14%, IRR sẽ cao hơn chi phí sử dụng vốn và công ty nên mua máy thêu. Tuy nhiên, nếu chi phí huy động vốn của Sam’s cao hơn 14%, công ty không nên mua máy thêu.",
+      "enClean": "The IRR is the discount rate at which the NPV profile graph crosses the horizontal axis. If the IRR is greater than the cost of capital, a project should be accepted. If the IRR is less than the cost of capital, a project should be rejected. The NPV profile graph for the embroidery machine crossed the horizontal axis at 14%. Therefore, if Sam’s Sporting Goods can attract capital for less than 14%, the IRR exceeds the cost of capital and the embroidery machine should be purchased. However, if it costs Sam’s more than 14% to attract capital, the embroidery machine should not be purchased.",
+      "viClean": "IRR là lãi suất chiết khấu tại đó đường biểu diễn NPV cắt trục hoành. Nếu IRR cao hơn chi phí sử dụng vốn, dự án nên được chấp nhận. Nếu IRR thấp hơn chi phí sử dụng vốn, dự án nên bị từ chối. Đường biểu diễn NPV của máy thêu cắt trục hoành tại mức 14%. Vì vậy, nếu Sam’s Sporting Goods có thể huy động vốn với chi phí thấp hơn 14%, IRR sẽ cao hơn chi phí sử dụng vốn và công ty nên mua máy thêu. Tuy nhiên, nếu chi phí huy động vốn của Sam’s cao hơn 14%, công ty không nên mua máy thêu."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "In other words, a company wants to accept projects that have an IRR that exceed the company’s cost of attracting funds. The cash flow from these projects will be great enough to cover the cost of attracting money from investors in addition to the other costs of the project. A company should reject any project that has an IRR less than the company’s cost of attracting funds; the cash flows from such a project are not enough to compensate the investors for the use of their funds.",
+      "vi": "Nói cách khác, công ty muốn chấp nhận những dự án có IRR cao hơn chi phí huy động vốn của công ty. Dòng tiền từ các dự án này sẽ đủ để trang trải chi phí huy động vốn từ các nhà đầu tư cũng như các chi phí khác của dự án. Công ty nên từ chối mọi dự án có IRR thấp hơn chi phí huy động vốn của mình; dòng tiền từ những dự án đó không đủ để bù đắp cho các nhà đầu tư về việc sử dụng vốn của họ.",
+      "enClean": "In other words, a company wants to accept projects that have an IRR that exceed the company’s cost of attracting funds. The cash flow from these projects will be great enough to cover the cost of attracting money from investors in addition to the other costs of the project. A company should reject any project that has an IRR less than the company’s cost of attracting funds; the cash flows from such a project are not enough to compensate the investors for the use of their funds.",
+      "viClean": "Nói cách khác, công ty muốn chấp nhận những dự án có IRR cao hơn chi phí huy động vốn của công ty. Dòng tiền từ các dự án này sẽ đủ để trang trải chi phí huy động vốn từ các nhà đầu tư cũng như các chi phí khác của dự án. Công ty nên từ chối mọi dự án có IRR thấp hơn chi phí huy động vốn của mình; dòng tiền từ những dự án đó không đủ để bù đắp cho các nhà đầu tư về việc sử dụng vốn của họ."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Calculating IRR without a financial calculator is an arduous, time-consuming process that requires trial and error to find the discount rate that makes NPV exactly equal zero. Your calculator uses the same type of trial-and-error iterative process, but because it uses an automated process, it can do so much more quickly than you can. A problem that might require 30 minutes of detailed mathematical calculations by hand can be completed in a matter of seconds with the assistance of a financial calculator.",
+      "vi": "Tính IRR mà không dùng máy tính tài chính là một quá trình khó khăn, tốn thời gian, đòi hỏi phải thử và sai để tìm lãi suất chiết khấu khiến NPV chính xác bằng không. Máy tính của bạn cũng sử dụng quy trình lặp thử và sai tương tự, nhưng nhờ được tự động hóa, máy có thể thực hiện nhanh hơn nhiều. Một bài toán có thể cần 30 phút tính toán toán học chi tiết bằng tay có thể được giải quyết chỉ trong vài giây với sự hỗ trợ của máy tính tài chính.",
+      "enClean": "Calculating IRR without a financial calculator is an arduous, time-consuming process that requires trial and error to find the discount rate that makes NPV exactly equal zero. Your calculator uses the same type of trial-and-error iterative process, but because it uses an automated process, it can do so much more quickly than you can. A problem that might require 30 minutes of detailed mathematical calculations by hand can be completed in a matter of seconds with the assistance of a financial calculator.",
+      "viClean": "Tính IRR mà không dùng máy tính tài chính là một quá trình khó khăn, tốn thời gian, đòi hỏi phải thử và sai để tìm lãi suất chiết khấu khiến NPV chính xác bằng không. Máy tính của bạn cũng sử dụng quy trình lặp thử và sai tương tự, nhưng nhờ được tự động hóa, máy có thể thực hiện nhanh hơn nhiều. Một bài toán có thể cần 30 phút tính toán toán học chi tiết bằng tay có thể được giải quyết chỉ trong vài giây với sự hỗ trợ của máy tính tài chính."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "All the information your calculator needs to calculate IRR is the value of each cash flow and the time period in which it occurs. To calculate IRR, begin by entering the cash flows for the project, just as you do for the NPV calculation (see <a href=\"../chapter-16/16-3-internal-rate-of-return-irr-method.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 16.7\">Table 16.7</a>). After these cash flows are entered, simply compute IRR in the final step.",
+      "vi": "Thông tin duy nhất mà máy tính cần để tính IRR là giá trị của từng dòng tiền và kỳ hạn phát sinh dòng tiền đó. Để tính IRR, trước tiên hãy nhập các dòng tiền của dự án, giống như khi tính NPV (xem <a href=\"../chapter-16/16-3-internal-rate-of-return-irr-method.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.7\">Bảng 16.7</a>). Sau khi nhập các dòng tiền này, chỉ cần tính IRR ở bước cuối cùng.",
+      "enClean": "All the information your calculator needs to calculate IRR is the value of each cash flow and the time period in which it occurs. To calculate IRR, begin by entering the cash flows for the project, just as you do for the NPV calculation (see Table 16.7). After these cash flows are entered, simply compute IRR in the final step.",
+      "viClean": "Thông tin duy nhất mà máy tính cần để tính IRR là giá trị của từng dòng tiền và kỳ hạn phát sinh dòng tiền đó. Để tính IRR, trước tiên hãy nhập các dòng tiền của dự án, giống như khi tính NPV (xem Bảng 16.7). Sau khi nhập các dòng tiền này, chỉ cần tính IRR ở bước cuối cùng."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "16.7",
+      "numberVi": "Bảng 16.7",
+      "numberEn": "Table 16.7",
+      "titleVi": "Các bước sử dụng máy tính để tính IRR",
+      "titleEn": "Calculator Steps for IRR",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Chọn bảng tính dòng tiền</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"vn\" data-align=\"left\">CF0</td> <td class=\"vn\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Xóa bảng tính dòng tiền</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK</span>]</td> <td class=\"vn\" data-align=\"left\">CF0</td> <td class=\"vn\" data-align=\"right\">0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền ban đầu</td> <td class=\"vn\" data-align=\"left\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">CF₀ =</td> <td class=\"vn\" data-align=\"right\">-16,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền năm thứ nhất</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C01 =</td> <td class=\"vn\" data-align=\"right\">2,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F01 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền năm thứ hai</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C02 =</td> <td class=\"vn\" data-align=\"right\">4,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F02 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">6</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền năm thứ ba</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C03 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F03 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">7</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ tư</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C04 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F04 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">8</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ năm</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C05 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F05 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">9</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ sáu</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C06 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F06 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">10</td> <td class=\"vn\" data-align=\"left\">Tính IRR</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">IRR</span> <span class=\"primary-function\">CPT</span></td> <td class=\"vn\" data-align=\"left\">IRR =</td> <td class=\"vn\" data-align=\"right\">14.09</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Select cash flow worksheet</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"eng\" data-align=\"left\">CF0</td> <td class=\"eng\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Clear the cash flow worksheet</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK</span>]</td> <td class=\"eng\" data-align=\"left\">CF0</td> <td class=\"eng\" data-align=\"right\">0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter initial cash flow</td> <td class=\"eng\" data-align=\"left\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">CF0 =</td> <td class=\"eng\" data-align=\"right\">-16,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the first year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C01 =</td> <td class=\"eng\" data-align=\"right\">2,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F01 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the second year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C02 =</td> <td class=\"eng\" data-align=\"right\">4,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F02 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">6</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the third year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C03 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F03 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">7</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the fourth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C04 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F04 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">8</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the fifth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C05 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F05 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">9</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the sixth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C06 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F06 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">10</td> <td class=\"eng\" data-align=\"left\">Compute IRR</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">IRR</span> <span class=\"primary-function\">CPT</span></td> <td class=\"eng\" data-align=\"left\">IRR =</td> <td class=\"eng\" data-align=\"right\">14.09</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Bước</div><div class=\"th-en\">Step</div></th> <th><div class=\"th-vi\">Mô tả</div><div class=\"th-en\">Description</div></th> <th><div class=\"th-vi\">Nhập</div><div class=\"th-en\">Enter</div></th> <th><div class=\"th-vi\">Hiển thị</div><div class=\"th-en\">Display</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">Chọn bảng tính dòng tiền</div><div class=\"cell-en\">Select cash flow worksheet</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">CF</span></div><div class=\"cell-en\"><span class=\"primary-function\">CF</span></div></td> <td><div class=\"cell-vi\">CF0</div><div class=\"cell-en\">CF0</div></td> <td><div class=\"cell-vi\">XXXX</div><div class=\"cell-en\">XXXX</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">Xóa bảng tính dòng tiền</div><div class=\"cell-en\">Clear the cash flow worksheet</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK</span>]</div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK</span>]</div></td> <td><div class=\"cell-vi\">CF0</div><div class=\"cell-en\">CF0</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền ban đầu</div><div class=\"cell-en\">Enter initial cash flow</div></td> <td><div class=\"cell-vi\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">CF₀ =</div><div class=\"cell-en\">CF0 =</div></td> <td><div class=\"cell-vi\">-16,000.00</div><div class=\"cell-en\">-16,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền năm thứ nhất</div><div class=\"cell-en\">Enter cash flow for the first year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C01 =</div><div class=\"cell-en\">C01 =</div></td> <td><div class=\"cell-vi\">2,000.00</div><div class=\"cell-en\">2,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F01 =</div><div class=\"cell-en\">F01 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền năm thứ hai</div><div class=\"cell-en\">Enter cash flow for the second year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C02 =</div><div class=\"cell-en\">C02 =</div></td> <td><div class=\"cell-vi\">4,000.00</div><div class=\"cell-en\">4,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F02 =</div><div class=\"cell-en\">F02 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền năm thứ ba</div><div class=\"cell-en\">Enter cash flow for the third year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C03 =</div><div class=\"cell-en\">C03 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F03 =</div><div class=\"cell-en\">F03 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền của năm thứ tư</div><div class=\"cell-en\">Enter cash flow for the fourth year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C04 =</div><div class=\"cell-en\">C04 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F04 =</div><div class=\"cell-en\">F04 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền của năm thứ năm</div><div class=\"cell-en\">Enter cash flow for the fifth year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C05 =</div><div class=\"cell-en\">C05 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F05 =</div><div class=\"cell-en\">F05 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền của năm thứ sáu</div><div class=\"cell-en\">Enter cash flow for the sixth year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C06 =</div><div class=\"cell-en\">C06 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F06 =</div><div class=\"cell-en\">F06 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">Tính IRR</div><div class=\"cell-en\">Compute IRR</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">IRR</span> <span class=\"primary-function\">CPT</span></div><div class=\"cell-en\"><span class=\"primary-function\">IRR</span> <span class=\"primary-function\">CPT</span></div></td> <td><div class=\"cell-vi\">IRR =</div><div class=\"cell-en\">IRR =</div></td> <td><div class=\"cell-vi\">14.09</div><div class=\"cell-en\">14.09</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Step",
+          "vi": "Bước",
+          "enHtml": "Step",
+          "viHtml": "Bước"
+        },
+        {
+          "en": "Description",
+          "vi": "Mô tả",
+          "enHtml": "Description",
+          "viHtml": "Mô tả"
+        },
+        {
+          "en": "Enter",
+          "vi": "Nhập",
+          "enHtml": "Enter",
+          "viHtml": "Nhập"
+        },
+        {
+          "en": "Display",
+          "vi": "Hiển thị",
+          "enHtml": "Display",
+          "viHtml": "Màn hình hiển thị"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "Select cash flow worksheet",
+            "vi": "Chọn bảng tính dòng tiền",
+            "enHtml": "Select cash flow worksheet",
+            "viHtml": "Chọn bảng tính dòng tiền"
+          },
+          {
+            "en": "CF",
+            "vi": "CF",
+            "enHtml": "<span class=\"primary-function\">CF</span>",
+            "viHtml": "<span class=\"primary-function\">CF</span>"
+          },
+          {
+            "en": "CF0",
+            "vi": "CF0",
+            "enHtml": "CF0",
+            "viHtml": "CF0"
+          },
+          {
+            "en": "XXXX",
+            "vi": "XXXX",
+            "enHtml": "XXXX",
+            "viHtml": "XXXX"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "Clear the cash flow worksheet",
+            "vi": "Xóa bảng tính dòng tiền",
+            "enHtml": "Clear the cash flow worksheet",
+            "viHtml": "Xóa bảng tính dòng tiền"
+          },
+          {
+            "en": "2ND [CLR WORK]",
+            "vi": "2ND [CLR WORK]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK</span>]",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK</span>]"
+          },
+          {
+            "en": "CF0",
+            "vi": "CF0",
+            "enHtml": "CF0",
+            "viHtml": "CF0"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "Enter initial cash flow",
+            "vi": "Nhập dòng tiền ban đầu",
+            "enHtml": "Enter initial cash flow",
+            "viHtml": "Nhập dòng tiền ban đầu"
+          },
+          {
+            "en": "16000 +/- ENTER",
+            "vi": "16000 +/- ENTER",
+            "enHtml": "16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "CF0 =",
+            "vi": "CF₀ =",
+            "enHtml": "CF0 =",
+            "viHtml": "CF₀ ="
+          },
+          {
+            "en": "16,000.00",
+            "vi": "16,000.00",
+            "enHtml": "-16,000.00",
+            "viHtml": "-16,000.00"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "Enter cash flow for the first year",
+            "vi": "Nhập dòng tiền năm thứ nhất",
+            "enHtml": "Enter cash flow for the first year",
+            "viHtml": "Nhập dòng tiền năm thứ nhất"
+          },
+          {
+            "en": "↓ 2000 ENTER",
+            "vi": "↓ 2000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C01 =",
+            "vi": "C01 =",
+            "enHtml": "C01 =",
+            "viHtml": "C01 ="
+          },
+          {
+            "en": "2,000.00",
+            "vi": "2,000.00",
+            "enHtml": "2,000.00",
+            "viHtml": "2,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F01 =",
+            "vi": "F01 =",
+            "enHtml": "F01 =",
+            "viHtml": "F01 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "Enter cash flow for the second year",
+            "vi": "Nhập dòng tiền năm thứ hai",
+            "enHtml": "Enter cash flow for the second year",
+            "viHtml": "Nhập dòng tiền năm thứ hai"
+          },
+          {
+            "en": "↓ 4000 ENTER",
+            "vi": "↓ 4000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C02 =",
+            "vi": "C02 =",
+            "enHtml": "C02 =",
+            "viHtml": "C02 ="
+          },
+          {
+            "en": "4,000.00",
+            "vi": "4,000.00",
+            "enHtml": "4,000.00",
+            "viHtml": "4,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F02 =",
+            "vi": "F02 =",
+            "enHtml": "F02 =",
+            "viHtml": "F02 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "Enter cash flow for the third year",
+            "vi": "Nhập dòng tiền năm thứ ba",
+            "enHtml": "Enter cash flow for the third year",
+            "viHtml": "Nhập dòng tiền năm thứ ba"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C03 =",
+            "vi": "C03 =",
+            "enHtml": "C03 =",
+            "viHtml": "C03 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F03 =",
+            "vi": "F03 =",
+            "enHtml": "F03 =",
+            "viHtml": "F03 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "Enter cash flow for the fourth year",
+            "vi": "Nhập dòng tiền của năm thứ tư",
+            "enHtml": "Enter cash flow for the fourth year",
+            "viHtml": "Nhập dòng tiền của năm thứ tư"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C04 =",
+            "vi": "C04 =",
+            "enHtml": "C04 =",
+            "viHtml": "C04 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F04 =",
+            "vi": "F04 =",
+            "enHtml": "F04 =",
+            "viHtml": "F04 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "Enter cash flow for the fifth year",
+            "vi": "Nhập dòng tiền của năm thứ năm",
+            "enHtml": "Enter cash flow for the fifth year",
+            "viHtml": "Nhập dòng tiền của năm thứ năm"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C05 =",
+            "vi": "C05 =",
+            "enHtml": "C05 =",
+            "viHtml": "C05 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F05 =",
+            "vi": "F05 =",
+            "enHtml": "F05 =",
+            "viHtml": "F05 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "Enter cash flow for the sixth year",
+            "vi": "Nhập dòng tiền của năm thứ sáu",
+            "enHtml": "Enter cash flow for the sixth year",
+            "viHtml": "Nhập dòng tiền của năm thứ sáu"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C06 =",
+            "vi": "C06 =",
+            "enHtml": "C06 =",
+            "viHtml": "C06 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F06 =",
+            "vi": "F06 =",
+            "enHtml": "F06 =",
+            "viHtml": "F06 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "Compute IRR",
+            "vi": "Tính IRR",
+            "enHtml": "Compute IRR",
+            "viHtml": "Tính IRR"
+          },
+          {
+            "en": "IRR CPT",
+            "vi": "IRR CPT",
+            "enHtml": "<span class=\"primary-function\">IRR</span> <span class=\"primary-function\">CPT</span>",
+            "viHtml": "<span class=\"primary-function\">IRR</span> <span class=\"primary-function\">CPT</span>"
+          },
+          {
+            "en": "IRR =",
+            "vi": "IRR =",
+            "enHtml": "IRR =",
+            "viHtml": "IRR ="
+          },
+          {
+            "en": "14.09",
+            "vi": "14.09",
+            "enHtml": "14.09",
+            "viHtml": "14.09"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Advantages",
+      "vi": "Ưu điểm",
+      "enClean": "Advantages",
+      "viClean": "Ưu điểm"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "The primary advantage of using the IRR method is that it is easy to interpret and explain. Investors like to speak in terms of annual percentage returns when evaluating investment possibilities.",
+      "vi": "Ưu điểm chính của phương pháp IRR là dễ diễn giải và giải thích. Khi đánh giá các cơ hội đầu tư, nhà đầu tư thường muốn nói đến tỷ suất sinh lời tính theo phần trăm hằng năm.",
+      "enClean": "The primary advantage of using the IRR method is that it is easy to interpret and explain. Investors like to speak in terms of annual percentage returns when evaluating investment possibilities.",
+      "viClean": "Ưu điểm chính của phương pháp IRR là dễ diễn giải và giải thích. Khi đánh giá các cơ hội đầu tư, nhà đầu tư thường muốn nói đến tỷ suất sinh lời tính theo phần trăm hằng năm."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Disadvantages",
+      "vi": "Nhược điểm",
+      "enClean": "Disadvantages",
+      "viClean": "Nhược điểm"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "One disadvantage of using IRR is that it can be tedious to calculate. We knew the IRR was about 14% for the embroidery machine project because we had previously calculated the NPV for several discount rates. The IRR is about, but not exactly, 14%, because NPV is not exactly equal to zero (just very close to zero) when we use 14% as the discount rate. Before the prevalence of financial calculators and spreadsheets, calculating the exact IRR was difficult and time-consuming. With today’s technology, this is no longer a major consideration. Later in this chapter, we will look at how to use a spreadsheet to do these calculations.",
+      "vi": "Một nhược điểm của IRR là việc tính toán có thể mất nhiều thời gian. Chúng ta biết IRR của dự án máy thêu vào khoảng 14% vì trước đó đã tính NPV tại một số mức lãi suất chiết khấu. IRR xấp xỉ nhưng không chính xác bằng 14%, vì NPV không bằng chính xác 0 (mà chỉ rất gần 0) khi sử dụng lãi suất chiết khấu 14%. Trước khi máy tính tài chính và bảng tính trở nên phổ biến, việc tính IRR chính xác rất khó khăn và tốn thời gian. Với công nghệ hiện nay, đây không còn là vấn đề đáng kể. Ở phần sau của chương này, chúng ta sẽ xem cách sử dụng bảng tính để thực hiện các phép tính này.",
+      "enClean": "One disadvantage of using IRR is that it can be tedious to calculate. We knew the IRR was about 14% for the embroidery machine project because we had previously calculated the NPV for several discount rates. The IRR is about, but not exactly, 14%, because NPV is not exactly equal to zero (just very close to zero) when we use 14% as the discount rate. Before the prevalence of financial calculators and spreadsheets, calculating the exact IRR was difficult and time-consuming. With today’s technology, this is no longer a major consideration. Later in this chapter, we will look at how to use a spreadsheet to do these calculations.",
+      "viClean": "Một nhược điểm của IRR là việc tính toán có thể mất nhiều thời gian. Chúng ta biết IRR của dự án máy thêu vào khoảng 14% vì trước đó đã tính NPV tại một số mức lãi suất chiết khấu. IRR xấp xỉ nhưng không chính xác bằng 14%, vì NPV không bằng chính xác 0 (mà chỉ rất gần 0) khi sử dụng lãi suất chiết khấu 14%. Trước khi máy tính tài chính và bảng tính trở nên phổ biến, việc tính IRR chính xác rất khó khăn và tốn thời gian. Với công nghệ hiện nay, đây không còn là vấn đề đáng kể. Ở phần sau của chương này, chúng ta sẽ xem cách sử dụng bảng tính để thực hiện các phép tính này."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "<strong>No Single Mathematical Solution.</strong> Another disadvantage of using the IRR method is that there may not be a single mathematical solution to an IRR problem. This can happen when negative cash flows occur in more than one period in the project. Suppose your company is considering building a facility for an upcoming Olympic competition. The construction cost would be $350 million. The facility would be used for one year and generate cash inflows of $950 million. Then, the following year, your company would be required to convert the facility into a public park area for the city, which is expected to cost $620 million. Placing these cash flows in a timeline results in the following (<a href=\"../chapter-16/16-3-internal-rate-of-return-irr-method.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 16.8\">Table 16.8</a>):",
+      "vi": "<strong>Không có nghiệm toán học duy nhất.</strong> Một nhược điểm khác của phương pháp IRR là bài toán IRR có thể không có nghiệm toán học duy nhất. Điều này có thể xảy ra khi dòng tiền âm phát sinh ở nhiều hơn một kỳ trong dự án. Giả sử công ty của bạn đang cân nhắc xây dựng một công trình phục vụ một kỳ Thế vận hội sắp tới. Chi phí xây dựng là 350 triệu USD. Công trình sẽ được sử dụng trong một năm và tạo ra dòng tiền vào là 950 triệu USD. Sau đó, vào năm tiếp theo, công ty của bạn sẽ phải chuyển đổi công trình thành công viên công cộng cho thành phố, với chi phí dự kiến là 620 triệu USD. Biểu diễn các dòng tiền này trên trục thời gian cho kết quả như sau (<a href=\"../chapter-16/16-3-internal-rate-of-return-irr-method.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.8\">Bảng 16.8</a>):",
+      "enClean": "No Single Mathematical Solution. Another disadvantage of using the IRR method is that there may not be a single mathematical solution to an IRR problem. This can happen when negative cash flows occur in more than one period in the project. Suppose your company is considering building a facility for an upcoming Olympic competition. The construction cost would be $350 million. The facility would be used for one year and generate cash inflows of $950 million. Then, the following year, your company would be required to convert the facility into a public park area for the city, which is expected to cost $620 million. Placing these cash flows in a timeline results in the following (Table 16.8):",
+      "viClean": "Không có nghiệm toán học duy nhất. Một nhược điểm khác của phương pháp IRR là bài toán IRR có thể không có nghiệm toán học duy nhất. Điều này có thể xảy ra khi dòng tiền âm phát sinh ở nhiều hơn một kỳ trong dự án. Giả sử công ty của bạn đang cân nhắc xây dựng một công trình phục vụ một kỳ Thế vận hội sắp tới. Chi phí xây dựng là 350 triệu USD. Công trình sẽ được sử dụng trong một năm và tạo ra dòng tiền vào là 950 triệu USD. Sau đó, vào năm tiếp theo, công ty của bạn sẽ phải chuyển đổi công trình thành công viên công cộng cho thành phố, với chi phí dự kiến là 620 triệu USD. Biểu diễn các dòng tiền này trên trục thời gian cho kết quả như sau (Bảng 16.8):"
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "16.8",
+      "numberVi": "Bảng 16.8",
+      "numberEn": "Table 16.8",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" class=\"timeline-table styled-reader-table\" data-id=\"table-00002\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Năm</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">0</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">1</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">2</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Dòng tiền (triệu USD)</td> <td class=\"vn\" data-align=\"center\">(350)</td> <td class=\"vn\" data-align=\"center\">950</td> <td class=\"vn\" data-align=\"center\">(620)</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" class=\"timeline-table styled-reader-table\" data-id=\"table-00002\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Year</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">0</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">1</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">2</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Cash Flow ($Millions)</td> <td class=\"eng\" data-align=\"center\">(350)</td> <td class=\"eng\" data-align=\"center\">950</td> <td class=\"eng\" data-align=\"center\">(620)</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" class=\"timeline-table styled-reader-table\" data-id=\"table-00002\"><thead> <tr> <th><div class=\"th-vi\">Năm</div><div class=\"th-en\">Year</div></th> <th><div class=\"th-vi\">0</div><div class=\"th-en\">0</div></th> <th><div class=\"th-vi\">1</div><div class=\"th-en\">1</div></th> <th><div class=\"th-vi\">2</div><div class=\"th-en\">2</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Dòng tiền (triệu USD)</div><div class=\"cell-en\">Cash Flow ($Millions)</div></td> <td><div class=\"cell-vi\">(350)</div><div class=\"cell-en\">(350)</div></td> <td><div class=\"cell-vi\">950</div><div class=\"cell-en\">950</div></td> <td><div class=\"cell-vi\">(620)</div><div class=\"cell-en\">(620)</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Year",
+          "vi": "Năm",
+          "enHtml": "Year",
+          "viHtml": "Năm"
+        },
+        {
+          "en": "0",
+          "vi": "0",
+          "enHtml": "0",
+          "viHtml": "0"
+        },
+        {
+          "en": "1",
+          "vi": "1",
+          "enHtml": "1",
+          "viHtml": "1"
+        },
+        {
+          "en": "2",
+          "vi": "2",
+          "enHtml": "2",
+          "viHtml": "2"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Cash Flow ($Millions)",
+            "vi": "Dòng tiền (triệu USD)",
+            "enHtml": "Cash Flow ($Millions)",
+            "viHtml": "Dòng tiền (triệu đô la)"
+          },
+          {
+            "en": "(350)",
+            "vi": "(350)",
+            "enHtml": "(350)",
+            "viHtml": "(350)"
+          },
+          {
+            "en": "950",
+            "vi": "950",
+            "enHtml": "950",
+            "viHtml": "950"
+          },
+          {
+            "en": "(620)",
+            "vi": "(620)",
+            "enHtml": "(620)",
+            "viHtml": "(620)"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The NPV profile for this project looks like <a href=\"../chapter-16/16-3-internal-rate-of-return-irr-method.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 16.3\">Figure 16.3</a>. The NPV is negative at low interest rates, becomes positive at higher interest rates, and then turns negative again as the interest rate continues to rise. Because the NPV profile line crosses the horizontal axis twice, there are two IRRs. In other words, there are two interest rates at which NPV equals zero.",
+      "vi": "Đường biểu diễn NPV của dự án này như trong <a href=\"../chapter-16/16-3-internal-rate-of-return-irr-method.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 16.3\">Hình 16.3</a>. NPV âm ở các mức lãi suất thấp, chuyển sang dương khi lãi suất cao hơn, rồi lại âm khi lãi suất tiếp tục tăng. Vì đường biểu diễn NPV cắt trục hoành tại hai điểm nên có hai IRR. Nói cách khác, có hai mức lãi suất mà tại đó NPV bằng không.",
+      "enClean": "The NPV profile for this project looks like Figure 16.3. The NPV is negative at low interest rates, becomes positive at higher interest rates, and then turns negative again as the interest rate continues to rise. Because the NPV profile line crosses the horizontal axis twice, there are two IRRs. In other words, there are two interest rates at which NPV equals zero.",
+      "viClean": "Đường biểu diễn NPV của dự án này như trong Hình 16.3. NPV âm ở các mức lãi suất thấp, chuyển sang dương khi lãi suất cao hơn, rồi lại âm khi lãi suất tiếp tục tăng. Vì đường biểu diễn NPV cắt trục hoành tại hai điểm nên có hai IRR. Nói cách khác, có hai mức lãi suất mà tại đó NPV bằng không."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/99abe80dd696d5db90f6021e74dba88ce2e125f7.vi.webp",
+      "number": "16.3",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đồ thị đường biểu diễn NPV của một dự án có hai IRR",
+      "captionEn": "NPV Profile Graph for a Project with Two IRRs"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "<strong>Reinvestment Rate Assumption.</strong> The IRR assumes that the cash flows are reinvested at the internal rate of return when they are received. This is a disadvantage of the IRR method. The firm may not be able to find any other projects with returns equal to a high-IRR project, so the company may not be able to reinvest at the IRR.",
+      "vi": "<strong>Giả định về lãi suất tái đầu tư.</strong> Phương pháp IRR giả định rằng dòng tiền được tái đầu tư theo tỷ suất hoàn vốn nội bộ tại thời điểm nhận được. Đây là một nhược điểm của phương pháp IRR. Doanh nghiệp có thể không tìm được dự án nào khác có tỷ suất sinh lời bằng với dự án có IRR cao, vì vậy công ty có thể không tái đầu tư được theo IRR.",
+      "enClean": "Reinvestment Rate Assumption. The IRR assumes that the cash flows are reinvested at the internal rate of return when they are received. This is a disadvantage of the IRR method. The firm may not be able to find any other projects with returns equal to a high-IRR project, so the company may not be able to reinvest at the IRR.",
+      "viClean": "Giả định về lãi suất tái đầu tư. Phương pháp IRR giả định rằng dòng tiền được tái đầu tư theo tỷ suất hoàn vốn nội bộ tại thời điểm nhận được. Đây là một nhược điểm của phương pháp IRR. Doanh nghiệp có thể không tìm được dự án nào khác có tỷ suất sinh lời bằng với dự án có IRR cao, vì vậy công ty có thể không tái đầu tư được theo IRR."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "The reinvestment rate assumption becomes problematic when a company has several acceptable projects and is attempting to rank the projects. We will look more closely at the issues that can arise when considering mutually exclusive projects later in this chapter. If a company is simply deciding whether to accept a single project, the reinvestment assumption limitation is not relevant.",
+      "vi": "Giả định về lãi suất tái đầu tư trở nên bất cập khi doanh nghiệp có một số dự án khả thi và đang cố gắng xếp hạng các dự án đó. Chúng ta sẽ xem xét kỹ hơn những vấn đề có thể phát sinh khi đánh giá các dự án loại trừ lẫn nhau ở phần sau của chương này. Nếu doanh nghiệp chỉ quyết định có chấp nhận một dự án đơn lẻ hay không, hạn chế của giả định tái đầu tư không đáng kể.",
+      "enClean": "The reinvestment rate assumption becomes problematic when a company has several acceptable projects and is attempting to rank the projects. We will look more closely at the issues that can arise when considering mutually exclusive projects later in this chapter. If a company is simply deciding whether to accept a single project, the reinvestment assumption limitation is not relevant.",
+      "viClean": "Giả định về lãi suất tái đầu tư trở nên bất cập khi doanh nghiệp có một số dự án khả thi và đang cố gắng xếp hạng các dự án đó. Chúng ta sẽ xem xét kỹ hơn những vấn đề có thể phát sinh khi đánh giá các dự án loại trừ lẫn nhau ở phần sau của chương này. Nếu doanh nghiệp chỉ quyết định có chấp nhận một dự án đơn lẻ hay không, hạn chế của giả định tái đầu tư không đáng kể."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "<strong>Overlooking Differences in Scale.</strong> Another disadvantage of using the IRR method to choose among various acceptable projects is that it ignores differences in scale. The IRR converts the cash flows to percentages and ignores differences in the size or scale of projects. Issues that occur when comparing projects of different scales are covered later in this chapter.",
+      "vi": "<strong>Bỏ qua sự khác biệt về quy mô.</strong> Một nhược điểm khác của việc sử dụng phương pháp IRR để lựa chọn giữa các dự án khả thi là phương pháp này bỏ qua sự khác biệt về quy mô. IRR chuyển đổi dòng tiền thành tỷ lệ phần trăm và bỏ qua sự khác biệt về quy mô hoặc tầm vóc của các dự án. Những vấn đề phát sinh khi so sánh các dự án có quy mô khác nhau sẽ được đề cập ở phần sau của chương này.",
+      "enClean": "Overlooking Differences in Scale. Another disadvantage of using the IRR method to choose among various acceptable projects is that it ignores differences in scale. The IRR converts the cash flows to percentages and ignores differences in the size or scale of projects. Issues that occur when comparing projects of different scales are covered later in this chapter.",
+      "viClean": "Bỏ qua sự khác biệt về quy mô. Một nhược điểm khác của việc sử dụng phương pháp IRR để lựa chọn giữa các dự án khả thi là phương pháp này bỏ qua sự khác biệt về quy mô. IRR chuyển đổi dòng tiền thành tỷ lệ phần trăm và bỏ qua sự khác biệt về quy mô hoặc tầm vóc của các dự án. Những vấn đề phát sinh khi so sánh các dự án có quy mô khác nhau sẽ được đề cập ở phần sau của chương này."
+    }
+  ]
+}

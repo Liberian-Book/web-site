@@ -1,0 +1,159 @@
+{
+  "slug": "9-introduction",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-9",
+  "titleVi": "Giới thiệu",
+  "totalBlocks": 10,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "Chapter 9 Hypothesis Testing with One Sample",
+      "vi": "Chương 9 Kiểm định giả thuyết với một mẫu",
+      "enClean": "Chapter 9 Hypothesis Testing with One Sample",
+      "viClean": "Chương 9 Kiểm định giả thuyết với một mẫu"
+    },
+    {
+      "id": "fs-idm165993648",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-9-1.webp",
+      "number": "9.1",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Bạn có thể dùng kiểm định giả thuyết để quyết định liệu tuyên bố của một người nhân giống chó rằng mỗi con chó đốm đều có 35 đốm có cơ sở thống kê hay không. (Nguồn ảnh: chỉnh sửa từ tác phẩm “đen trắng, góc nhìn, chó, động vật, lông, động vật có vú, khu vườn, đầu, động vật có xương sống, xinh đẹp, thanh lịch, lao nhanh, sự chú ý, chó đốm, giống chó, đầu chó, cao quý, đốm, chân dung động vật, hình vẽ đầu, lốm đốm, chân dung chó, những con chó đốm”/ Pxhere, Phạm vi công cộng)",
+      "captionEn": "You can use a hypothesis test to decide if a dog breeder’s claim that every Dalmatian has 35 spots is statistically sound. (credit: modification of work “black and white, view, dog, animal, fur, mammal, garden, head, vertebrate, beautiful, elegant, rush, attention, dalmatian, dog breed, dog head, noble, stains, animal portrait, head drawing, spotty, hundeportrait, dalmatians”/ Pxhere, Public Domain)"
+    },
+    {
+      "id": "fs-idp21504400",
+      "type": "callout",
+      "titleVi": "Mục tiêu chương",
+      "titleEn": "Chapter Objectives",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"element-667-vn\" class=\"vn\">Đến cuối chương này, sinh viên sẽ có thể:</p> <ul id=\"list67\"> <li class=\"vn\">Phân biệt sai lầm loại I và sai lầm loại II</li> <li class=\"vn\">Mô tả kiểm định giả thuyết nói chung và trong thực tế</li> <li class=\"vn\">Thực hiện và diễn giải kiểm định giả thuyết về trung bình của một tổng thể khi biết độ lệch chuẩn của tổng thể.</li> <li class=\"vn\">Thực hiện và diễn giải kiểm định giả thuyết về trung bình của một tổng thể khi chưa biết độ lệch chuẩn của tổng thể.</li> <li class=\"vn\">Thực hiện và diễn giải kiểm định giả thuyết về một tỷ lệ của tổng thể.</li></ul> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"element-667\" class=\"eng\">By the end of this chapter, the student should be able to:</p> <ul id=\"list67\"> <li class=\"eng\">Differentiate between Type I and Type II Errors</li> <li class=\"eng\">Describe hypothesis testing in general and in practice</li> <li class=\"eng\">Conduct and interpret hypothesis tests for a single population mean, population standard deviation known.</li> <li class=\"eng\">Conduct and interpret hypothesis tests for a single population mean, population standard deviation unknown.</li> <li class=\"eng\">Conduct and interpret hypothesis tests for a single population proportion.</li></ul> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"element-667\" class=\"eng sub-en\">By the end of this chapter, the student should be able to:</p><p id=\"element-667-vn\" class=\"vn sub-vi\">Đến cuối chương này, sinh viên sẽ có thể:</p> <ul id=\"list67\"> <li class=\"eng sub-en\">Differentiate between Type I and Type II Errors</li><li class=\"vn sub-vi\">Phân biệt sai lầm loại I và sai lầm loại II</li> <li class=\"eng sub-en\">Describe hypothesis testing in general and in practice</li><li class=\"vn sub-vi\">Mô tả kiểm định giả thuyết nói chung và trong thực tế</li> <li class=\"eng sub-en\">Conduct and interpret hypothesis tests for a single population mean, population standard deviation known.</li><li class=\"vn sub-vi\">Thực hiện và diễn giải kiểm định giả thuyết về trung bình của một tổng thể khi biết độ lệch chuẩn của tổng thể.</li> <li class=\"eng sub-en\">Conduct and interpret hypothesis tests for a single population mean, population standard deviation unknown.</li><li class=\"vn sub-vi\">Thực hiện và diễn giải kiểm định giả thuyết về trung bình của một tổng thể khi chưa biết độ lệch chuẩn của tổng thể.</li> <li class=\"eng sub-en\">Conduct and interpret hypothesis tests for a single population proportion.</li><li class=\"vn sub-vi\">Thực hiện và diễn giải kiểm định giả thuyết về một tỷ lệ của tổng thể.</li></ul> </div></section>",
+      "paragraphs": [
+        {
+          "en": "By the end of this chapter, the student should be able to:",
+          "vi": "Đến cuối chương này, sinh viên sẽ có thể:",
+          "enClean": "By the end of this chapter, the student should be able to:",
+          "viClean": "Đến cuối chương này, sinh viên sẽ có thể:"
+        }
+      ],
+      "items": [
+        {
+          "en": "Differentiate between Type I and Type II Errors",
+          "vi": "Phân biệt sai lầm loại I và sai lầm loại II"
+        },
+        {
+          "en": "Describe hypothesis testing in general and in practice",
+          "vi": "Mô tả kiểm định giả thuyết nói chung và trong thực tế"
+        },
+        {
+          "en": "Conduct and interpret hypothesis tests for a single population mean, population standard deviation known.",
+          "vi": "Thực hiện và diễn giải kiểm định giả thuyết về trung bình của một tổng thể khi biết độ lệch chuẩn của tổng thể."
+        },
+        {
+          "en": "Conduct and interpret hypothesis tests for a single population mean, population standard deviation unknown.",
+          "vi": "Thực hiện và diễn giải kiểm định giả thuyết về trung bình của một tổng thể khi chưa biết độ lệch chuẩn của tổng thể."
+        },
+        {
+          "en": "Conduct and interpret hypothesis tests for a single population proportion.",
+          "vi": "Thực hiện và diễn giải kiểm định giả thuyết về một tỷ lệ của tổng thể."
+        }
+      ]
+    },
+    {
+      "id": "page_9c2fa5c1-8882-4d53-8b3b-333f0a9073f4_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span data-type=\"\" itemprop=\"\" class=\"os-text\">Introduction</span>",
+      "vi": "<span data-type=\"\" itemprop=\"\" class=\"os-text\">Giới thiệu</span>",
+      "enClean": "Introduction",
+      "viClean": "Giới thiệu"
+    },
+    {
+      "id": "element-8182",
+      "type": "paragraph",
+      "en": "One job of a statistician is to make statistical inferences about populations based on samples taken from the population. <span data-type=\"term\" id=\"term-00001\" group-by=\"C\">Confidence intervals</span> are one way to estimate a population parameter. Another way to make a statistical inference is to make a decision about a parameter. For instance, a car dealer advertises that its new small truck gets 35 miles per gallon, on average. A tutoring service claims that its method of tutoring helps 90% of its students get an A or a B. A company says that women managers in their company earn an average of $60,000 per year.",
+      "vi": "Một trong những nhiệm vụ của nhà thống kê là đưa ra suy luận thống kê về các tổng thể dựa trên mẫu được lấy từ tổng thể đó. <span data-type=\"term\" id=\"term-00001\" group-by=\"C\">Khoảng tin cậy</span> là một cách ước lượng tham số tổng thể. Một cách khác để đưa ra suy luận thống kê là quyết định về một tham số. Chẳng hạn, một đại lý ô tô quảng cáo rằng xe tải nhỏ mới của họ trung bình đi được 35 dặm mỗi gallon. Một dịch vụ gia sư tuyên bố phương pháp gia sư của họ giúp 90% học sinh đạt điểm A hoặc B. Một công ty cho biết các nữ quản lý của công ty có thu nhập trung bình 60.000 đô la mỗi năm.",
+      "enClean": "One job of a statistician is to make statistical inferences about populations based on samples taken from the population. Confidence intervals are one way to estimate a population parameter. Another way to make a statistical inference is to make a decision about a parameter. For instance, a car dealer advertises that its new small truck gets 35 miles per gallon, on average. A tutoring service claims that its method of tutoring helps 90% of its students get an A or a B. A company says that women managers in their company earn an average of $60,000 per year.",
+      "viClean": "Một trong những nhiệm vụ của nhà thống kê là đưa ra suy luận thống kê về các tổng thể dựa trên mẫu được lấy từ tổng thể đó. Khoảng tin cậy là một cách ước lượng tham số tổng thể. Một cách khác để đưa ra suy luận thống kê là quyết định về một tham số. Chẳng hạn, một đại lý ô tô quảng cáo rằng xe tải nhỏ mới của họ trung bình đi được 35 dặm mỗi gallon. Một dịch vụ gia sư tuyên bố phương pháp gia sư của họ giúp 90% học sinh đạt điểm A hoặc B. Một công ty cho biết các nữ quản lý của công ty có thu nhập trung bình 60.000 đô la mỗi năm."
+    },
+    {
+      "id": "element-818",
+      "type": "paragraph",
+      "en": "A statistician will make a decision about these claims. This process is called \"<span data-type=\"term\" id=\"term-00002\" group-by=\"h\">hypothesis testing</span>.\" A hypothesis test involves collecting data from a sample and evaluating the data. Then, the statistician makes a decision as to whether or not there is sufficient evidence, based upon analyses of the data, to reject the null hypothesis.",
+      "vi": "Nhà thống kê sẽ đưa ra quyết định về các nhận định này. Quá trình này được gọi là “<span data-type=\"term\" id=\"term-00002\" group-by=\"h\">kiểm định giả thuyết</span>”. Một kiểm định giả thuyết bao gồm việc thu thập dữ liệu từ một mẫu và đánh giá dữ liệu đó. Sau đó, dựa trên việc phân tích dữ liệu, nhà thống kê quyết định liệu có đủ bằng chứng để bác bỏ giả thuyết không hay không.",
+      "enClean": "A statistician will make a decision about these claims. This process is called \"hypothesis testing.\" A hypothesis test involves collecting data from a sample and evaluating the data. Then, the statistician makes a decision as to whether or not there is sufficient evidence, based upon analyses of the data, to reject the null hypothesis.",
+      "viClean": "Nhà thống kê sẽ đưa ra quyết định về các nhận định này. Quá trình này được gọi là “kiểm định giả thuyết”. Một kiểm định giả thuyết bao gồm việc thu thập dữ liệu từ một mẫu và đánh giá dữ liệu đó. Sau đó, dựa trên việc phân tích dữ liệu, nhà thống kê quyết định liệu có đủ bằng chứng để bác bỏ giả thuyết không hay không."
+    },
+    {
+      "id": "element-224",
+      "type": "paragraph",
+      "en": "In this chapter, you will conduct hypothesis tests on single means and single proportions.\n    You will also learn about the errors associated with these tests.",
+      "vi": "Trong chương này, bạn sẽ thực hiện các kiểm định giả thuyết về trung bình của một tổng thể và tỷ lệ của một tổng thể.\n    Bạn cũng sẽ tìm hiểu về các sai lầm liên quan đến những kiểm định này.",
+      "enClean": "In this chapter, you will conduct hypothesis tests on single means and single proportions. You will also learn about the errors associated with these tests.",
+      "viClean": "Trong chương này, bạn sẽ thực hiện các kiểm định giả thuyết về trung bình của một tổng thể và tỷ lệ của một tổng thể. Bạn cũng sẽ tìm hiểu về các sai lầm liên quan đến những kiểm định này."
+    },
+    {
+      "id": "element-616",
+      "type": "paragraph",
+      "en": "Hypothesis testing consists of two contradictory hypotheses or statements, a decision based on the data, and a conclusion. To perform a hypothesis test, a statistician will:",
+      "vi": "Kiểm định giả thuyết gồm hai giả thuyết hoặc phát biểu mâu thuẫn nhau, một quyết định dựa trên dữ liệu và một kết luận. Để thực hiện kiểm định giả thuyết, nhà thống kê sẽ:",
+      "enClean": "Hypothesis testing consists of two contradictory hypotheses or statements, a decision based on the data, and a conclusion. To perform a hypothesis test, a statistician will:",
+      "viClean": "Kiểm định giả thuyết gồm hai giả thuyết hoặc phát biểu mâu thuẫn nhau, một quyết định dựa trên dữ liệu và một kết luận. Để thực hiện kiểm định giả thuyết, nhà thống kê sẽ:"
+    },
+    {
+      "id": "list-1",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-1\" class=\"reader-content-list\"><li class=\"vn\">Đặt ra hai giả thuyết mâu thuẫn nhau.</li> <li class=\"vn\">Thu thập dữ liệu mẫu (trong các bài tập về nhà, dữ liệu hoặc các thống kê tóm tắt sẽ được cung cấp cho bạn).</li> <li class=\"vn\">Xác định phân phối thích hợp để thực hiện kiểm định giả thuyết.</li> <li class=\"vn\">Phân tích dữ liệu mẫu bằng cách thực hiện các phép tính, qua đó cuối cùng giúp bạn bác bỏ hoặc không bác bỏ giả thuyết không.</li> <li class=\"vn\">Đưa ra quyết định và viết một kết luận có ý nghĩa.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-1\" class=\"reader-content-list\"><li class=\"eng\">Set up two contradictory hypotheses.</li> <li class=\"eng\">Collect sample data (in homework problems, the data or summary statistics will be given to you).</li> <li class=\"eng\">Determine the correct distribution to perform the hypothesis test.</li> <li class=\"eng\">Analyze sample data by performing the calculations that ultimately will allow you to reject or decline to reject the null hypothesis.</li> <li class=\"eng\">Make a decision and write a meaningful conclusion.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-1\" class=\"reader-content-list\"><li class=\"eng sub-en\">Set up two contradictory hypotheses.</li><li class=\"vn sub-vi\">Đặt ra hai giả thuyết mâu thuẫn nhau.</li> <li class=\"eng sub-en\">Collect sample data (in homework problems, the data or summary statistics will be given to you).</li><li class=\"vn sub-vi\">Thu thập dữ liệu mẫu (trong các bài tập về nhà, dữ liệu hoặc các thống kê tóm tắt sẽ được cung cấp cho bạn).</li> <li class=\"eng sub-en\">Determine the correct distribution to perform the hypothesis test.</li><li class=\"vn sub-vi\">Xác định phân phối thích hợp để thực hiện kiểm định giả thuyết.</li> <li class=\"eng sub-en\">Analyze sample data by performing the calculations that ultimately will allow you to reject or decline to reject the null hypothesis.</li><li class=\"vn sub-vi\">Phân tích dữ liệu mẫu bằng cách thực hiện các phép tính, qua đó cuối cùng giúp bạn bác bỏ hoặc không bác bỏ giả thuyết không.</li> <li class=\"eng sub-en\">Make a decision and write a meaningful conclusion.</li><li class=\"vn sub-vi\">Đưa ra quyết định và viết một kết luận có ý nghĩa.</li> </ol>",
+      "items": [
+        {
+          "en": "Set up two contradictory hypotheses.",
+          "vi": "Đặt ra hai giả thuyết mâu thuẫn nhau."
+        },
+        {
+          "en": "Collect sample data (in homework problems, the data or summary statistics will be given to you).",
+          "vi": "Thu thập dữ liệu mẫu (trong các bài tập về nhà, dữ liệu hoặc các thống kê tóm tắt sẽ được cung cấp cho bạn)."
+        },
+        {
+          "en": "Determine the correct distribution to perform the hypothesis test.",
+          "vi": "Xác định phân phối thích hợp để thực hiện kiểm định giả thuyết."
+        },
+        {
+          "en": "Analyze sample data by performing the calculations that ultimately will allow you to reject or decline to reject the null hypothesis.",
+          "vi": "Phân tích dữ liệu mẫu bằng cách thực hiện các phép tính, qua đó cuối cùng giúp bạn bác bỏ hoặc không bác bỏ giả thuyết không."
+        },
+        {
+          "en": "Make a decision and write a meaningful conclusion.",
+          "vi": "Đưa ra quyết định và viết một kết luận có ý nghĩa."
+        }
+      ]
+    },
+    {
+      "id": "id23787041",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm82174448-vn\" class=\"vn\">Để làm các bài tập về nhà kiểm định giả thuyết trong chương này và các chương tiếp theo, hãy sao chép các phiếu đáp án chuyên biệt phù hợp. Xem <a href=\"../chapter-22/e-solution-sheets.html\" aria-label=\"Go to Appendix E\" data-page-slug=\"e-solution-sheets\" data-page-uuid=\"c0449c55-aa47-4f1c-bd5f-0521652f0e82\" data-page-fragment=\"\">Phụ lục E</a>.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm82174448\" class=\"eng\">To do the hypothesis test homework problems for this chapter and later chapters, make copies of the appropriate special solution sheets. See <a href=\"../chapter-22/e-solution-sheets.html\" aria-label=\"Go to Appendix E\" data-page-slug=\"e-solution-sheets\" data-page-uuid=\"c0449c55-aa47-4f1c-bd5f-0521652f0e82\" data-page-fragment=\"\">Appendix E</a>.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm82174448\" class=\"eng sub-en\">To do the hypothesis test homework problems for this chapter and later chapters, make copies of the appropriate special solution sheets. See <a href=\"../chapter-22/e-solution-sheets.html\" aria-label=\"Go to Appendix E\" data-page-slug=\"e-solution-sheets\" data-page-uuid=\"c0449c55-aa47-4f1c-bd5f-0521652f0e82\" data-page-fragment=\"\">Appendix E</a>.</p><p id=\"eip-idm82174448-vn\" class=\"vn sub-vi\">Để làm các bài tập về nhà kiểm định giả thuyết trong chương này và các chương tiếp theo, hãy sao chép các phiếu đáp án chuyên biệt phù hợp. Xem <a href=\"../chapter-22/e-solution-sheets.html\" aria-label=\"Go to Appendix E\" data-page-slug=\"e-solution-sheets\" data-page-uuid=\"c0449c55-aa47-4f1c-bd5f-0521652f0e82\" data-page-fragment=\"\">Phụ lục E</a>.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "To do the hypothesis test homework problems for this chapter and later chapters, make copies of the appropriate special solution sheets. See <a href=\"../chapter-22/e-solution-sheets.html\" aria-label=\"Go to Appendix E\" data-page-slug=\"e-solution-sheets\" data-page-uuid=\"c0449c55-aa47-4f1c-bd5f-0521652f0e82\" data-page-fragment=\"\">Appendix E</a>.",
+          "vi": "Để làm các bài tập về nhà kiểm định giả thuyết trong chương này và các chương tiếp theo, hãy sao chép các phiếu đáp án chuyên biệt phù hợp. Xem <a href=\"../chapter-22/e-solution-sheets.html\" aria-label=\"Go to Appendix E\" data-page-slug=\"e-solution-sheets\" data-page-uuid=\"c0449c55-aa47-4f1c-bd5f-0521652f0e82\" data-page-fragment=\"\">Phụ lục E</a>.",
+          "enClean": "To do the hypothesis test homework problems for this chapter and later chapters, make copies of the appropriate special solution sheets. See Appendix E.",
+          "viClean": "Để làm các bài tập về nhà kiểm định giả thuyết trong chương này và các chương tiếp theo, hãy sao chép các phiếu đáp án chuyên biệt phù hợp. Xem Phụ lục E."
+        }
+      ]
+    }
+  ]
+}

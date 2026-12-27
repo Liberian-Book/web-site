@@ -1,0 +1,915 @@
+{
+  "slug": "11-3-test-of-independence",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-11",
+  "titleVi": "11.3 Kiểm định tính độc lập",
+  "totalBlocks": 37,
+  "blocks": [
+    {
+      "id": "page_38f9ef8b-6a38-4503-9f1b-95cade736687_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">11.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Test of Independence</span>",
+      "vi": "<span class=\"os-number\">11.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Kiểm định tính độc lập</span>",
+      "enClean": "11.3 Test of Independence",
+      "viClean": "11.3 Kiểm định tính độc lập"
+    },
+    {
+      "id": "element-834",
+      "type": "paragraph",
+      "en": "Tests of independence involve using a <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">contingency table</span> of observed (data) values.",
+      "vi": "Kiểm định tính độc lập sử dụng <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">bảng tiếp liên</span> gồm các giá trị quan sát (dữ liệu).",
+      "enClean": "Tests of independence involve using a contingency table of observed (data) values.",
+      "viClean": "Kiểm định tính độc lập sử dụng bảng tiếp liên gồm các giá trị quan sát (dữ liệu)."
+    },
+    {
+      "id": "element-230",
+      "type": "paragraph",
+      "en": "The test statistic for a <span data-type=\"term\" id=\"term-00002\" group-by=\"t\">test of independence</span> is similar to that of a goodness-of-fit test:",
+      "vi": "Thống kê kiểm định dùng trong <span data-type=\"term\" id=\"term-00002\" group-by=\"t\">kiểm định tính độc lập</span> tương tự như thống kê kiểm định trong kiểm định mức độ phù hợp:",
+      "enClean": "The test statistic for a test of independence is similar to that of a goodness-of-fit test:",
+      "viClean": "Thống kê kiểm định dùng trong kiểm định tính độc lập tương tự như thống kê kiểm định trong kiểm định mức độ phù hợp:"
+    },
+    {
+      "id": "element-874",
+      "type": "paragraph",
+      "en": "where:",
+      "vi": "Trong đó:",
+      "enClean": "where:",
+      "viClean": "Trong đó:"
+    },
+    {
+      "id": "element-12123",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"element-12123\" class=\"reader-content-list\"><li class=\"vn\"><em data-effect=\"italics\">O</em> = các giá trị quan sát</li> <li class=\"vn\"><em data-effect=\"italics\">E</em> = các giá trị kỳ vọng</li> <li class=\"vn\"><em data-effect=\"italics\">i</em> = số hàng trong bảng</li> <li class=\"vn\"><em data-effect=\"italics\">j</em> = số cột trong bảng</li> </ul>",
+      "listHtmlEn": "<ul id=\"element-12123\" class=\"reader-content-list\"><li class=\"eng\"><em data-effect=\"italics\">O</em> = observed values</li> <li class=\"eng\"><em data-effect=\"italics\">E</em> = expected values</li> <li class=\"eng\"><em data-effect=\"italics\">i</em> = the number of rows in the table</li> <li class=\"eng\"><em data-effect=\"italics\">j</em> = the number of columns in the table</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"element-12123\" class=\"reader-content-list\"><li class=\"eng sub-en\"><em data-effect=\"italics\">O</em> = observed values</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">O</em> = các giá trị quan sát</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">E</em> = expected values</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">E</em> = các giá trị kỳ vọng</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">i</em> = the number of rows in the table</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">i</em> = số hàng trong bảng</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">j</em> = the number of columns in the table</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">j</em> = số cột trong bảng</li> </ul>",
+      "items": [
+        {
+          "en": "O = observed values",
+          "vi": "O = các giá trị quan sát"
+        },
+        {
+          "en": "E = expected values",
+          "vi": "E = các giá trị kỳ vọng"
+        },
+        {
+          "en": "i = the number of rows in the table",
+          "vi": "i = số hàng trong bảng"
+        },
+        {
+          "en": "j = the number of columns in the table",
+          "vi": "j = số cột trong bảng"
+        }
+      ]
+    },
+    {
+      "id": "element-575",
+      "type": "paragraph",
+      "en": "There are <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>i</mi><mo>⋅</mo><mi>j</mi></mrow></math></span> terms of the form <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mi>O</mi><mo>–</mo><mi>E</mi></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mi>E</mi></mfrac></mrow></mrow></math></span>.",
+      "vi": "Có <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>i</mi><mo>⋅</mo><mi>j</mi></mrow></math></span> số hạng có dạng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mi>O</mi><mo>–</mo><mi>E</mi></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mi>E</mi></mfrac></mrow></mrow></math></span>.",
+      "enClean": "There are i⋅j terms of the form ((O–E)2)/(E).",
+      "viClean": "Có i⋅j số hạng có dạng ((O–E)2)/(E)."
+    },
+    {
+      "id": "element-518",
+      "type": "paragraph",
+      "en": "<strong>A test of independence determines whether two factors are independent or not.</strong> You first encountered the term independence in <a href=\"../chapter-3/3-introduction.html\" aria-label=\"Go to Probability Topics\" data-page-slug=\"3-introduction\" data-page-uuid=\"326ee2e0-0ccd-46ae-a776-f8857a5dad4c\" data-page-fragment=\"\">Probability Topics</a>. As a review, consider the following example.",
+      "vi": "<strong>Kiểm định tính độc lập xác định liệu hai yếu tố có độc lập với nhau hay không.</strong> Bạn đã gặp thuật ngữ tính độc lập lần đầu trong <a href=\"../chapter-3/3-introduction.html\" aria-label=\"Go to Probability Topics\" data-page-slug=\"3-introduction\" data-page-uuid=\"326ee2e0-0ccd-46ae-a776-f8857a5dad4c\" data-page-fragment=\"\">Các chủ đề về xác suất</a>. Để ôn lại, hãy xem ví dụ sau.",
+      "enClean": "A test of independence determines whether two factors are independent or not. You first encountered the term independence in Probability Topics. As a review, consider the following example.",
+      "viClean": "Kiểm định tính độc lập xác định liệu hai yếu tố có độc lập với nhau hay không. Bạn đã gặp thuật ngữ tính độc lập lần đầu trong Các chủ đề về xác suất. Để ôn lại, hãy xem ví dụ sau."
+    },
+    {
+      "id": "eip-155",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-idp140445076868880-vn\" class=\"vn\">Giá trị kỳ vọng của mỗi ô phải ít nhất là năm thì bạn mới có thể sử dụng kiểm định này.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-idp140445076868880\" class=\"eng\">The expected value for each cell needs to be at least five in order for you to use this test.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-idp140445076868880\" class=\"eng sub-en\">The expected value for each cell needs to be at least five in order for you to use this test.</p><p id=\"eip-idp140445076868880-vn\" class=\"vn sub-vi\">Giá trị kỳ vọng của mỗi ô phải ít nhất là năm thì bạn mới có thể sử dụng kiểm định này.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "The expected value for each cell needs to be at least five in order for you to use this test.",
+          "vi": "Giá trị kỳ vọng của mỗi ô phải ít nhất là năm thì bạn mới có thể sử dụng kiểm định này.",
+          "enClean": "The expected value for each cell needs to be at least five in order for you to use this test.",
+          "viClean": "Giá trị kỳ vọng của mỗi ô phải ít nhất là năm thì bạn mới có thể sử dụng kiểm định này."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">11.5</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">11.5</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 11.5",
+      "viClean": "Ví dụ 11.5"
+    },
+    {
+      "id": "element-904",
+      "type": "paragraph",
+      "en": "Suppose <em data-effect=\"italics\">A</em> = a speeding violation in the last year and <em data-effect=\"italics\">B</em> = a cell phone user while driving. If <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">B</em> are independent then <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em> AND <em data-effect=\"italics\">B</em>) = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">B</em>). <em data-effect=\"italics\">A</em> AND <em data-effect=\"italics\">B</em> is the event that a driver received a speeding violation last year and also used a cell phone while driving. Suppose, in a study of drivers who received speeding violations in the last year, and who used cell phone while driving, that 755 people were surveyed. Out of the 755, 70 had a speeding violation and 685 did not; 305 used cell phones while driving and 450 did not.",
+      "vi": "Giả sử <em data-effect=\"italics\">A</em> = bị phạt vì chạy quá tốc độ trong năm vừa qua và <em data-effect=\"italics\">B</em> = sử dụng điện thoại di động khi lái xe. Nếu <em data-effect=\"italics\">A</em> và <em data-effect=\"italics\">B</em> độc lập thì <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em> VÀ <em data-effect=\"italics\">B</em>) = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">B</em>). <em data-effect=\"italics\">A</em> VÀ <em data-effect=\"italics\">B</em> là biến cố một người lái xe bị phạt vì chạy quá tốc độ trong năm vừa qua và đồng thời sử dụng điện thoại di động khi lái xe. Giả sử trong một nghiên cứu về những người lái xe bị phạt vì chạy quá tốc độ trong năm vừa qua và có sử dụng điện thoại di động khi lái xe, 755 người đã được khảo sát. Trong số 755 người này, 70 người bị phạt vì chạy quá tốc độ và 685 người thì không; 305 người sử dụng điện thoại di động khi lái xe và 450 người thì không.",
+      "enClean": "Suppose A = a speeding violation in the last year and B = a cell phone user while driving. If A and B are independent then P(A AND B) = P(A)P(B). A AND B is the event that a driver received a speeding violation last year and also used a cell phone while driving. Suppose, in a study of drivers who received speeding violations in the last year, and who used cell phone while driving, that 755 people were surveyed. Out of the 755, 70 had a speeding violation and 685 did not; 305 used cell phones while driving and 450 did not.",
+      "viClean": "Giả sử A = bị phạt vì chạy quá tốc độ trong năm vừa qua và B = sử dụng điện thoại di động khi lái xe. Nếu A và B độc lập thì P(A VÀ B) = P(A)P(B). A VÀ B là biến cố một người lái xe bị phạt vì chạy quá tốc độ trong năm vừa qua và đồng thời sử dụng điện thoại di động khi lái xe. Giả sử trong một nghiên cứu về những người lái xe bị phạt vì chạy quá tốc độ trong năm vừa qua và có sử dụng điện thoại di động khi lái xe, 755 người đã được khảo sát. Trong số 755 người này, 70 người bị phạt vì chạy quá tốc độ và 685 người thì không; 305 người sử dụng điện thoại di động khi lái xe và 450 người thì không."
+    },
+    {
+      "id": "element-427",
+      "type": "paragraph",
+      "en": "Let <em data-effect=\"italics\">y</em> = expected number of drivers who used a cell phone while driving and received speeding violations.",
+      "vi": "Gọi <em data-effect=\"italics\">y</em> là số người lái xe được kỳ vọng sử dụng điện thoại di động khi lái xe và bị phạt vì chạy quá tốc độ.",
+      "enClean": "Let y = expected number of drivers who used a cell phone while driving and received speeding violations.",
+      "viClean": "Gọi y là số người lái xe được kỳ vọng sử dụng điện thoại di động khi lái xe và bị phạt vì chạy quá tốc độ."
+    },
+    {
+      "id": "element-367",
+      "type": "paragraph",
+      "en": "If <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">B</em> are independent, then <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em> AND <em data-effect=\"italics\">B</em>) = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">B</em>). By substitution,",
+      "vi": "Nếu <em data-effect=\"italics\">A</em> và <em data-effect=\"italics\">B</em> độc lập thì <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em> VÀ <em data-effect=\"italics\">B</em>) = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">A</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">B</em>). Thay các giá trị vào, ta được",
+      "enClean": "If A and B are independent, then P(A AND B) = P(A)P(B). By substitution,",
+      "viClean": "Nếu A và B độc lập thì P(A VÀ B) = P(A)P(B). Thay các giá trị vào, ta được"
+    },
+    {
+      "id": "element-329",
+      "type": "paragraph",
+      "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mi>y</mi><mrow><mn>755</mn></mrow></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>70</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></span>",
+      "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mi>y</mi><mrow><mn>755</mn></mrow></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>70</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></span>",
+      "enClean": "(y)/(755)=((70)/(755))((305)/(755))",
+      "viClean": "(y)/(755)=((70)/(755))((305)/(755))"
+    },
+    {
+      "id": "element-482",
+      "type": "paragraph",
+      "en": "Solve for <em data-effect=\"italics\">y</em>: <em data-effect=\"italics\">y</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>70</mn><mo stretchy=\"false\">)</mo></mrow><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mn>305</mn><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mn>755</mn></mrow></mfrac><mo>=</mo><mn>28.3</mn></mrow></mrow></math></span>",
+      "vi": "Giải <em data-effect=\"italics\">y</em>: <em data-effect=\"italics\">y</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>70</mn><mo stretchy=\"false\">)</mo></mrow><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mn>305</mn><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mn>755</mn></mrow></mfrac><mo>=</mo><mn>28,3</mn></mrow></mrow></math></span>",
+      "enClean": "Solve for y: y = ((70)(305))/(755)=28.3",
+      "viClean": "Giải y: y = ((70)(305))/(755)=28,3"
+    },
+    {
+      "id": "element-249",
+      "type": "paragraph",
+      "en": "About 28 people from the sample are expected to use cell phones while driving and to receive speeding violations.",
+      "vi": "Dự kiến có khoảng 28 người trong mẫu sẽ sử dụng điện thoại di động khi lái xe và bị phạt vì chạy quá tốc độ.",
+      "enClean": "About 28 people from the sample are expected to use cell phones while driving and to receive speeding violations.",
+      "viClean": "Dự kiến có khoảng 28 người trong mẫu sẽ sử dụng điện thoại di động khi lái xe và bị phạt vì chạy quá tốc độ."
+    },
+    {
+      "id": "element-365",
+      "type": "paragraph",
+      "en": "In a test of independence, we state the null and alternative hypotheses in words. Since the contingency table consists of <strong>two factors</strong>, the null hypothesis states that the factors are <strong>independent</strong> and the alternative hypothesis states that they are <strong>not independent (dependent)</strong>. If we do a test of independence using the example, then the null hypothesis is:",
+      "vi": "Trong kiểm định tính độc lập, ta phát biểu giả thuyết không và giả thuyết đối bằng lời. Vì bảng tiếp liên gồm <strong>hai yếu tố</strong>, giả thuyết không cho rằng các yếu tố <strong>độc lập</strong>, còn giả thuyết đối cho rằng chúng <strong>không độc lập (phụ thuộc)</strong>. Nếu tiến hành kiểm định tính độc lập với ví dụ này, giả thuyết không là:",
+      "enClean": "In a test of independence, we state the null and alternative hypotheses in words. Since the contingency table consists of two factors, the null hypothesis states that the factors are independent and the alternative hypothesis states that they are not independent (dependent). If we do a test of independence using the example, then the null hypothesis is:",
+      "viClean": "Trong kiểm định tính độc lập, ta phát biểu giả thuyết không và giả thuyết đối bằng lời. Vì bảng tiếp liên gồm hai yếu tố, giả thuyết không cho rằng các yếu tố độc lập, còn giả thuyết đối cho rằng chúng không độc lập (phụ thuộc). Nếu tiến hành kiểm định tính độc lập với ví dụ này, giả thuyết không là:"
+    },
+    {
+      "id": "element-337",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">H<sub>0</sub></em>: Being a cell phone user while driving and receiving a speeding violation are independent events.",
+      "vi": "<em data-effect=\"italics\">H<sub>0</sub></em>: Việc sử dụng điện thoại di động khi lái xe và việc bị phạt vì chạy quá tốc độ là các biến cố độc lập.",
+      "enClean": "H0: Being a cell phone user while driving and receiving a speeding violation are independent events.",
+      "viClean": "H0: Việc sử dụng điện thoại di động khi lái xe và việc bị phạt vì chạy quá tốc độ là các biến cố độc lập."
+    },
+    {
+      "id": "element-903",
+      "type": "paragraph",
+      "en": "If the null hypothesis were true, we would expect about 28 people to use cell phones while driving and to receive a speeding violation.",
+      "vi": "Nếu giả thuyết không (H0) đúng, ta kỳ vọng có khoảng 28 người vừa sử dụng điện thoại di động khi lái xe vừa bị phạt vì chạy quá tốc độ.",
+      "enClean": "If the null hypothesis were true, we would expect about 28 people to use cell phones while driving and to receive a speeding violation.",
+      "viClean": "Nếu giả thuyết không (H0) đúng, ta kỳ vọng có khoảng 28 người vừa sử dụng điện thoại di động khi lái xe vừa bị phạt vì chạy quá tốc độ."
+    },
+    {
+      "id": "element-197",
+      "type": "paragraph",
+      "en": "<strong>The test of independence is always right-tailed</strong> because of the calculation of the test statistic. If the expected and observed values are not close together, then the test statistic is very large and way out in the right tail of the chi-square curve, as it is in a goodness-of-fit.",
+      "vi": "<strong>Kiểm định tính độc lập luôn là kiểm định một phía bên phải</strong> do cách tính thống kê kiểm định. Nếu các giá trị kỳ vọng và giá trị quan sát không gần nhau, thống kê kiểm định sẽ rất lớn và nằm sâu ở phía đuôi phải của đường cong khi bình phương, như trong kiểm định mức độ phù hợp.",
+      "enClean": "The test of independence is always right-tailed because of the calculation of the test statistic. If the expected and observed values are not close together, then the test statistic is very large and way out in the right tail of the chi-square curve, as it is in a goodness-of-fit.",
+      "viClean": "Kiểm định tính độc lập luôn là kiểm định một phía bên phải do cách tính thống kê kiểm định. Nếu các giá trị kỳ vọng và giá trị quan sát không gần nhau, thống kê kiểm định sẽ rất lớn và nằm sâu ở phía đuôi phải của đường cong khi bình phương, như trong kiểm định mức độ phù hợp."
+    },
+    {
+      "id": "element-35",
+      "type": "paragraph",
+      "en": "The number of degrees of freedom for the test of independence is:",
+      "vi": "Số bậc tự do của kiểm định tính độc lập là:",
+      "enClean": "The number of degrees of freedom for the test of independence is:",
+      "viClean": "Số bậc tự do của kiểm định tính độc lập là:"
+    },
+    {
+      "id": "element-12412",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">df</em> = (number of columns - 1)(number of rows - 1)",
+      "vi": "<em data-effect=\"italics\">df</em> = (số cột - 1)(số hàng - 1)",
+      "enClean": "df = (number of columns - 1)(number of rows - 1)",
+      "viClean": "df = (số cột - 1)(số hàng - 1)"
+    },
+    {
+      "id": "element-928",
+      "type": "paragraph",
+      "en": "The following formula calculates the <strong>expected number</strong> (<em data-effect=\"italics\">E</em>):",
+      "vi": "Công thức sau tính <strong>số lượng kỳ vọng</strong> (<em data-effect=\"italics\">E</em>):",
+      "enClean": "The following formula calculates the expected number (E):",
+      "viClean": "Công thức sau tính số lượng kỳ vọng (E):"
+    },
+    {
+      "id": "fs-idp45633632",
+      "type": "callout",
+      "titleVi": "Thử làm 11.5",
+      "titleEn": "Try It 11.5",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-298\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-721\"><div class=\"os-problem-container\"> <p id=\"eip-935-vn\" class=\"vn\">Khảo sát một mẫu gồm 300 sinh viên. Trong số những sinh viên được khảo sát, có 50 sinh viên âm nhạc và 250 sinh viên không học âm nhạc. Có 97 sinh viên nằm trong danh sách sinh viên danh dự, còn 203 sinh viên thì không. Giả sử việc là sinh viên âm nhạc và việc nằm trong danh sách sinh viên danh dự là các biến cố độc lập, số sinh viên âm nhạc đồng thời nằm trong danh sách sinh viên danh dự được kỳ vọng là bao nhiêu?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-298\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-721\"><div class=\"os-problem-container\"> <p id=\"eip-935\" class=\"eng\">A sample of 300 students is taken. Of the students surveyed, 50 were music students, while 250 were not. Ninety-seven were on the honor roll, while 203 were not. If we assume being a music student and being on the honor roll are independent events, what is the expected number of music students who are also on the honor roll?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-298\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-721\"><div class=\"os-problem-container\"> <p id=\"eip-935\" class=\"eng sub-en\">A sample of 300 students is taken. Of the students surveyed, 50 were music students, while 250 were not. Ninety-seven were on the honor roll, while 203 were not. If we assume being a music student and being on the honor roll are independent events, what is the expected number of music students who are also on the honor roll?</p><p id=\"eip-935-vn\" class=\"vn sub-vi\">Khảo sát một mẫu gồm 300 sinh viên. Trong số những sinh viên được khảo sát, có 50 sinh viên âm nhạc và 250 sinh viên không học âm nhạc. Có 97 sinh viên nằm trong danh sách sinh viên danh dự, còn 203 sinh viên thì không. Giả sử việc là sinh viên âm nhạc và việc nằm trong danh sách sinh viên danh dự là các biến cố độc lập, số sinh viên âm nhạc đồng thời nằm trong danh sách sinh viên danh dự được kỳ vọng là bao nhiêu?</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A sample of 300 students is taken. Of the students surveyed, 50 were music students, while 250 were not. Ninety-seven were on the honor roll, while 203 were not. If we assume being a music student and being on the honor roll are independent events, what is the expected number of music students who are also on the honor roll?",
+          "vi": "Khảo sát một mẫu gồm 300 sinh viên. Trong số những sinh viên được khảo sát, có 50 sinh viên âm nhạc và 250 sinh viên không học âm nhạc. Có 97 sinh viên nằm trong danh sách sinh viên danh dự, còn 203 sinh viên thì không. Giả sử việc là sinh viên âm nhạc và việc nằm trong danh sách sinh viên danh dự là các biến cố độc lập, số sinh viên âm nhạc đồng thời nằm trong danh sách sinh viên danh dự được kỳ vọng là bao nhiêu?",
+          "enClean": "A sample of 300 students is taken. Of the students surveyed, 50 were music students, while 250 were not. Ninety-seven were on the honor roll, while 203 were not. If we assume being a music student and being on the honor roll are independent events, what is the expected number of music students who are also on the honor roll?",
+          "viClean": "Khảo sát một mẫu gồm 300 sinh viên. Trong số những sinh viên được khảo sát, có 50 sinh viên âm nhạc và 250 sinh viên không học âm nhạc. Có 97 sinh viên nằm trong danh sách sinh viên danh dự, còn 203 sinh viên thì không. Giả sử việc là sinh viên âm nhạc và việc nằm trong danh sách sinh viên danh dự là các biến cố độc lập, số sinh viên âm nhạc đồng thời nằm trong danh sách sinh viên danh dự được kỳ vọng là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">11.6</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">11.6</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 11.6",
+      "viClean": "Ví dụ 11.6"
+    },
+    {
+      "id": "element-84",
+      "type": "paragraph",
+      "en": "In a volunteer group, adults 21 and older volunteer from one to nine hours each week to spend time with a disabled senior citizen. The program recruits among community college students, four-year college students, and nonstudents. In <a href=\"#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\">Table 11.15</a> is a <strong>sample</strong> of the adult volunteers and the number of hours they volunteer per week.",
+      "vi": "Trong một nhóm tình nguyện viên, người trưởng thành từ 21 tuổi trở lên dành từ một đến chín giờ mỗi tuần để bầu bạn với một người cao tuổi khuyết tật. Chương trình tuyển tình nguyện viên trong số sinh viên cao đẳng cộng đồng, sinh viên đại học hệ bốn năm và những người không phải sinh viên. <a href=\"#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\">Bảng 11.15</a> trình bày một <strong>mẫu</strong> gồm các tình nguyện viên trưởng thành và số giờ họ tình nguyện mỗi tuần.",
+      "enClean": "In a volunteer group, adults 21 and older volunteer from one to nine hours each week to spend time with a disabled senior citizen. The program recruits among community college students, four-year college students, and nonstudents. In Table 11.15 is a sample of the adult volunteers and the number of hours they volunteer per week.",
+      "viClean": "Trong một nhóm tình nguyện viên, người trưởng thành từ 21 tuổi trở lên dành từ một đến chín giờ mỗi tuần để bầu bạn với một người cao tuổi khuyết tật. Chương trình tuyển tình nguyện viên trong số sinh viên cao đẳng cộng đồng, sinh viên đại học hệ bốn năm và những người không phải sinh viên. Bảng 11.15 trình bày một mẫu gồm các tình nguyện viên trưởng thành và số giờ họ tình nguyện mỗi tuần."
+    },
+    {
+      "id": "table-73248",
+      "type": "table",
+      "number": "11.15",
+      "numberVi": "Bảng 11.15",
+      "numberEn": "Table 11.15",
+      "titleVi": "Số giờ làm việc mỗi tuần theo loại tình nguyện viên (quan sát) Bảng chứa các giá trị quan sát được (dữ liệu).",
+      "titleEn": "Number of Hours Worked Per Week by Volunteer Type (Observed) The table contains observed (O) values (data).",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"table-73248\" data-summary=\"This table presents the observed hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\" class=\"styled-reader-table\"><thead valign=\"top\"> <tr> <th scope=\"col\" class=\"vn\">Loại tình nguyện viên</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">1–3 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">4–6 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">7–9 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Tổng hàng</th> </tr> </thead><tbody valign=\"top\"> <tr> <td class=\"vn\">Sinh viên cao đẳng cộng đồng</td> <td class=\"vn\">111</td> <td class=\"vn\">96</td> <td class=\"vn\">48</td> <td class=\"vn\">255</td> </tr> <tr> <td class=\"vn\">Sinh viên đại học hệ bốn năm</td> <td class=\"vn\">96</td> <td class=\"vn\">133</td> <td class=\"vn\">61</td> <td class=\"vn\">290</td> </tr> <tr> <td class=\"vn\">Người không phải sinh viên</td> <td class=\"vn\">91</td> <td class=\"vn\">150</td> <td class=\"vn\">53</td> <td class=\"vn\">294</td> </tr> <tr> <td class=\"vn\">Tổng cột</td> <td class=\"vn\">298</td> <td class=\"vn\">379</td> <td class=\"vn\">162</td> <td class=\"vn\">839</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"table-73248\" data-summary=\"This table presents the observed hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\" class=\"styled-reader-table\"><thead valign=\"top\"> <tr> <th scope=\"col\" class=\"eng\">Type of Volunteer</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">1–3 Hours</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">4–6 Hours</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">7–9 Hours</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Row Total</th> </tr> </thead><tbody valign=\"top\"> <tr> <td class=\"eng\">Community College Students</td> <td class=\"eng\">111</td> <td class=\"eng\">96</td> <td class=\"eng\">48</td> <td class=\"eng\">255</td> </tr> <tr> <td class=\"eng\">Four-Year College Students</td> <td class=\"eng\">96</td> <td class=\"eng\">133</td> <td class=\"eng\">61</td> <td class=\"eng\">290</td> </tr> <tr> <td class=\"eng\">Nonstudents</td> <td class=\"eng\">91</td> <td class=\"eng\">150</td> <td class=\"eng\">53</td> <td class=\"eng\">294</td> </tr> <tr> <td class=\"eng\">Column Total</td> <td class=\"eng\">298</td> <td class=\"eng\">379</td> <td class=\"eng\">162</td> <td class=\"eng\">839</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"table-73248\" data-summary=\"This table presents the observed hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\" class=\"styled-reader-table\"><thead valign=\"top\"> <tr> <th><div class=\"th-vi\">Loại tình nguyện viên</div><div class=\"th-en\">Type of Volunteer</div></th> <th><div class=\"th-vi\">1–3 giờ</div><div class=\"th-en\">1–3 Hours</div></th> <th><div class=\"th-vi\">4–6 giờ</div><div class=\"th-en\">4–6 Hours</div></th> <th><div class=\"th-vi\">7–9 giờ</div><div class=\"th-en\">7–9 Hours</div></th> <th><div class=\"th-vi\">Tổng hàng</div><div class=\"th-en\">Row Total</div></th> </tr> </thead><tbody valign=\"top\"> <tr> <td><div class=\"cell-vi\">Sinh viên cao đẳng cộng đồng</div><div class=\"cell-en\">Community College Students</div></td> <td><div class=\"cell-vi\">111</div><div class=\"cell-en\">111</div></td> <td><div class=\"cell-vi\">96</div><div class=\"cell-en\">96</div></td> <td><div class=\"cell-vi\">48</div><div class=\"cell-en\">48</div></td> <td><div class=\"cell-vi\">255</div><div class=\"cell-en\">255</div></td> </tr> <tr> <td><div class=\"cell-vi\">Sinh viên đại học hệ bốn năm</div><div class=\"cell-en\">Four-Year College Students</div></td> <td><div class=\"cell-vi\">96</div><div class=\"cell-en\">96</div></td> <td><div class=\"cell-vi\">133</div><div class=\"cell-en\">133</div></td> <td><div class=\"cell-vi\">61</div><div class=\"cell-en\">61</div></td> <td><div class=\"cell-vi\">290</div><div class=\"cell-en\">290</div></td> </tr> <tr> <td><div class=\"cell-vi\">Người không phải sinh viên</div><div class=\"cell-en\">Nonstudents</div></td> <td><div class=\"cell-vi\">91</div><div class=\"cell-en\">91</div></td> <td><div class=\"cell-vi\">150</div><div class=\"cell-en\">150</div></td> <td><div class=\"cell-vi\">53</div><div class=\"cell-en\">53</div></td> <td><div class=\"cell-vi\">294</div><div class=\"cell-en\">294</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tổng cột</div><div class=\"cell-en\">Column Total</div></td> <td><div class=\"cell-vi\">298</div><div class=\"cell-en\">298</div></td> <td><div class=\"cell-vi\">379</div><div class=\"cell-en\">379</div></td> <td><div class=\"cell-vi\">162</div><div class=\"cell-en\">162</div></td> <td><div class=\"cell-vi\">839</div><div class=\"cell-en\">839</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Type of Volunteer",
+          "vi": "Loại tình nguyện viên",
+          "enHtml": "Type of Volunteer",
+          "viHtml": "Loại tình nguyện viên"
+        },
+        {
+          "en": "1–3 Hours",
+          "vi": "1–3 giờ",
+          "enHtml": "1–3 Hours",
+          "viHtml": "1–3 giờ"
+        },
+        {
+          "en": "4–6 Hours",
+          "vi": "4–6 giờ",
+          "enHtml": "4–6 Hours",
+          "viHtml": "4–6 giờ"
+        },
+        {
+          "en": "7–9 Hours",
+          "vi": "7–9 giờ",
+          "enHtml": "7–9 Hours",
+          "viHtml": "7–9 giờ"
+        },
+        {
+          "en": "Row Total",
+          "vi": "Tổng hàng",
+          "enHtml": "Row Total",
+          "viHtml": "Tổng hàng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Community College Students",
+            "vi": "Sinh viên cao đẳng cộng đồng",
+            "enHtml": "Community College Students",
+            "viHtml": "Sinh viên cao đẳng cộng đồng"
+          },
+          {
+            "en": "111",
+            "vi": "111",
+            "enHtml": "111",
+            "viHtml": "111"
+          },
+          {
+            "en": "96",
+            "vi": "96",
+            "enHtml": "96",
+            "viHtml": "96"
+          },
+          {
+            "en": "48",
+            "vi": "48",
+            "enHtml": "48",
+            "viHtml": "48"
+          },
+          {
+            "en": "255",
+            "vi": "255",
+            "enHtml": "255",
+            "viHtml": "255"
+          }
+        ],
+        [
+          {
+            "en": "Four-Year College Students",
+            "vi": "Sinh viên đại học hệ bốn năm",
+            "enHtml": "Four-Year College Students",
+            "viHtml": "Sinh viên đại học hệ bốn năm"
+          },
+          {
+            "en": "96",
+            "vi": "96",
+            "enHtml": "96",
+            "viHtml": "96"
+          },
+          {
+            "en": "133",
+            "vi": "133",
+            "enHtml": "133",
+            "viHtml": "133"
+          },
+          {
+            "en": "61",
+            "vi": "61",
+            "enHtml": "61",
+            "viHtml": "61"
+          },
+          {
+            "en": "290",
+            "vi": "290",
+            "enHtml": "290",
+            "viHtml": "290"
+          }
+        ],
+        [
+          {
+            "en": "Nonstudents",
+            "vi": "Người không phải sinh viên",
+            "enHtml": "Nonstudents",
+            "viHtml": "Người không phải sinh viên"
+          },
+          {
+            "en": "91",
+            "vi": "91",
+            "enHtml": "91",
+            "viHtml": "91"
+          },
+          {
+            "en": "150",
+            "vi": "150",
+            "enHtml": "150",
+            "viHtml": "150"
+          },
+          {
+            "en": "53",
+            "vi": "53",
+            "enHtml": "53",
+            "viHtml": "53"
+          },
+          {
+            "en": "294",
+            "vi": "294",
+            "enHtml": "294",
+            "viHtml": "294"
+          }
+        ],
+        [
+          {
+            "en": "Column Total",
+            "vi": "Tổng cột",
+            "enHtml": "Column Total",
+            "viHtml": "Tổng cột"
+          },
+          {
+            "en": "298",
+            "vi": "298",
+            "enHtml": "298",
+            "viHtml": "298"
+          },
+          {
+            "en": "379",
+            "vi": "379",
+            "enHtml": "379",
+            "viHtml": "379"
+          },
+          {
+            "en": "162",
+            "vi": "162",
+            "enHtml": "162",
+            "viHtml": "162"
+          },
+          {
+            "en": "839",
+            "vi": "839",
+            "enHtml": "839",
+            "viHtml": "839"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "id8698829",
+      "type": "paragraph",
+      "number": "11.16",
+      "en": "Question 11.16.  Is the number of hours volunteered <strong>independent</strong> of the type of volunteer?",
+      "vi": "Câu 11.16. Số giờ tình nguyện có <strong>độc lập</strong> với loại tình nguyện viên không?",
+      "enClean": "Question 11.16. Is the number of hours volunteered independent of the type of volunteer?",
+      "viClean": "Câu 11.16. Số giờ tình nguyện có độc lập với loại tình nguyện viên không?"
+    },
+    {
+      "id": "id8698856",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\"><strong>Bảng quan sát</strong> và câu hỏi ở cuối bài toán, “Số giờ tình nguyện có độc lập với loại tình nguyện viên không?”, cho bạn biết đây là kiểm định tính độc lập. Hai yếu tố là <strong>số giờ tình nguyện</strong> và <strong>loại tình nguyện viên</strong>. Kiểm định này luôn là kiểm định một phía bên phải.</p>\n<p class=\"vn\"><em data-effect=\"italics\">H<sub>0</sub></em>: Số giờ tình nguyện <strong>độc lập</strong> với loại tình nguyện viên.</p>\n<p class=\"vn\"><em data-effect=\"italics\">H<sub>a</sub></em>: Số giờ tình nguyện <strong>phụ thuộc</strong> vào loại tình nguyện viên.</p>\n<p class=\"vn\">Các kết quả kỳ vọng được trình bày trong Bảng 11.16.</p>\n<div class=\"os-table\" id=\"table-73248a\"><table data-id=\"table-73248a\" data-summary=\"This table presents the expected hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\"> <thead valign=\"top\"> <tr><th scope=\"col\" class=\"\">Loại tình nguyện viên</th> <th data-align=\"center\" scope=\"col\" class=\"\">1–3 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"\">4–6 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"\">7–9 giờ</th></tr> </thead> <tbody valign=\"top\"> <tr><td class=\"\">Sinh viên cao đẳng cộng đồng</td><td class=\"\">90,57</td><td class=\"\">115,19</td><td class=\"\">49,24</td></tr> <tr><td class=\"\">Sinh viên đại học hệ bốn năm</td><td class=\"\">103,00</td><td class=\"\">131,00</td><td class=\"\">56,00</td></tr> <tr><td class=\"\">Người không phải sinh viên</td><td class=\"\">104,42</td><td class=\"\">132,81</td><td class=\"\">56,77</td></tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.16</span> <span class=\"os-divider\"> </span> <span class=\"os-title\" data-type=\"title\">Số giờ làm việc mỗi tuần theo loại tình nguyện viên (Kỳ vọng)</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Bảng chứa các giá trị <strong>kỳ vọng</strong> (<em data-effect=\"italics\">E</em>) (dữ liệu).</span> </div> </div>\n<p class=\"vn\">Ví dụ, phép tính tần số kỳ vọng cho ô trên cùng bên trái là</p>\n<p class=\"vn\"><strong>Tính thống kê kiểm định:</strong> <em data-effect=\"italics\">χ</em><sup>2</sup> = 12,99 (máy tính cầm tay hoặc máy tính)</p>\n<p class=\"vn\"><strong>Phân phối dùng cho kiểm định:</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msubsup><mi>χ</mi><mn>4</mn><mn>2</mn></msubsup></mrow></math></span></p>\n<p class=\"vn\"><em data-effect=\"italics\">df</em> = (3 cột – 1)(3 hàng – 1) = (2)(2) = 4</p>\n<p class=\"vn\"><strong>Đồ thị:</strong></p>\n<div class=\"os-figure\" id=\"fs-idm32439392\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm32439392\">\n  <span data-type=\"media\" id=\"id8547662\" data-alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" data-display=\"block\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-3-1.webp\" src=\"assets/introductory-statistics-2e/img-11-3-1.vi.webp\" data-media-type=\"image/png\" alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" width=\"950\" height=\"249\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">11.7</span>\n\n\n\n  \n  \n</figcaption></figure></div>\n<p class=\"vn\"><strong>Phát biểu xác suất:</strong> giá trị <em data-effect=\"italics\">p</em> = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">χ<sup>2</sup></em> &gt; 12,99) = 0,0113</p>\n<p class=\"vn\"><strong>So sánh <em data-effect=\"italics\">α</em> và giá trị <em data-effect=\"italics\">p</em>:</strong> Vì không cho trước <em data-effect=\"italics\">α</em>, giả sử <em data-effect=\"italics\">α</em> = 0,05. Giá trị <em data-effect=\"italics\">p</em> = 0,0113. <em data-effect=\"italics\">α</em> &gt; giá trị <em data-effect=\"italics\">p</em>.</p>\n<p class=\"vn\"><strong>Đưa ra quyết định:</strong> Vì <em data-effect=\"italics\">α</em> &gt; giá trị <em data-effect=\"italics\">p</em>, nên bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Điều này có nghĩa là các yếu tố không độc lập.</p>\n<p class=\"vn\"><strong>Kết luận:</strong> Ở mức ý nghĩa 5%, từ dữ liệu, có đủ bằng chứng để kết luận rằng số giờ tình nguyện và loại tình nguyện viên phụ thuộc vào nhau.</p>\n<p class=\"vn\">Đối với ví dụ trong Bảng 11.15, nếu có thêm một loại tình nguyện viên nữa là thanh thiếu niên thì bậc tự do sẽ là bao nhiêu?</p>\n<div data-type=\"note\" data-has-label=\"true\" id=\"fs-idp30286464\" class=\"statistics calculator ui-has-child-title\" data-label=\"\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Sử dụng máy tính TI-83, 83+, 84, 84+</span> </h3></header><section> <div class=\"os-note-body\"> <p id=\"element-854\" class=\"\">Nhấn phím <code data-type=\"code\">MATRX</code> rồi dùng phím mũi tên di chuyển sang <code data-type=\"code\">EDIT</code>. Nhấn <code data-type=\"code\">1:[A]</code>. Nhấn <code data-type=\"code\">3 ENTER 3 ENTER</code>. Nhập các giá trị trong bảng theo từng hàng từ Bảng 11.15. Nhấn <code data-type=\"code\">ENTER</code> sau mỗi giá trị. Nhấn <code data-type=\"code\">2nd QUIT</code>. Nhấn <code data-type=\"code\">STAT</code> rồi dùng phím mũi tên di chuyển sang <code data-type=\"code\">TESTS</code>. Dùng phím mũi tên di chuyển xuống <code data-type=\"code\">C:χ2-TEST</code>. Nhấn <code data-type=\"code\">ENTER</code>. Bạn sẽ thấy <code data-type=\"code\">Observed:[A] and Expected:[B]</code>. Nếu cần, hãy dùng các phím mũi tên để di chuyển con trỏ ra sau <code data-type=\"code\">Observed:</code> rồi nhấn <code data-type=\"code\">2nd MATRX</code>. Nhấn <code data-type=\"code\">1:[A]</code> để chọn ma trận A. Không cần thiết phải nhập các giá trị kỳ vọng. Ma trận được liệt kê sau <code data-type=\"code\">Expected:</code> có thể để trống. Dùng phím mũi tên di chuyển xuống <code data-type=\"code\">Calculate</code>. Nhấn <code data-type=\"code\">ENTER</code>. Thống kê kiểm định là 12,9909 và giá trị <em data-effect=\"italics\">p</em> = 0,0113. Thực hiện lại quy trình này lần thứ hai, nhưng dùng phím mũi tên di chuyển xuống <code data-type=\"code\">Draw</code> thay vì <code data-type=\"code\">calculate</code>.</p></div></section></div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>The <strong>observed table</strong> and the question at the end of the problem, \"Is the number of hours volunteered independent of the type of volunteer?\" tell you this is a test of independence. The two factors are <strong>number of hours volunteered</strong> and <strong>type of volunteer</strong>. This test is always right-tailed.</p>\n<p><em data-effect=\"italics\">H<sub>0</sub></em>: The number of hours volunteered is <strong>independent</strong> of the type of volunteer.</p>\n<p><em data-effect=\"italics\">H<sub>a</sub></em>: The number of hours volunteered is <strong>dependent</strong> on the type of volunteer.</p>\n<p>The expected results are in <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248a\" class=\"autogenerated-content\" aria-label=\"View Table 11.16\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248a\">Table 11.16</a>.</p>\n<div class=\"os-table\" id=\"table-73248a\"><table data-id=\"table-73248a\" data-summary=\"This table presents the expected hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\">\n  \n  <thead valign=\"top\">\n    <tr><th scope=\"col\" class=\"\">Type of Volunteer</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">1-3 Hours</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">4-6 Hours</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">7-9 Hours</th></tr>\n  </thead>\n  <tbody valign=\"top\">\n    <tr><td class=\"\">Community College Students</td><td class=\"\">90.57</td><td class=\"\">115.19</td><td class=\"\">49.24</td></tr>\n    <tr><td class=\"\">Four-Year College Students</td><td class=\"\">103.00</td><td class=\"\">131.00</td><td class=\"\">56.00</td></tr>\n    <tr><td class=\"\">Nonstudents</td><td class=\"\">104.42</td><td class=\"\">132.81</td><td class=\"\">56.77</td></tr>\n   </tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">11.16</span>\n  <span class=\"os-divider\"> </span>\n<span class=\"os-title\" data-type=\"title\">Number of Hours Worked Per Week by Volunteer Type (Expected)</span>\n\n  <span class=\"os-divider\"> </span>\n<span class=\"os-caption\">The table contains <strong>expected</strong> (<em data-effect=\"italics\">E</em>) values (data).</span>\n\n</div>\n</div>\n<p>For example, the calculation for the expected frequency for the top left cell is</p>\n<p><strong>Calculate the test statistic:</strong> <em data-effect=\"italics\">χ</em><sup>2</sup> = 12.99 (calculator or computer)</p>\n<p><strong>Distribution for the test:</strong>\n  <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msubsup><mi>χ</mi><mn>4</mn><mn>2</mn></msubsup></mrow></math></span></p>\n<p><em data-effect=\"italics\">df</em> = (3 columns – 1)(3 rows – 1) = (2)(2) = 4</p>\n<p><strong>Graph:</strong></p>\n<div class=\"os-figure\" id=\"fs-idm32439392\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm32439392\">\n  <span data-type=\"media\" id=\"id8547662\" data-alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" data-display=\"block\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-3-1.webp\" src=\"assets/introductory-statistics-2e/img-11-3-1.webp\" data-media-type=\"image/png\" alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" width=\"950\" height=\"249\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.7</span>\n\n\n\n  \n  \n</figcaption></figure></div>\n<p><strong>Probability statement:</strong> <em data-effect=\"italics\">p</em>-value=<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">χ<sup>2</sup></em> &gt; 12.99) = 0.0113</p>\n<p><strong>Compare <em data-effect=\"italics\">α</em> and the <em data-effect=\"italics\">p</em>-value:</strong> Since no <em data-effect=\"italics\">α</em> is given, assume <em data-effect=\"italics\">α</em> = 0.05. <em data-effect=\"italics\">p</em>-value = 0.0113. <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value.</p>\n<p><strong>Make a decision:</strong> Since <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value, reject <em data-effect=\"italics\">H<sub>0</sub></em>. This means that the factors are not independent.</p>\n<p><strong>Conclusion:</strong> At a 5% level of significance, from the data, there is sufficient evidence to conclude that the number of hours volunteered and the type of volunteer are dependent on one another.</p>\n<p>For the example in <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248\">Table 11.15</a>, if there had been another type of volunteer, teenagers, what would the degrees of freedom be?</p>\n<div data-type=\"note\" data-has-label=\"true\" id=\"fs-idp30286464\" class=\"statistics calculator ui-has-child-title\" data-label=\"\"><header><h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\">Using the TI-83, 83+, 84, 84+ Calculator</span>\n</h3></header><section>\n<div class=\"os-note-body\">\n<p id=\"element-854\" class=\"\">Press the <code data-type=\"code\">MATRX</code> key and arrow over to <code data-type=\"code\">EDIT</code>. Press <code data-type=\"code\">1:[A]</code>. Press <code data-type=\"code\">3 ENTER 3 ENTER</code>. Enter the table values by row from <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248\">Table 11.15</a>. Press <code data-type=\"code\">ENTER</code> after each. Press <code data-type=\"code\">2nd QUIT</code>. Press <code data-type=\"code\">STAT</code> and arrow over to <code data-type=\"code\">TESTS</code>. Arrow down to <code data-type=\"code\">C:χ2-TEST</code>. Press <code data-type=\"code\">ENTER</code>. You should see <code data-type=\"code\">Observed:[A] and Expected:[B]</code>. If necessary, use the arrow keys to move the cursor after <code data-type=\"code\">Observed:</code> and press <code data-type=\"code\">2nd MATRX</code>. Press <code data-type=\"code\">1:[A]</code> to select matrix A. It is not necessary to enter expected values. The matrix listed after <code data-type=\"code\">Expected:</code> can be blank. Arrow down to <code data-type=\"code\">Calculate</code>. Press <code data-type=\"code\">ENTER</code>. The test statistic is 12.9909 and the <em data-effect=\"italics\">p</em>-value = 0.0113. Do the procedure a second time, but arrow down to <code data-type=\"code\">Draw</code> instead of <code data-type=\"code\">calculate</code>.</p></div></section></div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">The <strong>observed table</strong> and the question at the end of the problem, \"Is the number of hours volunteered independent of the type of volunteer?\" tell you this is a test of independence. The two factors are <strong>number of hours volunteered</strong> and <strong>type of volunteer</strong>. This test is always right-tailed.</p><p class=\"vn sub-vi\"><strong>Bảng quan sát</strong> và câu hỏi ở cuối bài toán, “Số giờ tình nguyện có độc lập với loại tình nguyện viên không?”, cho bạn biết đây là kiểm định tính độc lập. Hai yếu tố là <strong>số giờ tình nguyện</strong> và <strong>loại tình nguyện viên</strong>. Kiểm định này luôn là kiểm định một phía bên phải.</p>\n<p class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>0</sub></em>: The number of hours volunteered is <strong>independent</strong> of the type of volunteer.</p><p class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>0</sub></em>: Số giờ tình nguyện <strong>độc lập</strong> với loại tình nguyện viên.</p>\n<p class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>a</sub></em>: The number of hours volunteered is <strong>dependent</strong> on the type of volunteer.</p><p class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>a</sub></em>: Số giờ tình nguyện <strong>phụ thuộc</strong> vào loại tình nguyện viên.</p>\n<p class=\"eng sub-en\">The expected results are in <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248a\" class=\"autogenerated-content\" aria-label=\"View Table 11.16\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248a\">Table 11.16</a>.</p><p class=\"vn sub-vi\">Các kết quả kỳ vọng được trình bày trong Bảng 11.16.</p>\n<div class=\"eng sub-en\"><div class=\"os-table\" id=\"table-73248a\"><table data-id=\"table-73248a\" data-summary=\"This table presents the expected hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\">\n  \n  <thead valign=\"top\">\n    <tr><th scope=\"col\" class=\"\">Type of Volunteer</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">1-3 Hours</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">4-6 Hours</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">7-9 Hours</th></tr>\n  </thead>\n  <tbody valign=\"top\">\n    <tr><td class=\"\">Community College Students</td><td class=\"\">90.57</td><td class=\"\">115.19</td><td class=\"\">49.24</td></tr>\n    <tr><td class=\"\">Four-Year College Students</td><td class=\"\">103.00</td><td class=\"\">131.00</td><td class=\"\">56.00</td></tr>\n    <tr><td class=\"\">Nonstudents</td><td class=\"\">104.42</td><td class=\"\">132.81</td><td class=\"\">56.77</td></tr>\n   </tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">11.16</span>\n  <span class=\"os-divider\"> </span>\n<span class=\"os-title\" data-type=\"title\">Number of Hours Worked Per Week by Volunteer Type (Expected)</span>\n\n  <span class=\"os-divider\"> </span>\n<span class=\"os-caption\">The table contains <strong>expected</strong> (<em data-effect=\"italics\">E</em>) values (data).</span>\n\n</div>\n</div></div><div class=\"vn sub-vi\"><div class=\"os-table\" id=\"table-73248a\"><table data-id=\"table-73248a\" data-summary=\"This table presents the expected hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\"> <thead valign=\"top\"> <tr><th scope=\"col\" class=\"\">Loại tình nguyện viên</th> <th data-align=\"center\" scope=\"col\" class=\"\">1–3 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"\">4–6 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"\">7–9 giờ</th></tr> </thead> <tbody valign=\"top\"> <tr><td class=\"\">Sinh viên cao đẳng cộng đồng</td><td class=\"\">90,57</td><td class=\"\">115,19</td><td class=\"\">49,24</td></tr> <tr><td class=\"\">Sinh viên đại học hệ bốn năm</td><td class=\"\">103,00</td><td class=\"\">131,00</td><td class=\"\">56,00</td></tr> <tr><td class=\"\">Người không phải sinh viên</td><td class=\"\">104,42</td><td class=\"\">132,81</td><td class=\"\">56,77</td></tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.16</span> <span class=\"os-divider\"> </span> <span class=\"os-title\" data-type=\"title\">Số giờ làm việc mỗi tuần theo loại tình nguyện viên (Kỳ vọng)</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Bảng chứa các giá trị <strong>kỳ vọng</strong> (<em data-effect=\"italics\">E</em>) (dữ liệu).</span> </div> </div></div>\n<p class=\"eng sub-en\">For example, the calculation for the expected frequency for the top left cell is</p><p class=\"vn sub-vi\">Ví dụ, phép tính tần số kỳ vọng cho ô trên cùng bên trái là</p>\n<p class=\"eng sub-en\"><strong>Calculate the test statistic:</strong> <em data-effect=\"italics\">χ</em><sup>2</sup> = 12.99 (calculator or computer)</p><p class=\"vn sub-vi\"><strong>Tính thống kê kiểm định:</strong> <em data-effect=\"italics\">χ</em><sup>2</sup> = 12,99 (máy tính cầm tay hoặc máy tính)</p>\n<p class=\"eng sub-en\"><strong>Distribution for the test:</strong>\n  <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msubsup><mi>χ</mi><mn>4</mn><mn>2</mn></msubsup></mrow></math></span></p><p class=\"vn sub-vi\"><strong>Phân phối dùng cho kiểm định:</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msubsup><mi>χ</mi><mn>4</mn><mn>2</mn></msubsup></mrow></math></span></p>\n<p class=\"eng sub-en\"><em data-effect=\"italics\">df</em> = (3 columns – 1)(3 rows – 1) = (2)(2) = 4</p><p class=\"vn sub-vi\"><em data-effect=\"italics\">df</em> = (3 cột – 1)(3 hàng – 1) = (2)(2) = 4</p>\n<p class=\"eng sub-en\"><strong>Graph:</strong></p><p class=\"vn sub-vi\"><strong>Đồ thị:</strong></p>\n<div class=\"os-figure\" id=\"fs-idm32439392\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm32439392\">\n  <span data-type=\"media\" id=\"id8547662\" data-alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" data-display=\"block\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-3-1.webp\" src=\"assets/introductory-statistics-2e/img-11-3-1.vi.webp\" data-media-type=\"image/png\" alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" width=\"950\" height=\"249\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container eng sub-en\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.7</span>\n\n\n\n  \n  \n</figcaption><figcaption class=\"os-caption-container vn sub-vi\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">11.7</span>\n\n\n\n  \n  \n</figcaption></figure></div>\n<p class=\"eng sub-en\"><strong>Probability statement:</strong> <em data-effect=\"italics\">p</em>-value=<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">χ<sup>2</sup></em> &gt; 12.99) = 0.0113</p><p class=\"vn sub-vi\"><strong>Phát biểu xác suất:</strong> giá trị <em data-effect=\"italics\">p</em> = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">χ<sup>2</sup></em> &gt; 12,99) = 0,0113</p>\n<p class=\"eng sub-en\"><strong>Compare <em data-effect=\"italics\">α</em> and the <em data-effect=\"italics\">p</em>-value:</strong> Since no <em data-effect=\"italics\">α</em> is given, assume <em data-effect=\"italics\">α</em> = 0.05. <em data-effect=\"italics\">p</em>-value = 0.0113. <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value.</p><p class=\"vn sub-vi\"><strong>So sánh <em data-effect=\"italics\">α</em> và giá trị <em data-effect=\"italics\">p</em>:</strong> Vì không cho trước <em data-effect=\"italics\">α</em>, giả sử <em data-effect=\"italics\">α</em> = 0,05. Giá trị <em data-effect=\"italics\">p</em> = 0,0113. <em data-effect=\"italics\">α</em> &gt; giá trị <em data-effect=\"italics\">p</em>.</p>\n<p class=\"eng sub-en\"><strong>Make a decision:</strong> Since <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value, reject <em data-effect=\"italics\">H<sub>0</sub></em>. This means that the factors are not independent.</p><p class=\"vn sub-vi\"><strong>Đưa ra quyết định:</strong> Vì <em data-effect=\"italics\">α</em> &gt; giá trị <em data-effect=\"italics\">p</em>, nên bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Điều này có nghĩa là các yếu tố không độc lập.</p>\n<p class=\"eng sub-en\"><strong>Conclusion:</strong> At a 5% level of significance, from the data, there is sufficient evidence to conclude that the number of hours volunteered and the type of volunteer are dependent on one another.</p><p class=\"vn sub-vi\"><strong>Kết luận:</strong> Ở mức ý nghĩa 5%, từ dữ liệu, có đủ bằng chứng để kết luận rằng số giờ tình nguyện và loại tình nguyện viên phụ thuộc vào nhau.</p>\n<p class=\"eng sub-en\">For the example in <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248\">Table 11.15</a>, if there had been another type of volunteer, teenagers, what would the degrees of freedom be?</p><p class=\"vn sub-vi\">Đối với ví dụ trong Bảng 11.15, nếu có thêm một loại tình nguyện viên nữa là thanh thiếu niên thì bậc tự do sẽ là bao nhiêu?</p>\n<div class=\"eng sub-en\"><div data-type=\"note\" data-has-label=\"true\" id=\"fs-idp30286464\" class=\"statistics calculator ui-has-child-title\" data-label=\"\"><header><h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\">Using the TI-83, 83+, 84, 84+ Calculator</span>\n</h3></header><section>\n<div class=\"os-note-body\">\n<p id=\"element-854\" class=\"\">Press the <code data-type=\"code\">MATRX</code> key and arrow over to <code data-type=\"code\">EDIT</code>. Press <code data-type=\"code\">1:[A]</code>. Press <code data-type=\"code\">3 ENTER 3 ENTER</code>. Enter the table values by row from <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248\">Table 11.15</a>. Press <code data-type=\"code\">ENTER</code> after each. Press <code data-type=\"code\">2nd QUIT</code>. Press <code data-type=\"code\">STAT</code> and arrow over to <code data-type=\"code\">TESTS</code>. Arrow down to <code data-type=\"code\">C:χ2-TEST</code>. Press <code data-type=\"code\">ENTER</code>. You should see <code data-type=\"code\">Observed:[A] and Expected:[B]</code>. If necessary, use the arrow keys to move the cursor after <code data-type=\"code\">Observed:</code> and press <code data-type=\"code\">2nd MATRX</code>. Press <code data-type=\"code\">1:[A]</code> to select matrix A. It is not necessary to enter expected values. The matrix listed after <code data-type=\"code\">Expected:</code> can be blank. Arrow down to <code data-type=\"code\">Calculate</code>. Press <code data-type=\"code\">ENTER</code>. The test statistic is 12.9909 and the <em data-effect=\"italics\">p</em>-value = 0.0113. Do the procedure a second time, but arrow down to <code data-type=\"code\">Draw</code> instead of <code data-type=\"code\">calculate</code>.</p></div></section></div></div><div class=\"vn sub-vi\"><div data-type=\"note\" data-has-label=\"true\" id=\"fs-idp30286464\" class=\"statistics calculator ui-has-child-title\" data-label=\"\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Sử dụng máy tính TI-83, 83+, 84, 84+</span> </h3></header><section> <div class=\"os-note-body\"> <p id=\"element-854\" class=\"\">Nhấn phím <code data-type=\"code\">MATRX</code> rồi dùng phím mũi tên di chuyển sang <code data-type=\"code\">EDIT</code>. Nhấn <code data-type=\"code\">1:[A]</code>. Nhấn <code data-type=\"code\">3 ENTER 3 ENTER</code>. Nhập các giá trị trong bảng theo từng hàng từ Bảng 11.15. Nhấn <code data-type=\"code\">ENTER</code> sau mỗi giá trị. Nhấn <code data-type=\"code\">2nd QUIT</code>. Nhấn <code data-type=\"code\">STAT</code> rồi dùng phím mũi tên di chuyển sang <code data-type=\"code\">TESTS</code>. Dùng phím mũi tên di chuyển xuống <code data-type=\"code\">C:χ2-TEST</code>. Nhấn <code data-type=\"code\">ENTER</code>. Bạn sẽ thấy <code data-type=\"code\">Observed:[A] and Expected:[B]</code>. Nếu cần, hãy dùng các phím mũi tên để di chuyển con trỏ ra sau <code data-type=\"code\">Observed:</code> rồi nhấn <code data-type=\"code\">2nd MATRX</code>. Nhấn <code data-type=\"code\">1:[A]</code> để chọn ma trận A. Không cần thiết phải nhập các giá trị kỳ vọng. Ma trận được liệt kê sau <code data-type=\"code\">Expected:</code> có thể để trống. Dùng phím mũi tên di chuyển xuống <code data-type=\"code\">Calculate</code>. Nhấn <code data-type=\"code\">ENTER</code>. Thống kê kiểm định là 12,9909 và giá trị <em data-effect=\"italics\">p</em> = 0,0113. Thực hiện lại quy trình này lần thứ hai, nhưng dùng phím mũi tên di chuyển xuống <code data-type=\"code\">Draw</code> thay vì <code data-type=\"code\">calculate</code>.</p></div></section></div></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "The <strong>observed table</strong> and the question at the end of the problem, \"Is the number of hours volunteered independent of the type of volunteer?\" tell you this is a test of independence. The two factors are <strong>number of hours volunteered</strong> and <strong>type of volunteer</strong>. This test is always right-tailed.",
+          "vi": "<strong>Bảng quan sát</strong> và câu hỏi ở cuối bài toán, “Số giờ tình nguyện có độc lập với loại tình nguyện viên không?”, cho bạn biết đây là kiểm định tính độc lập. Hai yếu tố là <strong>số giờ tình nguyện</strong> và <strong>loại tình nguyện viên</strong>. Kiểm định này luôn là kiểm định một phía bên phải.",
+          "enClean": "The observed table and the question at the end of the problem, \"Is the number of hours volunteered independent of the type of volunteer?\" tell you this is a test of independence. The two factors are number of hours volunteered and type of volunteer. This test is always right-tailed.",
+          "viClean": "Bảng quan sát và câu hỏi ở cuối bài toán, “Số giờ tình nguyện có độc lập với loại tình nguyện viên không?”, cho bạn biết đây là kiểm định tính độc lập. Hai yếu tố là số giờ tình nguyện và loại tình nguyện viên. Kiểm định này luôn là kiểm định một phía bên phải."
+        },
+        {
+          "en": "<em data-effect=\"italics\">H<sub>0</sub></em>: The number of hours volunteered is <strong>independent</strong> of the type of volunteer.",
+          "vi": "<em data-effect=\"italics\">H<sub>0</sub></em>: Số giờ tình nguyện <strong>độc lập</strong> với loại tình nguyện viên.",
+          "enClean": "H0: The number of hours volunteered is independent of the type of volunteer.",
+          "viClean": "H0: Số giờ tình nguyện độc lập với loại tình nguyện viên."
+        },
+        {
+          "en": "<em data-effect=\"italics\">H<sub>a</sub></em>: The number of hours volunteered is <strong>dependent</strong> on the type of volunteer.",
+          "vi": "<em data-effect=\"italics\">H<sub>a</sub></em>: Số giờ tình nguyện <strong>phụ thuộc</strong> vào loại tình nguyện viên.",
+          "enClean": "Ha: The number of hours volunteered is dependent on the type of volunteer.",
+          "viClean": "Ha: Số giờ tình nguyện phụ thuộc vào loại tình nguyện viên."
+        },
+        {
+          "en": "The expected results are in <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248a\" class=\"autogenerated-content\" aria-label=\"View Table 11.16\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248a\">Table 11.16</a>.",
+          "vi": "Các kết quả kỳ vọng được trình bày trong Bảng 11.16.",
+          "enClean": "The expected results are in Table 11.16.",
+          "viClean": "Các kết quả kỳ vọng được trình bày trong Bảng 11.16."
+        },
+        {
+          "en": "<div class=\"os-table\" id=\"table-73248a\"><table data-id=\"table-73248a\" data-summary=\"This table presents the expected hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\">\n  \n  <thead valign=\"top\">\n    <tr><th scope=\"col\" class=\"\">Type of Volunteer</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">1-3 Hours</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">4-6 Hours</th> \t<th data-align=\"center\" scope=\"col\" class=\"\">7-9 Hours</th></tr>\n  </thead>\n  <tbody valign=\"top\">\n    <tr><td class=\"\">Community College Students</td><td class=\"\">90.57</td><td class=\"\">115.19</td><td class=\"\">49.24</td></tr>\n    <tr><td class=\"\">Four-Year College Students</td><td class=\"\">103.00</td><td class=\"\">131.00</td><td class=\"\">56.00</td></tr>\n    <tr><td class=\"\">Nonstudents</td><td class=\"\">104.42</td><td class=\"\">132.81</td><td class=\"\">56.77</td></tr>\n   </tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">11.16</span>\n  <span class=\"os-divider\"> </span>\n<span class=\"os-title\" data-type=\"title\">Number of Hours Worked Per Week by Volunteer Type (Expected)</span>\n\n  <span class=\"os-divider\"> </span>\n<span class=\"os-caption\">The table contains <strong>expected</strong> (<em data-effect=\"italics\">E</em>) values (data).</span>\n\n</div>\n</div>",
+          "vi": "<div class=\"os-table\" id=\"table-73248a\"><table data-id=\"table-73248a\" data-summary=\"This table presents the expected hours per week volunteered by type of volunteer. The first row represents community-college students, the second row represents four-year college students, and the third row represents non-students. The second column is 1-3 hours per week, the third column is 4-6 hours per week, and the fourth column is 7-9 hours per week.\"> <thead valign=\"top\"> <tr><th scope=\"col\" class=\"\">Loại tình nguyện viên</th> <th data-align=\"center\" scope=\"col\" class=\"\">1–3 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"\">4–6 giờ</th> <th data-align=\"center\" scope=\"col\" class=\"\">7–9 giờ</th></tr> </thead> <tbody valign=\"top\"> <tr><td class=\"\">Sinh viên cao đẳng cộng đồng</td><td class=\"\">90,57</td><td class=\"\">115,19</td><td class=\"\">49,24</td></tr> <tr><td class=\"\">Sinh viên đại học hệ bốn năm</td><td class=\"\">103,00</td><td class=\"\">131,00</td><td class=\"\">56,00</td></tr> <tr><td class=\"\">Người không phải sinh viên</td><td class=\"\">104,42</td><td class=\"\">132,81</td><td class=\"\">56,77</td></tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.16</span> <span class=\"os-divider\"> </span> <span class=\"os-title\" data-type=\"title\">Số giờ làm việc mỗi tuần theo loại tình nguyện viên (Kỳ vọng)</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Bảng chứa các giá trị <strong>kỳ vọng</strong> (<em data-effect=\"italics\">E</em>) (dữ liệu).</span> </div> </div>",
+          "enClean": "Type of Volunteer 1-3 Hours 4-6 Hours 7-9 Hours Community College Students90.57115.1949.24 Four-Year College Students103.00131.0056.00 Nonstudents104.42132.8156.77 Table 11.16 Number of Hours Worked Per Week by Volunteer Type (Expected) The table contains expected (E) values (data).",
+          "viClean": "Loại tình nguyện viên 1–3 giờ 4–6 giờ 7–9 giờ Sinh viên cao đẳng cộng đồng90,57115,1949,24 Sinh viên đại học hệ bốn năm103,00131,0056,00 Người không phải sinh viên104,42132,8156,77 Bảng 11.16 Số giờ làm việc mỗi tuần theo loại tình nguyện viên (Kỳ vọng) Bảng chứa các giá trị kỳ vọng (E) (dữ liệu)."
+        },
+        {
+          "en": "For example, the calculation for the expected frequency for the top left cell is",
+          "vi": "Ví dụ, phép tính tần số kỳ vọng cho ô trên cùng bên trái là",
+          "enClean": "For example, the calculation for the expected frequency for the top left cell is",
+          "viClean": "Ví dụ, phép tính tần số kỳ vọng cho ô trên cùng bên trái là"
+        },
+        {
+          "en": "<strong>Calculate the test statistic:</strong> <em data-effect=\"italics\">χ</em><sup>2</sup> = 12.99 (calculator or computer)",
+          "vi": "<strong>Tính thống kê kiểm định:</strong> <em data-effect=\"italics\">χ</em><sup>2</sup> = 12,99 (máy tính cầm tay hoặc máy tính)",
+          "enClean": "Calculate the test statistic: χ2 = 12.99 (calculator or computer)",
+          "viClean": "Tính thống kê kiểm định: χ2 = 12,99 (máy tính cầm tay hoặc máy tính)"
+        },
+        {
+          "en": "<strong>Distribution for the test:</strong>\n  <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msubsup><mi>χ</mi><mn>4</mn><mn>2</mn></msubsup></mrow></math></span>",
+          "vi": "<strong>Phân phối dùng cho kiểm định:</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msubsup><mi>χ</mi><mn>4</mn><mn>2</mn></msubsup></mrow></math></span>",
+          "enClean": "Distribution for the test: χ42χ42",
+          "viClean": "Phân phối dùng cho kiểm định: χ42χ42"
+        },
+        {
+          "en": "<em data-effect=\"italics\">df</em> = (3 columns – 1)(3 rows – 1) = (2)(2) = 4",
+          "vi": "<em data-effect=\"italics\">df</em> = (3 cột – 1)(3 hàng – 1) = (2)(2) = 4",
+          "enClean": "df = (3 columns – 1)(3 rows – 1) = (2)(2) = 4",
+          "viClean": "df = (3 cột – 1)(3 hàng – 1) = (2)(2) = 4"
+        },
+        {
+          "en": "<strong>Graph:</strong>",
+          "vi": "<strong>Đồ thị:</strong>",
+          "enClean": "Graph:",
+          "viClean": "Đồ thị:"
+        },
+        {
+          "en": "<div class=\"os-figure\" id=\"fs-idm32439392\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm32439392\">\n  <span data-type=\"media\" id=\"id8547662\" data-alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" data-display=\"block\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-3-1.webp\" src=\"assets/introductory-statistics-2e/img-11-3-1.webp\" data-media-type=\"image/png\" alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" width=\"950\" height=\"249\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.7</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+          "vi": "<div class=\"os-figure\" id=\"fs-idm32439392\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idm32439392\">\n  <span data-type=\"media\" id=\"id8547662\" data-alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" data-display=\"block\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-3-1.webp\" src=\"assets/introductory-statistics-2e/img-11-3-1.vi.webp\" data-media-type=\"image/png\" alt=\"Nonsymmetrical chi-square curve with values of 0 and 12.99 on the x-axis representing the test statistic of number of hours worked by volunteers of different types. A vertical upward line extends from 12.99 to the curve and the area to the right of this is equal to the p-value.\" width=\"950\" height=\"249\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">11.7</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+          "enClean": "Figure 11.7",
+          "viClean": "Hình 11.7"
+        },
+        {
+          "en": "<strong>Probability statement:</strong> <em data-effect=\"italics\">p</em>-value=<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">χ<sup>2</sup></em> &gt; 12.99) = 0.0113",
+          "vi": "<strong>Phát biểu xác suất:</strong> giá trị <em data-effect=\"italics\">p</em> = <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">χ<sup>2</sup></em> &gt; 12,99) = 0,0113",
+          "enClean": "Probability statement: p-value=P(χ2 > 12.99) = 0.0113",
+          "viClean": "Phát biểu xác suất: giá trị p = P(χ2 > 12,99) = 0,0113"
+        },
+        {
+          "en": "<strong>Compare <em data-effect=\"italics\">α</em> and the <em data-effect=\"italics\">p</em>-value:</strong> Since no <em data-effect=\"italics\">α</em> is given, assume <em data-effect=\"italics\">α</em> = 0.05. <em data-effect=\"italics\">p</em>-value = 0.0113. <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value.",
+          "vi": "<strong>So sánh <em data-effect=\"italics\">α</em> và giá trị <em data-effect=\"italics\">p</em>:</strong> Vì không cho trước <em data-effect=\"italics\">α</em>, giả sử <em data-effect=\"italics\">α</em> = 0,05. Giá trị <em data-effect=\"italics\">p</em> = 0,0113. <em data-effect=\"italics\">α</em> &gt; giá trị <em data-effect=\"italics\">p</em>.",
+          "enClean": "Compare α and the p-value: Since no α is given, assume α = 0.05. p-value = 0.0113. α > p-value.",
+          "viClean": "So sánh α và giá trị p: Vì không cho trước α, giả sử α = 0,05. Giá trị p = 0,0113. α > giá trị p."
+        },
+        {
+          "en": "<strong>Make a decision:</strong> Since <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value, reject <em data-effect=\"italics\">H<sub>0</sub></em>. This means that the factors are not independent.",
+          "vi": "<strong>Đưa ra quyết định:</strong> Vì <em data-effect=\"italics\">α</em> &gt; giá trị <em data-effect=\"italics\">p</em>, nên bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Điều này có nghĩa là các yếu tố không độc lập.",
+          "enClean": "Make a decision: Since α > p-value, reject H0. This means that the factors are not independent.",
+          "viClean": "Đưa ra quyết định: Vì α > giá trị p, nên bác bỏ H0. Điều này có nghĩa là các yếu tố không độc lập."
+        },
+        {
+          "en": "<strong>Conclusion:</strong> At a 5% level of significance, from the data, there is sufficient evidence to conclude that the number of hours volunteered and the type of volunteer are dependent on one another.",
+          "vi": "<strong>Kết luận:</strong> Ở mức ý nghĩa 5%, từ dữ liệu, có đủ bằng chứng để kết luận rằng số giờ tình nguyện và loại tình nguyện viên phụ thuộc vào nhau.",
+          "enClean": "Conclusion: At a 5% level of significance, from the data, there is sufficient evidence to conclude that the number of hours volunteered and the type of volunteer are dependent on one another.",
+          "viClean": "Kết luận: Ở mức ý nghĩa 5%, từ dữ liệu, có đủ bằng chứng để kết luận rằng số giờ tình nguyện và loại tình nguyện viên phụ thuộc vào nhau."
+        },
+        {
+          "en": "For the example in <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248\">Table 11.15</a>, if there had been another type of volunteer, teenagers, what would the degrees of freedom be?",
+          "vi": "Đối với ví dụ trong Bảng 11.15, nếu có thêm một loại tình nguyện viên nữa là thanh thiếu niên thì bậc tự do sẽ là bao nhiêu?",
+          "enClean": "For the example in Table 11.15, if there had been another type of volunteer, teenagers, what would the degrees of freedom be?",
+          "viClean": "Đối với ví dụ trong Bảng 11.15, nếu có thêm một loại tình nguyện viên nữa là thanh thiếu niên thì bậc tự do sẽ là bao nhiêu?"
+        },
+        {
+          "en": "<div data-type=\"note\" data-has-label=\"true\" id=\"fs-idp30286464\" class=\"statistics calculator ui-has-child-title\" data-label=\"\"><header><h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\">Using the TI-83, 83+, 84, 84+ Calculator</span>\n</h3></header><section>\n<div class=\"os-note-body\">\n<p id=\"element-854\" class=\"\">Press the <code data-type=\"code\">MATRX</code> key and arrow over to <code data-type=\"code\">EDIT</code>. Press <code data-type=\"code\">1:[A]</code>. Press <code data-type=\"code\">3 ENTER 3 ENTER</code>. Enter the table values by row from <a href=\"/books/introductory-statistics-2e/11-3-test-of-independence#table-73248\" class=\"autogenerated-content\" aria-label=\"View Table 11.15\" data-page-slug=\"11-3-test-of-independence\" data-page-fragment=\"table-73248\">Table 11.15</a>. Press <code data-type=\"code\">ENTER</code> after each. Press <code data-type=\"code\">2nd QUIT</code>. Press <code data-type=\"code\">STAT</code> and arrow over to <code data-type=\"code\">TESTS</code>. Arrow down to <code data-type=\"code\">C:χ2-TEST</code>. Press <code data-type=\"code\">ENTER</code>. You should see <code data-type=\"code\">Observed:[A] and Expected:[B]</code>. If necessary, use the arrow keys to move the cursor after <code data-type=\"code\">Observed:</code> and press <code data-type=\"code\">2nd MATRX</code>. Press <code data-type=\"code\">1:[A]</code> to select matrix A. It is not necessary to enter expected values. The matrix listed after <code data-type=\"code\">Expected:</code> can be blank. Arrow down to <code data-type=\"code\">Calculate</code>. Press <code data-type=\"code\">ENTER</code>. The test statistic is 12.9909 and the <em data-effect=\"italics\">p</em>-value = 0.0113. Do the procedure a second time, but arrow down to <code data-type=\"code\">Draw</code> instead of <code data-type=\"code\">calculate</code>.</p></div></section></div>",
+          "vi": "<div data-type=\"note\" data-has-label=\"true\" id=\"fs-idp30286464\" class=\"statistics calculator ui-has-child-title\" data-label=\"\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Sử dụng máy tính TI-83, 83+, 84, 84+</span> </h3></header><section> <div class=\"os-note-body\"> <p id=\"element-854\" class=\"\">Nhấn phím <code data-type=\"code\">MATRX</code> rồi dùng phím mũi tên di chuyển sang <code data-type=\"code\">EDIT</code>. Nhấn <code data-type=\"code\">1:[A]</code>. Nhấn <code data-type=\"code\">3 ENTER 3 ENTER</code>. Nhập các giá trị trong bảng theo từng hàng từ Bảng 11.15. Nhấn <code data-type=\"code\">ENTER</code> sau mỗi giá trị. Nhấn <code data-type=\"code\">2nd QUIT</code>. Nhấn <code data-type=\"code\">STAT</code> rồi dùng phím mũi tên di chuyển sang <code data-type=\"code\">TESTS</code>. Dùng phím mũi tên di chuyển xuống <code data-type=\"code\">C:χ2-TEST</code>. Nhấn <code data-type=\"code\">ENTER</code>. Bạn sẽ thấy <code data-type=\"code\">Observed:[A] and Expected:[B]</code>. Nếu cần, hãy dùng các phím mũi tên để di chuyển con trỏ ra sau <code data-type=\"code\">Observed:</code> rồi nhấn <code data-type=\"code\">2nd MATRX</code>. Nhấn <code data-type=\"code\">1:[A]</code> để chọn ma trận A. Không cần thiết phải nhập các giá trị kỳ vọng. Ma trận được liệt kê sau <code data-type=\"code\">Expected:</code> có thể để trống. Dùng phím mũi tên di chuyển xuống <code data-type=\"code\">Calculate</code>. Nhấn <code data-type=\"code\">ENTER</code>. Thống kê kiểm định là 12,9909 và giá trị <em data-effect=\"italics\">p</em> = 0,0113. Thực hiện lại quy trình này lần thứ hai, nhưng dùng phím mũi tên di chuyển xuống <code data-type=\"code\">Draw</code> thay vì <code data-type=\"code\">calculate</code>.</p></div></section></div>",
+          "enClean": "Using the TI-83, 83+, 84, 84+ Calculator Press the MATRX key and arrow over to EDIT. Press 1:[A]. Press 3 ENTER 3 ENTER. Enter the table values by row from Table 11.15. Press ENTER after each. Press 2nd QUIT. Press STAT and arrow over to TESTS. Arrow down to C:χ2-TEST. Press ENTER. You should see Observed:[A] and Expected:[B]. If necessary, use the arrow keys to move the cursor after Observed: and press 2nd MATRX. Press 1:[A] to select matrix A. It is not necessary to enter expected values. The matrix listed after Expected: can be blank. Arrow down to Calculate. Press ENTER. The test statistic is 12.9909 and the p-value = 0.0113. Do the procedure a second time, but arrow down to Draw instead of calculate.",
+          "viClean": "Sử dụng máy tính TI-83, 83+, 84, 84+ Nhấn phím MATRX rồi dùng phím mũi tên di chuyển sang EDIT. Nhấn 1:[A]. Nhấn 3 ENTER 3 ENTER. Nhập các giá trị trong bảng theo từng hàng từ Bảng 11.15. Nhấn ENTER sau mỗi giá trị. Nhấn 2nd QUIT. Nhấn STAT rồi dùng phím mũi tên di chuyển sang TESTS. Dùng phím mũi tên di chuyển xuống C:χ2-TEST. Nhấn ENTER. Bạn sẽ thấy Observed:[A] and Expected:[B]. Nếu cần, hãy dùng các phím mũi tên để di chuyển con trỏ ra sau Observed: rồi nhấn 2nd MATRX. Nhấn 1:[A] để chọn ma trận A. Không cần thiết phải nhập các giá trị kỳ vọng. Ma trận được liệt kê sau Expected: có thể để trống. Dùng phím mũi tên di chuyển xuống Calculate. Nhấn ENTER. Thống kê kiểm định là 12,9909 và giá trị p = 0,0113. Thực hiện lại quy trình này lần thứ hai, nhưng dùng phím mũi tên di chuyển xuống Draw thay vì calculate."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm24618832",
+      "type": "callout",
+      "titleVi": "Thử làm 11.6",
+      "titleEn": "Try It 11.6",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-685\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-903\"><div class=\"os-problem-container\"> <p id=\"eip-845-vn\" class=\"vn\">Cục Thống kê Lao động thu thập dữ liệu về việc làm tại Hoa Kỳ. Người ta chọn một mẫu để tính số công dân Hoa Kỳ làm việc trong một số lĩnh vực công nghiệp qua các thời kỳ. <a href=\"#fs-idp61742592\" class=\"autogenerated-content\" aria-label=\"View Table 11.17\">Bảng 11.17</a> trình bày các kết quả:</p> <div class=\"os-table\" id=\"fs-idp61742592\"><table data-id=\"fs-idp61742592\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"vn\">Lĩnh vực ngành</th> <th scope=\"col\" class=\"vn\">2000</th> <th scope=\"col\" class=\"vn\">2010</th> <th scope=\"col\" class=\"vn\">2020</th> <th scope=\"col\" class=\"vn\">Tổng cộng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Làm công ăn lương ngoài ngành nông nghiệp</td> <td class=\"vn\">13.243</td> <td class=\"vn\">13.044</td> <td class=\"vn\">15.018</td> <td class=\"vn\">41.305</td> </tr> <tr> <td class=\"vn\">Sản xuất hàng hóa, không bao gồm nông nghiệp</td> <td class=\"vn\">2.457</td> <td class=\"vn\">1.771</td> <td class=\"vn\">1.950</td> <td class=\"vn\">6.178</td> </tr> <tr> <td class=\"vn\">Cung cấp dịch vụ</td> <td class=\"vn\">10.786</td> <td class=\"vn\">11.273</td> <td class=\"vn\">13.068</td> <td class=\"vn\">35.127</td> </tr> <tr> <td class=\"vn\">Nông nghiệp, lâm nghiệp, đánh bắt cá và săn bắt</td> <td class=\"vn\">240</td> <td class=\"vn\">214</td> <td class=\"vn\">201</td> <td class=\"vn\">655</td> </tr> <tr> <td class=\"vn\">Lao động tự doanh và lao động gia đình không hưởng lương ngoài ngành nông nghiệp</td> <td class=\"vn\">931</td> <td class=\"vn\">894</td> <td class=\"vn\">972</td> <td class=\"vn\">2.797</td> </tr> <tr> <td class=\"vn\">Công việc làm công ăn lương thứ hai trong ngành nông nghiệp và các ngành hộ gia đình tư nhân</td> <td class=\"vn\">14</td> <td class=\"vn\">11</td> <td class=\"vn\">11</td> <td class=\"vn\">36</td> </tr> <tr> <td class=\"vn\">Công việc thứ hai với tư cách lao động tự doanh hoặc lao động gia đình không hưởng lương</td> <td class=\"vn\">196</td> <td class=\"vn\">144</td> <td class=\"vn\">152</td> <td class=\"vn\">492</td> </tr> <tr> <td class=\"vn\">Tổng cộng</td> <td class=\"vn\">27.867</td> <td class=\"vn\">27.351</td> <td class=\"vn\">31.372</td> <td class=\"vn\">86.590</td> </tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.17</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> <p id=\"eip-idp2741344-vn\" class=\"vn\">Chúng ta muốn biết liệu sự thay đổi về số lượng công việc có độc lập với sự thay đổi theo năm hay không. Hãy phát biểu giả thuyết không và giả thuyết đối, đồng thời xác định bậc tự do.</p> </div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-685\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-903\"><div class=\"os-problem-container\"> <p id=\"eip-845\" class=\"eng\">The Bureau of Labor Statistics gathers data about employment in the United States. A sample is taken to calculate the number of U.S. citizens working in one of several industry sectors over time. <a href=\"#fs-idp61742592\" class=\"autogenerated-content\" aria-label=\"View Table 11.17\">Table 11.17</a> shows the results: </p> <div class=\"os-table\" id=\"fs-idp61742592\"><table data-id=\"fs-idp61742592\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng\">Industry Sector</th> <th scope=\"col\" class=\"eng\">2000</th> <th scope=\"col\" class=\"eng\">2010</th> <th scope=\"col\" class=\"eng\">2020</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Nonagriculture wage and salary</td> <td class=\"eng\">13,243</td> <td class=\"eng\">13,044</td> <td class=\"eng\">15,018</td> <td class=\"eng\">41,305</td> </tr> <tr> <td class=\"eng\">Goods-producing, excluding agriculture</td> <td class=\"eng\">2,457</td> <td class=\"eng\">1,771</td> <td class=\"eng\">1,950</td> <td class=\"eng\">6,178</td> </tr> <tr> <td class=\"eng\">Services-providing</td> <td class=\"eng\">10,786</td> <td class=\"eng\">11,273</td> <td class=\"eng\">13,068</td> <td class=\"eng\">35,127</td> </tr> <tr> <td class=\"eng\">Agriculture, forestry, fishing, and hunting</td> <td class=\"eng\">240</td> <td class=\"eng\">214</td> <td class=\"eng\">201</td> <td class=\"eng\">655</td> </tr> <tr> <td class=\"eng\">Nonagriculture self-employed and unpaid family worker</td> <td class=\"eng\">931</td> <td class=\"eng\">894</td> <td class=\"eng\">972</td> <td class=\"eng\">2,797</td> </tr> <tr> <td class=\"eng\">Secondary wage and salary jobs in agriculture and private household industries</td> <td class=\"eng\">14</td> <td class=\"eng\">11</td> <td class=\"eng\">11</td> <td class=\"eng\">36</td> </tr> <tr> <td class=\"eng\">Secondary jobs as a self-employed or unpaid family worker</td> <td class=\"eng\">196</td> <td class=\"eng\">144</td> <td class=\"eng\">152</td> <td class=\"eng\">492</td> </tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\">27,867</td> <td class=\"eng\">27,351</td> <td class=\"eng\">31,372</td> <td class=\"eng\">86,590</td> </tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.17</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <p id=\"eip-idp2741344\" class=\"eng\">We want to know if the change in the number of jobs is independent of the change in years. State the null and alternative hypotheses and the degrees of freedom.</p> </div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-685\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-903\"><div class=\"os-problem-container\"> <p id=\"eip-845\" class=\"eng sub-en\">The Bureau of Labor Statistics gathers data about employment in the United States. A sample is taken to calculate the number of U.S. citizens working in one of several industry sectors over time. <a href=\"#fs-idp61742592\" class=\"autogenerated-content\" aria-label=\"View Table 11.17\">Table 11.17</a> shows the results: </p><p id=\"eip-845-vn\" class=\"vn sub-vi\">Cục Thống kê Lao động thu thập dữ liệu về việc làm tại Hoa Kỳ. Người ta chọn một mẫu để tính số công dân Hoa Kỳ làm việc trong một số lĩnh vực công nghiệp qua các thời kỳ. <a href=\"#fs-idp61742592\" class=\"autogenerated-content\" aria-label=\"View Table 11.17\">Bảng 11.17</a> trình bày các kết quả:</p> <div class=\"os-table\" id=\"fs-idp61742592\"><table data-id=\"fs-idp61742592\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Industry Sector</th><th scope=\"col\" class=\"vn visible\">Lĩnh vực ngành</th> <th scope=\"col\" class=\"eng hidden\">2000</th><th scope=\"col\" class=\"vn visible\">2000</th> <th scope=\"col\" class=\"eng hidden\">2010</th><th scope=\"col\" class=\"vn visible\">2010</th> <th scope=\"col\" class=\"eng hidden\">2020</th><th scope=\"col\" class=\"vn visible\">2020</th> <th scope=\"col\" class=\"eng hidden\">Total</th><th scope=\"col\" class=\"vn visible\">Tổng cộng</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">Nonagriculture wage and salary</td><td class=\"vn visible\">Làm công ăn lương ngoài ngành nông nghiệp</td> <td class=\"eng hidden\">13,243</td><td class=\"vn visible\">13.243</td> <td class=\"eng hidden\">13,044</td><td class=\"vn visible\">13.044</td> <td class=\"eng hidden\">15,018</td><td class=\"vn visible\">15.018</td> <td class=\"eng hidden\">41,305</td><td class=\"vn visible\">41.305</td> </tr> <tr> <td class=\"eng hidden\">Goods-producing, excluding agriculture</td><td class=\"vn visible\">Sản xuất hàng hóa, không bao gồm nông nghiệp</td> <td class=\"eng hidden\">2,457</td><td class=\"vn visible\">2.457</td> <td class=\"eng hidden\">1,771</td><td class=\"vn visible\">1.771</td> <td class=\"eng hidden\">1,950</td><td class=\"vn visible\">1.950</td> <td class=\"eng hidden\">6,178</td><td class=\"vn visible\">6.178</td> </tr> <tr> <td class=\"eng hidden\">Services-providing</td><td class=\"vn visible\">Cung cấp dịch vụ</td> <td class=\"eng hidden\">10,786</td><td class=\"vn visible\">10.786</td> <td class=\"eng hidden\">11,273</td><td class=\"vn visible\">11.273</td> <td class=\"eng hidden\">13,068</td><td class=\"vn visible\">13.068</td> <td class=\"eng hidden\">35,127</td><td class=\"vn visible\">35.127</td> </tr> <tr> <td class=\"eng hidden\">Agriculture, forestry, fishing, and hunting</td><td class=\"vn visible\">Nông nghiệp, lâm nghiệp, đánh bắt cá và săn bắt</td> <td class=\"eng hidden\">240</td><td class=\"vn visible\">240</td> <td class=\"eng hidden\">214</td><td class=\"vn visible\">214</td> <td class=\"eng hidden\">201</td><td class=\"vn visible\">201</td> <td class=\"eng hidden\">655</td><td class=\"vn visible\">655</td> </tr> <tr> <td class=\"eng hidden\">Nonagriculture self-employed and unpaid family worker</td><td class=\"vn visible\">Lao động tự doanh và lao động gia đình không hưởng lương ngoài ngành nông nghiệp</td> <td class=\"eng hidden\">931</td><td class=\"vn visible\">931</td> <td class=\"eng hidden\">894</td><td class=\"vn visible\">894</td> <td class=\"eng hidden\">972</td><td class=\"vn visible\">972</td> <td class=\"eng hidden\">2,797</td><td class=\"vn visible\">2.797</td> </tr> <tr> <td class=\"eng hidden\">Secondary wage and salary jobs in agriculture and private household industries</td><td class=\"vn visible\">Công việc làm công ăn lương thứ hai trong ngành nông nghiệp và các ngành hộ gia đình tư nhân</td> <td class=\"eng hidden\">14</td><td class=\"vn visible\">14</td> <td class=\"eng hidden\">11</td><td class=\"vn visible\">11</td> <td class=\"eng hidden\">11</td><td class=\"vn visible\">11</td> <td class=\"eng hidden\">36</td><td class=\"vn visible\">36</td> </tr> <tr> <td class=\"eng hidden\">Secondary jobs as a self-employed or unpaid family worker</td><td class=\"vn visible\">Công việc thứ hai với tư cách lao động tự doanh hoặc lao động gia đình không hưởng lương</td> <td class=\"eng hidden\">196</td><td class=\"vn visible\">196</td> <td class=\"eng hidden\">144</td><td class=\"vn visible\">144</td> <td class=\"eng hidden\">152</td><td class=\"vn visible\">152</td> <td class=\"eng hidden\">492</td><td class=\"vn visible\">492</td> </tr> <tr> <td class=\"eng hidden\">Total</td><td class=\"vn visible\">Tổng cộng</td> <td class=\"eng hidden\">27,867</td><td class=\"vn visible\">27.867</td> <td class=\"eng hidden\">27,351</td><td class=\"vn visible\">27.351</td> <td class=\"eng hidden\">31,372</td><td class=\"vn visible\">31.372</td> <td class=\"eng hidden\">86,590</td><td class=\"vn visible\">86.590</td> </tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.17</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.17</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> <p id=\"eip-idp2741344\" class=\"eng sub-en\">We want to know if the change in the number of jobs is independent of the change in years. State the null and alternative hypotheses and the degrees of freedom.</p><p id=\"eip-idp2741344-vn\" class=\"vn sub-vi\">Chúng ta muốn biết liệu sự thay đổi về số lượng công việc có độc lập với sự thay đổi theo năm hay không. Hãy phát biểu giả thuyết không và giả thuyết đối, đồng thời xác định bậc tự do.</p> </div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "The Bureau of Labor Statistics gathers data about employment in the United States. A sample is taken to calculate the number of U.S. citizens working in one of several industry sectors over time. <a href=\"#fs-idp61742592\" class=\"autogenerated-content\" aria-label=\"View Table 11.17\">Table 11.17</a> shows the results:",
+          "vi": "Cục Thống kê Lao động thu thập dữ liệu về việc làm tại Hoa Kỳ. Người ta chọn một mẫu để tính số công dân Hoa Kỳ làm việc trong một số lĩnh vực công nghiệp qua các thời kỳ. <a href=\"#fs-idp61742592\" class=\"autogenerated-content\" aria-label=\"View Table 11,17\">Bảng 11.17</a> trình bày các kết quả:",
+          "enClean": "The Bureau of Labor Statistics gathers data about employment in the United States. A sample is taken to calculate the number of U.S. citizens working in one of several industry sectors over time. Table 11.17 shows the results:",
+          "viClean": "Cục Thống kê Lao động thu thập dữ liệu về việc làm tại Hoa Kỳ. Người ta chọn một mẫu để tính số công dân Hoa Kỳ làm việc trong một số lĩnh vực công nghiệp qua các thời kỳ. Bảng 11.17 trình bày các kết quả:"
+        },
+        {
+          "en": "We want to know if the change in the number of jobs is independent of the change in years. State the null and alternative hypotheses and the degrees of freedom.",
+          "vi": "Chúng ta muốn biết liệu sự thay đổi về số lượng công việc có độc lập với sự thay đổi theo năm hay không. Hãy phát biểu giả thuyết không và giả thuyết đối, đồng thời xác định bậc tự do.",
+          "enClean": "We want to know if the change in the number of jobs is independent of the change in years. State the null and alternative hypotheses and the degrees of freedom.",
+          "viClean": "Chúng ta muốn biết liệu sự thay đổi về số lượng công việc có độc lập với sự thay đổi theo năm hay không. Hãy phát biểu giả thuyết không và giả thuyết đối, đồng thời xác định bậc tự do."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">11.7</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">11.7</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 11.7",
+      "viClean": "Ví dụ 11.7"
+    },
+    {
+      "id": "element-311",
+      "type": "paragraph",
+      "en": "De Anza College is interested in the relationship between anxiety level\n        and the need to succeed in school. A random sample of 400 students took a test that measured\n        anxiety level and need to succeed in school. <a href=\"#element-875\" class=\"autogenerated-content\" aria-label=\"View Table 11.18\">Table 11.18</a> shows the\n        results. De Anza College wants to know if anxiety level and need to succeed in school are\n        independent events.",
+      "vi": "Trường Cao đẳng De Anza quan tâm đến mối quan hệ giữa mức độ lo âu và nhu cầu thành công trong học tập. Một mẫu ngẫu nhiên gồm 400 sinh viên đã làm bài kiểm tra đo mức độ lo âu và nhu cầu thành công trong học tập. <a href=\"#element-875\" class=\"autogenerated-content\" aria-label=\"View Table 11.18\">Bảng 11.18</a> trình bày kết quả. Trường Cao đẳng De Anza muốn biết liệu mức độ lo âu và nhu cầu thành công trong học tập có phải là các biến cố độc lập hay không.",
+      "enClean": "De Anza College is interested in the relationship between anxiety level and the need to succeed in school. A random sample of 400 students took a test that measured anxiety level and need to succeed in school. Table 11.18 shows the results. De Anza College wants to know if anxiety level and need to succeed in school are independent events.",
+      "viClean": "Trường Cao đẳng De Anza quan tâm đến mối quan hệ giữa mức độ lo âu và nhu cầu thành công trong học tập. Một mẫu ngẫu nhiên gồm 400 sinh viên đã làm bài kiểm tra đo mức độ lo âu và nhu cầu thành công trong học tập. Bảng 11.18 trình bày kết quả. Trường Cao đẳng De Anza muốn biết liệu mức độ lo âu và nhu cầu thành công trong học tập có phải là các biến cố độc lập hay không."
+    },
+    {
+      "id": "element-875",
+      "type": "table",
+      "number": "11.18",
+      "numberVi": "Bảng 11.18",
+      "numberEn": "Table 11.18",
+      "titleVi": "Nhu cầu thành công trong học tập so với mức độ lo âu",
+      "titleEn": "Need to Succeed in School vs. Anxiety Level",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"element-875\" data-summary=\"This table presents the need to succeed in school in the first column and the various anxiety levels (high to low) and the row total in the second to seventh columns. The first row is for high need, the second row is for medium need, third row is for low need, and the column total is in the fourth row.\" class=\"styled-reader-table\"><thead valign=\"top\"> <tr> <th scope=\"col\" class=\"vn\">Nhu cầu thành công trong học tập</th> <th scope=\"col\" class=\"vn\">Lo âu cao <span data-type=\"newline\"><br></span></th> <th scope=\"col\" class=\"vn\">Lo âu trung bình-cao <span data-type=\"newline\"><br></span></th> <th scope=\"col\" class=\"vn\">Lo âu trung bình <span data-type=\"newline\"><br></span></th> <th scope=\"col\" class=\"vn\">Lo âu trung bình-thấp <span data-type=\"newline\"><br></span></th> <th scope=\"col\" class=\"vn\">Lo âu thấp <span data-type=\"newline\"><br></span></th> <th scope=\"col\" class=\"vn\">Tổng hàng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Nhu cầu cao</td> <td class=\"vn\">35</td> <td class=\"vn\">42</td> <td class=\"vn\">53</td> <td class=\"vn\">15</td> <td class=\"vn\">10</td> <td class=\"vn\">155</td> </tr> <tr> <td class=\"vn\">Nhu cầu trung bình</td> <td class=\"vn\">18</td> <td class=\"vn\">48</td> <td class=\"vn\">63</td> <td class=\"vn\">33</td> <td class=\"vn\">31</td> <td class=\"vn\">193</td> </tr> <tr> <td class=\"vn\">Nhu cầu thấp</td> <td class=\"vn\">4</td> <td class=\"vn\">5</td> <td class=\"vn\">11</td> <td class=\"vn\">15</td> <td class=\"vn\">17</td> <td class=\"vn\">52</td> </tr> <tr> <td class=\"vn\">Tổng cột</td> <td class=\"vn\">57</td> <td class=\"vn\">95</td> <td class=\"vn\">127</td> <td class=\"vn\">63</td> <td class=\"vn\">58</td> <td class=\"vn\">400</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-875\" data-summary=\"This table presents the need to succeed in school in the first column and the various anxiety levels (high to low) and the row total in the second to seventh columns. The first row is for high need, the second row is for medium need, third row is for low need, and the column total is in the fourth row.\" class=\"styled-reader-table\"><thead valign=\"top\"> <tr> <th scope=\"col\" class=\"eng\">Need to Succeed in School</th> <th scope=\"col\" class=\"eng\">High <span data-type=\"newline\"><br></span>Anxiety</th> <th scope=\"col\" class=\"eng\">Med-high <span data-type=\"newline\"><br></span>Anxiety</th> <th scope=\"col\" class=\"eng\">Medium <span data-type=\"newline\"><br></span>Anxiety</th> <th scope=\"col\" class=\"eng\">Med-low <span data-type=\"newline\"><br></span>Anxiety</th> <th scope=\"col\" class=\"eng\">Low <span data-type=\"newline\"><br></span>Anxiety</th> <th scope=\"col\" class=\"eng\">Row Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">High Need</td> <td class=\"eng\">35</td> <td class=\"eng\">42</td> <td class=\"eng\">53</td> <td class=\"eng\">15</td> <td class=\"eng\">10</td> <td class=\"eng\">155</td> </tr> <tr> <td class=\"eng\">Medium Need</td> <td class=\"eng\">18</td> <td class=\"eng\">48</td> <td class=\"eng\">63</td> <td class=\"eng\">33</td> <td class=\"eng\">31</td> <td class=\"eng\">193</td> </tr> <tr> <td class=\"eng\">Low Need</td> <td class=\"eng\">4</td> <td class=\"eng\">5</td> <td class=\"eng\">11</td> <td class=\"eng\">15</td> <td class=\"eng\">17</td> <td class=\"eng\">52</td> </tr> <tr> <td class=\"eng\">Column Total</td> <td class=\"eng\">57</td> <td class=\"eng\">95</td> <td class=\"eng\">127</td> <td class=\"eng\">63</td> <td class=\"eng\">58</td> <td class=\"eng\">400</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-875\" data-summary=\"This table presents the need to succeed in school in the first column and the various anxiety levels (high to low) and the row total in the second to seventh columns. The first row is for high need, the second row is for medium need, third row is for low need, and the column total is in the fourth row.\" class=\"styled-reader-table\"><thead valign=\"top\"> <tr> <th><div class=\"th-vi\">Nhu cầu thành công trong học tập</div><div class=\"th-en\">Need to Succeed in School</div></th> <th><div class=\"th-vi\">Lo âu cao <span data-type=\"newline\"><br></span></div><div class=\"th-en\">High <span data-type=\"newline\"><br></span>Anxiety</div></th> <th><div class=\"th-vi\">Lo âu trung bình-cao <span data-type=\"newline\"><br></span></div><div class=\"th-en\">Med-high <span data-type=\"newline\"><br></span>Anxiety</div></th> <th><div class=\"th-vi\">Lo âu trung bình <span data-type=\"newline\"><br></span></div><div class=\"th-en\">Medium <span data-type=\"newline\"><br></span>Anxiety</div></th> <th><div class=\"th-vi\">Lo âu trung bình-thấp <span data-type=\"newline\"><br></span></div><div class=\"th-en\">Med-low <span data-type=\"newline\"><br></span>Anxiety</div></th> <th><div class=\"th-vi\">Lo âu thấp <span data-type=\"newline\"><br></span></div><div class=\"th-en\">Low <span data-type=\"newline\"><br></span>Anxiety</div></th> <th><div class=\"th-vi\">Tổng hàng</div><div class=\"th-en\">Row Total</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Nhu cầu cao</div><div class=\"cell-en\">High Need</div></td> <td><div class=\"cell-vi\">35</div><div class=\"cell-en\">35</div></td> <td><div class=\"cell-vi\">42</div><div class=\"cell-en\">42</div></td> <td><div class=\"cell-vi\">53</div><div class=\"cell-en\">53</div></td> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">155</div><div class=\"cell-en\">155</div></td> </tr> <tr> <td><div class=\"cell-vi\">Nhu cầu trung bình</div><div class=\"cell-en\">Medium Need</div></td> <td><div class=\"cell-vi\">18</div><div class=\"cell-en\">18</div></td> <td><div class=\"cell-vi\">48</div><div class=\"cell-en\">48</div></td> <td><div class=\"cell-vi\">63</div><div class=\"cell-en\">63</div></td> <td><div class=\"cell-vi\">33</div><div class=\"cell-en\">33</div></td> <td><div class=\"cell-vi\">31</div><div class=\"cell-en\">31</div></td> <td><div class=\"cell-vi\">193</div><div class=\"cell-en\">193</div></td> </tr> <tr> <td><div class=\"cell-vi\">Nhu cầu thấp</div><div class=\"cell-en\">Low Need</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">17</div><div class=\"cell-en\">17</div></td> <td><div class=\"cell-vi\">52</div><div class=\"cell-en\">52</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tổng cột</div><div class=\"cell-en\">Column Total</div></td> <td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td> <td><div class=\"cell-vi\">95</div><div class=\"cell-en\">95</div></td> <td><div class=\"cell-vi\">127</div><div class=\"cell-en\">127</div></td> <td><div class=\"cell-vi\">63</div><div class=\"cell-en\">63</div></td> <td><div class=\"cell-vi\">58</div><div class=\"cell-en\">58</div></td> <td><div class=\"cell-vi\">400</div><div class=\"cell-en\">400</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Need to Succeed in School",
+          "vi": "Nhu cầu thành công trong học tập",
+          "enHtml": "Need to Succeed in School",
+          "viHtml": "Nhu cầu thành công trong học tập"
+        },
+        {
+          "en": "High Anxiety",
+          "vi": "Lo âu cao",
+          "enHtml": "High <span data-type=\"newline\"><br></span>Anxiety",
+          "viHtml": "Lo âu cao <span data-type=\"newline\"><br></span>"
+        },
+        {
+          "en": "Med-high Anxiety",
+          "vi": "Lo âu trung bình-cao",
+          "enHtml": "Med-high <span data-type=\"newline\"><br></span>Anxiety",
+          "viHtml": "Lo âu trung bình-cao <span data-type=\"newline\"><br></span>"
+        },
+        {
+          "en": "Medium Anxiety",
+          "vi": "Lo âu trung bình",
+          "enHtml": "Medium <span data-type=\"newline\"><br></span>Anxiety",
+          "viHtml": "Lo âu trung bình <span data-type=\"newline\"><br></span>"
+        },
+        {
+          "en": "Med-low Anxiety",
+          "vi": "Lo âu trung bình-thấp",
+          "enHtml": "Med-low <span data-type=\"newline\"><br></span>Anxiety",
+          "viHtml": "Lo âu trung bình-thấp <span data-type=\"newline\"><br></span>"
+        },
+        {
+          "en": "Low Anxiety",
+          "vi": "Lo âu thấp",
+          "enHtml": "Low <span data-type=\"newline\"><br></span>Anxiety",
+          "viHtml": "Lo âu thấp <span data-type=\"newline\"><br></span>"
+        },
+        {
+          "en": "Row Total",
+          "vi": "Tổng hàng",
+          "enHtml": "Row Total",
+          "viHtml": "Tổng hàng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "High Need",
+            "vi": "Nhu cầu cao",
+            "enHtml": "High Need",
+            "viHtml": "Nhu cầu cao"
+          },
+          {
+            "en": "35",
+            "vi": "35",
+            "enHtml": "35",
+            "viHtml": "35"
+          },
+          {
+            "en": "42",
+            "vi": "42",
+            "enHtml": "42",
+            "viHtml": "42"
+          },
+          {
+            "en": "53",
+            "vi": "53",
+            "enHtml": "53",
+            "viHtml": "53"
+          },
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "155",
+            "vi": "155",
+            "enHtml": "155",
+            "viHtml": "155"
+          }
+        ],
+        [
+          {
+            "en": "Medium Need",
+            "vi": "Nhu cầu trung bình",
+            "enHtml": "Medium Need",
+            "viHtml": "Nhu cầu trung bình"
+          },
+          {
+            "en": "18",
+            "vi": "18",
+            "enHtml": "18",
+            "viHtml": "18"
+          },
+          {
+            "en": "48",
+            "vi": "48",
+            "enHtml": "48",
+            "viHtml": "48"
+          },
+          {
+            "en": "63",
+            "vi": "63",
+            "enHtml": "63",
+            "viHtml": "63"
+          },
+          {
+            "en": "33",
+            "vi": "33",
+            "enHtml": "33",
+            "viHtml": "33"
+          },
+          {
+            "en": "31",
+            "vi": "31",
+            "enHtml": "31",
+            "viHtml": "31"
+          },
+          {
+            "en": "193",
+            "vi": "193",
+            "enHtml": "193",
+            "viHtml": "193"
+          }
+        ],
+        [
+          {
+            "en": "Low Need",
+            "vi": "Nhu cầu thấp",
+            "enHtml": "Low Need",
+            "viHtml": "Nhu cầu thấp"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "17",
+            "vi": "17",
+            "enHtml": "17",
+            "viHtml": "17"
+          },
+          {
+            "en": "52",
+            "vi": "52",
+            "enHtml": "52",
+            "viHtml": "52"
+          }
+        ],
+        [
+          {
+            "en": "Column Total",
+            "vi": "Tổng cột",
+            "enHtml": "Column Total",
+            "viHtml": "Tổng cột"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "95",
+            "vi": "95",
+            "enHtml": "95",
+            "viHtml": "95"
+          },
+          {
+            "en": "127",
+            "vi": "127",
+            "enHtml": "127",
+            "viHtml": "127"
+          },
+          {
+            "en": "63",
+            "vi": "63",
+            "enHtml": "63",
+            "viHtml": "63"
+          },
+          {
+            "en": "58",
+            "vi": "58",
+            "enHtml": "58",
+            "viHtml": "58"
+          },
+          {
+            "en": "400",
+            "vi": "400",
+            "enHtml": "400",
+            "viHtml": "400"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "id9399628",
+      "type": "paragraph",
+      "en": "a. How many high anxiety level students are expected to have a high\n            need to succeed in school?",
+      "vi": "a. Có bao nhiêu sinh viên có mức độ lo âu cao được dự đoán là có nhu cầu thành công trong học tập cao?",
+      "enClean": "a. How many high anxiety level students are expected to have a high need to succeed in school?",
+      "viClean": "a. Có bao nhiêu sinh viên có mức độ lo âu cao được dự đoán là có nhu cầu thành công trong học tập cao?"
+    },
+    {
+      "id": "id9399648",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">a. Tổng cột cho mức độ lo âu cao là 57. Tổng hàng cho nhu cầu thành công trong học tập cao là 155. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400.</p>\n<p class=\"vn\">Số sinh viên kỳ vọng có mức độ lo âu cao và nhu cầu thành công trong học tập cao là khoảng 22.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>a. The column total for a high anxiety level is 57. The row total\n            for high need to succeed in school is 155. The sample size or total surveyed is 400.</p>\n<p>The expected number of students who have a high anxiety level and a\n            high need to succeed in school is about 22.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">a. The column total for a high anxiety level is 57. The row total\n            for high need to succeed in school is 155. The sample size or total surveyed is 400.</p><p class=\"vn sub-vi\">a. Tổng cột cho mức độ lo âu cao là 57. Tổng hàng cho nhu cầu thành công trong học tập cao là 155. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400.</p>\n<p class=\"eng sub-en\">The expected number of students who have a high anxiety level and a\n            high need to succeed in school is about 22.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">Số sinh viên kỳ vọng có mức độ lo âu cao và nhu cầu thành công trong học tập cao là khoảng 22.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p></div></section>",
+      "paragraphs": [
+        {
+          "en": "a. The column total for a high anxiety level is 57. The row total\n            for high need to succeed in school is 155. The sample size or total surveyed is 400.",
+          "vi": "a. Tổng cột cho mức độ lo âu cao là 57. Tổng hàng cho nhu cầu thành công trong học tập cao là 155. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400.",
+          "enClean": "a. The column total for a high anxiety level is 57. The row total for high need to succeed in school is 155. The sample size or total surveyed is 400.",
+          "viClean": "a. Tổng cột cho mức độ lo âu cao là 57. Tổng hàng cho nhu cầu thành công trong học tập cao là 155. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400."
+        },
+        {
+          "en": "The expected number of students who have a high anxiety level and a\n            high need to succeed in school is about 22.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "Số sinh viên kỳ vọng có mức độ lo âu cao và nhu cầu thành công trong học tập cao là khoảng 22.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "The expected number of students who have a high anxiety level and a high need to succeed in school is about 22.",
+          "viClean": "Số sinh viên kỳ vọng có mức độ lo âu cao và nhu cầu thành công trong học tập cao là khoảng 22."
+        }
+      ]
+    },
+    {
+      "id": "id8698448",
+      "type": "paragraph",
+      "en": "b. If the two variables are independent, how many students do you\n            expect to have a low need to succeed in school and a med-low level of anxiety?",
+      "vi": "b. Nếu hai biến số độc lập, bạn dự kiến có bao nhiêu sinh viên có nhu cầu thành công trong học tập thấp và mức độ lo âu trung bình thấp?",
+      "enClean": "b. If the two variables are independent, how many students do you expect to have a low need to succeed in school and a med-low level of anxiety?",
+      "viClean": "b. Nếu hai biến số độc lập, bạn dự kiến có bao nhiêu sinh viên có nhu cầu thành công trong học tập thấp và mức độ lo âu trung bình thấp?"
+    },
+    {
+      "id": "id8698469",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">b. Tổng cột cho mức độ lo âu trung bình-thấp là 63. Tổng hàng cho nhu cầu thành công trong học tập thấp là 52. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400.</p>\n<p class=\"vn\">Số sinh viên kỳ vọng có nhu cầu thành công trong học tập thấp và mức độ lo âu trung bình-thấp là 8.</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>b. The column total for a med-low anxiety level is 63. The row\n            total for a low need to succeed in school is 52. The sample size or total surveyed is\n            400.</p>\n<p>The expected number of students who have a low need to succeed in school and a\n            med-low level of anxiety is 8.</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">b. The column total for a med-low anxiety level is 63. The row\n            total for a low need to succeed in school is 52. The sample size or total surveyed is\n            400.</p><p class=\"vn sub-vi\">b. Tổng cột cho mức độ lo âu trung bình-thấp là 63. Tổng hàng cho nhu cầu thành công trong học tập thấp là 52. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400.</p>\n<p class=\"eng sub-en\">The expected number of students who have a low need to succeed in school and a\n            med-low level of anxiety is 8.</p><p class=\"vn sub-vi\">Số sinh viên kỳ vọng có nhu cầu thành công trong học tập thấp và mức độ lo âu trung bình-thấp là 8.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "b. The column total for a med-low anxiety level is 63. The row\n            total for a low need to succeed in school is 52. The sample size or total surveyed is\n            400.",
+          "vi": "b. Tổng cột cho mức độ lo âu trung bình-thấp là 63. Tổng hàng cho nhu cầu thành công trong học tập thấp là 52. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400.",
+          "enClean": "b. The column total for a med-low anxiety level is 63. The row total for a low need to succeed in school is 52. The sample size or total surveyed is 400.",
+          "viClean": "b. Tổng cột cho mức độ lo âu trung bình-thấp là 63. Tổng hàng cho nhu cầu thành công trong học tập thấp là 52. Cỡ mẫu hoặc tổng số sinh viên được khảo sát là 400."
+        },
+        {
+          "en": "The expected number of students who have a low need to succeed in school and a\n            med-low level of anxiety is 8.",
+          "vi": "Số sinh viên kỳ vọng có nhu cầu thành công trong học tập thấp và mức độ lo âu trung bình-thấp là 8.",
+          "enClean": "The expected number of students who have a low need to succeed in school and a med-low level of anxiety is 8.",
+          "viClean": "Số sinh viên kỳ vọng có nhu cầu thành công trong học tập thấp và mức độ lo âu trung bình-thấp là 8."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm15185536",
+      "type": "callout",
+      "titleVi": "Thử làm 11.7",
+      "titleEn": "Try It 11.7",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-358\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-928\"><div class=\"os-problem-container\"> <p id=\"eip-757-vn\" class=\"vn\">Tham khảo lại thông tin trong <a href=\"#fs-idm24618832\" class=\"autogenerated-content\" aria-label=\"Go to Try It 11.6\">Thử làm 11.6</a>. Dự kiến sẽ có bao nhiêu việc làm trong lĩnh vực dịch vụ vào năm 2020? Dự kiến sẽ có bao nhiêu việc làm hưởng lương và tiền công phi nông nghiệp vào năm 2020?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-358\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-928\"><div class=\"os-problem-container\"> <p id=\"eip-757\" class=\"eng\">Refer back to the information in <a href=\"#fs-idm24618832\" class=\"autogenerated-content\" aria-label=\"Go to Try It 11.6\">Try It 11.6</a>. How many service providing jobs are there expected to be in 2020? How many nonagriculture wage and salary jobs are there expected to be in 2020?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-358\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-928\"><div class=\"os-problem-container\"> <p id=\"eip-757\" class=\"eng sub-en\">Refer back to the information in <a href=\"#fs-idm24618832\" class=\"autogenerated-content\" aria-label=\"Go to Try It 11.6\">Try It 11.6</a>. How many service providing jobs are there expected to be in 2020? How many nonagriculture wage and salary jobs are there expected to be in 2020?</p><p id=\"eip-757-vn\" class=\"vn sub-vi\">Tham khảo lại thông tin trong <a href=\"#fs-idm24618832\" class=\"autogenerated-content\" aria-label=\"Go to Try It 11.6\">Thử làm 11.6</a>. Dự kiến sẽ có bao nhiêu việc làm trong lĩnh vực dịch vụ vào năm 2020? Dự kiến sẽ có bao nhiêu việc làm hưởng lương và tiền công phi nông nghiệp vào năm 2020?</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Refer back to the information in <a href=\"#fs-idm24618832\" class=\"autogenerated-content\" aria-label=\"Go to Try It  11.6\">Try It  11.6</a>. How many service providing jobs are there expected to be in 2020? How many nonagriculture wage and salary jobs are there expected to be in 2020?",
+          "vi": "Tham khảo lại thông tin trong <a href=\"#fs-idm24618832\" class=\"autogenerated-content\" aria-label=\"Go to Try It  11,6\">Thử làm  11.6</a>. Dự kiến sẽ có bao nhiêu việc làm trong lĩnh vực dịch vụ vào năm 2020? Dự kiến sẽ có bao nhiêu việc làm hưởng lương và tiền công phi nông nghiệp vào năm 2020?",
+          "enClean": "Refer back to the information in Try It 11.6. How many service providing jobs are there expected to be in 2020? How many nonagriculture wage and salary jobs are there expected to be in 2020?",
+          "viClean": "Tham khảo lại thông tin trong Thử làm 11.6. Dự kiến sẽ có bao nhiêu việc làm trong lĩnh vực dịch vụ vào năm 2020? Dự kiến sẽ có bao nhiêu việc làm hưởng lương và tiền công phi nông nghiệp vào năm 2020?"
+        }
+      ]
+    }
+  ]
+}

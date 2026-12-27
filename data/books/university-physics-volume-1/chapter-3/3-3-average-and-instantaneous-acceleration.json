@@ -1,0 +1,886 @@
+{
+  "slug": "3-3-average-and-instantaneous-acceleration",
+  "bookSlug": "university-physics-volume-1",
+  "chapter": "chapter-3",
+  "titleVi": "3.3 Gia tốc trung bình và gia tốc tức thời",
+  "totalBlocks": 63,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">3.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Average and Instantaneous Acceleration</span>",
+      "vi": "<span class=\"os-number\">3.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Gia tốc trung bình và gia tốc tức thời</span>",
+      "enClean": "3.3 Average and Instantaneous Acceleration",
+      "viClean": "3.3 Gia tốc trung bình và gia tốc tức thời"
+    },
+    {
+      "id": "page_f6c1853f-e5aa-43a9-95a8-ce02e68536a1_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">3.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Average and Instantaneous Acceleration</span>",
+      "vi": "<span class=\"os-number\">3.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Gia tốc trung bình và gia tốc tức thời</span>",
+      "enClean": "3.3 Average and Instantaneous Acceleration",
+      "viClean": "3.3 Gia tốc trung bình và gia tốc tức thời"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Learning Objectives",
+      "vi": "Mục tiêu học tập",
+      "enClean": "Learning Objectives",
+      "viClean": "Mục tiêu học tập"
+    },
+    {
+      "id": "para-00001",
+      "type": "paragraph",
+      "en": "By the end of this section, you will be able to:",
+      "vi": "Đến cuối phần này, bạn sẽ có thể:",
+      "enClean": "By the end of this section, you will be able to:",
+      "viClean": "Đến cuối phần này, bạn sẽ có thể:"
+    },
+    {
+      "id": "list-00001",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00001\" class=\"reader-content-list\"> <li class=\"vn\">Tính gia tốc trung bình giữa hai thời điểm.</li> <li class=\"vn\">Tính gia tốc tức thời khi biết dạng hàm của vận tốc.</li> <li class=\"vn\">Giải thích tính chất vectơ của gia tốc tức thời và vận tốc.</li> <li class=\"vn\">Giải thích sự khác nhau giữa gia tốc trung bình và gia tốc tức thời.</li> <li class=\"vn\">Xác định gia tốc tức thời tại một thời điểm cụ thể trên đồ thị vận tốc theo thời gian.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00001\" class=\"reader-content-list\"> <li class=\"eng\">Calculate the average acceleration between two points in time.</li> <li class=\"eng\">Calculate the instantaneous acceleration given the functional form of velocity.</li> <li class=\"eng\">Explain the vector nature of instantaneous acceleration and velocity.</li> <li class=\"eng\">Explain the difference between average acceleration and instantaneous acceleration.</li> <li class=\"eng\">Find instantaneous acceleration at a specified time on a graph of velocity versus time.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00001\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Calculate the average acceleration between two points in time.</li><li class=\"vn sub-vi\">Tính gia tốc trung bình giữa hai thời điểm.</li> <li class=\"eng sub-en\">Calculate the instantaneous acceleration given the functional form of velocity.</li><li class=\"vn sub-vi\">Tính gia tốc tức thời khi biết dạng hàm của vận tốc.</li> <li class=\"eng sub-en\">Explain the vector nature of instantaneous acceleration and velocity.</li><li class=\"vn sub-vi\">Giải thích tính chất vectơ của gia tốc tức thời và vận tốc.</li> <li class=\"eng sub-en\">Explain the difference between average acceleration and instantaneous acceleration.</li><li class=\"vn sub-vi\">Giải thích sự khác nhau giữa gia tốc trung bình và gia tốc tức thời.</li> <li class=\"eng sub-en\">Find instantaneous acceleration at a specified time on a graph of velocity versus time.</li><li class=\"vn sub-vi\">Xác định gia tốc tức thời tại một thời điểm cụ thể trên đồ thị vận tốc theo thời gian.</li> </ul>",
+      "items": [
+        {
+          "en": "Calculate the average acceleration between two points in time.",
+          "vi": "Tính gia tốc trung bình giữa hai thời điểm."
+        },
+        {
+          "en": "Calculate the instantaneous acceleration given the functional form of velocity.",
+          "vi": "Tính gia tốc tức thời khi biết dạng hàm của vận tốc."
+        },
+        {
+          "en": "Explain the vector nature of instantaneous acceleration and velocity.",
+          "vi": "Giải thích tính chất vectơ của gia tốc tức thời và vận tốc."
+        },
+        {
+          "en": "Explain the difference between average acceleration and instantaneous acceleration.",
+          "vi": "Giải thích sự khác nhau giữa gia tốc trung bình và gia tốc tức thời."
+        },
+        {
+          "en": "Find instantaneous acceleration at a specified time on a graph of velocity versus time.",
+          "vi": "Xác định gia tốc tức thời tại một thời điểm cụ thể trên đồ thị vận tốc theo thời gian."
+        }
+      ]
+    },
+    {
+      "id": "fs-id1168328144842",
+      "type": "paragraph",
+      "en": "The importance of understanding acceleration spans our day-to-day experience, as well as the vast reaches of outer space and the tiny world of subatomic physics. In everyday conversation, to <em data-effect=\"italics\">accelerate</em> means to speed up; applying the brake pedal causes a vehicle to slow down. We are familiar with the acceleration of our car, for example. The greater the acceleration, the greater the change in velocity over a given time. Acceleration is widely seen in experimental physics. In linear particle accelerator experiments, for example, subatomic particles are accelerated to very high velocities in collision experiments, which tell us information about the structure of the subatomic world as well as the origin of the universe. In space, cosmic rays are subatomic particles that have been accelerated to very high energies in supernovas (exploding massive stars) and active galactic nuclei. It is important to understand the processes that accelerate cosmic rays because these rays contain highly penetrating radiation that can damage electronics flown on spacecraft, for example.",
+      "vi": "Hiểu biết về gia tốc có ý nghĩa quan trọng trong trải nghiệm thường ngày của chúng ta, cũng như trong những vùng không gian bao la và thế giới vi mô của vật lý hạ nguyên tử. Trong giao tiếp hằng ngày, <em data-effect=\"italics\">tăng tốc</em> có nghĩa là tăng tốc độ; đạp bàn đạp phanh khiến phương tiện giảm tốc. Chẳng hạn, chúng ta đều quen thuộc với gia tốc của ô tô. Gia tốc càng lớn thì vận tốc thay đổi càng nhiều trong một khoảng thời gian nhất định. Gia tốc được nghiên cứu rộng rãi trong vật lý thực nghiệm. Ví dụ, trong các thí nghiệm với máy gia tốc hạt tuyến tính, các hạt hạ nguyên tử được gia tốc đến vận tốc rất cao để tiến hành thí nghiệm va chạm; các thí nghiệm này cung cấp cho chúng ta thông tin về cấu trúc của thế giới hạ nguyên tử cũng như nguồn gốc của vũ trụ. Trong không gian, tia vũ trụ là các hạt hạ nguyên tử đã được gia tốc đến năng lượng rất cao trong các siêu tân tinh (những ngôi sao khối lượng lớn phát nổ) và các nhân thiên hà hoạt động. Việc hiểu rõ các quá trình làm gia tốc tia vũ trụ rất quan trọng, bởi những tia này chứa bức xạ có khả năng xuyên thấu cao, chẳng hạn có thể làm hư hỏng các thiết bị điện tử trên tàu vũ trụ.",
+      "enClean": "The importance of understanding acceleration spans our day-to-day experience, as well as the vast reaches of outer space and the tiny world of subatomic physics. In everyday conversation, to accelerate means to speed up; applying the brake pedal causes a vehicle to slow down. We are familiar with the acceleration of our car, for example. The greater the acceleration, the greater the change in velocity over a given time. Acceleration is widely seen in experimental physics. In linear particle accelerator experiments, for example, subatomic particles are accelerated to very high velocities in collision experiments, which tell us information about the structure of the subatomic world as well as the origin of the universe. In space, cosmic rays are subatomic particles that have been accelerated to very high energies in supernovas (exploding massive stars) and active galactic nuclei. It is important to understand the processes that accelerate cosmic rays because these rays contain highly penetrating radiation that can damage electronics flown on spacecraft, for example.",
+      "viClean": "Hiểu biết về gia tốc có ý nghĩa quan trọng trong trải nghiệm thường ngày của chúng ta, cũng như trong những vùng không gian bao la và thế giới vi mô của vật lý hạ nguyên tử. Trong giao tiếp hằng ngày, tăng tốc có nghĩa là tăng tốc độ; đạp bàn đạp phanh khiến phương tiện giảm tốc. Chẳng hạn, chúng ta đều quen thuộc với gia tốc của ô tô. Gia tốc càng lớn thì vận tốc thay đổi càng nhiều trong một khoảng thời gian nhất định. Gia tốc được nghiên cứu rộng rãi trong vật lý thực nghiệm. Ví dụ, trong các thí nghiệm với máy gia tốc hạt tuyến tính, các hạt hạ nguyên tử được gia tốc đến vận tốc rất cao để tiến hành thí nghiệm va chạm; các thí nghiệm này cung cấp cho chúng ta thông tin về cấu trúc của thế giới hạ nguyên tử cũng như nguồn gốc của vũ trụ. Trong không gian, tia vũ trụ là các hạt hạ nguyên tử đã được gia tốc đến năng lượng rất cao trong các siêu tân tinh (những ngôi sao khối lượng lớn phát nổ) và các nhân thiên hà hoạt động. Việc hiểu rõ các quá trình làm gia tốc tia vũ trụ rất quan trọng, bởi những tia này chứa bức xạ có khả năng xuyên thấu cao, chẳng hạn có thể làm hư hỏng các thiết bị điện tử trên tàu vũ trụ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Average Acceleration",
+      "vi": "Gia tốc trung bình",
+      "enClean": "Average Acceleration",
+      "viClean": "Gia tốc trung bình"
+    },
+    {
+      "id": "fs-id1168328367566",
+      "type": "paragraph",
+      "en": "The formal definition of acceleration is consistent with these notions just described, but is more inclusive.",
+      "vi": "Định nghĩa chính thức về gia tốc phù hợp với những khái niệm vừa nêu, nhưng có phạm vi bao quát hơn.",
+      "enClean": "The formal definition of acceleration is consistent with these notions just described, but is more inclusive.",
+      "viClean": "Định nghĩa chính thức về gia tốc phù hợp với những khái niệm vừa nêu, nhưng có phạm vi bao quát hơn."
+    },
+    {
+      "id": "fs-id1168328013184",
+      "type": "callout",
+      "titleVi": "Gia tốc trung bình",
+      "titleEn": "Average Acceleration",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"fs-id1168328371685\">Gia tốc trung bình là tốc độ biến thiên của vận tốc:</p> <div data-type=\"equation\" id=\"fs-id1168325782329\"><math display=\"block\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac><mo>,</mo></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">3.8</span> </div> </div> <p class=\"vn\" id=\"fs-id1168325664233\">trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></annotation-xml></semantics></math></span> là <span data-type=\"term\" id=\"term-00001\" group-by=\"a\">gia tốc trung bình</span>, <em data-effect=\"italics\">v</em> là vận tốc và <em data-effect=\"italics\">t</em> là thời gian. (Dấu gạch ngang phía trên <em data-effect=\"italics\">a</em> biểu thị <em data-effect=\"italics\">gia tốc trung bình</em>.)</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"fs-id1168328371685\">Average acceleration is the rate at which velocity changes:</p> <div data-type=\"equation\" id=\"fs-id1168325782329\"><math display=\"block\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac><mo>,</mo></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">3.8</span> </div> </div> <p class=\"eng\" id=\"fs-id1168325664233\">where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></annotation-xml></semantics></math></span> is <span data-type=\"term\" id=\"term-00001\" group-by=\"a\">average acceleration</span>, <em data-effect=\"italics\">v</em> is velocity, and <em data-effect=\"italics\">t</em> is time. (The bar over the <em data-effect=\"italics\">a</em> means <em data-effect=\"italics\">average</em> acceleration.)</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"fs-id1168328371685\">Average acceleration is the rate at which velocity changes:</p><p class=\"vn sub-vi\" id=\"fs-id1168328371685\">Gia tốc trung bình là tốc độ biến thiên của vận tốc:</p> <div data-type=\"equation\" id=\"fs-id1168325782329\"><math display=\"block\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac><mo>,</mo></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">3.8</span> </div> </div> <p class=\"eng sub-en\" id=\"fs-id1168325664233\">where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></annotation-xml></semantics></math></span> is <span data-type=\"term\" id=\"term-00001\" group-by=\"a\">average acceleration</span>, <em data-effect=\"italics\">v</em> is velocity, and <em data-effect=\"italics\">t</em> is time. (The bar over the <em data-effect=\"italics\">a</em> means <em data-effect=\"italics\">average</em> acceleration.)</p><p class=\"vn sub-vi\" id=\"fs-id1168325664233\">trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></annotation-xml></semantics></math></span> là <span data-type=\"term\" id=\"term-00001\" group-by=\"a\">gia tốc trung bình</span>, <em data-effect=\"italics\">v</em> là vận tốc và <em data-effect=\"italics\">t</em> là thời gian. (Dấu gạch ngang phía trên <em data-effect=\"italics\">a</em> biểu thị <em data-effect=\"italics\">gia tốc trung bình</em>.)</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Average acceleration is the rate at which velocity changes:",
+          "vi": "Gia tốc trung bình là tốc độ biến thiên của vận tốc:",
+          "enClean": "Average acceleration is the rate at which velocity changes:",
+          "viClean": "Gia tốc trung bình là tốc độ biến thiên của vận tốc:"
+        },
+        {
+          "en": "where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></annotation-xml></semantics></math></span> is <span data-type=\"term\" id=\"term-00001\" group-by=\"a\">average acceleration</span>, <em data-effect=\"italics\">v</em> is velocity, and <em data-effect=\"italics\">t</em> is time. (The bar over the <em data-effect=\"italics\">a</em> means <em data-effect=\"italics\">average</em> acceleration.)",
+          "vi": "trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover accent=\"true\"><mi>a</mi><mtext>−</mtext></mover></annotation-xml></semantics></math></span> là <span data-type=\"term\" id=\"term-00001\" group-by=\"a\">gia tốc trung bình</span>, <em data-effect=\"italics\">v</em> là vận tốc và <em data-effect=\"italics\">t</em> là thời gian. (Dấu gạch ngang phía trên <em data-effect=\"italics\">a</em> biểu thị <em data-effect=\"italics\">gia tốc trung bình</em>.)",
+          "enClean": "where a−a− is average acceleration, v is velocity, and t is time. (The bar over the a means average acceleration.)",
+          "viClean": "trong đó a−a− là gia tốc trung bình, v là vận tốc và t là thời gian. (Dấu gạch ngang phía trên a biểu thị gia tốc trung bình.)"
+        }
+      ]
+    },
+    {
+      "id": "fs-id1168328298720",
+      "type": "paragraph",
+      "en": "Because acceleration is velocity in meters per second divided by time in seconds, the SI units for acceleration are often abbreviated m/s<sup>2</sup>—that is, meters per second squared or meters per second per second. This literally means by how many meters per second the velocity changes every second. Recall that velocity is a vector—it has both magnitude and direction—which means that a change in velocity can be a change in magnitude (or speed), but it can also be a change in direction. For example, if a runner traveling at 10 km/h due east slows to a stop, reverses direction, and continues her run at 10 km/h due west, her velocity has changed as a result of the change in direction, although the <em data-effect=\"italics\">magnitude</em> of the velocity is the same in both directions. Thus, acceleration occurs when velocity changes in magnitude (an increase or decrease in speed) or in direction, or both.",
+      "vi": "Vì gia tốc là vận tốc tính bằng mét trên giây chia cho thời gian tính bằng giây, nên đơn vị SI của gia tốc thường được viết tắt là m/s<sup>2</sup>, tức mét trên giây bình phương, hay mét trên giây trên mỗi giây. Điều này có nghĩa là vận tốc thay đổi bao nhiêu mét trên giây sau mỗi giây. Hãy nhớ rằng vận tốc là một vectơ (có cả độ lớn và hướng) nên sự thay đổi vận tốc có thể là sự thay đổi về độ lớn (hay tốc độ), nhưng cũng có thể là sự thay đổi về hướng. Ví dụ, nếu một vận động viên chạy với tốc độ 10 km/h về phía đông rồi giảm tốc đến khi dừng lại, đổi hướng và tiếp tục chạy với tốc độ 10 km/h về phía tây, thì vận tốc của người đó đã thay đổi do hướng thay đổi, mặc dù <em data-effect=\"italics\">độ lớn</em> của vận tốc theo cả hai hướng đều như nhau. Do đó, gia tốc xuất hiện khi vận tốc thay đổi về độ lớn (tốc độ tăng hoặc giảm), về hướng hoặc cả hai.",
+      "enClean": "Because acceleration is velocity in meters per second divided by time in seconds, the SI units for acceleration are often abbreviated m/s2—that is, meters per second squared or meters per second per second. This literally means by how many meters per second the velocity changes every second. Recall that velocity is a vector—it has both magnitude and direction—which means that a change in velocity can be a change in magnitude (or speed), but it can also be a change in direction. For example, if a runner traveling at 10 km/h due east slows to a stop, reverses direction, and continues her run at 10 km/h due west, her velocity has changed as a result of the change in direction, although the magnitude of the velocity is the same in both directions. Thus, acceleration occurs when velocity changes in magnitude (an increase or decrease in speed) or in direction, or both.",
+      "viClean": "Vì gia tốc là vận tốc tính bằng mét trên giây chia cho thời gian tính bằng giây, nên đơn vị SI của gia tốc thường được viết tắt là m/s2, tức mét trên giây bình phương, hay mét trên giây trên mỗi giây. Điều này có nghĩa là vận tốc thay đổi bao nhiêu mét trên giây sau mỗi giây. Hãy nhớ rằng vận tốc là một vectơ (có cả độ lớn và hướng) nên sự thay đổi vận tốc có thể là sự thay đổi về độ lớn (hay tốc độ), nhưng cũng có thể là sự thay đổi về hướng. Ví dụ, nếu một vận động viên chạy với tốc độ 10 km/h về phía đông rồi giảm tốc đến khi dừng lại, đổi hướng và tiếp tục chạy với tốc độ 10 km/h về phía tây, thì vận tốc của người đó đã thay đổi do hướng thay đổi, mặc dù độ lớn của vận tốc theo cả hai hướng đều như nhau. Do đó, gia tốc xuất hiện khi vận tốc thay đổi về độ lớn (tốc độ tăng hoặc giảm), về hướng hoặc cả hai."
+    },
+    {
+      "id": "fs-id1168328280276",
+      "type": "callout",
+      "titleVi": "Gia tốc là một vectơ",
+      "titleEn": "Acceleration as a Vector",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"fs-id1168327924068\">Gia tốc là một vectơ cùng hướng với <em data-effect=\"italics\">độ biến thiên</em> của vận tốc, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi></mrow></annotation-xml></semantics></math></span>. Vì vận tốc là một vectơ nên nó có thể thay đổi về độ lớn, về hướng hoặc cả hai. Do đó, gia tốc là sự thay đổi về tốc độ, về hướng hoặc cả hai.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"fs-id1168327924068\">Acceleration is a vector in the same direction as the <em data-effect=\"italics\">change</em> in velocity, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi></mrow></annotation-xml></semantics></math></span>. Since velocity is a vector, it can change in magnitude or in direction, or both. Acceleration is, therefore, a change in speed or direction, or both.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"fs-id1168327924068\">Acceleration is a vector in the same direction as the <em data-effect=\"italics\">change</em> in velocity, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi></mrow></annotation-xml></semantics></math></span>. Since velocity is a vector, it can change in magnitude or in direction, or both. Acceleration is, therefore, a change in speed or direction, or both.</p><p class=\"vn sub-vi\" id=\"fs-id1168327924068\">Gia tốc là một vectơ cùng hướng với <em data-effect=\"italics\">độ biến thiên</em> của vận tốc, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi></mrow></annotation-xml></semantics></math></span>. Vì vận tốc là một vectơ nên nó có thể thay đổi về độ lớn, về hướng hoặc cả hai. Do đó, gia tốc là sự thay đổi về tốc độ, về hướng hoặc cả hai.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Acceleration is a vector in the same direction as the <em data-effect=\"italics\">change</em> in velocity, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi></mrow></annotation-xml></semantics></math></span>. Since velocity is a vector, it can change in magnitude or in direction, or both. Acceleration is, therefore, a change in speed or direction, or both.",
+          "vi": "Gia tốc là một vectơ cùng hướng với <em data-effect=\"italics\">độ biến thiên</em> của vận tốc, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi></mrow></annotation-xml></semantics></math></span>. Vì vận tốc là một vectơ nên nó có thể thay đổi về độ lớn, về hướng hoặc cả hai. Do đó, gia tốc là sự thay đổi về tốc độ, về hướng hoặc cả hai.",
+          "enClean": "Acceleration is a vector in the same direction as the change in velocity, ΔvΔv. Since velocity is a vector, it can change in magnitude or in direction, or both. Acceleration is, therefore, a change in speed or direction, or both.",
+          "viClean": "Gia tốc là một vectơ cùng hướng với độ biến thiên của vận tốc, ΔvΔv. Vì vận tốc là một vectơ nên nó có thể thay đổi về độ lớn, về hướng hoặc cả hai. Do đó, gia tốc là sự thay đổi về tốc độ, về hướng hoặc cả hai."
+        }
+      ]
+    },
+    {
+      "id": "fs-id1168328362542",
+      "type": "paragraph",
+      "en": "Keep in mind that although acceleration is in the direction of the change in velocity, it is not always in the direction of motion. When an object slows down, its acceleration is opposite to the direction of its motion. Although this is commonly referred to as <em data-effect=\"italics\">deceleration</em> <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_SubTrain\" class=\"autogenerated-content\" aria-label=\"View Figure 3.10\">Figure 3.10</a>, we say the train is accelerating in a direction opposite to its direction of motion.",
+      "vi": "Cần lưu ý rằng mặc dù gia tốc cùng hướng với độ biến thiên của vận tốc, nhưng nó không phải lúc nào cũng cùng hướng với chuyển động. Khi một vật chậm lại, gia tốc của nó ngược hướng với chuyển động. Hiện tượng này thường được gọi là <em data-effect=\"italics\">sự giảm tốc</em> <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_SubTrain\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.10\">Hình 3.10</a>; tuy nhiên, ta nói đoàn tàu đang gia tốc theo hướng ngược với hướng chuyển động.",
+      "enClean": "Keep in mind that although acceleration is in the direction of the change in velocity, it is not always in the direction of motion. When an object slows down, its acceleration is opposite to the direction of its motion. Although this is commonly referred to as deceleration Figure 3.10, we say the train is accelerating in a direction opposite to its direction of motion.",
+      "viClean": "Cần lưu ý rằng mặc dù gia tốc cùng hướng với độ biến thiên của vận tốc, nhưng nó không phải lúc nào cũng cùng hướng với chuyển động. Khi một vật chậm lại, gia tốc của nó ngược hướng với chuyển động. Hiện tượng này thường được gọi là sự giảm tốc Hình 3.10; tuy nhiên, ta nói đoàn tàu đang gia tốc theo hướng ngược với hướng chuyển động."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_SubTrain",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/43ee1eede1cfa8ec3d9c1207cccf7119e695b2b2.jpg",
+      "number": "3.10",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Một đoàn tàu điện ngầm ở São Paulo, Brazil, gia tốc ngược hướng chuyển động khi tiến vào ga. Đoàn tàu gia tốc theo hướng ngược với hướng chuyển động. (nguồn ảnh: chỉnh sửa từ tác phẩm của Yusuke Kawasaki)",
+      "captionEn": "A subway train in Sao Paulo, Brazil, accelerates opposite to the motion as it comes into a station. It is accelerating in a direction opposite to its direction of motion. (credit: modification of work by Yusuke Kawasaki)"
+    },
+    {
+      "id": "fs-id1168328157284",
+      "type": "paragraph",
+      "en": "The term <em data-effect=\"italics\">deceleration</em> can cause confusion in our analysis because it is not a vector and it does not point to a specific direction with respect to a coordinate system, so we do not use it. Acceleration is a vector, so we must choose the appropriate sign for it in our chosen coordinate system. In the case of the train in <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_SubTrain\" class=\"autogenerated-content\" aria-label=\"View Figure 3.10\">Figure 3.10</a>, acceleration is <em data-effect=\"italics\">in the negative direction in the chosen coordinate system</em>, so we say the train is undergoing negative acceleration.",
+      "vi": "Thuật ngữ <em data-effect=\"italics\">sự giảm tốc</em> có thể gây nhầm lẫn trong quá trình phân tích, vì đây không phải là một vectơ và không chỉ một hướng cụ thể trong một hệ tọa độ; do đó, ta không sử dụng thuật ngữ này. Gia tốc là một vectơ, vì vậy ta phải chọn dấu thích hợp cho nó trong hệ tọa độ đã chọn. Trong trường hợp đoàn tàu ở <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_SubTrain\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.10\">Hình 3.10</a>, gia tốc <em data-effect=\"italics\">có hướng âm trong hệ tọa độ đã chọn</em>, vì vậy ta nói đoàn tàu đang chịu gia tốc âm.",
+      "enClean": "The term deceleration can cause confusion in our analysis because it is not a vector and it does not point to a specific direction with respect to a coordinate system, so we do not use it. Acceleration is a vector, so we must choose the appropriate sign for it in our chosen coordinate system. In the case of the train in Figure 3.10, acceleration is in the negative direction in the chosen coordinate system, so we say the train is undergoing negative acceleration.",
+      "viClean": "Thuật ngữ sự giảm tốc có thể gây nhầm lẫn trong quá trình phân tích, vì đây không phải là một vectơ và không chỉ một hướng cụ thể trong một hệ tọa độ; do đó, ta không sử dụng thuật ngữ này. Gia tốc là một vectơ, vì vậy ta phải chọn dấu thích hợp cho nó trong hệ tọa độ đã chọn. Trong trường hợp đoàn tàu ở Hình 3.10, gia tốc có hướng âm trong hệ tọa độ đã chọn, vì vậy ta nói đoàn tàu đang chịu gia tốc âm."
+    },
+    {
+      "id": "fs-id1168327988419",
+      "type": "paragraph",
+      "en": "If an object in motion has a velocity in the positive direction with respect to a chosen origin and it acquires a constant negative acceleration, the object eventually comes to a rest and reverses direction. If we wait long enough, the object passes through the origin going in the opposite direction. This is illustrated in <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_NegAcc\" class=\"autogenerated-content\" aria-label=\"View Figure 3.11\">Figure 3.11</a>.",
+      "vi": "Nếu một vật đang chuyển động có vận tốc theo hướng dương so với gốc tọa độ đã chọn và chịu gia tốc âm không đổi, cuối cùng vật sẽ dừng lại rồi đổi chiều. Nếu chờ đủ lâu, vật sẽ đi qua gốc tọa độ theo hướng ngược lại. Điều này được minh họa trong <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_NegAcc\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.11\">Hình 3.11</a>.",
+      "enClean": "If an object in motion has a velocity in the positive direction with respect to a chosen origin and it acquires a constant negative acceleration, the object eventually comes to a rest and reverses direction. If we wait long enough, the object passes through the origin going in the opposite direction. This is illustrated in Figure 3.11.",
+      "viClean": "Nếu một vật đang chuyển động có vận tốc theo hướng dương so với gốc tọa độ đã chọn và chịu gia tốc âm không đổi, cuối cùng vật sẽ dừng lại rồi đổi chiều. Nếu chờ đủ lâu, vật sẽ đi qua gốc tọa độ theo hướng ngược lại. Điều này được minh họa trong Hình 3.11."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_NegAcc",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/c7ce7f646fe7778ce4e6663dd882626d1ab657cf.vi.webp",
+      "number": "3.11",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Một vật chuyển động với vectơ vận tốc hướng về phía đông dưới tác dụng của gia tốc âm sẽ dừng lại rồi đổi chiều. Sau một khoảng thời gian đủ dài, vật đi qua gốc tọa độ theo hướng ngược lại.",
+      "captionEn": "An object in motion with a velocity vector toward the east under negative acceleration comes to a rest and reverses direction. It passes the origin going in the opposite direction after a long enough time."
+    },
+    {
+      "id": "fs-id1168328170060",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.5</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span> <span class=\"os-number\">3.5</span> <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.5",
+      "viClean": "Ví dụ 3.5"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Calculating Average Acceleration: A Racehorse Leaves the Gate",
+      "vi": "Tính gia tốc trung bình: Ngựa đua rời cổng xuất phát",
+      "enClean": "Calculating Average Acceleration: A Racehorse Leaves the Gate",
+      "viClean": "Tính gia tốc trung bình: Ngựa đua rời cổng xuất phát"
+    },
+    {
+      "id": "span-p-19",
+      "type": "paragraph",
+      "en": "A racehorse coming out of the gate accelerates from rest to a velocity of 15.0 m/s due west in 1.80 s. What is its average acceleration?",
+      "vi": "Một con ngựa đua rời cổng xuất phát, tăng tốc từ trạng thái đứng yên đến vận tốc 15,0 m/s về phía tây trong 1,80 s. Gia tốc trung bình của ngựa là bao nhiêu?",
+      "enClean": "A racehorse coming out of the gate accelerates from rest to a velocity of 15.0 m/s due west in 1.80 s. What is its average acceleration?",
+      "viClean": "Một con ngựa đua rời cổng xuất phát, tăng tốc từ trạng thái đứng yên đến vận tốc 15,0 m/s về phía tây trong 1,80 s. Gia tốc trung bình của ngựa là bao nhiêu?"
+    },
+    {
+      "id": "CNX_UPhysics_03_03_RaceHorse",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/85543f5e35498be5de7f272f9c4d36a5c8d19f29.jpg",
+      "number": "3.12",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Ngựa đua tăng tốc khi rời cổng xuất phát. (nguồn ảnh: chỉnh sửa từ tác phẩm của Jon Sullivan)",
+      "captionEn": "Racehorses accelerating out of the gate. (credit: modification of work by Jon Sullivan)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Strategy",
+      "vi": "Chiến lược",
+      "enClean": "Strategy",
+      "viClean": "Chiến lược"
+    },
+    {
+      "id": "span-p-22",
+      "type": "paragraph",
+      "en": "First we draw a sketch and assign a coordinate system to the problem <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_ExGraphs\" class=\"autogenerated-content\" aria-label=\"View Figure 3.13\">Figure 3.13</a>. This is a simple problem, but it always helps to visualize it. Notice that we assign east as positive and west as negative. Thus, in this case, we have negative velocity.",
+      "vi": "Trước tiên, ta phác họa hình và xác định hệ tọa độ cho bài toán tại <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_ExGraphs\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.13\">Hình 3.13</a>. Đây là một bài toán đơn giản, nhưng việc hình dung bài toán luôn hữu ích. Lưu ý rằng ta chọn hướng đông là chiều dương và hướng tây là chiều âm. Do đó, trong trường hợp này, vận tốc là âm.",
+      "enClean": "First we draw a sketch and assign a coordinate system to the problem Figure 3.13. This is a simple problem, but it always helps to visualize it. Notice that we assign east as positive and west as negative. Thus, in this case, we have negative velocity.",
+      "viClean": "Trước tiên, ta phác họa hình và xác định hệ tọa độ cho bài toán tại Hình 3.13. Đây là một bài toán đơn giản, nhưng việc hình dung bài toán luôn hữu ích. Lưu ý rằng ta chọn hướng đông là chiều dương và hướng tây là chiều âm. Do đó, trong trường hợp này, vận tốc là âm."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_ExGraphs",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/562db10a2e2d912826b0b9bab067b994dce15245.vi.webp",
+      "number": "3.13",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Xác định hệ tọa độ, các thông tin đã cho và đại lượng cần tìm.",
+      "captionEn": "Identify the coordinate system, the given information, and what you want to determine."
+    },
+    {
+      "id": "fs-id1168327940361",
+      "type": "paragraph",
+      "en": "We can solve this problem by identifying <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext>and</mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext>and</mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> from the given information, and then calculating the average acceleration directly from the equation <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac></mrow></annotation-xml></semantics></math></span>.",
+      "vi": "Ta có thể giải bài toán này bằng cách xác định <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext> và </mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext> và </mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></mrow></annotation-xml></semantics></math></span> từ các thông tin đã cho, rồi tính trực tiếp gia tốc trung bình theo phương trình <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub></mrow></mfrac></mrow></annotation-xml></semantics></math></span>.",
+      "enClean": "We can solve this problem by identifying ΔvandΔtΔvandΔt from the given information, and then calculating the average acceleration directly from the equation a–=ΔvΔt=vf−v0tf−t0a–=ΔvΔt=vf−v0tf−t0.",
+      "viClean": "Ta có thể giải bài toán này bằng cách xác định Δv và ΔtΔv và Δt từ các thông tin đã cho, rồi tính trực tiếp gia tốc trung bình theo phương trình a–=ΔvΔt=vf−v0tf−t0a–=ΔvΔt=vf−v0tf−t0."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Solution",
+      "vi": "Lời giải",
+      "enClean": "Solution",
+      "viClean": "Lời giải"
+    },
+    {
+      "id": "span-p-26",
+      "type": "paragraph",
+      "en": "First, identify the knowns: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15.0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15.0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> (the negative sign indicates direction toward the west), Δ<em data-effect=\"italics\">t</em> = 1.80 s.",
+      "vi": "Trước tiên, xác định các đại lượng đã biết: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15,0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15,0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> (dấu âm cho biết hướng về phía tây), Δ<em data-effect=\"italics\">t</em> = 1,80 s.",
+      "enClean": "First, identify the knowns: v0=0,vf=−15.0m/sv0=0,vf=−15.0m/s (the negative sign indicates direction toward the west), Δt = 1.80 s.",
+      "viClean": "Trước tiên, xác định các đại lượng đã biết: v0=0,vf=−15,0m/sv0=0,vf=−15,0m/s (dấu âm cho biết hướng về phía tây), Δt = 1,80 s."
+    },
+    {
+      "id": "fs-id1168327988630",
+      "type": "paragraph",
+      "en": "Second, find the change in velocity. Since the horse is going from zero to –15.0 m/s, its change in velocity equals its final velocity:",
+      "vi": "Thứ hai, tìm độ biến thiên vận tốc. Vì con ngựa tăng tốc từ trạng thái đứng yên đến –15,0 m/s, độ biến thiên vận tốc của nó bằng vận tốc cuối:",
+      "enClean": "Second, find the change in velocity. Since the horse is going from zero to –15.0 m/s, its change in velocity equals its final velocity:",
+      "viClean": "Thứ hai, tìm độ biến thiên vận tốc. Vì con ngựa tăng tốc từ trạng thái đứng yên đến –15,0 m/s, độ biến thiên vận tốc của nó bằng vận tốc cuối:"
+    },
+    {
+      "id": "fs-id1168328366020",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15.0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15.0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15,0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mn>0</mn></msub><mo>=</mo><msub><mi>v</mi><mtext>f</mtext></msub><mo>=</mo><mn>−15,0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "Δv=vf−v0=vf=−15.0m/s.Δv=vf−v0=vf=−15.0m/s.",
+      "viClean": "Δv=vf−v0=vf=−15,0m/s.Δv=vf−v0=vf=−15,0m/s."
+    },
+    {
+      "id": "fs-id1168328070733",
+      "type": "paragraph",
+      "en": "Last, substitute the known values (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext>and</mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext>and</mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span>) and solve for the unknown <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover></mrow></annotation-xml></semantics></math></span>:",
+      "vi": "Cuối cùng, thay các giá trị đã biết (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext> và </mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mtext>Δ</mtext><mi>v</mi><mspace width=\"0.2em\"></mspace><mtext> và </mtext><mspace width=\"0.2em\"></mspace><mtext>Δ</mtext><mi>t</mi></mrow></mrow></annotation-xml></semantics></math></span>) vào và giải để tìm đại lượng chưa biết <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover></mrow></annotation-xml></semantics></math></span>:",
+      "enClean": "Last, substitute the known values (ΔvandΔtΔvandΔt) and solve for the unknown a–a–:",
+      "viClean": "Cuối cùng, thay các giá trị đã biết (Δv và ΔtΔv và Δt) vào và giải để tìm đại lượng chưa biết a–a–:"
+    },
+    {
+      "id": "fs-id1168327910150",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>−15.0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mrow><mn>1.80</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext></mrow></mfrac><mo>=</mo><mn>−8.33</mn><msup><mrow><mtext>m/s</mtext></mrow><mn>2</mn></msup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>−15.0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mrow><mn>1.80</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext></mrow></mfrac><mo>=</mo><mn>−8.33</mn><msup><mrow><mtext>m/s</mtext></mrow><mn>2</mn></msup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>−15,0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mrow><mn>1,80</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext></mrow></mfrac><mo>=</mo><mn>−8,33</mn><msup><mrow><mtext>m/s</mtext></mrow><mn>2</mn></msup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>−15,0</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mrow><mn>1,80</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext></mrow></mfrac><mo>=</mo><mn>−8,33</mn><msup><mrow><mtext>m/s</mtext></mrow><mn>2</mn></msup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "a–=ΔvΔt=−15.0m/s1.80s=−8.33m/s2.a–=ΔvΔt=−15.0m/s1.80s=−8.33m/s2.",
+      "viClean": "a–=ΔvΔt=−15,0m/s1,80s=−8,33m/s2.a–=ΔvΔt=−15,0m/s1,80s=−8,33m/s2."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Significance",
+      "vi": "Ý nghĩa",
+      "enClean": "Significance",
+      "viClean": "Ý nghĩa"
+    },
+    {
+      "id": "span-p-32",
+      "type": "paragraph",
+      "en": "The negative sign for acceleration indicates that acceleration is toward the west. An acceleration of 8.33 m/s<sup>2</sup> due west means the horse increases its velocity by 8.33 m/s due west each second; that is, 8.33 meters per second per second, which we write as 8.33 m/s<sup>2</sup>. This is truly an average acceleration, because the ride is not smooth. We see later that an acceleration of this magnitude would require the rider to hang on with a force nearly equal to his weight.",
+      "vi": "Dấu âm của gia tốc cho biết gia tốc hướng về phía tây. Gia tốc 8,33 m/s<sup>2</sup> theo hướng tây nghĩa là vận tốc của con ngựa tăng thêm 8,33 m/s theo hướng tây sau mỗi giây; tức là 8,33 mét trên giây mỗi giây, được viết là 8,33 m/s<sup>2</sup>. Đây thực sự là gia tốc trung bình vì chuyến cưỡi ngựa không diễn ra êm ái. Sau này, chúng ta sẽ thấy rằng gia tốc có độ lớn như vậy đòi hỏi người cưỡi phải bám chắc với một lực gần bằng trọng lực tác dụng lên người đó.",
+      "enClean": "The negative sign for acceleration indicates that acceleration is toward the west. An acceleration of 8.33 m/s2 due west means the horse increases its velocity by 8.33 m/s due west each second; that is, 8.33 meters per second per second, which we write as 8.33 m/s2. This is truly an average acceleration, because the ride is not smooth. We see later that an acceleration of this magnitude would require the rider to hang on with a force nearly equal to his weight.",
+      "viClean": "Dấu âm của gia tốc cho biết gia tốc hướng về phía tây. Gia tốc 8,33 m/s2 theo hướng tây nghĩa là vận tốc của con ngựa tăng thêm 8,33 m/s theo hướng tây sau mỗi giây; tức là 8,33 mét trên giây mỗi giây, được viết là 8,33 m/s2. Đây thực sự là gia tốc trung bình vì chuyến cưỡi ngựa không diễn ra êm ái. Sau này, chúng ta sẽ thấy rằng gia tốc có độ lớn như vậy đòi hỏi người cưỡi phải bám chắc với một lực gần bằng trọng lực tác dụng lên người đó."
+    },
+    {
+      "id": "fs-id1168328224841",
+      "type": "callout",
+      "titleVi": "Kiểm tra mức độ hiểu bài 3.3",
+      "titleEn": "Check Your Understanding 3.3",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-id1168328242107\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"fs-id1168327960274\"><div class=\"os-problem-container\"> <p class=\"vn\" id=\"fs-id1168328277315\">Các proton trong một máy gia tốc tuyến tính được gia tốc từ trạng thái đứng yên đến <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> trong 10<sup>–4</sup> s. Gia tốc trung bình của các proton là bao nhiêu?</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-id1168328242107\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"fs-id1168327960274\"><div class=\"os-problem-container\"> <p class=\"eng\" id=\"fs-id1168328277315\"> Protons in a linear accelerator are accelerated from rest to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> in 10<sup>–4</sup> s. What is the average acceleration of the protons?</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-id1168328242107\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"fs-id1168327960274\"><div class=\"os-problem-container\"> <p class=\"eng sub-en\" id=\"fs-id1168328277315\"> Protons in a linear accelerator are accelerated from rest to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> in 10<sup>–4</sup> s. What is the average acceleration of the protons?</p><p class=\"vn sub-vi\" id=\"fs-id1168328277315\">Các proton trong một máy gia tốc tuyến tính được gia tốc từ trạng thái đứng yên đến <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> trong 10<sup>–4</sup> s. Gia tốc trung bình của các proton là bao nhiêu?</p> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Protons in a linear accelerator are accelerated from rest to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> in 10<sup>–4</sup> s. What is the average acceleration of the protons?",
+          "vi": "Các proton trong một máy gia tốc tuyến tính được gia tốc từ trạng thái đứng yên đến <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>7</mn></msup><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> trong 10<sup>–4</sup> s. Gia tốc trung bình của các proton là bao nhiêu?",
+          "enClean": "Protons in a linear accelerator are accelerated from rest to 2.0×107m/s2.0×107m/s in 10–4 s. What is the average acceleration of the protons?",
+          "viClean": "Các proton trong một máy gia tốc tuyến tính được gia tốc từ trạng thái đứng yên đến 2.0×107m/s2.0×107m/s trong 10–4 s. Gia tốc trung bình của các proton là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Instantaneous Acceleration",
+      "vi": "Gia tốc tức thời",
+      "enClean": "Instantaneous Acceleration",
+      "viClean": "Gia tốc tức thời"
+    },
+    {
+      "id": "fs-id1168327872160",
+      "type": "paragraph",
+      "en": "Instantaneous acceleration <em data-effect=\"italics\">a</em>, or <em data-effect=\"italics\">acceleration at a specific instant in time</em>, is obtained using the same process discussed for instantaneous velocity. That is, we calculate the average acceleration between two points in time separated by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> and let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> approach zero. The result is the derivative of the velocity function <em data-effect=\"italics\">v</em>(<em data-effect=\"italics\">t</em>), which is <span data-type=\"term\" id=\"term-00002\" group-by=\"i\">instantaneous acceleration</span> and is expressed mathematically as",
+      "vi": "Gia tốc tức thời <em data-effect=\"italics\">a</em>, hay <em data-effect=\"italics\">gia tốc tại một thời điểm xác định</em>, được xác định bằng quy trình tương tự như quy trình đã trình bày khi xét vận tốc tức thời. Cụ thể, ta tính gia tốc trung bình giữa hai thời điểm cách nhau <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> rồi cho <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> tiến tới không. Kết quả là đạo hàm của hàm vận tốc <em data-effect=\"italics\">v</em>(<em data-effect=\"italics\">t</em>), tức <span data-type=\"term\" id=\"term-00002\" group-by=\"i\">gia tốc tức thời</span>, được biểu diễn bằng toán học như sau:",
+      "enClean": "Instantaneous acceleration a, or acceleration at a specific instant in time, is obtained using the same process discussed for instantaneous velocity. That is, we calculate the average acceleration between two points in time separated by ΔtΔt and let ΔtΔt approach zero. The result is the derivative of the velocity function v(t), which is instantaneous acceleration and is expressed mathematically as",
+      "viClean": "Gia tốc tức thời a, hay gia tốc tại một thời điểm xác định, được xác định bằng quy trình tương tự như quy trình đã trình bày khi xét vận tốc tức thời. Cụ thể, ta tính gia tốc trung bình giữa hai thời điểm cách nhau ΔtΔt rồi cho ΔtΔt tiến tới không. Kết quả là đạo hàm của hàm vận tốc v(t), tức gia tốc tức thời, được biểu diễn bằng toán học như sau:"
+    },
+    {
+      "id": "fs-id1168327967836",
+      "type": "callout",
+      "titleVi": "",
+      "titleEn": "",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div data-type=\"equation\" id=\"fs-id1168327910523\" data-label=\"\"><math display=\"block\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">3.9</span> </div> </div> </section>",
+      "bodyHtmlEn": "<section> <div data-type=\"equation\" id=\"fs-id1168327910523\" data-label=\"\"><math display=\"block\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">3.9</span> </div> </div> </section>",
+      "bodyHtmlBilingual": "<section> <div data-type=\"equation\" id=\"fs-id1168327910523\" data-label=\"\"><math display=\"block\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">3.9</span> </div> </div> </section>",
+      "paragraphs": []
+    },
+    {
+      "id": "fs-id1168327944154",
+      "type": "paragraph",
+      "en": "Thus, similar to velocity being the derivative of the position function, instantaneous acceleration is the derivative of the velocity function. We can show this graphically in the same way as instantaneous velocity. In <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_InstAcc\" class=\"autogenerated-content\" aria-label=\"View Figure 3.14\">Figure 3.14</a>, instantaneous acceleration at time <em data-effect=\"italics\">t</em><sub>0</sub> is the slope of the tangent line to the velocity-versus-time graph at time <em data-effect=\"italics\">t</em><sub>0</sub>. We see that average acceleration <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac></mrow></annotation-xml></semantics></math></span> approaches instantaneous acceleration as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> approaches zero. Also in part (a) of the figure, we see that velocity has a maximum when its slope is zero. This time corresponds to the zero of the acceleration function. In part (b), instantaneous acceleration at the minimum velocity is shown, which is also zero, since the slope of the curve is zero there, too. Thus, for a given velocity function, the zeros of the acceleration function give either the minimum or the maximum velocity.",
+      "vi": "Tương tự như vận tốc là đạo hàm của hàm vị trí, gia tốc tức thời là đạo hàm của hàm vận tốc. Ta có thể biểu diễn điều này bằng đồ thị theo cách tương tự như với vận tốc tức thời. Trong <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_InstAcc\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.14\">Hình 3.14</a>, gia tốc tức thời tại thời điểm <em data-effect=\"italics\">t</em><sub>0</sub> là độ dốc của tiếp tuyến với đồ thị vận tốc theo thời gian tại thời điểm <em data-effect=\"italics\">t</em><sub>0</sub>. Ta thấy gia tốc trung bình <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac></mrow></annotation-xml></semantics></math></span> tiến tới gia tốc tức thời khi <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi></mrow></annotation-xml></semantics></math></span> tiến tới không. Ngoài ra, ở phần (a) của hình, ta thấy vận tốc đạt cực đại khi độ dốc bằng không. Thời điểm này tương ứng với nghiệm của hàm gia tốc. Ở phần (b), gia tốc tức thời tại thời điểm vận tốc đạt cực tiểu cũng được thể hiện; giá trị gia tốc này bằng không vì độ dốc của đường cong tại đó cũng bằng không. Do đó, với một hàm vận tốc cho trước, các nghiệm của hàm gia tốc tương ứng với vận tốc cực tiểu hoặc cực đại.",
+      "enClean": "Thus, similar to velocity being the derivative of the position function, instantaneous acceleration is the derivative of the velocity function. We can show this graphically in the same way as instantaneous velocity. In Figure 3.14, instantaneous acceleration at time t0 is the slope of the tangent line to the velocity-versus-time graph at time t0. We see that average acceleration a–=ΔvΔta–=ΔvΔt approaches instantaneous acceleration as ΔtΔt approaches zero. Also in part (a) of the figure, we see that velocity has a maximum when its slope is zero. This time corresponds to the zero of the acceleration function. In part (b), instantaneous acceleration at the minimum velocity is shown, which is also zero, since the slope of the curve is zero there, too. Thus, for a given velocity function, the zeros of the acceleration function give either the minimum or the maximum velocity.",
+      "viClean": "Tương tự như vận tốc là đạo hàm của hàm vị trí, gia tốc tức thời là đạo hàm của hàm vận tốc. Ta có thể biểu diễn điều này bằng đồ thị theo cách tương tự như với vận tốc tức thời. Trong Hình 3.14, gia tốc tức thời tại thời điểm t0 là độ dốc của tiếp tuyến với đồ thị vận tốc theo thời gian tại thời điểm t0. Ta thấy gia tốc trung bình a–=ΔvΔta–=ΔvΔt tiến tới gia tốc tức thời khi ΔtΔt tiến tới không. Ngoài ra, ở phần (a) của hình, ta thấy vận tốc đạt cực đại khi độ dốc bằng không. Thời điểm này tương ứng với nghiệm của hàm gia tốc. Ở phần (b), gia tốc tức thời tại thời điểm vận tốc đạt cực tiểu cũng được thể hiện; giá trị gia tốc này bằng không vì độ dốc của đường cong tại đó cũng bằng không. Do đó, với một hàm vận tốc cho trước, các nghiệm của hàm gia tốc tương ứng với vận tốc cực tiểu hoặc cực đại."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_InstAcc",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/a19724d0a711151116c4d947b2ac3303a6dc2ced.vi.webp",
+      "number": "3.14",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Trên đồ thị vận tốc theo thời gian, gia tốc tức thời là độ dốc của tiếp tuyến. (a) Gia tốc trung bình <math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mi>i</mi></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mi>i</mi></msub></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mi>i</mi></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mi>i</mi></msub></mrow></mfrac></mrow></annotation-xml></semantics></math> giữa các thời điểm <math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>6</mn></msub><mo>−</mo><msub><mi>t</mi><mn>1</mn></msub><mo>,</mo><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>5</mn></msub><mo>−</mo><msub><mi>t</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>6</mn></msub><mo>−</mo><msub><mi>t</mi><mn>1</mn></msub><mo>,</mo><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>5</mn></msub><mo>−</mo><msub><mi>t</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math> và <math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>4</mn></msub><mo>−</mo><msub><mi>t</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>4</mn></msub><mo>−</mo><msub><mi>t</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math> được minh họa. Khi <math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi><mo stretchy=\"false\">→</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi><mo stretchy=\"false\">→</mo><mn>0</mn></mrow></annotation-xml></semantics></math>, gia tốc trung bình tiến tới gia tốc tức thời tại thời điểm <em data-effect=\"italics\">t</em><sub>0</sub>. Ở hình (a), gia tốc tức thời được minh họa tại điểm trên đường cong vận tốc ứng với vận tốc cực đại. Tại điểm này, gia tốc tức thời bằng độ dốc của tiếp tuyến, tức bằng không. Ở mọi thời điểm khác, độ dốc của tiếp tuyến (và do đó gia tốc tức thời) khác không. (b) Tương tự như (a), nhưng minh họa gia tốc tức thời tại thời điểm vận tốc cực tiểu.",
+      "captionEn": "In a graph of velocity versus time, instantaneous acceleration is the slope of the tangent line. (a) Shown is average acceleration <math display=\"inline\"><semantics><mrow><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mi>i</mi></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mi>i</mi></msub></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mover accent=\"true\"><mi>a</mi><mtext>–</mtext></mover><mo>=</mo><mfrac><mrow><mtext>Δ</mtext><mi>v</mi></mrow><mrow><mtext>Δ</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>v</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>v</mi><mi>i</mi></msub></mrow><mrow><msub><mi>t</mi><mtext>f</mtext></msub><mo>−</mo><msub><mi>t</mi><mi>i</mi></msub></mrow></mfrac></mrow></annotation-xml></semantics></math> between times <math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>6</mn></msub><mo>−</mo><msub><mi>t</mi><mn>1</mn></msub><mo>,</mo><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>5</mn></msub><mo>−</mo><msub><mi>t</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>6</mn></msub><mo>−</mo><msub><mi>t</mi><mn>1</mn></msub><mo>,</mo><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>5</mn></msub><mo>−</mo><msub><mi>t</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math>, and <math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>4</mn></msub><mo>−</mo><msub><mi>t</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi><mo>=</mo><msub><mi>t</mi><mn>4</mn></msub><mo>−</mo><msub><mi>t</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math>. When <math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><mi>t</mi><mo stretchy=\"false\">→</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><mi>t</mi><mo stretchy=\"false\">→</mo><mn>0</mn></mrow></annotation-xml></semantics></math>, the average acceleration approaches instantaneous acceleration at time <em data-effect=\"italics\">t</em><sub>0</sub>. In view (a), instantaneous acceleration is shown for the point on the velocity curve at maximum velocity. At this point, instantaneous acceleration is the slope of the tangent line, which is zero. At any other time, the slope of the tangent line—and thus instantaneous acceleration—would not be zero. (b) Same as (a) but shown for instantaneous acceleration at minimum velocity."
+    },
+    {
+      "id": "fs-id1168328238462",
+      "type": "paragraph",
+      "en": "To illustrate this concept, let’s look at two examples. First, a simple example is shown using <a href=\"../chapter-3/3-2-instantaneous-velocity-and-speed.html#CNX_UPhysics_03_02_PosVelSp\" class=\"autogenerated-content\" aria-label=\"View Figure 3.9\" data-page-slug=\"3-2-instantaneous-velocity-and-speed\" data-page-uuid=\"123f28de-76db-4d9a-a2d1-919a1d7f25a2\" data-page-fragment=\"CNX_UPhysics_03_02_PosVelSp\">Figure 3.9</a>(b), the velocity-versus-time graph of <a href=\"../chapter-3/3-2-instantaneous-velocity-and-speed.html#fs-id1168329085430\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.4\" data-page-slug=\"3-2-instantaneous-velocity-and-speed\" data-page-uuid=\"123f28de-76db-4d9a-a2d1-919a1d7f25a2\" data-page-fragment=\"fs-id1168329085430\">Example 3.4</a>, to find acceleration graphically. This graph is depicted in <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_AccTime\" class=\"autogenerated-content\" aria-label=\"View Figure 3.15\">Figure 3.15</a>(a), which is a straight line. The corresponding graph of acceleration versus time is found from the slope of velocity and is shown in <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_AccTime\" class=\"autogenerated-content\" aria-label=\"View Figure 3.15\">Figure 3.15</a>(b). In this example, the velocity function is a straight line with a constant slope, thus acceleration is a constant. In the next example, the velocity function has a more complicated functional dependence on time.",
+      "vi": "Để minh họa khái niệm này, hãy xem hai ví dụ. Trước tiên, ta dùng <a href=\"../chapter-3/3-2-instantaneous-velocity-and-speed.html#CNX_UPhysics_03_02_PosVelSp\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.9\" data-page-slug=\"3-2-instantaneous-velocity-and-speed\" data-page-uuid=\"123f28de-76db-4d9a-a2d1-919a1d7f25a2\" data-page-fragment=\"CNX_UPhysics_03_02_PosVelSp\">Hình 3.9</a>(b), đồ thị vận tốc theo thời gian trong <a href=\"../chapter-3/3-2-instantaneous-velocity-and-speed.html#fs-id1168329085430\" class=\"autogenerated-content\" aria-label=\"Đến Ví dụ 3.4\" data-page-slug=\"3-2-instantaneous-velocity-and-speed\" data-page-uuid=\"123f28de-76db-4d9a-a2d1-919a1d7f25a2\" data-page-fragment=\"fs-id1168329085430\">Ví dụ 3.4</a>, để tìm gia tốc bằng phương pháp đồ thị. Đồ thị này được biểu diễn trong <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_AccTime\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.15\">Hình 3.15</a>(a) và là một đường thẳng. Đồ thị gia tốc theo thời gian tương ứng được xác định từ độ dốc của đồ thị vận tốc và thể hiện trong <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_AccTime\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.15\">Hình 3.15</a>(b). Trong ví dụ này, hàm vận tốc là một đường thẳng có độ dốc không đổi, do đó gia tốc không đổi. Ở ví dụ tiếp theo, hàm vận tốc phụ thuộc vào thời gian theo một dạng phức tạp hơn.",
+      "enClean": "To illustrate this concept, let’s look at two examples. First, a simple example is shown using Figure 3.9(b), the velocity-versus-time graph of Example 3.4, to find acceleration graphically. This graph is depicted in Figure 3.15(a), which is a straight line. The corresponding graph of acceleration versus time is found from the slope of velocity and is shown in Figure 3.15(b). In this example, the velocity function is a straight line with a constant slope, thus acceleration is a constant. In the next example, the velocity function has a more complicated functional dependence on time.",
+      "viClean": "Để minh họa khái niệm này, hãy xem hai ví dụ. Trước tiên, ta dùng Hình 3.9(b), đồ thị vận tốc theo thời gian trong Ví dụ 3.4, để tìm gia tốc bằng phương pháp đồ thị. Đồ thị này được biểu diễn trong Hình 3.15(a) và là một đường thẳng. Đồ thị gia tốc theo thời gian tương ứng được xác định từ độ dốc của đồ thị vận tốc và thể hiện trong Hình 3.15(b). Trong ví dụ này, hàm vận tốc là một đường thẳng có độ dốc không đổi, do đó gia tốc không đổi. Ở ví dụ tiếp theo, hàm vận tốc phụ thuộc vào thời gian theo một dạng phức tạp hơn."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_AccTime",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/eae8b2740429293c4627295283b9d31cb29bfa5d.vi.webp",
+      "number": "3.15",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "(a, b) Đồ thị vận tốc theo thời gian là tuyến tính và có độ dốc âm không đổi (a), bằng gia tốc được biểu diễn trong (b).",
+      "captionEn": "(a, b) The velocity-versus-time graph is linear and has a negative constant slope (a) that is equal to acceleration, shown in (b)."
+    },
+    {
+      "id": "fs-id1168327935060",
+      "type": "paragraph",
+      "en": "If we know the functional form of velocity, <em data-effect=\"italics\">v</em>(<em data-effect=\"italics\">t</em>), we can calculate instantaneous acceleration <em data-effect=\"italics\">a</em>(<em data-effect=\"italics\">t</em>) at any time point in the motion using <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#fs-id1168327910523\" class=\"autogenerated-content\" aria-label=\"Go to Equation 3.9\">Equation 3.9</a>.",
+      "vi": "Nếu biết dạng hàm của vận tốc, <em data-effect=\"italics\">v</em>(<em data-effect=\"italics\">t</em>), ta có thể tính gia tốc tức thời <em data-effect=\"italics\">a</em>(<em data-effect=\"italics\">t</em>) tại mọi thời điểm trong chuyển động bằng <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#fs-id1168327910523\" class=\"autogenerated-content\" aria-label=\"Đến Phương trình 3.9\">Phương trình 3.9</a>.",
+      "enClean": "If we know the functional form of velocity, v(t), we can calculate instantaneous acceleration a(t) at any time point in the motion using Equation 3.9.",
+      "viClean": "Nếu biết dạng hàm của vận tốc, v(t), ta có thể tính gia tốc tức thời a(t) tại mọi thời điểm trong chuyển động bằng Phương trình 3.9."
+    },
+    {
+      "id": "fs-id1168328222026",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.6</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span> <span class=\"os-number\">3.6</span> <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.6",
+      "viClean": "Ví dụ 3.6"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Calculating Instantaneous Acceleration",
+      "vi": "Tính gia tốc tức thời",
+      "enClean": "Calculating Instantaneous Acceleration",
+      "viClean": "Tính gia tốc tức thời"
+    },
+    {
+      "id": "span-p-44",
+      "type": "paragraph",
+      "en": "A particle is in motion and is accelerating. The functional form of the velocity is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>(</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo>)</mo><mi>t</mi><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mtext>(5</mtext><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mtext>)</mtext><msup><mi>t</mi><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>(</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo>)</mo><mi>t</mi><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mtext>(5</mtext><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mtext>)</mtext><msup><mi>t</mi><mn>2</mn></msup></mrow></annotation-xml></semantics></math></span>.",
+      "vi": "Một hạt đang chuyển động và có gia tốc. Dạng hàm của vận tốc là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>(</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo>)</mo><mi>t</mi><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mtext>(5</mtext><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mtext>)</mtext><msup><mi>t</mi><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>(</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo>)</mo><mi>t</mi><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mtext>(5</mtext><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mtext>)</mtext><msup><mi>t</mi><mn>2</mn></msup></mrow></annotation-xml></semantics></math></span>.",
+      "enClean": "A particle is in motion and is accelerating. The functional form of the velocity is v(t)=(20m/s2)t–(5m/s3)t2v(t)=(20m/s2)t–(5m/s3)t2.",
+      "viClean": "Một hạt đang chuyển động và có gia tốc. Dạng hàm của vận tốc là v(t)=(20m/s2)t–(5m/s3)t2v(t)=(20m/s2)t–(5m/s3)t2."
+    },
+    {
+      "id": "fs-id1168328308220",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-id1168328308220\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\">Hãy tìm dạng hàm của gia tốc.</li> <li class=\"vn\">Hãy tìm vận tốc tức thời tại <em data-effect=\"italics\">t</em> = 1, 2, 3 và 5 s.</li> <li class=\"vn\">Hãy tìm gia tốc tức thời tại <em data-effect=\"italics\">t</em> = 1, 2, 3 và 5 s.</li> <li class=\"vn\">Hãy diễn giải các kết quả ở câu (c) xét theo hướng của các vectơ gia tốc và vận tốc.</li> </ol>",
+      "listHtmlEn": "<ol id=\"fs-id1168328308220\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\">Find the functional form of the acceleration.</li> <li class=\"eng\">Find the instantaneous velocity at <em data-effect=\"italics\">t</em> = 1, 2, 3, and 5 s.</li> <li class=\"eng\">Find the instantaneous acceleration at <em data-effect=\"italics\">t</em> = 1, 2, 3, and 5 s.</li> <li class=\"eng\">Interpret the results of (c) in terms of the directions of the acceleration and velocity vectors.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"fs-id1168328308220\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Find the functional form of the acceleration.</li><li class=\"vn sub-vi\">Hãy tìm dạng hàm của gia tốc.</li> <li class=\"eng sub-en\">Find the instantaneous velocity at <em data-effect=\"italics\">t</em> = 1, 2, 3, and 5 s.</li><li class=\"vn sub-vi\">Hãy tìm vận tốc tức thời tại <em data-effect=\"italics\">t</em> = 1, 2, 3 và 5 s.</li> <li class=\"eng sub-en\">Find the instantaneous acceleration at <em data-effect=\"italics\">t</em> = 1, 2, 3, and 5 s.</li><li class=\"vn sub-vi\">Hãy tìm gia tốc tức thời tại <em data-effect=\"italics\">t</em> = 1, 2, 3 và 5 s.</li> <li class=\"eng sub-en\">Interpret the results of (c) in terms of the directions of the acceleration and velocity vectors.</li><li class=\"vn sub-vi\">Hãy diễn giải các kết quả ở câu (c) xét theo hướng của các vectơ gia tốc và vận tốc.</li> </ol>",
+      "items": [
+        {
+          "en": "Find the functional form of the acceleration.",
+          "vi": "Hãy tìm dạng hàm của gia tốc."
+        },
+        {
+          "en": "Find the instantaneous velocity at t = 1, 2, 3, and 5 s.",
+          "vi": "Hãy tìm vận tốc tức thời tại t = 1, 2, 3 và 5 s."
+        },
+        {
+          "en": "Find the instantaneous acceleration at t = 1, 2, 3, and 5 s.",
+          "vi": "Hãy tìm gia tốc tức thời tại t = 1, 2, 3 và 5 s."
+        },
+        {
+          "en": "Interpret the results of (c) in terms of the directions of the acceleration and velocity vectors.",
+          "vi": "Hãy diễn giải các kết quả ở câu (c) xét theo hướng của các vectơ gia tốc và vận tốc."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Strategy",
+      "vi": "Chiến lược",
+      "enClean": "Strategy",
+      "viClean": "Chiến lược"
+    },
+    {
+      "id": "span-p-47",
+      "type": "paragraph",
+      "en": "We find the functional form of acceleration by taking the derivative of the velocity function. Then, we calculate the values of instantaneous velocity and acceleration from the given functions for each. For part (d), we need to compare the directions of velocity and acceleration at each time.",
+      "vi": "Ta xác định dạng hàm của gia tốc bằng cách lấy đạo hàm của hàm vận tốc. Sau đó, với mỗi hàm đã cho, ta tính các giá trị của vận tốc tức thời và gia tốc. Ở phần (d), ta cần so sánh hướng của vận tốc và gia tốc tại mỗi thời điểm.",
+      "enClean": "We find the functional form of acceleration by taking the derivative of the velocity function. Then, we calculate the values of instantaneous velocity and acceleration from the given functions for each. For part (d), we need to compare the directions of velocity and acceleration at each time.",
+      "viClean": "Ta xác định dạng hàm của gia tốc bằng cách lấy đạo hàm của hàm vận tốc. Sau đó, với mỗi hàm đã cho, ta tính các giá trị của vận tốc tức thời và gia tốc. Ở phần (d), ta cần so sánh hướng của vận tốc và gia tốc tại mỗi thời điểm."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Solution",
+      "vi": "Lời giải",
+      "enClean": "Solution",
+      "viClean": "Lời giải"
+    },
+    {
+      "id": "fs-id1168328191105",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-id1168328191105\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></annotation-xml></semantics></math></li> <li class=\"vn\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></li> <li class=\"vn\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></li> <li class=\"vn\">Tại <em data-effect=\"italics\">t</em> = 1 s, vận tốc <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math> dương và gia tốc dương, vì vậy vận tốc và gia tốc cùng hướng. Hạt đang chuyển động nhanh dần.</li> </ol>",
+      "listHtmlEn": "<ol id=\"fs-id1168328191105\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></annotation-xml></semantics></math></li> <li class=\"eng\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></li> <li class=\"eng\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></li> <li class=\"eng\">At <em data-effect=\"italics\">t</em> = 1 s, velocity <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math> is positive and acceleration is positive, so both velocity and acceleration are in the same direction. The particle is moving faster.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"fs-id1168328191105\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></annotation-xml></semantics></math></li><li class=\"vn sub-vi\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mi>d</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>(20</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mtext>)</mtext><mspace width=\"0.2em\"></mspace><mo>–</mo><mspace width=\"0.2em\"></mspace><mn>(10</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>3</mn></msup><mn>)</mn><mi>t</mi></mrow></annotation-xml></semantics></math></li> <li class=\"eng sub-en\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></li><li class=\"vn sub-vi\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></li> <li class=\"eng sub-en\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></li><li class=\"vn sub-vi\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext> m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext> s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−10</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>−30</mn><msup><mrow><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></li> <li class=\"eng sub-en\">At <em data-effect=\"italics\">t</em> = 1 s, velocity <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math> is positive and acceleration is positive, so both velocity and acceleration are in the same direction. The particle is moving faster.</li><li class=\"vn sub-vi\">Tại <em data-effect=\"italics\">t</em> = 1 s, vận tốc <math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math> dương và gia tốc dương, vì vậy vận tốc và gia tốc cùng hướng. Hạt đang chuyển động nhanh dần.</li> </ol>",
+      "items": [
+        {
+          "en": "a(t)=dv(t)dt=(20m/s2)–(10m/s3)ta(t)=dv(t)dt=(20m/s2)–(10m/s3)t",
+          "vi": "a(t)=dv(t)dt=(20m/s2)–(10m/s3)ta(t)=dv(t)dt=(20m/s2)–(10m/s3)t"
+        },
+        {
+          "en": "v(1s)=15m/sv(1s)=15m/s, v(2s)=20m/sv(2s)=20m/s, v(3s)=15m/sv(3s)=15m/s, v(5s)=−25m/sv(5s)=−25m/s",
+          "vi": "v(1s)=15m/sv(1s)=15m/s, v(2s)=20m/sv(2s)=20m/s, v(3s)=15m/sv(3s)=15m/s, v(5s)=−25m/sv(5s)=−25m/s"
+        },
+        {
+          "en": "a(1 s)=10 m/s2a(1 s)=10 m/s2, a(2 s)=0m/s2a(2 s)=0m/s2, a(3 s)=−10m/s2a(3 s)=−10m/s2, a(5s)=−30m/s2a(5s)=−30m/s2",
+          "vi": "a(1 s)=10 m/s2a(1 s)=10 m/s2, a(2 s)=0m/s2a(2 s)=0m/s2, a(3 s)=−10m/s2a(3 s)=−10m/s2, a(5s)=−30m/s2a(5s)=−30m/s2"
+        },
+        {
+          "en": "At t = 1 s, velocity v(1s)=15m/sv(1s)=15m/s is positive and acceleration is positive, so both velocity and acceleration are in the same direction. The particle is moving faster.",
+          "vi": "Tại t = 1 s, vận tốc v(1s)=15m/sv(1s)=15m/s dương và gia tốc dương, vì vậy vận tốc và gia tốc cùng hướng. Hạt đang chuyển động nhanh dần."
+        }
+      ]
+    },
+    {
+      "id": "fs-id1168328282997",
+      "type": "paragraph",
+      "en": "At <em data-effect=\"italics\">t</em> = 2 s, velocity has increased to<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span>, where it is maximum, which corresponds to the time when the acceleration is zero. We see that the maximum velocity occurs when the slope of the velocity function is zero, which is just the zero of the acceleration function.",
+      "vi": "Tại <em data-effect=\"italics\">t</em> = 2 s, vận tốc đã tăng đến <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>20</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span>, là giá trị cực đại; điều này tương ứng với thời điểm gia tốc bằng không. Ta thấy vận tốc đạt cực đại khi hệ số góc của hàm vận tốc bằng không, tức là tại nghiệm của hàm gia tốc.",
+      "enClean": "At t = 2 s, velocity has increased tov(2s)=20m/sv(2s)=20m/s, where it is maximum, which corresponds to the time when the acceleration is zero. We see that the maximum velocity occurs when the slope of the velocity function is zero, which is just the zero of the acceleration function.",
+      "viClean": "Tại t = 2 s, vận tốc đã tăng đến v(2s)=20m/sv(2s)=20m/s, là giá trị cực đại; điều này tương ứng với thời điểm gia tốc bằng không. Ta thấy vận tốc đạt cực đại khi hệ số góc của hàm vận tốc bằng không, tức là tại nghiệm của hàm gia tốc."
+    },
+    {
+      "id": "fs-id1168327863611",
+      "type": "paragraph",
+      "en": "At <em data-effect=\"italics\">t</em> = 3 s, velocity is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> and acceleration is negative. The particle has reduced its velocity and the acceleration vector is negative. The particle is slowing down.",
+      "vi": "Tại <em data-effect=\"italics\">t</em> = 3 s, vận tốc là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>15</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> và gia tốc âm. Hạt đã giảm vận tốc và vectơ gia tốc có giá trị âm. Hạt đang chuyển động chậm dần.",
+      "enClean": "At t = 3 s, velocity is v(3s)=15m/sv(3s)=15m/s and acceleration is negative. The particle has reduced its velocity and the acceleration vector is negative. The particle is slowing down.",
+      "viClean": "Tại t = 3 s, vận tốc là v(3s)=15m/sv(3s)=15m/s và gia tốc âm. Hạt đã giảm vận tốc và vectơ gia tốc có giá trị âm. Hạt đang chuyển động chậm dần."
+    },
+    {
+      "id": "fs-id1168328289076",
+      "type": "paragraph",
+      "en": "At <em data-effect=\"italics\">t</em> = 5 s, velocity is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> and acceleration is increasingly negative. Between the times <em data-effect=\"italics\">t =</em> 3 s and <em data-effect=\"italics\">t</em> = 5 s the particle has decreased its velocity to zero and then become negative, thus reversing its direction. The particle is now speeding up again, but in the opposite direction.",
+      "vi": "Tại <em data-effect=\"italics\">t</em> = 5 s, vận tốc là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mspace width=\"0.2em\"></mspace><mtext>s)</mtext><mo>=</mo><mn>−25</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext></mrow></annotation-xml></semantics></math></span> và gia tốc ngày càng âm. Trong khoảng thời gian từ <em data-effect=\"italics\">t =</em> 3 s đến <em data-effect=\"italics\">t</em> = 5 s, hạt đã giảm vận tốc xuống bằng không rồi trở nên âm, do đó đổi hướng chuyển động. Hạt hiện đang chuyển động nhanh dần trở lại, nhưng theo hướng ngược lại.",
+      "enClean": "At t = 5 s, velocity is v(5s)=−25m/sv(5s)=−25m/s and acceleration is increasingly negative. Between the times t = 3 s and t = 5 s the particle has decreased its velocity to zero and then become negative, thus reversing its direction. The particle is now speeding up again, but in the opposite direction.",
+      "viClean": "Tại t = 5 s, vận tốc là v(5s)=−25m/sv(5s)=−25m/s và gia tốc ngày càng âm. Trong khoảng thời gian từ t = 3 s đến t = 5 s, hạt đã giảm vận tốc xuống bằng không rồi trở nên âm, do đó đổi hướng chuyển động. Hạt hiện đang chuyển động nhanh dần trở lại, nhưng theo hướng ngược lại."
+    },
+    {
+      "id": "fs-id1168328279483",
+      "type": "paragraph",
+      "en": "We can see these results graphically in <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_VelAcc\" class=\"autogenerated-content\" aria-label=\"View Figure 3.16\">Figure 3.16</a>.",
+      "vi": "Ta có thể thấy các kết quả này dưới dạng đồ thị trong <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_VelAcc\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.16\">Hình 3.16</a>.",
+      "enClean": "We can see these results graphically in Figure 3.16.",
+      "viClean": "Ta có thể thấy các kết quả này dưới dạng đồ thị trong Hình 3.16."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_VelAcc",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/95ae1fb4816b143d9cee7b0aebce45111455c498.vi.webp",
+      "number": "3.16",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "(a) Vận tốc theo thời gian. Các đường tiếp tuyến được chỉ ra tại các thời điểm 1, 2 và 3 s. Hệ số góc của các đường tiếp tuyến là các gia tốc. Tại t = 3 s, vận tốc dương. Tại t = 5 s, vận tốc âm, cho thấy hạt đã đổi hướng chuyển động. (b) Gia tốc theo thời gian. Khi so sánh các giá trị gia tốc được biểu diễn bằng các chấm đen với các hệ số góc tương ứng của những đường tiếp tuyến (hệ số góc của các đường thẳng đi qua các chấm đen) trong (a), ta thấy chúng giống hệt nhau.",
+      "captionEn": "(a) Velocity versus time. Tangent lines are indicated at times 1, 2, and 3 s. The slopes of the tangent lines are the accelerations. At t = 3 s, velocity is positive. At t = 5 s, velocity is negative, indicating the particle has reversed direction. (b) Acceleration versus time. Comparing the values of accelerations given by the black dots with the corresponding slopes of the tangent lines (slopes of lines through black dots) in (a), we see they are identical."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Significance",
+      "vi": "Ý nghĩa",
+      "enClean": "Significance",
+      "viClean": "Ý nghĩa"
+    },
+    {
+      "id": "span-p-56",
+      "type": "paragraph",
+      "en": "By doing both a numerical and graphical analysis of velocity and acceleration of the particle, we can learn much about its motion. The numerical analysis complements the graphical analysis in giving a total view of the motion. The zero of the acceleration function corresponds to the maximum of the velocity in this example. Also in this example, when acceleration is positive and in the same direction as velocity, velocity increases. As acceleration tends toward zero, eventually becoming negative, the velocity reaches a maximum, after which it starts decreasing. If we wait long enough, velocity also becomes negative, indicating a reversal of direction. A real-world example of this type of motion is a car with a velocity that is increasing to a maximum, after which it starts slowing down, comes to a stop, then reverses direction.",
+      "vi": "Bằng cách phân tích cả về số và đồ thị đối với vận tốc và gia tốc của hạt, ta có thể hiểu được nhiều điều về chuyển động của hạt. Phân tích số bổ trợ cho phân tích đồ thị, giúp đưa ra cái nhìn tổng thể về chuyển động. Trong ví dụ này, nghiệm của hàm gia tốc tương ứng với giá trị cực đại của vận tốc. Cũng trong ví dụ này, khi gia tốc dương và cùng hướng với vận tốc, vận tốc tăng. Khi gia tốc tiến dần về không rồi cuối cùng trở nên âm, vận tốc đạt cực đại, sau đó bắt đầu giảm. Nếu chờ đủ lâu, vận tốc cũng trở nên âm, cho thấy hạt đã đổi hướng chuyển động. Một ví dụ thực tế về loại chuyển động này là một chiếc ô tô có vận tốc tăng đến một giá trị cực đại, sau đó bắt đầu chậm dần, dừng lại rồi đổi hướng chuyển động.",
+      "enClean": "By doing both a numerical and graphical analysis of velocity and acceleration of the particle, we can learn much about its motion. The numerical analysis complements the graphical analysis in giving a total view of the motion. The zero of the acceleration function corresponds to the maximum of the velocity in this example. Also in this example, when acceleration is positive and in the same direction as velocity, velocity increases. As acceleration tends toward zero, eventually becoming negative, the velocity reaches a maximum, after which it starts decreasing. If we wait long enough, velocity also becomes negative, indicating a reversal of direction. A real-world example of this type of motion is a car with a velocity that is increasing to a maximum, after which it starts slowing down, comes to a stop, then reverses direction.",
+      "viClean": "Bằng cách phân tích cả về số và đồ thị đối với vận tốc và gia tốc của hạt, ta có thể hiểu được nhiều điều về chuyển động của hạt. Phân tích số bổ trợ cho phân tích đồ thị, giúp đưa ra cái nhìn tổng thể về chuyển động. Trong ví dụ này, nghiệm của hàm gia tốc tương ứng với giá trị cực đại của vận tốc. Cũng trong ví dụ này, khi gia tốc dương và cùng hướng với vận tốc, vận tốc tăng. Khi gia tốc tiến dần về không rồi cuối cùng trở nên âm, vận tốc đạt cực đại, sau đó bắt đầu giảm. Nếu chờ đủ lâu, vận tốc cũng trở nên âm, cho thấy hạt đã đổi hướng chuyển động. Một ví dụ thực tế về loại chuyển động này là một chiếc ô tô có vận tốc tăng đến một giá trị cực đại, sau đó bắt đầu chậm dần, dừng lại rồi đổi hướng chuyển động."
+    },
+    {
+      "id": "fs-id1168327988348",
+      "type": "callout",
+      "titleVi": "Kiểm tra mức độ hiểu bài 3.4",
+      "titleEn": "Check Your Understanding 3.4",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-id1168328320368\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"fs-id1168328246386\"><div class=\"os-problem-container\"> <p class=\"vn\" id=\"fs-id1168327921621\">Một máy bay hạ cánh xuống đường băng với vận tốc hướng về phía đông. Hãy mô tả gia tốc của máy bay.</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-id1168328320368\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"fs-id1168328246386\"><div class=\"os-problem-container\"> <p class=\"eng\" id=\"fs-id1168327921621\"> An airplane lands on a runway traveling east. Describe its acceleration.</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-id1168328320368\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"fs-id1168328246386\"><div class=\"os-problem-container\"> <p class=\"eng sub-en\" id=\"fs-id1168327921621\"> An airplane lands on a runway traveling east. Describe its acceleration.</p><p class=\"vn sub-vi\" id=\"fs-id1168327921621\">Một máy bay hạ cánh xuống đường băng với vận tốc hướng về phía đông. Hãy mô tả gia tốc của máy bay.</p> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "An airplane lands on a runway traveling east. Describe its acceleration.",
+          "vi": "Một máy bay hạ cánh xuống đường băng với vận tốc hướng về phía đông. Hãy mô tả gia tốc của máy bay.",
+          "enClean": "An airplane lands on a runway traveling east. Describe its acceleration.",
+          "viClean": "Một máy bay hạ cánh xuống đường băng với vận tốc hướng về phía đông. Hãy mô tả gia tốc của máy bay."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Getting a Feel for Acceleration",
+      "vi": "Cảm nhận về gia tốc",
+      "enClean": "Getting a Feel for Acceleration",
+      "viClean": "Cảm nhận về gia tốc"
+    },
+    {
+      "id": "fs-id1168328326412",
+      "type": "paragraph",
+      "en": "You are probably used to experiencing acceleration when you step into an elevator, or step on the gas pedal in your car. However, acceleration is happening to many other objects in our universe with which we don’t have direct contact. <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#fs-id1168328304210\" class=\"autogenerated-content\" aria-label=\"View Table 3.2\">Table 3.2</a> presents the acceleration of various objects. We can see the magnitudes of the accelerations extend over many orders of magnitude.",
+      "vi": "Có lẽ bạn đã quen với việc cảm nhận gia tốc khi bước vào thang máy hoặc nhấn bàn đạp ga trong ô tô. Tuy nhiên, nhiều vật thể khác trong vũ trụ của chúng ta cũng đang gia tốc, dù chúng ta không tiếp xúc trực tiếp với chúng. <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#fs-id1168328304210\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.2\">Bảng 3.2</a> trình bày gia tốc của nhiều vật thể khác nhau. Ta có thể thấy độ lớn của các gia tốc trải rộng qua nhiều bậc độ lớn.",
+      "enClean": "You are probably used to experiencing acceleration when you step into an elevator, or step on the gas pedal in your car. However, acceleration is happening to many other objects in our universe with which we don’t have direct contact. Table 3.2 presents the acceleration of various objects. We can see the magnitudes of the accelerations extend over many orders of magnitude.",
+      "viClean": "Có lẽ bạn đã quen với việc cảm nhận gia tốc khi bước vào thang máy hoặc nhấn bàn đạp ga trong ô tô. Tuy nhiên, nhiều vật thể khác trong vũ trụ của chúng ta cũng đang gia tốc, dù chúng ta không tiếp xúc trực tiếp với chúng. Bảng 3.2 trình bày gia tốc của nhiều vật thể khác nhau. Ta có thể thấy độ lớn của các gia tốc trải rộng qua nhiều bậc độ lớn."
+    },
+    {
+      "id": "fs-id1168328304210",
+      "type": "table",
+      "number": "3.2",
+      "numberVi": "Bảng 3.2",
+      "numberEn": "Table 3.2",
+      "titleVi": "Các giá trị gia tốc điển hình",
+      "titleEn": "Typical Values of Acceleration",
+      "captionVi": "(nguồn: Wikipedia: Các bậc độ lớn (gia tốc))",
+      "captionEn": "(credit: Wikipedia: Orders of Magnitude (acceleration))",
+      "tableHtmlVi": "<table data-id=\"fs-id1168328304210\" data-summary=\"This table has two columns and fifteen rows. The first row is a header row and it labels each column: “Acceleration”, “Values in meters per second squared”. Under the “Acceleration”: High-speed train; Elevator; Cheetah; Object in a free fall without air resistance near the surface of Earth; Space shuttle maximum during launch; Parachutist peak during normal opening of parachute; F16 aircraft pulling out of a dive; Explosive seat ejection from aircraft; Sprint missile; Fastest rocket sled peak acceleration; Jumping flea; Baseball struck by a bat; Closing jaws of a trap-jaw ant; Proton in the large Hadron collider; Under the “Values in meters per second squared”: 0.25; 2; 5; 9.8; 29; 59; 79; 147; 982; 1540; 3200; 30,000; 1,000,000; 1.9 multiplied by 10 in the 9 power.\" class=\"styled-reader-table\"><thead> <tr valign=\"top\"> <th class=\"vn\" data-valign=\"top\" data-align=\"left\" scope=\"col\">Gia tốc</th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\">Giá trị (m/s<sup>2</sup>)</th> </tr> </thead><tbody> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tàu hỏa cao tốc</td> <td data-valign=\"top\" data-align=\"center\">0,25</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Thang máy</td> <td data-valign=\"top\" data-align=\"center\">2</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Báo săn</td> <td data-valign=\"top\" data-align=\"center\">5</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Vật thể rơi tự do không chịu lực cản không khí gần bề mặt Trái Đất</td> <td data-valign=\"top\" data-align=\"center\">9,8</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Giá trị cực đại của tàu con thoi trong quá trình phóng</td> <td data-valign=\"top\" data-align=\"center\">29</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Giá trị cực đại của người nhảy dù trong quá trình mở dù bình thường</td> <td data-valign=\"top\" data-align=\"center\">59</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Máy bay F16 thoát khỏi trạng thái bổ nhào</td> <td data-valign=\"top\" data-align=\"center\">79</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Ghế phóng thoát hiểm bằng thuốc nổ trên máy bay</td> <td data-valign=\"top\" data-align=\"center\">147</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tên lửa Sprint</td> <td data-valign=\"top\" data-align=\"center\">982</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Gia tốc cực đại của xe trượt tên lửa nhanh nhất</td> <td data-valign=\"top\" data-align=\"center\">1540</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Bọ chét bật nhảy</td> <td data-valign=\"top\" data-align=\"center\">3200</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Quả bóng chày bị gậy đánh trúng</td> <td data-valign=\"top\" data-align=\"center\">30.000</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Hàm khép lại của kiến hàm bẫy</td> <td data-valign=\"top\" data-align=\"center\">1.000.000</td> </tr> <tr valign=\"top\"> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Proton trong Máy va chạm Hadron lớn</td> <td data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><mrow><mn>1,9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1,9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></annotation-xml></semantics></math></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"fs-id1168328304210\" data-summary=\"This table has two columns and fifteen rows. The first row is a header row and it labels each column: “Acceleration”, “Values in meters per second squared”. Under the “Acceleration”: High-speed train; Elevator; Cheetah; Object in a free fall without air resistance near the surface of Earth; Space shuttle maximum during launch; Parachutist peak during normal opening of parachute; F16 aircraft pulling out of a dive; Explosive seat ejection from aircraft; Sprint missile; Fastest rocket sled peak acceleration; Jumping flea; Baseball struck by a bat; Closing jaws of a trap-jaw ant; Proton in the large Hadron collider; Under the “Values in meters per second squared”: 0.25; 2; 5; 9.8; 29; 59; 79; 147; 982; 1540; 3200; 30,000; 1,000,000; 1.9 multiplied by 10 in the 9 power.\" class=\"styled-reader-table\"><thead> <tr valign=\"top\"> <th class=\"eng\" data-valign=\"top\" data-align=\"left\" scope=\"col\">Acceleration</th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\">Value (m/s<sup>2</sup>)</th> </tr> </thead><tbody> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">High-speed train</td> <td data-valign=\"top\" data-align=\"center\">0.25</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Elevator</td> <td data-valign=\"top\" data-align=\"center\">2</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Cheetah</td> <td data-valign=\"top\" data-align=\"center\">5</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Object in a free fall without air resistance near the surface of Earth</td> <td data-valign=\"top\" data-align=\"center\">9.8</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Space shuttle maximum during launch</td> <td data-valign=\"top\" data-align=\"center\">29</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Parachutist peak during normal opening of parachute</td> <td data-valign=\"top\" data-align=\"center\">59</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">F16 aircraft pulling out of a dive</td> <td data-valign=\"top\" data-align=\"center\">79</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Explosive seat ejection from aircraft</td> <td data-valign=\"top\" data-align=\"center\">147</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Sprint missile</td> <td data-valign=\"top\" data-align=\"center\">982</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Fastest rocket sled peak acceleration</td> <td data-valign=\"top\" data-align=\"center\">1540</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Jumping flea</td> <td data-valign=\"top\" data-align=\"center\">3200</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Baseball struck by a bat</td> <td data-valign=\"top\" data-align=\"center\">30,000</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Closing jaws of a trap-jaw ant</td> <td data-valign=\"top\" data-align=\"center\">1,000,000</td> </tr> <tr valign=\"top\"> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Proton in the large Hadron collider</td> <td data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><mrow><mn>1.9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1.9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></annotation-xml></semantics></math></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"fs-id1168328304210\" data-summary=\"This table has two columns and fifteen rows. The first row is a header row and it labels each column: “Acceleration”, “Values in meters per second squared”. Under the “Acceleration”: High-speed train; Elevator; Cheetah; Object in a free fall without air resistance near the surface of Earth; Space shuttle maximum during launch; Parachutist peak during normal opening of parachute; F16 aircraft pulling out of a dive; Explosive seat ejection from aircraft; Sprint missile; Fastest rocket sled peak acceleration; Jumping flea; Baseball struck by a bat; Closing jaws of a trap-jaw ant; Proton in the large Hadron collider; Under the “Values in meters per second squared”: 0.25; 2; 5; 9.8; 29; 59; 79; 147; 982; 1540; 3200; 30,000; 1,000,000; 1.9 multiplied by 10 in the 9 power.\" class=\"styled-reader-table\"><thead> <tr valign=\"top\"> <th><div class=\"th-vi\">Gia tốc</div><div class=\"th-en\">Acceleration</div></th> <th><div class=\"th-vi\">Giá trị (m/s<sup>2</sup>)</div><div class=\"th-en\">Value (m/s<sup>2</sup>)</div></th> </tr> </thead><tbody> <tr valign=\"top\"> <td><div class=\"cell-vi\">Tàu hỏa cao tốc</div><div class=\"cell-en\">High-speed train</div></td> <td data-valign=\"top\" data-align=\"center\">0,25</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Thang máy</div><div class=\"cell-en\">Elevator</div></td> <td data-valign=\"top\" data-align=\"center\">2</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Báo săn</div><div class=\"cell-en\">Cheetah</div></td> <td data-valign=\"top\" data-align=\"center\">5</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Vật thể rơi tự do không chịu lực cản không khí gần bề mặt Trái Đất</div><div class=\"cell-en\">Object in a free fall without air resistance near the surface of Earth</div></td> <td data-valign=\"top\" data-align=\"center\">9,8</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Giá trị cực đại của tàu con thoi trong quá trình phóng</div><div class=\"cell-en\">Space shuttle maximum during launch</div></td> <td data-valign=\"top\" data-align=\"center\">29</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Giá trị cực đại của người nhảy dù trong quá trình mở dù bình thường</div><div class=\"cell-en\">Parachutist peak during normal opening of parachute</div></td> <td data-valign=\"top\" data-align=\"center\">59</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Máy bay F16 thoát khỏi trạng thái bổ nhào</div><div class=\"cell-en\">F16 aircraft pulling out of a dive</div></td> <td data-valign=\"top\" data-align=\"center\">79</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Ghế phóng thoát hiểm bằng thuốc nổ trên máy bay</div><div class=\"cell-en\">Explosive seat ejection from aircraft</div></td> <td data-valign=\"top\" data-align=\"center\">147</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Tên lửa Sprint</div><div class=\"cell-en\">Sprint missile</div></td> <td data-valign=\"top\" data-align=\"center\">982</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Gia tốc cực đại của xe trượt tên lửa nhanh nhất</div><div class=\"cell-en\">Fastest rocket sled peak acceleration</div></td> <td data-valign=\"top\" data-align=\"center\">1540</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Bọ chét bật nhảy</div><div class=\"cell-en\">Jumping flea</div></td> <td data-valign=\"top\" data-align=\"center\">3200</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Quả bóng chày bị gậy đánh trúng</div><div class=\"cell-en\">Baseball struck by a bat</div></td> <td data-valign=\"top\" data-align=\"center\">30.000</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Hàm khép lại của kiến hàm bẫy</div><div class=\"cell-en\">Closing jaws of a trap-jaw ant</div></td> <td data-valign=\"top\" data-align=\"center\">1.000.000</td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Proton trong Máy va chạm Hadron lớn</div><div class=\"cell-en\">Proton in the large Hadron collider</div></td> <td data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><mrow><mn>1,9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1,9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></annotation-xml></semantics></math></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Acceleration",
+          "vi": "Gia tốc",
+          "enHtml": "Acceleration",
+          "viHtml": "Gia tốc"
+        },
+        {
+          "en": "Value (m/s2)",
+          "vi": "Giá trị (m/s2)",
+          "enHtml": "Value (m/s<sup>2</sup>)",
+          "viHtml": "Giá trị (m/s<sup>2</sup>)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "High-speed train",
+            "vi": "Tàu hỏa cao tốc",
+            "enHtml": "High-speed train",
+            "viHtml": "Tàu hỏa cao tốc"
+          },
+          {
+            "en": "0.25",
+            "vi": "0,25",
+            "enHtml": "0.25",
+            "viHtml": "0,25"
+          }
+        ],
+        [
+          {
+            "en": "Elevator",
+            "vi": "Thang máy",
+            "enHtml": "Elevator",
+            "viHtml": "Thang máy"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ],
+        [
+          {
+            "en": "Cheetah",
+            "vi": "Báo săn",
+            "enHtml": "Cheetah",
+            "viHtml": "Báo săn"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          }
+        ],
+        [
+          {
+            "en": "Object in a free fall without air resistance near the surface of Earth",
+            "vi": "Vật thể rơi tự do không chịu lực cản không khí gần bề mặt Trái Đất",
+            "enHtml": "Object in a free fall without air resistance near the surface of Earth",
+            "viHtml": "Vật thể rơi tự do không chịu lực cản không khí gần bề mặt Trái Đất"
+          },
+          {
+            "en": "9.8",
+            "vi": "9,8",
+            "enHtml": "9.8",
+            "viHtml": "9,8"
+          }
+        ],
+        [
+          {
+            "en": "Space shuttle maximum during launch",
+            "vi": "Giá trị cực đại của tàu con thoi trong quá trình phóng",
+            "enHtml": "Space shuttle maximum during launch",
+            "viHtml": "Giá trị cực đại của tàu con thoi trong quá trình phóng"
+          },
+          {
+            "en": "29",
+            "vi": "29",
+            "enHtml": "29",
+            "viHtml": "29"
+          }
+        ],
+        [
+          {
+            "en": "Parachutist peak during normal opening of parachute",
+            "vi": "Giá trị cực đại của người nhảy dù trong quá trình mở dù bình thường",
+            "enHtml": "Parachutist peak during normal opening of parachute",
+            "viHtml": "Giá trị cực đại của người nhảy dù trong quá trình mở dù bình thường"
+          },
+          {
+            "en": "59",
+            "vi": "59",
+            "enHtml": "59",
+            "viHtml": "59"
+          }
+        ],
+        [
+          {
+            "en": "F16 aircraft pulling out of a dive",
+            "vi": "Máy bay F16 thoát khỏi trạng thái bổ nhào",
+            "enHtml": "F16 aircraft pulling out of a dive",
+            "viHtml": "Máy bay F16 thoát khỏi trạng thái bổ nhào"
+          },
+          {
+            "en": "79",
+            "vi": "79",
+            "enHtml": "79",
+            "viHtml": "79"
+          }
+        ],
+        [
+          {
+            "en": "Explosive seat ejection from aircraft",
+            "vi": "Ghế phóng thoát hiểm bằng thuốc nổ trên máy bay",
+            "enHtml": "Explosive seat ejection from aircraft",
+            "viHtml": "Ghế phóng thoát hiểm bằng thuốc nổ trên máy bay"
+          },
+          {
+            "en": "147",
+            "vi": "147",
+            "enHtml": "147",
+            "viHtml": "147"
+          }
+        ],
+        [
+          {
+            "en": "Sprint missile",
+            "vi": "Tên lửa Sprint",
+            "enHtml": "Sprint missile",
+            "viHtml": "Tên lửa Sprint"
+          },
+          {
+            "en": "982",
+            "vi": "982",
+            "enHtml": "982",
+            "viHtml": "982"
+          }
+        ],
+        [
+          {
+            "en": "Fastest rocket sled peak acceleration",
+            "vi": "Gia tốc cực đại của xe trượt tên lửa nhanh nhất",
+            "enHtml": "Fastest rocket sled peak acceleration",
+            "viHtml": "Gia tốc cực đại của xe trượt tên lửa nhanh nhất"
+          },
+          {
+            "en": "1540",
+            "vi": "1540",
+            "enHtml": "1540",
+            "viHtml": "1540"
+          }
+        ],
+        [
+          {
+            "en": "Jumping flea",
+            "vi": "Bọ chét bật nhảy",
+            "enHtml": "Jumping flea",
+            "viHtml": "Bọ chét bật nhảy"
+          },
+          {
+            "en": "3200",
+            "vi": "3200",
+            "enHtml": "3200",
+            "viHtml": "3200"
+          }
+        ],
+        [
+          {
+            "en": "Baseball struck by a bat",
+            "vi": "Quả bóng chày bị gậy đánh trúng",
+            "enHtml": "Baseball struck by a bat",
+            "viHtml": "Quả bóng chày bị gậy đánh trúng"
+          },
+          {
+            "en": "30,000",
+            "vi": "30.000",
+            "enHtml": "30,000",
+            "viHtml": "30.000"
+          }
+        ],
+        [
+          {
+            "en": "Closing jaws of a trap-jaw ant",
+            "vi": "Hàm khép lại của kiến hàm bẫy",
+            "enHtml": "Closing jaws of a trap-jaw ant",
+            "viHtml": "Hàm khép lại của kiến hàm bẫy"
+          },
+          {
+            "en": "1,000,000",
+            "vi": "1.000.000",
+            "enHtml": "1,000,000",
+            "viHtml": "1.000.000"
+          }
+        ],
+        [
+          {
+            "en": "Proton in the large Hadron collider",
+            "vi": "Proton trong Máy va chạm Hadron lớn",
+            "enHtml": "Proton in the large Hadron collider",
+            "viHtml": "Proton trong Máy va chạm Hadron lớn"
+          },
+          {
+            "en": "1.9×1091.9×109",
+            "vi": "1,9×1091,9×109",
+            "enHtml": "<math display=\"inline\"><semantics><mrow><mrow><mn>1.9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1.9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></annotation-xml></semantics></math>",
+            "viHtml": "<math display=\"inline\"><semantics><mrow><mrow><mn>1,9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1,9</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>9</mn></msup></mrow></annotation-xml></semantics></math>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-id1168327944321",
+      "type": "paragraph",
+      "en": "In this table, we see that typical accelerations vary widely with different objects and have nothing to do with object size or how massive it is. Acceleration can also vary widely with time during the motion of an object. A drag racer has a large acceleration just after its start, but then it tapers off as the vehicle reaches a constant velocity. Its average acceleration can be quite different from its instantaneous acceleration at a particular time during its motion. <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_CompAcc\" class=\"autogenerated-content\" aria-label=\"View Figure 3.17\">Figure 3.17</a> compares graphically average acceleration with instantaneous acceleration for two very different motions.",
+      "vi": "Trong bảng này, ta thấy gia tốc điển hình của các vật khác nhau rất nhiều và không liên quan đến kích thước hay khối lượng của vật. Gia tốc cũng có thể thay đổi đáng kể theo thời gian trong quá trình chuyển động của một vật. Xe đua tăng tốc mạnh ngay sau khi xuất phát, nhưng sau đó gia tốc giảm dần khi xe đạt vận tốc không đổi. Gia tốc trung bình của xe có thể rất khác với gia tốc tức thời tại một thời điểm cụ thể trong quá trình chuyển động. <a href=\"../chapter-3/3-3-average-and-instantaneous-acceleration.html#CNX_UPhysics_03_03_CompAcc\" class=\"autogenerated-content\" aria-label=\"Xem Hình 3.17\">Hình 3.17</a> so sánh bằng đồ thị gia tốc trung bình với gia tốc tức thời trong hai chuyển động rất khác nhau.",
+      "enClean": "In this table, we see that typical accelerations vary widely with different objects and have nothing to do with object size or how massive it is. Acceleration can also vary widely with time during the motion of an object. A drag racer has a large acceleration just after its start, but then it tapers off as the vehicle reaches a constant velocity. Its average acceleration can be quite different from its instantaneous acceleration at a particular time during its motion. Figure 3.17 compares graphically average acceleration with instantaneous acceleration for two very different motions.",
+      "viClean": "Trong bảng này, ta thấy gia tốc điển hình của các vật khác nhau rất nhiều và không liên quan đến kích thước hay khối lượng của vật. Gia tốc cũng có thể thay đổi đáng kể theo thời gian trong quá trình chuyển động của một vật. Xe đua tăng tốc mạnh ngay sau khi xuất phát, nhưng sau đó gia tốc giảm dần khi xe đạt vận tốc không đổi. Gia tốc trung bình của xe có thể rất khác với gia tốc tức thời tại một thời điểm cụ thể trong quá trình chuyển động. Hình 3.17 so sánh bằng đồ thị gia tốc trung bình với gia tốc tức thời trong hai chuyển động rất khác nhau."
+    },
+    {
+      "id": "CNX_UPhysics_03_03_CompAcc",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/98953b528b7d382ba1e264b0d093d21d34bb3fa2.vi.webp",
+      "number": "3.17",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đồ thị gia tốc tức thời theo thời gian của hai chuyển động một chiều khác nhau. (a) Gia tốc chỉ biến thiên đôi chút và luôn cùng chiều vì có giá trị dương. Giá trị trung bình trong khoảng thời gian này gần như bằng gia tốc tại mọi thời điểm. (b) Gia tốc biến thiên rất lớn; có thể đây là trường hợp một kiện hàng trên băng chuyền ở bưu điện bị tăng tốc về phía trước rồi phía sau khi va đập trong quá trình di chuyển. Trong tình huống như vậy, cần xét các khoảng thời gian nhỏ (chẳng hạn từ 0–1,0 s), trong đó gia tốc không đổi hoặc gần như không đổi.",
+      "captionEn": "Graphs of instantaneous acceleration versus time for two different one-dimensional motions. (a) Acceleration varies only slightly and is always in the same direction, since it is positive. The average over the interval is nearly the same as the acceleration at any given time. (b) Acceleration varies greatly, perhaps representing a package on a post office conveyor belt that is accelerated forward and backward as it bumps along. It is necessary to consider small time intervals (such as from 0–1.0 s) with constant or nearly constant acceleration in such a situation."
+    },
+    {
+      "id": "fs-id1168325673993",
+      "type": "callout",
+      "titleVi": "Tương tác",
+      "titleEn": "Interactive",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"fs-id1168325725932\">Tìm hiểu về đồ thị vị trí, vận tốc và gia tốc. Dùng chuột di chuyển người đàn ông nhỏ qua lại và vẽ đồ thị chuyển động của anh ta. Thiết lập vị trí, vận tốc hoặc gia tốc rồi để mô phỏng điều khiển chuyển động của anh ta. Truy cập <a href=\"https://openstax.org/l/21movmansimul\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Đến liên kết này\">liên kết này</a> để sử dụng mô phỏng người đàn ông chuyển động.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"fs-id1168325725932\">Learn about position, velocity, and acceleration graphs. Move the little man back and forth with a mouse and plot his motion. Set the position, velocity, or acceleration and let the simulation move the man for you. Visit <a href=\"https://openstax.org/l/21movmansimul\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to this link\">this link</a> to use the moving man simulation.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"fs-id1168325725932\">Learn about position, velocity, and acceleration graphs. Move the little man back and forth with a mouse and plot his motion. Set the position, velocity, or acceleration and let the simulation move the man for you. Visit <a href=\"https://openstax.org/l/21movmansimul\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to this link\">this link</a> to use the moving man simulation.</p><p class=\"vn sub-vi\" id=\"fs-id1168325725932\">Tìm hiểu về đồ thị vị trí, vận tốc và gia tốc. Dùng chuột di chuyển người đàn ông nhỏ qua lại và vẽ đồ thị chuyển động của anh ta. Thiết lập vị trí, vận tốc hoặc gia tốc rồi để mô phỏng điều khiển chuyển động của anh ta. Truy cập <a href=\"https://openstax.org/l/21movmansimul\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Đến liên kết này\">liên kết này</a> để sử dụng mô phỏng người đàn ông chuyển động.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Learn about position, velocity, and acceleration graphs. Move the little man back and forth with a mouse and plot his motion. Set the position, velocity, or acceleration and let the simulation move the man for you. Visit <a href=\"https://openstax.org/l/21movmansimul\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to this link\">this link</a> to use the moving man simulation.",
+          "vi": "Tìm hiểu về đồ thị vị trí, vận tốc và gia tốc. Dùng chuột di chuyển người đàn ông nhỏ qua lại và vẽ đồ thị chuyển động của anh ta. Thiết lập vị trí, vận tốc hoặc gia tốc rồi để mô phỏng điều khiển chuyển động của anh ta. Truy cập <a href=\"https://openstax.org/l/21movmansimul\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to this link\">liên kết này</a> để sử dụng mô phỏng người đàn ông chuyển động.",
+          "enClean": "Learn about position, velocity, and acceleration graphs. Move the little man back and forth with a mouse and plot his motion. Set the position, velocity, or acceleration and let the simulation move the man for you. Visit this link to use the moving man simulation.",
+          "viClean": "Tìm hiểu về đồ thị vị trí, vận tốc và gia tốc. Dùng chuột di chuyển người đàn ông nhỏ qua lại và vẽ đồ thị chuyển động của anh ta. Thiết lập vị trí, vận tốc hoặc gia tốc rồi để mô phỏng điều khiển chuyển động của anh ta. Truy cập liên kết này để sử dụng mô phỏng người đàn ông chuyển động."
+        }
+      ]
+    }
+  ]
+}

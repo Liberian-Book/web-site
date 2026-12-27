@@ -1,0 +1,399 @@
+{
+  "slug": "4-5-hypergeometric-distribution",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-4",
+  "titleVi": "4.5 Phân phối siêu bội",
+  "totalBlocks": 33,
+  "blocks": [
+    {
+      "id": "page_09fba364-913d-4f15-82a4-08f951b148fa_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">4.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Hypergeometric Distribution</span>",
+      "vi": "<span class=\"os-number\">4.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối siêu bội</span>",
+      "enClean": "4.5 Hypergeometric Distribution",
+      "viClean": "4.5 Phân phối siêu bội"
+    },
+    {
+      "id": "element-408",
+      "type": "paragraph",
+      "en": "There are five characteristics of a hypergeometric experiment.",
+      "vi": "Một thí nghiệm siêu bội có năm đặc điểm.",
+      "enClean": "There are five characteristics of a hypergeometric experiment.",
+      "viClean": "Một thí nghiệm siêu bội có năm đặc điểm."
+    },
+    {
+      "id": "element-999",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"element-999\" class=\"reader-content-list\"><li class=\"vn\">Bạn lấy mẫu từ <strong>hai</strong> nhóm.</li> <li class=\"vn\">Bạn quan tâm đến một nhóm cụ thể, được gọi là nhóm thứ nhất.</li> <li class=\"vn\">Bạn lấy mẫu <strong>không hoàn lại</strong> từ hai nhóm gộp chung. Ví dụ, bạn muốn chọn một đội bóng mềm từ nhóm gồm 11 nam và 13 nữ. Đội có 10 cầu thủ.</li> <li class=\"vn\">Mỗi lần chọn <strong>không</strong> độc lập, vì việc lấy mẫu được thực hiện không hoàn lại. Trong ví dụ về bóng mềm, xác suất chọn được một nữ ở lần đầu là <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>13</mn></mrow><mrow><mn>24</mn></mrow></mfrac></mrow></mrow></math>. Nếu lần đầu chọn được một nữ, xác suất chọn được một nam ở lần thứ hai là <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math>. Nếu lần đầu chọn được một nam, xác suất đó là <math display=\"inline\"><mrow><mrow><mfrac><mn>10</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math>. Xác suất của lần chọn thứ hai phụ thuộc vào kết quả của lần chọn thứ nhất.</li> <li class=\"vn\">Bạn <strong>không</strong> đang thực hiện các phép thử Bernoulli.</li> </ol>",
+      "listHtmlEn": "<ol id=\"element-999\" class=\"reader-content-list\"><li class=\"eng\">You take samples from <strong>two</strong> groups.</li> <li class=\"eng\">You are concerned with a group of interest, called the first group.</li> <li class=\"eng\">You sample <strong>without replacement</strong> from the combined groups. For example, you want to choose a softball team from a combined group of 11 men and 13 women. The team consists of ten players.</li> <li class=\"eng\">Each pick is <strong>not</strong> independent, since sampling is without replacement. In the softball example, the probability of picking a woman first is <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>13</mn></mrow><mrow><mn>24</mn></mrow></mfrac></mrow></mrow></math>. The probability of picking a man second is <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math> if a woman was picked first. It is <math display=\"inline\"><mrow><mrow><mfrac><mn>10</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math> if a man was picked first. The probability of the second pick depends on what happened in the first pick.</li> <li class=\"eng\">You are <strong>not</strong> dealing with Bernoulli Trials.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"element-999\" class=\"reader-content-list\"><li class=\"eng sub-en\">You take samples from <strong>two</strong> groups.</li><li class=\"vn sub-vi\">Bạn lấy mẫu từ <strong>hai</strong> nhóm.</li> <li class=\"eng sub-en\">You are concerned with a group of interest, called the first group.</li><li class=\"vn sub-vi\">Bạn quan tâm đến một nhóm cụ thể, được gọi là nhóm thứ nhất.</li> <li class=\"eng sub-en\">You sample <strong>without replacement</strong> from the combined groups. For example, you want to choose a softball team from a combined group of 11 men and 13 women. The team consists of ten players.</li><li class=\"vn sub-vi\">Bạn lấy mẫu <strong>không hoàn lại</strong> từ hai nhóm gộp chung. Ví dụ, bạn muốn chọn một đội bóng mềm từ nhóm gồm 11 nam và 13 nữ. Đội có 10 cầu thủ.</li> <li class=\"eng sub-en\">Each pick is <strong>not</strong> independent, since sampling is without replacement. In the softball example, the probability of picking a woman first is <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>13</mn></mrow><mrow><mn>24</mn></mrow></mfrac></mrow></mrow></math>. The probability of picking a man second is <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math> if a woman was picked first. It is <math display=\"inline\"><mrow><mrow><mfrac><mn>10</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math> if a man was picked first. The probability of the second pick depends on what happened in the first pick.</li><li class=\"vn sub-vi\">Mỗi lần chọn <strong>không</strong> độc lập, vì việc lấy mẫu được thực hiện không hoàn lại. Trong ví dụ về bóng mềm, xác suất chọn được một nữ ở lần đầu là <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>13</mn></mrow><mrow><mn>24</mn></mrow></mfrac></mrow></mrow></math>. Nếu lần đầu chọn được một nữ, xác suất chọn được một nam ở lần thứ hai là <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math>. Nếu lần đầu chọn được một nam, xác suất đó là <math display=\"inline\"><mrow><mrow><mfrac><mn>10</mn><mrow><mn>23</mn></mrow></mfrac></mrow></mrow></math>. Xác suất của lần chọn thứ hai phụ thuộc vào kết quả của lần chọn thứ nhất.</li> <li class=\"eng sub-en\">You are <strong>not</strong> dealing with Bernoulli Trials.</li><li class=\"vn sub-vi\">Bạn <strong>không</strong> đang thực hiện các phép thử Bernoulli.</li> </ol>",
+      "items": [
+        {
+          "en": "You take samples from two groups.",
+          "vi": "Bạn lấy mẫu từ hai nhóm."
+        },
+        {
+          "en": "You are concerned with a group of interest, called the first group.",
+          "vi": "Bạn quan tâm đến một nhóm cụ thể, được gọi là nhóm thứ nhất."
+        },
+        {
+          "en": "You sample without replacement from the combined groups. For example, you want to choose a softball team from a combined group of 11 men and 13 women. The team consists of ten players.",
+          "vi": "Bạn lấy mẫu không hoàn lại từ hai nhóm gộp chung. Ví dụ, bạn muốn chọn một đội bóng mềm từ nhóm gồm 11 nam và 13 nữ. Đội có 10 cầu thủ."
+        },
+        {
+          "en": "Each pick is not independent, since sampling is without replacement. In the softball example, the probability of picking a woman first is (13)/(24). The probability of picking a man second is (11)/(23) if a woman was picked first. It is (10)/(23) if a man was picked first. The probability of the second pick depends on what happened in the first pick.",
+          "vi": "Mỗi lần chọn không độc lập, vì việc lấy mẫu được thực hiện không hoàn lại. Trong ví dụ về bóng mềm, xác suất chọn được một nữ ở lần đầu là (13)/(24). Nếu lần đầu chọn được một nữ, xác suất chọn được một nam ở lần thứ hai là (11)/(23). Nếu lần đầu chọn được một nam, xác suất đó là (10)/(23). Xác suất của lần chọn thứ hai phụ thuộc vào kết quả của lần chọn thứ nhất."
+        },
+        {
+          "en": "You are not dealing with Bernoulli Trials.",
+          "vi": "Bạn không đang thực hiện các phép thử Bernoulli."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp102799616",
+      "type": "paragraph",
+      "en": "The outcomes of a hypergeometric experiment fit a <span data-type=\"term\" id=\"term-00001\" group-by=\"h\">hypergeometric probability</span> distribution. The random variable <em data-effect=\"italics\">X</em> = the number of items from the group of interest.",
+      "vi": "Các kết quả của một thí nghiệm siêu bội tuân theo <span data-type=\"term\" id=\"term-00001\" group-by=\"h\">phân phối siêu bội</span>. Biến ngẫu nhiên <em data-effect=\"italics\">X</em> = số lượng phần tử thuộc nhóm mà ta quan tâm.",
+      "enClean": "The outcomes of a hypergeometric experiment fit a hypergeometric probability distribution. The random variable X = the number of items from the group of interest.",
+      "viClean": "Các kết quả của một thí nghiệm siêu bội tuân theo phân phối siêu bội. Biến ngẫu nhiên X = số lượng phần tử thuộc nhóm mà ta quan tâm."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.22</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.22</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.22",
+      "viClean": "Ví dụ 4.22"
+    },
+    {
+      "id": "fs-idm310432",
+      "type": "paragraph",
+      "en": "A candy dish contains 100 jelly beans and 80 gumdrops. Fifty candies are picked at random. What is the probability that 35 of the 50 are gumdrops? The two groups are jelly beans and gumdrops. Since the probability question asks for the probability of picking gumdrops, the group of interest (first group) is gumdrops. The size of the group of interest (first group) is 80. The size of the second group is 100. The size of the sample is 50 (jelly beans or gumdrops). Let <em data-effect=\"italics\">X</em> = the number of gumdrops in the sample of 50. <em data-effect=\"italics\">X</em> takes on the values <em data-effect=\"italics\">x</em> = 0, 1, 2, ..., 50. What is the probability statement written mathematically?",
+      "vi": "Một đĩa đựng kẹo có 100 viên kẹo dẻo hình hạt đậu và 80 viên kẹo dẻo hình giọt nước. Chọn ngẫu nhiên 50 viên kẹo. Xác suất để trong 50 viên có 35 viên kẹo dẻo hình giọt nước là bao nhiêu? Hai nhóm là kẹo dẻo hình hạt đậu và kẹo dẻo hình giọt nước. Vì câu hỏi xác suất yêu cầu xác định xác suất chọn được kẹo dẻo hình giọt nước, nhóm cần quan tâm (nhóm thứ nhất) là kẹo dẻo hình giọt nước. Kích thước của nhóm cần quan tâm (nhóm thứ nhất) là 80. Kích thước của nhóm thứ hai là 100. Cỡ mẫu là 50 (kẹo dẻo hình hạt đậu hoặc kẹo dẻo hình giọt nước). Đặt <em data-effect=\"italics\">X</em> = số viên kẹo dẻo hình giọt nước trong mẫu gồm 50 viên. <em data-effect=\"italics\">X</em> nhận các giá trị <em data-effect=\"italics\">x</em> = 0, 1, 2, ..., 50. Phát biểu xác suất được viết bằng ký hiệu toán học như thế nào?",
+      "enClean": "A candy dish contains 100 jelly beans and 80 gumdrops. Fifty candies are picked at random. What is the probability that 35 of the 50 are gumdrops? The two groups are jelly beans and gumdrops. Since the probability question asks for the probability of picking gumdrops, the group of interest (first group) is gumdrops. The size of the group of interest (first group) is 80. The size of the second group is 100. The size of the sample is 50 (jelly beans or gumdrops). Let X = the number of gumdrops in the sample of 50. X takes on the values x = 0, 1, 2, ..., 50. What is the probability statement written mathematically?",
+      "viClean": "Một đĩa đựng kẹo có 100 viên kẹo dẻo hình hạt đậu và 80 viên kẹo dẻo hình giọt nước. Chọn ngẫu nhiên 50 viên kẹo. Xác suất để trong 50 viên có 35 viên kẹo dẻo hình giọt nước là bao nhiêu? Hai nhóm là kẹo dẻo hình hạt đậu và kẹo dẻo hình giọt nước. Vì câu hỏi xác suất yêu cầu xác định xác suất chọn được kẹo dẻo hình giọt nước, nhóm cần quan tâm (nhóm thứ nhất) là kẹo dẻo hình giọt nước. Kích thước của nhóm cần quan tâm (nhóm thứ nhất) là 80. Kích thước của nhóm thứ hai là 100. Cỡ mẫu là 50 (kẹo dẻo hình hạt đậu hoặc kẹo dẻo hình giọt nước). Đặt X = số viên kẹo dẻo hình giọt nước trong mẫu gồm 50 viên. X nhận các giá trị x = 0, 1, 2, ..., 50. Phát biểu xác suất được viết bằng ký hiệu toán học như thế nào?"
+    },
+    {
+      "id": "fs-idm112699744",
+      "type": "callout",
+      "titleVi": "Thử làm 4.22",
+      "titleEn": "Try It 4.22",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm3161264\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp72756304\"><div class=\"os-problem-container\"> <p id=\"fs-idp107407200-vn\" class=\"vn\">Một túi chứa các quân chữ cái. Trong đó có 44 quân là nguyên âm và 56 quân là phụ âm. Chọn ngẫu nhiên 7 quân. Bạn muốn biết xác suất để trong 7 quân có 4 quân là nguyên âm. Nhóm cần quan tâm là gì, kích thước của nhóm cần quan tâm là bao nhiêu và cỡ mẫu là bao nhiêu?</p></div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm3161264\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp72756304\"><div class=\"os-problem-container\"> <p id=\"fs-idp107407200\" class=\"eng\">A bag contains letter tiles. Forty-four of the tiles are vowels, and 56 are consonants. Seven tiles are picked at random. You want to know the probability that four of the seven tiles are vowels. What is the group of interest, the size of the group of interest, and the size of the sample?</p></div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm3161264\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp72756304\"><div class=\"os-problem-container\"> <p id=\"fs-idp107407200\" class=\"eng sub-en\">A bag contains letter tiles. Forty-four of the tiles are vowels, and 56 are consonants. Seven tiles are picked at random. You want to know the probability that four of the seven tiles are vowels. What is the group of interest, the size of the group of interest, and the size of the sample?</p><p id=\"fs-idp107407200-vn\" class=\"vn sub-vi\">Một túi chứa các quân chữ cái. Trong đó có 44 quân là nguyên âm và 56 quân là phụ âm. Chọn ngẫu nhiên 7 quân. Bạn muốn biết xác suất để trong 7 quân có 4 quân là nguyên âm. Nhóm cần quan tâm là gì, kích thước của nhóm cần quan tâm là bao nhiêu và cỡ mẫu là bao nhiêu?</p></div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "A bag contains letter tiles. Forty-four of the tiles are vowels, and 56 are consonants. Seven tiles are picked at random. You want to know the probability that four of the seven tiles are vowels. What is the group of interest, the size of the group of interest, and the size of the sample?",
+          "vi": "Một túi chứa các quân chữ cái. Trong đó có 44 quân là nguyên âm và 56 quân là phụ âm. Chọn ngẫu nhiên 7 quân. Bạn muốn biết xác suất để trong 7 quân có 4 quân là nguyên âm. Nhóm cần quan tâm là gì, kích thước của nhóm cần quan tâm là bao nhiêu và cỡ mẫu là bao nhiêu?",
+          "enClean": "A bag contains letter tiles. Forty-four of the tiles are vowels, and 56 are consonants. Seven tiles are picked at random. You want to know the probability that four of the seven tiles are vowels. What is the group of interest, the size of the group of interest, and the size of the sample?",
+          "viClean": "Một túi chứa các quân chữ cái. Trong đó có 44 quân là nguyên âm và 56 quân là phụ âm. Chọn ngẫu nhiên 7 quân. Bạn muốn biết xác suất để trong 7 quân có 4 quân là nguyên âm. Nhóm cần quan tâm là gì, kích thước của nhóm cần quan tâm là bao nhiêu và cỡ mẫu là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.23</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.23</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.23",
+      "viClean": "Ví dụ 4.23"
+    },
+    {
+      "id": "fs-idm47818416",
+      "type": "paragraph",
+      "en": "Suppose a shipment of 100 laptops is known to have ten defective laptops. An inspector randomly chooses 12 for inspection. He is interested in determining the probability that, among the 12 laptops, at most two are defective. The two groups are the 90 non-defective laptops and the 10 defective laptops. The group of interest (first group) is the defective group because the probability question asks for the probability of at most two defective laptops. The size of the sample is 12 laptops. (They may be non-defective or defective.) Let <em data-effect=\"italics\">X</em> = the number of defective laptops in the sample of 12. <em data-effect=\"italics\">X</em> takes on the values 0, 1, 2, ..., 10. <em data-effect=\"italics\">X</em> may not take on the values 11 or 12. The sample size is 12, but there are only 10 defective laptops. Write the probability statement mathematically.",
+      "vi": "Giả sử một lô hàng gồm 100 máy tính xách tay được biết có 10 chiếc bị lỗi. Một nhân viên kiểm tra chọn ngẫu nhiên 12 chiếc để kiểm tra. Người này quan tâm đến việc xác định xác suất để trong 12 chiếc có nhiều nhất hai chiếc bị lỗi. Hai nhóm là 90 chiếc không bị lỗi và 10 chiếc bị lỗi. Nhóm cần quan tâm (nhóm thứ nhất) là nhóm máy tính bị lỗi, vì câu hỏi xác suất yêu cầu xác định xác suất có nhiều nhất hai chiếc bị lỗi. Cỡ mẫu là 12 máy tính xách tay. (Các máy tính có thể bị lỗi hoặc không bị lỗi.) Đặt <em data-effect=\"italics\">X</em> = số máy tính xách tay bị lỗi trong mẫu gồm 12 chiếc. <em data-effect=\"italics\">X</em> nhận các giá trị 0, 1, 2, ..., 10. <em data-effect=\"italics\">X</em> không thể nhận giá trị 11 hoặc 12. Cỡ mẫu là 12, nhưng chỉ có 10 máy tính xách tay bị lỗi. Hãy viết phát biểu xác suất bằng ký hiệu toán học.",
+      "enClean": "Suppose a shipment of 100 laptops is known to have ten defective laptops. An inspector randomly chooses 12 for inspection. He is interested in determining the probability that, among the 12 laptops, at most two are defective. The two groups are the 90 non-defective laptops and the 10 defective laptops. The group of interest (first group) is the defective group because the probability question asks for the probability of at most two defective laptops. The size of the sample is 12 laptops. (They may be non-defective or defective.) Let X = the number of defective laptops in the sample of 12. X takes on the values 0, 1, 2, ..., 10. X may not take on the values 11 or 12. The sample size is 12, but there are only 10 defective laptops. Write the probability statement mathematically.",
+      "viClean": "Giả sử một lô hàng gồm 100 máy tính xách tay được biết có 10 chiếc bị lỗi. Một nhân viên kiểm tra chọn ngẫu nhiên 12 chiếc để kiểm tra. Người này quan tâm đến việc xác định xác suất để trong 12 chiếc có nhiều nhất hai chiếc bị lỗi. Hai nhóm là 90 chiếc không bị lỗi và 10 chiếc bị lỗi. Nhóm cần quan tâm (nhóm thứ nhất) là nhóm máy tính bị lỗi, vì câu hỏi xác suất yêu cầu xác định xác suất có nhiều nhất hai chiếc bị lỗi. Cỡ mẫu là 12 máy tính xách tay. (Các máy tính có thể bị lỗi hoặc không bị lỗi.) Đặt X = số máy tính xách tay bị lỗi trong mẫu gồm 12 chiếc. X nhận các giá trị 0, 1, 2, ..., 10. X không thể nhận giá trị 11 hoặc 12. Cỡ mẫu là 12, nhưng chỉ có 10 máy tính xách tay bị lỗi. Hãy viết phát biểu xác suất bằng ký hiệu toán học."
+    },
+    {
+      "id": "fs-idm96082960",
+      "type": "callout",
+      "titleVi": "Thử làm 4.23",
+      "titleEn": "Try It 4.23",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp7372528\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp85406816\"><div class=\"os-problem-container\"> <p id=\"fs-idp85729168-vn\" class=\"vn\">Một lố trứng gồm 144 quả. Người ta biết một lố cụ thể có 12 quả bị nứt. Một nhân viên kiểm tra chọn ngẫu nhiên 15 quả để kiểm tra. Người này muốn biết xác suất để trong 15 quả có nhiều nhất ba quả bị nứt. <em data-effect=\"italics\">X</em> là gì và nhận những giá trị nào?</p></div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp7372528\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp85406816\"><div class=\"os-problem-container\"> <p id=\"fs-idp85729168\" class=\"eng\">A gross of eggs contains 144 eggs. A particular gross is known to have 12 cracked eggs. An inspector randomly chooses 15 for inspection. She wants to know the probability that, among the 15, at most three are cracked. What is <em data-effect=\"italics\">X</em>, and what values does it take on?</p></div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp7372528\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idp85406816\"><div class=\"os-problem-container\"> <p id=\"fs-idp85729168\" class=\"eng sub-en\">A gross of eggs contains 144 eggs. A particular gross is known to have 12 cracked eggs. An inspector randomly chooses 15 for inspection. She wants to know the probability that, among the 15, at most three are cracked. What is <em data-effect=\"italics\">X</em>, and what values does it take on?</p><p id=\"fs-idp85729168-vn\" class=\"vn sub-vi\">Một lố trứng gồm 144 quả. Người ta biết một lố cụ thể có 12 quả bị nứt. Một nhân viên kiểm tra chọn ngẫu nhiên 15 quả để kiểm tra. Người này muốn biết xác suất để trong 15 quả có nhiều nhất ba quả bị nứt. <em data-effect=\"italics\">X</em> là gì và nhận những giá trị nào?</p></div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "A gross of eggs contains 144 eggs. A particular gross is known to have 12 cracked eggs. An inspector randomly chooses 15 for inspection. She wants to know the probability that, among the 15, at most three are cracked. What is <em data-effect=\"italics\">X</em>, and what values does it take on?",
+          "vi": "Một lố trứng gồm 144 quả. Người ta biết một lố cụ thể có 12 quả bị nứt. Một nhân viên kiểm tra chọn ngẫu nhiên 15 quả để kiểm tra. Người này muốn biết xác suất để trong 15 quả có nhiều nhất ba quả bị nứt. <em data-effect=\"italics\">X</em> là gì và nhận những giá trị nào?",
+          "enClean": "A gross of eggs contains 144 eggs. A particular gross is known to have 12 cracked eggs. An inspector randomly chooses 15 for inspection. She wants to know the probability that, among the 15, at most three are cracked. What is X, and what values does it take on?",
+          "viClean": "Một lố trứng gồm 144 quả. Người ta biết một lố cụ thể có 12 quả bị nứt. Một nhân viên kiểm tra chọn ngẫu nhiên 15 quả để kiểm tra. Người này muốn biết xác suất để trong 15 quả có nhiều nhất ba quả bị nứt. X là gì và nhận những giá trị nào?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.24</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.24</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.24",
+      "viClean": "Ví dụ 4.24"
+    },
+    {
+      "id": "element-885",
+      "type": "paragraph",
+      "en": "You are president of an on-campus special events organization. You need a committee of seven students to plan a special birthday party for the president of the college. Your organization consists of 18 women and 15 men. You are interested in the number of men on your committee. If the members of the committee are randomly selected, what is the probability that your committee has more than four men?",
+      "vi": "Bạn là chủ tịch của một tổ chức chuyên tổ chức các sự kiện đặc biệt trong khuôn viên trường. Bạn cần một ban gồm bảy sinh viên để lên kế hoạch tổ chức tiệc sinh nhật đặc biệt cho hiệu trưởng trường. Tổ chức của bạn có 18 nữ và 15 nam. Bạn quan tâm đến số nam trong ban. Nếu các thành viên ban được chọn ngẫu nhiên, xác suất ban của bạn có nhiều hơn bốn nam là bao nhiêu?",
+      "enClean": "You are president of an on-campus special events organization. You need a committee of seven students to plan a special birthday party for the president of the college. Your organization consists of 18 women and 15 men. You are interested in the number of men on your committee. If the members of the committee are randomly selected, what is the probability that your committee has more than four men?",
+      "viClean": "Bạn là chủ tịch của một tổ chức chuyên tổ chức các sự kiện đặc biệt trong khuôn viên trường. Bạn cần một ban gồm bảy sinh viên để lên kế hoạch tổ chức tiệc sinh nhật đặc biệt cho hiệu trưởng trường. Tổ chức của bạn có 18 nữ và 15 nam. Bạn quan tâm đến số nam trong ban. Nếu các thành viên ban được chọn ngẫu nhiên, xác suất ban của bạn có nhiều hơn bốn nam là bao nhiêu?"
+    },
+    {
+      "id": "element-990",
+      "type": "paragraph",
+      "en": "This is a hypergeometric problem because you are choosing your committee from two groups (men and women).",
+      "vi": "Đây là bài toán phân phối siêu bội vì bạn chọn ban từ hai nhóm (nam và nữ).",
+      "enClean": "This is a hypergeometric problem because you are choosing your committee from two groups (men and women).",
+      "viClean": "Đây là bài toán phân phối siêu bội vì bạn chọn ban từ hai nhóm (nam và nữ)."
+    },
+    {
+      "id": "id43788540",
+      "type": "paragraph",
+      "en": "a. Are you choosing with or without replacement?",
+      "vi": "a. Bạn chọn có hoàn lại hay không hoàn lại?",
+      "enClean": "a. Are you choosing with or without replacement?",
+      "viClean": "a. Bạn chọn có hoàn lại hay không hoàn lại?"
+    },
+    {
+      "id": "element-49",
+      "type": "paragraph",
+      "en": "f. The probability question is <em data-effect=\"italics\">P</em>(_______).",
+      "vi": "f. Câu hỏi xác suất là <em data-effect=\"italics\">P</em>(_______).",
+      "enClean": "f. The probability question is P(_______).",
+      "viClean": "f. Câu hỏi xác suất là P(_______)."
+    },
+    {
+      "id": "id43788559",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">a. không hoàn lại<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">b. nhóm nam<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">c. 15 nam<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">d. 18 nữ<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">e. Gọi <em data-effect=\"italics\">X</em> = <strong>số nam</strong> trong ban. <em data-effect=\"italics\">x</em> = 0, 1, 2, …, 7.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">f. Xác suất: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 4)</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>a. without<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>b. the men<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>c. 15 men<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>d. 18 women<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>e. Let <em data-effect=\"italics\">X</em> = <strong>the number of men</strong> on the committee. <em data-effect=\"italics\">x</em> = 0, 1, 2, …, 7.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>f. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 4)</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">a. without<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">a. không hoàn lại<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">b. the men<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">b. nhóm nam<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">c. 15 men<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">c. 15 nam<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">d. 18 women<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">d. 18 nữ<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">e. Let <em data-effect=\"italics\">X</em> = <strong>the number of men</strong> on the committee. <em data-effect=\"italics\">x</em> = 0, 1, 2, …, 7.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">e. Gọi <em data-effect=\"italics\">X</em> = <strong>số nam</strong> trong ban. <em data-effect=\"italics\">x</em> = 0, 1, 2, …, 7.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">f. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 4)</p><p class=\"vn sub-vi\">f. Xác suất: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 4)</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "a. without<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "a. không hoàn lại<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "a. without",
+          "viClean": "a. không hoàn lại"
+        },
+        {
+          "en": "b. the men<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "b. nhóm nam<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "b. the men",
+          "viClean": "b. nhóm nam"
+        },
+        {
+          "en": "c. 15 men<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "c. 15 nam<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "c. 15 men",
+          "viClean": "c. 15 nam"
+        },
+        {
+          "en": "d. 18 women<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "d. 18 nữ<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "d. 18 women",
+          "viClean": "d. 18 nữ"
+        },
+        {
+          "en": "e. Let <em data-effect=\"italics\">X</em> = <strong>the number of men</strong> on the committee. <em data-effect=\"italics\">x</em> = 0, 1, 2, …, 7.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "e. Gọi <em data-effect=\"italics\">X</em> = <strong>số nam</strong> trong ban. <em data-effect=\"italics\">x</em> = 0, 1, 2, …, 7.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "e. Let X = the number of men on the committee. x = 0, 1, 2, …, 7.",
+          "viClean": "e. Gọi X = số nam trong ban. x = 0, 1, 2, …, 7."
+        },
+        {
+          "en": "f. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 4)",
+          "vi": "f. Xác suất: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 4)",
+          "enClean": "f. P(x > 4)",
+          "viClean": "f. Xác suất: P(x > 4)"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm11539184",
+      "type": "callout",
+      "titleVi": "Thử làm 4.24",
+      "titleEn": "Try It 4.24",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40312064\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp112379936\"><div class=\"os-problem-container\"> <p id=\"fs-idm31607136-vn\" class=\"vn\">Một pallet có 200 hộp sữa. Trong số 200 hộp đó, có 10 hộp bị rò rỉ và không thể bán được. Một nhân viên kho chọn ngẫu nhiên 18 hộp để kiểm tra. Người này muốn biết xác suất trong số 18 hộp đó có không quá hai hộp bị rò rỉ. Hãy nêu năm lý do cho thấy đây là bài toán phân phối siêu bội.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40312064\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp112379936\"><div class=\"os-problem-container\"> <p id=\"fs-idm31607136\" class=\"eng\">A palette has 200 milk cartons. Of the 200 cartons, it is known that ten of them have leaked and cannot be sold. A stock clerk randomly chooses 18 for inspection. He wants to know the probability that among the 18, no more than two are leaking. Give five reasons why this is a hypergeometric problem.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40312064\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp112379936\"><div class=\"os-problem-container\"> <p id=\"fs-idm31607136\" class=\"eng sub-en\">A palette has 200 milk cartons. Of the 200 cartons, it is known that ten of them have leaked and cannot be sold. A stock clerk randomly chooses 18 for inspection. He wants to know the probability that among the 18, no more than two are leaking. Give five reasons why this is a hypergeometric problem.</p><p id=\"fs-idm31607136-vn\" class=\"vn sub-vi\">Một pallet có 200 hộp sữa. Trong số 200 hộp đó, có 10 hộp bị rò rỉ và không thể bán được. Một nhân viên kho chọn ngẫu nhiên 18 hộp để kiểm tra. Người này muốn biết xác suất trong số 18 hộp đó có không quá hai hộp bị rò rỉ. Hãy nêu năm lý do cho thấy đây là bài toán phân phối siêu bội.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A palette has 200 milk cartons. Of the 200 cartons, it is known that ten of them have leaked and cannot be sold. A stock clerk randomly chooses 18 for inspection. He wants to know the probability that among the 18, no more than two are leaking. Give five reasons why this is a hypergeometric problem.",
+          "vi": "Một pallet có 200 hộp sữa. Trong số 200 hộp đó, có 10 hộp bị rò rỉ và không thể bán được. Một nhân viên kho chọn ngẫu nhiên 18 hộp để kiểm tra. Người này muốn biết xác suất trong số 18 hộp đó có không quá hai hộp bị rò rỉ. Hãy nêu năm lý do cho thấy đây là bài toán phân phối siêu bội.",
+          "enClean": "A palette has 200 milk cartons. Of the 200 cartons, it is known that ten of them have leaked and cannot be sold. A stock clerk randomly chooses 18 for inspection. He wants to know the probability that among the 18, no more than two are leaking. Give five reasons why this is a hypergeometric problem.",
+          "viClean": "Một pallet có 200 hộp sữa. Trong số đó, có 10 hộp bị rò rỉ và không thể bán được. Một nhân viên kho chọn ngẫu nhiên 18 hộp để kiểm tra. Người này muốn biết xác suất trong số 18 hộp đó có không quá hai hộp bị rò rỉ. Hãy nêu năm lý do cho thấy đây là bài toán phân phối siêu bội."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Notation for the Hypergeometric: H = Hypergeometric Probability Distribution Function",
+      "vi": "Ký hiệu của phân phối siêu bội: H = hàm phân phối xác suất siêu bội",
+      "enClean": "Notation for the Hypergeometric: H = Hypergeometric Probability Distribution Function",
+      "viClean": "Ký hiệu của phân phối siêu bội: H = hàm phân phối xác suất siêu bội"
+    },
+    {
+      "id": "element-870",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">H</em>(<em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">b</em>, <em data-effect=\"italics\">n</em>)",
+      "vi": "<em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">H</em>(<em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">b</em>, <em data-effect=\"italics\">n</em>)",
+      "enClean": "X ~ H(r, b, n)",
+      "viClean": "X ~ H(r, b, n)"
+    },
+    {
+      "id": "element-869",
+      "type": "paragraph",
+      "en": "Read this as \"<em data-effect=\"italics\">X</em> is a random variable with a hypergeometric distribution.\" The parameters are <em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">b</em>, and <em data-effect=\"italics\">n</em>; <em data-effect=\"italics\">r</em> = the size of the group of interest (first group), <em data-effect=\"italics\">b</em> = the size of the second group, <em data-effect=\"italics\">n</em> = the size of the chosen sample.",
+      "vi": "Đọc là “<em data-effect=\"italics\">X</em> là một biến ngẫu nhiên có phân phối siêu bội.” Các tham số là <em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">b</em> và <em data-effect=\"italics\">n</em>; <em data-effect=\"italics\">r</em> = kích thước của nhóm được quan tâm (nhóm thứ nhất), <em data-effect=\"italics\">b</em> = kích thước của nhóm thứ hai, <em data-effect=\"italics\">n</em> = kích thước của mẫu được chọn.",
+      "enClean": "Read this as \"X is a random variable with a hypergeometric distribution.\" The parameters are r, b, and n; r = the size of the group of interest (first group), b = the size of the second group, n = the size of the chosen sample.",
+      "viClean": "Đọc là “X là một biến ngẫu nhiên có phân phối siêu bội.” Các tham số là r, b và n; r = kích thước của nhóm được quan tâm (nhóm thứ nhất), b = kích thước của nhóm thứ hai, n = kích thước của mẫu được chọn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.25</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.25</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.25",
+      "viClean": "Ví dụ 4.25"
+    },
+    {
+      "id": "element-874",
+      "type": "paragraph",
+      "en": "A school site committee is to be chosen randomly from six men and five women. If the committee consists of four members chosen randomly, what is the probability that two of them are men? How many men do you expect to be on the committee?",
+      "vi": "Một ủy ban của trường học sẽ được chọn ngẫu nhiên từ sáu nam và năm nữ. Nếu ủy ban gồm bốn thành viên được chọn ngẫu nhiên, xác suất để có hai nam trong số đó là bao nhiêu? Bạn kỳ vọng có bao nhiêu nam trong ủy ban?",
+      "enClean": "A school site committee is to be chosen randomly from six men and five women. If the committee consists of four members chosen randomly, what is the probability that two of them are men? How many men do you expect to be on the committee?",
+      "viClean": "Một ủy ban của trường học sẽ được chọn ngẫu nhiên từ sáu nam và năm nữ. Nếu ủy ban gồm bốn thành viên được chọn ngẫu nhiên, xác suất để có hai nam trong số đó là bao nhiêu? Bạn kỳ vọng có bao nhiêu nam trong ủy ban?"
+    },
+    {
+      "id": "element-875",
+      "type": "paragraph",
+      "en": "Let <em data-effect=\"italics\">X</em> = the number of men on the committee of four. The men are the group of interest (first group).",
+      "vi": "Gọi <em data-effect=\"italics\">X</em> là số nam trong ủy ban gồm bốn thành viên. Nam là nhóm được quan tâm (nhóm thứ nhất).",
+      "enClean": "Let X = the number of men on the committee of four. The men are the group of interest (first group).",
+      "viClean": "Gọi X là số nam trong ủy ban gồm bốn thành viên. Nam là nhóm được quan tâm (nhóm thứ nhất)."
+    },
+    {
+      "id": "element-876",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> takes on the values 0, 1, 2, 3, 4, where <em data-effect=\"italics\">r = 6</em>, <em data-effect=\"italics\">b = 5</em>, and <em data-effect=\"italics\">n = 4</em>. <em data-effect=\"italics\">X ~ H</em>(6, 5, 4)",
+      "vi": "<em data-effect=\"italics\">X</em> nhận các giá trị 0, 1, 2, 3, 4, trong đó <em data-effect=\"italics\">r = 6</em>, <em data-effect=\"italics\">b = 5</em> và <em data-effect=\"italics\">n = 4</em>. <em data-effect=\"italics\">X ~ H</em>(6, 5, 4)",
+      "enClean": "X takes on the values 0, 1, 2, 3, 4, where r = 6, b = 5, and n = 4. X ~ H(6, 5, 4)",
+      "viClean": "X nhận các giá trị 0, 1, 2, 3, 4, trong đó r = 6, b = 5 và n = 4. X ~ H(6, 5, 4)"
+    },
+    {
+      "id": "element-877",
+      "type": "paragraph",
+      "en": "Find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2). <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = 0.4545 (calculator or computer)",
+      "vi": "Tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2). <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = 0,4545 (máy tính cầm tay hoặc máy vi tính)",
+      "enClean": "Find P(x = 2). P(x = 2) = 0.4545 (calculator or computer)",
+      "viClean": "Tìm P(x = 2). P(x = 2) = 0,4545 (máy tính cầm tay hoặc máy vi tính)"
+    },
+    {
+      "id": "id43780917",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm9108464-vn\" class=\"vn\">Hiện nay, TI-83+ và TI-84 không có các hàm xác suất siêu bội. Một số phần mềm, trong đó có Microsoft Excel, có các hàm này.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm9108464\" class=\"eng\">Currently, the TI-83+ and TI-84 do not have hypergeometric probability functions. There are a number of computer packages, including Microsoft Excel, that do.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm9108464\" class=\"eng sub-en\">Currently, the TI-83+ and TI-84 do not have hypergeometric probability functions. There are a number of computer packages, including Microsoft Excel, that do.</p><p id=\"fs-idm9108464-vn\" class=\"vn sub-vi\">Hiện nay, TI-83+ và TI-84 không có các hàm xác suất siêu bội. Một số phần mềm, trong đó có Microsoft Excel, có các hàm này.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Currently, the TI-83+ and TI-84 do not have hypergeometric probability functions. There are a number of computer packages, including Microsoft Excel, that do.",
+          "vi": "Hiện nay, TI-83+ và TI-84 không có các hàm xác suất siêu bội. Một số phần mềm, trong đó có Microsoft Excel, có các hàm này.",
+          "enClean": "Currently, the TI-83+ and TI-84 do not have hypergeometric probability functions. There are a number of computer packages, including Microsoft Excel, that do.",
+          "viClean": "Hiện nay, TI-83+ và TI-84 không có các hàm xác suất siêu bội. Một số phần mềm, trong đó có Microsoft Excel, có các hàm này."
+        }
+      ]
+    },
+    {
+      "id": "element-879",
+      "type": "paragraph",
+      "en": "The probability that there are two men on the committee is about 0.45.",
+      "vi": "Xác suất có hai nam trong ủy ban xấp xỉ 0,45.",
+      "enClean": "The probability that there are two men on the committee is about 0.45.",
+      "viClean": "Xác suất có hai nam trong ủy ban xấp xỉ 0,45."
+    },
+    {
+      "id": "element-136",
+      "type": "paragraph",
+      "en": "The graph of <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">H</em>(6, 5, 4) is:",
+      "vi": "Đồ thị của <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">H</em>(6, 5, 4) là:",
+      "enClean": "The graph of X ~ H(6, 5, 4) is:",
+      "viClean": "Đồ thị của X ~ H(6, 5, 4) là:"
+    },
+    {
+      "id": "fs-idp36734864",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-4-5-1.vi.webp",
+      "number": "4.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "element-704",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">y</em>-axis contains the probability of <em data-effect=\"italics\">X</em>, where <em data-effect=\"italics\">X</em> = the number of men on the committee.",
+      "vi": "Trục <em data-effect=\"italics\">y</em> biểu thị xác suất của <em data-effect=\"italics\">X</em>, trong đó <em data-effect=\"italics\">X</em> = số nam trong ban.",
+      "enClean": "The y-axis contains the probability of X, where X = the number of men on the committee.",
+      "viClean": "Trục y biểu thị xác suất của X, trong đó X = số nam trong ban."
+    },
+    {
+      "id": "element-369",
+      "type": "paragraph",
+      "en": "You would expect <em data-effect=\"italics\">m</em> = 2.18 (about two) men on the committee.",
+      "vi": "Bạn sẽ kỳ vọng có <em data-effect=\"italics\">m</em> = 2,18 (khoảng hai) nam trong ban.",
+      "enClean": "You would expect m = 2.18 (about two) men on the committee.",
+      "viClean": "Bạn sẽ kỳ vọng có m = 2,18 (khoảng hai) nam trong ban."
+    },
+    {
+      "id": "element-702",
+      "type": "paragraph",
+      "en": "The formula for the mean is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>⁢</mo><mi>r</mi></mrow><mrow><mi>r</mi><mo>+</mo><mi>b</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>4</mn><mo stretchy=\"false\">)</mo></mrow><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mn>6</mn><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mn>6</mn><mo>+</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mn>2.18</mn></mrow></mrow></math></span>",
+      "vi": "Công thức tính trung bình là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>⁢</mo><mi>r</mi></mrow><mrow><mi>r</mi><mo>+</mo><mi>b</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>4</mn><mo stretchy=\"false\">)</mo></mrow><mo>⁢</mo><mrow><mo stretchy=\"false\">(</mo><mn>6</mn><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mn>6</mn><mo>+</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mn>2,18</mn></mrow></mrow></math></span>",
+      "enClean": "The formula for the mean is μ=(nr)/(r+b)=((4)(6))/(6+5)=2.18",
+      "viClean": "Công thức tính trung bình là μ=(nr)/(r+b)=((4)(6))/(6+5)=2,18"
+    },
+    {
+      "id": "fs-idm54957120",
+      "type": "callout",
+      "titleVi": "Thử làm 4.25",
+      "titleEn": "Try It 4.25",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm10553104\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm142583216\"><div class=\"os-problem-container\"> <p id=\"fs-idp43780624-vn\" class=\"vn\">Một đội bóng rổ nội bộ được chọn ngẫu nhiên từ 15 nam và 12 nữ. Đội có 10 vị trí. Bạn muốn biết xác suất có tám cầu thủ nam. Nhóm cần quan tâm là gì và mẫu là gì?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm10553104\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm142583216\"><div class=\"os-problem-container\"> <p id=\"fs-idp43780624\" class=\"eng\">An intramural basketball team is to be chosen randomly from 15 boys and 12 girls. The team has ten slots. You want to know the probability that eight of the players will be boys. What is the group of interest and the sample?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm10553104\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm142583216\"><div class=\"os-problem-container\"> <p id=\"fs-idp43780624\" class=\"eng sub-en\">An intramural basketball team is to be chosen randomly from 15 boys and 12 girls. The team has ten slots. You want to know the probability that eight of the players will be boys. What is the group of interest and the sample?</p><p id=\"fs-idp43780624-vn\" class=\"vn sub-vi\">Một đội bóng rổ nội bộ được chọn ngẫu nhiên từ 15 nam và 12 nữ. Đội có 10 vị trí. Bạn muốn biết xác suất có tám cầu thủ nam. Nhóm cần quan tâm là gì và mẫu là gì?</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "An intramural basketball team is to be chosen randomly from 15 boys and 12 girls. The team has ten slots. You want to know the probability that eight of the players will be boys. What is the group of interest and the sample?",
+          "vi": "Một đội bóng rổ nội bộ được chọn ngẫu nhiên từ 15 nam và 12 nữ. Đội có 10 vị trí. Bạn muốn biết xác suất có tám cầu thủ nam. Nhóm cần quan tâm là gì và mẫu là gì?",
+          "enClean": "An intramural basketball team is to be chosen randomly from 15 boys and 12 girls. The team has ten slots. You want to know the probability that eight of the players will be boys. What is the group of interest and the sample?",
+          "viClean": "Một đội bóng rổ nội bộ được chọn ngẫu nhiên từ 15 nam và 12 nữ. Đội có mười vị trí. Bạn muốn biết xác suất có tám cầu thủ nam. Nhóm cần quan tâm là gì và mẫu là gì?"
+        }
+      ]
+    }
+  ]
+}

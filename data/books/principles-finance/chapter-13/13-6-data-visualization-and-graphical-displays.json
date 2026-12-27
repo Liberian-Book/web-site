@@ -1,0 +1,1009 @@
+{
+  "slug": "13-6-data-visualization-and-graphical-displays",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-13",
+  "titleVi": "13.6 Trực quan hóa dữ liệu và biểu diễn bằng đồ thị",
+  "totalBlocks": 49,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">13.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Data Visualization and Graphical Displays</span>",
+      "vi": "<span class=\"os-number\">13.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Trực quan hóa dữ liệu và biểu diễn bằng đồ thị</span>",
+      "enClean": "13.6 Data Visualization and Graphical Displays",
+      "viClean": "13.6 Trực quan hóa dữ liệu và biểu diễn bằng đồ thị"
+    },
+    {
+      "id": "page_a2ca2087-b302-434e-8732-47c677158e5f_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Data Visualization and Graphical Displays</span>",
+      "vi": "<span class=\"os-number\">13.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Trực quan hóa dữ liệu và biểu diễn bằng đồ thị</span>",
+      "enClean": "13.6 Data Visualization and Graphical Displays",
+      "viClean": "13.6 Trực quan hóa dữ liệu và biểu diễn bằng đồ thị"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Determine appropriate graphs to use for various types of data.",
+          "vi": "Xác định loại đồ thị phù hợp để sử dụng cho các loại dữ liệu khác nhau."
+        },
+        {
+          "en": "Create and interpret univariate graphs such as bar graphs and histograms.",
+          "vi": "Lập và diễn giải các đồ thị đơn biến như biểu đồ cột và biểu đồ tần số."
+        },
+        {
+          "en": "Create and interpret bivariate graphs such as time series graphs and scatter plot graphs.",
+          "vi": "Lập và diễn giải các đồ thị hai biến như đồ thị chuỗi thời gian và biểu đồ phân tán."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Graphing Univariate Data",
+      "vi": "Đồ thị dữ liệu đơn biến",
+      "enClean": "Graphing Univariate Data",
+      "viClean": "Đồ thị dữ liệu đơn biến"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00001\" group-by=\"D\">Data visualization</span> refers to the use of graphical displays to summarize data to help to interpret patterns and trends in the data. <em data-effect=\"italics\">Univariate data</em> refers to observations recorded for a single characteristic or attribute, such as salaries or blood pressure measurements. When graphing univariate data, we can choose from among several types of graphs, such as bar graphs, time series graphs, and so on.",
+      "vi": "<span data-type=\"term\" id=\"term-00001\" group-by=\"D\">Trực quan hóa dữ liệu</span> là việc sử dụng các hình thức biểu diễn bằng đồ thị để tóm tắt dữ liệu, qua đó giúp diễn giải các quy luật và xu hướng trong dữ liệu. <em data-effect=\"italics\">Dữ liệu đơn biến</em> là các quan sát được ghi nhận về một đặc điểm hoặc thuộc tính duy nhất, chẳng hạn như mức lương hoặc chỉ số huyết áp. Khi biểu diễn dữ liệu đơn biến bằng đồ thị, ta có thể lựa chọn trong số nhiều loại đồ thị, như biểu đồ cột, đồ thị chuỗi thời gian, v.v.",
+      "enClean": "Data visualization refers to the use of graphical displays to summarize data to help to interpret patterns and trends in the data. Univariate data refers to observations recorded for a single characteristic or attribute, such as salaries or blood pressure measurements. When graphing univariate data, we can choose from among several types of graphs, such as bar graphs, time series graphs, and so on.",
+      "viClean": "Trực quan hóa dữ liệu là việc sử dụng các hình thức biểu diễn bằng đồ thị để tóm tắt dữ liệu, qua đó giúp diễn giải các quy luật và xu hướng trong dữ liệu. Dữ liệu đơn biến là các quan sát được ghi nhận về một đặc điểm hoặc thuộc tính duy nhất, chẳng hạn như mức lương hoặc chỉ số huyết áp. Khi biểu diễn dữ liệu đơn biến bằng đồ thị, ta có thể lựa chọn trong số nhiều loại đồ thị, như biểu đồ cột, đồ thị chuỗi thời gian, v.v."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The most effective type of graph to use for a certain data set will depend on the nature of the data and the purpose of the graph. For example, a time series graph is typically used to show how a measurement is changing over time and to identify patterns or trends over time.",
+      "vi": "Loại đồ thị hiệu quả nhất để sử dụng cho một tập dữ liệu nhất định phụ thuộc vào bản chất của dữ liệu và mục đích của đồ thị. Chẳng hạn, đồ thị chuỗi thời gian thường được dùng để thể hiện sự thay đổi của một đại lượng theo thời gian và xác định các quy luật hoặc xu hướng theo thời gian.",
+      "enClean": "The most effective type of graph to use for a certain data set will depend on the nature of the data and the purpose of the graph. For example, a time series graph is typically used to show how a measurement is changing over time and to identify patterns or trends over time.",
+      "viClean": "Loại đồ thị hiệu quả nhất để sử dụng cho một tập dữ liệu nhất định phụ thuộc vào bản chất của dữ liệu và mục đích của đồ thị. Chẳng hạn, đồ thị chuỗi thời gian thường được dùng để thể hiện sự thay đổi của một đại lượng theo thời gian và xác định các quy luật hoặc xu hướng theo thời gian."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Below are some examples of typical applications for various graphs and displays.",
+      "vi": "Dưới đây là một số ví dụ về ứng dụng điển hình của các loại đồ thị và hình thức biểu diễn khác nhau.",
+      "enClean": "Below are some examples of typical applications for various graphs and displays.",
+      "viClean": "Dưới đây là một số ví dụ về ứng dụng điển hình của các loại đồ thị và hình thức biểu diễn khác nhau."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Graphs used to show the distribution of data:",
+      "vi": "Các đồ thị được dùng để thể hiện phân phối dữ liệu:",
+      "enClean": "Graphs used to show the distribution of data:",
+      "viClean": "Các đồ thị được dùng để thể hiện phân phối dữ liệu:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Biểu đồ cột: dùng để thể hiện phân phối tần số hoặc tần số tương đối của dữ liệu phân loại</li> <li class=\"vn\">Biểu đồ tần số: dùng để biểu diễn phân phối tần số hoặc tần số tương đối của dữ liệu liên tục</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">Bar chart: used to show frequency or relative frequency distributions for categorical data</li> <li class=\"eng\">Histogram: used to show frequency or relative frequency distributions for continuous data</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Bar chart: used to show frequency or relative frequency distributions for categorical data</li><li class=\"vn sub-vi\">Biểu đồ cột: dùng để thể hiện phân phối tần số hoặc tần số tương đối của dữ liệu phân loại</li> <li class=\"eng sub-en\">Histogram: used to show frequency or relative frequency distributions for continuous data</li><li class=\"vn sub-vi\">Biểu đồ tần số: dùng để biểu diễn phân phối tần số hoặc tần số tương đối của dữ liệu liên tục</li> </ul>",
+      "items": [
+        {
+          "en": "Bar chart: used to show frequency or relative frequency distributions for categorical data",
+          "vi": "Biểu đồ cột: dùng để thể hiện phân phối tần số hoặc tần số tương đối của dữ liệu phân loại"
+        },
+        {
+          "en": "Histogram: used to show frequency or relative frequency distributions for continuous data",
+          "vi": "Biểu đồ tần số: dùng để biểu diễn phân phối tần số hoặc tần số tương đối của dữ liệu liên tục"
+        }
+      ]
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Graphs used to show relationships between data points:",
+      "vi": "Các loại đồ thị dùng để biểu diễn mối quan hệ giữa các điểm dữ liệu:",
+      "enClean": "Graphs used to show relationships between data points:",
+      "viClean": "Các loại đồ thị dùng để biểu diễn mối quan hệ giữa các điểm dữ liệu:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Đồ thị chuỗi thời gian: dùng để biểu diễn dữ liệu đo lường theo thời gian, trong đó thời gian được thể hiện trên trục hoành</li> <li class=\"vn\">Biểu đồ phân tán: dùng để biểu diễn mối quan hệ giữa biến phụ thuộc và biến độc lập</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">Time series graph: used to show measurement data plotted against time, where time is displayed on the horizontal axis</li> <li class=\"eng\">Scatter plot: used to show the relationship between a dependent variable and an independent variable </li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Time series graph: used to show measurement data plotted against time, where time is displayed on the horizontal axis</li><li class=\"vn sub-vi\">Đồ thị chuỗi thời gian: dùng để biểu diễn dữ liệu đo lường theo thời gian, trong đó thời gian được thể hiện trên trục hoành</li> <li class=\"eng sub-en\">Scatter plot: used to show the relationship between a dependent variable and an independent variable </li><li class=\"vn sub-vi\">Biểu đồ phân tán: dùng để biểu diễn mối quan hệ giữa biến phụ thuộc và biến độc lập</li> </ul>",
+      "items": [
+        {
+          "en": "Time series graph: used to show measurement data plotted against time, where time is displayed on the horizontal axis",
+          "vi": "Đồ thị chuỗi thời gian: dùng để biểu diễn dữ liệu đo lường theo thời gian, trong đó thời gian được thể hiện trên trục hoành"
+        },
+        {
+          "en": "Scatter plot: used to show the relationship between a dependent variable and an independent variable",
+          "vi": "Biểu đồ phân tán: dùng để biểu diễn mối quan hệ giữa biến phụ thuộc và biến độc lập"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Bar Graphs",
+      "vi": "Biểu đồ cột",
+      "enClean": "Bar Graphs",
+      "viClean": "Biểu đồ cột"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00002\" group-by=\"b\">bar graph</span> consists of bars that are separated from each other and compare percentages. The bars can be rectangles, or they can be rectangular boxes (used in three-dimensional plots), and they can be vertical or horizontal. The bar graph shown in the example below has age groups represented on the <span data-type=\"term\" id=\"term-00003\" group-by=\"x\"><em data-effect=\"italics\">x</em>-axis</span> and proportions on the <span data-type=\"term\" id=\"term-00004\" group-by=\"y\"><em data-effect=\"italics\">y</em>-axis</span>.",
+      "vi": "<span data-type=\"term\" id=\"term-00002\" group-by=\"b\">Biểu đồ cột</span> gồm các cột tách rời nhau, dùng để so sánh tỷ lệ phần trăm. Các cột có thể là hình chữ nhật hoặc khối hộp chữ nhật (dùng trong đồ thị ba chiều), và có thể được trình bày theo chiều dọc hoặc chiều ngang. Biểu đồ cột trong ví dụ dưới đây thể hiện các nhóm tuổi trên <span data-type=\"term\" id=\"term-00003\" group-by=\"x\">trục <em data-effect=\"italics\">x</em></span> và tỷ lệ trên <span data-type=\"term\" id=\"term-00004\" group-by=\"y\">trục <em data-effect=\"italics\">y</em></span>.",
+      "enClean": "A bar graph consists of bars that are separated from each other and compare percentages. The bars can be rectangles, or they can be rectangular boxes (used in three-dimensional plots), and they can be vertical or horizontal. The bar graph shown in the example below has age groups represented on the x-axis and proportions on the y-axis.",
+      "viClean": "Biểu đồ cột gồm các cột tách rời nhau, dùng để so sánh tỷ lệ phần trăm. Các cột có thể là hình chữ nhật hoặc khối hộp chữ nhật (dùng trong đồ thị ba chiều), và có thể được trình bày theo chiều dọc hoặc chiều ngang. Biểu đồ cột trong ví dụ dưới đây thể hiện các nhóm tuổi trên trục x và tỷ lệ trên trục y."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "By the end of 2021, a certain social media site had over 146 million users in the United States. <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 13.11\">Table 13.11</a> shows three age groups, the number of users in each age group, and the proportion (%) of users in each age group. A bar graph using this data is shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 13.5\">Figure 13.5</a>.",
+      "vi": "Tính đến cuối năm 2021, một trang mạng xã hội có hơn 146 triệu người dùng tại Hoa Kỳ. <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.11\">Bảng 13.11</a> trình bày ba nhóm tuổi, số người dùng trong mỗi nhóm tuổi và tỷ lệ (%) người dùng trong từng nhóm. Biểu đồ cột sử dụng dữ liệu này được thể hiện trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 13.5\">Hình 13.5</a>.",
+      "enClean": "By the end of 2021, a certain social media site had over 146 million users in the United States. Table 13.11 shows three age groups, the number of users in each age group, and the proportion (%) of users in each age group. A bar graph using this data is shown in Figure 13.5.",
+      "viClean": "Tính đến cuối năm 2021, một trang mạng xã hội có hơn 146 triệu người dùng tại Hoa Kỳ. Bảng 13.11 trình bày ba nhóm tuổi, số người dùng trong mỗi nhóm tuổi và tỷ lệ (%) người dùng trong từng nhóm. Biểu đồ cột sử dụng dữ liệu này được thể hiện trong Hình 13.5."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "13.11",
+      "numberVi": "Bảng 13.11",
+      "numberEn": "Table 13.11",
+      "titleVi": "Dữ liệu dùng để lập biểu đồ cột về các nhóm tuổi",
+      "titleEn": "Data for Bar Graph of Age Groups",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhóm tuổi</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Số người dùng trang web</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tỷ lệ người dùng trang web</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">13–25</td> <td class=\"vn\" data-align=\"center\">65.082.280</td> <td class=\"vn\" data-align=\"center\">45</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">26–44</td> <td class=\"vn\" data-align=\"center\">53.300.200</td> <td class=\"vn\" data-align=\"center\">36</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">45–64</td> <td class=\"vn\" data-align=\"center\">27.885.100</td> <td class=\"vn\" data-align=\"center\">19</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Age Groups</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Number of Site Users</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Percent of Site Users</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">13–25</td> <td class=\"eng\" data-align=\"center\">65,082,280</td> <td class=\"eng\" data-align=\"center\">45</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">26–44</td> <td class=\"eng\" data-align=\"center\">53,300,200</td> <td class=\"eng\" data-align=\"center\">36</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">45–64</td> <td class=\"eng\" data-align=\"center\">27,885,100</td> <td class=\"eng\" data-align=\"center\">19</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Nhóm tuổi</div><div class=\"th-en\">Age Groups</div></th> <th><div class=\"th-vi\">Số người dùng trang web</div><div class=\"th-en\">Number of Site Users</div></th> <th><div class=\"th-vi\">Tỷ lệ người dùng trang web</div><div class=\"th-en\">Percent of Site Users</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">13–25</div><div class=\"cell-en\">13–25</div></td> <td><div class=\"cell-vi\">65.082.280</div><div class=\"cell-en\">65,082,280</div></td> <td><div class=\"cell-vi\">45</div><div class=\"cell-en\">45</div></td> </tr> <tr> <td><div class=\"cell-vi\">26–44</div><div class=\"cell-en\">26–44</div></td> <td><div class=\"cell-vi\">53.300.200</div><div class=\"cell-en\">53,300,200</div></td> <td><div class=\"cell-vi\">36</div><div class=\"cell-en\">36</div></td> </tr> <tr> <td><div class=\"cell-vi\">45–64</div><div class=\"cell-en\">45–64</div></td> <td><div class=\"cell-vi\">27.885.100</div><div class=\"cell-en\">27,885,100</div></td> <td><div class=\"cell-vi\">19</div><div class=\"cell-en\">19</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Age Groups",
+          "vi": "Nhóm tuổi",
+          "enHtml": "Age Groups",
+          "viHtml": "Nhóm tuổi"
+        },
+        {
+          "en": "Number of Site Users",
+          "vi": "Số người dùng trang web",
+          "enHtml": "Number of Site Users",
+          "viHtml": "Số người dùng trang web"
+        },
+        {
+          "en": "Percent of Site Users",
+          "vi": "Tỷ lệ người dùng trang web",
+          "enHtml": "Percent of Site Users",
+          "viHtml": "Tỷ lệ người dùng trang web"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "13–25",
+            "vi": "13–25",
+            "enHtml": "13–25",
+            "viHtml": "13–25"
+          },
+          {
+            "en": "65,082,280",
+            "vi": "65.082.280",
+            "enHtml": "65,082,280",
+            "viHtml": "65.082.280"
+          },
+          {
+            "en": "45",
+            "vi": "45",
+            "enHtml": "45",
+            "viHtml": "45"
+          }
+        ],
+        [
+          {
+            "en": "26–44",
+            "vi": "26–44",
+            "enHtml": "26–44",
+            "viHtml": "26–44"
+          },
+          {
+            "en": "53,300,200",
+            "vi": "53.300.200",
+            "enHtml": "53,300,200",
+            "viHtml": "53.300.200"
+          },
+          {
+            "en": "36",
+            "vi": "36",
+            "enHtml": "36",
+            "viHtml": "36"
+          }
+        ],
+        [
+          {
+            "en": "45–64",
+            "vi": "45–64",
+            "enHtml": "45–64",
+            "viHtml": "45–64"
+          },
+          {
+            "en": "27,885,100",
+            "vi": "27.885.100",
+            "enHtml": "27,885,100",
+            "viHtml": "27.885.100"
+          },
+          {
+            "en": "19",
+            "vi": "19",
+            "enHtml": "19",
+            "viHtml": "19"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/29a02a688a0b12ea8f262fe6bd7c519f0c2b8883.vi.webp",
+      "number": "13.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ cột về các nhóm tuổi",
+      "captionEn": "Bar Graph of Age Groups"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Histograms",
+      "vi": "Biểu đồ tần số",
+      "enClean": "Histograms",
+      "viClean": "Biểu đồ tần số"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00005\" group-by=\"h\">histogram</span> is a bar graph that is used for continuous numeric data, such as salaries, blood pressures, heights, and so on. One advantage of a histogram is that it can readily display large data sets. A rule of thumb is to use a histogram when the data set consists of 100 values or more.",
+      "vi": "<span data-type=\"term\" id=\"term-00005\" group-by=\"h\">Biểu đồ tần số</span> là một biểu đồ cột được sử dụng cho dữ liệu số liên tục, chẳng hạn như tiền lương, huyết áp, chiều cao, v.v. Một ưu điểm của biểu đồ tần số là có thể dễ dàng biểu diễn các tập dữ liệu lớn. Theo quy tắc kinh nghiệm, nên dùng biểu đồ tần số khi tập dữ liệu có từ 100 giá trị trở lên.",
+      "enClean": "A histogram is a bar graph that is used for continuous numeric data, such as salaries, blood pressures, heights, and so on. One advantage of a histogram is that it can readily display large data sets. A rule of thumb is to use a histogram when the data set consists of 100 values or more.",
+      "viClean": "Biểu đồ tần số là một biểu đồ cột được sử dụng cho dữ liệu số liên tục, chẳng hạn như tiền lương, huyết áp, chiều cao, v.v. Một ưu điểm của biểu đồ tần số là có thể dễ dàng biểu diễn các tập dữ liệu lớn. Theo quy tắc kinh nghiệm, nên dùng biểu đồ tần số khi tập dữ liệu có từ 100 giá trị trở lên."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "A histogram consists of contiguous (adjoining) boxes. It has both a horizontal axis and a vertical axis. The horizontal axis is labeled with what the data represents (for instance, distance from your home to school). The vertical axis is labeled either Frequency or Relative Frequency (or Percent Frequency or Probability). The graph will have the same shape regardless of the label on the vertical axis. A histogram, like a stem-and-leaf plot, can give you the shape of the data, the center, and the spread of the data.",
+      "vi": "Biểu đồ tần số gồm các hình chữ nhật liền kề nhau. Biểu đồ có cả trục hoành và trục tung. Trục hoành được ghi nhãn theo đại lượng mà dữ liệu biểu thị (chẳng hạn, khoảng cách từ nhà bạn đến trường). Trục tung được ghi nhãn là Tần số hoặc Tần số tương đối (hoặc Tần số phần trăm hay Xác suất). Hình dạng của biểu đồ sẽ không thay đổi dù nhãn trên trục tung là gì. Giống như biểu đồ thân và lá, biểu đồ tần số có thể cho biết hình dạng, tâm và độ phân tán của dữ liệu.",
+      "enClean": "A histogram consists of contiguous (adjoining) boxes. It has both a horizontal axis and a vertical axis. The horizontal axis is labeled with what the data represents (for instance, distance from your home to school). The vertical axis is labeled either Frequency or Relative Frequency (or Percent Frequency or Probability). The graph will have the same shape regardless of the label on the vertical axis. A histogram, like a stem-and-leaf plot, can give you the shape of the data, the center, and the spread of the data.",
+      "viClean": "Biểu đồ tần số gồm các hình chữ nhật liền kề nhau. Biểu đồ có cả trục hoành và trục tung. Trục hoành được ghi nhãn theo đại lượng mà dữ liệu biểu thị (chẳng hạn, khoảng cách từ nhà bạn đến trường). Trục tung được ghi nhãn là Tần số hoặc Tần số tương đối (hoặc Tần số phần trăm hay Xác suất). Hình dạng của biểu đồ sẽ không thay đổi dù nhãn trên trục tung là gì. Giống như biểu đồ thân và lá, biểu đồ tần số có thể cho biết hình dạng, tâm và độ phân tán của dữ liệu."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "The relative frequency is equal to the frequency of an observed data value divided by the total number of data values in the sample. Remember, frequency is defined as the number of times a solution occurs. Relative frequency is calculated using the formula",
+      "vi": "Tần số tương đối bằng tần số của một giá trị dữ liệu quan sát được chia cho tổng số giá trị dữ liệu trong mẫu. Hãy nhớ rằng tần số được định nghĩa là số lần một kết quả xuất hiện. Tần số tương đối được tính theo công thức",
+      "enClean": "The relative frequency is equal to the frequency of an observed data value divided by the total number of data values in the sample. Remember, frequency is defined as the number of times a solution occurs. Relative frequency is calculated using the formula",
+      "viClean": "Tần số tương đối bằng tần số của một giá trị dữ liệu quan sát được chia cho tổng số giá trị dữ liệu trong mẫu. Hãy nhớ rằng tần số được định nghĩa là số lần một kết quả xuất hiện. Tần số tương đối được tính theo công thức"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>R</mi><mi>F</mi><mo>=</mo><mfrac><mi>f</mi><mi>n</mi></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.44)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>R</mi><mi>F</mi><mo>=</mo><mfrac><mi>f</mi><mi>n</mi></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.44)</div></div>",
+      "enClean": "RF = f/n",
+      "viClean": "RF = f/n"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">f</em> = frequency, <em data-effect=\"italics\">n</em> = the total number of data values (or the sum of the individual frequencies), and <em data-effect=\"italics\">RF</em> = relative frequency.",
+      "vi": "trong đó <em data-effect=\"italics\">f</em> = tần số, <em data-effect=\"italics\">n</em> = tổng số giá trị dữ liệu (hoặc tổng các tần số riêng lẻ), và <em data-effect=\"italics\">RF</em> = tần số tương đối.",
+      "enClean": "where f = frequency, n = the total number of data values (or the sum of the individual frequencies), and RF = relative frequency.",
+      "viClean": "trong đó f = tần số, n = tổng số giá trị dữ liệu (hoặc tổng các tần số riêng lẻ), và RF = tần số tương đối."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "To construct a histogram, first decide how many bars or intervals, also called classes, will represent the data. Many histograms consist of 5 to 15 bars or classes for clarity. The number of bars needs to be chosen. Choose a starting point for the first interval that is less than the smallest data value. A convenient starting point is a lower value carried out to one more decimal place than the value with the most decimal places. For example, if the value with the most decimal places is 6.1, and if this is the smallest value, a convenient starting point is 6.05 (because <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>6.1</mn><mo>-</mo><mn>0.05</mn><mo>=</mo><mn>6.05</mn></mrow></math></span>). We say that 6.05 has more precision. If the value with the most decimal places is 2.23 and the lowest value is 1.5, a convenient starting point is 1.495 (<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1.5</mn><mo>-</mo><mn>0.005</mn><mo>=</mo><mn>1.495</mn></mrow></math></span>). If the value with the most decimal places is 3.234 and the lowest value is 1.0, a convenient starting point is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>0.995</mn><mo>&nbsp;</mo><mo>(</mo><mn>1.0</mn><mo>-</mo><mn>0.0005</mn><mo>=</mo><mn>0.9995</mn><mo>)</mo></mrow></math></span>. If all the data values happen to be integers and the smallest value is 2, then a convenient starting point is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1.5</mn><mo>&nbsp;</mo><mo>(</mo><mn>2</mn><mo>-</mo><mn>0.05</mn><mo>=</mo><mn>1.5</mn><mo>)</mo></mrow></math></span>. Also, when the starting point and other boundaries are carried to one additional decimal place, no data value will fall on a boundary. The next two examples go into detail about how to construct a histogram using continuous data and how to create a histogram using discrete data.",
+      "vi": "Để lập biểu đồ tần số, trước tiên hãy xác định số cột hoặc khoảng, còn gọi là lớp, sẽ dùng để biểu diễn dữ liệu. Nhiều biểu đồ tần số có từ 5 đến 15 cột hoặc lớp để dễ quan sát. Cần lựa chọn số cột. Hãy chọn điểm bắt đầu cho khoảng thứ nhất nhỏ hơn giá trị dữ liệu nhỏ nhất. Điểm bắt đầu thuận tiện là một giá trị thấp hơn, được viết thêm một chữ số thập phân so với giá trị có nhiều chữ số thập phân nhất. Ví dụ, nếu giá trị có nhiều chữ số thập phân nhất là 6,1 và đây cũng là giá trị nhỏ nhất, thì điểm bắt đầu thuận tiện là 6,05 (vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>6,1</mn><mo>-</mo><mn>0,05</mn><mo>=</mo><mn>6,05</mn></mrow></math></span>). Ta nói 6,05 có độ chính xác cao hơn. Nếu giá trị có nhiều chữ số thập phân nhất là 2,23 và giá trị nhỏ nhất là 1,5, thì điểm bắt đầu thuận tiện là 1,495 (<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1,5</mn><mo>-</mo><mn>0,005</mn><mo>=</mo><mn>1,495</mn></mrow></math></span>). Nếu giá trị có nhiều chữ số thập phân nhất là 3,234 và giá trị nhỏ nhất là 1,0, thì điểm bắt đầu thuận tiện là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>0,9995</mn><mo>&#xA0;</mo><mo>(</mo><mn>1,0</mn><mo>&#xA0;</mo><mo>−</mo><mo>&#xA0;</mo><mn>0,0005</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,9995</mn><mo>)</mo></mrow></math></span>. Nếu tất cả các giá trị dữ liệu đều là số nguyên và giá trị nhỏ nhất là 2, thì điểm bắt đầu thuận tiện là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1,5</mn><mo>&#xA0;</mo><mo>(</mo><mn>2</mn><mo>&#xA0;</mo><mo>−</mo><mo>&#xA0;</mo><mn>0,5</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>1,5</mn><mo>)</mo></mrow></math></span>. Ngoài ra, khi điểm bắt đầu và các ranh giới khác được viết đến thêm một chữ số thập phân, sẽ không có giá trị dữ liệu nào nằm đúng trên ranh giới. Hai ví dụ tiếp theo trình bày chi tiết cách lập biểu đồ tần số cho dữ liệu liên tục và cách lập biểu đồ tần số cho dữ liệu rời rạc.",
+      "enClean": "To construct a histogram, first decide how many bars or intervals, also called classes, will represent the data. Many histograms consist of 5 to 15 bars or classes for clarity. The number of bars needs to be chosen. Choose a starting point for the first interval that is less than the smallest data value. A convenient starting point is a lower value carried out to one more decimal place than the value with the most decimal places. For example, if the value with the most decimal places is 6.1, and if this is the smallest value, a convenient starting point is 6.05 (because 6.1-0.05=6.05). We say that 6.05 has more precision. If the value with the most decimal places is 2.23 and the lowest value is 1.5, a convenient starting point is 1.495 (1.5-0.005=1.495). If the value with the most decimal places is 3.234 and the lowest value is 1.0, a convenient starting point is 0.995 (1.0-0.0005=0.9995). If all the data values happen to be integers and the smallest value is 2, then a convenient starting point is 1.5 (2-0.05=1.5). Also, when the starting point and other boundaries are carried to one additional decimal place, no data value will fall on a boundary. The next two examples go into detail about how to construct a histogram using continuous data and how to create a histogram using discrete data.",
+      "viClean": "Để lập biểu đồ tần số, trước tiên hãy xác định số cột hoặc khoảng, còn gọi là lớp, sẽ dùng để biểu diễn dữ liệu. Nhiều biểu đồ tần số có từ 5 đến 15 cột hoặc lớp để dễ quan sát. Cần lựa chọn số cột. Hãy chọn điểm bắt đầu cho khoảng thứ nhất nhỏ hơn giá trị dữ liệu nhỏ nhất. Điểm bắt đầu thuận tiện là một giá trị thấp hơn, được viết thêm một chữ số thập phân so với giá trị có nhiều chữ số thập phân nhất. Ví dụ, nếu giá trị có nhiều chữ số thập phân nhất là 6,1 và đây cũng là giá trị nhỏ nhất, thì điểm bắt đầu thuận tiện là 6,05 (vì 6,1-0,05=6,05). Ta nói 6,05 có độ chính xác cao hơn. Nếu giá trị có nhiều chữ số thập phân nhất là 2,23 và giá trị nhỏ nhất là 1,5, thì điểm bắt đầu thuận tiện là 1,495 (1,5-0,005=1,495). Nếu giá trị có nhiều chữ số thập phân nhất là 3,234 và giá trị nhỏ nhất là 1,0, thì điểm bắt đầu thuận tiện là 0,9995 (1,0 − 0,0005 = 0,9995). Nếu tất cả các giá trị dữ liệu đều là số nguyên và giá trị nhỏ nhất là 2, thì điểm bắt đầu thuận tiện là 1,5 (2 − 0,5 = 1,5). Ngoài ra, khi điểm bắt đầu và các ranh giới khác được viết đến thêm một chữ số thập phân, sẽ không có giá trị dữ liệu nào nằm đúng trên ranh giới. Hai ví dụ tiếp theo trình bày chi tiết cách lập biểu đồ tần số cho dữ liệu liên tục và cách lập biểu đồ tần số cho dữ liệu rời rạc."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "<strong>Example:</strong> The following data values are the portfolio values, in thousands of dollars, for 100 investors.",
+      "vi": "<strong>Ví dụ:</strong> Các giá trị dữ liệu sau đây là giá trị danh mục đầu tư, tính bằng nghìn USD, của 100 nhà đầu tư.",
+      "enClean": "Example: The following data values are the portfolio values, in thousands of dollars, for 100 investors.",
+      "viClean": "Ví dụ: Các giá trị dữ liệu sau đây là giá trị danh mục đầu tư, tính bằng nghìn USD, của 100 nhà đầu tư."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "60, 60.5, 61, 61, 61.5<span data-type=\"newline\"><br></span>\n    63.5, 63.5, 63.5<span data-type=\"newline\"><br></span>\n    64, 64, 64, 64, 64, 64, 64, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5<span data-type=\"newline\"><br></span>\n    66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5<span data-type=\"newline\"><br></span>\n    68, 68, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69.5, 69.5, 69.5, 69.5, 69.5<span data-type=\"newline\"><br></span>\n    70, 70, 70, 70, 70, 70, 70.5, 70.5, 70.5, 71, 71, 71<span data-type=\"newline\"><br></span>\n    72, 72, 72, 72.5, 72.5, 73, 73.5<span data-type=\"newline\"><br></span>\n    74",
+      "vi": "60, 60.5, 61, 61, 61.5<span data-type=\"newline\"><br></span>\n    63.5, 63.5, 63.5<span data-type=\"newline\"><br></span>\n    64, 64, 64, 64, 64, 64, 64, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5<span data-type=\"newline\"><br></span>\n    66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5<span data-type=\"newline\"><br></span>\n    68, 68, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69.5, 69.5, 69.5, 69.5, 69.5<span data-type=\"newline\"><br></span>\n    70, 70, 70, 70, 70, 70, 70.5, 70.5, 70.5, 71, 71, 71<span data-type=\"newline\"><br></span>\n    72, 72, 72, 72.5, 72.5, 73, 73.5<span data-type=\"newline\"><br></span>\n    74",
+      "enClean": "60, 60.5, 61, 61, 61.5 63.5, 63.5, 63.5 64, 64, 64, 64, 64, 64, 64, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5 68, 68, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69.5, 69.5, 69.5, 69.5, 69.5 70, 70, 70, 70, 70, 70, 70.5, 70.5, 70.5, 71, 71, 71 72, 72, 72, 72.5, 72.5, 73, 73.5 74",
+      "viClean": "60, 60.5, 61, 61, 61.5 63.5, 63.5, 63.5 64, 64, 64, 64, 64, 64, 64, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5, 64.5 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 66.5, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5, 67.5 68, 68, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69.5, 69.5, 69.5, 69.5, 69.5 70, 70, 70, 70, 70, 70, 70.5, 70.5, 70.5, 71, 71, 71 72, 72, 72, 72.5, 72.5, 73, 73.5 74"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "The smallest data value is 60. Because the data values with the most decimal places have one decimal place (for instance, 61.5), we want our starting point to have two decimal places. Because the numbers 0.5, 0.05, 0.005, and so on are convenient numbers, use 0.05 and subtract it from 60, the smallest value, to get a convenient starting point: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>60</mn><mo>-</mo><mn>0.05</mn><mo>=</mo><mn>59.95</mn></mrow></math></span>, which is more precise than, say, 61.5 by one decimal place. Thus, the starting point is 59.95. The largest value is 74, and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>74</mn><mo>+</mo><mn>0.05</mn><mo>=</mo><mn>74.05</mn></mrow></math></span>, so 74.05 is the ending value.",
+      "vi": "Giá trị dữ liệu nhỏ nhất là 60. Vì các giá trị dữ liệu có nhiều chữ số thập phân nhất có một chữ số thập phân (chẳng hạn, 61,5), nên điểm bắt đầu cần có hai chữ số thập phân. Vì các số 0,5; 0,05; 0,005, v.v. là những số thuận tiện, hãy dùng 0,05 và trừ số này khỏi 60, giá trị nhỏ nhất, để tìm điểm bắt đầu thuận tiện: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>60</mn><mo>-</mo><mn>0,05</mn><mo>=</mo><mn>59,95</mn></mrow></math></span>, chính xác hơn 61,5 một chữ số thập phân. Do đó, điểm bắt đầu là 59,95. Giá trị lớn nhất là 74, và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>74</mn><mo>+</mo><mn>0,05</mn><mo>=</mo><mn>74,05</mn></mrow></math></span>, nên giá trị kết thúc là 74,05.",
+      "enClean": "The smallest data value is 60. Because the data values with the most decimal places have one decimal place (for instance, 61.5), we want our starting point to have two decimal places. Because the numbers 0.5, 0.05, 0.005, and so on are convenient numbers, use 0.05 and subtract it from 60, the smallest value, to get a convenient starting point: 60-0.05=59.95, which is more precise than, say, 61.5 by one decimal place. Thus, the starting point is 59.95. The largest value is 74, and 74+0.05=74.05, so 74.05 is the ending value.",
+      "viClean": "Giá trị dữ liệu nhỏ nhất là 60. Vì các giá trị dữ liệu có nhiều chữ số thập phân nhất có một chữ số thập phân (chẳng hạn, 61,5), nên điểm bắt đầu cần có hai chữ số thập phân. Vì các số 0,5; 0,05; 0,005, v.v. là những số thuận tiện, hãy dùng 0,05 và trừ số này khỏi 60, giá trị nhỏ nhất, để tìm điểm bắt đầu thuận tiện: 60-0,05=59,95, chính xác hơn 61,5 một chữ số thập phân. Do đó, điểm bắt đầu là 59,95. Giá trị lớn nhất là 74, và 74+0,05=74,05, nên giá trị kết thúc là 74,05."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Next, calculate the width of each bar or class interval. To calculate this width, subtract the starting point from the ending value and divide the result by the number of bars (you must choose the number of bars you desire). Suppose you choose eight bars. The interval width is calculated as follows:",
+      "vi": "Tiếp theo, hãy tính độ rộng của mỗi cột hoặc khoảng lớp. Để tính độ rộng này, lấy giá trị kết thúc trừ điểm bắt đầu rồi chia kết quả cho số cột (bạn cần chọn số cột mong muốn). Giả sử bạn chọn tám cột. Độ rộng khoảng được tính như sau:",
+      "enClean": "Next, calculate the width of each bar or class interval. To calculate this width, subtract the starting point from the ending value and divide the result by the number of bars (you must choose the number of bars you desire). Suppose you choose eight bars. The interval width is calculated as follows:",
+      "viClean": "Tiếp theo, hãy tính độ rộng của mỗi cột hoặc khoảng lớp. Để tính độ rộng này, lấy giá trị kết thúc trừ điểm bắt đầu rồi chia kết quả cho số cột (bạn cần chọn số cột mong muốn). Giả sử bạn chọn tám cột. Độ rộng khoảng được tính như sau:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mfrac><mrow><mn>74.05</mn><mo>-</mo><mn>59.95</mn></mrow><mn>8</mn></mfrac><mo>=</mo><mn>1.76</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.45)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mfrac><mrow><mn>74,05</mn><mo>-</mo><mn>59,95</mn></mrow><mn>8</mn></mfrac><mo>=</mo><mn>1,76</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.45)</div></div>",
+      "enClean": "(74.05 - 59.95)/8 = 1.76",
+      "viClean": "(74,05 - 59,95)/8 = 1,76"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "We will round up to 2 and make each bar or class interval 2 units wide. Rounding up to 2 is one way to prevent a value from falling on a boundary. Rounding to the next number is often necessary, even if it goes against the standard rules of rounding. For this example, using 1.76 as the width would also work. A guideline that is followed by some for the width of a bar or class interval is to take the square root of the number of data values and then round to the nearest whole number if necessary. For example, if there are 150 data values, take the square root of 150 and round to 12 bars or intervals. The boundaries are as follows:",
+      "vi": "Ta sẽ làm tròn lên 2 và chọn độ rộng của mỗi cột hoặc khoảng lớp là 2 đơn vị. Làm tròn lên 2 là một cách để tránh trường hợp một giá trị rơi đúng vào ranh giới. Việc làm tròn lên số tiếp theo thường là cần thiết, ngay cả khi không tuân theo các quy tắc làm tròn tiêu chuẩn. Trong ví dụ này, chọn độ rộng là 1,76 cũng phù hợp. Một quy tắc kinh nghiệm được một số người áp dụng để xác định độ rộng của cột hoặc khoảng lớp là lấy căn bậc hai của số lượng giá trị dữ liệu, sau đó làm tròn đến số nguyên gần nhất nếu cần. Chẳng hạn, nếu có 150 giá trị dữ liệu, ta lấy căn bậc hai của 150 và làm tròn để được 12 cột hoặc khoảng lớp. Các ranh giới như sau:",
+      "enClean": "We will round up to 2 and make each bar or class interval 2 units wide. Rounding up to 2 is one way to prevent a value from falling on a boundary. Rounding to the next number is often necessary, even if it goes against the standard rules of rounding. For this example, using 1.76 as the width would also work. A guideline that is followed by some for the width of a bar or class interval is to take the square root of the number of data values and then round to the nearest whole number if necessary. For example, if there are 150 data values, take the square root of 150 and round to 12 bars or intervals. The boundaries are as follows:",
+      "viClean": "Ta sẽ làm tròn lên 2 và chọn độ rộng của mỗi cột hoặc khoảng lớp là 2 đơn vị. Làm tròn lên 2 là một cách để tránh trường hợp một giá trị rơi đúng vào ranh giới. Việc làm tròn lên số tiếp theo thường là cần thiết, ngay cả khi không tuân theo các quy tắc làm tròn tiêu chuẩn. Trong ví dụ này, chọn độ rộng là 1,76 cũng phù hợp. Một quy tắc kinh nghiệm được một số người áp dụng để xác định độ rộng của cột hoặc khoảng lớp là lấy căn bậc hai của số lượng giá trị dữ liệu, sau đó làm tròn đến số nguyên gần nhất nếu cần. Chẳng hạn, nếu có 150 giá trị dữ liệu, ta lấy căn bậc hai của 150 và làm tròn để được 12 cột hoặc khoảng lớp. Các ranh giới như sau:"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mn>59.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>59.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>61.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>61.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>63.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>63.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>65.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>65.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>67.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>67.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>69.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>69.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>71.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>71.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>73.95</mn><mo>&nbsp;</mo><mspace linebreak=\"newline\"></mspace><mn>73.95</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>75.95</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.46)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mn>59,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>59,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>61,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>61,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>63,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>63,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>65,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>65,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>67,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>67,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>69,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>69,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>71,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>71,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>73,95</mn><mo>&#xA0;</mo><mspace linebreak=\"newline\"></mspace><mn>73,95</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>75,95</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.46)</div></div>",
+      "enClean": "59.95 59.95 + 2 = 61.95 61.95 + 2 = 63.95 63.95 + 2 = 65.95 65.95 + 2 = 67.95 67.95 + 2 = 69.95 69.95 + 2 = 71.95 71.95 + 2 = 73.95 73.95 + 2 = 75.95",
+      "viClean": "59,95 59,95 + 2 = 61,95 61,95 + 2 = 63,95 63,95 + 2 = 65,95 65,95 + 2 = 67,95 67,95 + 2 = 69,95 69,95 + 2 = 71,95 71,95 + 2 = 73,95 73,95 + 2 = 75,95"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "The data values 60 through 61.5 are in the interval 59.95–61.95. The data values of 63.5 are in the interval 61.95–63.95. The data values of 64 and 64.5 are in the interval 63.95–65.95. The data values 66 through 67.5 are in the interval 65.95–67.95. The data values 68 through 69.5 are in the interval 67.95–69.95. The data values 70 through 71 are in the interval 69.95–71.95. The data values 72 through 73.5 are in the interval 71.95–73.95. The data value 74 is in the interval 73.95–75.95. The histogram shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 13.6\">Figure 13.6</a> displays the portfolio values on the <em data-effect=\"italics\">x</em>-axis and relative frequency on the <em data-effect=\"italics\">y</em>-axis.",
+      "vi": "Các giá trị dữ liệu từ 60 đến 61,5 thuộc khoảng 59,95–61,95. Giá trị dữ liệu 63,5 thuộc khoảng 61,95–63,95. Các giá trị dữ liệu 64 và 64,5 thuộc khoảng 63,95–65,95. Các giá trị dữ liệu từ 66 đến 67,5 thuộc khoảng 65,95–67,95. Các giá trị dữ liệu từ 68 đến 69,5 thuộc khoảng 67,95–69,95. Các giá trị dữ liệu từ 70 đến 71 thuộc khoảng 69,95–71,95. Các giá trị dữ liệu từ 72 đến 73,5 thuộc khoảng 71,95–73,95. Giá trị dữ liệu 74 thuộc khoảng 73,95–75,95. Biểu đồ tần số trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 13.6\">Hình 13.6</a> biểu diễn các giá trị danh mục đầu tư trên trục <em data-effect=\"italics\">x</em> và tần số tương đối trên trục <em data-effect=\"italics\">y</em>.",
+      "enClean": "The data values 60 through 61.5 are in the interval 59.95–61.95. The data values of 63.5 are in the interval 61.95–63.95. The data values of 64 and 64.5 are in the interval 63.95–65.95. The data values 66 through 67.5 are in the interval 65.95–67.95. The data values 68 through 69.5 are in the interval 67.95–69.95. The data values 70 through 71 are in the interval 69.95–71.95. The data values 72 through 73.5 are in the interval 71.95–73.95. The data value 74 is in the interval 73.95–75.95. The histogram shown in Figure 13.6 displays the portfolio values on the x-axis and relative frequency on the y-axis.",
+      "viClean": "Các giá trị dữ liệu từ 60 đến 61,5 thuộc khoảng 59,95–61,95. Giá trị dữ liệu 63,5 thuộc khoảng 61,95–63,95. Các giá trị dữ liệu 64 và 64,5 thuộc khoảng 63,95–65,95. Các giá trị dữ liệu từ 66 đến 67,5 thuộc khoảng 65,95–67,95. Các giá trị dữ liệu từ 68 đến 69,5 thuộc khoảng 67,95–69,95. Các giá trị dữ liệu từ 70 đến 71 thuộc khoảng 69,95–71,95. Các giá trị dữ liệu từ 72 đến 73,5 thuộc khoảng 71,95–73,95. Giá trị dữ liệu 74 thuộc khoảng 73,95–75,95. Biểu đồ tần số trong Hình 13.6 biểu diễn các giá trị danh mục đầu tư trên trục x và tần số tương đối trên trục y."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/683452a0a57ca63c1dfbaabbddc5a1fb9696ef05.vi.webp",
+      "number": "13.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ tần số về các giá trị danh mục đầu tư",
+      "captionEn": "Histogram of Portfolio Values"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Graphing Bivariate Data",
+      "vi": "Biểu diễn dữ liệu hai biến bằng đồ thị",
+      "enClean": "Graphing Bivariate Data",
+      "viClean": "Biểu diễn dữ liệu hai biến bằng đồ thị"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00006\" group-by=\"B\">Bivariate data</span> refers to paired data, where each value of one variable is paired with a value of a second variable. An example of paired data would be if data were collected on employees’ years of experience and their corresponding salaries. Typically, it is of interest to investigate possible associations or correlations between the two variables under analysis.",
+      "vi": "<span data-type=\"term\" id=\"term-00006\" group-by=\"B\">Dữ liệu hai biến</span> là dữ liệu gồm các cặp, trong đó mỗi giá trị của một biến được ghép với một giá trị của biến thứ hai. Ví dụ về dữ liệu ghép cặp là dữ liệu thu thập về số năm kinh nghiệm làm việc của nhân viên và mức lương tương ứng của họ. Thông thường, người ta quan tâm đến việc khảo sát các mối liên hệ hoặc tương quan có thể có giữa hai biến đang được phân tích.",
+      "enClean": "Bivariate data refers to paired data, where each value of one variable is paired with a value of a second variable. An example of paired data would be if data were collected on employees’ years of experience and their corresponding salaries. Typically, it is of interest to investigate possible associations or correlations between the two variables under analysis.",
+      "viClean": "Dữ liệu hai biến là dữ liệu gồm các cặp, trong đó mỗi giá trị của một biến được ghép với một giá trị của biến thứ hai. Ví dụ về dữ liệu ghép cặp là dữ liệu thu thập về số năm kinh nghiệm làm việc của nhân viên và mức lương tương ứng của họ. Thông thường, người ta quan tâm đến việc khảo sát các mối liên hệ hoặc tương quan có thể có giữa hai biến đang được phân tích."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Time Series Graphs",
+      "vi": "Đồ thị chuỗi thời gian",
+      "enClean": "Time Series Graphs",
+      "viClean": "Đồ thị chuỗi thời gian"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "Suppose that we want to track the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">consumer price index (CPI)</span> over the past 10 years. One feature of the data that we may want to consider is the element of time. Because each year is paired with the CPI value for that year, we do not have to think of the data as being random. We can instead use the years given to impose a chronological order on the data. A graph that recognizes this ordering and displays the changing CPI value as the decade progresses is called a time series graph.",
+      "vi": "Giả sử chúng ta muốn theo dõi <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">chỉ số giá tiêu dùng (CPI)</span> trong 10 năm qua. Một đặc điểm của dữ liệu mà chúng ta có thể muốn xem xét là yếu tố thời gian. Vì mỗi năm được ghép với giá trị CPI của năm đó, ta không cần xem dữ liệu là ngẫu nhiên. Thay vào đó, ta có thể sử dụng các năm đã cho để sắp xếp dữ liệu theo trình tự thời gian. Một đồ thị thể hiện thứ tự này và biểu diễn sự thay đổi của CPI theo từng năm trong thập kỷ được gọi là đồ thị chuỗi thời gian.",
+      "enClean": "Suppose that we want to track the consumer price index (CPI) over the past 10 years. One feature of the data that we may want to consider is the element of time. Because each year is paired with the CPI value for that year, we do not have to think of the data as being random. We can instead use the years given to impose a chronological order on the data. A graph that recognizes this ordering and displays the changing CPI value as the decade progresses is called a time series graph.",
+      "viClean": "Giả sử chúng ta muốn theo dõi chỉ số giá tiêu dùng (CPI) trong 10 năm qua. Một đặc điểm của dữ liệu mà chúng ta có thể muốn xem xét là yếu tố thời gian. Vì mỗi năm được ghép với giá trị CPI của năm đó, ta không cần xem dữ liệu là ngẫu nhiên. Thay vào đó, ta có thể sử dụng các năm đã cho để sắp xếp dữ liệu theo trình tự thời gian. Một đồ thị thể hiện thứ tự này và biểu diễn sự thay đổi của CPI theo từng năm trong thập kỷ được gọi là đồ thị chuỗi thời gian."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "To construct a <span data-type=\"term\" id=\"term-00008\" group-by=\"t\">time series graph</span>, we must look at both pieces of our paired data set. We start with a standard Cartesian coordinate system. The horizontal axis is used to plot the time increments, and the vertical axis is used to plot the values of the variable that we are measuring. By doing this, we make each point on the graph correspond to a point in time and a measured quantity. The points on the graph are typically connected by straight lines in the order in which they occur.",
+      "vi": "Để lập <span data-type=\"term\" id=\"term-00008\" group-by=\"t\">đồ thị chuỗi thời gian</span>, chúng ta cần xem xét cả hai thành phần của tập dữ liệu ghép cặp. Trước tiên, ta sử dụng hệ tọa độ Descartes tiêu chuẩn. Trục ngang dùng để biểu diễn các khoảng thời gian, còn trục đứng dùng để biểu diễn các giá trị của biến được đo lường. Nhờ đó, mỗi điểm trên đồ thị tương ứng với một thời điểm và một đại lượng đo được. Các điểm trên đồ thị thường được nối với nhau bằng các đoạn thẳng theo đúng thứ tự xuất hiện.",
+      "enClean": "To construct a time series graph, we must look at both pieces of our paired data set. We start with a standard Cartesian coordinate system. The horizontal axis is used to plot the time increments, and the vertical axis is used to plot the values of the variable that we are measuring. By doing this, we make each point on the graph correspond to a point in time and a measured quantity. The points on the graph are typically connected by straight lines in the order in which they occur.",
+      "viClean": "Để lập đồ thị chuỗi thời gian, chúng ta cần xem xét cả hai thành phần của tập dữ liệu ghép cặp. Trước tiên, ta sử dụng hệ tọa độ Descartes tiêu chuẩn. Trục ngang dùng để biểu diễn các khoảng thời gian, còn trục đứng dùng để biểu diễn các giá trị của biến được đo lường. Nhờ đó, mỗi điểm trên đồ thị tương ứng với một thời điểm và một đại lượng đo được. Các điểm trên đồ thị thường được nối với nhau bằng các đoạn thẳng theo đúng thứ tự xuất hiện."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "<strong>Example:</strong> The following data set shows the annual CPI for 10 years. We need to construct a time series graph for the (rounded) annual CPI data (see <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 13.12\">Table 13.12</a>). The time series graph is shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 13.7\">Figure 13.7</a>.",
+      "vi": "<strong>Ví dụ:</strong> Tập dữ liệu sau đây cho biết CPI hằng năm trong 10 năm. Ta cần lập đồ thị chuỗi thời gian cho dữ liệu CPI hằng năm đã được làm tròn (xem <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.12\">Bảng 13.12</a>). Đồ thị chuỗi thời gian được trình bày trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 13.7\">Hình 13.7</a>.",
+      "enClean": "Example: The following data set shows the annual CPI for 10 years. We need to construct a time series graph for the (rounded) annual CPI data (see Table 13.12). The time series graph is shown in Figure 13.7.",
+      "viClean": "Ví dụ: Tập dữ liệu sau đây cho biết CPI hằng năm trong 10 năm. Ta cần lập đồ thị chuỗi thời gian cho dữ liệu CPI hằng năm đã được làm tròn (xem Bảng 13.12). Đồ thị chuỗi thời gian được trình bày trong Hình 13.7."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "13.12",
+      "numberVi": "Bảng 13.12",
+      "numberEn": "Table 13.12",
+      "titleVi": "Dữ liệu dùng để lập đồ thị chuỗi thời gian về CPI hằng năm, 2012–2021",
+      "titleEn": "Data for Time Series Graph of Annual CPI, 2012–2021",
+      "captionVi": "(Nguồn: Cục Thống kê Lao động Hoa Kỳ)",
+      "captionEn": "(source: US Bureau of Labor Statistics)",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"2*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Năm</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">CPI</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">2012</td> <td class=\"vn\" data-align=\"center\">226,65</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2013</td> <td class=\"vn\" data-align=\"center\">230,28</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2014</td> <td class=\"vn\" data-align=\"center\">233,91</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2015</td> <td class=\"vn\" data-align=\"center\">233,70</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2016</td> <td class=\"vn\" data-align=\"center\">236,91</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2017</td> <td class=\"vn\" data-align=\"center\">242,84</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2018</td> <td class=\"vn\" data-align=\"center\">247,87</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2019</td> <td class=\"vn\" data-align=\"center\">251,71</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2020</td> <td class=\"vn\" data-align=\"center\">257,97</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2021</td> <td class=\"vn\" data-align=\"center\">261,58</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"2*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Year</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">CPI</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">2012</td> <td class=\"eng\" data-align=\"center\">226.65</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2013</td> <td class=\"eng\" data-align=\"center\">230.28</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2014</td> <td class=\"eng\" data-align=\"center\">233.91</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2015</td> <td class=\"eng\" data-align=\"center\">233.70</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2016</td> <td class=\"eng\" data-align=\"center\">236.91</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2017</td> <td class=\"eng\" data-align=\"center\">242.84</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2018</td> <td class=\"eng\" data-align=\"center\">247.87</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2019</td> <td class=\"eng\" data-align=\"center\">251.71</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2020</td> <td class=\"eng\" data-align=\"center\">257.97</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2021</td> <td class=\"eng\" data-align=\"center\">261.58</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"2*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Năm</div><div class=\"th-en\">Year</div></th> <th><div class=\"th-vi\">CPI</div><div class=\"th-en\">CPI</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">2012</div><div class=\"cell-en\">2012</div></td> <td><div class=\"cell-vi\">226,65</div><div class=\"cell-en\">226.65</div></td> </tr> <tr> <td><div class=\"cell-vi\">2013</div><div class=\"cell-en\">2013</div></td> <td><div class=\"cell-vi\">230,28</div><div class=\"cell-en\">230.28</div></td> </tr> <tr> <td><div class=\"cell-vi\">2014</div><div class=\"cell-en\">2014</div></td> <td><div class=\"cell-vi\">233,91</div><div class=\"cell-en\">233.91</div></td> </tr> <tr> <td><div class=\"cell-vi\">2015</div><div class=\"cell-en\">2015</div></td> <td><div class=\"cell-vi\">233,70</div><div class=\"cell-en\">233.70</div></td> </tr> <tr> <td><div class=\"cell-vi\">2016</div><div class=\"cell-en\">2016</div></td> <td><div class=\"cell-vi\">236,91</div><div class=\"cell-en\">236.91</div></td> </tr> <tr> <td><div class=\"cell-vi\">2017</div><div class=\"cell-en\">2017</div></td> <td><div class=\"cell-vi\">242,84</div><div class=\"cell-en\">242.84</div></td> </tr> <tr> <td><div class=\"cell-vi\">2018</div><div class=\"cell-en\">2018</div></td> <td><div class=\"cell-vi\">247,87</div><div class=\"cell-en\">247.87</div></td> </tr> <tr> <td><div class=\"cell-vi\">2019</div><div class=\"cell-en\">2019</div></td> <td><div class=\"cell-vi\">251,71</div><div class=\"cell-en\">251.71</div></td> </tr> <tr> <td><div class=\"cell-vi\">2020</div><div class=\"cell-en\">2020</div></td> <td><div class=\"cell-vi\">257,97</div><div class=\"cell-en\">257.97</div></td> </tr> <tr> <td><div class=\"cell-vi\">2021</div><div class=\"cell-en\">2021</div></td> <td><div class=\"cell-vi\">261,58</div><div class=\"cell-en\">261.58</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Year",
+          "vi": "Năm",
+          "enHtml": "Year",
+          "viHtml": "Năm"
+        },
+        {
+          "en": "CPI",
+          "vi": "CPI",
+          "enHtml": "CPI",
+          "viHtml": "CPI"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "2012",
+            "vi": "2012",
+            "enHtml": "2012",
+            "viHtml": "2012"
+          },
+          {
+            "en": "226.65",
+            "vi": "226,65",
+            "enHtml": "226.65",
+            "viHtml": "226,65"
+          }
+        ],
+        [
+          {
+            "en": "2013",
+            "vi": "2013",
+            "enHtml": "2013",
+            "viHtml": "2013"
+          },
+          {
+            "en": "230.28",
+            "vi": "230,28",
+            "enHtml": "230.28",
+            "viHtml": "230,28"
+          }
+        ],
+        [
+          {
+            "en": "2014",
+            "vi": "2014",
+            "enHtml": "2014",
+            "viHtml": "2014"
+          },
+          {
+            "en": "233.91",
+            "vi": "233,91",
+            "enHtml": "233.91",
+            "viHtml": "233,91"
+          }
+        ],
+        [
+          {
+            "en": "2015",
+            "vi": "2015",
+            "enHtml": "2015",
+            "viHtml": "2015"
+          },
+          {
+            "en": "233.70",
+            "vi": "233,70",
+            "enHtml": "233.70",
+            "viHtml": "233,70"
+          }
+        ],
+        [
+          {
+            "en": "2016",
+            "vi": "2016",
+            "enHtml": "2016",
+            "viHtml": "2016"
+          },
+          {
+            "en": "236.91",
+            "vi": "236,91",
+            "enHtml": "236.91",
+            "viHtml": "236,91"
+          }
+        ],
+        [
+          {
+            "en": "2017",
+            "vi": "2017",
+            "enHtml": "2017",
+            "viHtml": "2017"
+          },
+          {
+            "en": "242.84",
+            "vi": "242,84",
+            "enHtml": "242.84",
+            "viHtml": "242,84"
+          }
+        ],
+        [
+          {
+            "en": "2018",
+            "vi": "2018",
+            "enHtml": "2018",
+            "viHtml": "2018"
+          },
+          {
+            "en": "247.87",
+            "vi": "247,87",
+            "enHtml": "247.87",
+            "viHtml": "247,87"
+          }
+        ],
+        [
+          {
+            "en": "2019",
+            "vi": "2019",
+            "enHtml": "2019",
+            "viHtml": "2019"
+          },
+          {
+            "en": "251.71",
+            "vi": "251,71",
+            "enHtml": "251.71",
+            "viHtml": "251,71"
+          }
+        ],
+        [
+          {
+            "en": "2020",
+            "vi": "2020",
+            "enHtml": "2020",
+            "viHtml": "2020"
+          },
+          {
+            "en": "257.97",
+            "vi": "257,97",
+            "enHtml": "257.97",
+            "viHtml": "257,97"
+          }
+        ],
+        [
+          {
+            "en": "2021",
+            "vi": "2021",
+            "enHtml": "2021",
+            "viHtml": "2021"
+          },
+          {
+            "en": "261.58",
+            "vi": "261,58",
+            "enHtml": "261.58",
+            "viHtml": "261,58"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/5b034c0f8793b364d7d45b8134199122629e1203.vi.webp",
+      "number": "13.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đồ thị chuỗi thời gian về CPI hằng năm, 2012–2021",
+      "captionEn": "Time Series Graph of Annual CPI, 2012–2021"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Scatter Plots",
+      "vi": "Biểu đồ phân tán",
+      "enClean": "Scatter Plots",
+      "viClean": "Biểu đồ phân tán"
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00010\" group-by=\"s\">scatter plot</span>, or scatter diagram, is a graphical display intended to show the relationship between two variables. The setup of the scatter plot is that one variable is plotted on the horizontal axis and the other variable is plotted on the vertical axis. Then each pair of data values is considered as an (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) point, and the various points are plotted on the diagram. A visual inspection of the plot is then made to detect any patterns or trends. Additional statistical analysis can be conducted to determine if there is a correlation or other statistically significant relationship between the two variables.",
+      "vi": "<span data-type=\"term\" id=\"term-00010\" group-by=\"s\">Biểu đồ phân tán</span>, hay sơ đồ phân tán, là hình thức trình bày bằng đồ thị nhằm thể hiện mối quan hệ giữa hai biến. Trong biểu đồ phân tán, một biến được biểu diễn trên trục hoành, còn biến kia được biểu diễn trên trục tung. Sau đó, mỗi cặp giá trị dữ liệu được xem là một điểm (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) và các điểm được biểu diễn trên sơ đồ. Tiếp theo, quan sát trực quan biểu đồ để phát hiện các mẫu hình hoặc xu hướng. Có thể tiến hành phân tích thống kê bổ sung để xác định liệu giữa hai biến có tương quan hay mối quan hệ có ý nghĩa thống kê khác hay không.",
+      "enClean": "A scatter plot, or scatter diagram, is a graphical display intended to show the relationship between two variables. The setup of the scatter plot is that one variable is plotted on the horizontal axis and the other variable is plotted on the vertical axis. Then each pair of data values is considered as an (x, y) point, and the various points are plotted on the diagram. A visual inspection of the plot is then made to detect any patterns or trends. Additional statistical analysis can be conducted to determine if there is a correlation or other statistically significant relationship between the two variables.",
+      "viClean": "Biểu đồ phân tán, hay sơ đồ phân tán, là hình thức trình bày bằng đồ thị nhằm thể hiện mối quan hệ giữa hai biến. Trong biểu đồ phân tán, một biến được biểu diễn trên trục hoành, còn biến kia được biểu diễn trên trục tung. Sau đó, mỗi cặp giá trị dữ liệu được xem là một điểm (x, y) và các điểm được biểu diễn trên sơ đồ. Tiếp theo, quan sát trực quan biểu đồ để phát hiện các mẫu hình hoặc xu hướng. Có thể tiến hành phân tích thống kê bổ sung để xác định liệu giữa hai biến có tương quan hay mối quan hệ có ý nghĩa thống kê khác hay không."
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "Assume we are interested in tracking the closing price of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"N\">Nike</span> stock over the one-year time period from April 2020 to March 2021. We would also like to know if there is a correlation or relationship between the price of Nike stock and the value of the S&amp;P 500 over the same time period. To visualize this relationship, we can create a scatter plot based on the (<em data-effect=\"italics\">x</em>,<em data-effect=\"italics\"> y</em>) data shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 13.13\">Table 13.13</a>.<em data-effect=\"italics\"><!-- no-selfclose --></em> The resulting scatter plot is shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 13.8\">Figure 13.8</a>.",
+      "vi": "Giả sử chúng ta muốn theo dõi giá đóng cửa cổ phiếu <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"N\">Nike</span> trong một năm, từ tháng 4 năm 2020 đến tháng 3 năm 2021. Chúng ta cũng muốn biết liệu có tương quan hoặc mối quan hệ nào giữa giá cổ phiếu Nike và giá trị của S&amp;P 500 trong cùng khoảng thời gian hay không. Để trực quan hóa mối quan hệ này, chúng ta có thể lập biểu đồ phân tán dựa trên dữ liệu (<em data-effect=\"italics\">x</em>,<em data-effect=\"italics\"> y</em>) trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.13\">Bảng 13.13</a>.<em data-effect=\"italics\"><!-- no-selfclose --></em> Biểu đồ phân tán thu được được trình bày trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 13.8\">Hình 13.8</a>.",
+      "enClean": "Assume we are interested in tracking the closing price of Nike stock over the one-year time period from April 2020 to March 2021. We would also like to know if there is a correlation or relationship between the price of Nike stock and the value of the S&P 500 over the same time period. To visualize this relationship, we can create a scatter plot based on the (x, y) data shown in Table 13.13. The resulting scatter plot is shown in Figure 13.8.",
+      "viClean": "Giả sử chúng ta muốn theo dõi giá đóng cửa cổ phiếu Nike trong một năm, từ tháng 4 năm 2020 đến tháng 3 năm 2021. Chúng ta cũng muốn biết liệu có tương quan hoặc mối quan hệ nào giữa giá cổ phiếu Nike và giá trị của S&P 500 trong cùng khoảng thời gian hay không. Để trực quan hóa mối quan hệ này, chúng ta có thể lập biểu đồ phân tán dựa trên dữ liệu (x, y) trong Bảng 13.13. Biểu đồ phân tán thu được được trình bày trong Hình 13.8."
+    },
+    {
+      "id": "table-00003",
+      "type": "table",
+      "number": "13.13",
+      "numberVi": "Bảng 13.13",
+      "numberEn": "Table 13.13",
+      "titleVi": "Dữ liệu về chỉ số S&P 500 và giá cổ phiếu Nike trong khoảng thời gian 12 tháng",
+      "titleEn": "Data for S&P 500 and Nike Stock Price over a 12-Month Period",
+      "captionVi": "(Nguồn: Yahoo! Finance)",
+      "captionEn": "(source: Yahoo! Finance)",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><colgroup><col data-width=\"4*\"><col data-width=\"4*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Ngày</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">S&amp;P 500</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Giá cổ phiếu Nike (USD)</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"right\">1/4/2020</td> <td class=\"vn\" data-align=\"right\">2.912,43</td> <td class=\"vn\" data-align=\"right\">87,18</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/5/2020</td> <td class=\"vn\" data-align=\"right\">3.044,31</td> <td class=\"vn\" data-align=\"right\">98,58</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/6/2020</td> <td class=\"vn\" data-align=\"right\">3.100,29</td> <td class=\"vn\" data-align=\"right\">98,05</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/7/2020</td> <td class=\"vn\" data-align=\"right\">3.271,12</td> <td class=\"vn\" data-align=\"right\">97,61</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/8/2020</td> <td class=\"vn\" data-align=\"right\">3.500,31</td> <td class=\"vn\" data-align=\"right\">111,89</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/9/2020</td> <td class=\"vn\" data-align=\"right\">3.363,00</td> <td class=\"vn\" data-align=\"right\">125,54</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/10/2020</td> <td class=\"vn\" data-align=\"right\">3.269,96</td> <td class=\"vn\" data-align=\"right\">120,08</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/11/2020</td> <td class=\"vn\" data-align=\"right\">3.621,63</td> <td class=\"vn\" data-align=\"right\">134,70</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/12/2020</td> <td class=\"vn\" data-align=\"right\">3.756,07</td> <td class=\"vn\" data-align=\"right\">141,47</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/1/2021</td> <td class=\"vn\" data-align=\"right\">3.714,24</td> <td class=\"vn\" data-align=\"right\">133,59</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/2/2021</td> <td class=\"vn\" data-align=\"right\">3.811,15</td> <td class=\"vn\" data-align=\"right\">134,78</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/3/2021</td> <td class=\"vn\" data-align=\"right\">3.943,34</td> <td class=\"vn\" data-align=\"right\">140,45</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">12/3/2021</td> <td class=\"vn\" data-align=\"right\">3.943,34</td> <td class=\"vn\" data-align=\"right\">140,45</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><colgroup><col data-width=\"4*\"><col data-width=\"4*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Date</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">S&amp;P 500 </th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Nike Stock Price ($)</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"right\">4/1/2020</td> <td class=\"eng\" data-align=\"right\">2,912.43</td> <td class=\"eng\" data-align=\"right\">87.18</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">5/1/2020</td> <td class=\"eng\" data-align=\"right\">3,044.31</td> <td class=\"eng\" data-align=\"right\">98.58</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">6/1/2020</td> <td class=\"eng\" data-align=\"right\">3,100.29</td> <td class=\"eng\" data-align=\"right\">98.05</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">7/1/2020</td> <td class=\"eng\" data-align=\"right\">3,271.12</td> <td class=\"eng\" data-align=\"right\">97.61</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">8/1/2020</td> <td class=\"eng\" data-align=\"right\">3,500.31</td> <td class=\"eng\" data-align=\"right\">111.89</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">9/1/2020</td> <td class=\"eng\" data-align=\"right\">3,363.00</td> <td class=\"eng\" data-align=\"right\">125.54</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">10/1/2020</td> <td class=\"eng\" data-align=\"right\">3,269.96</td> <td class=\"eng\" data-align=\"right\">120.08</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">11/1/2020</td> <td class=\"eng\" data-align=\"right\">3,621.63</td> <td class=\"eng\" data-align=\"right\">134.70</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">12/1/2020</td> <td class=\"eng\" data-align=\"right\">3,756.07</td> <td class=\"eng\" data-align=\"right\">141.47</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">1/1/2021</td> <td class=\"eng\" data-align=\"right\">3,714.24</td> <td class=\"eng\" data-align=\"right\">133.59</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">2/1/2021</td> <td class=\"eng\" data-align=\"right\">3,811.15</td> <td class=\"eng\" data-align=\"right\">134.78</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">3/1/2021</td> <td class=\"eng\" data-align=\"right\">3,943.34</td> <td class=\"eng\" data-align=\"right\">140.45</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">3/12/2021</td> <td class=\"eng\" data-align=\"right\">3,943.34</td> <td class=\"eng\" data-align=\"right\">140.45</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><colgroup><col data-width=\"4*\"><col data-width=\"4*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Ngày</div><div class=\"th-en\">Date</div></th> <th><div class=\"th-vi\">S&amp;P 500</div><div class=\"th-en\">S&amp;P 500 </div></th> <th><div class=\"th-vi\">Giá cổ phiếu Nike (USD)</div><div class=\"th-en\">Nike Stock Price ($)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1/4/2020</div><div class=\"cell-en\">4/1/2020</div></td> <td><div class=\"cell-vi\">2.912,43</div><div class=\"cell-en\">2,912.43</div></td> <td><div class=\"cell-vi\">87,18</div><div class=\"cell-en\">87.18</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/5/2020</div><div class=\"cell-en\">5/1/2020</div></td> <td><div class=\"cell-vi\">3.044,31</div><div class=\"cell-en\">3,044.31</div></td> <td><div class=\"cell-vi\">98,58</div><div class=\"cell-en\">98.58</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/6/2020</div><div class=\"cell-en\">6/1/2020</div></td> <td><div class=\"cell-vi\">3.100,29</div><div class=\"cell-en\">3,100.29</div></td> <td><div class=\"cell-vi\">98,05</div><div class=\"cell-en\">98.05</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/7/2020</div><div class=\"cell-en\">7/1/2020</div></td> <td><div class=\"cell-vi\">3.271,12</div><div class=\"cell-en\">3,271.12</div></td> <td><div class=\"cell-vi\">97,61</div><div class=\"cell-en\">97.61</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/8/2020</div><div class=\"cell-en\">8/1/2020</div></td> <td><div class=\"cell-vi\">3.500,31</div><div class=\"cell-en\">3,500.31</div></td> <td><div class=\"cell-vi\">111,89</div><div class=\"cell-en\">111.89</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/9/2020</div><div class=\"cell-en\">9/1/2020</div></td> <td><div class=\"cell-vi\">3.363,00</div><div class=\"cell-en\">3,363.00</div></td> <td><div class=\"cell-vi\">125,54</div><div class=\"cell-en\">125.54</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/10/2020</div><div class=\"cell-en\">10/1/2020</div></td> <td><div class=\"cell-vi\">3.269,96</div><div class=\"cell-en\">3,269.96</div></td> <td><div class=\"cell-vi\">120,08</div><div class=\"cell-en\">120.08</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/11/2020</div><div class=\"cell-en\">11/1/2020</div></td> <td><div class=\"cell-vi\">3.621,63</div><div class=\"cell-en\">3,621.63</div></td> <td><div class=\"cell-vi\">134,70</div><div class=\"cell-en\">134.70</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/12/2020</div><div class=\"cell-en\">12/1/2020</div></td> <td><div class=\"cell-vi\">3.756,07</div><div class=\"cell-en\">3,756.07</div></td> <td><div class=\"cell-vi\">141,47</div><div class=\"cell-en\">141.47</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/1/2021</div><div class=\"cell-en\">1/1/2021</div></td> <td><div class=\"cell-vi\">3.714,24</div><div class=\"cell-en\">3,714.24</div></td> <td><div class=\"cell-vi\">133,59</div><div class=\"cell-en\">133.59</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/2/2021</div><div class=\"cell-en\">2/1/2021</div></td> <td><div class=\"cell-vi\">3.811,15</div><div class=\"cell-en\">3,811.15</div></td> <td><div class=\"cell-vi\">134,78</div><div class=\"cell-en\">134.78</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/3/2021</div><div class=\"cell-en\">3/1/2021</div></td> <td><div class=\"cell-vi\">3.943,34</div><div class=\"cell-en\">3,943.34</div></td> <td><div class=\"cell-vi\">140,45</div><div class=\"cell-en\">140.45</div></td> </tr> <tr> <td><div class=\"cell-vi\">12/3/2021</div><div class=\"cell-en\">3/12/2021</div></td> <td><div class=\"cell-vi\">3.943,34</div><div class=\"cell-en\">3,943.34</div></td> <td><div class=\"cell-vi\">140,45</div><div class=\"cell-en\">140.45</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Date",
+          "vi": "Ngày",
+          "enHtml": "Date",
+          "viHtml": "Ngày"
+        },
+        {
+          "en": "S&P 500",
+          "vi": "S&P 500",
+          "enHtml": "S&amp;P 500",
+          "viHtml": "S&amp;P 500"
+        },
+        {
+          "en": "Nike Stock Price ($)",
+          "vi": "Giá cổ phiếu Nike (USD)",
+          "enHtml": "Nike Stock Price ($)",
+          "viHtml": "Giá cổ phiếu Nike ($)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "4/1/2020",
+            "vi": "1/4/2020",
+            "enHtml": "4/1/2020",
+            "viHtml": "1/4/2020"
+          },
+          {
+            "en": "2,912.43",
+            "vi": "2.912,43",
+            "enHtml": "2,912.43",
+            "viHtml": "2.912,43"
+          },
+          {
+            "en": "87.18",
+            "vi": "87,18",
+            "enHtml": "87.18",
+            "viHtml": "87,18"
+          }
+        ],
+        [
+          {
+            "en": "5/1/2020",
+            "vi": "1/5/2020",
+            "enHtml": "5/1/2020",
+            "viHtml": "1/5/2020"
+          },
+          {
+            "en": "3,044.31",
+            "vi": "3.044,31",
+            "enHtml": "3,044.31",
+            "viHtml": "3.044,31"
+          },
+          {
+            "en": "98.58",
+            "vi": "98,58",
+            "enHtml": "98.58",
+            "viHtml": "98,58"
+          }
+        ],
+        [
+          {
+            "en": "6/1/2020",
+            "vi": "1/6/2020",
+            "enHtml": "6/1/2020",
+            "viHtml": "1/6/2020"
+          },
+          {
+            "en": "3,100.29",
+            "vi": "3.100,29",
+            "enHtml": "3,100.29",
+            "viHtml": "3.100,29"
+          },
+          {
+            "en": "98.05",
+            "vi": "98,05",
+            "enHtml": "98.05",
+            "viHtml": "98,05"
+          }
+        ],
+        [
+          {
+            "en": "7/1/2020",
+            "vi": "1/7/2020",
+            "enHtml": "7/1/2020",
+            "viHtml": "1/7/2020"
+          },
+          {
+            "en": "3,271.12",
+            "vi": "3.271,12",
+            "enHtml": "3,271.12",
+            "viHtml": "3.271,12"
+          },
+          {
+            "en": "97.61",
+            "vi": "97,61",
+            "enHtml": "97.61",
+            "viHtml": "97,61"
+          }
+        ],
+        [
+          {
+            "en": "8/1/2020",
+            "vi": "1/8/2020",
+            "enHtml": "8/1/2020",
+            "viHtml": "1/8/2020"
+          },
+          {
+            "en": "3,500.31",
+            "vi": "3.500,31",
+            "enHtml": "3,500.31",
+            "viHtml": "3.500,31"
+          },
+          {
+            "en": "111.89",
+            "vi": "111,89",
+            "enHtml": "111.89",
+            "viHtml": "111,89"
+          }
+        ],
+        [
+          {
+            "en": "9/1/2020",
+            "vi": "1/9/2020",
+            "enHtml": "9/1/2020",
+            "viHtml": "1/9/2020"
+          },
+          {
+            "en": "3,363.00",
+            "vi": "3.363,00",
+            "enHtml": "3,363.00",
+            "viHtml": "3.363,00"
+          },
+          {
+            "en": "125.54",
+            "vi": "125,54",
+            "enHtml": "125.54",
+            "viHtml": "125,54"
+          }
+        ],
+        [
+          {
+            "en": "10/1/2020",
+            "vi": "1/10/2020",
+            "enHtml": "10/1/2020",
+            "viHtml": "1/10/2020"
+          },
+          {
+            "en": "3,269.96",
+            "vi": "3.269,96",
+            "enHtml": "3,269.96",
+            "viHtml": "3.269,96"
+          },
+          {
+            "en": "120.08",
+            "vi": "120,08",
+            "enHtml": "120.08",
+            "viHtml": "120,08"
+          }
+        ],
+        [
+          {
+            "en": "11/1/2020",
+            "vi": "1/11/2020",
+            "enHtml": "11/1/2020",
+            "viHtml": "1/11/2020"
+          },
+          {
+            "en": "3,621.63",
+            "vi": "3.621,63",
+            "enHtml": "3,621.63",
+            "viHtml": "3.621,63"
+          },
+          {
+            "en": "134.70",
+            "vi": "134,70",
+            "enHtml": "134.70",
+            "viHtml": "134,70"
+          }
+        ],
+        [
+          {
+            "en": "12/1/2020",
+            "vi": "1/12/2020",
+            "enHtml": "12/1/2020",
+            "viHtml": "1/12/2020"
+          },
+          {
+            "en": "3,756.07",
+            "vi": "3.756,07",
+            "enHtml": "3,756.07",
+            "viHtml": "3.756,07"
+          },
+          {
+            "en": "141.47",
+            "vi": "141,47",
+            "enHtml": "141.47",
+            "viHtml": "141,47"
+          }
+        ],
+        [
+          {
+            "en": "1/1/2021",
+            "vi": "1/1/2021",
+            "enHtml": "1/1/2021",
+            "viHtml": "1/1/2021"
+          },
+          {
+            "en": "3,714.24",
+            "vi": "3.714,24",
+            "enHtml": "3,714.24",
+            "viHtml": "3.714,24"
+          },
+          {
+            "en": "133.59",
+            "vi": "133,59",
+            "enHtml": "133.59",
+            "viHtml": "133,59"
+          }
+        ],
+        [
+          {
+            "en": "2/1/2021",
+            "vi": "1/2/2021",
+            "enHtml": "2/1/2021",
+            "viHtml": "1/2/2021"
+          },
+          {
+            "en": "3,811.15",
+            "vi": "3.811,15",
+            "enHtml": "3,811.15",
+            "viHtml": "3.811,15"
+          },
+          {
+            "en": "134.78",
+            "vi": "134,78",
+            "enHtml": "134.78",
+            "viHtml": "134,78"
+          }
+        ],
+        [
+          {
+            "en": "3/1/2021",
+            "vi": "1/3/2021",
+            "enHtml": "3/1/2021",
+            "viHtml": "1/3/2021"
+          },
+          {
+            "en": "3,943.34",
+            "vi": "3.943,34",
+            "enHtml": "3,943.34",
+            "viHtml": "3.943,34"
+          },
+          {
+            "en": "140.45",
+            "vi": "140,45",
+            "enHtml": "140.45",
+            "viHtml": "140,45"
+          }
+        ],
+        [
+          {
+            "en": "3/12/2021",
+            "vi": "12/3/2021",
+            "enHtml": "3/12/2021",
+            "viHtml": "12/3/2021"
+          },
+          {
+            "en": "3,943.34",
+            "vi": "3.943,34",
+            "enHtml": "3,943.34",
+            "viHtml": "3.943,34"
+          },
+          {
+            "en": "140.45",
+            "vi": "140,45",
+            "enHtml": "140.45",
+            "viHtml": "140,45"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/d137c45a0267d95cc431bd6c5b9016f0c6e0b979.vi.webp",
+      "number": "13.8",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán thể hiện giá cổ phiếu Nike theo S&P 500",
+      "captionEn": "Scatter Plot of Nike Stock Price versus S&P 500"
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "Note the linear pattern of the points on the scatter plot. Because the data points generally align along a straight line, this provides an indication of a linear correlation between the price of Nike stock and the value of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"S\">S&amp;P 500</span> over this one-year time period.",
+      "vi": "Lưu ý dạng tuyến tính của các điểm trên biểu đồ phân tán. Vì các điểm dữ liệu nhìn chung nằm dọc theo một đường thẳng, điều này cho thấy có tương quan tuyến tính giữa giá cổ phiếu Nike và giá trị của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"S\">S&amp;P 500</span> trong khoảng thời gian một năm này.",
+      "enClean": "Note the linear pattern of the points on the scatter plot. Because the data points generally align along a straight line, this provides an indication of a linear correlation between the price of Nike stock and the value of the S&P 500 over this one-year time period.",
+      "viClean": "Lưu ý dạng tuyến tính của các điểm trên biểu đồ phân tán. Vì các điểm dữ liệu nhìn chung nằm dọc theo một đường thẳng, điều này cho thấy có tương quan tuyến tính giữa giá cổ phiếu Nike và giá trị của S&P 500 trong khoảng thời gian một năm này."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "The scatter plot can be generated using Excel as follows:",
+      "vi": "Có thể tạo biểu đồ phân tán bằng Excel như sau:",
+      "enClean": "The scatter plot can be generated using Excel as follows:",
+      "viClean": "Có thể tạo biểu đồ phân tán bằng Excel như sau:"
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00004\" class=\"reader-content-list\"> <li class=\"vn\">Nhập dữ liệu <em data-effect=\"italics\">x</em> vào cột A của bảng tính.</li> <li class=\"vn\">Nhập dữ liệu <em data-effect=\"italics\">y</em> vào cột B.</li> <li class=\"vn\">Dùng chuột chọn vùng dữ liệu.</li> <li class=\"vn\">Chuyển đến menu Insert và chọn biểu tượng biểu đồ phân tán, như minh họa trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Hình 13.9\">Hình 13.9</a>.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng\">Enter the <em data-effect=\"italics\">x</em>-data in column A of a spreadsheet.</li> <li class=\"eng\">Enter the <em data-effect=\"italics\">y</em>-data in column B.</li> <li class=\"eng\">Highlight the data with your mouse.</li> <li class=\"eng\">Go to the Insert menu and select the icon for a scatter plot, as shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 13.9\">Figure 13.9</a>.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Enter the <em data-effect=\"italics\">x</em>-data in column A of a spreadsheet.</li><li class=\"vn sub-vi\">Nhập dữ liệu <em data-effect=\"italics\">x</em> vào cột A của bảng tính.</li> <li class=\"eng sub-en\">Enter the <em data-effect=\"italics\">y</em>-data in column B.</li><li class=\"vn sub-vi\">Nhập dữ liệu <em data-effect=\"italics\">y</em> vào cột B.</li> <li class=\"eng sub-en\">Highlight the data with your mouse.</li><li class=\"vn sub-vi\">Dùng chuột chọn vùng dữ liệu.</li> <li class=\"eng sub-en\">Go to the Insert menu and select the icon for a scatter plot, as shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 13.9\">Figure 13.9</a>.</li><li class=\"vn sub-vi\">Chuyển đến menu Insert và chọn biểu tượng biểu đồ phân tán, như minh họa trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Hình 13.9\">Hình 13.9</a>.</li> </ol>",
+      "items": [
+        {
+          "en": "Enter the x-data in column A of a spreadsheet.",
+          "vi": "Nhập dữ liệu x vào cột A của bảng tính."
+        },
+        {
+          "en": "Enter the y-data in column B.",
+          "vi": "Nhập dữ liệu y vào cột B."
+        },
+        {
+          "en": "Highlight the data with your mouse.",
+          "vi": "Dùng chuột chọn vùng dữ liệu."
+        },
+        {
+          "en": "Go to the Insert menu and select the icon for a scatter plot, as shown in Figure 13.9.",
+          "vi": "Chuyển đến menu Insert và chọn biểu tượng biểu đồ phân tán, như minh họa trong Hình 13.9."
+        }
+      ]
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/eb9b0afce191554315fd9b05b80e44b897cbf44a.jpg",
+      "number": "13.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Menu Excel hiển thị biểu tượng biểu đồ phân tán",
+      "captionEn": "Excel Menu Showing the Scatter Plot Icon"
+    }
+  ]
+}

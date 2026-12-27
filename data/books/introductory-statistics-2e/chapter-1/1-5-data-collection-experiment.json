@@ -1,0 +1,574 @@
+{
+  "slug": "1-5-data-collection-experiment",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-1",
+  "titleVi": "1.5 Thí nghiệm thu thập dữ liệu",
+  "totalBlocks": 15,
+  "blocks": [
+    {
+      "id": "page_894d76c3-0886-409d-834a-111456f1eef3_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">1.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Data Collection Experiment</span>",
+      "vi": "<span class=\"os-number\">1.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Thí nghiệm thu thập dữ liệu</span>",
+      "enClean": "1.5 Data Collection Experiment",
+      "viClean": "1.5 Thí nghiệm thu thập dữ liệu"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Data Collection Experiment</span>",
+      "vi": "<span class=\"os-subtitle-label\">Thí nghiệm thu thập dữ liệu</span>",
+      "enClean": "Data Collection Experiment",
+      "viClean": "Thí nghiệm thu thập dữ liệu"
+    },
+    {
+      "id": "id11029318",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "element-194",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ tên:",
+      "enClean": "Names:",
+      "viClean": "Họ tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcomes",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcomes",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"><li class=\"vn\">Sinh viên sẽ thực hiện kỹ thuật lấy mẫu hệ thống.</li> <li class=\"vn\">Sinh viên sẽ lập các bảng tần suất tương đối.</li> <li class=\"vn\">Sinh viên sẽ diễn giải kết quả và những khác biệt giữa các nhóm dữ liệu khác nhau.</li></ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"><li class=\"eng\">The student will demonstrate the systematic sampling technique.</li> <li class=\"eng\">The student will construct relative frequency tables.</li> <li class=\"eng\">The student will interpret results and their differences from different data groupings.</li></ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"><li class=\"eng sub-en\">The student will demonstrate the systematic sampling technique.</li><li class=\"vn sub-vi\">Sinh viên sẽ thực hiện kỹ thuật lấy mẫu hệ thống.</li> <li class=\"eng sub-en\">The student will construct relative frequency tables.</li><li class=\"vn sub-vi\">Sinh viên sẽ lập các bảng tần suất tương đối.</li> <li class=\"eng sub-en\">The student will interpret results and their differences from different data groupings.</li><li class=\"vn sub-vi\">Sinh viên sẽ diễn giải kết quả và những khác biệt giữa các nhóm dữ liệu khác nhau.</li></ul>",
+      "items": [
+        {
+          "en": "The student will demonstrate the systematic sampling technique.",
+          "vi": "Sinh viên sẽ thực hiện kỹ thuật lấy mẫu hệ thống."
+        },
+        {
+          "en": "The student will construct relative frequency tables.",
+          "vi": "Sinh viên sẽ lập các bảng tần suất tương đối."
+        },
+        {
+          "en": "The student will interpret results and their differences from different data groupings.",
+          "vi": "Sinh viên sẽ diễn giải kết quả và những khác biệt giữa các nhóm dữ liệu khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "element-972",
+      "type": "paragraph",
+      "en": "<span data-type=\"title\">Movie Survey</span>Ask five classmates from a different class how many movies they saw at the theater last month. Do not include rented movies.",
+      "vi": "<span data-type=\"title\">Khảo sát phim</span>Hãy hỏi năm bạn học ở một lớp khác xem tháng trước họ đã xem bao nhiêu bộ phim tại rạp. Không tính phim thuê.",
+      "enClean": "Movie SurveyAsk five classmates from a different class how many movies they saw at the theater last month. Do not include rented movies.",
+      "viClean": "Khảo sát phimHãy hỏi năm bạn học ở một lớp khác xem tháng trước họ đã xem bao nhiêu bộ phim tại rạp. Không tính phim thuê."
+    },
+    {
+      "id": "list-92836987265",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-92836987265\" class=\"reader-content-list\"><li class=\"vn\">Ghi lại dữ liệu.</li> <li class=\"vn\">Trong lớp, hãy chọn ngẫu nhiên một người. Đánh dấu tên người đó trong danh sách lớp. Đếm xuống bốn tên trong danh sách lớp rồi đánh dấu tên người đó. Tiếp tục làm như vậy cho đến khi bạn đã đánh dấu 12 tên. Có thể bạn cần quay lại đầu danh sách. Với mỗi tên được đánh dấu, hãy ghi lại năm giá trị dữ liệu. Tổng cộng, bạn có 60 giá trị dữ liệu.</li> <li class=\"vn\">Với mỗi tên được đánh dấu, hãy ghi lại dữ liệu. <div class=\"os-table\" id=\"table-234986\"><table data-id=\"table-234986\" data-summary=\"empty 5x12 table for recording data\" role=\"presentation\"><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">1.18</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> </ol>",
+      "listHtmlEn": "<ol id=\"list-92836987265\" class=\"reader-content-list\"><li class=\"eng\">Record the data.</li> <li class=\"eng\">In class, randomly pick one person. On the class list, mark that person’s name. Move down four names on the class list. Mark that person’s name. Continue doing this until you have marked 12 names. You may need to go back to the start of the list. For each marked name record the five data values. You now have a total of 60 data values.</li> <li>For each name marked, record the data. <div class=\"os-table\" id=\"table-234986\"><table data-id=\"table-234986\" data-summary=\"empty 5x12 table for recording data\" role=\"presentation\"><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">1.18</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-92836987265\" class=\"reader-content-list\"><li class=\"eng sub-en\">Record the data.</li> <li class=\"vn sub-vi\">Ghi lại dữ liệu.</li> <li class=\"eng sub-en\">In class, randomly pick one person. On the class list, mark that person’s name. Move down four names on the class list. Mark that person’s name. Continue doing this until you have marked 12 names. You may need to go back to the start of the list. For each marked name record the five data values. You now have a total of 60 data values.</li> <li class=\"vn sub-vi\">Trong lớp, hãy chọn ngẫu nhiên một người. Đánh dấu tên người đó trong danh sách lớp. Đếm xuống bốn tên trong danh sách lớp rồi đánh dấu tên người đó. Tiếp tục làm như vậy cho đến khi bạn đã đánh dấu 12 tên. Có thể bạn cần quay lại đầu danh sách. Với mỗi tên được đánh dấu, hãy ghi lại năm giá trị dữ liệu. Tổng cộng, bạn có 60 giá trị dữ liệu.</li> <li class=\"eng sub-en\">For each name marked, record the data. <div class=\"os-table\" id=\"table-234986\"><table data-id=\"table-234986\" data-summary=\"empty 5x12 table for recording data\" role=\"presentation\"><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">1.18</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> <li class=\"vn sub-vi\">Với mỗi tên được đánh dấu, hãy ghi lại dữ liệu. <div class=\"os-table\" id=\"table-234986\"><table data-id=\"table-234986\" data-summary=\"empty 5x12 table for recording data\" role=\"presentation\"><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">1.18</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li></ol>",
+      "items": [
+        {
+          "en": "Record the data.",
+          "vi": "Ghi lại dữ liệu."
+        },
+        {
+          "en": "In class, randomly pick one person. On the class list, mark that person’s name. Move down four names on the class list. Mark that person’s name. Continue doing this until you have marked 12 names. You may need to go back to the start of the list. For each marked name record the five data values. You now have a total of 60 data values.",
+          "vi": "Trong lớp, hãy chọn ngẫu nhiên một người. Đánh dấu tên người đó trong danh sách lớp. Đếm xuống bốn tên trong danh sách lớp rồi đánh dấu tên người đó. Tiếp tục làm như vậy cho đến khi bạn đã đánh dấu 12 tên. Có thể bạn cần quay lại đầu danh sách. Với mỗi tên được đánh dấu, hãy ghi lại năm giá trị dữ liệu. Tổng cộng, bạn có 60 giá trị dữ liệu."
+        },
+        {
+          "en": "For each name marked, record the data. Table 1.18",
+          "vi": "Với mỗi tên được đánh dấu, hãy ghi lại dữ liệu. Bảng 1.18"
+        }
+      ]
+    },
+    {
+      "id": "element-6",
+      "type": "paragraph",
+      "en": "<span data-type=\"title\">Order the Data</span>Complete the two relative frequency tables below using your class data.",
+      "vi": "<span data-type=\"title\">Sắp xếp dữ liệu</span>Hoàn thành hai bảng tần suất tương đối dưới đây bằng dữ liệu của lớp bạn.",
+      "enClean": "Order the DataComplete the two relative frequency tables below using your class data.",
+      "viClean": "Sắp xếp dữ liệuHoàn thành hai bảng tần suất tương đối dưới đây bằng dữ liệu của lớp bạn."
+    },
+    {
+      "id": "id9610791234",
+      "type": "table",
+      "number": "1.19",
+      "numberVi": "Bảng 1.19",
+      "numberEn": "Table 1.19",
+      "titleVi": "Tần số của số phim đã xem",
+      "titleEn": "Frequency of Number of Movies Viewed",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"id9610791234\" data-summary=\"This table provides a blank template for recording the results of the previously conducted survey. The first column contains the exact number of movies watched, the second column contains the frequency, the third column contains the relative frequency, and the fourth column contains the cumulative relative frequency. Only the first column is completed.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Số phim</th> <th scope=\"col\" class=\"vn\">Tần số</th> <th scope=\"col\" class=\"vn\">Tần suất tương đối</th> <th scope=\"col\" class=\"vn\">Tần suất tương đối tích lũy</th> </tr> </thead><tbody> <tr> <td class=\"vn\"><span data-type=\"emphasis\" class=\"normal\" data-effect=\"normal\">0</span></td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">1</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">2</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">3</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">4</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">5</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">6</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">7+</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"id9610791234\" data-summary=\"This table provides a blank template for recording the results of the previously conducted survey. The first column contains the exact number of movies watched, the second column contains the frequency, the third column contains the relative frequency, and the fourth column contains the cumulative relative frequency. Only the first column is completed.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Number of Movies</th> <th scope=\"col\" class=\"eng\">Frequency</th> <th scope=\"col\" class=\"eng\">Relative Frequency</th> <th scope=\"col\" class=\"eng\">Cumulative Relative Frequency</th> </tr> </thead><tbody> <tr> <td class=\"eng\"><span data-type=\"emphasis\" class=\"normal\" data-effect=\"normal\">0</span></td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">1</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">2</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">3</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">4</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">5</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">6</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">7+</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"id9610791234\" data-summary=\"This table provides a blank template for recording the results of the previously conducted survey. The first column contains the exact number of movies watched, the second column contains the frequency, the third column contains the relative frequency, and the fourth column contains the cumulative relative frequency. Only the first column is completed.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Số phim</div><div class=\"th-en\">Number of Movies</div></th> <th><div class=\"th-vi\">Tần số</div><div class=\"th-en\">Frequency</div></th> <th><div class=\"th-vi\">Tần suất tương đối</div><div class=\"th-en\">Relative Frequency</div></th> <th><div class=\"th-vi\">Tần suất tương đối tích lũy</div><div class=\"th-en\">Cumulative Relative Frequency</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\"><span data-type=\"emphasis\" class=\"normal\" data-effect=\"normal\">0</span></div><div class=\"cell-en\"><span data-type=\"emphasis\" class=\"normal\" data-effect=\"normal\">0</span></div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">7+</div><div class=\"cell-en\">7+</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Number of Movies",
+          "vi": "Số phim",
+          "enHtml": "Number of Movies",
+          "viHtml": "Số phim"
+        },
+        {
+          "en": "Frequency",
+          "vi": "Tần số",
+          "enHtml": "Frequency",
+          "viHtml": "Tần số"
+        },
+        {
+          "en": "Relative Frequency",
+          "vi": "Tần suất tương đối",
+          "enHtml": "Relative Frequency",
+          "viHtml": "Tần suất tương đối"
+        },
+        {
+          "en": "Cumulative Relative Frequency",
+          "vi": "Tần suất tương đối tích lũy",
+          "enHtml": "Cumulative Relative Frequency",
+          "viHtml": "Tần suất tương đối tích lũy"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "<span data-type=\"emphasis\" class=\"normal\" data-effect=\"normal\">0</span>",
+            "viHtml": "<span data-type=\"emphasis\" class=\"normal\" data-effect=\"normal\">0</span>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "7+",
+            "vi": "7+",
+            "enHtml": "7+",
+            "viHtml": "7+"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "id10778923248",
+      "type": "table",
+      "number": "1.20",
+      "numberVi": "Bảng 1.20",
+      "numberEn": "Table 1.20",
+      "titleVi": "Tần số của số phim đã xem",
+      "titleEn": "Frequency of Number of Movies Viewed",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"id10778923248\" data-summary=\"Similar to the previous table, this is a blank template for recording the results of the previously conducted survey. The first column presents a range of number of movies watched, the second column contains the frequency, the third column contains the relative frequency, and the fourth column contains the cumulative relative frequency. Only the first column is completed.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Số phim</th> <th scope=\"col\" class=\"vn\">Tần số</th> <th scope=\"col\" class=\"vn\">Tần suất tương đối</th> <th scope=\"col\" class=\"vn\">Tần suất tương đối tích lũy</th> </tr> </thead><tbody> <tr> <td class=\"vn\">0–1</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">2–3</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">4–5</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">6–7+</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"id10778923248\" data-summary=\"Similar to the previous table, this is a blank template for recording the results of the previously conducted survey. The first column presents a range of number of movies watched, the second column contains the frequency, the third column contains the relative frequency, and the fourth column contains the cumulative relative frequency. Only the first column is completed.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Number of Movies</th> <th scope=\"col\" class=\"eng\">Frequency</th> <th scope=\"col\" class=\"eng\">Relative Frequency</th> <th scope=\"col\" class=\"eng\">Cumulative Relative Frequency</th> </tr> </thead><tbody> <tr> <td class=\"eng\">0–1</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">2–3</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">4–5</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">6–7+</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"id10778923248\" data-summary=\"Similar to the previous table, this is a blank template for recording the results of the previously conducted survey. The first column presents a range of number of movies watched, the second column contains the frequency, the third column contains the relative frequency, and the fourth column contains the cumulative relative frequency. Only the first column is completed.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Số phim</div><div class=\"th-en\">Number of Movies</div></th> <th><div class=\"th-vi\">Tần số</div><div class=\"th-en\">Frequency</div></th> <th><div class=\"th-vi\">Tần suất tương đối</div><div class=\"th-en\">Relative Frequency</div></th> <th><div class=\"th-vi\">Tần suất tương đối tích lũy</div><div class=\"th-en\">Cumulative Relative Frequency</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">0–1</div><div class=\"cell-en\">0–1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">2–3</div><div class=\"cell-en\">2–3</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">4–5</div><div class=\"cell-en\">4–5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">6–7+</div><div class=\"cell-en\">6–7+</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Number of Movies",
+          "vi": "Số phim",
+          "enHtml": "Number of Movies",
+          "viHtml": "Số phim"
+        },
+        {
+          "en": "Frequency",
+          "vi": "Tần số",
+          "enHtml": "Frequency",
+          "viHtml": "Tần số"
+        },
+        {
+          "en": "Relative Frequency",
+          "vi": "Tần suất tương đối",
+          "enHtml": "Relative Frequency",
+          "viHtml": "Tần suất tương đối"
+        },
+        {
+          "en": "Cumulative Relative Frequency",
+          "vi": "Tần suất tương đối tích lũy",
+          "enHtml": "Cumulative Relative Frequency",
+          "viHtml": "Tần suất tương đối tích lũy"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "0–1",
+            "vi": "0–1",
+            "enHtml": "0–1",
+            "viHtml": "0–1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "2–3",
+            "vi": "2–3",
+            "enHtml": "2–3",
+            "viHtml": "2–3"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "4–5",
+            "vi": "4–5",
+            "enHtml": "4–5",
+            "viHtml": "4–5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "6–7+",
+            "vi": "6–7+",
+            "enHtml": "6–7+",
+            "viHtml": "6–7+"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "list-2349875",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-2349875\" class=\"reader-content-list\"> <li class=\"vn\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị không lớn hơn hai. Bạn đã dùng bảng nào và vì sao?</li> <li class=\"vn\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị không lớn hơn ba. Bạn đã dùng bảng nào và vì sao?</li> <li class=\"vn\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị lớn hơn hai. Bạn đã dùng bảng nào và vì sao?</li> <li class=\"vn\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị lớn hơn ba. Bạn đã dùng bảng nào và vì sao?</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-2349875\" class=\"reader-content-list\"> <li class=\"eng\">Using the tables, find the percent of data that is at most two. Which table did you use and why?</li> <li class=\"eng\">Using the tables, find the percent of data that is at most three. Which table did you use and why?</li> <li class=\"eng\">Using the tables, find the percent of data that is more than two. Which table did you use and why?</li> <li class=\"eng\">Using the tables, find the percent of data that is more than three. Which table did you use and why?</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-2349875\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Using the tables, find the percent of data that is at most two. Which table did you use and why?</li><li class=\"vn sub-vi\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị không lớn hơn hai. Bạn đã dùng bảng nào và vì sao?</li> <li class=\"eng sub-en\">Using the tables, find the percent of data that is at most three. Which table did you use and why?</li><li class=\"vn sub-vi\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị không lớn hơn ba. Bạn đã dùng bảng nào và vì sao?</li> <li class=\"eng sub-en\">Using the tables, find the percent of data that is more than two. Which table did you use and why?</li><li class=\"vn sub-vi\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị lớn hơn hai. Bạn đã dùng bảng nào và vì sao?</li> <li class=\"eng sub-en\">Using the tables, find the percent of data that is more than three. Which table did you use and why?</li><li class=\"vn sub-vi\">Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị lớn hơn ba. Bạn đã dùng bảng nào và vì sao?</li> </ol>",
+      "items": [
+        {
+          "en": "Using the tables, find the percent of data that is at most two. Which table did you use and why?",
+          "vi": "Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị không lớn hơn hai. Bạn đã dùng bảng nào và vì sao?"
+        },
+        {
+          "en": "Using the tables, find the percent of data that is at most three. Which table did you use and why?",
+          "vi": "Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị không lớn hơn ba. Bạn đã dùng bảng nào và vì sao?"
+        },
+        {
+          "en": "Using the tables, find the percent of data that is more than two. Which table did you use and why?",
+          "vi": "Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị lớn hơn hai. Bạn đã dùng bảng nào và vì sao?"
+        },
+        {
+          "en": "Using the tables, find the percent of data that is more than three. Which table did you use and why?",
+          "vi": "Dựa vào các bảng, hãy tìm tỷ lệ phần trăm dữ liệu có giá trị lớn hơn ba. Bạn đã dùng bảng nào và vì sao?"
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li class=\"vn\">Có bảng nào “chính xác hơn” bảng còn lại không? Giải thích vì sao.</li> <li class=\"vn\">Nhìn chung, bạn có thể phân nhóm dữ liệu theo cách khác như thế nào? Có ưu điểm nào ở một trong hai cách phân nhóm dữ liệu không?</li> <li class=\"vn\">Nếu có chuyển đổi giữa các bảng khi trả lời câu hỏi trên, vì sao bạn lại làm như vậy?</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li class=\"eng\">Is one of the tables “more correct” than the other? Why or why not?</li> <li class=\"eng\">In general, how could you group the data differently? Are there any advantages to either way of grouping the data?</li> <li class=\"eng\">Why did you switch between tables, if you did, when answering the question above?</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li class=\"eng sub-en\">Is one of the tables “more correct” than the other? Why or why not?</li><li class=\"vn sub-vi\">Có bảng nào “chính xác hơn” bảng còn lại không? Giải thích vì sao.</li> <li class=\"eng sub-en\">In general, how could you group the data differently? Are there any advantages to either way of grouping the data?</li><li class=\"vn sub-vi\">Nhìn chung, bạn có thể phân nhóm dữ liệu theo cách khác như thế nào? Có ưu điểm nào ở một trong hai cách phân nhóm dữ liệu không?</li> <li class=\"eng sub-en\">Why did you switch between tables, if you did, when answering the question above?</li><li class=\"vn sub-vi\">Nếu có chuyển đổi giữa các bảng khi trả lời câu hỏi trên, vì sao bạn lại làm như vậy?</li> </ol>",
+      "items": [
+        {
+          "en": "Is one of the tables “more correct” than the other? Why or why not?",
+          "vi": "Có bảng nào “chính xác hơn” bảng còn lại không? Giải thích vì sao."
+        },
+        {
+          "en": "In general, how could you group the data differently? Are there any advantages to either way of grouping the data?",
+          "vi": "Nhìn chung, bạn có thể phân nhóm dữ liệu theo cách khác như thế nào? Có ưu điểm nào ở một trong hai cách phân nhóm dữ liệu không?"
+        },
+        {
+          "en": "Why did you switch between tables, if you did, when answering the question above?",
+          "vi": "Nếu có chuyển đổi giữa các bảng khi trả lời câu hỏi trên, vì sao bạn lại làm như vậy?"
+        }
+      ]
+    }
+  ]
+}

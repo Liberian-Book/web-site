@@ -1,0 +1,850 @@
+{
+  "slug": "13-5-probability-distributions",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-13",
+  "titleVi": "13.5 Phân phối xác suất",
+  "totalBlocks": 37,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">13.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Probability Distributions</span>",
+      "vi": "<span class=\"os-number\">13.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối xác suất</span>",
+      "enClean": "13.5 Probability Distributions",
+      "viClean": "13.5 Phân phối xác suất"
+    },
+    {
+      "id": "page_14b7afbe-82b8-444d-987c-4c240f340438_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Probability Distributions</span>",
+      "vi": "<span class=\"os-number\">13.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối xác suất</span>",
+      "enClean": "13.5 Probability Distributions",
+      "viClean": "13.5 Phân phối xác suất"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate portfolio weights in an investment.",
+          "vi": "Tính tỷ trọng danh mục đầu tư trong một khoản đầu tư."
+        },
+        {
+          "en": "Calculate and interpret the expected values.",
+          "vi": "Tính toán và diễn giải các giá trị kỳ vọng."
+        },
+        {
+          "en": "Apply the normal distribution to characterize average and standard deviation in financial contexts.",
+          "vi": "Áp dụng phân phối chuẩn để mô tả giá trị trung bình và độ lệch chuẩn trong bối cảnh tài chính."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculate Portfolio Weights",
+      "vi": "Tính tỷ trọng danh mục đầu tư",
+      "enClean": "Calculate Portfolio Weights",
+      "viClean": "Tính tỷ trọng danh mục đầu tư"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "In many financial analyses, the <strong>weightings</strong> by asset category in a <span data-type=\"term\" id=\"term-00001\" group-by=\"p\">portfolio</span> are a key index used to assess if the portfolio is meeting allocation metrics. For example, an investor approaching retirement age may wish to shift assets in a portfolio to more conservative and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"l\">lower-volatility investments</span>. Weightings can be calculated in several different ways—for example, based on individual stocks in a portfolio or on various sectors in a portfolio. Weightings can also be calculated based on number of shares or the value of shares of a stock.",
+      "vi": "Trong nhiều phân tích tài chính, <strong>tỷ trọng</strong> theo loại tài sản trong <span data-type=\"term\" id=\"term-00001\" group-by=\"p\">danh mục đầu tư</span> là một chỉ số quan trọng được sử dụng để đánh giá danh mục đầu tư có đáp ứng các tiêu chí phân bổ hay không. Ví dụ, nhà đầu tư sắp đến tuổi nghỉ hưu có thể muốn chuyển dịch tài sản trong danh mục đầu tư sang các khoản <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"l\">đầu tư có mức biến động thấp hơn</span> và thận trọng hơn. Tỷ trọng có thể được tính theo nhiều cách khác nhau, chẳng hạn dựa trên từng cổ phiếu riêng lẻ hoặc các ngành khác nhau trong danh mục đầu tư. Tỷ trọng cũng có thể được tính dựa trên số lượng cổ phiếu hoặc giá trị cổ phiếu.",
+      "enClean": "In many financial analyses, the weightings by asset category in a portfolio are a key index used to assess if the portfolio is meeting allocation metrics. For example, an investor approaching retirement age may wish to shift assets in a portfolio to more conservative and lower-volatility investments. Weightings can be calculated in several different ways—for example, based on individual stocks in a portfolio or on various sectors in a portfolio. Weightings can also be calculated based on number of shares or the value of shares of a stock.",
+      "viClean": "Trong nhiều phân tích tài chính, tỷ trọng theo loại tài sản trong danh mục đầu tư là một chỉ số quan trọng được sử dụng để đánh giá danh mục đầu tư có đáp ứng các tiêu chí phân bổ hay không. Ví dụ, nhà đầu tư sắp đến tuổi nghỉ hưu có thể muốn chuyển dịch tài sản trong danh mục đầu tư sang các khoản đầu tư có mức biến động thấp hơn và thận trọng hơn. Tỷ trọng có thể được tính theo nhiều cách khác nhau, chẳng hạn dựa trên từng cổ phiếu riêng lẻ hoặc các ngành khác nhau trong danh mục đầu tư. Tỷ trọng cũng có thể được tính dựa trên số lượng cổ phiếu hoặc giá trị cổ phiếu."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "To calculate a weighting in a portfolio based on value, take the value of the particular investment and divide it by the total value of the overall portfolio. As an example, consider an individual’s retirement account for which the desired portfolio weighting is determined to be 40% stocks, 50% bonds, and 10% cash equivalents. <a href=\"../chapter-13/13-5-probability-distributions.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 13.7\">Table 13.7</a> shows the current assets in the individual’s portfolio, broken out according to stocks, bonds, and cash equivalents.",
+      "vi": "Để tính tỷ trọng trong danh mục đầu tư dựa trên giá trị, lấy giá trị của khoản đầu tư cụ thể chia cho tổng giá trị của toàn bộ danh mục đầu tư. Ví dụ, hãy xét tài khoản hưu trí của một cá nhân có tỷ trọng danh mục đầu tư mục tiêu được xác định là 40% cổ phiếu, 50% trái phiếu và 10% các khoản tương đương tiền. <a href=\"../chapter-13/13-5-probability-distributions.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.7\">Bảng 13.7</a> trình bày các tài sản hiện có trong danh mục đầu tư của cá nhân đó, được phân loại thành cổ phiếu, trái phiếu và các khoản tương đương tiền.",
+      "enClean": "To calculate a weighting in a portfolio based on value, take the value of the particular investment and divide it by the total value of the overall portfolio. As an example, consider an individual’s retirement account for which the desired portfolio weighting is determined to be 40% stocks, 50% bonds, and 10% cash equivalents. Table 13.7 shows the current assets in the individual’s portfolio, broken out according to stocks, bonds, and cash equivalents.",
+      "viClean": "Để tính tỷ trọng trong danh mục đầu tư dựa trên giá trị, lấy giá trị của khoản đầu tư cụ thể chia cho tổng giá trị của toàn bộ danh mục đầu tư. Ví dụ, hãy xét tài khoản hưu trí của một cá nhân có tỷ trọng danh mục đầu tư mục tiêu được xác định là 40% cổ phiếu, 50% trái phiếu và 10% các khoản tương đương tiền. Bảng 13.7 trình bày các tài sản hiện có trong danh mục đầu tư của cá nhân đó, được phân loại thành cổ phiếu, trái phiếu và các khoản tương đương tiền."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "13.7",
+      "numberVi": "Bảng 13.7",
+      "numberEn": "Table 13.7",
+      "titleVi": "Tài sản trong danh mục đầu tư gồm cổ phiếu, trái phiếu và các khoản tương đương tiền",
+      "titleEn": "Portfolio Assets in Stocks, Bonds, and Cash Equivalents",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tài sản</th> <th class=\"vn\" data-align=\"right\" scope=\"col\">Giá trị (USD)</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Cổ phiếu A</td> <td class=\"vn\" data-align=\"right\">134.000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Cổ phiếu B</td> <td class=\"vn\" data-align=\"right\">172.000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Trái phiếu C</td> <td class=\"vn\" data-align=\"right\">38.000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Trái phiếu D</td> <td class=\"vn\" data-align=\"right\">102.000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Trái phiếu E</td> <td class=\"vn\" data-align=\"right\">96.000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tiền mặt trong chứng chỉ tiền gửi (CD)</td> <td class=\"vn\" data-align=\"right\">35.700</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tiền mặt trong tài khoản tiết kiệm</td> <td class=\"vn\" data-align=\"right\">22.500</td> </tr> <tr> <td class=\"vn\" data-align=\"center\"><strong>Tổng giá trị</strong></td> <td class=\"vn\" data-align=\"right\"><strong>600.200</strong></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Asset</th> <th class=\"eng\" data-align=\"right\" scope=\"col\">Value ($)</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Stock A</td> <td class=\"eng\" data-align=\"right\">134,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Stock B</td> <td class=\"eng\" data-align=\"right\">172,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Bond C</td> <td class=\"eng\" data-align=\"right\">38,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Bond D</td> <td class=\"eng\" data-align=\"right\">102,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Bond E</td> <td class=\"eng\" data-align=\"right\">96,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Cash in CDs</td> <td class=\"eng\" data-align=\"right\">35,700</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Cash in savings</td> <td class=\"eng\" data-align=\"right\">22,500</td> </tr> <tr> <td class=\"eng\" data-align=\"center\"><strong>Total Value</strong></td> <td class=\"eng\" data-align=\"right\"><strong>600,200</strong></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Tài sản</div><div class=\"th-en\">Asset</div></th> <th><div class=\"th-vi\">Giá trị (USD)</div><div class=\"th-en\">Value ($)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Cổ phiếu A</div><div class=\"cell-en\">Stock A</div></td> <td><div class=\"cell-vi\">134.000</div><div class=\"cell-en\">134,000</div></td> </tr> <tr> <td><div class=\"cell-vi\">Cổ phiếu B</div><div class=\"cell-en\">Stock B</div></td> <td><div class=\"cell-vi\">172.000</div><div class=\"cell-en\">172,000</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trái phiếu C</div><div class=\"cell-en\">Bond C</div></td> <td><div class=\"cell-vi\">38.000</div><div class=\"cell-en\">38,000</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trái phiếu D</div><div class=\"cell-en\">Bond D</div></td> <td><div class=\"cell-vi\">102.000</div><div class=\"cell-en\">102,000</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trái phiếu E</div><div class=\"cell-en\">Bond E</div></td> <td><div class=\"cell-vi\">96.000</div><div class=\"cell-en\">96,000</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tiền mặt trong chứng chỉ tiền gửi (CD)</div><div class=\"cell-en\">Cash in CDs</div></td> <td><div class=\"cell-vi\">35.700</div><div class=\"cell-en\">35,700</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tiền mặt trong tài khoản tiết kiệm</div><div class=\"cell-en\">Cash in savings</div></td> <td><div class=\"cell-vi\">22.500</div><div class=\"cell-en\">22,500</div></td> </tr> <tr> <td><div class=\"cell-vi\"><strong>Tổng giá trị</strong></div><div class=\"cell-en\"><strong>Total Value</strong></div></td> <td><div class=\"cell-vi\"><strong>600.200</strong></div><div class=\"cell-en\"><strong>600,200</strong></div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Asset",
+          "vi": "Tài sản",
+          "enHtml": "Asset",
+          "viHtml": "Tài sản"
+        },
+        {
+          "en": "Value ($)",
+          "vi": "Giá trị (USD)",
+          "enHtml": "Value ($)",
+          "viHtml": "Giá trị ($)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Stock A",
+            "vi": "Cổ phiếu A",
+            "enHtml": "Stock A",
+            "viHtml": "Cổ phiếu A"
+          },
+          {
+            "en": "134,000",
+            "vi": "134.000",
+            "enHtml": "134,000",
+            "viHtml": "134.000"
+          }
+        ],
+        [
+          {
+            "en": "Stock B",
+            "vi": "Cổ phiếu B",
+            "enHtml": "Stock B",
+            "viHtml": "Cổ phiếu B"
+          },
+          {
+            "en": "172,000",
+            "vi": "172.000",
+            "enHtml": "172,000",
+            "viHtml": "172.000"
+          }
+        ],
+        [
+          {
+            "en": "Bond C",
+            "vi": "Trái phiếu C",
+            "enHtml": "Bond C",
+            "viHtml": "Trái phiếu C"
+          },
+          {
+            "en": "38,000",
+            "vi": "38.000",
+            "enHtml": "38,000",
+            "viHtml": "38.000"
+          }
+        ],
+        [
+          {
+            "en": "Bond D",
+            "vi": "Trái phiếu D",
+            "enHtml": "Bond D",
+            "viHtml": "Trái phiếu D"
+          },
+          {
+            "en": "102,000",
+            "vi": "102.000",
+            "enHtml": "102,000",
+            "viHtml": "102.000"
+          }
+        ],
+        [
+          {
+            "en": "Bond E",
+            "vi": "Trái phiếu E",
+            "enHtml": "Bond E",
+            "viHtml": "Trái phiếu E"
+          },
+          {
+            "en": "96,000",
+            "vi": "96.000",
+            "enHtml": "96,000",
+            "viHtml": "96.000"
+          }
+        ],
+        [
+          {
+            "en": "Cash in CDs",
+            "vi": "Tiền mặt trong chứng chỉ tiền gửi (CD)",
+            "enHtml": "Cash in CDs",
+            "viHtml": "Tiền mặt trong chứng chỉ tiền gửi (CD)"
+          },
+          {
+            "en": "35,700",
+            "vi": "35.700",
+            "enHtml": "35,700",
+            "viHtml": "35.700"
+          }
+        ],
+        [
+          {
+            "en": "Cash in savings",
+            "vi": "Tiền mặt trong tài khoản tiết kiệm",
+            "enHtml": "Cash in savings",
+            "viHtml": "Tiền mặt trong tài khoản tiết kiệm"
+          },
+          {
+            "en": "22,500",
+            "vi": "22.500",
+            "enHtml": "22,500",
+            "viHtml": "22.500"
+          }
+        ],
+        [
+          {
+            "en": "Total Value",
+            "vi": "Tổng giá trị",
+            "enHtml": "<strong>Total Value</strong>",
+            "viHtml": "<strong>Tổng giá trị</strong>"
+          },
+          {
+            "en": "600,200",
+            "vi": "600.200",
+            "enHtml": "<strong>600,200</strong>",
+            "viHtml": "<strong>600.200</strong>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "To determine the weighting in this portfolio for stocks, bonds, and cash, take the total value for each category and divide it by the total value of the entire portfolio. These results are summarized in <a href=\"../chapter-13/13-5-probability-distributions.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 13.8\">Table 13.8</a>. Notice that the portfolio weightings shown in the table do not match the target, or desired, allocation weightings of 40% stocks, 50% bonds, and 10% cash equivalents.",
+      "vi": "Để xác định tỷ trọng cổ phiếu, trái phiếu và tiền mặt trong danh mục đầu tư này, hãy lấy tổng giá trị của từng nhóm và chia cho tổng giá trị của toàn bộ danh mục đầu tư. Các kết quả được tóm tắt trong <a href=\"../chapter-13/13-5-probability-distributions.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.8\">Bảng 13.8</a>. Lưu ý rằng các tỷ trọng danh mục đầu tư trong bảng không khớp với tỷ trọng phân bổ mục tiêu, hay mong muốn, là 40% cổ phiếu, 50% trái phiếu và 10% các khoản tương đương tiền.",
+      "enClean": "To determine the weighting in this portfolio for stocks, bonds, and cash, take the total value for each category and divide it by the total value of the entire portfolio. These results are summarized in Table 13.8. Notice that the portfolio weightings shown in the table do not match the target, or desired, allocation weightings of 40% stocks, 50% bonds, and 10% cash equivalents.",
+      "viClean": "Để xác định tỷ trọng cổ phiếu, trái phiếu và tiền mặt trong danh mục đầu tư này, hãy lấy tổng giá trị của từng nhóm và chia cho tổng giá trị của toàn bộ danh mục đầu tư. Các kết quả được tóm tắt trong Bảng 13.8. Lưu ý rằng các tỷ trọng danh mục đầu tư trong bảng không khớp với tỷ trọng phân bổ mục tiêu, hay mong muốn, là 40% cổ phiếu, 50% trái phiếu và 10% các khoản tương đương tiền."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "13.8",
+      "numberVi": "Bảng 13.8",
+      "numberEn": "Table 13.8",
+      "titleVi": "Tỷ trọng danh mục đầu tư của cổ phiếu, trái phiếu và các khoản tương đương tiền",
+      "titleEn": "Portfolio Weightings for Stocks, Bonds, and Cash Equivalents",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhóm tài sản</th> <th class=\"vn\" data-align=\"right\" scope=\"col\">Giá trị của nhóm (USD)</th> <th class=\"vn\" data-align=\"right\" scope=\"col\">Tỷ trọng danh mục đầu tư</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Cổ phiếu</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>306.000</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,51</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Trái phiếu</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>236.000</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,39</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tiền mặt</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>58.200</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58.200</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,10</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\"><strong>Tổng giá trị</strong></td> <td class=\"vn\" data-align=\"right\"><strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600.200</mn></mrow></math></strong></td> <td class=\"vn\" data-align=\"right\">&nbsp;</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Asset Category</th> <th class=\"eng\" data-align=\"right\" scope=\"col\">Category Value ($)</th> <th class=\"eng\" data-align=\"right\" scope=\"col\">Portfolio Weighting</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Stocks</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>306,000</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.51</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Bonds</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>236,000</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.39</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Cash</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>58,200</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58,200</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.10</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\"><strong>Total Value</strong></td> <td class=\"eng\" data-align=\"right\"><strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600,200</mn></mrow></math></strong></td> <td class=\"eng\" data-align=\"right\">&nbsp;</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Nhóm tài sản</div><div class=\"th-en\">Asset Category</div></th> <th><div class=\"th-vi\">Giá trị của nhóm (USD)</div><div class=\"th-en\">Category Value ($)</div></th> <th><div class=\"th-vi\">Tỷ trọng danh mục đầu tư</div><div class=\"th-en\">Portfolio Weighting</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Cổ phiếu</div><div class=\"cell-en\">Stocks</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>306.000</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>306,000</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,51</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.51</mn></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Trái phiếu</div><div class=\"cell-en\">Bonds</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>236.000</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>236,000</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,39</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.39</mn></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Tiền mặt</div><div class=\"cell-en\">Cash</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>58.200</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>58,200</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58.200</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,10</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58,200</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.10</mn></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\"><strong>Tổng giá trị</strong></div><div class=\"cell-en\"><strong>Total Value</strong></div></td> <td><div class=\"cell-vi\"><strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600.200</mn></mrow></math></strong></div><div class=\"cell-en\"><strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600,200</mn></mrow></math></strong></div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Asset Category",
+          "vi": "Nhóm tài sản",
+          "enHtml": "Asset Category",
+          "viHtml": "Nhóm tài sản"
+        },
+        {
+          "en": "Category Value ($)",
+          "vi": "Giá trị của nhóm (USD)",
+          "enHtml": "Category Value ($)",
+          "viHtml": "Giá trị danh mục ($)"
+        },
+        {
+          "en": "Portfolio Weighting",
+          "vi": "Tỷ trọng danh mục đầu tư",
+          "enHtml": "Portfolio Weighting",
+          "viHtml": "Tỷ trọng danh mục đầu tư"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Stocks",
+            "vi": "Cổ phiếu",
+            "enHtml": "Stocks",
+            "viHtml": "Cổ phiếu"
+          },
+          {
+            "en": "306,000",
+            "vi": "306.000",
+            "enHtml": "<math display=\"inline\"><mrow><mn>306,000</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>306.000</mn></mrow></math>"
+          },
+          {
+            "en": "306,000600,200=0.51",
+            "vi": "306.000600.200=0,51",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>306,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.51</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>306.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,51</mn></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Bonds",
+            "vi": "Trái phiếu",
+            "enHtml": "Bonds",
+            "viHtml": "Trái phiếu"
+          },
+          {
+            "en": "236,000",
+            "vi": "236.000",
+            "enHtml": "<math display=\"inline\"><mrow><mn>236,000</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>236.000</mn></mrow></math>"
+          },
+          {
+            "en": "236,000600,200=0.39",
+            "vi": "236.000600.200=0,39",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>236,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.39</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>236.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,39</mn></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Cash",
+            "vi": "Tiền mặt",
+            "enHtml": "Cash",
+            "viHtml": "Tiền mặt"
+          },
+          {
+            "en": "58,200",
+            "vi": "58.200",
+            "enHtml": "<math display=\"inline\"><mrow><mn>58,200</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>58.200</mn></mrow></math>"
+          },
+          {
+            "en": "58,200600,200=0.10",
+            "vi": "58.200600.200=0,10",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>58,200</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.10</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>58.200</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,10</mn></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Total Value",
+            "vi": "Tổng giá trị",
+            "enHtml": "<strong>Total Value</strong>",
+            "viHtml": "<strong>Tổng giá trị</strong>"
+          },
+          {
+            "en": "600,200",
+            "vi": "600.200",
+            "enHtml": "<strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600,200</mn></mrow></math></strong>",
+            "viHtml": "<strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600.200</mn></mrow></math></strong>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Portfolio rebalancing is a process whereby the investor buys or sells assets to achieve the desired portfolio weightings. In this example, the investor could sell approximately 10% of the stock assets and purchase bonds with the proceeds to align the asset categories to the desired portfolio weightings.",
+      "vi": "Tái cân bằng danh mục đầu tư là quá trình nhà đầu tư mua hoặc bán tài sản để đạt được tỷ trọng danh mục đầu tư mong muốn. Trong ví dụ này, nhà đầu tư có thể bán khoảng 10% tài sản là cổ phiếu và dùng số tiền thu được để mua trái phiếu, qua đó điều chỉnh các nhóm tài sản về tỷ trọng mong muốn.",
+      "enClean": "Portfolio rebalancing is a process whereby the investor buys or sells assets to achieve the desired portfolio weightings. In this example, the investor could sell approximately 10% of the stock assets and purchase bonds with the proceeds to align the asset categories to the desired portfolio weightings.",
+      "viClean": "Tái cân bằng danh mục đầu tư là quá trình nhà đầu tư mua hoặc bán tài sản để đạt được tỷ trọng danh mục đầu tư mong muốn. Trong ví dụ này, nhà đầu tư có thể bán khoảng 10% tài sản là cổ phiếu và dùng số tiền thu được để mua trái phiếu, qua đó điều chỉnh các nhóm tài sản về tỷ trọng mong muốn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculate and Interpret Expected Values",
+      "vi": "Tính toán và diễn giải giá trị kỳ vọng",
+      "enClean": "Calculate and Interpret Expected Values",
+      "viClean": "Tính toán và diễn giải giá trị kỳ vọng"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00003\" group-by=\"p\">probability distribution</span> is a mathematical function that assigns probabilities to various outcomes. For example, we can assign a probability to the outcome of a certain stock increasing in value or decreasing in value. One application of a probability distribution function is determining <span data-type=\"term\" id=\"term-00004\" group-by=\"e\">expected value</span>.",
+      "vi": "<span data-type=\"term\" id=\"term-00003\" group-by=\"p\">Phân phối xác suất</span> là một hàm toán học gán xác suất cho các kết quả khác nhau. Ví dụ, ta có thể gán xác suất cho khả năng giá trị của một cổ phiếu tăng hoặc giảm. Một ứng dụng của hàm phân phối xác suất là xác định <span data-type=\"term\" id=\"term-00004\" group-by=\"e\">giá trị kỳ vọng</span>.",
+      "enClean": "A probability distribution is a mathematical function that assigns probabilities to various outcomes. For example, we can assign a probability to the outcome of a certain stock increasing in value or decreasing in value. One application of a probability distribution function is determining expected value.",
+      "viClean": "Phân phối xác suất là một hàm toán học gán xác suất cho các kết quả khác nhau. Ví dụ, ta có thể gán xác suất cho khả năng giá trị của một cổ phiếu tăng hoặc giảm. Một ứng dụng của hàm phân phối xác suất là xác định giá trị kỳ vọng."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "In many financial situations, we are interested in determining the expected value of the return on a particular investment or the expected return on a portfolio of multiple investments. To calculate expected returns, we formulate a probability distribution and then use the following formula to calculate expected value:",
+      "vi": "Trong nhiều tình huống tài chính, chúng ta quan tâm đến việc xác định giá trị kỳ vọng của tỷ suất sinh lời từ một khoản đầu tư cụ thể hoặc tỷ suất sinh lời kỳ vọng của một danh mục đầu tư gồm nhiều khoản đầu tư. Để tính tỷ suất sinh lời kỳ vọng, ta xây dựng một phân phối xác suất rồi sử dụng công thức sau để tính giá trị kỳ vọng:",
+      "enClean": "In many financial situations, we are interested in determining the expected value of the return on a particular investment or the expected return on a portfolio of multiple investments. To calculate expected returns, we formulate a probability distribution and then use the following formula to calculate expected value:",
+      "viClean": "Trong nhiều tình huống tài chính, chúng ta quan tâm đến việc xác định giá trị kỳ vọng của tỷ suất sinh lời từ một khoản đầu tư cụ thể hoặc tỷ suất sinh lời kỳ vọng của một danh mục đầu tư gồm nhiều khoản đầu tư. Để tính tỷ suất sinh lời kỳ vọng, ta xây dựng một phân phối xác suất rồi sử dụng công thức sau để tính giá trị kỳ vọng:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mpadded lspace=\"-1px\"><mi>Expected</mi><mi>Value</mi></mpadded><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>·</mo><mo>&nbsp;</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>·</mo><mo>&nbsp;</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>P</mi><mn>3</mn></msub><mo>·</mo><mo>&nbsp;</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>P</mi><mi>n</mi></msub><mo>·</mo><mo>&nbsp;</mo><msub><mi>R</mi><mi>n</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.39)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mpadded lspace=\"-1px\"><mtext>Giá trị kỳ vọng</mtext></mpadded><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>·</mo><mo>&#xA0;</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>·</mo><mo>&#xA0;</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>P</mi><mn>3</mn></msub><mo>·</mo><mo>&#xA0;</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>P</mi><mi>n</mi></msub><mo>·</mo><mo>&#xA0;</mo><msub><mi>R</mi><mi>n</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.39)</div></div>",
+      "enClean": "Expected Value = P_1· R_1 + P_2· R_2 + P_3· R_3 + … + P_n· R_n",
+      "viClean": "Giá trị kỳ vọng = P_1· R_1 + P_2· R_2 + P_3· R_3 + … + P_n· R_n"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">P</em><sub>1</sub>, <em data-effect=\"italics\">P</em><sub>2</sub>, <em data-effect=\"italics\">P</em><sub>3</sub>, ⋯ <em data-effect=\"italics\">P<sub>n</sub></em> are the probabilities of the various returns and <em data-effect=\"italics\">R</em><sub>1</sub>, <em data-effect=\"italics\">R</em><sub>2</sub>, <em data-effect=\"italics\">R</em><sub>3</sub>, ⋯ <em data-effect=\"italics\">R<sub>n</sub></em> are the various rates of return.",
+      "vi": "trong đó <em data-effect=\"italics\">P</em><sub>1</sub>, <em data-effect=\"italics\">P</em><sub>2</sub>, <em data-effect=\"italics\">P</em><sub>3</sub>, ⋯ <em data-effect=\"italics\">P<sub>n</sub></em> là xác suất của các mức tỷ suất sinh lời khác nhau, còn <em data-effect=\"italics\">R</em><sub>1</sub>, <em data-effect=\"italics\">R</em><sub>2</sub>, <em data-effect=\"italics\">R</em><sub>3</sub>, ⋯ <em data-effect=\"italics\">R<sub>n</sub></em> là các tỷ suất sinh lời tương ứng.",
+      "enClean": "where P1, P2, P3, ⋯ Pn are the probabilities of the various returns and R1, R2, R3, ⋯ Rn are the various rates of return.",
+      "viClean": "trong đó P1, P2, P3, ⋯ Pn là xác suất của các mức tỷ suất sinh lời khác nhau, còn R1, R2, R3, ⋯ Rn là các tỷ suất sinh lời tương ứng."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "In essence, expected value is a weighted mean where the probabilities form the weights. Typically, these values for <em data-effect=\"italics\">P<sub>n</sub></em> and <em data-effect=\"italics\">R<sub>n</sub></em> are derived from historical data. As an example, consider a probability distribution for potential returns for <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"U\">United Airlines</span> common stock. Assume that from historical data gathered over a certain time period, there is a 15% probability of generating a 12% return on investment for this stock, a 35% probability of generating a 5% return, a 25% probability of generating a 2% return, a 14% probability of generating a 5% loss, and an 11% probability of resulting in a 10% loss. This data can be organized into a probability distribution table as seen in <a href=\"../chapter-13/13-5-probability-distributions.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 13.9\">Table 13.9</a>.",
+      "vi": "Về bản chất, giá trị kỳ vọng là một trung bình có trọng số, trong đó các xác suất đóng vai trò trọng số. Thông thường, các giá trị <em data-effect=\"italics\">P<sub>n</sub></em> và <em data-effect=\"italics\">R<sub>n</sub></em> được xác định từ dữ liệu lịch sử. Ví dụ, hãy xem xét phân phối xác suất của các tỷ suất sinh lời tiềm năng từ cổ phiếu phổ thông của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"U\">United Airlines</span>. Giả sử dữ liệu lịch sử thu thập trong một khoảng thời gian nhất định cho thấy xác suất đạt tỷ suất sinh lời 12% từ khoản đầu tư vào cổ phiếu này là 15%, xác suất đạt tỷ suất sinh lời 5% là 35%, xác suất đạt tỷ suất sinh lời 2% là 25%, xác suất chịu khoản lỗ 5% là 14% và xác suất chịu khoản lỗ 10% là 11%. Dữ liệu này có thể được sắp xếp thành một bảng phân phối xác suất như trong <a href=\"../chapter-13/13-5-probability-distributions.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.9\">Bảng 13.9</a>.",
+      "enClean": "In essence, expected value is a weighted mean where the probabilities form the weights. Typically, these values for Pn and Rn are derived from historical data. As an example, consider a probability distribution for potential returns for United Airlines common stock. Assume that from historical data gathered over a certain time period, there is a 15% probability of generating a 12% return on investment for this stock, a 35% probability of generating a 5% return, a 25% probability of generating a 2% return, a 14% probability of generating a 5% loss, and an 11% probability of resulting in a 10% loss. This data can be organized into a probability distribution table as seen in Table 13.9.",
+      "viClean": "Về bản chất, giá trị kỳ vọng là một trung bình có trọng số, trong đó các xác suất đóng vai trò trọng số. Thông thường, các giá trị Pn và Rn được xác định từ dữ liệu lịch sử. Ví dụ, hãy xem xét phân phối xác suất của các tỷ suất sinh lời tiềm năng từ cổ phiếu phổ thông của United Airlines. Giả sử dữ liệu lịch sử thu thập trong một khoảng thời gian nhất định cho thấy xác suất đạt tỷ suất sinh lời 12% từ khoản đầu tư vào cổ phiếu này là 15%, xác suất đạt tỷ suất sinh lời 5% là 35%, xác suất đạt tỷ suất sinh lời 2% là 25%, xác suất chịu khoản lỗ 5% là 14% và xác suất chịu khoản lỗ 10% là 11%. Dữ liệu này có thể được sắp xếp thành một bảng phân phối xác suất như trong Bảng 13.9."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "Using the expected value formula, the expected return of United Airlines stock over an extended period of time \n       follows:",
+      "vi": "Sử dụng công thức giá trị kỳ vọng, tỷ suất sinh lời kỳ vọng của cổ phiếu United Airlines trong một khoảng thời gian dài được tính như sau:",
+      "enClean": "Using the expected value formula, the expected return of United Airlines stock over an extended period of time follows:",
+      "viClean": "Sử dụng công thức giá trị kỳ vọng, tỷ suất sinh lời kỳ vọng của cổ phiếu United Airlines trong một khoảng thời gian dài được tính như sau:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>Expected</mi><mo>&nbsp;</mo><mi>Value</mi><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>·</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>·</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>P</mi><mn>3</mn></msub><mo>·</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>P</mi><mi>n</mi></msub><mo>·</mo><msub><mi>R</mi><mi>n</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.40)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Giá trị kỳ vọng</mtext><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>·</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>·</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>P</mi><mn>3</mn></msub><mo>·</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>P</mi><mi>n</mi></msub><mo>·</mo><msub><mi>R</mi><mi>n</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.40)</div></div>",
+      "enClean": "Expected Value = P_1·R_1 + P_2·R_2 + P_3·R_3 + … + P_n·R_n",
+      "viClean": "Giá trị kỳ vọng = P_1·R_1 + P_2·R_2 + P_3·R_3 + … + P_n·R_n"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>Expected</mi><mi>Value</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0.15</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>0.12</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.35</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>0.05</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.25</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>0.02</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.14</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>-</mo><mn>0.05</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.11</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>-</mo><mn>0.10</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0.0225</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.41)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Giá trị kỳ vọng</mtext><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,15</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>0,12</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,35</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>0,05</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,25</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>0,02</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,14</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>-</mo><mn>0,05</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,11</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>-</mo><mn>0,10</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,0225</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.41)</div></div>",
+      "enClean": "Expected Value = 0.15(0.12) + 0.35(0.05) + 0.25(0.02) + 0.14( - 0.05) + 0.11( - 0.10) = 0.0225",
+      "viClean": "Giá trị kỳ vọng = 0,15(0,12) + 0,35(0,05) + 0,25(0,02) + 0,14( - 0,05) + 0,11( - 0,10) = 0,0225"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "Based on the probability distribution, the expected value of the rate of return for United Airlines common stock over an extended period of time is 2.25%.",
+      "vi": "Dựa trên phân phối xác suất, giá trị kỳ vọng của tỷ suất sinh lời từ cổ phiếu phổ thông United Airlines trong một khoảng thời gian dài là 2,25%.",
+      "enClean": "Based on the probability distribution, the expected value of the rate of return for United Airlines common stock over an extended period of time is 2.25%.",
+      "viClean": "Dựa trên phân phối xác suất, giá trị kỳ vọng của tỷ suất sinh lời từ cổ phiếu phổ thông United Airlines trong một khoảng thời gian dài là 2,25%."
+    },
+    {
+      "id": "table-00003",
+      "type": "table",
+      "number": "13.9",
+      "numberVi": "Bảng 13.9",
+      "numberEn": "Table 13.9",
+      "titleVi": "Phân phối xác suất của tỷ suất sinh lời lịch sử từ cổ phiếu United Airlines",
+      "titleEn": "Probability Distribution for Historical Returns on United Airlines Stock",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tỷ suất sinh lời lịch sử (%)</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Xác suất tương ứng (%)</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">12</td> <td class=\"vn\" data-align=\"center\">15</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"center\">35</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"center\">25</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">-5</td> <td class=\"vn\" data-align=\"center\">14</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">-10</td> <td class=\"vn\" data-align=\"center\">11</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Historical Return (%)</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Associated Probability (%)</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">12</td> <td class=\"eng\" data-align=\"center\">15</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"center\">35</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"center\">25</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">-5</td> <td class=\"eng\" data-align=\"center\">14</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">-10</td> <td class=\"eng\" data-align=\"center\">11</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Tỷ suất sinh lời lịch sử (%)</div><div class=\"th-en\">Historical Return (%)</div></th> <th><div class=\"th-vi\">Xác suất tương ứng (%)</div><div class=\"th-en\">Associated Probability (%)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">35</div><div class=\"cell-en\">35</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">25</div><div class=\"cell-en\">25</div></td> </tr> <tr> <td><div class=\"cell-vi\">-5</div><div class=\"cell-en\">-5</div></td> <td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> </tr> <tr> <td><div class=\"cell-vi\">-10</div><div class=\"cell-en\">-10</div></td> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Historical Return (%)",
+          "vi": "Tỷ suất sinh lời lịch sử (%)",
+          "enHtml": "Historical Return (%)",
+          "viHtml": "Tỷ suất sinh lời lịch sử (%)"
+        },
+        {
+          "en": "Associated Probability (%)",
+          "vi": "Xác suất tương ứng (%)",
+          "enHtml": "Associated Probability (%)",
+          "viHtml": "Xác suất tương ứng (%)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "35",
+            "vi": "35",
+            "enHtml": "35",
+            "viHtml": "35"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "25",
+            "vi": "25",
+            "enHtml": "25",
+            "viHtml": "25"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "-5",
+            "viHtml": "-5"
+          },
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "-10",
+            "viHtml": "-10"
+          },
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "We can extend this analysis to evaluate the expected return for an investment portfolio consisting of various asset categories, such as stocks, bonds, and cash equivalents, where the probabilities are associated with the weighting of each category relative to the total value of the portfolio. Using historical return data for each of the asset categories, the expected return of the overall portfolio can be calculated using the expected value formula.",
+      "vi": "Chúng ta có thể mở rộng phân tích này để đánh giá tỷ suất sinh lời kỳ vọng của một danh mục đầu tư gồm nhiều loại tài sản, chẳng hạn như cổ phiếu, trái phiếu và các khoản tương đương tiền; trong đó, xác suất gắn với tỷ trọng của từng loại tài sản so với tổng giá trị danh mục. Dựa trên dữ liệu tỷ suất sinh lời lịch sử của từng loại tài sản, có thể tính tỷ suất sinh lời kỳ vọng của toàn bộ danh mục bằng công thức giá trị kỳ vọng.",
+      "enClean": "We can extend this analysis to evaluate the expected return for an investment portfolio consisting of various asset categories, such as stocks, bonds, and cash equivalents, where the probabilities are associated with the weighting of each category relative to the total value of the portfolio. Using historical return data for each of the asset categories, the expected return of the overall portfolio can be calculated using the expected value formula.",
+      "viClean": "Chúng ta có thể mở rộng phân tích này để đánh giá tỷ suất sinh lời kỳ vọng của một danh mục đầu tư gồm nhiều loại tài sản, chẳng hạn như cổ phiếu, trái phiếu và các khoản tương đương tiền; trong đó, xác suất gắn với tỷ trọng của từng loại tài sản so với tổng giá trị danh mục. Dựa trên dữ liệu tỷ suất sinh lời lịch sử của từng loại tài sản, có thể tính tỷ suất sinh lời kỳ vọng của toàn bộ danh mục bằng công thức giá trị kỳ vọng."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Assume an investor has assets in stocks, bonds, and cash equivalents as shown in <a href=\"../chapter-13/13-5-probability-distributions.html#table-00004\" class=\"autogenerated-content\" aria-label=\"View Table 13.10\">Table 13.10</a>.",
+      "vi": "Giả sử một nhà đầu tư nắm giữ tài sản dưới dạng cổ phiếu, trái phiếu và các khoản tương đương tiền như thể hiện trong <a href=\"../chapter-13/13-5-probability-distributions.html#table-00004\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.10\">Bảng 13.10</a>.",
+      "enClean": "Assume an investor has assets in stocks, bonds, and cash equivalents as shown in Table 13.10.",
+      "viClean": "Giả sử một nhà đầu tư nắm giữ tài sản dưới dạng cổ phiếu, trái phiếu và các khoản tương đương tiền như thể hiện trong Bảng 13.10."
+    },
+    {
+      "id": "table-00004",
+      "type": "table",
+      "number": "13.10",
+      "numberVi": "Bảng 13.10",
+      "numberEn": "Table 13.10",
+      "titleVi": "Tỷ trọng danh mục đầu tư và tỷ suất sinh lời trong quá khứ của các nhóm tài sản khác nhau",
+      "titleEn": "Portfolio Weightings and Historical Returns for Various Asset Categories",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00004\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Loại tài sản</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Giá trị (USD)</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tỷ trọng danh mục đầu tư</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tỷ suất sinh lời trong quá khứ (%)</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Cổ phiếu</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>306.000</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,51</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\">13,0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Trái phiếu</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>236.000</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,39</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\">4,0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tiền mặt</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>58.200</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58.200</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,10</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\">2,5</td> </tr> <tr> <td class=\"vn\" data-align=\"center\"><strong>Tổng giá trị</strong></td> <td class=\"vn\" data-align=\"right\"><strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600.200</mn><mtext>&nbsp;USD</mtext></mrow></math></strong></td> <td class=\"vn\" data-align=\"right\">&nbsp;</td> <td class=\"vn\" data-align=\"right\">&nbsp;</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00004\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Asset Category</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Value ($)</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Portfolio Weighting </th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Historical Return (%)</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Stocks</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>306,000</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.51</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\">13.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Bonds</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>236,000</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.39</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\">4.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Cash</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>58,200</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58,200</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.10</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\">2.5</td> </tr> <tr> <td class=\"eng\" data-align=\"center\"><strong>Total Value</strong></td> <td class=\"eng\" data-align=\"right\"><strong><math display=\"inline\"><mrow><mo mathvariant=\"bold\">$</mo><mn mathvariant=\"bold\">600,200</mn></mrow></math></strong></td> <td class=\"eng\" data-align=\"right\">&nbsp;</td> <td class=\"eng\" data-align=\"right\">&nbsp;</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00004\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Loại tài sản</div><div class=\"th-en\">Asset Category</div></th> <th><div class=\"th-vi\">Giá trị (USD)</div><div class=\"th-en\">Value ($)</div></th> <th><div class=\"th-vi\">Tỷ trọng danh mục đầu tư</div><div class=\"th-en\">Portfolio Weighting </div></th> <th><div class=\"th-vi\">Tỷ suất sinh lời trong quá khứ (%)</div><div class=\"th-en\">Historical Return (%)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Cổ phiếu</div><div class=\"cell-en\">Stocks</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>306.000</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>306,000</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,51</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mrow><mn>306,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.51</mn></mrow></math></div></td> <td><div class=\"cell-vi\">13,0</div><div class=\"cell-en\">13.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trái phiếu</div><div class=\"cell-en\">Bonds</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>236.000</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>236,000</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,39</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mrow><mn>236,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.39</mn></mrow></math></div></td> <td><div class=\"cell-vi\">4,0</div><div class=\"cell-en\">4.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tiền mặt</div><div class=\"cell-en\">Cash</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>58.200</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>58,200</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58.200</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,10</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mrow><mn>58,200</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.10</mn></mrow></math></div></td> <td><div class=\"cell-vi\">2,5</div><div class=\"cell-en\">2.5</div></td> </tr> <tr> <td><div class=\"cell-vi\"><strong>Tổng giá trị</strong></div><div class=\"cell-en\"><strong>Total Value</strong></div></td> <td><div class=\"cell-vi\"><strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600.200</mn><mtext>&nbsp;USD</mtext></mrow></math></strong></div><div class=\"cell-en\"><strong><math display=\"inline\"><mrow><mo mathvariant=\"bold\">$</mo><mn mathvariant=\"bold\">600,200</mn></mrow></math></strong></div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Asset Category",
+          "vi": "Loại tài sản",
+          "enHtml": "Asset Category",
+          "viHtml": "Loại tài sản"
+        },
+        {
+          "en": "Value ($)",
+          "vi": "Giá trị (USD)",
+          "enHtml": "Value ($)",
+          "viHtml": "Giá trị ($)"
+        },
+        {
+          "en": "Portfolio Weighting",
+          "vi": "Tỷ trọng danh mục đầu tư",
+          "enHtml": "Portfolio Weighting",
+          "viHtml": "Tỷ trọng danh mục đầu tư"
+        },
+        {
+          "en": "Historical Return (%)",
+          "vi": "Tỷ suất sinh lời trong quá khứ (%)",
+          "enHtml": "Historical Return (%)",
+          "viHtml": "Tỷ suất sinh lời trong quá khứ (%)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Stocks",
+            "vi": "Cổ phiếu",
+            "enHtml": "Stocks",
+            "viHtml": "Cổ phiếu"
+          },
+          {
+            "en": "306,000",
+            "vi": "306.000",
+            "enHtml": "<math display=\"inline\"><mrow><mn>306,000</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>306.000</mn></mrow></math>"
+          },
+          {
+            "en": "306,000600,200=0.51",
+            "vi": "306.000600.200=0,51",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>306,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.51</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>306.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,51</mn></mrow></math>"
+          },
+          {
+            "en": "13.0",
+            "vi": "13,0",
+            "enHtml": "13.0",
+            "viHtml": "13,0"
+          }
+        ],
+        [
+          {
+            "en": "Bonds",
+            "vi": "Trái phiếu",
+            "enHtml": "Bonds",
+            "viHtml": "Trái phiếu"
+          },
+          {
+            "en": "236,000",
+            "vi": "236.000",
+            "enHtml": "<math display=\"inline\"><mrow><mn>236,000</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>236.000</mn></mrow></math>"
+          },
+          {
+            "en": "236,000600,200=0.39",
+            "vi": "236.000600.200=0,39",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>236,000</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.39</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>236.000</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,39</mn></mrow></math>"
+          },
+          {
+            "en": "4.0",
+            "vi": "4,0",
+            "enHtml": "4.0",
+            "viHtml": "4,0"
+          }
+        ],
+        [
+          {
+            "en": "Cash",
+            "vi": "Tiền mặt",
+            "enHtml": "Cash",
+            "viHtml": "Tiền mặt"
+          },
+          {
+            "en": "58,200",
+            "vi": "58.200",
+            "enHtml": "<math display=\"inline\"><mrow><mn>58,200</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>58.200</mn></mrow></math>"
+          },
+          {
+            "en": "58,200600,200=0.10",
+            "vi": "58.200600.200=0,10",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>58,200</mn></mrow><mrow><mn>600,200</mn></mrow></mfrac><mo>=</mo><mn>0.10</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mrow><mn>58.200</mn></mrow><mrow><mn>600.200</mn></mrow></mfrac><mo>=</mo><mn>0,10</mn></mrow></math>"
+          },
+          {
+            "en": "2.5",
+            "vi": "2,5",
+            "enHtml": "2.5",
+            "viHtml": "2,5"
+          }
+        ],
+        [
+          {
+            "en": "Total Value",
+            "vi": "Tổng giá trị",
+            "enHtml": "<strong>Total Value</strong>",
+            "viHtml": "<strong>Tổng giá trị</strong>"
+          },
+          {
+            "en": "$600,200",
+            "vi": "600.200 USD",
+            "enHtml": "<strong><math display=\"inline\"><mrow><mo mathvariant=\"bold\">$</mo><mn mathvariant=\"bold\">600,200</mn></mrow></math></strong>",
+            "viHtml": "<strong><math display=\"inline\"><mrow><mn mathvariant=\"bold\">600.200</mn><mtext>&nbsp;USD</mtext></mrow></math></strong>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "eq-00004",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mpadded lspace=\"-1px\"><mi>Expected</mi><mi>Value</mi></mpadded><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>·</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>·</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>P</mi><mn>3</mn></msub><mo>·</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>P</mi><mi>n</mi></msub><mo>·</mo><msub><mi>R</mi><mi>n</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.42)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mpadded lspace=\"-1px\"><mtext>Giá trị kỳ vọng</mtext></mpadded><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>·</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>·</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>P</mi><mn>3</mn></msub><mo>·</mo><msub><mi>R</mi><mn>3</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>P</mi><mi>n</mi></msub><mo>·</mo><msub><mi>R</mi><mi>n</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.42)</div></div>",
+      "enClean": "Expected Value = P_1·R_1 + P_2·R_2 + P_3·R_3 + … + P_n·R_n",
+      "viClean": "Giá trị kỳ vọng = P_1·R_1 + P_2·R_2 + P_3·R_3 + … + P_n·R_n"
+    },
+    {
+      "id": "eq-00005",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>Expected</mi><mi>Value</mi><mo>=</mo><mn>0.51</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>0.130</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.39</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>0.040</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.10</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>0.025</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0.0844</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.43)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Giá trị kỳ vọng</mtext><mo>=</mo><mn>0,51</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>0,130</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,39</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>0,040</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,10</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>0,025</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,0844</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.43)</div></div>",
+      "enClean": "Expected Value = 0.51(0.130) + 0.39(0.040) + 0.10(0.025) = 0.0844",
+      "viClean": "Giá trị kỳ vọng = 0,51(0,130) + 0,39(0,040) + 0,10(0,025) = 0,0844"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Based on the probability distribution, the expected value of the rate of return for this portfolio over an extended period of time is 8.44%.",
+      "vi": "Dựa trên phân phối xác suất, giá trị kỳ vọng của tỷ suất sinh lời của danh mục đầu tư này trong một khoảng thời gian dài là 8,44%.",
+      "enClean": "Based on the probability distribution, the expected value of the rate of return for this portfolio over an extended period of time is 8.44%.",
+      "viClean": "Dựa trên phân phối xác suất, giá trị kỳ vọng của tỷ suất sinh lời của danh mục đầu tư này trong một khoảng thời gian dài là 8,44%."
+    },
+    {
+      "id": "sect-00004",
+      "type": "heading",
+      "level": 3,
+      "en": "Apply the Normal Distribution in Financial Contexts",
+      "vi": "Ứng dụng phân phối chuẩn trong các bối cảnh tài chính",
+      "enClean": "Apply the Normal Distribution in Financial Contexts",
+      "viClean": "Ứng dụng phân phối chuẩn trong các bối cảnh tài chính"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "The normal, or bell-shaped, distribution can be utilized in many applications, including financial contexts. Remember that the normal distribution has two parameters: the mean, which is the center of the distribution, and the standard deviation, which measures the spread of the distribution. Here are several examples of applications of the normal distribution:",
+      "vi": "Phân phối chuẩn, hay phân phối hình chuông, có thể được ứng dụng trong nhiều lĩnh vực, bao gồm cả tài chính. Hãy nhớ rằng phân phối chuẩn có hai tham số: giá trị trung bình, là tâm của phân phối, và độ lệch chuẩn, đo mức độ phân tán của phân phối. Dưới đây là một số ví dụ về ứng dụng của phân phối chuẩn:",
+      "enClean": "The normal, or bell-shaped, distribution can be utilized in many applications, including financial contexts. Remember that the normal distribution has two parameters: the mean, which is the center of the distribution, and the standard deviation, which measures the spread of the distribution. Here are several examples of applications of the normal distribution:",
+      "viClean": "Phân phối chuẩn, hay phân phối hình chuông, có thể được ứng dụng trong nhiều lĩnh vực, bao gồm cả tài chính. Hãy nhớ rằng phân phối chuẩn có hai tham số: giá trị trung bình, là tâm của phân phối, và độ lệch chuẩn, đo mức độ phân tán của phân phối. Dưới đây là một số ví dụ về ứng dụng của phân phối chuẩn:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Điểm IQ tuân theo phân phối chuẩn, với điểm IQ trung bình là 100 và độ lệch chuẩn là 15.</li> <li class=\"vn\">Tiền lương tại một công ty nhất định tuân theo phân phối chuẩn, với mức lương trung bình là 52.000 USD và độ lệch chuẩn là 4.800 USD.</li> <li class=\"vn\">Điểm trung bình học tập (GPA) tại một trường cao đẳng nhất định tuân theo phân phối chuẩn, với GPA trung bình là 3,27 và độ lệch chuẩn là 0,24.</li> <li class=\"vn\">Mức tăng trung bình hằng năm của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"D\">Chỉ số trung bình công nghiệp Dow Jones (DJIA)</span> trong giai đoạn 40 năm tuân theo phân phối chuẩn, với mức tăng trung bình là 485 điểm và độ lệch chuẩn là 1.065 điểm.</li> <li class=\"vn\">Tỷ suất sinh lời trung bình hằng năm của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"S\">S&amp;P 500</span> trong giai đoạn 50 năm tuân theo phân phối chuẩn, với tỷ suất sinh lời trung bình là 10,5% và độ lệch chuẩn là 14,3%.</li> <li class=\"vn\">Tỷ suất sinh lời trung bình hằng năm của các quỹ cổ phiếu vốn hóa trung bình trong giai đoạn 5 năm từ 2010 đến 2015 tuân theo phân phối chuẩn, với tỷ suất sinh lời trung bình là 8,9% và độ lệch chuẩn là 3,7%.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">IQ scores follow a normal distribution, with a mean IQ score of 100 and a standard deviation of 15.</li> <li class=\"eng\">Salaries at a certain company follow a normal distribution, with a mean salary of $52,000 and a standard deviation of $4,800.</li> <li class=\"eng\">Grade point averages (GPAs) at a certain college follow a normal distribution, with a mean GPA of 3.27 and a standard deviation of 0.24.</li> <li class=\"eng\">The average annual gain of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"D\">Dow Jones Industrial Average (DJIA)</span> over a 40-year time period follows a normal distribution, with a mean gain of 485 points and a standard deviation of 1,065 points.</li> <li class=\"eng\">The average annual return on the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"S\">S&amp;P 500</span> over a 50-year time period follows a normal distribution, with a mean rate of return of 10.5% and a standard deviation of 14.3%.</li> <li class=\"eng\">The average annual return on mid-cap stock funds over the five-year period from 2010 to 2015 follows a normal distribution, with a mean rate of return of 8.9% and a standard deviation of 3.7%.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">IQ scores follow a normal distribution, with a mean IQ score of 100 and a standard deviation of 15.</li><li class=\"vn sub-vi\">Điểm IQ tuân theo phân phối chuẩn, với điểm IQ trung bình là 100 và độ lệch chuẩn là 15.</li> <li class=\"eng sub-en\">Salaries at a certain company follow a normal distribution, with a mean salary of $52,000 and a standard deviation of $4,800.</li><li class=\"vn sub-vi\">Tiền lương tại một công ty nhất định tuân theo phân phối chuẩn, với mức lương trung bình là 52.000 USD và độ lệch chuẩn là 4.800 USD.</li> <li class=\"eng sub-en\">Grade point averages (GPAs) at a certain college follow a normal distribution, with a mean GPA of 3.27 and a standard deviation of 0.24.</li><li class=\"vn sub-vi\">Điểm trung bình học tập (GPA) tại một trường cao đẳng nhất định tuân theo phân phối chuẩn, với GPA trung bình là 3,27 và độ lệch chuẩn là 0,24.</li> <li class=\"eng sub-en\">The average annual gain of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"D\">Dow Jones Industrial Average (DJIA)</span> over a 40-year time period follows a normal distribution, with a mean gain of 485 points and a standard deviation of 1,065 points.</li><li class=\"vn sub-vi\">Mức tăng trung bình hằng năm của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"D\">Chỉ số trung bình công nghiệp Dow Jones (DJIA)</span> trong giai đoạn 40 năm tuân theo phân phối chuẩn, với mức tăng trung bình là 485 điểm và độ lệch chuẩn là 1.065 điểm.</li> <li class=\"eng sub-en\">The average annual return on the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"S\">S&amp;P 500</span> over a 50-year time period follows a normal distribution, with a mean rate of return of 10.5% and a standard deviation of 14.3%.</li><li class=\"vn sub-vi\">Tỷ suất sinh lời trung bình hằng năm của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"S\">S&amp;P 500</span> trong giai đoạn 50 năm tuân theo phân phối chuẩn, với tỷ suất sinh lời trung bình là 10,5% và độ lệch chuẩn là 14,3%.</li> <li class=\"eng sub-en\">The average annual return on mid-cap stock funds over the five-year period from 2010 to 2015 follows a normal distribution, with a mean rate of return of 8.9% and a standard deviation of 3.7%.</li><li class=\"vn sub-vi\">Tỷ suất sinh lời trung bình hằng năm của các quỹ cổ phiếu vốn hóa trung bình trong giai đoạn 5 năm từ 2010 đến 2015 tuân theo phân phối chuẩn, với tỷ suất sinh lời trung bình là 8,9% và độ lệch chuẩn là 3,7%.</li> </ul>",
+      "items": [
+        {
+          "en": "IQ scores follow a normal distribution, with a mean IQ score of 100 and a standard deviation of 15.",
+          "vi": "Điểm IQ tuân theo phân phối chuẩn, với điểm IQ trung bình là 100 và độ lệch chuẩn là 15."
+        },
+        {
+          "en": "Salaries at a certain company follow a normal distribution, with a mean salary of $52,000 and a standard deviation of $4,800.",
+          "vi": "Tiền lương tại một công ty nhất định tuân theo phân phối chuẩn, với mức lương trung bình là 52.000 USD và độ lệch chuẩn là 4.800 USD."
+        },
+        {
+          "en": "Grade point averages (GPAs) at a certain college follow a normal distribution, with a mean GPA of 3.27 and a standard deviation of 0.24.",
+          "vi": "Điểm trung bình học tập (GPA) tại một trường cao đẳng nhất định tuân theo phân phối chuẩn, với GPA trung bình là 3,27 và độ lệch chuẩn là 0,24."
+        },
+        {
+          "en": "The average annual gain of the Dow Jones Industrial Average (DJIA) over a 40-year time period follows a normal distribution, with a mean gain of 485 points and a standard deviation of 1,065 points.",
+          "vi": "Mức tăng trung bình hằng năm của Chỉ số trung bình công nghiệp Dow Jones (DJIA) trong giai đoạn 40 năm tuân theo phân phối chuẩn, với mức tăng trung bình là 485 điểm và độ lệch chuẩn là 1.065 điểm."
+        },
+        {
+          "en": "The average annual return on the S&P 500 over a 50-year time period follows a normal distribution, with a mean rate of return of 10.5% and a standard deviation of 14.3%.",
+          "vi": "Tỷ suất sinh lời trung bình hằng năm của S&P 500 trong giai đoạn 50 năm tuân theo phân phối chuẩn, với tỷ suất sinh lời trung bình là 10,5% và độ lệch chuẩn là 14,3%."
+        },
+        {
+          "en": "The average annual return on mid-cap stock funds over the five-year period from 2010 to 2015 follows a normal distribution, with a mean rate of return of 8.9% and a standard deviation of 3.7%.",
+          "vi": "Tỷ suất sinh lời trung bình hằng năm của các quỹ cổ phiếu vốn hóa trung bình trong giai đoạn 5 năm từ 2010 đến 2015 tuân theo phân phối chuẩn, với tỷ suất sinh lời trung bình là 8,9% và độ lệch chuẩn là 3,7%."
+        }
+      ]
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "When analyzing data sets that follow a normal distribution, probabilities can be calculated by finding areas under the normal curve. To find the probability that a measurement is within a specific interval, we can compute the area under the normal curve corresponding to the interval of interest.",
+      "vi": "Khi phân tích các bộ dữ liệu tuân theo phân phối chuẩn, có thể tính xác suất bằng cách tìm diện tích dưới đường cong chuẩn. Để tìm xác suất một đại lượng nằm trong một khoảng cụ thể, ta có thể tính diện tích dưới đường cong chuẩn tương ứng với khoảng cần xét.",
+      "enClean": "When analyzing data sets that follow a normal distribution, probabilities can be calculated by finding areas under the normal curve. To find the probability that a measurement is within a specific interval, we can compute the area under the normal curve corresponding to the interval of interest.",
+      "viClean": "Khi phân tích các bộ dữ liệu tuân theo phân phối chuẩn, có thể tính xác suất bằng cách tìm diện tích dưới đường cong chuẩn. Để tìm xác suất một đại lượng nằm trong một khoảng cụ thể, ta có thể tính diện tích dưới đường cong chuẩn tương ứng với khoảng cần xét."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Areas under the normal curve are available in tables, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"E\">Excel</span> also provides a method to find these areas. The <span data-type=\"term\" id=\"term-00009\" group-by=\"e\">empirical rule</span> is one method for determining areas under the normal curve that fall within a certain number of standard deviations of the mean (see <a href=\"../chapter-13/13-5-probability-distributions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 13.4\">Figure 13.4</a>).",
+      "vi": "Có thể tra cứu diện tích dưới đường cong chuẩn trong các bảng, và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"E\">Excel</span> cũng cung cấp một phương pháp để xác định các diện tích này. <span data-type=\"term\" id=\"term-00009\" group-by=\"e\">Quy tắc thực nghiệm</span> là một phương pháp xác định diện tích dưới đường cong chuẩn nằm trong một số độ lệch chuẩn nhất định tính từ giá trị trung bình (xem <a href=\"../chapter-13/13-5-probability-distributions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 13.4\">Hình 13.4</a>).",
+      "enClean": "Areas under the normal curve are available in tables, and Excel also provides a method to find these areas. The empirical rule is one method for determining areas under the normal curve that fall within a certain number of standard deviations of the mean (see Figure 13.4).",
+      "viClean": "Có thể tra cứu diện tích dưới đường cong chuẩn trong các bảng, và Excel cũng cung cấp một phương pháp để xác định các diện tích này. Quy tắc thực nghiệm là một phương pháp xác định diện tích dưới đường cong chuẩn nằm trong một số độ lệch chuẩn nhất định tính từ giá trị trung bình (xem Hình 13.4)."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/e665aaf9fedde05ed759adc4fdf06ef6fe412597.vi.webp",
+      "number": "13.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Phân phối chuẩn thể hiện giá trị trung bình và các khoảng độ lệch chuẩn",
+      "captionEn": "Normal Distribution Showing Mean and Increments of Standard Deviation"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "If <em data-effect=\"italics\">x</em> is a random variable and has a normal distribution with mean <em data-effect=\"italics\">µ</em> and standard deviation <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>σ</mi></mrow></math></span></em>, then the empirical rule states the following:",
+      "vi": "Nếu <em data-effect=\"italics\">x</em> là một biến ngẫu nhiên có phân phối chuẩn với giá trị trung bình <em data-effect=\"italics\">µ</em> và độ lệch chuẩn <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>σ</mi></mrow></math></span></em>, thì quy tắc thực nghiệm phát biểu như sau:",
+      "enClean": "If x is a random variable and has a normal distribution with mean µ and standard deviation σσ, then the empirical rule states the following:",
+      "viClean": "Nếu x là một biến ngẫu nhiên có phân phối chuẩn với giá trị trung bình µ và độ lệch chuẩn σσ, thì quy tắc thực nghiệm phát biểu như sau:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Khoảng 68% các giá trị <em data-effect=\"italics\">x</em> nằm cách giá trị trung bình <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> từ <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> đơn vị (trong phạm vi một độ lệch chuẩn so với giá trị trung bình).</li> <li class=\"vn\">Khoảng 95% các giá trị <em data-effect=\"italics\">x</em> nằm cách giá trị trung bình <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> từ <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> đơn vị (trong phạm vi hai độ lệch chuẩn so với giá trị trung bình).</li> <li class=\"vn\">Khoảng 99,7% các giá trị <em data-effect=\"italics\">x</em> nằm cách giá trị trung bình <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> từ <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> đơn vị (trong phạm vi ba độ lệch chuẩn so với giá trị trung bình). Lưu ý rằng hầu như tất cả các giá trị <em data-effect=\"italics\">x</em> đều nằm trong phạm vi ba độ lệch chuẩn so với giá trị trung bình.</li> <li class=\"vn\">Các điểm <em data-effect=\"italics\">z</em> tương ứng với <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> lần lượt là <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math>.</li> <li class=\"vn\">Các điểm <em data-effect=\"italics\">z</em> tương ứng với <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> lần lượt là <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn></mrow></math>.</li> <li class=\"vn\">Các điểm <em data-effect=\"italics\">z</em> tương ứng với <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> lần lượt là <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn></mrow></math>.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">About 68% of the <em data-effect=\"italics\">x</em>-values lie between <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> units from the mean <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> (within one standard deviation of the mean).</li> <li class=\"eng\">About 95% of the <em data-effect=\"italics\">x</em>-values lie between <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> units from the mean <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> (within two standard deviations of the mean).</li> <li class=\"eng\">About 99.7% of the <em data-effect=\"italics\">x</em>-values lie between <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> units from the mean <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> (within three standard deviations of the mean). Notice that almost all the <em data-effect=\"italics\">x</em>-values lie within three standard deviations of the mean.</li> <li class=\"eng\">The <em data-effect=\"italics\">z</em>-scores for <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> are <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math>, respectively.</li> <li class=\"eng\">The <em data-effect=\"italics\">z</em>-scores for <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> are <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn></mrow></math>, respectively.</li> <li class=\"eng\">The <em data-effect=\"italics\">z</em>-scores for <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> are <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn></mrow></math>, respectively.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">About 68% of the <em data-effect=\"italics\">x</em>-values lie between <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> units from the mean <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> (within one standard deviation of the mean).</li><li class=\"vn sub-vi\">Khoảng 68% các giá trị <em data-effect=\"italics\">x</em> nằm cách giá trị trung bình <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> từ <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> đơn vị (trong phạm vi một độ lệch chuẩn so với giá trị trung bình).</li> <li class=\"eng sub-en\">About 95% of the <em data-effect=\"italics\">x</em>-values lie between <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> units from the mean <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> (within two standard deviations of the mean).</li><li class=\"vn sub-vi\">Khoảng 95% các giá trị <em data-effect=\"italics\">x</em> nằm cách giá trị trung bình <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> từ <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> đơn vị (trong phạm vi hai độ lệch chuẩn so với giá trị trung bình).</li> <li class=\"eng sub-en\">About 99.7% of the <em data-effect=\"italics\">x</em>-values lie between <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> units from the mean <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> (within three standard deviations of the mean). Notice that almost all the <em data-effect=\"italics\">x</em>-values lie within three standard deviations of the mean.</li><li class=\"vn sub-vi\">Khoảng 99,7% các giá trị <em data-effect=\"italics\">x</em> nằm cách giá trị trung bình <math display=\"inline\"><mrow><mi>µ</mi></mrow></math> từ <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> đơn vị (trong phạm vi ba độ lệch chuẩn so với giá trị trung bình). Lưu ý rằng hầu như tất cả các giá trị <em data-effect=\"italics\">x</em> đều nằm trong phạm vi ba độ lệch chuẩn so với giá trị trung bình.</li> <li class=\"eng sub-en\">The <em data-effect=\"italics\">z</em>-scores for <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> are <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math>, respectively.</li><li class=\"vn sub-vi\">Các điểm <em data-effect=\"italics\">z</em> tương ứng với <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn><mi>σ</mi></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mi>σ</mi></mrow></math> lần lượt là <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math>.</li> <li class=\"eng sub-en\">The <em data-effect=\"italics\">z</em>-scores for <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> are <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn></mrow></math>, respectively.</li><li class=\"vn sub-vi\">Các điểm <em data-effect=\"italics\">z</em> tương ứng với <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn><mi>σ</mi></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn><mi>σ</mi></mrow></math> lần lượt là <math display=\"inline\"><mrow><mo>+</mo><mn>2</mn></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>2</mn></mrow></math>.</li> <li class=\"eng sub-en\">The <em data-effect=\"italics\">z</em>-scores for <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> are <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn></mrow></math> and <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn></mrow></math>, respectively.</li><li class=\"vn sub-vi\">Các điểm <em data-effect=\"italics\">z</em> tương ứng với <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn><mi>σ</mi></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn><mi>σ</mi></mrow></math> lần lượt là <math display=\"inline\"><mrow><mo>+</mo><mn>3</mn></mrow></math> và <math display=\"inline\"><mrow><mo>-</mo><mn>3</mn></mrow></math>.</li> </ul>",
+      "items": [
+        {
+          "en": "About 68% of the x-values lie between -1σ and +1σ units from the mean µ (within one standard deviation of the mean).",
+          "vi": "Khoảng 68% các giá trị x nằm cách giá trị trung bình µ từ -1σ đến +1σ đơn vị (trong phạm vi một độ lệch chuẩn so với giá trị trung bình)."
+        },
+        {
+          "en": "About 95% of the x-values lie between -2σ and +2σ units from the mean µ (within two standard deviations of the mean).",
+          "vi": "Khoảng 95% các giá trị x nằm cách giá trị trung bình µ từ -2σ đến +2σ đơn vị (trong phạm vi hai độ lệch chuẩn so với giá trị trung bình)."
+        },
+        {
+          "en": "About 99.7% of the x-values lie between -3σ and +3σ units from the mean µ (within three standard deviations of the mean). Notice that almost all the x-values lie within three standard deviations of the mean.",
+          "vi": "Khoảng 99,7% các giá trị x nằm cách giá trị trung bình µ từ -3σ đến +3σ đơn vị (trong phạm vi ba độ lệch chuẩn so với giá trị trung bình). Lưu ý rằng hầu như tất cả các giá trị x đều nằm trong phạm vi ba độ lệch chuẩn so với giá trị trung bình."
+        },
+        {
+          "en": "The z-scores for +1σ and -1σ are +1 and -1, respectively.",
+          "vi": "Các điểm z tương ứng với +1σ và -1σ lần lượt là +1 và -1."
+        },
+        {
+          "en": "The z-scores for +2σ and -2σ are +2 and -2, respectively.",
+          "vi": "Các điểm z tương ứng với +2σ và -2σ lần lượt là +2 và -2."
+        },
+        {
+          "en": "The z-scores for +3σ and -3σ are +3 and -3, respectively.",
+          "vi": "Các điểm z tương ứng với +3σ và -3σ lần lượt là +3 và -3."
+        }
+      ]
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "As an example of using the empirical rule, suppose we know that the average annual return for mid-cap stock funds over the five-year period from 2010 to 2015 follows a normal distribution, with a mean rate of return of 8.9% and a standard deviation of 3.7%. We are interested in knowing the likelihood that a randomly selected mid-cap stock fund provides a rate of return that falls within one standard deviation of the mean, which implies a rate of return between 5.2% and 12.6%. Using the empirical rule, the area under the normal curve within one standard deviation of the mean is 68%. Thus, there is a probability, or likelihood, of 0.68 that a mid-cap stock fund will provide a rate of return between 5.2% and 12.6%.",
+      "vi": "Để minh họa cách sử dụng quy tắc thực nghiệm, giả sử chúng ta biết rằng tỷ suất sinh lời bình quân hằng năm của các quỹ cổ phiếu vốn hóa trung bình trong giai đoạn năm năm từ 2010 đến 2015 tuân theo phân phối chuẩn, với tỷ suất sinh lời bình quân là 8,9% và độ lệch chuẩn là 3,7%. Chúng ta muốn biết khả năng một quỹ cổ phiếu vốn hóa trung bình được chọn ngẫu nhiên có tỷ suất sinh lời nằm trong phạm vi một độ lệch chuẩn so với giá trị trung bình hay không; điều này tương ứng với tỷ suất sinh lời từ 5,2% đến 12,6%. Theo quy tắc thực nghiệm, diện tích dưới đường cong chuẩn trong phạm vi một độ lệch chuẩn so với giá trị trung bình là 68%. Do đó, xác suất, hay khả năng, một quỹ cổ phiếu vốn hóa trung bình có tỷ suất sinh lời từ 5,2% đến 12,6% là 0,68.",
+      "enClean": "As an example of using the empirical rule, suppose we know that the average annual return for mid-cap stock funds over the five-year period from 2010 to 2015 follows a normal distribution, with a mean rate of return of 8.9% and a standard deviation of 3.7%. We are interested in knowing the likelihood that a randomly selected mid-cap stock fund provides a rate of return that falls within one standard deviation of the mean, which implies a rate of return between 5.2% and 12.6%. Using the empirical rule, the area under the normal curve within one standard deviation of the mean is 68%. Thus, there is a probability, or likelihood, of 0.68 that a mid-cap stock fund will provide a rate of return between 5.2% and 12.6%.",
+      "viClean": "Để minh họa cách sử dụng quy tắc thực nghiệm, giả sử chúng ta biết rằng tỷ suất sinh lời bình quân hằng năm của các quỹ cổ phiếu vốn hóa trung bình trong giai đoạn năm năm từ 2010 đến 2015 tuân theo phân phối chuẩn, với tỷ suất sinh lời bình quân là 8,9% và độ lệch chuẩn là 3,7%. Chúng ta muốn biết khả năng một quỹ cổ phiếu vốn hóa trung bình được chọn ngẫu nhiên có tỷ suất sinh lời nằm trong phạm vi một độ lệch chuẩn so với giá trị trung bình hay không; điều này tương ứng với tỷ suất sinh lời từ 5,2% đến 12,6%. Theo quy tắc thực nghiệm, diện tích dưới đường cong chuẩn trong phạm vi một độ lệch chuẩn so với giá trị trung bình là 68%. Do đó, xác suất, hay khả năng, một quỹ cổ phiếu vốn hóa trung bình có tỷ suất sinh lời từ 5,2% đến 12,6% là 0,68."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "If the interval of interest is extended to two standard deviations from the mean (a rate of return between 1.5% and 16.3%), using the empirical rule, we can determine that the area under the normal curve within two standard deviations of the mean is 95%. Thus, there is a probability, or likelihood, of 0.95 that a mid-cap stock fund will provide a rate of return between 1.5% and 16.3%.",
+      "vi": "Nếu mở rộng khoảng xét ra phạm vi hai độ lệch chuẩn so với giá trị trung bình (tỷ suất sinh lời từ 1,5% đến 16,3%), ta có thể xác định theo quy tắc thực nghiệm rằng diện tích dưới đường cong chuẩn trong phạm vi hai độ lệch chuẩn so với giá trị trung bình là 95%. Do đó, xác suất, hay khả năng, một quỹ cổ phiếu vốn hóa trung bình có tỷ suất sinh lời từ 1,5% đến 16,3% là 0,95.",
+      "enClean": "If the interval of interest is extended to two standard deviations from the mean (a rate of return between 1.5% and 16.3%), using the empirical rule, we can determine that the area under the normal curve within two standard deviations of the mean is 95%. Thus, there is a probability, or likelihood, of 0.95 that a mid-cap stock fund will provide a rate of return between 1.5% and 16.3%.",
+      "viClean": "Nếu mở rộng khoảng xét ra phạm vi hai độ lệch chuẩn so với giá trị trung bình (tỷ suất sinh lời từ 1,5% đến 16,3%), ta có thể xác định theo quy tắc thực nghiệm rằng diện tích dưới đường cong chuẩn trong phạm vi hai độ lệch chuẩn so với giá trị trung bình là 95%. Do đó, xác suất, hay khả năng, một quỹ cổ phiếu vốn hóa trung bình có tỷ suất sinh lời từ 1,5% đến 16,3% là 0,95."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "slug": "8-introduction",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-8",
+  "titleVi": "Giới thiệu",
+  "totalBlocks": 23,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "Chapter 8 Confidence Intervals",
+      "vi": "Chương 8 Khoảng tin cậy",
+      "enClean": "Chapter 8 Confidence Intervals",
+      "viClean": "Chương 8 Khoảng tin cậy"
+    },
+    {
+      "id": "fs-idp38862000",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-8-1.webp",
+      "number": "8.1",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Bạn đã bao giờ tự hỏi trung bình mỗi túi M&M bán ở cửa hàng tạp hóa có bao nhiêu viên chưa? Bạn có thể dùng khoảng tin cậy để trả lời câu hỏi này. (Nguồn ảnh: chỉnh sửa từ tác phẩm “sweet, orange, food, green, red, color, brown, blue, colorful, yellow, chocolate, snack, dessert, toy, plain, candy, sweetness, treat, confectionery, coated, m ms, hard shell, snack food, jelly bean”/ Pxhere, Phạm vi công cộng)",
+      "captionEn": "Have you ever wondered what the average number of M&Ms in a bag at the grocery store is? You can use confidence intervals to answer this question. (credit: modification of work “sweet, orange, food, green, red, color, brown, blue, colorful, yellow, chocolate, snack, dessert, toy, plain, candy, sweetness, treat, confectionery, coated, m ms, hard shell, snack food, jelly bean”/ Pxhere, Public Domain)"
+    },
+    {
+      "id": "fs-idp115342032",
+      "type": "callout",
+      "titleVi": "Mục tiêu chương",
+      "titleEn": "Chapter Objectives",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"element-281-vn\" class=\"vn\">Đến cuối chương này, sinh viên sẽ có thể:</p> <ul id=\"list12315\"><li class=\"vn\">Tính toán và diễn giải khoảng tin cậy để ước lượng trung bình của tổng thể và tỷ lệ của tổng thể.</li> <li class=\"vn\">Diễn giải phân phối xác suất t của Student khi cỡ mẫu thay đổi.</li> <li class=\"vn\">Phân biệt các bài tập áp dụng phân phối chuẩn với các bài tập áp dụng phân phối <em data-effect=\"italics\">t</em> của Student.</li> <li class=\"vn\">Tính cỡ mẫu cần thiết để ước lượng trung bình của tổng thể và tỷ lệ của tổng thể khi biết độ tin cậy và biên sai số mong muốn.</li> </ul></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"element-281\" class=\"eng\">By the end of this chapter, the student should be able to:</p> <ul id=\"list12315\"><li class=\"eng\">Calculate and interpret confidence intervals for estimating a population mean and a population proportion.</li> <li class=\"eng\">Interpret the Student's t probability distribution as the sample size changes.</li> <li class=\"eng\">Discriminate between problems applying the normal and the Student's <em data-effect=\"italics\">t</em> distributions.</li> <li class=\"eng\">Calculate the sample size required to estimate a population mean and a population proportion given a desired confidence level and margin of error.</li> </ul></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"element-281\" class=\"eng sub-en\">By the end of this chapter, the student should be able to:</p><p id=\"element-281-vn\" class=\"vn sub-vi\">Đến cuối chương này, sinh viên sẽ có thể:</p> <ul id=\"list12315\"><li class=\"eng sub-en\">Calculate and interpret confidence intervals for estimating a population mean and a population proportion.</li><li class=\"vn sub-vi\">Tính toán và diễn giải khoảng tin cậy để ước lượng trung bình của tổng thể và tỷ lệ của tổng thể.</li> <li class=\"eng sub-en\">Interpret the Student's t probability distribution as the sample size changes.</li><li class=\"vn sub-vi\">Diễn giải phân phối xác suất t của Student khi cỡ mẫu thay đổi.</li> <li class=\"eng sub-en\">Discriminate between problems applying the normal and the Student's <em data-effect=\"italics\">t</em> distributions.</li><li class=\"vn sub-vi\">Phân biệt các bài tập áp dụng phân phối chuẩn với các bài tập áp dụng phân phối <em data-effect=\"italics\">t</em> của Student.</li> <li class=\"eng sub-en\">Calculate the sample size required to estimate a population mean and a population proportion given a desired confidence level and margin of error.</li><li class=\"vn sub-vi\">Tính cỡ mẫu cần thiết để ước lượng trung bình của tổng thể và tỷ lệ của tổng thể khi biết độ tin cậy và biên sai số mong muốn.</li> </ul></div></section>",
+      "paragraphs": [
+        {
+          "en": "By the end of this chapter, the student should be able to:",
+          "vi": "Đến cuối chương này, sinh viên sẽ có thể:",
+          "enClean": "By the end of this chapter, the student should be able to:",
+          "viClean": "Đến cuối chương này, sinh viên sẽ có thể:"
+        }
+      ],
+      "items": [
+        {
+          "en": "Calculate and interpret confidence intervals for estimating a population mean and a population proportion.",
+          "vi": "Tính toán và diễn giải khoảng tin cậy để ước lượng trung bình của tổng thể và tỷ lệ của tổng thể."
+        },
+        {
+          "en": "Interpret the Student's t probability distribution as the sample size changes.",
+          "vi": "Diễn giải phân phối xác suất t của Student khi cỡ mẫu thay đổi."
+        },
+        {
+          "en": "Discriminate between problems applying the normal and the Student's t distributions.",
+          "vi": "Phân biệt các bài tập áp dụng phân phối chuẩn với các bài tập áp dụng phân phối t của Student."
+        },
+        {
+          "en": "Calculate the sample size required to estimate a population mean and a population proportion given a desired confidence level and margin of error.",
+          "vi": "Tính cỡ mẫu cần thiết để ước lượng trung bình của tổng thể và tỷ lệ của tổng thể khi biết độ tin cậy và biên sai số mong muốn."
+        }
+      ]
+    },
+    {
+      "id": "page_956190d1-4e35-4380-b7b1-9c8a38f432e7_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span data-type=\"\" itemprop=\"\" class=\"os-text\">Introduction</span>",
+      "vi": "<span data-type=\"\" itemprop=\"\" class=\"os-text\">Giới thiệu</span>",
+      "enClean": "Introduction",
+      "viClean": "Giới thiệu"
+    },
+    {
+      "id": "element-2812",
+      "type": "paragraph",
+      "en": "Suppose you were trying to determine the mean rent of a two-bedroom apartment in your town. You might look in the classified section of the newspaper, write down several rents listed, and average them together. You would have obtained a point estimate of the true mean. If you are trying to determine the percentage of times you make a basket when shooting a basketball, you might count the number of shots you make and divide that by the number of shots you attempted. In this case, you would have obtained a point estimate for the true proportion.",
+      "vi": "Giả sử bạn muốn xác định giá thuê trung bình của một căn hộ hai phòng ngủ trong thị trấn của mình. Bạn có thể xem mục rao vặt trên báo, ghi lại một số giá thuê được đăng và tính giá trị trung bình của chúng. Khi đó, bạn sẽ thu được một ước lượng điểm của giá trị trung bình thực sự. Nếu muốn xác định tỷ lệ số lần ném bóng vào rổ thành công khi chơi bóng rổ, bạn có thể đếm số lần ném trúng rồi chia cho tổng số lần ném. Trong trường hợp này, bạn sẽ thu được một ước lượng điểm cho tỷ lệ thực sự.",
+      "enClean": "Suppose you were trying to determine the mean rent of a two-bedroom apartment in your town. You might look in the classified section of the newspaper, write down several rents listed, and average them together. You would have obtained a point estimate of the true mean. If you are trying to determine the percentage of times you make a basket when shooting a basketball, you might count the number of shots you make and divide that by the number of shots you attempted. In this case, you would have obtained a point estimate for the true proportion.",
+      "viClean": "Giả sử bạn muốn xác định giá thuê trung bình của một căn hộ hai phòng ngủ trong thị trấn của mình. Bạn có thể xem mục rao vặt trên báo, ghi lại một số giá thuê được đăng và tính giá trị trung bình của chúng. Khi đó, bạn sẽ thu được một ước lượng điểm của giá trị trung bình thực sự. Nếu muốn xác định tỷ lệ số lần ném bóng vào rổ thành công khi chơi bóng rổ, bạn có thể đếm số lần ném trúng rồi chia cho tổng số lần ném. Trong trường hợp này, bạn sẽ thu được một ước lượng điểm cho tỷ lệ thực sự."
+    },
+    {
+      "id": "element-550",
+      "type": "paragraph",
+      "en": "We use sample data to make generalizations about an unknown population. This part of statistics is called <span data-type=\"term\" id=\"term-00001\" group-by=\"i\">inferential statistics</span>.  <strong>The sample data help us to make an estimate of a population <span data-type=\"term\" id=\"term-00002\" group-by=\"p\">parameter</span></strong>. We realize that the point estimate is most likely not the exact value of the population parameter, but close to it. After calculating point estimates, we construct interval estimates, called confidence intervals.",
+      "vi": "Chúng ta sử dụng dữ liệu mẫu để đưa ra những khái quát về một tổng thể chưa biết. Phần thống kê này được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"i\">thống kê suy diễn</span>. <strong>Dữ liệu mẫu giúp chúng ta ước lượng một <span data-type=\"term\" id=\"term-00002\" group-by=\"p\">tham số</span> của tổng thể</strong>. Chúng ta nhận thấy rằng ước lượng điểm nhiều khả năng không bằng chính xác giá trị của tham số tổng thể, nhưng sẽ gần với giá trị đó. Sau khi tính các ước lượng điểm, chúng ta xây dựng các ước lượng dạng khoảng, được gọi là khoảng tin cậy.",
+      "enClean": "We use sample data to make generalizations about an unknown population. This part of statistics is called inferential statistics. The sample data help us to make an estimate of a population parameter. We realize that the point estimate is most likely not the exact value of the population parameter, but close to it. After calculating point estimates, we construct interval estimates, called confidence intervals.",
+      "viClean": "Chúng ta sử dụng dữ liệu mẫu để đưa ra những khái quát về một tổng thể chưa biết. Phần thống kê này được gọi là thống kê suy diễn. Dữ liệu mẫu giúp chúng ta ước lượng một tham số của tổng thể. Chúng ta nhận thấy rằng ước lượng điểm nhiều khả năng không bằng chính xác giá trị của tham số tổng thể, nhưng sẽ gần với giá trị đó. Sau khi tính các ước lượng điểm, chúng ta xây dựng các ước lượng dạng khoảng, được gọi là khoảng tin cậy."
+    },
+    {
+      "id": "element-667",
+      "type": "paragraph",
+      "en": "In this chapter, you will learn to construct and interpret confidence intervals. You will also learn a new distribution, the Student's-t, and how it is used with these intervals. Throughout the chapter, it is important to keep in mind that the confidence interval is a random variable. It is the population parameter that is fixed.",
+      "vi": "Trong chương này, bạn sẽ học cách xây dựng và diễn giải các khoảng tin cậy. Bạn cũng sẽ tìm hiểu một phân phối mới, phân phối t Student (phân phối t), và cách sử dụng phân phối này với các khoảng tin cậy. Trong suốt chương, điều quan trọng cần ghi nhớ là khoảng tin cậy là một biến ngẫu nhiên. Tham số tổng thể mới là đại lượng cố định.",
+      "enClean": "In this chapter, you will learn to construct and interpret confidence intervals. You will also learn a new distribution, the Student's-t, and how it is used with these intervals. Throughout the chapter, it is important to keep in mind that the confidence interval is a random variable. It is the population parameter that is fixed.",
+      "viClean": "Trong chương này, bạn sẽ học cách xây dựng và diễn giải các khoảng tin cậy. Bạn cũng sẽ tìm hiểu một phân phối mới, phân phối t Student (phân phối t), và cách sử dụng phân phối này với các khoảng tin cậy. Trong suốt chương, điều quan trọng cần ghi nhớ là khoảng tin cậy là một biến ngẫu nhiên. Tham số tổng thể mới là đại lượng cố định."
+    },
+    {
+      "id": "element-560",
+      "type": "paragraph",
+      "en": "If you worked in the marketing department of an entertainment company, you might be interested in the mean number of songs a consumer downloads a month from Apple Music. If so, you could conduct a survey and calculate the sample mean, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span>, and the sample standard deviation, <em data-effect=\"italics\">s</em>. You would use <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> to estimate the population mean and <em data-effect=\"italics\">s</em> to estimate the population standard deviation. The sample mean, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span>, is the <span data-type=\"term\" id=\"term-00003\" group-by=\"p\">point estimate</span> for the population mean, <em data-effect=\"italics\">μ</em>. The sample standard deviation, <em data-effect=\"italics\">s</em>, is the point estimate for the population standard deviation, <em data-effect=\"italics\">σ</em>.",
+      "vi": "Nếu làm việc trong bộ phận tiếp thị của một công ty giải trí, bạn có thể quan tâm đến số bài hát trung bình mà một người tiêu dùng tải xuống mỗi tháng từ Apple Music. Khi đó, bạn có thể tiến hành khảo sát và tính trung bình mẫu, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span>, cùng độ lệch chuẩn mẫu, <em data-effect=\"italics\">s</em>. Bạn sẽ dùng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> để ước lượng trung bình tổng thể và dùng <em data-effect=\"italics\">s</em> để ước lượng độ lệch chuẩn tổng thể. Trung bình mẫu, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span>, là <span data-type=\"term\" id=\"term-00003\" group-by=\"p\">ước lượng điểm</span> cho trung bình tổng thể, <em data-effect=\"italics\">μ</em>. Độ lệch chuẩn mẫu, <em data-effect=\"italics\">s</em>, là ước lượng điểm cho độ lệch chuẩn tổng thể, <em data-effect=\"italics\">σ</em>.",
+      "enClean": "If you worked in the marketing department of an entertainment company, you might be interested in the mean number of songs a consumer downloads a month from Apple Music. If so, you could conduct a survey and calculate the sample mean, x¯, and the sample standard deviation, s. You would use x¯ to estimate the population mean and s to estimate the population standard deviation. The sample mean, x¯, is the point estimate for the population mean, μ. The sample standard deviation, s, is the point estimate for the population standard deviation, σ.",
+      "viClean": "Nếu làm việc trong bộ phận tiếp thị của một công ty giải trí, bạn có thể quan tâm đến số bài hát trung bình mà một người tiêu dùng tải xuống mỗi tháng từ Apple Music. Khi đó, bạn có thể tiến hành khảo sát và tính trung bình mẫu, x¯, cùng độ lệch chuẩn mẫu, s. Bạn sẽ dùng x¯ để ước lượng trung bình tổng thể và dùng s để ước lượng độ lệch chuẩn tổng thể. Trung bình mẫu, x¯, là ước lượng điểm cho trung bình tổng thể, μ. Độ lệch chuẩn mẫu, s, là ước lượng điểm cho độ lệch chuẩn tổng thể, σ."
+    },
+    {
+      "id": "eip-65",
+      "type": "paragraph",
+      "en": "Each of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> and <em data-effect=\"italics\">s</em> is called a statistic.",
+      "vi": "Mỗi đại lượng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> và <em data-effect=\"italics\">s</em> được gọi là một thống kê.",
+      "enClean": "Each of x¯ and s is called a statistic.",
+      "viClean": "Mỗi đại lượng x¯ và s được gọi là một thống kê."
+    },
+    {
+      "id": "element-510",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00004\" group-by=\"c\">confidence interval</span> is another type of estimate but, instead of being just one number, it is an interval of numbers. It provides a range of reasonable values in which we expect the population parameter to fall. There is no guarantee that a given confidence interval does capture the parameter, but there is a predictable probability of success.",
+      "vi": "<span data-type=\"term\" id=\"term-00004\" group-by=\"c\">Khoảng tin cậy</span> là một loại ước lượng khác; tuy nhiên, thay vì chỉ là một con số, nó là một khoảng gồm nhiều giá trị. Khoảng này cung cấp một phạm vi các giá trị hợp lý mà ta kỳ vọng tham số tổng thể nằm trong đó. Không có gì bảo đảm rằng một khoảng tin cậy cụ thể sẽ bao hàm tham số, nhưng xác suất thành công có thể dự đoán được.",
+      "enClean": "A confidence interval is another type of estimate but, instead of being just one number, it is an interval of numbers. It provides a range of reasonable values in which we expect the population parameter to fall. There is no guarantee that a given confidence interval does capture the parameter, but there is a predictable probability of success.",
+      "viClean": "Khoảng tin cậy là một loại ước lượng khác; tuy nhiên, thay vì chỉ là một con số, nó là một khoảng gồm nhiều giá trị. Khoảng này cung cấp một phạm vi các giá trị hợp lý mà ta kỳ vọng tham số tổng thể nằm trong đó. Không có gì bảo đảm rằng một khoảng tin cậy cụ thể sẽ bao hàm tham số, nhưng xác suất thành công có thể dự đoán được."
+    },
+    {
+      "id": "element-53",
+      "type": "paragraph",
+      "en": "Suppose, for the Apple Music example, we do not know the population mean <em data-effect=\"italics\">μ</em>, but we do know that the population standard deviation is <em data-effect=\"italics\">σ</em> = 1 and our sample size is 100. Then, by the central limit theorem, the standard deviation for the sample mean is",
+      "vi": "Giả sử trong ví dụ về Apple Music, ta không biết trung bình tổng thể <em data-effect=\"italics\">μ</em>, nhưng biết độ lệch chuẩn tổng thể là <em data-effect=\"italics\">σ</em> = 1 và cỡ mẫu là 100. Khi đó, theo định lý giới hạn trung tâm, độ lệch chuẩn của trung bình mẫu là",
+      "enClean": "Suppose, for the Apple Music example, we do not know the population mean μ, but we do know that the population standard deviation is σ = 1 and our sample size is 100. Then, by the central limit theorem, the standard deviation for the sample mean is",
+      "viClean": "Giả sử trong ví dụ về Apple Music, ta không biết trung bình tổng thể μ, nhưng biết độ lệch chuẩn tổng thể là σ = 1 và cỡ mẫu là 100. Khi đó, theo định lý giới hạn trung tâm, độ lệch chuẩn của trung bình mẫu là"
+    },
+    {
+      "id": "element-730",
+      "type": "paragraph",
+      "en": "The <span data-type=\"term\" id=\"term-00005\" group-by=\"E\">Empirical Rule</span>, which applies to bell-shaped distributions, says that in approximately 95% of the samples, the sample mean, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span>, will be within two standard deviations of the population mean <em data-effect=\"italics\">μ</em>. For our Apple Music example, two standard deviations is (2)(0.1) = 0.2. The sample mean <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> is likely to be within 0.2 units of <em data-effect=\"italics\">μ</em>.",
+      "vi": "<span data-type=\"term\" id=\"term-00005\" group-by=\"E\">Quy tắc thực nghiệm</span>, áp dụng cho các phân phối có dạng hình chuông, cho biết rằng trong khoảng 95% số mẫu, trung bình mẫu, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span>, sẽ nằm cách trung bình tổng thể <em data-effect=\"italics\">μ</em> không quá hai độ lệch chuẩn. Trong ví dụ Apple Music, hai độ lệch chuẩn bằng (2)(0,1) = 0,2. Trung bình mẫu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> có khả năng nằm cách <em data-effect=\"italics\">μ</em> không quá 0,2 đơn vị.",
+      "enClean": "The Empirical Rule, which applies to bell-shaped distributions, says that in approximately 95% of the samples, the sample mean, x¯, will be within two standard deviations of the population mean μ. For our Apple Music example, two standard deviations is (2)(0.1) = 0.2. The sample mean x¯ is likely to be within 0.2 units of μ.",
+      "viClean": "Quy tắc thực nghiệm, áp dụng cho các phân phối có dạng hình chuông, cho biết rằng trong khoảng 95% số mẫu, trung bình mẫu, x¯, sẽ nằm cách trung bình tổng thể μ không quá hai độ lệch chuẩn. Trong ví dụ Apple Music, hai độ lệch chuẩn bằng (2)(0,1) = 0,2. Trung bình mẫu x¯ có khả năng nằm cách μ không quá 0,2 đơn vị."
+    },
+    {
+      "id": "element-457",
+      "type": "paragraph",
+      "en": "Because <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> is within 0.2 units of <em data-effect=\"italics\">μ</em>, which is unknown, then <em data-effect=\"italics\">μ</em> is likely to be within 0.2 units\nof <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> in 95% of the samples. The population mean <em data-effect=\"italics\">μ</em> is contained in an interval whose lower number is calculated by taking the sample mean and subtracting two standard deviations (2)(0.1) and whose upper number is calculated by taking the sample mean and adding two standard deviations. In other words, <em data-effect=\"italics\">μ</em> is between <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;0</mtext><mtext>.2</mtext></mrow></mrow></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;0</mtext><mtext>.2</mtext></mrow></mrow></mrow></math></span> in 95% of all the samples.",
+      "vi": "Vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> cách <em data-effect=\"italics\">μ</em> một khoảng 0,2 đơn vị, trong khi <em data-effect=\"italics\">μ</em> chưa biết, nên trong 95% số mẫu, nhiều khả năng <em data-effect=\"italics\">μ</em> nằm cách <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> không quá 0,2 đơn vị. Trung bình tổng thể <em data-effect=\"italics\">μ</em> nằm trong một khoảng có cận dưới được tính bằng cách lấy trung bình mẫu trừ đi hai độ lệch chuẩn (2)(0,1), và cận trên được tính bằng cách lấy trung bình mẫu cộng thêm hai độ lệch chuẩn. Nói cách khác, trong 95% tất cả các mẫu, <em data-effect=\"italics\">μ</em> nằm giữa <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;0</mtext><mtext>,2</mtext></mrow></mrow></mrow></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;0</mtext><mtext>,2</mtext></mrow></mrow></mrow></math></span>.",
+      "enClean": "Because x¯ is within 0.2 units of μ, which is unknown, then μ is likely to be within 0.2 units of x¯ in 95% of the samples. The population mean μ is contained in an interval whose lower number is calculated by taking the sample mean and subtracting two standard deviations (2)(0.1) and whose upper number is calculated by taking the sample mean and adding two standard deviations. In other words, μ is between x¯ − 0.2 and x¯ + 0.2 in 95% of all the samples.",
+      "viClean": "Vì x¯ cách μ một khoảng 0,2 đơn vị, trong khi μ chưa biết, nên trong 95% số mẫu, nhiều khả năng μ nằm cách x¯ không quá 0,2 đơn vị. Trung bình tổng thể μ nằm trong một khoảng có cận dưới được tính bằng cách lấy trung bình mẫu trừ đi hai độ lệch chuẩn (2)(0,1), và cận trên được tính bằng cách lấy trung bình mẫu cộng thêm hai độ lệch chuẩn. Nói cách khác, trong 95% tất cả các mẫu, μ nằm giữa x¯ − 0,2 và x¯ + 0,2."
+    },
+    {
+      "id": "element-433",
+      "type": "paragraph",
+      "en": "For the Apple Music example, suppose that a sample produced a sample mean <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mtext>&nbsp;2</mtext></mrow></mrow></math></span>. Then the unknown population mean <em data-effect=\"italics\">μ</em> is between",
+      "vi": "Xét ví dụ về Apple Music, giả sử một mẫu cho trung bình mẫu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mtext>&nbsp;2</mtext></mrow></mrow></math></span>. Khi đó, trung bình tổng thể chưa biết <em data-effect=\"italics\">μ</em> nằm giữa",
+      "enClean": "For the Apple Music example, suppose that a sample produced a sample mean x¯ = 2. Then the unknown population mean μ is between",
+      "viClean": "Xét ví dụ về Apple Music, giả sử một mẫu cho trung bình mẫu x¯ = 2. Khi đó, trung bình tổng thể chưa biết μ nằm giữa"
+    },
+    {
+      "id": "element-501",
+      "type": "paragraph",
+      "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mn>0.2</mn></mrow><mo>=</mo><mrow><mn>2</mn><mo>−</mo><mn>0.2</mn></mrow><mo>=</mo><mn>1.8</mn></mrow></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>+</mo><mn>0.2</mn></mrow><mo>=</mo><mrow><mn>2</mn><mo>+</mo><mn>0.2</mn></mrow><mo>=</mo><mn>2.2</mn></mrow></mrow></math></span>",
+      "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mn>0,2</mn></mrow><mo>=</mo><mrow><mn>2</mn><mo>−</mo><mn>0,2</mn></mrow><mo>=</mo><mn>1,8</mn></mrow></mrow></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>+</mo><mn>0,2</mn></mrow><mo>=</mo><mrow><mn>2</mn><mo>+</mo><mn>0,2</mn></mrow><mo>=</mo><mn>2,2</mn></mrow></mrow></math></span>",
+      "enClean": "x¯−0.2=2−0.2=1.8 and x¯+0.2=2+0.2=2.2",
+      "viClean": "x¯−0,2=2−0,2=1,8 và x¯+0,2=2+0,2=2,2"
+    },
+    {
+      "id": "element-567",
+      "type": "paragraph",
+      "en": "We say that we are <strong>95% confident</strong> that the unknown population mean number of songs downloaded from Apple Music per month is between 1.8 and 2.2. <strong>The 95% confidence interval is (1.8, 2.2).</strong>",
+      "vi": "Ta nói rằng ta <strong>tin cậy 95%</strong> rằng số bài hát trung bình chưa biết được tải xuống từ Apple Music mỗi tháng trong tổng thể nằm giữa 1,8 và 2,2. <strong>Khoảng tin cậy 95% là (1,8; 2,2).</strong>",
+      "enClean": "We say that we are 95% confident that the unknown population mean number of songs downloaded from Apple Music per month is between 1.8 and 2.2. The 95% confidence interval is (1.8, 2.2).",
+      "viClean": "Ta nói rằng ta tin cậy 95% rằng số bài hát trung bình chưa biết được tải xuống từ Apple Music mỗi tháng trong tổng thể nằm giữa 1,8 và 2,2. Khoảng tin cậy 95% là (1,8; 2,2)."
+    },
+    {
+      "id": "element-484",
+      "type": "paragraph",
+      "en": "The 95% confidence interval implies two possibilities. Either the interval (1.8, 2.2) contains the true mean <em data-effect=\"italics\">μ</em> or our sample produced an <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> that is not within 0.2 units of the true mean <em data-effect=\"italics\">μ</em>. The first possibility happens for 95% of well-chosen samples. It is important to remember that the second possibility happens for 5% of samples, even though correct procedures are followed.",
+      "vi": "Khoảng tin cậy 95% hàm ý hai khả năng. Hoặc khoảng (1,8; 2,2) chứa trung bình thực <em data-effect=\"italics\">μ</em>, hoặc mẫu của ta cho một <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> cách trung bình thực <em data-effect=\"italics\">μ</em> quá 0,2 đơn vị. Khả năng thứ nhất xảy ra với 95% các mẫu được chọn phù hợp. Điều quan trọng cần nhớ là khả năng thứ hai vẫn xảy ra với 5% số mẫu, ngay cả khi đã tuân thủ đúng quy trình.",
+      "enClean": "The 95% confidence interval implies two possibilities. Either the interval (1.8, 2.2) contains the true mean μ or our sample produced an x¯ that is not within 0.2 units of the true mean μ. The first possibility happens for 95% of well-chosen samples. It is important to remember that the second possibility happens for 5% of samples, even though correct procedures are followed.",
+      "viClean": "Khoảng tin cậy 95% hàm ý hai khả năng. Hoặc khoảng (1,8; 2,2) chứa trung bình thực μ, hoặc mẫu của ta cho một x¯ cách trung bình thực μ quá 0,2 đơn vị. Khả năng thứ nhất xảy ra với 95% các mẫu được chọn phù hợp. Điều quan trọng cần nhớ là khả năng thứ hai vẫn xảy ra với 5% số mẫu, ngay cả khi đã tuân thủ đúng quy trình."
+    },
+    {
+      "id": "element-39",
+      "type": "paragraph",
+      "en": "Remember that a confidence interval is created for an unknown population parameter like the population mean, <em data-effect=\"italics\">μ</em>. Confidence intervals for some parameters have the form:",
+      "vi": "Hãy nhớ rằng khoảng tin cậy được lập cho một tham số tổng thể chưa biết, chẳng hạn như trung bình tổng thể <em data-effect=\"italics\">μ</em>. Khoảng tin cậy của một số tham số có dạng:",
+      "enClean": "Remember that a confidence interval is created for an unknown population parameter like the population mean, μ. Confidence intervals for some parameters have the form:",
+      "viClean": "Hãy nhớ rằng khoảng tin cậy được lập cho một tham số tổng thể chưa biết, chẳng hạn như trung bình tổng thể μ. Khoảng tin cậy của một số tham số có dạng:"
+    },
+    {
+      "id": "element-75",
+      "type": "paragraph",
+      "en": "<strong>(point estimate – margin of error, point estimate + </strong> <span data-type=\"term\" id=\"term-00006\" group-by=\"m\">margin of error</span><strong>)</strong>",
+      "vi": "<strong>(Ước lượng điểm – biên sai số, ước lượng điểm + </strong> <span data-type=\"term\" id=\"term-00006\" group-by=\"m\">biên sai số</span><strong>)</strong>",
+      "enClean": "(point estimate – margin of error, point estimate + margin of error)",
+      "viClean": "(Ước lượng điểm – biên sai số, ước lượng điểm + biên sai số)"
+    },
+    {
+      "id": "element-485",
+      "type": "paragraph",
+      "en": "The margin of error depends on the confidence level or percentage of confidence and the standard error of the mean.",
+      "vi": "Biên sai số phụ thuộc vào độ tin cậy hoặc tỷ lệ phần trăm độ tin cậy, cũng như sai số chuẩn của trung bình.",
+      "enClean": "The margin of error depends on the confidence level or percentage of confidence and the standard error of the mean.",
+      "viClean": "Biên sai số phụ thuộc vào độ tin cậy hoặc tỷ lệ phần trăm độ tin cậy, cũng như sai số chuẩn của trung bình."
+    },
+    {
+      "id": "eip-255",
+      "type": "paragraph",
+      "en": "When you read newspapers and journals, some reports will use the phrase \"margin of error.\" Other reports will not use that phrase, but include a confidence interval as the point estimate plus or minus the margin of error. These are two ways of expressing the same concept.",
+      "vi": "Khi đọc báo và tạp chí, bạn sẽ thấy một số bài viết dùng cụm từ “biên sai số”. Những bài viết khác không dùng cụm từ đó nhưng nêu khoảng tin cậy dưới dạng ước lượng điểm cộng hoặc trừ biên sai số. Đây là hai cách diễn đạt cùng một khái niệm.",
+      "enClean": "When you read newspapers and journals, some reports will use the phrase \"margin of error.\" Other reports will not use that phrase, but include a confidence interval as the point estimate plus or minus the margin of error. These are two ways of expressing the same concept.",
+      "viClean": "Khi đọc báo và tạp chí, bạn sẽ thấy một số bài viết dùng cụm từ “biên sai số”. Những bài viết khác không dùng cụm từ đó nhưng nêu khoảng tin cậy dưới dạng ước lượng điểm cộng hoặc trừ biên sai số. Đây là hai cách diễn đạt cùng một khái niệm."
+    },
+    {
+      "id": "eip-882",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm127604736-vn\" class=\"vn\">Mặc dù giáo trình chỉ trình bày các khoảng tin cậy đối xứng, vẫn có những khoảng tin cậy không đối xứng (ví dụ: khoảng tin cậy cho độ lệch chuẩn).</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm127604736\" class=\"eng\">Although the text only covers symmetrical confidence intervals, there are non-symmetrical confidence intervals (for example, a confidence interval for the standard deviation).</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm127604736\" class=\"eng sub-en\">Although the text only covers symmetrical confidence intervals, there are non-symmetrical confidence intervals (for example, a confidence interval for the standard deviation).</p><p id=\"eip-idm127604736-vn\" class=\"vn sub-vi\">Mặc dù giáo trình chỉ trình bày các khoảng tin cậy đối xứng, vẫn có những khoảng tin cậy không đối xứng (ví dụ: khoảng tin cậy cho độ lệch chuẩn).</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "Although the text only covers symmetrical confidence intervals, there are non-symmetrical confidence intervals (for example, a confidence interval for the standard deviation).",
+          "vi": "Mặc dù giáo trình chỉ trình bày các khoảng tin cậy đối xứng, vẫn có những khoảng tin cậy không đối xứng (ví dụ: khoảng tin cậy cho độ lệch chuẩn).",
+          "enClean": "Although the text only covers symmetrical confidence intervals, there are non-symmetrical confidence intervals (for example, a confidence interval for the standard deviation).",
+          "viClean": "Mặc dù giáo trình chỉ trình bày các khoảng tin cậy đối xứng, vẫn có những khoảng tin cậy không đối xứng (ví dụ: khoảng tin cậy cho độ lệch chuẩn)."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp47490208",
+      "type": "callout",
+      "titleVi": "Bài tập hợp tác",
+      "titleEn": "Collaborative Exercise",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"element-906-vn\" class=\"vn\">Yêu cầu giảng viên ghi lại số bữa ăn mỗi sinh viên trong lớp bạn ăn ở ngoài trong một tuần. Giả sử độ lệch chuẩn đã biết bằng ba bữa. Hãy lập khoảng tin cậy xấp xỉ 95% cho trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài mỗi tuần.</p> <ol id=\"element-997\"><li class=\"vn\">Tính trung bình mẫu.</li> <li class=\"vn\">Cho <em data-effect=\"italics\">σ</em> = 3 và <em data-effect=\"italics\">n</em> = số sinh viên được khảo sát.</li> <li class=\"vn\">Lập khoảng <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mrow><mrow><mtext>2</mtext></mrow><mo>⋅</mo></mrow></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow><mtext>,&nbsp;</mtext><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mtext>&nbsp;+&nbsp;</mtext><mrow><mrow><mtext>2</mtext><mo>⋅</mo></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow></mrow><mo>)</mo></mrow></mrow></mrow></math>.</li> </ol><p id=\"element-927-vn\" class=\"vn\">Ta nói rằng mình tin cậy xấp xỉ 95% rằng trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài trong một tuần nằm giữa __________ và ___________.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"element-906\" class=\"eng\">Have your instructor record the number of meals each student in your class eats out in a week. Assume that the standard deviation is known to be three meals. Construct an approximate 95% confidence interval for the true mean number of meals students eat out each week.</p> <ol id=\"element-997\"><li class=\"eng\">Calculate the sample mean.</li> <li class=\"eng\">Let <em data-effect=\"italics\">σ</em> = 3 and <em data-effect=\"italics\">n</em> = the number of students surveyed.</li> <li class=\"eng\">Construct the interval <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mrow><mrow><mtext>2</mtext></mrow><mo>⋅</mo></mrow></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow><mtext>,&nbsp;</mtext><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mtext>&nbsp;+&nbsp;</mtext><mrow><mrow><mtext>2</mtext><mo>⋅</mo></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow></mrow><mo>)</mo></mrow></mrow></mrow></math>.</li> </ol><p id=\"element-927\" class=\"eng\">We say we are approximately 95% confident that the true mean number of meals that students eat out in a week is between __________ and ___________.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"element-906\" class=\"eng sub-en\">Have your instructor record the number of meals each student in your class eats out in a week. Assume that the standard deviation is known to be three meals. Construct an approximate 95% confidence interval for the true mean number of meals students eat out each week.</p><p id=\"element-906-vn\" class=\"vn sub-vi\">Yêu cầu giảng viên ghi lại số bữa ăn mỗi sinh viên trong lớp bạn ăn ở ngoài trong một tuần. Giả sử độ lệch chuẩn đã biết bằng ba bữa. Hãy lập khoảng tin cậy xấp xỉ 95% cho trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài mỗi tuần.</p> <ol id=\"element-997\"><li class=\"eng sub-en\">Calculate the sample mean.</li><li class=\"vn sub-vi\">Tính trung bình mẫu.</li> <li class=\"eng sub-en\">Let <em data-effect=\"italics\">σ</em> = 3 and <em data-effect=\"italics\">n</em> = the number of students surveyed.</li><li class=\"vn sub-vi\">Cho <em data-effect=\"italics\">σ</em> = 3 và <em data-effect=\"italics\">n</em> = số sinh viên được khảo sát.</li> <li class=\"eng sub-en\">Construct the interval <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mrow><mrow><mtext>2</mtext></mrow><mo>⋅</mo></mrow></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow><mtext>,&nbsp;</mtext><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mtext>&nbsp;+&nbsp;</mtext><mrow><mrow><mtext>2</mtext><mo>⋅</mo></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow></mrow><mo>)</mo></mrow></mrow></mrow></math>.</li><li class=\"vn sub-vi\">Lập khoảng <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mrow><mrow><mtext>2</mtext></mrow><mo>⋅</mo></mrow></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow><mtext>,&nbsp;</mtext><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mtext>&nbsp;+&nbsp;</mtext><mrow><mrow><mtext>2</mtext><mo>⋅</mo></mrow><mo>⁢</mo><mrow><mrow><mfrac><mtext>σ</mtext><mrow><msqrt><mtext>n</mtext></msqrt></mrow></mfrac></mrow></mrow></mrow></mrow><mo>)</mo></mrow></mrow></mrow></math>.</li> </ol><p id=\"element-927\" class=\"eng sub-en\">We say we are approximately 95% confident that the true mean number of meals that students eat out in a week is between __________ and ___________.</p><p id=\"element-927-vn\" class=\"vn sub-vi\">Ta nói rằng mình tin cậy xấp xỉ 95% rằng trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài trong một tuần nằm giữa __________ và ___________.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Have your instructor record the number of meals each student in your class eats out in a week. Assume that the standard deviation is known to be three meals. Construct an approximate 95% confidence interval for the true mean number of meals students eat out each week.",
+          "vi": "Yêu cầu giảng viên ghi lại số bữa ăn mỗi sinh viên trong lớp bạn ăn ở ngoài trong một tuần. Giả sử độ lệch chuẩn đã biết bằng ba bữa. Hãy lập khoảng tin cậy xấp xỉ 95% cho trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài mỗi tuần.",
+          "enClean": "Have your instructor record the number of meals each student in your class eats out in a week. Assume that the standard deviation is known to be three meals. Construct an approximate 95% confidence interval for the true mean number of meals students eat out each week.",
+          "viClean": "Yêu cầu giảng viên ghi lại số bữa ăn mỗi sinh viên trong lớp bạn ăn ở ngoài trong một tuần. Giả sử độ lệch chuẩn đã biết bằng ba bữa. Hãy lập khoảng tin cậy xấp xỉ 95% cho trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài mỗi tuần."
+        },
+        {
+          "en": "We say we are approximately 95% confident that the true mean number of meals that students eat out in a week is between __________ and ___________.",
+          "vi": "Ta nói rằng mình tin cậy xấp xỉ 95% rằng trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài trong một tuần nằm giữa __________ và ___________.",
+          "enClean": "We say we are approximately 95% confident that the true mean number of meals that students eat out in a week is between __________ and ___________.",
+          "viClean": "Ta nói rằng mình tin cậy xấp xỉ 95% rằng trung bình thực sự của số bữa ăn sinh viên ăn ở ngoài trong một tuần nằm giữa __________ và ___________."
+        }
+      ],
+      "items": [
+        {
+          "en": "Calculate the sample mean.",
+          "vi": "Tính trung bình mẫu."
+        },
+        {
+          "en": "Let σ = 3 and n = the number of students surveyed.",
+          "vi": "Cho σ = 3 và n = số sinh viên được khảo sát."
+        },
+        {
+          "en": "Construct the interval (x¯−2⋅(σ)/(n), x¯ + 2⋅(σ)/(n)).",
+          "vi": "Lập khoảng (x¯−2⋅(σ)/(n), x¯ + 2⋅(σ)/(n))."
+        }
+      ]
+    }
+  ]
+}

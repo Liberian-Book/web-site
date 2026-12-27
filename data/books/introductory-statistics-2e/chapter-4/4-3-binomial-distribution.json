@@ -1,0 +1,745 @@
+{
+  "slug": "4-3-binomial-distribution",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-4",
+  "titleVi": "4.3 Phân phối nhị thức",
+  "totalBlocks": 58,
+  "blocks": [
+    {
+      "id": "page_bc688b3a-f3f9-4686-899c-da9dae9fbf31_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">4.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Binomial Distribution</span>",
+      "vi": "<span class=\"os-number\">4.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối nhị thức</span>",
+      "enClean": "4.3 Binomial Distribution",
+      "viClean": "4.3 Phân phối nhị thức"
+    },
+    {
+      "id": "element-999",
+      "type": "paragraph",
+      "en": "There are three characteristics of a binomial experiment.",
+      "vi": "Một thí nghiệm nhị thức có ba đặc điểm.",
+      "enClean": "There are three characteristics of a binomial experiment.",
+      "viClean": "Một thí nghiệm nhị thức có ba đặc điểm."
+    },
+    {
+      "id": "element-591",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"element-591\" class=\"reader-content-list\"><li class=\"vn\">Có một số phép thử cố định. Hãy xem các phép thử là những lần lặp lại của một thí nghiệm. Chữ <em data-effect=\"italics\">n</em> biểu thị số phép thử.</li> <li class=\"vn\">Mỗi phép thử chỉ có hai kết quả có thể xảy ra, gọi là “thành công” và “thất bại”. Chữ <em data-effect=\"italics\">p</em> biểu thị xác suất thành công trong một phép thử, còn <em data-effect=\"italics\">q</em> biểu thị xác suất thất bại trong một phép thử. <em data-effect=\"italics\">p</em> + <em data-effect=\"italics\">q</em> = 1.</li> <li class=\"vn\"><em data-effect=\"italics\">n</em> phép thử độc lập và được lặp lại trong các điều kiện giống hệt nhau. Vì <em data-effect=\"italics\">n</em> phép thử độc lập nên kết quả của một phép thử không giúp dự đoán kết quả của phép thử khác. Có thể diễn đạt theo cách khác là trong từng phép thử riêng lẻ, xác suất thành công <em data-effect=\"italics\">p</em> và xác suất thất bại <em data-effect=\"italics\">q</em> luôn không đổi. Ví dụ, đoán ngẫu nhiên câu hỏi đúng-sai về thống kê chỉ có hai kết quả. Nếu thành công là đoán đúng thì thất bại là đoán sai. Giả sử Joe luôn đoán đúng một câu hỏi đúng-sai về thống kê bất kỳ với xác suất <em data-effect=\"italics\">p</em> = 0,6. Khi đó, <em data-effect=\"italics\">q</em> = 0,4. Điều này có nghĩa là với mỗi câu hỏi đúng-sai về thống kê mà Joe trả lời, xác suất thành công của anh ấy (<em data-effect=\"italics\">p</em> = 0,6) và xác suất thất bại (<em data-effect=\"italics\">q</em> = 0,4) đều không đổi.</li> </ol>",
+      "listHtmlEn": "<ol id=\"element-591\" class=\"reader-content-list\"><li class=\"eng\">There are a fixed number of trials. Think of trials as repetitions of an experiment. The letter <em data-effect=\"italics\">n</em> denotes the number of trials.</li> <li class=\"eng\">There are only two possible outcomes, called \"success\" and \"failure,\" for each trial. The letter <em data-effect=\"italics\">p</em> denotes the probability of a success on one trial, and <em data-effect=\"italics\">q</em> denotes the probability of a failure on one trial. <em data-effect=\"italics\">p</em> + <em data-effect=\"italics\">q</em> = 1.</li> <li class=\"eng\">The <em data-effect=\"italics\">n</em> trials are independent and are repeated using identical conditions. Because the <em data-effect=\"italics\">n</em> trials are independent, the outcome of one trial does not help in predicting the outcome of another trial. Another way of saying this is that for each individual trial, the probability, <em data-effect=\"italics\">p</em>, of a success and probability, <em data-effect=\"italics\">q</em>, of a failure remain the same. For example, randomly guessing at a true-false statistics question has only two outcomes. If a success is guessing correctly, then a failure is guessing incorrectly. Suppose Joe always guesses correctly on any statistics true-false question with probability <em data-effect=\"italics\">p</em> = 0.6. Then, <em data-effect=\"italics\">q</em> = 0.4. This means that for every true-false statistics question Joe answers, his probability of success (<em data-effect=\"italics\">p</em> = 0.6) and his probability of failure (<em data-effect=\"italics\">q</em> = 0.4) remain the same.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"element-591\" class=\"reader-content-list\"><li class=\"eng sub-en\">There are a fixed number of trials. Think of trials as repetitions of an experiment. The letter <em data-effect=\"italics\">n</em> denotes the number of trials.</li><li class=\"vn sub-vi\">Có một số phép thử cố định. Hãy xem các phép thử là những lần lặp lại của một thí nghiệm. Chữ <em data-effect=\"italics\">n</em> biểu thị số phép thử.</li> <li class=\"eng sub-en\">There are only two possible outcomes, called \"success\" and \"failure,\" for each trial. The letter <em data-effect=\"italics\">p</em> denotes the probability of a success on one trial, and <em data-effect=\"italics\">q</em> denotes the probability of a failure on one trial. <em data-effect=\"italics\">p</em> + <em data-effect=\"italics\">q</em> = 1.</li><li class=\"vn sub-vi\">Mỗi phép thử chỉ có hai kết quả có thể xảy ra, gọi là “thành công” và “thất bại”. Chữ <em data-effect=\"italics\">p</em> biểu thị xác suất thành công trong một phép thử, còn <em data-effect=\"italics\">q</em> biểu thị xác suất thất bại trong một phép thử. <em data-effect=\"italics\">p</em> + <em data-effect=\"italics\">q</em> = 1.</li> <li class=\"eng sub-en\">The <em data-effect=\"italics\">n</em> trials are independent and are repeated using identical conditions. Because the <em data-effect=\"italics\">n</em> trials are independent, the outcome of one trial does not help in predicting the outcome of another trial. Another way of saying this is that for each individual trial, the probability, <em data-effect=\"italics\">p</em>, of a success and probability, <em data-effect=\"italics\">q</em>, of a failure remain the same. For example, randomly guessing at a true-false statistics question has only two outcomes. If a success is guessing correctly, then a failure is guessing incorrectly. Suppose Joe always guesses correctly on any statistics true-false question with probability <em data-effect=\"italics\">p</em> = 0.6. Then, <em data-effect=\"italics\">q</em> = 0.4. This means that for every true-false statistics question Joe answers, his probability of success (<em data-effect=\"italics\">p</em> = 0.6) and his probability of failure (<em data-effect=\"italics\">q</em> = 0.4) remain the same.</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">n</em> phép thử độc lập và được lặp lại trong các điều kiện giống hệt nhau. Vì <em data-effect=\"italics\">n</em> phép thử độc lập nên kết quả của một phép thử không giúp dự đoán kết quả của phép thử khác. Có thể diễn đạt theo cách khác là trong từng phép thử riêng lẻ, xác suất thành công <em data-effect=\"italics\">p</em> và xác suất thất bại <em data-effect=\"italics\">q</em> luôn không đổi. Ví dụ, đoán ngẫu nhiên câu hỏi đúng-sai về thống kê chỉ có hai kết quả. Nếu thành công là đoán đúng thì thất bại là đoán sai. Giả sử Joe luôn đoán đúng một câu hỏi đúng-sai về thống kê bất kỳ với xác suất <em data-effect=\"italics\">p</em> = 0,6. Khi đó, <em data-effect=\"italics\">q</em> = 0,4. Điều này có nghĩa là với mỗi câu hỏi đúng-sai về thống kê mà Joe trả lời, xác suất thành công của anh ấy (<em data-effect=\"italics\">p</em> = 0,6) và xác suất thất bại (<em data-effect=\"italics\">q</em> = 0,4) đều không đổi.</li> </ol>",
+      "items": [
+        {
+          "en": "There are a fixed number of trials. Think of trials as repetitions of an experiment. The letter n denotes the number of trials.",
+          "vi": "Có một số phép thử cố định. Hãy xem các phép thử là những lần lặp lại của một thí nghiệm. Chữ n biểu thị số phép thử."
+        },
+        {
+          "en": "There are only two possible outcomes, called \"success\" and \"failure,\" for each trial. The letter p denotes the probability of a success on one trial, and q denotes the probability of a failure on one trial. p + q = 1.",
+          "vi": "Mỗi phép thử chỉ có hai kết quả có thể xảy ra, gọi là “thành công” và “thất bại”. Chữ p biểu thị xác suất thành công trong một phép thử, còn q biểu thị xác suất thất bại trong một phép thử. p + q = 1."
+        },
+        {
+          "en": "The n trials are independent and are repeated using identical conditions. Because the n trials are independent, the outcome of one trial does not help in predicting the outcome of another trial. Another way of saying this is that for each individual trial, the probability, p, of a success and probability, q, of a failure remain the same. For example, randomly guessing at a true-false statistics question has only two outcomes. If a success is guessing correctly, then a failure is guessing incorrectly. Suppose Joe always guesses correctly on any statistics true-false question with probability p = 0.6. Then, q = 0.4. This means that for every true-false statistics question Joe answers, his probability of success (p = 0.6) and his probability of failure (q = 0.4) remain the same.",
+          "vi": "n phép thử độc lập và được lặp lại trong các điều kiện giống hệt nhau. Vì n phép thử độc lập nên kết quả của một phép thử không giúp dự đoán kết quả của phép thử khác. Có thể diễn đạt theo cách khác là trong từng phép thử riêng lẻ, xác suất thành công p và xác suất thất bại q luôn không đổi. Ví dụ, đoán ngẫu nhiên câu hỏi đúng-sai về thống kê chỉ có hai kết quả. Nếu thành công là đoán đúng thì thất bại là đoán sai. Giả sử Joe luôn đoán đúng một câu hỏi đúng-sai về thống kê bất kỳ với xác suất p = 0,6. Khi đó, q = 0,4. Điều này có nghĩa là với mỗi câu hỏi đúng-sai về thống kê mà Joe trả lời, xác suất thành công của anh ấy (p = 0,6) và xác suất thất bại (q = 0,4) đều không đổi."
+        }
+      ]
+    },
+    {
+      "id": "element-229",
+      "type": "paragraph",
+      "en": "The outcomes of a binomial experiment fit a <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">binomial probability distribution</span>. The random variable <em data-effect=\"italics\">X</em> = the number of successes obtained in the <em data-effect=\"italics\">n</em> independent trials.",
+      "vi": "Các kết quả của một thí nghiệm nhị thức tuân theo <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">phân phối xác suất nhị thức</span>. Biến ngẫu nhiên <em data-effect=\"italics\">X</em> = số lần thành công đạt được trong <em data-effect=\"italics\">n</em> phép thử độc lập.",
+      "enClean": "The outcomes of a binomial experiment fit a binomial probability distribution. The random variable X = the number of successes obtained in the n independent trials.",
+      "viClean": "Các kết quả của một thí nghiệm nhị thức tuân theo phân phối xác suất nhị thức. Biến ngẫu nhiên X = số lần thành công đạt được trong n phép thử độc lập."
+    },
+    {
+      "id": "element-108",
+      "type": "paragraph",
+      "en": "The mean, <em data-effect=\"italics\">μ</em>, and variance, <em data-effect=\"italics\">σ</em><sup>2</sup>, for the binomial probability distribution are <em data-effect=\"italics\">μ</em> = <em data-effect=\"italics\">np</em> and <em data-effect=\"italics\">σ</em><sup>2</sup> = <em data-effect=\"italics\">npq</em>. The standard deviation, <em data-effect=\"italics\">σ</em>, is then <em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt></mrow></mrow></math></span>.",
+      "vi": "Trung bình <em data-effect=\"italics\">μ</em> và phương sai <em data-effect=\"italics\">σ</em><sup>2</sup> của phân phối xác suất nhị thức lần lượt là <em data-effect=\"italics\">μ</em> = <em data-effect=\"italics\">np</em> và <em data-effect=\"italics\">σ</em><sup>2</sup> = <em data-effect=\"italics\">npq</em>. Khi đó, độ lệch chuẩn <em data-effect=\"italics\">σ</em> là <em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt></mrow></mrow></math></span>.",
+      "enClean": "The mean, μ, and variance, σ2, for the binomial probability distribution are μ = np and σ2 = npq. The standard deviation, σ, is then σ = npq.",
+      "viClean": "Trung bình μ và phương sai σ2 của phân phối xác suất nhị thức lần lượt là μ = np và σ2 = npq. Khi đó, độ lệch chuẩn σ là σ = npq."
+    },
+    {
+      "id": "element-612",
+      "type": "paragraph",
+      "en": "Any experiment that has characteristics two and three and where <em data-effect=\"italics\">n</em> = 1 is called a <span data-type=\"term\" id=\"term-00002\" group-by=\"B\">Bernoulli Trial</span> (named after Jacob Bernoulli who, in the late 1600s, studied them extensively). A binomial experiment takes place when the number of successes is counted in one or more Bernoulli Trials.",
+      "vi": "Bất kỳ thí nghiệm nào có đặc điểm thứ hai và thứ ba, với <em data-effect=\"italics\">n</em> = 1, được gọi là <span data-type=\"term\" id=\"term-00002\" group-by=\"B\">phép thử Bernoulli</span> (được đặt theo tên Jacob Bernoulli, người đã nghiên cứu sâu về chúng vào cuối những năm 1600). Một thí nghiệm nhị thức diễn ra khi số lần thành công được đếm trong một hoặc nhiều phép thử Bernoulli.",
+      "enClean": "Any experiment that has characteristics two and three and where n = 1 is called a Bernoulli Trial (named after Jacob Bernoulli who, in the late 1600s, studied them extensively). A binomial experiment takes place when the number of successes is counted in one or more Bernoulli Trials.",
+      "viClean": "Bất kỳ thí nghiệm nào có đặc điểm thứ hai và thứ ba, với n = 1, được gọi là phép thử Bernoulli (được đặt theo tên Jacob Bernoulli, người đã nghiên cứu sâu về chúng vào cuối những năm 1600). Một thí nghiệm nhị thức diễn ra khi số lần thành công được đếm trong một hoặc nhiều phép thử Bernoulli."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.9</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.9</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.9",
+      "viClean": "Ví dụ 4.9"
+    },
+    {
+      "id": "element-545",
+      "type": "paragraph",
+      "en": "At ABC College, the withdrawal rate from an elementary physics course is 30% for any given term. This implies that, for any given term, 70% of the students stay in the class for the entire term. A \"success\" could be defined as an individual who withdrew. The random variable <em data-effect=\"italics\">X</em> = the number of students who withdraw from the randomly selected elementary physics class.",
+      "vi": "Tại Trường Cao đẳng ABC, tỷ lệ sinh viên rút khỏi một học phần vật lý đại cương là 30% trong mỗi học kỳ. Điều này có nghĩa là, trong mỗi học kỳ, 70% sinh viên theo học đến hết học kỳ. Có thể định nghĩa “thành công” là một sinh viên rút khỏi học phần. Biến ngẫu nhiên <em data-effect=\"italics\">X</em> = số sinh viên rút khỏi lớp vật lý đại cương được chọn ngẫu nhiên.",
+      "enClean": "At ABC College, the withdrawal rate from an elementary physics course is 30% for any given term. This implies that, for any given term, 70% of the students stay in the class for the entire term. A \"success\" could be defined as an individual who withdrew. The random variable X = the number of students who withdraw from the randomly selected elementary physics class.",
+      "viClean": "Tại Trường Cao đẳng ABC, tỷ lệ sinh viên rút khỏi một học phần vật lý đại cương là 30% trong mỗi học kỳ. Điều này có nghĩa là, trong mỗi học kỳ, 70% sinh viên theo học đến hết học kỳ. Có thể định nghĩa “thành công” là một sinh viên rút khỏi học phần. Biến ngẫu nhiên X = số sinh viên rút khỏi lớp vật lý đại cương được chọn ngẫu nhiên."
+    },
+    {
+      "id": "fs-idm41846320",
+      "type": "callout",
+      "titleVi": "Thử làm 4.9",
+      "titleEn": "Try It 4.9",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40705376\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm68456256\"><div class=\"os-problem-container\"> <p id=\"fs-idm44525856-vn\" class=\"vn\">Hội đồng y tế tiểu bang quan tâm đến lượng trái cây được cung cấp trong bữa trưa tại trường học. 48 phần trăm trường học trong tiểu bang phục vụ trái cây trong bữa trưa mỗi ngày. Điều này có nghĩa là 52% trường học không phục vụ trái cây. Trong trường hợp này, “thành công” là gì?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40705376\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm68456256\"><div class=\"os-problem-container\"> <p id=\"fs-idm44525856\" class=\"eng\">The state health board is concerned about the amount of fruit available in school lunches. Forty-eight percent of schools in the state offer fruit in their lunches every day. This implies that 52% do not. What would a \"success\" be in this case?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm40705376\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm68456256\"><div class=\"os-problem-container\"> <p id=\"fs-idm44525856\" class=\"eng sub-en\">The state health board is concerned about the amount of fruit available in school lunches. Forty-eight percent of schools in the state offer fruit in their lunches every day. This implies that 52% do not. What would a \"success\" be in this case?</p><p id=\"fs-idm44525856-vn\" class=\"vn sub-vi\">Hội đồng y tế tiểu bang quan tâm đến lượng trái cây được cung cấp trong bữa trưa tại trường học. 48 phần trăm trường học trong tiểu bang phục vụ trái cây trong bữa trưa mỗi ngày. Điều này có nghĩa là 52% trường học không phục vụ trái cây. Trong trường hợp này, “thành công” là gì?</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The state health board is concerned about the amount of fruit available in school lunches. Forty-eight percent of schools in the state offer fruit in their lunches every day. This implies that 52% do not. What would a \"success\" be in this case?",
+          "vi": "Hội đồng y tế tiểu bang quan tâm đến lượng trái cây được cung cấp trong bữa trưa tại trường học. 48 phần trăm trường học trong tiểu bang phục vụ trái cây trong bữa trưa mỗi ngày. Điều này có nghĩa là 52% trường học không phục vụ trái cây. Trong trường hợp này, “thành công” là gì?",
+          "enClean": "The state health board is concerned about the amount of fruit available in school lunches. Forty-eight percent of schools in the state offer fruit in their lunches every day. This implies that 52% do not. What would a \"success\" be in this case?",
+          "viClean": "Hội đồng y tế tiểu bang quan tâm đến lượng trái cây được cung cấp trong bữa trưa tại trường học. Bốn mươi tám phần trăm trường học trong tiểu bang phục vụ trái cây trong bữa trưa mỗi ngày. Điều này có nghĩa là 52% trường học không phục vụ trái cây. Trong trường hợp này, “thành công” là gì?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.10</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.10</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.10",
+      "viClean": "Ví dụ 4.10"
+    },
+    {
+      "id": "element-284",
+      "type": "paragraph",
+      "en": "Suppose you play a game that you can only either win or lose. The probability that you win any game is 55%, and the probability that you lose is 45%. Each game you play is independent. If you play the game 20 times, write the function that describes the probability that you win 15 of the 20 times. Here, if you define <em data-effect=\"italics\">X</em> as the number of wins, then <em data-effect=\"italics\">X</em> takes on the values 0, 1, 2, 3, ..., 20. The probability of a success is <em data-effect=\"italics\">p</em> = 0.55. The probability of a failure is <em data-effect=\"italics\">q</em> = 0.45. The number of trials is <em data-effect=\"italics\">n</em> = 20. The probability question can be stated mathematically as <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 15).",
+      "vi": "Giả sử bạn chơi một trò chơi mà bạn chỉ có thể thắng hoặc thua. Xác suất thắng mỗi ván là 55%, còn xác suất thua là 45%. Các ván chơi độc lập với nhau. Nếu chơi trò chơi 20 lần, hãy viết hàm mô tả xác suất bạn thắng 15 trong 20 lần. Ở đây, nếu định nghĩa <em data-effect=\"italics\">X</em> là số lần thắng thì <em data-effect=\"italics\">X</em> nhận các giá trị 0, 1, 2, 3, ..., 20. Xác suất thành công là <em data-effect=\"italics\">p</em> = 0,55. Xác suất thất bại là <em data-effect=\"italics\">q</em> = 0,45. Số phép thử là <em data-effect=\"italics\">n</em> = 20. Câu hỏi về xác suất có thể được biểu diễn bằng ký hiệu toán học như sau: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 15).",
+      "enClean": "Suppose you play a game that you can only either win or lose. The probability that you win any game is 55%, and the probability that you lose is 45%. Each game you play is independent. If you play the game 20 times, write the function that describes the probability that you win 15 of the 20 times. Here, if you define X as the number of wins, then X takes on the values 0, 1, 2, 3, ..., 20. The probability of a success is p = 0.55. The probability of a failure is q = 0.45. The number of trials is n = 20. The probability question can be stated mathematically as P(x = 15).",
+      "viClean": "Giả sử bạn chơi một trò chơi mà bạn chỉ có thể thắng hoặc thua. Xác suất thắng mỗi ván là 55%, còn xác suất thua là 45%. Các ván chơi độc lập với nhau. Nếu chơi trò chơi 20 lần, hãy viết hàm mô tả xác suất bạn thắng 15 trong 20 lần. Ở đây, nếu định nghĩa X là số lần thắng thì X nhận các giá trị 0, 1, 2, 3, ..., 20. Xác suất thành công là p = 0,55. Xác suất thất bại là q = 0,45. Số phép thử là n = 20. Câu hỏi về xác suất có thể được biểu diễn bằng ký hiệu toán học như sau: P(x = 15)."
+    },
+    {
+      "id": "fs-idm55323584",
+      "type": "callout",
+      "titleVi": "Thử làm 4.10",
+      "titleEn": "Try It 4.10",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm35562192\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm43643408\"><div class=\"os-problem-container\"> <p id=\"fs-idm43925792-vn\" class=\"vn\">Một huấn luyện viên đang dạy một con cá heo được cứu hộ bắt cá sống trước khi thả nó về tự nhiên. Xác suất cá heo bắt được cá là 35%, còn xác suất cá heo không bắt được cá là 65%. Trong 20 lần thử, bạn muốn tìm xác suất cá heo bắt được cá 12 lần. Hãy biểu diễn câu hỏi về xác suất bằng ký hiệu toán học.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm35562192\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm43643408\"><div class=\"os-problem-container\"> <p id=\"fs-idm43925792\" class=\"eng\">A trainer is teaching a rescued dolphin to catch live fish before returning it to the wild. The probability that the dolphin successfully catches a fish is 35%, and the probability that the dolphin does not successfully catch the fish is 65%. Out of 20 attempts, you want to find the probability that the dolphin succeeds 12 times. State the probability question mathematically.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm35562192\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm43643408\"><div class=\"os-problem-container\"> <p id=\"fs-idm43925792\" class=\"eng sub-en\">A trainer is teaching a rescued dolphin to catch live fish before returning it to the wild. The probability that the dolphin successfully catches a fish is 35%, and the probability that the dolphin does not successfully catch the fish is 65%. Out of 20 attempts, you want to find the probability that the dolphin succeeds 12 times. State the probability question mathematically.</p><p id=\"fs-idm43925792-vn\" class=\"vn sub-vi\">Một huấn luyện viên đang dạy một con cá heo được cứu hộ bắt cá sống trước khi thả nó về tự nhiên. Xác suất cá heo bắt được cá là 35%, còn xác suất cá heo không bắt được cá là 65%. Trong 20 lần thử, bạn muốn tìm xác suất cá heo bắt được cá 12 lần. Hãy biểu diễn câu hỏi về xác suất bằng ký hiệu toán học.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A trainer is teaching a rescued dolphin to catch live fish before returning it to the wild. The probability that the dolphin successfully catches a fish is 35%, and the probability that the dolphin does not successfully catch the fish is 65%. Out of 20 attempts, you want to find the probability that the dolphin succeeds 12 times. State the probability question mathematically.",
+          "vi": "Một huấn luyện viên đang dạy một con cá heo được cứu hộ bắt cá sống trước khi thả nó về tự nhiên. Xác suất cá heo bắt được cá là 35%, còn xác suất cá heo không bắt được cá là 65%. Trong 20 lần thử, bạn muốn tìm xác suất cá heo bắt được cá 12 lần. Hãy biểu diễn câu hỏi về xác suất bằng ký hiệu toán học.",
+          "enClean": "A trainer is teaching a rescued dolphin to catch live fish before returning it to the wild. The probability that the dolphin successfully catches a fish is 35%, and the probability that the dolphin does not successfully catch the fish is 65%. Out of 20 attempts, you want to find the probability that the dolphin succeeds 12 times. State the probability question mathematically.",
+          "viClean": "Một huấn luyện viên đang dạy một con cá heo được cứu hộ bắt cá sống trước khi thả nó về tự nhiên. Xác suất cá heo bắt được cá là 35%, còn xác suất cá heo không bắt được cá là 65%. Trong 20 lần thử, bạn muốn tìm xác suất cá heo bắt được cá 12 lần. Hãy biểu diễn câu hỏi về xác suất bằng ký hiệu toán học."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.11</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.11</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.11",
+      "viClean": "Ví dụ 4.11"
+    },
+    {
+      "id": "fs-idm3565248",
+      "type": "paragraph",
+      "number": "4.2",
+      "en": "Question 4.2. A coin has been altered to weight the outcome from 0.5 to 0.25 and flipped 5 times. Each flip is independent. What is the probability of getting more than 3 heads? Let <em data-effect=\"italics\">X</em> = the number of heads in 5 flips of the fair coin. <em data-effect=\"italics\">X</em> takes on the values 0, 1, 2, 3, 4, 5. Since the coin is altered to result in <em data-effect=\"italics\">p</em> = 0.25, <em data-effect=\"italics\">q</em> is 0.75. The number of trials is <em data-effect=\"italics\">n</em> = 5. State the probability question mathematically.",
+      "vi": "Câu 4.2. Một đồng xu đã bị làm lệch để xác suất xuất hiện mặt ngửa thay đổi từ 0,5 thành 0,25, rồi được tung 5 lần. Mỗi lần tung độc lập. Xác suất xuất hiện mặt ngửa nhiều hơn 3 lần là bao nhiêu? Gọi <em data-effect=\"italics\">X</em> = số lần xuất hiện mặt ngửa trong 5 lần tung đồng xu này. <em data-effect=\"italics\">X</em> nhận các giá trị 0, 1, 2, 3, 4, 5. Vì đồng xu đã bị làm lệch để cho <em data-effect=\"italics\">p</em> = 0,25, nên <em data-effect=\"italics\">q</em> là 0,75. Số phép thử là <em data-effect=\"italics\">n</em> = 5. Hãy biểu diễn câu hỏi về xác suất bằng ký hiệu toán học.",
+      "enClean": "Question 4.2. A coin has been altered to weight the outcome from 0.5 to 0.25 and flipped 5 times. Each flip is independent. What is the probability of getting more than 3 heads? Let X = the number of heads in 5 flips of the fair coin. X takes on the values 0, 1, 2, 3, 4, 5. Since the coin is altered to result in p = 0.25, q is 0.75. The number of trials is n = 5. State the probability question mathematically.",
+      "viClean": "Câu 4.2. Một đồng xu đã bị làm lệch để xác suất xuất hiện mặt ngửa thay đổi từ 0,5 thành 0,25, rồi được tung 5 lần. Mỗi lần tung độc lập. Xác suất xuất hiện mặt ngửa nhiều hơn 3 lần là bao nhiêu? Gọi X = số lần xuất hiện mặt ngửa trong 5 lần tung đồng xu này. X nhận các giá trị 0, 1, 2, 3, 4, 5. Vì đồng xu đã bị làm lệch để cho p = 0,25, nên q là 0,75. Số phép thử là n = 5. Hãy biểu diễn câu hỏi về xác suất bằng ký hiệu toán học."
+    },
+    {
+      "id": "para-00001",
+      "type": "paragraph",
+      "en": "First develop fully the probability density function and graph the probability density function. With the fully developed probability density function we can simply read the solution to the question <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow></math></span> heads. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><mo>)</mo></mrow></mrow><mo>+</mo><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><mo>)</mo></mrow></mrow></mrow><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mrow><mn>0146</mn><mo>+</mo><mn>0</mn></mrow><mo>.</mo><mrow><mn>0007</mn><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>0153</mn><mo>.</mo></mrow></math></span> We have added the two individual probabilities because of the addition rule from <a href=\"/books/introductory-statistics-2e/3-introduction\" aria-label=\"Go to Probability Topics\" data-page-slug=\"3-introduction\" data-page-uuid=\"326ee2e0-0ccd-46ae-a776-f8857a5dad4c\" data-page-fragment=\"\">Probability Topics</a>.",
+      "vi": "Trước tiên, hãy xây dựng đầy đủ hàm mật độ xác suất và vẽ đồ thị của hàm mật độ xác suất đó. Với hàm mật độ xác suất đã xây dựng đầy đủ, ta có thể đọc ngay lời giải cho câu hỏi về <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow></math></span> mặt ngửa. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>(</mo><mi>x</mi><mo>&gt;</mo><mn>3</mn><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mi>x</mi><mo>=</mo><mn>4</mn><mo>)</mo><mo>+</mo><mi>P</mi><mo>(</mo><mi>x</mi><mo>=</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>0,0146</mn><mo>+</mo><mn>0,0007</mn><mo>=</mo><mn>0,0153</mn><mo>.</mo></mrow></math></span> Ta đã cộng hai xác suất riêng lẻ theo quy tắc cộng từ Các chủ đề về xác suất.",
+      "enClean": "First develop fully the probability density function and graph the probability density function. With the fully developed probability density function we can simply read the solution to the question P(x>3) heads. P(x>3)=P(x=4)+P(x=5)=0.0146+0.0007=0.0153. We have added the two individual probabilities because of the addition rule from Probability Topics.",
+      "viClean": "Trước tiên, hãy xây dựng đầy đủ hàm mật độ xác suất và vẽ đồ thị của hàm mật độ xác suất đó. Với hàm mật độ xác suất đã xây dựng đầy đủ, ta có thể đọc ngay lời giải cho câu hỏi về P(x>3) mặt ngửa. P(x>3)=P(x=4)+P(x=5)=0,0146+0,0007=0,0153. Ta đã cộng hai xác suất riêng lẻ theo quy tắc cộng từ Các chủ đề về xác suất."
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "<a href=\"/books/introductory-statistics-2e/4-3-binomial-distribution#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.2\" data-page-slug=\"4-3-binomial-distribution\" data-page-fragment=\"fig-00001\">Figure 4.2</a> also allows us to see the link between the probability density function and probability and area. We also see in <a href=\"/books/introductory-statistics-2e/4-3-binomial-distribution#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.2\" data-page-slug=\"4-3-binomial-distribution\" data-page-fragment=\"fig-00001\">Figure 4.2</a> the skew of the binomial distribution when p is not equal to 0.5. In <a href=\"/books/introductory-statistics-2e/4-3-binomial-distribution#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.2\" data-page-slug=\"4-3-binomial-distribution\" data-page-fragment=\"fig-00001\">Figure 4.2</a> the distribution is skewed right as a result of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mn>1</mn></mrow><mo>.</mo><mn>25</mn></mrow></math></span> because <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>p</mi><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>25</mn></mrow></math></span>.",
+      "vi": "Hình 4.2 cũng cho phép ta thấy mối liên hệ giữa hàm mật độ xác suất với xác suất và diện tích. Trong Hình 4.2, ta cũng thấy độ lệch của phân phối nhị thức khi p khác 0,5. Trong Hình 4.2, phân phối bị lệch phải do <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mn>1</mn></mrow><mo>,</mo><mn>25</mn></mrow></math></span> vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>p</mi><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mn>25</mn></mrow></math></span>.",
+      "enClean": "Figure 4.2 also allows us to see the link between the probability density function and probability and area. We also see in Figure 4.2 the skew of the binomial distribution when p is not equal to 0.5. In Figure 4.2 the distribution is skewed right as a result of μ=np=1.25 because p=0.25.",
+      "viClean": "Hình 4.2 cũng cho phép ta thấy mối liên hệ giữa hàm mật độ xác suất với xác suất và diện tích. Trong Hình 4.2, ta cũng thấy độ lệch của phân phối nhị thức khi p khác 0,5. Trong Hình 4.2, phân phối bị lệch phải do μ=np=1,25 vì p=0,25."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-4-3-1.vi.webp",
+      "number": "4.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "fs-idm26333440",
+      "type": "callout",
+      "titleVi": "Thử làm 4.11",
+      "titleEn": "Try It 4.11",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm77060880\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm123194928\"><div class=\"os-problem-container\"><p id=\"fs-idm39905824-vn\" class=\"vn\">Một con xúc xắc cân đối có sáu mặt được gieo 10 lần. Kết quả của mỗi lần gieo độc lập với nhau. Bạn muốn tìm xác suất gieo được mặt một nhiều hơn ba lần. Hãy phát biểu câu hỏi xác suất này bằng ký hiệu toán học.</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm77060880\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm123194928\"><div class=\"os-problem-container\"><p id=\"fs-idm39905824\" class=\"eng\">A fair, six-sided die is rolled ten times. Each roll is independent. You want to find the probability of rolling a one more than three times. State the probability question mathematically.</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm77060880\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm123194928\"><div class=\"os-problem-container\"><p id=\"fs-idm39905824\" class=\"eng sub-en\">A fair, six-sided die is rolled ten times. Each roll is independent. You want to find the probability of rolling a one more than three times. State the probability question mathematically.</p><p id=\"fs-idm39905824-vn\" class=\"vn sub-vi\">Một con xúc xắc cân đối có sáu mặt được gieo 10 lần. Kết quả của mỗi lần gieo độc lập với nhau. Bạn muốn tìm xác suất gieo được mặt một nhiều hơn ba lần. Hãy phát biểu câu hỏi xác suất này bằng ký hiệu toán học.</p> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A fair, six-sided die is rolled ten times. Each roll is independent. You want to find the probability of rolling a one more than three times. State the probability question mathematically.",
+          "vi": "Một con xúc xắc cân đối có sáu mặt được gieo 10 lần. Kết quả của mỗi lần gieo độc lập với nhau. Bạn muốn tìm xác suất gieo được mặt một nhiều hơn ba lần. Hãy phát biểu câu hỏi xác suất này bằng ký hiệu toán học.",
+          "enClean": "A fair, six-sided die is rolled ten times. Each roll is independent. You want to find the probability of rolling a one more than three times. State the probability question mathematically.",
+          "viClean": "Một con xúc xắc cân đối có sáu mặt được gieo mười lần. Kết quả của mỗi lần gieo độc lập với nhau. Bạn muốn tìm xác suất gieo được mặt một nhiều hơn ba lần. Hãy phát biểu câu hỏi xác suất này bằng ký hiệu toán học."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.12</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.12</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.12",
+      "viClean": "Ví dụ 4.12"
+    },
+    {
+      "id": "element-175",
+      "type": "paragraph",
+      "en": "Approximately 70% of statistics students do their homework in time for it to be collected and graded. Each student does homework independently. In a statistics class of 50 students, what is the probability that at least 40 will do their homework on time? Students are selected randomly.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "vi": "Khoảng 70% sinh viên thống kê làm bài tập về nhà đúng hạn để bài được thu và chấm điểm. Mỗi sinh viên làm bài tập độc lập với những sinh viên khác. Trong một lớp thống kê có 50 sinh viên, xác suất có ít nhất 40 sinh viên làm bài tập đúng hạn là bao nhiêu? Sinh viên được chọn ngẫu nhiên.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "enClean": "Approximately 70% of statistics students do their homework in time for it to be collected and graded. Each student does homework independently. In a statistics class of 50 students, what is the probability that at least 40 will do their homework on time? Students are selected randomly.",
+      "viClean": "Khoảng 70% sinh viên thống kê làm bài tập về nhà đúng hạn để bài được thu và chấm điểm. Mỗi sinh viên làm bài tập độc lập với những sinh viên khác. Trong một lớp thống kê có 50 sinh viên, xác suất có ít nhất 40 sinh viên làm bài tập đúng hạn là bao nhiêu? Sinh viên được chọn ngẫu nhiên."
+    },
+    {
+      "id": "id5317083",
+      "type": "paragraph",
+      "en": "a. This is a binomial problem because there is only a success or a __________, there are a fixed number of trials, and the probability of a success is 0.70 for each trial.",
+      "vi": "a. Đây là bài toán phân phối xác suất nhị thức vì chỉ có thể xảy ra thành công hoặc __________, số phép thử là cố định và xác suất thành công ở mỗi phép thử là 0,70.",
+      "enClean": "a. This is a binomial problem because there is only a success or a __________, there are a fixed number of trials, and the probability of a success is 0.70 for each trial.",
+      "viClean": "a. Đây là bài toán phân phối xác suất nhị thức vì chỉ có thể xảy ra thành công hoặc __________, số phép thử là cố định và xác suất thành công ở mỗi phép thử là 0,70."
+    },
+    {
+      "id": "element-73124",
+      "type": "paragraph",
+      "en": "b. If we are interested in the number of students who do their homework on time, then how do we define <em data-effect=\"italics\">X</em>?",
+      "vi": "b. Nếu ta quan tâm đến số sinh viên làm bài tập về nhà đúng hạn, thì ta định nghĩa <em data-effect=\"italics\">X</em> như thế nào?",
+      "enClean": "b. If we are interested in the number of students who do their homework on time, then how do we define X?",
+      "viClean": "b. Nếu ta quan tâm đến số sinh viên làm bài tập về nhà đúng hạn, thì ta định nghĩa X như thế nào?"
+    },
+    {
+      "id": "element-732324",
+      "type": "paragraph",
+      "en": "c. What values does <em data-effect=\"italics\">x</em> take on?",
+      "vi": "c. <em data-effect=\"italics\">x</em> nhận những giá trị nào?",
+      "enClean": "c. What values does x take on?",
+      "viClean": "c. x nhận những giá trị nào?"
+    },
+    {
+      "id": "element-7324",
+      "type": "paragraph",
+      "en": "d. What is a \"failure,\" in words?",
+      "vi": "d. Diễn đạt bằng lời, \"thất bại\" là gì?",
+      "enClean": "d. What is a \"failure,\" in words?",
+      "viClean": "d. Diễn đạt bằng lời, \"thất bại\" là gì?"
+    },
+    {
+      "id": "element-74",
+      "type": "paragraph",
+      "en": "e. If <em data-effect=\"italics\">p</em> + <em data-effect=\"italics\">q</em> = 1, then what is <em data-effect=\"italics\">q</em>?",
+      "vi": "e. Nếu <em data-effect=\"italics\">p</em> + <em data-effect=\"italics\">q</em> = 1, thì <em data-effect=\"italics\">q</em> bằng bao nhiêu?",
+      "enClean": "e. If p + q = 1, then what is q?",
+      "viClean": "e. Nếu p + q = 1, thì q bằng bao nhiêu?"
+    },
+    {
+      "id": "element-70",
+      "type": "paragraph",
+      "en": "f. The words \"at least\" translate as what kind of inequality for the probability question <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ____ 40).",
+      "vi": "f. Cụm từ \"ít nhất\" tương ứng với loại bất đẳng thức nào cho câu hỏi xác suất <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ____ 40).",
+      "enClean": "f. The words \"at least\" translate as what kind of inequality for the probability question P(x ____ 40).",
+      "viClean": "f. Cụm từ \"ít nhất\" tương ứng với loại bất đẳng thức nào cho câu hỏi xác suất P(x ____ 40)."
+    },
+    {
+      "id": "id5321627",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">a. thất bại</p>\n<p class=\"vn\">b. <em data-effect=\"italics\">X</em> = số sinh viên thống kê làm bài tập về nhà đúng hạn<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">c. Các giá trị là 0, 1, 2, …, 50<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">d. Thất bại được định nghĩa là một sinh viên không hoàn thành bài tập về nhà đúng hạn.</p>\n<p class=\"vn\">Xác suất thành công là <em data-effect=\"italics\">p</em> = 0,70. Số phép thử là <em data-effect=\"italics\">n</em> = 50.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">e. <em data-effect=\"italics\">q</em> = 0,30<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">f. lớn hơn hoặc bằng (≥) <span data-type=\"newline\" data-count=\"1\"><br></span>Câu hỏi xác suất là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 40).</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>a. failure</p>\n<p>b. <em data-effect=\"italics\">X</em> = the number of statistics students who do their homework on time<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>c. 0, 1, 2, …, 50<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>d. Failure is defined as a student who does not complete their homework on time.</p>\n<p>The probability of a success is <em data-effect=\"italics\">p</em> = 0.70. The number of trials is <em data-effect=\"italics\">n</em> = 50.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>e. <em data-effect=\"italics\">q</em> = 0.30<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>f. greater than or equal to (≥)\n<span data-type=\"newline\" data-count=\"1\"><br></span>The probability question is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 40).</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">a. failure</p><p class=\"vn sub-vi\">a. thất bại</p>\n<p class=\"eng sub-en\">b. <em data-effect=\"italics\">X</em> = the number of statistics students who do their homework on time<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">b. <em data-effect=\"italics\">X</em> = số sinh viên thống kê làm bài tập về nhà đúng hạn<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">c. 0, 1, 2, …, 50<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">c. Các giá trị là 0, 1, 2, …, 50<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">d. Failure is defined as a student who does not complete their homework on time.</p><p class=\"vn sub-vi\">d. Thất bại được định nghĩa là một sinh viên không hoàn thành bài tập về nhà đúng hạn.</p>\n<p class=\"eng sub-en\">The probability of a success is <em data-effect=\"italics\">p</em> = 0.70. The number of trials is <em data-effect=\"italics\">n</em> = 50.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">Xác suất thành công là <em data-effect=\"italics\">p</em> = 0,70. Số phép thử là <em data-effect=\"italics\">n</em> = 50.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">e. <em data-effect=\"italics\">q</em> = 0.30<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">e. <em data-effect=\"italics\">q</em> = 0,30<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">f. greater than or equal to (≥)\n<span data-type=\"newline\" data-count=\"1\"><br></span>The probability question is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 40).</p><p class=\"vn sub-vi\">f. lớn hơn hoặc bằng (≥) <span data-type=\"newline\" data-count=\"1\"><br></span>Câu hỏi xác suất là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 40).</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "a. failure",
+          "vi": "a. thất bại",
+          "enClean": "a. failure",
+          "viClean": "a. thất bại"
+        },
+        {
+          "en": "b. <em data-effect=\"italics\">X</em> = the number of statistics students who do their homework on time<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "b. <em data-effect=\"italics\">X</em> = số sinh viên thống kê làm bài tập về nhà đúng hạn<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "b. X = the number of statistics students who do their homework on time",
+          "viClean": "b. X = số sinh viên thống kê làm bài tập về nhà đúng hạn"
+        },
+        {
+          "en": "c. 0, 1, 2, …, 50<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "c. Các giá trị là 0, 1, 2, …, 50<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "c. 0, 1, 2, …, 50",
+          "viClean": "c. Các giá trị là 0, 1, 2, …, 50"
+        },
+        {
+          "en": "d. Failure is defined as a student who does not complete their homework on time.",
+          "vi": "d. Thất bại được định nghĩa là một sinh viên không hoàn thành bài tập về nhà đúng hạn.",
+          "enClean": "d. Failure is defined as a student who does not complete their homework on time.",
+          "viClean": "d. Thất bại được định nghĩa là một sinh viên không hoàn thành bài tập về nhà đúng hạn."
+        },
+        {
+          "en": "The probability of a success is <em data-effect=\"italics\">p</em> = 0.70. The number of trials is <em data-effect=\"italics\">n</em> = 50.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "Xác suất thành công là <em data-effect=\"italics\">p</em> = 0,70. Số phép thử là <em data-effect=\"italics\">n</em> = 50.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "The probability of a success is p = 0.70. The number of trials is n = 50.",
+          "viClean": "Xác suất thành công là p = 0,70. Số phép thử là n = 50."
+        },
+        {
+          "en": "e. <em data-effect=\"italics\">q</em> = 0.30<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "e. <em data-effect=\"italics\">q</em> = 0,30<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "e. q = 0.30",
+          "viClean": "e. q = 0,30"
+        },
+        {
+          "en": "f. greater than or equal to (≥)\n<span data-type=\"newline\" data-count=\"1\"><br></span>The probability question is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 40).",
+          "vi": "f. lớn hơn hoặc bằng (≥) <span data-type=\"newline\" data-count=\"1\"><br></span>Câu hỏi xác suất là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 40).",
+          "enClean": "f. greater than or equal to (≥) The probability question is P(x ≥ 40).",
+          "viClean": "f. lớn hơn hoặc bằng (≥) Câu hỏi xác suất là P(x ≥ 40)."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm63118928",
+      "type": "callout",
+      "titleVi": "Thử làm 4.12",
+      "titleEn": "Try It 4.12",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp231440\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm386096\"><div class=\"os-problem-container\"> <p id=\"fs-idm59210304-vn\" class=\"vn\">Có 65% số người vượt qua kỳ thi lái xe của tiểu bang ngay lần thi đầu tiên. Một nhóm gồm 50 người đã dự thi lái xe được chọn ngẫu nhiên. Hãy nêu hai lý do vì sao đây là một bài toán nhị thức.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp231440\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm386096\"><div class=\"os-problem-container\"> <p id=\"fs-idm59210304\" class=\"eng\">Sixty-five percent of people pass the state driver’s exam on the first try. A group of 50 individuals who have taken the driver’s exam is randomly selected. Give two reasons why this is a binomial problem.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp231440\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm386096\"><div class=\"os-problem-container\"> <p id=\"fs-idm59210304\" class=\"eng sub-en\">Sixty-five percent of people pass the state driver’s exam on the first try. A group of 50 individuals who have taken the driver’s exam is randomly selected. Give two reasons why this is a binomial problem.</p><p id=\"fs-idm59210304-vn\" class=\"vn sub-vi\">Có 65% số người vượt qua kỳ thi lái xe của tiểu bang ngay lần thi đầu tiên. Một nhóm gồm 50 người đã dự thi lái xe được chọn ngẫu nhiên. Hãy nêu hai lý do vì sao đây là một bài toán nhị thức.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Sixty-five percent of people pass the state driver’s exam on the first try. A group of 50 individuals who have taken the driver’s exam is randomly selected. Give two reasons why this is a binomial problem.",
+          "vi": "Có 65% số người vượt qua kỳ thi lái xe của tiểu bang ngay lần thi đầu tiên. Một nhóm gồm 50 người đã dự thi lái xe được chọn ngẫu nhiên. Hãy nêu hai lý do vì sao đây là một bài toán nhị thức.",
+          "enClean": "Sixty-five percent of people pass the state driver’s exam on the first try. A group of 50 individuals who have taken the driver’s exam is randomly selected. Give two reasons why this is a binomial problem.",
+          "viClean": "Có 65% số người vượt qua kỳ thi lái xe của tiểu bang ngay lần thi đầu tiên. Một nhóm gồm 50 người đã dự thi lái xe được chọn ngẫu nhiên. Hãy nêu hai lý do vì sao đây là một bài toán nhị thức."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Notation for the Binomial: <em data-effect=\"italics\">B</em> = Binomial Probability Distribution Function",
+      "vi": "Ký hiệu của phân phối xác suất nhị thức: <em data-effect=\"italics\">B</em> = hàm phân phối xác suất nhị thức",
+      "enClean": "Notation for the Binomial: B = Binomial Probability Distribution Function",
+      "viClean": "Ký hiệu của phân phối xác suất nhị thức: B = hàm phân phối xác suất nhị thức"
+    },
+    {
+      "id": "element-715",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">B</em>(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>)",
+      "vi": "<em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">B</em>(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>)",
+      "enClean": "X ~ B(n, p)",
+      "viClean": "X ~ B(n, p)"
+    },
+    {
+      "id": "element-276",
+      "type": "paragraph",
+      "en": "Read this as \"<em data-effect=\"italics\">X</em> is a random variable with a binomial distribution.\" The parameters are <em data-effect=\"italics\">n</em> and <em data-effect=\"italics\">p</em>; <em data-effect=\"italics\">n</em> = number of trials, <em data-effect=\"italics\">p</em> = probability of a success on each trial.",
+      "vi": "Đọc là “<em data-effect=\"italics\">X</em> là một biến ngẫu nhiên có phân phối xác suất nhị thức”. Các tham số là <em data-effect=\"italics\">n</em> và <em data-effect=\"italics\">p</em>; <em data-effect=\"italics\">n</em> = số phép thử, <em data-effect=\"italics\">p</em> = xác suất thành công trong mỗi phép thử.",
+      "enClean": "Read this as \"X is a random variable with a binomial distribution.\" The parameters are n and p; n = number of trials, p = probability of a success on each trial.",
+      "viClean": "Đọc là “X là một biến ngẫu nhiên có phân phối xác suất nhị thức”. Các tham số là n và p; n = số phép thử, p = xác suất thành công trong mỗi phép thử."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.13</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.13</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.13",
+      "viClean": "Ví dụ 4.13"
+    },
+    {
+      "id": "fs-idp328960",
+      "type": "paragraph",
+      "en": "It has been stated that about 41% of adult workers have a high school diploma but do not pursue any further education. If 20 adult workers are randomly selected, find the probability that at most 12 of them have a high school diploma but do not pursue any further education. How many adult workers do you expect to have a high school diploma but do not pursue any further education?",
+      "vi": "Có thông tin cho rằng khoảng 41% người lao động trưởng thành có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên. Nếu chọn ngẫu nhiên 20 người lao động trưởng thành, hãy tìm xác suất có nhiều nhất 12 người trong số họ có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên. Bạn kỳ vọng có bao nhiêu người lao động trưởng thành có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên?",
+      "enClean": "It has been stated that about 41% of adult workers have a high school diploma but do not pursue any further education. If 20 adult workers are randomly selected, find the probability that at most 12 of them have a high school diploma but do not pursue any further education. How many adult workers do you expect to have a high school diploma but do not pursue any further education?",
+      "viClean": "Có thông tin cho rằng khoảng 41% người lao động trưởng thành có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên. Nếu chọn ngẫu nhiên 20 người lao động trưởng thành, hãy tìm xác suất có nhiều nhất 12 người trong số họ có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên. Bạn kỳ vọng có bao nhiêu người lao động trưởng thành có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên?"
+    },
+    {
+      "id": "element-992",
+      "type": "paragraph",
+      "en": "Let <em data-effect=\"italics\">X</em> = the number of workers who have a high school diploma but do not pursue any further education.",
+      "vi": "Gọi <em data-effect=\"italics\">X</em> = số người lao động có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên.",
+      "enClean": "Let X = the number of workers who have a high school diploma but do not pursue any further education.",
+      "viClean": "Gọi X = số người lao động có bằng tốt nghiệp trung học phổ thông nhưng không tiếp tục học lên."
+    },
+    {
+      "id": "element-570",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> takes on the values 0, 1, 2, ..., 20 where <em data-effect=\"italics\">n</em> = 20, <em data-effect=\"italics\">p</em> = 0.41, and <em data-effect=\"italics\">q</em> = 1 – 0.41 = 0.59. <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">B</em>(20, 0.41)",
+      "vi": "<em data-effect=\"italics\">X</em> nhận các giá trị 0, 1, 2, ..., 20, trong đó <em data-effect=\"italics\">n</em> = 20, <em data-effect=\"italics\">p</em> = 0,41 và <em data-effect=\"italics\">q</em> = 1 – 0,41 = 0,59. <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">B</em>(20; 0,41)",
+      "enClean": "X takes on the values 0, 1, 2, ..., 20 where n = 20, p = 0.41, and q = 1 – 0.41 = 0.59. X ~ B(20, 0.41)",
+      "viClean": "X nhận các giá trị 0, 1, 2, ..., 20, trong đó n = 20, p = 0,41 và q = 1 – 0,41 = 0,59. X ~ B(20; 0,41)"
+    },
+    {
+      "id": "fs-idm48754320",
+      "type": "paragraph",
+      "en": "Find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12). <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0.9738. (calculator or computer)",
+      "vi": "Tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12). <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0,9738. (máy tính cầm tay hoặc máy vi tính)",
+      "enClean": "Find P(x ≤ 12). P(x ≤ 12) = 0.9738. (calculator or computer)",
+      "viClean": "Tìm P(x ≤ 12). P(x ≤ 12) = 0,9738. (máy tính cầm tay hoặc máy vi tính)"
+    },
+    {
+      "id": "fs-idm73072400",
+      "type": "callout",
+      "titleVi": "Sử dụng máy tính TI-83, 83+, 84, 84+",
+      "titleEn": "Using the TI-83, 83+, 84, 84+ Calculator",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"element-224-vn\" class=\"vn\">Chuyển đến 2nd DISTR. Cú pháp của các lệnh như sau:</p> <p id=\"element-853-vn\" class=\"vn\"><strong>Để tính (<em data-effect=\"italics\">x</em> = giá trị): binompdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, số)</strong> Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức. <span data-type=\"newline\"><br></span><strong>Để tính <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ giá trị): binomcdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, số)</strong> Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức tích lũy. <span data-type=\"newline\"><br></span><strong>Đối với bài toán này: Sau khi vào <code data-type=\"code\">2nd DISTR</code>, nhấn phím mũi tên xuống đến <code data-type=\"code\">binomcdf</code>. Nhấn <code data-type=\"code\">ENTER</code>. Nhập 20,0.41,12). Kết quả là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0,9738.</strong></p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"element-224\" class=\"eng\">Go into 2<sup>nd</sup> DISTR. The syntax for the instructions are as follows:</p> <p id=\"element-853\" class=\"eng\"><strong>To calculate (<em data-effect=\"italics\">x</em> = value): binompdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, number)</strong> if \"number\" is left out, the result is the binomial probability table. <span data-type=\"newline\"><br></span><strong>To calculate <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ value): binomcdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, number)</strong> if \"number\" is left out, the result is the cumulative binomial probability table. <span data-type=\"newline\"><br></span><strong>For this problem: After you are in <code data-type=\"code\">2<sup>nd</sup> DISTR</code>, arrow down to <code data-type=\"code\">binomcdf</code>. Press <code data-type=\"code\">ENTER</code>. Enter 20,0.41,12). The result is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0.9738.</strong></p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"element-224\" class=\"eng sub-en\">Go into 2<sup>nd</sup> DISTR. The syntax for the instructions are as follows:</p><p id=\"element-224-vn\" class=\"vn sub-vi\">Chuyển đến 2nd DISTR. Cú pháp của các lệnh như sau:</p> <p id=\"element-853\" class=\"eng sub-en\"><strong>To calculate (<em data-effect=\"italics\">x</em> = value): binompdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, number)</strong> if \"number\" is left out, the result is the binomial probability table. <span data-type=\"newline\"><br></span><strong>To calculate <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ value): binomcdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, number)</strong> if \"number\" is left out, the result is the cumulative binomial probability table. <span data-type=\"newline\"><br></span><strong>For this problem: After you are in <code data-type=\"code\">2<sup>nd</sup> DISTR</code>, arrow down to <code data-type=\"code\">binomcdf</code>. Press <code data-type=\"code\">ENTER</code>. Enter 20,0.41,12). The result is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0.9738.</strong></p><p id=\"element-853-vn\" class=\"vn sub-vi\"><strong>Để tính (<em data-effect=\"italics\">x</em> = giá trị): binompdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, số)</strong> Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức. <span data-type=\"newline\"><br></span><strong>Để tính <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ giá trị): binomcdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, số)</strong> Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức tích lũy. <span data-type=\"newline\"><br></span><strong>Đối với bài toán này: Sau khi vào <code data-type=\"code\">2nd DISTR</code>, nhấn phím mũi tên xuống đến <code data-type=\"code\">binomcdf</code>. Nhấn <code data-type=\"code\">ENTER</code>. Nhập 20,0.41,12). Kết quả là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0,9738.</strong></p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Go into 2<sup>nd</sup> DISTR. The syntax for the instructions are as follows:",
+          "vi": "Chuyển đến 2<sup>nd</sup> DISTR. Cú pháp của các lệnh như sau:",
+          "enClean": "Go into 2nd DISTR. The syntax for the instructions are as follows:",
+          "viClean": "Chuyển đến 2nd DISTR. Cú pháp của các lệnh như sau:"
+        },
+        {
+          "en": "<strong>To calculate (<em data-effect=\"italics\">x</em> = value): binompdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, number)</strong>\nif \"number\" is left out, the result is the binomial probability table.\n<span data-type=\"newline\"><br></span><strong>To calculate <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ value): binomcdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, number)</strong> if \"number\" is left out, the result is the cumulative binomial probability table.\n<span data-type=\"newline\"><br></span><strong>For this problem: After you are in <code data-type=\"code\">2<sup>nd</sup> DISTR</code>, arrow down to <code data-type=\"code\">binomcdf</code>. Press <code data-type=\"code\">ENTER</code>. Enter 20,0.41,12). The result is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0.9738.</strong>",
+          "vi": "<strong>Để tính (<em data-effect=\"italics\">x</em> = giá trị): binompdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, số)</strong>\nNếu bỏ trống “số”, kết quả là bảng xác suất nhị thức.\n<span data-type=\"newline\"><br></span><strong>Để tính <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ giá trị): binomcdf(<em data-effect=\"italics\">n</em>, <em data-effect=\"italics\">p</em>, số)</strong> Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức tích lũy.\n<span data-type=\"newline\"><br></span><strong>Đối với bài toán này: Sau khi vào <code data-type=\"code\">2<sup>nd</sup> DISTR</code>, nhấn phím mũi tên xuống đến <code data-type=\"code\">binomcdf</code>. Nhấn <code data-type=\"code\">ENTER</code>. Nhập 20,0.41,12). Kết quả là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≤ 12) = 0,9738.</strong>",
+          "enClean": "To calculate (x = value): binompdf(n, p, number) if \"number\" is left out, the result is the binomial probability table. To calculate P(x ≤ value): binomcdf(n, p, number) if \"number\" is left out, the result is the cumulative binomial probability table. For this problem: After you are in 2nd DISTR, arrow down to binomcdf. Press ENTER. Enter 20,0.41,12). The result is P(x ≤ 12) = 0.9738.",
+          "viClean": "Để tính (x = giá trị): binompdf(n, p, số) Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức. Để tính P(x ≤ giá trị): binomcdf(n, p, số) Nếu bỏ trống “số”, kết quả là bảng xác suất nhị thức tích lũy. Đối với bài toán này: Sau khi vào 2nd DISTR, nhấn phím mũi tên xuống đến binomcdf. Nhấn ENTER. Nhập 20,0.41,12). Kết quả là P(x ≤ 12) = 0,9738."
+        }
+      ]
+    },
+    {
+      "id": "id5442988",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm93661872-vn\" class=\"vn\">Nếu muốn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 12), hãy dùng pdf (binompdf). Nếu muốn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 12), hãy dùng 1 - binomcdf(20,0.41,12).</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm93661872\" class=\"eng\">If you want to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 12), use the pdf (binompdf). If you want to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 12), use 1 - binomcdf(20,0.41,12).</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm93661872\" class=\"eng sub-en\">If you want to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 12), use the pdf (binompdf). If you want to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 12), use 1 - binomcdf(20,0.41,12).</p><p id=\"fs-idm93661872-vn\" class=\"vn sub-vi\">Nếu muốn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 12), hãy dùng pdf (binompdf). Nếu muốn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 12), hãy dùng 1 - binomcdf(20,0.41,12).</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "If you want to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 12), use the pdf (binompdf). If you want to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 12), use 1 - binomcdf(20,0.41,12).",
+          "vi": "Nếu muốn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 12), hãy dùng pdf (binompdf). Nếu muốn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> &gt; 12), hãy dùng 1 - binomcdf(20,0.41,12).",
+          "enClean": "If you want to find P(x = 12), use the pdf (binompdf). If you want to find P(x > 12), use 1 - binomcdf(20,0.41,12).",
+          "viClean": "Nếu muốn tìm P(x = 12), hãy dùng pdf (binompdf). Nếu muốn tìm P(x > 12), hãy dùng 1 - binomcdf(20,0.41,12)."
+        }
+      ]
+    },
+    {
+      "id": "element-442",
+      "type": "paragraph",
+      "en": "The probability that at most 12 workers have a high school diploma but do not pursue any further education is 0.9738.",
+      "vi": "Xác suất có nhiều nhất 12 người lao động có bằng tốt nghiệp trung học phổ thông nhưng không học tiếp là 0,9738.",
+      "enClean": "The probability that at most 12 workers have a high school diploma but do not pursue any further education is 0.9738.",
+      "viClean": "Xác suất có nhiều nhất 12 người lao động có bằng tốt nghiệp trung học phổ thông nhưng không học tiếp là 0,9738."
+    },
+    {
+      "id": "element-586",
+      "type": "paragraph",
+      "en": "The graph of <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">B</em>(20, 0.41) is as follows:",
+      "vi": "Đồ thị của <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">B</em>(20; 0,41) như sau:",
+      "enClean": "The graph of X ~ B(20, 0.41) is as follows:",
+      "viClean": "Đồ thị của X ~ B(20; 0,41) như sau:"
+    },
+    {
+      "id": "fs-idm42104448",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-4-3-2.vi.webp",
+      "number": "4.3",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "element-313",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">y</em>-axis contains the probability of <em data-effect=\"italics\">x</em>, where <em data-effect=\"italics\">X</em> = the number of workers who have only a high school diploma.",
+      "vi": "Trục <em data-effect=\"italics\">y</em> biểu diễn xác suất của <em data-effect=\"italics\">x</em>, trong đó <em data-effect=\"italics\">X</em> = số người lao động chỉ có bằng tốt nghiệp trung học phổ thông.",
+      "enClean": "The y-axis contains the probability of x, where X = the number of workers who have only a high school diploma.",
+      "viClean": "Trục y biểu diễn xác suất của x, trong đó X = số người lao động chỉ có bằng tốt nghiệp trung học phổ thông."
+    },
+    {
+      "id": "element-363",
+      "type": "paragraph",
+      "en": "The number of adult workers that you expect to have a high school diploma but not pursue any further education is the mean, <em data-effect=\"italics\">μ</em> = <em data-effect=\"italics\">np</em> = (20)(0.41) = 8.2.",
+      "vi": "Số người lao động trưởng thành mà bạn kỳ vọng có bằng tốt nghiệp trung học phổ thông nhưng không học tiếp là trung bình, <em data-effect=\"italics\">μ</em> = <em data-effect=\"italics\">np</em> = (20)(0,41) = 8,2.",
+      "enClean": "The number of adult workers that you expect to have a high school diploma but not pursue any further education is the mean, μ = np = (20)(0.41) = 8.2.",
+      "viClean": "Số người lao động trưởng thành mà bạn kỳ vọng có bằng tốt nghiệp trung học phổ thông nhưng không học tiếp là trung bình, μ = np = (20)(0,41) = 8,2."
+    },
+    {
+      "id": "element-949",
+      "type": "paragraph",
+      "en": "The formula for the variance is σ<sup>2</sup> = <em data-effect=\"italics\">npq</em>. The standard deviation is <em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt></mrow></mrow></math></span>. <span data-type=\"newline\" data-count=\"1\"><br></span><em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mrow><mo>(</mo><mrow><mn>20</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0.41</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0.59</mn></mrow><mo>)</mo></mrow></mrow></msqrt></mrow></mrow></math></span> = 2.20.",
+      "vi": "Công thức tính phương sai là σ<sup>2</sup> = <em data-effect=\"italics\">npq</em>. Độ lệch chuẩn là <em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt></mrow></mrow></math></span>. <span data-type=\"newline\" data-count=\"1\"><br></span><em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mrow><mo>(</mo><mrow><mn>20</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0,41</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0,59</mn></mrow><mo>)</mo></mrow></mrow></msqrt></mrow></mrow></math></span> = 2,20.",
+      "enClean": "The formula for the variance is σ2 = npq. The standard deviation is σ = npq. σ = (20)(0.41)(0.59) = 2.20.",
+      "viClean": "Công thức tính phương sai là σ2 = npq. Độ lệch chuẩn là σ = npq. σ = (20)(0,41)(0,59) = 2,20."
+    },
+    {
+      "id": "fs-idm83776992",
+      "type": "callout",
+      "titleVi": "Thử làm 4.13",
+      "titleEn": "Try It 4.13",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm41424160\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp5897264\"><div class=\"os-problem-container\"> <p id=\"fs-idm41014848-vn\" class=\"vn\">Khoảng 32% sinh viên tham gia một chương trình tình nguyện cộng đồng ngoài trường học. Chọn ngẫu nhiên 30 sinh viên, hãy tìm xác suất có nhiều nhất 14 sinh viên trong số đó tham gia chương trình tình nguyện cộng đồng ngoài trường học. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm41424160\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp5897264\"><div class=\"os-problem-container\"> <p id=\"fs-idm41014848\" class=\"eng\">About 32% of students participate in a community volunteer program outside of school. If 30 students are selected at random, find the probability that at most 14 of them participate in a community volunteer program outside of school. Use the TI-83+ or TI-84 calculator to find the answer.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm41424160\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp5897264\"><div class=\"os-problem-container\"> <p id=\"fs-idm41014848\" class=\"eng sub-en\">About 32% of students participate in a community volunteer program outside of school. If 30 students are selected at random, find the probability that at most 14 of them participate in a community volunteer program outside of school. Use the TI-83+ or TI-84 calculator to find the answer.</p><p id=\"fs-idm41014848-vn\" class=\"vn sub-vi\">Khoảng 32% sinh viên tham gia một chương trình tình nguyện cộng đồng ngoài trường học. Chọn ngẫu nhiên 30 sinh viên, hãy tìm xác suất có nhiều nhất 14 sinh viên trong số đó tham gia chương trình tình nguyện cộng đồng ngoài trường học. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "About 32% of students participate in a community volunteer program outside of school. If 30 students are selected at random, find the probability that at most 14 of them participate in a community volunteer program outside of school. Use the TI-83+ or TI-84 calculator to find the answer.",
+          "vi": "Khoảng 32% sinh viên tham gia một chương trình tình nguyện cộng đồng ngoài trường học. Chọn ngẫu nhiên 30 sinh viên, hãy tìm xác suất có nhiều nhất 14 sinh viên trong số đó tham gia chương trình tình nguyện cộng đồng ngoài trường học. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án.",
+          "enClean": "About 32% of students participate in a community volunteer program outside of school. If 30 students are selected at random, find the probability that at most 14 of them participate in a community volunteer program outside of school. Use the TI-83+ or TI-84 calculator to find the answer.",
+          "viClean": "Khoảng 32% sinh viên tham gia một chương trình tình nguyện cộng đồng ngoài trường học. Chọn ngẫu nhiên 30 sinh viên, hãy tìm xác suất có nhiều nhất 14 sinh viên trong số đó tham gia chương trình tình nguyện cộng đồng ngoài trường học. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.14</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.14</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.14",
+      "viClean": "Ví dụ 4.14"
+    },
+    {
+      "id": "fs-idm39970896",
+      "type": "paragraph",
+      "en": "In the 2013 <em data-effect=\"italics\">Jerry’s Artarama</em> art supplies catalog, there are 560 pages. Eight of the pages feature signature artists. Suppose we randomly sample 100 pages. Let <em data-effect=\"italics\">X</em> = the number of pages that feature signature artists.",
+      "vi": "Trong danh mục vật tư mỹ thuật năm 2013 của <em data-effect=\"italics\">Jerry’s Artarama</em> có 560 trang. Tám trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký. Giả sử ta lấy ngẫu nhiên 100 trang làm mẫu. Gọi <em data-effect=\"italics\">X</em> là số trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký.",
+      "enClean": "In the 2013 Jerry’s Artarama art supplies catalog, there are 560 pages. Eight of the pages feature signature artists. Suppose we randomly sample 100 pages. Let X = the number of pages that feature signature artists.",
+      "viClean": "Trong danh mục vật tư mỹ thuật năm 2013 của Jerry’s Artarama có 560 trang. Tám trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký. Giả sử ta lấy ngẫu nhiên 100 trang làm mẫu. Gọi X là số trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký."
+    },
+    {
+      "id": "fs-idm39970896-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "What values does x take on?",
+          "vi": "x nhận những giá trị nào?"
+        },
+        {
+          "en": "What is the probability distribution? Find the following probabilities:",
+          "vi": "Phân phối xác suất là gì? Hãy tìm các xác suất sau:"
+        },
+        {
+          "en": "Using the formulas, calculate the (i) mean and (ii) standard deviation.",
+          "vi": "Dùng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn."
+        }
+      ],
+      "listHtmlVi": "<ol id=\"fs-idm60857344\" type=\"a\" class=\"reader-content-list\">\n<li class=\"vn\"><em data-effect=\"italics\">x</em> nhận những giá trị nào?</li>\n<li><span class=\"vn\">Phân phối xác suất là gì? Hãy tìm các xác suất sau:</span><ol id=\"fs-idm43999408\" type=\"i\">\n  <li class=\"vn\">Xác suất có hai trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký</li>\n  <li class=\"vn\">Xác suất có nhiều nhất sáu trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký</li>\n  <li class=\"vn\">Xác suất có hơn ba trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký.</li>\n  </ol>\n</li>\n<li class=\"vn\">Dùng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn.</li>\n</ol>",
+      "listHtmlEn": "<ol id=\"fs-idm60857344\" type=\"a\" class=\"reader-content-list\">\n<li class=\"eng\">What values does <em data-effect=\"italics\">x</em> take on?</li>\n<li><span class=\"eng\">What is the probability distribution? Find the following probabilities:\n  </span><ol id=\"fs-idm43999408\" type=\"i\">\n  <li class=\"eng\">the probability that two pages feature signature artists</li>\n  <li class=\"eng\">the probability that at most six pages feature signature artists</li>\n  <li class=\"eng\">the probability that more than three pages feature signature artists.</li>\n  </ol>\n</li>\n<li class=\"eng\">Using the formulas, calculate the (i) mean and (ii) standard deviation.</li>\n</ol>",
+      "listHtmlBilingual": "<ol id=\"fs-idm60857344\" type=\"a\" class=\"reader-content-list\">\n<li class=\"eng sub-en\">What values does <em data-effect=\"italics\">x</em> take on?</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">x</em> nhận những giá trị nào?</li>\n<li><span class=\"eng sub-en\">What is the probability distribution? Find the following probabilities:\n  </span><span class=\"vn sub-vi\">Phân phối xác suất là gì? Hãy tìm các xác suất sau:</span><ol id=\"fs-idm43999408\" type=\"i\">\n  <li class=\"eng sub-en\">the probability that two pages feature signature artists</li><li class=\"vn sub-vi\">Xác suất có hai trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký</li>\n  <li class=\"eng sub-en\">the probability that at most six pages feature signature artists</li><li class=\"vn sub-vi\">Xác suất có nhiều nhất sáu trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký</li>\n  <li class=\"eng sub-en\">the probability that more than three pages feature signature artists.</li><li class=\"vn sub-vi\">Xác suất có hơn ba trang giới thiệu các nghệ sĩ có sản phẩm mang chữ ký.</li>\n  </ol>\n</li>\n<li class=\"eng sub-en\">Using the formulas, calculate the (i) mean and (ii) standard deviation.</li><li class=\"vn sub-vi\">Dùng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn.</li>\n</ol>"
+    },
+    {
+      "id": "fs-idm76778272",
+      "type": "callout",
+      "titleVi": "Thử làm 4.14",
+      "titleEn": "Try It 4.14",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-771\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-idm151880496\"><div class=\"os-problem-container\"> <p id=\"eip-4-vn\" class=\"vn\">Theo một cuộc thăm dò của Gallup, 60% người trưởng thành ở Mỹ thích tiết kiệm hơn chi tiêu. Gọi <em data-effect=\"italics\">X</em> là số người trưởng thành ở Mỹ trong một mẫu ngẫu nhiên gồm 50 người thích tiết kiệm hơn chi tiêu.</p> <ol id=\"eip-idm151880240\" type=\"a\"> <li class=\"vn\">Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?</li> <li><span class=\"vn\">Dùng máy tính để tìm các xác suất sau:</span><ol id=\"eip-idm65992864\" type=\"i\"> <li class=\"vn\">Xác suất có 25 người trưởng thành trong mẫu thích tiết kiệm hơn chi tiêu</li> <li class=\"vn\">Xác suất có nhiều nhất 20 người trưởng thành thích tiết kiệm</li> <li class=\"vn\">Xác suất có hơn 30 người trưởng thành thích tiết kiệm</li> </ol> </li> <li class=\"vn\">Sử dụng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn của <em data-effect=\"italics\">X</em>.</li> </ol> </div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-771\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-idm151880496\"><div class=\"os-problem-container\"> <p id=\"eip-4\" class=\"eng\">According to a Gallup poll, 60% of American adults prefer saving over spending. Let <em data-effect=\"italics\">X</em> = the number of American adults out of a random sample of 50 who prefer saving to spending.</p> <ol id=\"eip-idm151880240\" type=\"a\"> <li class=\"eng\">What is the probability distribution for <em data-effect=\"italics\">X</em>?</li> <li><span class=\"eng\">Use your calculator to find the following probabilities: </span><ol id=\"eip-idm65992864\" type=\"i\"> <li class=\"eng\">the probability that 25 adults in the sample prefer saving over spending</li> <li class=\"eng\">the probability that at most 20 adults prefer saving</li> <li class=\"eng\">the probability that more than 30 adults prefer saving</li> </ol> </li> <li class=\"eng\">Using the formulas, calculate the (i) mean and (ii) standard deviation of <em data-effect=\"italics\">X</em>.</li> </ol> </div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-771\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-idm151880496\"><div class=\"os-problem-container\"> <p id=\"eip-4\" class=\"eng sub-en\">According to a Gallup poll, 60% of American adults prefer saving over spending. Let <em data-effect=\"italics\">X</em> = the number of American adults out of a random sample of 50 who prefer saving to spending.</p><p id=\"eip-4-vn\" class=\"vn sub-vi\">Theo một cuộc thăm dò của Gallup, 60% người trưởng thành ở Mỹ thích tiết kiệm hơn chi tiêu. Gọi <em data-effect=\"italics\">X</em> là số người trưởng thành ở Mỹ trong một mẫu ngẫu nhiên gồm 50 người thích tiết kiệm hơn chi tiêu.</p> <ol id=\"eip-idm151880240\" type=\"a\"> <li class=\"eng sub-en\">What is the probability distribution for <em data-effect=\"italics\">X</em>?</li><li class=\"vn sub-vi\">Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?</li> <li><span class=\"eng sub-en\">Use your calculator to find the following probabilities: </span><span class=\"vn sub-vi\">Dùng máy tính để tìm các xác suất sau:</span><ol id=\"eip-idm65992864\" type=\"i\"> <li class=\"eng sub-en\">the probability that 25 adults in the sample prefer saving over spending</li><li class=\"vn sub-vi\">Xác suất có 25 người trưởng thành trong mẫu thích tiết kiệm hơn chi tiêu</li> <li class=\"eng sub-en\">the probability that at most 20 adults prefer saving</li><li class=\"vn sub-vi\">Xác suất có nhiều nhất 20 người trưởng thành thích tiết kiệm</li> <li class=\"eng sub-en\">the probability that more than 30 adults prefer saving</li><li class=\"vn sub-vi\">Xác suất có hơn 30 người trưởng thành thích tiết kiệm</li> </ol> </li> <li class=\"eng sub-en\">Using the formulas, calculate the (i) mean and (ii) standard deviation of <em data-effect=\"italics\">X</em>.</li><li class=\"vn sub-vi\">Sử dụng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn của <em data-effect=\"italics\">X</em>.</li> </ol> </div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "According to a Gallup poll, 60% of American adults prefer saving over spending. Let <em data-effect=\"italics\">X</em> = the number of American adults out of a random sample of 50 who prefer saving to spending.",
+          "vi": "Theo một cuộc thăm dò của Gallup, 60% người trưởng thành ở Mỹ thích tiết kiệm hơn chi tiêu. Gọi <em data-effect=\"italics\">X</em> là số người trưởng thành ở Mỹ trong một mẫu ngẫu nhiên gồm 50 người thích tiết kiệm hơn chi tiêu.",
+          "enClean": "According to a Gallup poll, 60% of American adults prefer saving over spending. Let X = the number of American adults out of a random sample of 50 who prefer saving to spending.",
+          "viClean": "Theo một cuộc thăm dò của Gallup, 60% người trưởng thành ở Mỹ thích tiết kiệm hơn chi tiêu. Gọi X là số người trưởng thành ở Mỹ trong một mẫu ngẫu nhiên gồm 50 người thích tiết kiệm hơn chi tiêu."
+        }
+      ],
+      "items": [
+        {
+          "en": "What is the probability distribution for X?",
+          "vi": "Phân phối xác suất của X là gì?"
+        },
+        {
+          "en": "the probability that 25 adults in the sample prefer saving over spending",
+          "vi": "Xác suất có 25 người trưởng thành trong mẫu thích tiết kiệm hơn chi tiêu"
+        },
+        {
+          "en": "the probability that at most 20 adults prefer saving",
+          "vi": "Xác suất có nhiều nhất 20 người trưởng thành thích tiết kiệm"
+        },
+        {
+          "en": "the probability that more than 30 adults prefer saving",
+          "vi": "Xác suất có hơn 30 người trưởng thành thích tiết kiệm"
+        },
+        {
+          "en": "Using the formulas, calculate the (i) mean and (ii) standard deviation of X.",
+          "vi": "Sử dụng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn của X."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.15</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.15</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.15",
+      "viClean": "Ví dụ 4.15"
+    },
+    {
+      "id": "fs-idm124136240",
+      "type": "paragraph",
+      "en": "The lifetime risk of developing cancer is about one in 67 (1.5%). Suppose we randomly sample 200 people. Let <em data-effect=\"italics\">X</em> = the number of people who will develop cancer.",
+      "vi": "Nguy cơ mắc ung thư trong suốt cuộc đời là khoảng một trên 67 (1,5%). Giả sử ta chọn ngẫu nhiên 200 người làm mẫu. Gọi <em data-effect=\"italics\">X</em> là số người sẽ mắc ung thư.",
+      "enClean": "The lifetime risk of developing cancer is about one in 67 (1.5%). Suppose we randomly sample 200 people. Let X = the number of people who will develop cancer.",
+      "viClean": "Nguy cơ mắc ung thư trong suốt cuộc đời là khoảng một trên 67 (1,5%). Giả sử ta chọn ngẫu nhiên 200 người làm mẫu. Gọi X là số người sẽ mắc ung thư."
+    },
+    {
+      "id": "fs-idm14459520",
+      "type": "paragraph",
+      "en": "What is the probability distribution for <em data-effect=\"italics\">X</em>?",
+      "vi": "Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?",
+      "enClean": "What is the probability distribution for X?",
+      "viClean": "Phân phối xác suất của X là gì?"
+    },
+    {
+      "id": "fs-idm14459520-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "What is the probability distribution for X?",
+          "vi": "Phân phối xác suất của X là gì?"
+        },
+        {
+          "en": "Using the formulas, calculate the (i) mean and (ii) standard deviation of X.",
+          "vi": "Sử dụng các công thức, hãy tính (i) trung bình và (ii) độ lệch chuẩn của X."
+        },
+        {
+          "en": "Use your calculator to find the probability that at most eight people develop cancer",
+          "vi": "Dùng máy tính để tìm xác suất có nhiều nhất tám người mắc ung thư."
+        },
+        {
+          "en": "Is it more likely that five or six people will develop cancer? Justify your answer numerically.",
+          "vi": "Khả năng có năm hay sáu người mắc ung thư cao hơn? Hãy giải thích câu trả lời bằng các giá trị số."
+        }
+      ]
+    },
+    {
+      "id": "sol-00001",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><ol id=\"list-00001\" type=\"a\"> <li class=\"\"><math display=\"inline\"><mrow><mrow><mi>X</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>~</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mrow><mi>B</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>200</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></li> <li class=\"\"><math display=\"inline\"><mrow><mi>Trung bình</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>3</mn></mrow></math><span data-type=\"newline\"><br></span><math display=\"inline\"><mrow><mrow><mi>Độ lệch</mi><mo>&nbsp;</mo><mrow><mi>chuẩn</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>985</mn></mrow><mo>)</mo></mrow></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></mrow><mo>,</mo><mn>719</mn></mrow></math></li> <li class=\"\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mn>9965</mn></mrow></math></li> <li class=\"\">Xác suất để có năm người mắc ung thư là 0,1011. Xác suất để có sáu người mắc ung thư là 0,0500.</li> </ol></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><ol id=\"list-00001\" type=\"a\">\n    <li class=\"\"><math display=\"inline\"><mrow><mrow><mi>X</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>~</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mrow><mi>B</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>200</mn><mo>,</mo><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></li>\n    <li class=\"\"><math display=\"inline\"><mrow><mi>Mean</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>3</mn></mrow></math><span data-type=\"newline\"><br></span><math display=\"inline\"><mrow><mrow><mi>Standard</mi><mo>&nbsp;</mo><mrow><mi>Deviation</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>985</mn></mrow><mo>)</mo></mrow></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></mrow><mo>.</mo><mn>719</mn></mrow></math></li>\n    <li class=\"\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>9965</mn></mrow></math></li>\n    <li class=\"\">The probability that five people develop cancer is 0.1011. The probability that six people develop cancer is 0.0500.</li>\n    </ol></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><div class=\"eng sub-en\"><ol id=\"list-00001\" type=\"a\">\n    <li class=\"\"><math display=\"inline\"><mrow><mrow><mi>X</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>~</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mrow><mi>B</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>200</mn><mo>,</mo><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></li>\n    <li class=\"\"><math display=\"inline\"><mrow><mi>Mean</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>3</mn></mrow></math><span data-type=\"newline\"><br></span><math display=\"inline\"><mrow><mrow><mi>Standard</mi><mo>&nbsp;</mo><mrow><mi>Deviation</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>985</mn></mrow><mo>)</mo></mrow></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></mrow><mo>.</mo><mn>719</mn></mrow></math></li>\n    <li class=\"\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>9965</mn></mrow></math></li>\n    <li class=\"\">The probability that five people develop cancer is 0.1011. The probability that six people develop cancer is 0.0500.</li>\n    </ol></div><div class=\"vn sub-vi\"><ol id=\"list-00001\" type=\"a\"> <li class=\"\"><math display=\"inline\"><mrow><mrow><mi>X</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>~</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mrow><mi>B</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>200</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></li> <li class=\"\"><math display=\"inline\"><mrow><mi>Trung bình</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>3</mn></mrow></math><span data-type=\"newline\"><br></span><math display=\"inline\"><mrow><mrow><mi>Độ lệch</mi><mo>&nbsp;</mo><mrow><mi>chuẩn</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>985</mn></mrow><mo>)</mo></mrow></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></mrow><mo>,</mo><mn>719</mn></mrow></math></li> <li class=\"\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mn>9965</mn></mrow></math></li> <li class=\"\">Xác suất để có năm người mắc ung thư là 0,1011. Xác suất để có sáu người mắc ung thư là 0,0500.</li> </ol></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "<ol id=\"list-00001\" type=\"a\">\n    <li class=\"\"><math display=\"inline\"><mrow><mrow><mi>X</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>~</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mrow><mi>B</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>200</mn><mo>,</mo><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></li>\n    <li class=\"\"><math display=\"inline\"><mrow><mi>Mean</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>3</mn></mrow></math><span data-type=\"newline\"><br></span><math display=\"inline\"><mrow><mrow><mi>Standard</mi><mo>&nbsp;</mo><mrow><mi>Deviation</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>985</mn></mrow><mo>)</mo></mrow></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></mrow><mo>.</mo><mn>719</mn></mrow></math></li>\n    <li class=\"\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>9965</mn></mrow></math></li>\n    <li class=\"\">The probability that five people develop cancer is 0.1011. The probability that six people develop cancer is 0.0500.</li>\n    </ol>",
+          "vi": "<ol id=\"list-00001\" type=\"a\"> <li class=\"\"><math display=\"inline\"><mrow><mrow><mi>X</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>~</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mrow><mi>B</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>200</mn><mo>;</mo><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></li> <li class=\"\"><math display=\"inline\"><mrow><mi>Trung bình</mi><mo>=</mo><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>=</mo><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>3</mn></mrow></math><span data-type=\"newline\"><br></span><math display=\"inline\"><mrow><mrow><mi>Độ lệch</mi><mo>&nbsp;</mo><mrow><mi>chuẩn</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>200</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>985</mn></mrow><mo>)</mo></mrow></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></mrow><mo>,</mo><mn>719</mn></mrow></math></li> <li class=\"\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mn>9965</mn></mrow></math></li> <li class=\"\">Xác suất để có năm người mắc ung thư là 0,1011. Xác suất để có sáu người mắc ung thư là 0,0500.</li> </ol>",
+          "enClean": "X⁢ ~ ⁢B⁡(200,0.015)X ~ B200,0.015 Mean=n⁢p=200⁢(0.015)⁢ =3Mean=np=2000.015 =3Standard Deviation=n⁢p⁢q=200⁢(0.015)⁢(0.985)=1.719Standard Deviation=npq=200(0.015)(0.985)=1.719 P⁡(x≤8)⁢ =0.9965Px≤8 =0.9965 The probability that five people develop cancer is 0.1011. The probability that six people develop cancer is 0.0500.",
+          "viClean": "X⁢ ~ ⁢B⁡(200,0.015)X ~ B200,0.015 Mean=n⁢p=200⁢(0.015)⁢ =3Mean=np=2000.015 =3Standard Deviation=n⁢p⁢q=200⁢(0.015)⁢(0.985)=1.719Standard Deviation=npq=200(0.015)(0.985)=1.719 P⁡(x≤8)⁢ =0.9965Px≤8 =0.9965 Xác suất để có năm người mắc ung thư là 0,1011. Xác suất để có sáu người mắc ung thư là 0,0500."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm113648656",
+      "type": "callout",
+      "titleVi": "Thử làm 4.15",
+      "titleEn": "Try It 4.15",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp4381328\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm2089568\"><div class=\"os-problem-container\"> <p id=\"fs-idm52769008-vn\" class=\"vn\">Trong một mùa giải NBA, một cầu thủ của Los Angeles Clippers có tỷ lệ ném rổ thành công cao nhất giải đấu. Cầu thủ này ghi điểm với 61,3% số lần ném. Giả sử bạn chọn ngẫu nhiên một mẫu gồm 80 lần ném của cầu thủ này trong mùa giải. Gọi <em data-effect=\"italics\">X</em> là số lần ném ghi điểm.</p> <ol id=\"fs-idm69954960\" type=\"a\"> <li class=\"vn\">Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?</li> <li class=\"vn\">Dùng các công thức để tính (i) trung bình và (ii) độ lệch chuẩn của <em data-effect=\"italics\">X</em>.</li> <li class=\"vn\">Dùng máy tính để tìm xác suất cầu thủ này ghi điểm với 60 trong số các lần ném đó.</li> <li class=\"vn\">Tìm xác suất cầu thủ này ghi điểm với hơn 50 trong số các lần ném đó.</li> </ol> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp4381328\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm2089568\"><div class=\"os-problem-container\"> <p id=\"fs-idm52769008\" class=\"eng\">During a certain NBA season, a player for the Los Angeles Clippers had the highest field goal completion rate in the league. This player scored with 61.3% of his shots. Suppose you choose a random sample of 80 shots made by this player during the season. Let <em data-effect=\"italics\">X</em> = the number of shots that scored points.</p> <ol id=\"fs-idm69954960\" type=\"a\"> <li class=\"eng\">What is the probability distribution for <em data-effect=\"italics\">X</em>?</li> <li class=\"eng\">Using the formulas, calculate the (i) mean and (ii) standard deviation of <em data-effect=\"italics\">X</em>.</li> <li class=\"eng\">Use your calculator to find the probability that this player scored with 60 of these shots.</li> <li class=\"eng\">Find the probability that this player scored with more than 50 of these shots.</li> </ol> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp4381328\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm2089568\"><div class=\"os-problem-container\"> <p id=\"fs-idm52769008\" class=\"eng sub-en\">During a certain NBA season, a player for the Los Angeles Clippers had the highest field goal completion rate in the league. This player scored with 61.3% of his shots. Suppose you choose a random sample of 80 shots made by this player during the season. Let <em data-effect=\"italics\">X</em> = the number of shots that scored points.</p><p id=\"fs-idm52769008-vn\" class=\"vn sub-vi\">Trong một mùa giải NBA, một cầu thủ của Los Angeles Clippers có tỷ lệ ném rổ thành công cao nhất giải đấu. Cầu thủ này ghi điểm với 61,3% số lần ném. Giả sử bạn chọn ngẫu nhiên một mẫu gồm 80 lần ném của cầu thủ này trong mùa giải. Gọi <em data-effect=\"italics\">X</em> là số lần ném ghi điểm.</p> <ol id=\"fs-idm69954960\" type=\"a\"> <li class=\"eng sub-en\">What is the probability distribution for <em data-effect=\"italics\">X</em>?</li><li class=\"vn sub-vi\">Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?</li> <li class=\"eng sub-en\">Using the formulas, calculate the (i) mean and (ii) standard deviation of <em data-effect=\"italics\">X</em>.</li><li class=\"vn sub-vi\">Dùng các công thức để tính (i) trung bình và (ii) độ lệch chuẩn của <em data-effect=\"italics\">X</em>.</li> <li class=\"eng sub-en\">Use your calculator to find the probability that this player scored with 60 of these shots.</li><li class=\"vn sub-vi\">Dùng máy tính để tìm xác suất cầu thủ này ghi điểm với 60 trong số các lần ném đó.</li> <li class=\"eng sub-en\">Find the probability that this player scored with more than 50 of these shots.</li><li class=\"vn sub-vi\">Tìm xác suất cầu thủ này ghi điểm với hơn 50 trong số các lần ném đó.</li> </ol> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "During a certain NBA season, a player for the Los Angeles Clippers had the highest field goal completion rate in the league. This player scored with 61.3% of his shots. Suppose you choose a random sample of 80 shots made by this player during the season. Let <em data-effect=\"italics\">X</em> = the number of shots that scored points.",
+          "vi": "Trong một mùa giải NBA, một cầu thủ của Los Angeles Clippers có tỷ lệ ném rổ thành công cao nhất giải đấu. Cầu thủ này ghi điểm với 61,3% số lần ném. Giả sử bạn chọn ngẫu nhiên một mẫu gồm 80 lần ném của cầu thủ này trong mùa giải. Gọi <em data-effect=\"italics\">X</em> là số lần ném ghi điểm.",
+          "enClean": "During a certain NBA season, a player for the Los Angeles Clippers had the highest field goal completion rate in the league. This player scored with 61.3% of his shots. Suppose you choose a random sample of 80 shots made by this player during the season. Let X = the number of shots that scored points.",
+          "viClean": "Trong một mùa giải NBA, một cầu thủ của Los Angeles Clippers có tỷ lệ ném rổ thành công cao nhất giải đấu. Cầu thủ này ghi điểm với 61,3% số lần ném. Giả sử bạn chọn ngẫu nhiên một mẫu gồm 80 lần ném của cầu thủ này trong mùa giải. Gọi X là số lần ném ghi điểm."
+        }
+      ],
+      "items": [
+        {
+          "en": "What is the probability distribution for X?",
+          "vi": "Phân phối xác suất của X là gì?"
+        },
+        {
+          "en": "Using the formulas, calculate the (i) mean and (ii) standard deviation of X.",
+          "vi": "Dùng các công thức để tính (i) trung bình và (ii) độ lệch chuẩn của X."
+        },
+        {
+          "en": "Use your calculator to find the probability that this player scored with 60 of these shots.",
+          "vi": "Dùng máy tính để tìm xác suất cầu thủ này ghi điểm với 60 trong số các lần ném đó."
+        },
+        {
+          "en": "Find the probability that this player scored with more than 50 of these shots.",
+          "vi": "Tìm xác suất cầu thủ này ghi điểm với hơn 50 trong số các lần ném đó."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.16</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.16</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.16",
+      "viClean": "Ví dụ 4.16"
+    },
+    {
+      "id": "element-532",
+      "type": "paragraph",
+      "en": "The following example illustrates a problem that is <strong>not</strong> binomial. It violates the condition of independence. ABC College has a student advisory committee made up of ten staff members and six students. The committee wishes to choose a chairperson and a recorder. What is the probability that the chairperson and recorder are both students? The names of all committee members are put into a box, and two names are drawn <strong>without replacement</strong>. The first name drawn determines the chairperson and the second name the recorder. There are two trials. However, the trials are not independent because the outcome of the first trial affects the outcome of the second trial. The probability of a student on the first draw is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>16</mn></mrow></mfrac></mrow></mrow></math></span>. The probability of a student on the second draw is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mn>5</mn><mrow><mn>15</mn></mrow></mfrac></mrow></mrow></math></span>, when the first draw selects a student. The probability is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>15</mn></mrow></mfrac></mrow></mrow></math></span>, when the first draw selects a staff member. The probability of drawing a student's name changes for each of the trials and, therefore, violates the condition of independence.",
+      "vi": "Ví dụ sau minh họa một bài toán <strong>không</strong> có phân phối xác suất nhị thức. Bài toán này vi phạm điều kiện độc lập. Trường Cao đẳng ABC có một hội đồng tư vấn sinh viên gồm 10 nhân viên và sáu sinh viên. Hội đồng muốn chọn một chủ tịch và một thư ký. Xác suất để cả chủ tịch và thư ký đều là sinh viên là bao nhiêu? Tên của tất cả thành viên hội đồng được bỏ vào một chiếc hộp, rồi rút ngẫu nhiên hai tên <strong>không hoàn lại</strong>. Tên được rút đầu tiên xác định chủ tịch, còn tên thứ hai xác định thư ký. Có hai phép thử. Tuy nhiên, các phép thử không độc lập vì kết quả của phép thử thứ nhất ảnh hưởng đến kết quả của phép thử thứ hai. Xác suất để người được chọn ở lần rút đầu tiên là sinh viên bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>16</mn></mrow></mfrac></mrow></mrow></math></span>. Nếu lần rút đầu tiên chọn được một sinh viên, xác suất để người được chọn ở lần rút thứ hai là sinh viên bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mn>5</mn><mrow><mn>15</mn></mrow></mfrac></mrow></mrow></math></span>. Nếu lần rút đầu tiên chọn được một nhân viên, xác suất đó là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>15</mn></mrow></mfrac></mrow></mrow></math></span>. Xác suất rút được tên một sinh viên thay đổi qua mỗi phép thử, do đó vi phạm điều kiện độc lập.",
+      "enClean": "The following example illustrates a problem that is not binomial. It violates the condition of independence. ABC College has a student advisory committee made up of ten staff members and six students. The committee wishes to choose a chairperson and a recorder. What is the probability that the chairperson and recorder are both students? The names of all committee members are put into a box, and two names are drawn without replacement. The first name drawn determines the chairperson and the second name the recorder. There are two trials. However, the trials are not independent because the outcome of the first trial affects the outcome of the second trial. The probability of a student on the first draw is (6)/(16). The probability of a student on the second draw is (5)/(15), when the first draw selects a student. The probability is (6)/(15), when the first draw selects a staff member. The probability of drawing a student's name changes for each of the trials and, therefore, violates the condition of independence.",
+      "viClean": "Ví dụ sau minh họa một bài toán không có phân phối xác suất nhị thức. Bài toán này vi phạm điều kiện độc lập. Trường Cao đẳng ABC có một hội đồng tư vấn sinh viên gồm 10 nhân viên và sáu sinh viên. Hội đồng muốn chọn một chủ tịch và một thư ký. Xác suất để cả chủ tịch và thư ký đều là sinh viên là bao nhiêu? Tên của tất cả thành viên hội đồng được bỏ vào một chiếc hộp, rồi rút ngẫu nhiên hai tên không hoàn lại. Tên được rút đầu tiên xác định chủ tịch, còn tên thứ hai xác định thư ký. Có hai phép thử. Tuy nhiên, các phép thử không độc lập vì kết quả của phép thử thứ nhất ảnh hưởng đến kết quả của phép thử thứ hai. Xác suất để người được chọn ở lần rút đầu tiên là sinh viên bằng (6)/(16). Nếu lần rút đầu tiên chọn được một sinh viên, xác suất để người được chọn ở lần rút thứ hai là sinh viên bằng (5)/(15). Nếu lần rút đầu tiên chọn được một nhân viên, xác suất đó là (6)/(15). Xác suất rút được tên một sinh viên thay đổi qua mỗi phép thử, do đó vi phạm điều kiện độc lập."
+    },
+    {
+      "id": "fs-idm127539840",
+      "type": "callout",
+      "titleVi": "Thử làm 4.16",
+      "titleEn": "Try It 4.16",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm74755088\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp7533680\"><div class=\"os-problem-container\"> <p id=\"fs-idm63476304-vn\" class=\"vn\">Một đội bóng vợt đang chọn đội trưởng. Tên của tất cả học sinh năm cuối được bỏ vào một chiếc mũ, và ba người được rút ra đầu tiên sẽ làm đội trưởng. Tên đã rút ra không được bỏ lại vào mũ (một người không thể làm đội trưởng hai lần). Bạn muốn tìm hiểu xem cả ba đội trưởng có chơi cùng một vị trí hay không. Hãy cho biết đây có phải là phép thử nhị thức không và nêu lý do.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm74755088\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp7533680\"><div class=\"os-problem-container\"> <p id=\"fs-idm63476304\" class=\"eng\">A lacrosse team is selecting a captain. The names of all the seniors are put into a hat, and the first three that are drawn will be the captains. The names are not replaced once they are drawn (one person cannot be two captains). You want to see if the captains all play the same position. State whether this is binomial or not and state why.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm74755088\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp7533680\"><div class=\"os-problem-container\"> <p id=\"fs-idm63476304\" class=\"eng sub-en\">A lacrosse team is selecting a captain. The names of all the seniors are put into a hat, and the first three that are drawn will be the captains. The names are not replaced once they are drawn (one person cannot be two captains). You want to see if the captains all play the same position. State whether this is binomial or not and state why.</p><p id=\"fs-idm63476304-vn\" class=\"vn sub-vi\">Một đội bóng vợt đang chọn đội trưởng. Tên của tất cả học sinh năm cuối được bỏ vào một chiếc mũ, và ba người được rút ra đầu tiên sẽ làm đội trưởng. Tên đã rút ra không được bỏ lại vào mũ (một người không thể làm đội trưởng hai lần). Bạn muốn tìm hiểu xem cả ba đội trưởng có chơi cùng một vị trí hay không. Hãy cho biết đây có phải là phép thử nhị thức không và nêu lý do.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A lacrosse team is selecting a captain. The names of all the seniors are put into a hat, and the first three that are drawn will be the captains. The names are not replaced once they are drawn (one person cannot be two captains). You want to see if the captains all play the same position. State whether this is binomial or not and state why.",
+          "vi": "Một đội bóng vợt đang chọn đội trưởng. Tên của tất cả học sinh năm cuối được bỏ vào một chiếc mũ, và ba người được rút ra đầu tiên sẽ làm đội trưởng. Tên đã rút ra không được bỏ lại vào mũ (một người không thể làm đội trưởng hai lần). Bạn muốn tìm hiểu xem cả ba đội trưởng có chơi cùng một vị trí hay không. Hãy cho biết đây có phải là phép thử nhị thức không và nêu lý do.",
+          "enClean": "A lacrosse team is selecting a captain. The names of all the seniors are put into a hat, and the first three that are drawn will be the captains. The names are not replaced once they are drawn (one person cannot be two captains). You want to see if the captains all play the same position. State whether this is binomial or not and state why.",
+          "viClean": "Một đội bóng vợt đang chọn đội trưởng. Tên của tất cả học sinh năm cuối được bỏ vào một chiếc mũ, và ba người được rút ra đầu tiên sẽ làm đội trưởng. Tên đã rút ra không được bỏ lại vào mũ (một người không thể làm đội trưởng hai lần). Bạn muốn tìm hiểu xem cả ba đội trưởng có chơi cùng một vị trí hay không. Hãy cho biết đây có phải là phép thử nhị thức không và nêu lý do."
+        }
+      ]
+    }
+  ]
+}

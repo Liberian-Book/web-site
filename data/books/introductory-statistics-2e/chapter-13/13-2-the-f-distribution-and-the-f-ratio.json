@@ -1,0 +1,881 @@
+{
+  "slug": "13-2-the-f-distribution-and-the-f-ratio",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-13",
+  "titleVi": "13.2 Phân phối F và tỷ số F",
+  "totalBlocks": 38,
+  "blocks": [
+    {
+      "id": "page_75804770-2fd0-4750-b668-898c101c81a4_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">The F Distribution and the F-Ratio</span>",
+      "vi": "<span class=\"os-number\">13.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối F và tỷ số F</span>",
+      "enClean": "13.2 The F Distribution and the F-Ratio",
+      "viClean": "13.2 Phân phối F và tỷ số F"
+    },
+    {
+      "id": "me001",
+      "type": "paragraph",
+      "en": "The distribution used for the hypothesis test is a new one. It is called the <span data-type=\"term\" id=\"term-00001\" group-by=\"F\"><em data-effect=\"italics\">F</em> distribution</span>, named after Sir Ronald Fisher, an English statistician. The <em data-effect=\"italics\">F</em> statistic is a ratio (a fraction). There are two sets of degrees of freedom; one for the numerator and one for the denominator.",
+      "vi": "Phân phối được sử dụng trong kiểm định giả thuyết này là một phân phối mới, gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"F\">phân phối <em data-effect=\"italics\">F</em></span>, được đặt theo tên của Sir Ronald Fisher, một nhà thống kê người Anh. Thống kê F <em data-effect=\"italics\"></em>là một tỷ số (một phân số). Có hai bộ bậc tự do: một bộ cho tử số và một bộ cho mẫu số.",
+      "enClean": "The distribution used for the hypothesis test is a new one. It is called the F distribution, named after Sir Ronald Fisher, an English statistician. The F statistic is a ratio (a fraction). There are two sets of degrees of freedom; one for the numerator and one for the denominator.",
+      "viClean": "Phân phối được sử dụng trong kiểm định giả thuyết này là một phân phối mới, gọi là phân phối F, được đặt theo tên của Sir Ronald Fisher, một nhà thống kê người Anh. Thống kê F là một tỷ số (một phân số). Có hai bộ bậc tự do: một bộ cho tử số và một bộ cho mẫu số."
+    },
+    {
+      "id": "element-674",
+      "type": "paragraph",
+      "en": "For example, if <em data-effect=\"italics\">F</em> follows an <em data-effect=\"italics\">F</em> distribution and the number of degrees of freedom for the numerator is four, and the number of degrees of freedom for the denominator is ten, then <em data-effect=\"italics\">F</em> ~ <em data-effect=\"italics\">F<sub>4,10</sub></em>.",
+      "vi": "Ví dụ, nếu <em data-effect=\"italics\">F</em> tuân theo phân phối <em data-effect=\"italics\">F</em>, số bậc tự do của tử số là bốn và số bậc tự do của mẫu số là 10, thì <em data-effect=\"italics\">F</em> ~ <em data-effect=\"italics\">F<sub>4,10</sub></em>.",
+      "enClean": "For example, if F follows an F distribution and the number of degrees of freedom for the numerator is four, and the number of degrees of freedom for the denominator is ten, then F ~ F4,10.",
+      "viClean": "Ví dụ, nếu F tuân theo phân phối F, số bậc tự do của tử số là bốn và số bậc tự do của mẫu số là 10, thì F ~ F4,10."
+    },
+    {
+      "id": "eip-261",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm170830672-vn\" class=\"vn\">Phân phối <em data-effect=\"italics\">F</em> được suy ra từ phân phối t Student (phân phối t). Các giá trị của phân phối <em data-effect=\"italics\">F</em> là bình phương các giá trị tương ứng của phân phối <em data-effect=\"italics\">t</em>. ANOVA một yếu tố mở rộng kiểm định <em data-effect=\"italics\">t</em> để so sánh nhiều hơn hai nhóm. Việc trình bày chi tiết phép suy ra này nằm ngoài phạm vi của khóa học. Nên sử dụng phân tích phương sai khi có nhiều hơn hai nhóm thay vì thực hiện các kiểm định <em data-effect=\"italics\">t</em> từng cặp, vì việc thực hiện nhiều kiểm định làm tăng khả năng mắc sai lầm loại I.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm170830672\" class=\"eng\">The <em data-effect=\"italics\">F</em> distribution is derived from the Student's t-distribution. The values of the <em data-effect=\"italics\">F</em> distribution are squares of the corresponding values of the <em data-effect=\"italics\">t</em>-distribution. One-Way ANOVA expands the <em data-effect=\"italics\">t</em>-test for comparing more than two groups. The scope of that derivation is beyond the level of this course. It is preferable to use ANOVA when there are more than two groups instead of performing pairwise <em data-effect=\"italics\">t</em>-tests because performing multiple tests introduces the likelihood of making a Type 1 error.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-idm170830672\" class=\"eng sub-en\">The <em data-effect=\"italics\">F</em> distribution is derived from the Student's t-distribution. The values of the <em data-effect=\"italics\">F</em> distribution are squares of the corresponding values of the <em data-effect=\"italics\">t</em>-distribution. One-Way ANOVA expands the <em data-effect=\"italics\">t</em>-test for comparing more than two groups. The scope of that derivation is beyond the level of this course. It is preferable to use ANOVA when there are more than two groups instead of performing pairwise <em data-effect=\"italics\">t</em>-tests because performing multiple tests introduces the likelihood of making a Type 1 error.</p><p id=\"eip-idm170830672-vn\" class=\"vn sub-vi\">Phân phối <em data-effect=\"italics\">F</em> được suy ra từ phân phối t Student (phân phối t). Các giá trị của phân phối <em data-effect=\"italics\">F</em> là bình phương các giá trị tương ứng của phân phối <em data-effect=\"italics\">t</em>. ANOVA một yếu tố mở rộng kiểm định <em data-effect=\"italics\">t</em> để so sánh nhiều hơn hai nhóm. Việc trình bày chi tiết phép suy ra này nằm ngoài phạm vi của khóa học. Nên sử dụng phân tích phương sai khi có nhiều hơn hai nhóm thay vì thực hiện các kiểm định <em data-effect=\"italics\">t</em> từng cặp, vì việc thực hiện nhiều kiểm định làm tăng khả năng mắc sai lầm loại I.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "The <em data-effect=\"italics\">F</em> distribution is derived from the Student's t-distribution. The values of the <em data-effect=\"italics\">F</em> distribution are squares of the corresponding values of the <em data-effect=\"italics\">t</em>-distribution. One-Way ANOVA expands the <em data-effect=\"italics\">t</em>-test for comparing more than two groups. The scope of that derivation is beyond the level of this course. It is preferable to use ANOVA when there are more than two groups instead of performing pairwise <em data-effect=\"italics\">t</em>-tests because performing multiple tests introduces the likelihood of making a Type 1 error.",
+          "vi": "Phân phối <em data-effect=\"italics\">F</em> được suy ra từ phân phối t Student (phân phối t). Các giá trị của phân phối <em data-effect=\"italics\">F</em> là bình phương các giá trị tương ứng của phân phối <em data-effect=\"italics\">t</em>. ANOVA một yếu tố mở rộng kiểm định <em data-effect=\"italics\">t</em> để so sánh nhiều hơn hai nhóm. Việc trình bày chi tiết phép suy ra này nằm ngoài phạm vi của khóa học. Nên sử dụng phân tích phương sai khi có nhiều hơn hai nhóm thay vì thực hiện các kiểm định <em data-effect=\"italics\">t</em> từng cặp, vì việc thực hiện nhiều kiểm định làm tăng khả năng mắc sai lầm loại I.",
+          "enClean": "The F distribution is derived from the Student's t-distribution. The values of the F distribution are squares of the corresponding values of the t-distribution. One-Way ANOVA expands the t-test for comparing more than two groups. The scope of that derivation is beyond the level of this course. It is preferable to use ANOVA when there are more than two groups instead of performing pairwise t-tests because performing multiple tests introduces the likelihood of making a Type 1 error.",
+          "viClean": "Phân phối F được suy ra từ phân phối Student (phân phối t). Các giá trị của phân phối F là bình phương các giá trị tương ứng của phân phối t. ANOVA một yếu tố mở rộng kiểm định t để so sánh nhiều hơn hai nhóm. Việc trình bày chi tiết phép suy ra này nằm ngoài phạm vi của khóa học. Nên sử dụng phân tích phương sai khi có nhiều hơn hai nhóm thay vì thực hiện các kiểm định t từng cặp, vì việc thực hiện nhiều kiểm định làm tăng khả năng mắc sai lầm loại I."
+        }
+      ]
+    },
+    {
+      "id": "element-967",
+      "type": "paragraph",
+      "en": "To calculate the <span data-type=\"term\" id=\"term-00002\" group-by=\"F\"><em data-effect=\"italics\">F</em> ratio</span>, two estimates of the variance are made.",
+      "vi": "Để tính <span data-type=\"term\" id=\"term-00002\" group-by=\"F\">tỷ số <em data-effect=\"italics\">F</em></span>, người ta ước lượng phương sai theo hai cách.",
+      "enClean": "To calculate the F ratio, two estimates of the variance are made.",
+      "viClean": "Để tính tỷ số F, người ta ước lượng phương sai theo hai cách."
+    },
+    {
+      "id": "element-236",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"element-236\" class=\"reader-content-list\"> <li class=\"vn\"><span data-type=\"term\" id=\"term-00003\" group-by=\"V\">Phương sai giữa các mẫu</span><strong>:</strong> Ước lượng của <em data-effect=\"italics\">σ</em><sup>2</sup>, bằng phương sai của các trung bình mẫu nhân với <em data-effect=\"italics\">n</em> (khi cỡ mẫu bằng nhau). Nếu các mẫu có cỡ khác nhau, phương sai giữa các mẫu được tính trọng số để điều chỉnh theo cỡ mẫu khác nhau. Phương sai này còn được gọi là <strong>sự biến thiên do tác động xử lý hoặc sự biến thiên được giải thích.</strong></li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00004\" group-by=\"V\">Phương sai trong nội bộ mẫu</span><strong>:</strong> Ước lượng của <em data-effect=\"italics\">σ</em><sup>2</sup>, bằng giá trị trung bình của các phương sai mẫu (còn gọi là phương sai gộp). Khi cỡ mẫu khác nhau, phương sai trong các mẫu được tính trọng số. Phương sai này còn được gọi là <strong>sự biến thiên do sai số hoặc sự biến thiên không được giải thích.</strong></li> </ol>",
+      "listHtmlEn": "<ol id=\"element-236\" class=\"reader-content-list\"> <li class=\"eng\"><span data-type=\"term\" id=\"term-00003\" group-by=\"V\">Variance between samples</span><strong>:</strong> An estimate of <em data-effect=\"italics\">σ</em><sup>2</sup> that is the variance of the sample means multiplied by <em data-effect=\"italics\">n</em> (when the sample sizes are the same.). If the samples are different sizes, the variance between samples is weighted to account for the different sample sizes. The variance is also called <strong>variation due to treatment or explained variation.</strong></li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00004\" group-by=\"V\">Variance within samples</span><strong>:</strong> An estimate of <em data-effect=\"italics\">σ</em><sup>2</sup> that is the average of the sample variances (also known as a pooled variance). When the sample sizes are different, the variance within samples is weighted. The variance is also called the <strong>variation due to error or unexplained variation.</strong></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"element-236\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00003\" group-by=\"V\">Variance between samples</span><strong>:</strong> An estimate of <em data-effect=\"italics\">σ</em><sup>2</sup> that is the variance of the sample means multiplied by <em data-effect=\"italics\">n</em> (when the sample sizes are the same.). If the samples are different sizes, the variance between samples is weighted to account for the different sample sizes. The variance is also called <strong>variation due to treatment or explained variation.</strong></li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00003\" group-by=\"V\">Phương sai giữa các mẫu</span><strong>:</strong> Ước lượng của <em data-effect=\"italics\">σ</em><sup>2</sup>, bằng phương sai của các trung bình mẫu nhân với <em data-effect=\"italics\">n</em> (khi cỡ mẫu bằng nhau). Nếu các mẫu có cỡ khác nhau, phương sai giữa các mẫu được tính trọng số để điều chỉnh theo cỡ mẫu khác nhau. Phương sai này còn được gọi là <strong>sự biến thiên do tác động xử lý hoặc sự biến thiên được giải thích.</strong></li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00004\" group-by=\"V\">Variance within samples</span><strong>:</strong> An estimate of <em data-effect=\"italics\">σ</em><sup>2</sup> that is the average of the sample variances (also known as a pooled variance). When the sample sizes are different, the variance within samples is weighted. The variance is also called the <strong>variation due to error or unexplained variation.</strong></li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00004\" group-by=\"V\">Phương sai trong nội bộ mẫu</span><strong>:</strong> Ước lượng của <em data-effect=\"italics\">σ</em><sup>2</sup>, bằng giá trị trung bình của các phương sai mẫu (còn gọi là phương sai gộp). Khi cỡ mẫu khác nhau, phương sai trong các mẫu được tính trọng số. Phương sai này còn được gọi là <strong>sự biến thiên do sai số hoặc sự biến thiên không được giải thích.</strong></li> </ol>",
+      "items": [
+        {
+          "en": "Variance between samples: An estimate of σ2 that is the variance of the sample means multiplied by n (when the sample sizes are the same.). If the samples are different sizes, the variance between samples is weighted to account for the different sample sizes. The variance is also called variation due to treatment or explained variation.",
+          "vi": "Phương sai giữa các mẫu: Ước lượng của σ2, bằng phương sai của các trung bình mẫu nhân với n (khi cỡ mẫu bằng nhau). Nếu các mẫu có cỡ khác nhau, phương sai giữa các mẫu được tính trọng số để điều chỉnh theo cỡ mẫu khác nhau. Phương sai này còn được gọi là sự biến thiên do tác động xử lý hoặc sự biến thiên được giải thích."
+        },
+        {
+          "en": "Variance within samples: An estimate of σ2 that is the average of the sample variances (also known as a pooled variance). When the sample sizes are different, the variance within samples is weighted. The variance is also called the variation due to error or unexplained variation.",
+          "vi": "Phương sai trong nội bộ mẫu: Ước lượng của σ2, bằng giá trị trung bình của các phương sai mẫu (còn gọi là phương sai gộp). Khi cỡ mẫu khác nhau, phương sai trong các mẫu được tính trọng số. Phương sai này còn được gọi là sự biến thiên do sai số hoặc sự biến thiên không được giải thích."
+        }
+      ]
+    },
+    {
+      "id": "eip-197",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-197\" class=\"reader-content-list\"> <li class=\"vn\"><em data-effect=\"italics\">SS</em><sub>between</sub> = tổng bình phương biểu thị sự biến thiên giữa các mẫu khác nhau</li> <li class=\"vn\"><em data-effect=\"italics\">SS</em><sub>within</sub> = tổng bình phương biểu thị sự biến thiên trong các mẫu do ngẫu nhiên.</li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-197\" class=\"reader-content-list\"> <li class=\"eng\"><em data-effect=\"italics\">SS</em><sub>between</sub> = the <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">sum of squares</span> that represents the variation among the different samples</li> <li class=\"eng\"><em data-effect=\"italics\">SS</em><sub>within</sub> = the sum of squares that represents the variation within samples that is due to chance.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-197\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">SS</em><sub>between</sub> = the <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">sum of squares</span> that represents the variation among the different samples</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">SS</em><sub>between</sub> = tổng bình phương biểu thị sự biến thiên giữa các mẫu khác nhau</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">SS</em><sub>within</sub> = the sum of squares that represents the variation within samples that is due to chance.</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">SS</em><sub>within</sub> = tổng bình phương biểu thị sự biến thiên trong các mẫu do ngẫu nhiên.</li> </ul>",
+      "items": [
+        {
+          "en": "SSbetween = the sum of squares that represents the variation among the different samples",
+          "vi": "SSbetween = tổng bình phương biểu thị sự biến thiên giữa các mẫu khác nhau"
+        },
+        {
+          "en": "SSwithin = the sum of squares that represents the variation within samples that is due to chance.",
+          "vi": "SSwithin = tổng bình phương biểu thị sự biến thiên trong các mẫu do ngẫu nhiên."
+        }
+      ]
+    },
+    {
+      "id": "eip-668",
+      "type": "paragraph",
+      "en": "To find a \"sum of squares\" means to add together squared quantities that, in some\ncases, may be weighted. We used sum of squares to calculate the sample variance and\nthe sample standard deviation in <a href=\"../chapter-1/1-introduction.html\" aria-label=\"Go to Descriptive Statistics\" data-page-slug=\"2-introduction\" data-page-uuid=\"67ff0f10-8867-4852-85f6-0f0be2257ed4\" data-page-fragment=\"\">Descriptive Statistics</a>.",
+      "vi": "Tính “tổng bình phương” nghĩa là cộng các đại lượng bình phương lại với nhau; trong một số trường hợp, các đại lượng này có thể được gán trọng số. Chúng ta đã dùng tổng bình phương để tính phương sai mẫu và độ lệch chuẩn mẫu trong <a href=\"../chapter-1/1-introduction.html\" aria-label=\"Go to Descriptive Statistics\" data-page-slug=\"2-introduction\" data-page-uuid=\"67ff0f10-8867-4852-85f6-0f0be2257ed4\" data-page-fragment=\"\">Thống kê mô tả</a>.",
+      "enClean": "To find a \"sum of squares\" means to add together squared quantities that, in some cases, may be weighted. We used sum of squares to calculate the sample variance and the sample standard deviation in Descriptive Statistics.",
+      "viClean": "Tính “tổng bình phương” nghĩa là cộng các đại lượng bình phương lại với nhau; trong một số trường hợp, các đại lượng này có thể được gán trọng số. Chúng ta đã dùng tổng bình phương để tính phương sai mẫu và độ lệch chuẩn mẫu trong Thống kê mô tả."
+    },
+    {
+      "id": "eip-39",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">MS</em> means \"<span data-type=\"term\" id=\"term-00006\" group-by=\"m\">mean square</span>.\" <em data-effect=\"italics\">MS</em><sub>between</sub> is the variance between groups, and <em data-effect=\"italics\">MS</em><sub>within</sub> is the variance within groups.",
+      "vi": "<em data-effect=\"italics\">MS</em> là viết tắt của “<span data-type=\"term\" id=\"term-00006\" group-by=\"m\">bình phương trung bình</span>”. <em data-effect=\"italics\">MS</em><sub>between</sub> là phương sai giữa các nhóm, còn <em data-effect=\"italics\">MS</em><sub>within</sub> là phương sai trong các nhóm.",
+      "enClean": "MS means \"mean square.\" MSbetween is the variance between groups, and MSwithin is the variance within groups.",
+      "viClean": "MS là viết tắt của “bình phương trung bình”. MSbetween là phương sai giữa các nhóm, còn MSwithin là phương sai trong các nhóm."
+    },
+    {
+      "id": "eip-12",
+      "type": "paragraph",
+      "en": "<strong>Calculation of Sum of Squares and Mean Square</strong>",
+      "vi": "<strong>Cách tính tổng bình phương và bình phương trung bình</strong>",
+      "enClean": "Calculation of Sum of Squares and Mean Square",
+      "viClean": "Cách tính tổng bình phương và bình phương trung bình"
+    },
+    {
+      "id": "eip-idm81361504",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-idm81361504\" class=\"reader-content-list\"><li class=\"vn\"><em data-effect=\"italics\">k</em> = số nhóm khác nhau</li> <li class=\"vn\"><em data-effect=\"italics\">n<sub>j</sub></em> = kích thước của nhóm thứ <em data-effect=\"italics\">j<sup></sup></em></li> <li class=\"vn\"><em data-effect=\"italics\">s<sub>j</sub></em> = tổng các giá trị trong nhóm thứ <em data-effect=\"italics\">j<sup></sup></em></li> <li class=\"vn\"><em data-effect=\"italics\">n</em> = tổng số tất cả các giá trị (tổng cỡ mẫu: ∑<em data-effect=\"italics\">n<sub>j</sub></em>)</li> <li class=\"vn\"><em data-effect=\"italics\">x</em> = một giá trị: ∑<em data-effect=\"italics\">x</em> = ∑<em data-effect=\"italics\">s<sub>j</sub></em></li> <li class=\"vn\">Tổng các bình phương của tất cả các giá trị trong tất cả các nhóm: ∑<em data-effect=\"italics\">x</em><sup>2</sup></li> <li class=\"vn\">Tổng các bình phương toàn phần: <math display=\"inline\"><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mtext>tổng</mtext></msub></mrow><mo>=</mo><mrow><mo>∑</mo><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mrow><mfrac><mrow><msup><mrow><mrow><mo>(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></mrow></mrow></math></li> <li class=\"vn\">Biến thiên được giải thích: tổng bình phương biểu thị sự biến thiên giữa các mẫu khác nhau: <em data-effect=\"italics\">SS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mrow><mo>∑</mo><mrow><mo>[</mo><mrow><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><msub><mi>s</mi><mi>j</mi></msub><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><msub><mi>n</mi><mi>j</mi></msub></mrow></mfrac></mrow><mo>]</mo></mrow></mrow><mo>−</mo><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mo>∑</mo><msub><mi>s</mi><mi>j</mi></msub></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></math></li> <li class=\"vn\">Biến thiên không được giải thích: tổng bình phương biểu thị sự biến thiên trong các mẫu do ngẫu nhiên: <math display=\"inline\"><mrow><mrow><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>trong nội bộ nhóm</mtext></mrow></msub></mrow><mo>=</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>tổng</mtext></mrow></msub></mrow></mrow><mo>–</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow></mrow></mrow></math></li> <li class=\"vn\">Bậc tự do của các nhóm khác nhau (bậc tự do của tử số): <math display=\"inline\"><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mtext>giữa các nhóm</mtext></msub></mrow></math> = <em data-effect=\"italics\">k</em> – 1</li> <li class=\"vn\">Công thức tính sai số trong các mẫu (bậc tự do của mẫu số): <em data-effect=\"italics\">df</em><sub>within</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li> <li class=\"vn\">Bình phương trung bình (ước lượng phương sai) được giải thích bởi các nhóm khác nhau: <em data-effect=\"italics\">MS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math></li> <li class=\"vn\">Bình phương trung bình (ước lượng phương sai) do ngẫu nhiên gây ra (không được giải thích): <em data-effect=\"italics\">MS</em><sub>within</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>trong nội bộ nhóm</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>trong nội bộ nhóm</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math></li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-idm81361504\" class=\"reader-content-list\"><li class=\"eng\"><em data-effect=\"italics\">k</em> = the number of different groups</li> <li class=\"eng\"><em data-effect=\"italics\">n<sub>j</sub></em> = the size of the <em data-effect=\"italics\">j<sup>th</sup></em> group</li> <li class=\"eng\"><em data-effect=\"italics\">s<sub>j</sub></em> = the sum of the values in the <em data-effect=\"italics\">j<sup>th</sup></em> group</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = total number of all the values combined (total&nbsp;sample&nbsp;size: ∑<em data-effect=\"italics\">n<sub>j</sub></em>)</li> <li class=\"eng\"><em data-effect=\"italics\">x</em> = one value: ∑<em data-effect=\"italics\">x</em> = ∑<em data-effect=\"italics\">s<sub>j</sub></em></li> <li class=\"eng\">Sum of squares of all values from every group combined: ∑<em data-effect=\"italics\">x</em><sup>2</sup></li> <li class=\"eng\">Total sum of squares: <math display=\"inline\"><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mtext>total</mtext></msub></mrow><mo>=</mo><mrow><mo>∑</mo><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mrow><mfrac><mrow><msup><mrow><mrow><mo>(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></mrow></mrow></math> </li> <li class=\"eng\">Explained variation: sum of squares representing variation among the different samples: <em data-effect=\"italics\">SS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mrow><mo>∑</mo><mrow><mo>[</mo><mrow><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><msub><mi>s</mi><mi>j</mi></msub><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><msub><mi>n</mi><mi>j</mi></msub></mrow></mfrac></mrow><mo>]</mo></mrow></mrow><mo>−</mo><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mo>∑</mo><msub><mi>s</mi><mi>j</mi></msub></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></math> </li> <li class=\"eng\">Unexplained variation: sum of squares representing variation within samples due to chance: <math display=\"inline\"><mrow><mrow><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>within</mtext></mrow></msub></mrow><mo>=</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>total</mtext></mrow></msub></mrow></mrow><mo>–</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow></mrow></mrow></math> </li> <li class=\"eng\"><em data-effect=\"italics\">df</em>'s for different groups (<em data-effect=\"italics\">df</em>'s for the numerator): <math display=\"inline\"><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mtext>between</mtext></msub></mrow></math> = <em data-effect=\"italics\">k</em> – 1</li> <li class=\"eng\">Equation for errors within samples (<em data-effect=\"italics\">df</em>'s for the denominator): <em data-effect=\"italics\">df</em><sub>within</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li> <li class=\"eng\">Mean square (variance estimate) explained by the different groups: <em data-effect=\"italics\">MS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>between</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math> </li> <li class=\"eng\">Mean square (variance estimate) that is due to chance (unexplained): <em data-effect=\"italics\">MS</em><sub>within</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>within</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>within</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math> </li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-idm81361504\" class=\"reader-content-list\"><li class=\"eng sub-en\"><em data-effect=\"italics\">k</em> = the number of different groups</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">k</em> = số nhóm khác nhau</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n<sub>j</sub></em> = the size of the <em data-effect=\"italics\">j<sup>th</sup></em> group</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">n<sub>j</sub></em> = kích thước của nhóm thứ <em data-effect=\"italics\">j<sup></sup></em></li> <li class=\"eng sub-en\"><em data-effect=\"italics\">s<sub>j</sub></em> = the sum of the values in the <em data-effect=\"italics\">j<sup>th</sup></em> group</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">s<sub>j</sub></em> = tổng các giá trị trong nhóm thứ <em data-effect=\"italics\">j<sup></sup></em></li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = total number of all the values combined (total&nbsp;sample&nbsp;size: ∑<em data-effect=\"italics\">n<sub>j</sub></em>)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">n</em> = tổng số tất cả các giá trị (tổng cỡ mẫu: ∑<em data-effect=\"italics\">n<sub>j</sub></em>)</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">x</em> = one value: ∑<em data-effect=\"italics\">x</em> = ∑<em data-effect=\"italics\">s<sub>j</sub></em></li><li class=\"vn sub-vi\"><em data-effect=\"italics\">x</em> = một giá trị: ∑<em data-effect=\"italics\">x</em> = ∑<em data-effect=\"italics\">s<sub>j</sub></em></li> <li class=\"eng sub-en\">Sum of squares of all values from every group combined: ∑<em data-effect=\"italics\">x</em><sup>2</sup></li><li class=\"vn sub-vi\">Tổng các bình phương của tất cả các giá trị trong tất cả các nhóm: ∑<em data-effect=\"italics\">x</em><sup>2</sup></li> <li class=\"eng sub-en\">Total sum of squares: <math display=\"inline\"><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mtext>total</mtext></msub></mrow><mo>=</mo><mrow><mo>∑</mo><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mrow><mfrac><mrow><msup><mrow><mrow><mo>(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></mrow></mrow></math> </li><li class=\"vn sub-vi\">Tổng các bình phương toàn phần: <math display=\"inline\"><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mtext>tổng</mtext></msub></mrow><mo>=</mo><mrow><mo>∑</mo><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mrow><mfrac><mrow><msup><mrow><mrow><mo>(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></mrow></mrow></math></li> <li class=\"eng sub-en\">Explained variation: sum of squares representing variation among the different samples: <em data-effect=\"italics\">SS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mrow><mo>∑</mo><mrow><mo>[</mo><mrow><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><msub><mi>s</mi><mi>j</mi></msub><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><msub><mi>n</mi><mi>j</mi></msub></mrow></mfrac></mrow><mo>]</mo></mrow></mrow><mo>−</mo><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mo>∑</mo><msub><mi>s</mi><mi>j</mi></msub></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></math> </li><li class=\"vn sub-vi\">Biến thiên được giải thích: tổng bình phương biểu thị sự biến thiên giữa các mẫu khác nhau: <em data-effect=\"italics\">SS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mrow><mo>∑</mo><mrow><mo>[</mo><mrow><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><msub><mi>s</mi><mi>j</mi></msub><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><msub><mi>n</mi><mi>j</mi></msub></mrow></mfrac></mrow><mo>]</mo></mrow></mrow><mo>−</mo><mfrac><mrow><msup><mrow><mo stretchy=\"false\">(</mo><mrow><mo>∑</mo><msub><mi>s</mi><mi>j</mi></msub></mrow><mo stretchy=\"false\">)</mo></mrow><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow></mrow></math></li> <li class=\"eng sub-en\">Unexplained variation: sum of squares representing variation within samples due to chance: <math display=\"inline\"><mrow><mrow><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>within</mtext></mrow></msub></mrow><mo>=</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>total</mtext></mrow></msub></mrow></mrow><mo>–</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow></mrow></mrow></math> </li><li class=\"vn sub-vi\">Biến thiên không được giải thích: tổng bình phương biểu thị sự biến thiên trong các mẫu do ngẫu nhiên: <math display=\"inline\"><mrow><mrow><mrow><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>trong nội bộ nhóm</mtext></mrow></msub></mrow><mo>=</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>tổng</mtext></mrow></msub></mrow></mrow><mo>–</mo><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow></mrow></mrow></math></li> <li class=\"eng sub-en\"><em data-effect=\"italics\">df</em>'s for different groups (<em data-effect=\"italics\">df</em>'s for the numerator): <math display=\"inline\"><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mtext>between</mtext></msub></mrow></math> = <em data-effect=\"italics\">k</em> – 1</li><li class=\"vn sub-vi\">Bậc tự do của các nhóm khác nhau (bậc tự do của tử số): <math display=\"inline\"><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mtext>giữa các nhóm</mtext></msub></mrow></math> = <em data-effect=\"italics\">k</em> – 1</li> <li class=\"eng sub-en\">Equation for errors within samples (<em data-effect=\"italics\">df</em>'s for the denominator): <em data-effect=\"italics\">df</em><sub>within</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li><li class=\"vn sub-vi\">Công thức tính sai số trong các mẫu (bậc tự do của mẫu số): <em data-effect=\"italics\">df</em><sub>within</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li> <li class=\"eng sub-en\">Mean square (variance estimate) explained by the different groups: <em data-effect=\"italics\">MS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>between</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math> </li><li class=\"vn sub-vi\">Bình phương trung bình (ước lượng phương sai) được giải thích bởi các nhóm khác nhau: <em data-effect=\"italics\">MS</em><sub>between</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math></li> <li class=\"eng sub-en\">Mean square (variance estimate) that is due to chance (unexplained): <em data-effect=\"italics\">MS</em><sub>within</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>within</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>within</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math> </li><li class=\"vn sub-vi\">Bình phương trung bình (ước lượng phương sai) do ngẫu nhiên gây ra (không được giải thích): <em data-effect=\"italics\">MS</em><sub>within</sub> = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>trong nội bộ nhóm</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>trong nội bộ nhóm</mtext></mrow></msub></mrow></mfrac></mrow></mrow></math></li> </ul>",
+      "items": [
+        {
+          "en": "k = the number of different groups",
+          "vi": "k = số nhóm khác nhau"
+        },
+        {
+          "en": "nj = the size of the jth group",
+          "vi": "nj = kích thước của nhóm thứ j"
+        },
+        {
+          "en": "sj = the sum of the values in the jth group",
+          "vi": "sj = tổng các giá trị trong nhóm thứ j"
+        },
+        {
+          "en": "n = total number of all the values combined (total sample size: ∑nj)",
+          "vi": "n = tổng số tất cả các giá trị (tổng cỡ mẫu: ∑nj)"
+        },
+        {
+          "en": "x = one value: ∑x = ∑sj",
+          "vi": "x = một giá trị: ∑x = ∑sj"
+        },
+        {
+          "en": "Sum of squares of all values from every group combined: ∑x2",
+          "vi": "Tổng các bình phương của tất cả các giá trị trong tất cả các nhóm: ∑x2"
+        },
+        {
+          "en": "Total sum of squares: SStotal=∑x2((∑x)2)/(n)",
+          "vi": "Tổng các bình phương toàn phần: SStổng=∑x2((∑x)2)/(n)"
+        },
+        {
+          "en": "Explained variation: sum of squares representing variation among the different samples: SSbetween = ∑[((sj)2)/(nj)]−((∑sj)2)/(n)",
+          "vi": "Biến thiên được giải thích: tổng bình phương biểu thị sự biến thiên giữa các mẫu khác nhau: SSbetween = ∑[((sj)2)/(nj)]−((∑sj)2)/(n)"
+        },
+        {
+          "en": "Unexplained variation: sum of squares representing variation within samples due to chance: SSwithin=SStotal–SSbetween",
+          "vi": "Biến thiên không được giải thích: tổng bình phương biểu thị sự biến thiên trong các mẫu do ngẫu nhiên: SStrong nội bộ nhóm=SStổng–SSgiữa các nhóm"
+        },
+        {
+          "en": "df's for different groups (df's for the numerator): dfbetween = k – 1",
+          "vi": "Bậc tự do của các nhóm khác nhau (bậc tự do của tử số): dfgiữa các nhóm = k – 1"
+        },
+        {
+          "en": "Equation for errors within samples (df's for the denominator): dfwithin = n – k",
+          "vi": "Công thức tính sai số trong các mẫu (bậc tự do của mẫu số): dfwithin = n – k"
+        },
+        {
+          "en": "Mean square (variance estimate) explained by the different groups: MSbetween = (SSbetween)/(dfbetween)",
+          "vi": "Bình phương trung bình (ước lượng phương sai) được giải thích bởi các nhóm khác nhau: MSbetween = (SSgiữa các nhóm)/(dfgiữa các nhóm)"
+        },
+        {
+          "en": "Mean square (variance estimate) that is due to chance (unexplained): MSwithin = (SSwithin)/(dfwithin)",
+          "vi": "Bình phương trung bình (ước lượng phương sai) do ngẫu nhiên gây ra (không được giải thích): MSwithin = (SStrong nội bộ nhóm)/(dftrong nội bộ nhóm)"
+        }
+      ]
+    },
+    {
+      "id": "eip-858",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">MS</em><sub>between</sub> and <em data-effect=\"italics\">MS</em><sub>within</sub> can be written as follows:",
+      "vi": "<em data-effect=\"italics\">MS</em><sub>between</sub> và <em data-effect=\"italics\">MS</em><sub>within</sub> có thể được viết như sau:",
+      "enClean": "MSbetween and MSwithin can be written as follows:",
+      "viClean": "MSbetween và MSwithin có thể được viết như sau:"
+    },
+    {
+      "id": "eip-822",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"eip-822\" class=\"reader-content-list\"><li class=\"vn\"> <math display=\"inline\"><mrow><mrow><mrow><mi>M</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></mrow></math> </li> <li class=\"vn\"> <math display=\"inline\"><mrow><mi>M</mi><msub><mi>S</mi><mtext>trong nội bộ nhóm</mtext></msub><mo>=</mo><mfrac><mrow><mi>S</mi><msub><mi>S</mi><mtext>trong nội bộ nhóm</mtext></msub></mrow><mrow><mi>d</mi><msub><mi>f</mi><mtext>trong nội bộ nhóm</mtext></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><msub><mi>S</mi><mtext>trong nội bộ nhóm</mtext></msub></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></mfrac></mrow></math> </li> </ul>",
+      "listHtmlEn": "<ul id=\"eip-822\" class=\"reader-content-list\"><li class=\"eng\"> <math display=\"inline\"><mrow><mrow><mrow><mi>M</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>between</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></mrow></math> </li> <li class=\"eng\"> <math display=\"inline\"><mrow><mrow><mrow><mi>M</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></mfrac></mrow></mrow></math> </li> </ul>",
+      "listHtmlBilingual": "<ul id=\"eip-822\" class=\"reader-content-list\"><li class=\"eng sub-en\"> <math display=\"inline\"><mrow><mrow><mrow><mi>M</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>between</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>between</mtext></mrow></msub></mrow><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></mrow></math> </li><li class=\"vn sub-vi\"> <math display=\"inline\"><mrow><mrow><mrow><mi>M</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mtext>giữa các nhóm</mtext></mrow></msub></mrow><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></mrow></math> </li> <li class=\"eng sub-en\"> <math display=\"inline\"><mrow><mrow><mrow><mi>M</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow><mrow><mi>d</mi><mo>⁢</mo><msub><mi>f</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><mo>⁢</mo><msub><mi>S</mi><mrow><mi>w</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mrow><mi>h</mi><mo>⁡</mo><mrow><mi>i</mi><mo>⁢</mo><mi>n</mi></mrow></mrow></mrow></msub></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></mfrac></mrow></mrow></math> </li><li class=\"vn sub-vi\"> <math display=\"inline\"><mrow><mi>M</mi><msub><mi>S</mi><mtext>trong nội bộ nhóm</mtext></msub><mo>=</mo><mfrac><mrow><mi>S</mi><msub><mi>S</mi><mtext>trong nội bộ nhóm</mtext></msub></mrow><mrow><mi>d</mi><msub><mi>f</mi><mtext>trong nội bộ nhóm</mtext></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>S</mi><msub><mi>S</mi><mtext>trong nội bộ nhóm</mtext></msub></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></mfrac></mrow></math> </li> </ul>",
+      "items": [
+        {
+          "en": "MSbetween=(SSbetween)/(dfbetween)=(SSbetween)/(k−1)",
+          "vi": "MSgiữa các nhóm=(SSgiữa các nhóm)/(dfgiữa các nhóm)=(SSgiữa các nhóm)/(k−1)"
+        },
+        {
+          "en": "MSwithin=(SSwithin)/(dfwithin)=(SSwithin)/(n−k)",
+          "vi": "MStrong nội bộ nhóm=(SStrong nội bộ nhóm)/(dftrong nội bộ nhóm)=(SStrong nội bộ nhóm)/(n−k)"
+        }
+      ]
+    },
+    {
+      "id": "element-138",
+      "type": "paragraph",
+      "en": "The one-way ANOVA test depends on the fact that <em data-effect=\"italics\">MS</em><sub>between</sub> can be influenced by population differences among means of the several groups. Since <em data-effect=\"italics\">MS</em><sub>within</sub> compares values of each group to its own group mean, the fact that group means might be different does not affect <em data-effect=\"italics\">MS</em><sub>within</sub>.",
+      "vi": "Kiểm định ANOVA một yếu tố dựa trên thực tế rằng <em data-effect=\"italics\">MS</em><sub>between</sub> có thể chịu ảnh hưởng của sự khác biệt giữa các tổng thể về trung bình của một số nhóm. Vì <em data-effect=\"italics\">MS</em><sub>within</sub> so sánh các giá trị của từng nhóm với trung bình của chính nhóm đó, nên việc trung bình các nhóm có thể khác nhau không ảnh hưởng đến <em data-effect=\"italics\">MS</em><sub>within</sub>.",
+      "enClean": "The one-way ANOVA test depends on the fact that MSbetween can be influenced by population differences among means of the several groups. Since MSwithin compares values of each group to its own group mean, the fact that group means might be different does not affect MSwithin.",
+      "viClean": "Kiểm định ANOVA một yếu tố dựa trên thực tế rằng MSbetween có thể chịu ảnh hưởng của sự khác biệt giữa các tổng thể về trung bình của một số nhóm. Vì MSwithin so sánh các giá trị của từng nhóm với trung bình của chính nhóm đó, nên việc trung bình các nhóm có thể khác nhau không ảnh hưởng đến MSwithin."
+    },
+    {
+      "id": "element-807",
+      "type": "paragraph",
+      "en": "The null hypothesis says that all groups are samples from populations having the same normal distribution. The alternate hypothesis says that at least two of the sample groups come from populations with different normal distributions. If the null hypothesis is true, <em data-effect=\"italics\">MS</em><sub>between</sub> and <em data-effect=\"italics\">MS</em><sub>within</sub> should both estimate the same value.",
+      "vi": "Giả thuyết không cho rằng tất cả các nhóm đều là mẫu lấy từ các tổng thể có cùng phân phối chuẩn. Giả thuyết đối cho rằng có ít nhất hai nhóm mẫu được lấy từ các tổng thể có phân phối chuẩn khác nhau. Nếu giả thuyết không (H0) đúng, <em data-effect=\"italics\">MS</em><sub>between</sub> và <em data-effect=\"italics\">MS</em><sub>within</sub> đều sẽ ước lượng cùng một giá trị.",
+      "enClean": "The null hypothesis says that all groups are samples from populations having the same normal distribution. The alternate hypothesis says that at least two of the sample groups come from populations with different normal distributions. If the null hypothesis is true, MSbetween and MSwithin should both estimate the same value.",
+      "viClean": "Giả thuyết không cho rằng tất cả các nhóm đều là mẫu lấy từ các tổng thể có cùng phân phối chuẩn. Giả thuyết đối cho rằng có ít nhất hai nhóm mẫu được lấy từ các tổng thể có phân phối chuẩn khác nhau. Nếu giả thuyết không (H0) đúng, MSbetween và MSwithin đều sẽ ước lượng cùng một giá trị."
+    },
+    {
+      "id": "eip-82",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-idp56014144-vn\" class=\"vn\">Giả thuyết không cho rằng tất cả trung bình tổng thể của các nhóm đều bằng nhau. Giả thuyết về các trung bình bằng nhau hàm ý rằng các tổng thể có cùng phân phối chuẩn, vì giả định rằng các tổng thể có phân phối chuẩn và có phương sai bằng nhau.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-idp56014144\" class=\"eng\">The null hypothesis says that all the group population means are equal. The hypothesis of equal means implies that the populations have the same normal distribution, because it is assumed that the populations are normal and that they have equal variances.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-idp56014144\" class=\"eng sub-en\">The null hypothesis says that all the group population means are equal. The hypothesis of equal means implies that the populations have the same normal distribution, because it is assumed that the populations are normal and that they have equal variances.</p><p id=\"eip-idp56014144-vn\" class=\"vn sub-vi\">Giả thuyết không cho rằng tất cả trung bình tổng thể của các nhóm đều bằng nhau. Giả thuyết về các trung bình bằng nhau hàm ý rằng các tổng thể có cùng phân phối chuẩn, vì giả định rằng các tổng thể có phân phối chuẩn và có phương sai bằng nhau.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "The null hypothesis says that all the group population means are equal. The hypothesis of equal means implies that the populations have the same normal distribution, because it is assumed that the populations are normal and that they have equal variances.",
+          "vi": "Giả thuyết không cho rằng tất cả trung bình tổng thể của các nhóm đều bằng nhau. Giả thuyết về các trung bình bằng nhau hàm ý rằng các tổng thể có cùng phân phối chuẩn, vì giả định rằng các tổng thể có phân phối chuẩn và có phương sai bằng nhau.",
+          "enClean": "The null hypothesis says that all the group population means are equal. The hypothesis of equal means implies that the populations have the same normal distribution, because it is assumed that the populations are normal and that they have equal variances.",
+          "viClean": "Giả thuyết không cho rằng tất cả trung bình tổng thể của các nhóm đều bằng nhau. Giả thuyết về các trung bình bằng nhau hàm ý rằng các tổng thể có cùng phân phối chuẩn, vì giả định rằng các tổng thể có phân phối chuẩn và có phương sai bằng nhau."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp125283568",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">F</em>-Ratio or <em data-effect=\"italics\">F</em> Statistic",
+      "vi": "Tỷ số <em data-effect=\"italics\">F</em> hoặc thống kê <em data-effect=\"italics\">F</em>",
+      "enClean": "F-Ratio or F Statistic",
+      "viClean": "Tỷ số F hoặc thống kê F"
+    },
+    {
+      "id": "element-712",
+      "type": "paragraph",
+      "en": "If <em data-effect=\"italics\">MS</em><sub>between</sub> and <em data-effect=\"italics\">MS</em><sub>within</sub> estimate the same value (following the belief that <em data-effect=\"italics\">H<sub>0</sub></em> is true), then the <em data-effect=\"italics\">F</em>-ratio should be approximately equal to one. Mostly, just sampling errors would contribute to variations away from one. As it turns out, <em data-effect=\"italics\">MS</em><sub>between</sub> consists of the population variance plus a variance produced from the differences between the samples. <em data-effect=\"italics\">MS</em><sub>within</sub> is an estimate of the population variance. Since variances are always positive, if the null hypothesis is false, <em data-effect=\"italics\">MS</em><sub>between</sub> will generally be larger than <em data-effect=\"italics\">MS</em><sub>within</sub>.Then the <em data-effect=\"italics\">F</em>-ratio will be larger than one. However, if the population effect is small, it is not unlikely that <em data-effect=\"italics\">MS</em><sub>within</sub> will be larger in a given sample.",
+      "vi": "Nếu <em data-effect=\"italics\">MS</em><sub>between</sub> và <em data-effect=\"italics\">MS</em><sub>within</sub> ước lượng cùng một giá trị (theo giả định rằng <em data-effect=\"italics\">H<sub>0</sub></em> đúng), thì tỷ số <em data-effect=\"italics\">F</em> xấp xỉ bằng một. Thông thường, chỉ có sai số chọn mẫu gây ra những chênh lệch so với 1. Trên thực tế, <em data-effect=\"italics\">MS</em><sub>between</sub> gồm phương sai tổng thể cộng với một phương sai phát sinh từ sự khác biệt giữa các mẫu. <em data-effect=\"italics\">MS</em><sub>within</sub> là một ước lượng của phương sai tổng thể. Vì các phương sai luôn dương, nếu giả thuyết không (H0) sai thì nhìn chung <em data-effect=\"italics\">MS</em><sub>between</sub> sẽ lớn hơn <em data-effect=\"italics\">MS</em><sub>within</sub>. Khi đó, tỷ số <em data-effect=\"italics\">F</em> sẽ lớn hơn một. Tuy nhiên, nếu ảnh hưởng của tổng thể nhỏ, thì trong một mẫu cụ thể, <em data-effect=\"italics\">MS</em><sub>within</sub> lớn hơn cũng không phải là điều khó xảy ra.",
+      "enClean": "If MSbetween and MSwithin estimate the same value (following the belief that H0 is true), then the F-ratio should be approximately equal to one. Mostly, just sampling errors would contribute to variations away from one. As it turns out, MSbetween consists of the population variance plus a variance produced from the differences between the samples. MSwithin is an estimate of the population variance. Since variances are always positive, if the null hypothesis is false, MSbetween will generally be larger than MSwithin.Then the F-ratio will be larger than one. However, if the population effect is small, it is not unlikely that MSwithin will be larger in a given sample.",
+      "viClean": "Nếu MSbetween và MSwithin ước lượng cùng một giá trị (theo giả định rằng H0 đúng), thì tỷ số F xấp xỉ bằng một. Thông thường, chỉ có sai số chọn mẫu gây ra những chênh lệch so với 1. Trên thực tế, MSbetween gồm phương sai tổng thể cộng với một phương sai phát sinh từ sự khác biệt giữa các mẫu. MSwithin là một ước lượng của phương sai tổng thể. Vì các phương sai luôn dương, nếu giả thuyết không (H0) sai thì nhìn chung MSbetween sẽ lớn hơn MSwithin. Khi đó, tỷ số F sẽ lớn hơn một. Tuy nhiên, nếu ảnh hưởng của tổng thể nhỏ, thì trong một mẫu cụ thể, MSwithin lớn hơn cũng không phải là điều khó xảy ra."
+    },
+    {
+      "id": "eip-611",
+      "type": "paragraph",
+      "en": "The foregoing calculations were done with groups of different sizes. If the groups are the same size, the calculations simplify somewhat and the <em data-effect=\"italics\">F</em>-ratio can be written as:",
+      "vi": "Các phép tính trên được thực hiện với những nhóm có cỡ khác nhau. Nếu các nhóm có cùng cỡ, phép tính sẽ đơn giản hơn đôi chút và tỷ số <em data-effect=\"italics\">F</em> có thể được viết như sau:",
+      "enClean": "The foregoing calculations were done with groups of different sizes. If the groups are the same size, the calculations simplify somewhat and the F-ratio can be written as:",
+      "viClean": "Các phép tính trên được thực hiện với những nhóm có cỡ khác nhau. Nếu các nhóm có cùng cỡ, phép tính sẽ đơn giản hơn đôi chút và tỷ số F có thể được viết như sau:"
+    },
+    {
+      "id": "fs-idp2223584",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">F</em>-Ratio Formula when the groups are the same size",
+      "vi": "Công thức tỷ số <em data-effect=\"italics\">F</em> khi các nhóm có cùng cỡ",
+      "enClean": "F-Ratio Formula when the groups are the same size",
+      "viClean": "Công thức tỷ số F khi các nhóm có cùng cỡ"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "where ...",
+      "vi": "trong đó ...",
+      "enClean": "where ...",
+      "viClean": "trong đó ..."
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\"><em data-effect=\"italics\">n</em> = cỡ mẫu</li> <li class=\"vn\"><em data-effect=\"italics\">df</em><sub>numerator</sub> = <em data-effect=\"italics\">k</em> – 1</li> <li class=\"vn\"><em data-effect=\"italics\">df</em><sub>denominator</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li> <li class=\"vn\"><em data-effect=\"italics\">s</em><sup>2</sup> gộp = trung bình của các phương sai mẫu (phương sai gộp)</li> <li class=\"vn\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></msub><mo>⁢</mo><msup><mrow></mrow><mn>2</mn></msup></mrow></mrow></math> = phương sai của các trung bình mẫu</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\"><em data-effect=\"italics\">n</em> = the sample size</li> <li class=\"eng\"> <em data-effect=\"italics\">df</em><sub>numerator</sub> = <em data-effect=\"italics\">k</em> – 1</li> <li class=\"eng\"> <em data-effect=\"italics\">df</em><sub>denominator</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li> <li class=\"eng\"><em data-effect=\"italics\">s</em><sup>2</sup> pooled = the mean of the sample variances (pooled variance)</li> <li class=\"eng\"> <math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></msub><mo>⁢</mo><msup><mrow></mrow><mn>2</mn></msup></mrow></mrow></math> = the variance of the sample means</li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = the sample size</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">n</em> = cỡ mẫu</li> <li class=\"eng sub-en\"> <em data-effect=\"italics\">df</em><sub>numerator</sub> = <em data-effect=\"italics\">k</em> – 1</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">df</em><sub>numerator</sub> = <em data-effect=\"italics\">k</em> – 1</li> <li class=\"eng sub-en\"> <em data-effect=\"italics\">df</em><sub>denominator</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li><li class=\"vn sub-vi\"><em data-effect=\"italics\">df</em><sub>denominator</sub> = <em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></li> <li class=\"eng sub-en\"><em data-effect=\"italics\">s</em><sup>2</sup> pooled = the mean of the sample variances (pooled variance)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">s</em><sup>2</sup> gộp = trung bình của các phương sai mẫu (phương sai gộp)</li> <li class=\"eng sub-en\"> <math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></msub><mo>⁢</mo><msup><mrow></mrow><mn>2</mn></msup></mrow></mrow></math> = the variance of the sample means</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></msub><mo>⁢</mo><msup><mrow></mrow><mn>2</mn></msup></mrow></mrow></math> = phương sai của các trung bình mẫu</li> </ul>",
+      "items": [
+        {
+          "en": "n = the sample size",
+          "vi": "n = cỡ mẫu"
+        },
+        {
+          "en": "dfnumerator = k – 1",
+          "vi": "dfnumerator = k – 1"
+        },
+        {
+          "en": "dfdenominator = n – k",
+          "vi": "dfdenominator = n – k"
+        },
+        {
+          "en": "s2 pooled = the mean of the sample variances (pooled variance)",
+          "vi": "s2 gộp = trung bình của các phương sai mẫu (phương sai gộp)"
+        },
+        {
+          "en": "sx¯2 = the variance of the sample means",
+          "vi": "sx¯2 = phương sai của các trung bình mẫu"
+        }
+      ]
+    },
+    {
+      "id": "eip-580",
+      "type": "paragraph",
+      "en": "Data are typically put into a table for easy viewing.  One-Way ANOVA results are often displayed in this manner by computer software.",
+      "vi": "Dữ liệu thường được trình bày trong một bảng để dễ quan sát. Kết quả ANOVA một yếu tố thường được phần mềm máy tính hiển thị theo cách này.",
+      "enClean": "Data are typically put into a table for easy viewing. One-Way ANOVA results are often displayed in this manner by computer software.",
+      "viClean": "Dữ liệu thường được trình bày trong một bảng để dễ quan sát. Kết quả ANOVA một yếu tố thường được phần mềm máy tính hiển thị theo cách này."
+    },
+    {
+      "id": "eip-id1172021872456",
+      "type": "table",
+      "number": "13.1",
+      "numberVi": "Bảng 13.1",
+      "numberEn": "Table 13.1",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"eip-id1172021872456\" data-summary=\"General One-Way ANOVA Table with 3 rows and 4 columns.\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"vn\">Nguồn biến thiên</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Tổng các bình phương (<em data-effect=\"italics\">SS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Bậc tự do (<em data-effect=\"italics\">df</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Bình phương trung bình (<em data-effect=\"italics\">MS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">F</em></th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"vn\">Yếu tố <span data-type=\"newline\"><br></span>(giữa các nhóm)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">SS</em>(Yếu tố)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">k</em> – 1</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">MS</em>(Yếu tố) = <em data-effect=\"italics\">SS</em>(Yếu tố)/(<em data-effect=\"italics\">k</em> – 1)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">F</em> = <em data-effect=\"italics\">MS</em>(Yếu tố)/<em data-effect=\"italics\">MS</em>(Sai số)</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">Sai số <span data-type=\"newline\"><br></span>(trong nhóm)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">SS</em>(Sai số)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">MS</em>(Sai số) = <em data-effect=\"italics\">SS</em>(Sai số)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>)</td> <td data-align=\"center\" class=\"vn\"> </td></tr> <tr> <td data-align=\"center\" class=\"vn\">Tổng</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">SS</em>(Tổng)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">n</em> – 1</td> <td data-align=\"center\" class=\"vn\"> </td><td data-align=\"center\" class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"eip-id1172021872456\" data-summary=\"General One-Way ANOVA Table with 3 rows and 4 columns.\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"eng\">Source of Variation</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Sum of Squares (<em data-effect=\"italics\">SS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Degrees of Freedom (<em data-effect=\"italics\">df</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Mean Square (<em data-effect=\"italics\">MS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">F</em></th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"eng\">Factor <span data-type=\"newline\"><br></span>(Between)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">SS</em>(Factor)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">k</em> – 1</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">MS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Factor)/(<em data-effect=\"italics\">k</em> – 1)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">F</em> = <em data-effect=\"italics\">MS</em>(Factor)/<em data-effect=\"italics\">MS</em>(Error)</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">Error <span data-type=\"newline\"><br></span>(Within)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">SS</em>(Error)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">MS</em>(Error) = <em data-effect=\"italics\">SS</em>(Error)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>)</td> <td data-align=\"center\" class=\"eng\"> </td></tr> <tr> <td data-align=\"center\" class=\"eng\">Total</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">SS</em>(Total)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">n</em> – 1</td> <td data-align=\"center\" class=\"eng\"> </td><td data-align=\"center\" class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"eip-id1172021872456\" data-summary=\"General One-Way ANOVA Table with 3 rows and 4 columns.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Nguồn biến thiên</div><div class=\"th-en\">Source of Variation</div></th> <th><div class=\"th-vi\">Tổng các bình phương (<em data-effect=\"italics\">SS</em>)</div><div class=\"th-en\">Sum of Squares (<em data-effect=\"italics\">SS</em>)</div></th> <th><div class=\"th-vi\">Bậc tự do (<em data-effect=\"italics\">df</em>)</div><div class=\"th-en\">Degrees of Freedom (<em data-effect=\"italics\">df</em>)</div></th> <th><div class=\"th-vi\">Bình phương trung bình (<em data-effect=\"italics\">MS</em>)</div><div class=\"th-en\">Mean Square (<em data-effect=\"italics\">MS</em>)</div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">F</em></div><div class=\"th-en\"><em data-effect=\"italics\">F</em></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Yếu tố <span data-type=\"newline\"><br></span>(giữa các nhóm)</div><div class=\"cell-en\">Factor <span data-type=\"newline\"><br></span>(Between)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">SS</em>(Yếu tố)</div><div class=\"cell-en\"><em data-effect=\"italics\">SS</em>(Factor)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">k</em> – 1</div><div class=\"cell-en\"><em data-effect=\"italics\">k</em> – 1</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">MS</em>(Yếu tố) = <em data-effect=\"italics\">SS</em>(Yếu tố)/(<em data-effect=\"italics\">k</em> – 1)</div><div class=\"cell-en\"><em data-effect=\"italics\">MS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Factor)/(<em data-effect=\"italics\">k</em> – 1)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">F</em> = <em data-effect=\"italics\">MS</em>(Yếu tố)/<em data-effect=\"italics\">MS</em>(Sai số)</div><div class=\"cell-en\"><em data-effect=\"italics\">F</em> = <em data-effect=\"italics\">MS</em>(Factor)/<em data-effect=\"italics\">MS</em>(Error)</div></td> </tr> <tr> <td><div class=\"cell-vi\">Sai số <span data-type=\"newline\"><br></span>(trong nhóm)</div><div class=\"cell-en\">Error <span data-type=\"newline\"><br></span>(Within)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">SS</em>(Sai số)</div><div class=\"cell-en\"><em data-effect=\"italics\">SS</em>(Error)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></div><div class=\"cell-en\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em></div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">MS</em>(Sai số) = <em data-effect=\"italics\">SS</em>(Sai số)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>)</div><div class=\"cell-en\"><em data-effect=\"italics\">MS</em>(Error) = <em data-effect=\"italics\">SS</em>(Error)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>)</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">Tổng</div><div class=\"cell-en\">Total</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">SS</em>(Tổng)</div><div class=\"cell-en\"><em data-effect=\"italics\">SS</em>(Total)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">n</em> – 1</div><div class=\"cell-en\"><em data-effect=\"italics\">n</em> – 1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Source of Variation",
+          "vi": "Nguồn biến thiên",
+          "enHtml": "Source of Variation",
+          "viHtml": "Nguồn biến thiên"
+        },
+        {
+          "en": "Sum of Squares (SS)",
+          "vi": "Tổng các bình phương (SS)",
+          "enHtml": "Sum of Squares (<em data-effect=\"italics\">SS</em>)",
+          "viHtml": "Tổng các bình phương (<em data-effect=\"italics\">SS</em>)"
+        },
+        {
+          "en": "Degrees of Freedom (df)",
+          "vi": "Bậc tự do (df)",
+          "enHtml": "Degrees of Freedom (<em data-effect=\"italics\">df</em>)",
+          "viHtml": "Bậc tự do (<em data-effect=\"italics\">df</em>)"
+        },
+        {
+          "en": "Mean Square (MS)",
+          "vi": "Bình phương trung bình (MS)",
+          "enHtml": "Mean Square (<em data-effect=\"italics\">MS</em>)",
+          "viHtml": "Bình phương trung bình (<em data-effect=\"italics\">MS</em>)"
+        },
+        {
+          "en": "F",
+          "vi": "F",
+          "enHtml": "<em data-effect=\"italics\">F</em>",
+          "viHtml": "<em data-effect=\"italics\">F</em>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Factor (Between)",
+            "vi": "Yếu tố (giữa các nhóm)",
+            "enHtml": "Factor <span data-type=\"newline\"><br></span>(Between)",
+            "viHtml": "Yếu tố <span data-type=\"newline\"><br></span>(giữa các nhóm)"
+          },
+          {
+            "en": "SS(Factor)",
+            "vi": "SS(Yếu tố)",
+            "enHtml": "<em data-effect=\"italics\">SS</em>(Factor)",
+            "viHtml": "<em data-effect=\"italics\">SS</em>(Yếu tố)"
+          },
+          {
+            "en": "k – 1",
+            "vi": "k – 1",
+            "enHtml": "<em data-effect=\"italics\">k</em> – 1",
+            "viHtml": "<em data-effect=\"italics\">k</em> – 1"
+          },
+          {
+            "en": "MS(Factor) = SS(Factor)/(k – 1)",
+            "vi": "MS(Yếu tố) = SS(Yếu tố)/(k – 1)",
+            "enHtml": "<em data-effect=\"italics\">MS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Factor)/(<em data-effect=\"italics\">k</em> – 1)",
+            "viHtml": "<em data-effect=\"italics\">MS</em>(Yếu tố) = <em data-effect=\"italics\">SS</em>(Yếu tố)/(<em data-effect=\"italics\">k</em> – 1)"
+          },
+          {
+            "en": "F = MS(Factor)/MS(Error)",
+            "vi": "F = MS(Yếu tố)/MS(Sai số)",
+            "enHtml": "<em data-effect=\"italics\">F</em> = <em data-effect=\"italics\">MS</em>(Factor)/<em data-effect=\"italics\">MS</em>(Error)",
+            "viHtml": "<em data-effect=\"italics\">F</em> = <em data-effect=\"italics\">MS</em>(Yếu tố)/<em data-effect=\"italics\">MS</em>(Sai số)"
+          }
+        ],
+        [
+          {
+            "en": "Error (Within)",
+            "vi": "Sai số (trong nhóm)",
+            "enHtml": "Error <span data-type=\"newline\"><br></span>(Within)",
+            "viHtml": "Sai số <span data-type=\"newline\"><br></span>(trong nhóm)"
+          },
+          {
+            "en": "SS(Error)",
+            "vi": "SS(Sai số)",
+            "enHtml": "<em data-effect=\"italics\">SS</em>(Error)",
+            "viHtml": "<em data-effect=\"italics\">SS</em>(Sai số)"
+          },
+          {
+            "en": "n – k",
+            "vi": "n – k",
+            "enHtml": "<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>",
+            "viHtml": "<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>"
+          },
+          {
+            "en": "MS(Error) = SS(Error)/(n – k)",
+            "vi": "MS(Sai số) = SS(Sai số)/(n – k)",
+            "enHtml": "<em data-effect=\"italics\">MS</em>(Error) = <em data-effect=\"italics\">SS</em>(Error)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>)",
+            "viHtml": "<em data-effect=\"italics\">MS</em>(Sai số) = <em data-effect=\"italics\">SS</em>(Sai số)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>)"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "Total",
+            "viHtml": "Tổng"
+          },
+          {
+            "en": "SS(Total)",
+            "vi": "SS(Tổng)",
+            "enHtml": "<em data-effect=\"italics\">SS</em>(Total)",
+            "viHtml": "<em data-effect=\"italics\">SS</em>(Tổng)"
+          },
+          {
+            "en": "n – 1",
+            "vi": "n – 1",
+            "enHtml": "<em data-effect=\"italics\">n</em> – 1",
+            "viHtml": "<em data-effect=\"italics\">n</em> – 1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">13.1</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">13.1</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 13.1",
+      "viClean": "Ví dụ 13.1"
+    },
+    {
+      "id": "eip-125",
+      "type": "paragraph",
+      "en": "Three different diet plans are to be tested for mean weight loss. The entries in the table are the weight losses for the different plans. The one-way ANOVA results are shown in <a href=\"#eip-id2754369\" class=\"autogenerated-content\" aria-label=\"View Table 13.2\">Table 13.2</a>.",
+      "vi": "Ba kế hoạch ăn kiêng khác nhau được đem ra kiểm định mức giảm cân trung bình. Các giá trị trong bảng là mức giảm cân của từng kế hoạch. Kết quả ANOVA một yếu tố được trình bày trong <a href=\"#eip-id2754369\" class=\"autogenerated-content\" aria-label=\"View Table 13.2\">Bảng 13.2</a>.",
+      "enClean": "Three different diet plans are to be tested for mean weight loss. The entries in the table are the weight losses for the different plans. The one-way ANOVA results are shown in Table 13.2.",
+      "viClean": "Ba kế hoạch ăn kiêng khác nhau được đem ra kiểm định mức giảm cân trung bình. Các giá trị trong bảng là mức giảm cân của từng kế hoạch. Kết quả ANOVA một yếu tố được trình bày trong Bảng 13.2."
+    },
+    {
+      "id": "eip-id2754369",
+      "type": "table",
+      "number": "13.2",
+      "numberVi": "Bảng 13.2",
+      "numberEn": "Table 13.2",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"eip-id2754369\" data-summary=\"The Table consists of 3 columns: CNN, Fox and Local. The table entries are the mean time, in minutes, that people watch their favorite news station on CNN, Fox or the local station.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Kế hoạch 1: <em data-effect=\"italics\">n</em><sub>1</sub> = 4</th> <th scope=\"col\" class=\"vn\">Kế hoạch 2: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</th> <th scope=\"col\" class=\"vn\">Kế hoạch 3: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"vn\">5</td> <td data-align=\"center\" class=\"vn\">3,5</td> <td data-align=\"center\" class=\"vn\">8</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">4,5</td> <td data-align=\"center\" class=\"vn\">7</td> <td data-align=\"center\" class=\"vn\">4</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">4</td> <td data-align=\"center\" class=\"vn\"> </td><td data-align=\"center\" class=\"vn\">3,5</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">3</td> <td data-align=\"center\" class=\"vn\">4,5</td> <td data-align=\"center\" class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"eip-id2754369\" data-summary=\"The Table consists of 3 columns: CNN, Fox and Local. The table entries are the mean time, in minutes, that people watch their favorite news station on CNN, Fox or the local station.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Plan 1: <em data-effect=\"italics\">n</em><sub>1</sub> = 4</th> <th scope=\"col\" class=\"eng\">Plan 2: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</th> <th scope=\"col\" class=\"eng\">Plan 3: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"eng\">5</td> <td data-align=\"center\" class=\"eng\">3.5</td> <td data-align=\"center\" class=\"eng\">8</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">4.5</td> <td data-align=\"center\" class=\"eng\">7</td> <td data-align=\"center\" class=\"eng\">4</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">4</td> <td data-align=\"center\" class=\"eng\"> </td><td data-align=\"center\" class=\"eng\">3.5</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">3</td> <td data-align=\"center\" class=\"eng\">4.5</td> <td data-align=\"center\" class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"eip-id2754369\" data-summary=\"The Table consists of 3 columns: CNN, Fox and Local. The table entries are the mean time, in minutes, that people watch their favorite news station on CNN, Fox or the local station.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Kế hoạch 1: <em data-effect=\"italics\">n</em><sub>1</sub> = 4</div><div class=\"th-en\">Plan 1: <em data-effect=\"italics\">n</em><sub>1</sub> = 4</div></th> <th><div class=\"th-vi\">Kế hoạch 2: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</div><div class=\"th-en\">Plan 2: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</div></th> <th><div class=\"th-vi\">Kế hoạch 3: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</div><div class=\"th-en\">Plan 3: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">3,5</div><div class=\"cell-en\">3.5</div></td> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> </tr> <tr> <td><div class=\"cell-vi\">4,5</div><div class=\"cell-en\">4.5</div></td> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">3,5</div><div class=\"cell-en\">3.5</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">4,5</div><div class=\"cell-en\">4.5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Plan 1: n1 = 4",
+          "vi": "Kế hoạch 1: n1 = 4",
+          "enHtml": "Plan 1: <em data-effect=\"italics\">n</em><sub>1</sub> = 4",
+          "viHtml": "Kế hoạch 1: <em data-effect=\"italics\">n</em><sub>1</sub> = 4"
+        },
+        {
+          "en": "Plan 2: n2 = 3",
+          "vi": "Kế hoạch 2: n2 = 3",
+          "enHtml": "Plan 2: <em data-effect=\"italics\">n</em><sub>2</sub> = 3",
+          "viHtml": "Kế hoạch 2: <em data-effect=\"italics\">n</em><sub>2</sub> = 3"
+        },
+        {
+          "en": "Plan 3: n3 = 3",
+          "vi": "Kế hoạch 3: n3 = 3",
+          "enHtml": "Plan 3: <em data-effect=\"italics\">n</em><sub>3</sub> = 3",
+          "viHtml": "Kế hoạch 3: <em data-effect=\"italics\">n</em><sub>3</sub> = 3"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "3.5",
+            "vi": "3,5",
+            "enHtml": "3.5",
+            "viHtml": "3,5"
+          },
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          }
+        ],
+        [
+          {
+            "en": "4.5",
+            "vi": "4,5",
+            "enHtml": "4.5",
+            "viHtml": "4,5"
+          },
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "3.5",
+            "vi": "3,5",
+            "enHtml": "3.5",
+            "viHtml": "3,5"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "4.5",
+            "vi": "4,5",
+            "enHtml": "4.5",
+            "viHtml": "4,5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idp93901056",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">s</em><sub>1</sub> = 16.5, <em data-effect=\"italics\">s</em><sub>2</sub> =15, <em data-effect=\"italics\">s</em><sub>3</sub> = 15.5",
+      "vi": "<em data-effect=\"italics\">s</em><sub>1</sub> = 16,5; <em data-effect=\"italics\">s</em><sub>2</sub> = 15; <em data-effect=\"italics\">s</em><sub>3</sub> = 15,5",
+      "enClean": "s1 = 16.5, s2 =15, s3 = 15.5",
+      "viClean": "s1 = 16,5; s2 = 15; s3 = 15,5"
+    },
+    {
+      "id": "fs-idp76691888",
+      "type": "paragraph",
+      "en": "Following are the calculations needed to fill in the one-way ANOVA table. The table is used to conduct a hypothesis test.",
+      "vi": "Sau đây là các phép tính cần thiết để điền vào bảng ANOVA một yếu tố. Bảng này được dùng để thực hiện kiểm định giả thuyết.",
+      "enClean": "Following are the calculations needed to fill in the one-way ANOVA table. The table is used to conduct a hypothesis test.",
+      "viClean": "Sau đây là các phép tính cần thiết để điền vào bảng ANOVA một yếu tố. Bảng này được dùng để thực hiện kiểm định giả thuyết."
+    },
+    {
+      "id": "eip-idp15158384",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">n</em><sub>1</sub> = 4, <em data-effect=\"italics\">n</em><sub>2</sub> = 3, <em data-effect=\"italics\">n</em><sub>3</sub> = 3  and  <em data-effect=\"italics\">n</em> = <em data-effect=\"italics\">n</em><sub>1</sub> + <em data-effect=\"italics\">n</em><sub>2</sub> + <em data-effect=\"italics\">n</em><sub>3</sub> = 10",
+      "vi": "Trong đó <em data-effect=\"italics\">n</em><sub>1</sub> = 4, <em data-effect=\"italics\">n</em><sub>2</sub> = 3, <em data-effect=\"italics\">n</em><sub>3</sub> = 3  và  <em data-effect=\"italics\">n</em> = <em data-effect=\"italics\">n</em><sub>1</sub> + <em data-effect=\"italics\">n</em><sub>2</sub> + <em data-effect=\"italics\">n</em><sub>3</sub> = 10",
+      "enClean": "where n1 = 4, n2 = 3, n3 = 3 and n = n1 + n2 + n3 = 10",
+      "viClean": "Trong đó n1 = 4, n2 = 3, n3 = 3 và n = n1 + n2 + n3 = 10"
+    },
+    {
+      "id": "fs-idp86961312",
+      "type": "callout",
+      "titleVi": "Sử dụng máy tính TI-83, 83+, 84, 84+",
+      "titleEn": "Using the TI-83, 83+, 84, 84+ Calculator",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"eip-786-vn\" class=\"vn\">Bảng ANOVA một yếu tố: Các công thức tính <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Total)</code>, <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Between) và <em data-effect=\"italics\">SS</em>(Error) = <em data-effect=\"italics\">SS</em>(Within)</code> đã được trình bày trước đó. Máy tính TI cũng cung cấp thông tin tương tự thông qua chức năng kiểm định giả thuyết <code data-type=\"code\">ANOVA</code> trong mục STAT TESTS (cú pháp là <code data-type=\"code\">ANOVA(L1, L2, L3)</code>, trong đó L1, L2, L3 lần lượt chứa dữ liệu từ Kế hoạch 1, Kế hoạch 2 và Kế hoạch 3).</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"eip-786\" class=\"eng\">One-Way ANOVA Table: The formulas for <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Total)</code>, <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Between) and <em data-effect=\"italics\">SS</em>(Error) = <em data-effect=\"italics\">SS</em>(Within)</code> as shown previously. The same information is provided by the TI calculator hypothesis test function <code data-type=\"code\">ANOVA</code> in STAT TESTS (syntax is <code data-type=\"code\">ANOVA(L1, L2, L3)</code> where L1, L2, L3 have the data from Plan 1, Plan 2, Plan 3 respectively).</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"eip-786\" class=\"eng sub-en\">One-Way ANOVA Table: The formulas for <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Total)</code>, <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Between) and <em data-effect=\"italics\">SS</em>(Error) = <em data-effect=\"italics\">SS</em>(Within)</code> as shown previously. The same information is provided by the TI calculator hypothesis test function <code data-type=\"code\">ANOVA</code> in STAT TESTS (syntax is <code data-type=\"code\">ANOVA(L1, L2, L3)</code> where L1, L2, L3 have the data from Plan 1, Plan 2, Plan 3 respectively).</p><p id=\"eip-786-vn\" class=\"vn sub-vi\">Bảng ANOVA một yếu tố: Các công thức tính <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Total)</code>, <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Between) và <em data-effect=\"italics\">SS</em>(Error) = <em data-effect=\"italics\">SS</em>(Within)</code> đã được trình bày trước đó. Máy tính TI cũng cung cấp thông tin tương tự thông qua chức năng kiểm định giả thuyết <code data-type=\"code\">ANOVA</code> trong mục STAT TESTS (cú pháp là <code data-type=\"code\">ANOVA(L1, L2, L3)</code>, trong đó L1, L2, L3 lần lượt chứa dữ liệu từ Kế hoạch 1, Kế hoạch 2 và Kế hoạch 3).</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "One-Way ANOVA Table:  The formulas for <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Total)</code>, <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Between) and <em data-effect=\"italics\">SS</em>(Error) = <em data-effect=\"italics\">SS</em>(Within)</code> as shown previously. The same information is provided by the TI calculator hypothesis test function <code data-type=\"code\">ANOVA</code> in STAT TESTS (syntax is <code data-type=\"code\">ANOVA(L1, L2, L3)</code> where L1, L2, L3 have the data from Plan 1, Plan 2, Plan 3 respectively).",
+          "vi": "Bảng ANOVA một yếu tố: Các công thức tính <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Total)</code>, <code data-type=\"code\"><em data-effect=\"italics\">SS</em>(Factor) = <em data-effect=\"italics\">SS</em>(Between) và <em data-effect=\"italics\">SS</em>(Error) = <em data-effect=\"italics\">SS</em>(Within)</code> đã được trình bày trước đó. Máy tính TI cũng cung cấp thông tin tương tự thông qua chức năng kiểm định giả thuyết <code data-type=\"code\">ANOVA</code> trong mục STAT TESTS (cú pháp là <code data-type=\"code\">ANOVA(L1, L2, L3)</code>, trong đó L1, L2, L3 lần lượt chứa dữ liệu từ Kế hoạch 1, Kế hoạch 2 và Kế hoạch 3).",
+          "enClean": "One-Way ANOVA Table: The formulas for SS(Total), SS(Factor) = SS(Between) and SS(Error) = SS(Within) as shown previously. The same information is provided by the TI calculator hypothesis test function ANOVA in STAT TESTS (syntax is ANOVA(L1, L2, L3) where L1, L2, L3 have the data from Plan 1, Plan 2, Plan 3 respectively).",
+          "viClean": "Bảng ANOVA một yếu tố: Các công thức tính SS(Total), SS(Factor) = SS(Between) và SS(Error) = SS(Within) đã được trình bày trước đó. Máy tính TI cũng cung cấp thông tin tương tự thông qua chức năng kiểm định giả thuyết ANOVA trong mục STAT TESTS (cú pháp là ANOVA(L1, L2, L3), trong đó L1, L2, L3 lần lượt chứa dữ liệu từ Kế hoạch 1, Kế hoạch 2 và Kế hoạch 3)."
+        }
+      ]
+    },
+    {
+      "id": "eip-id1172005012068",
+      "type": "table",
+      "number": "13.3",
+      "numberVi": "Bảng 13.3",
+      "numberEn": "Table 13.3",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"eip-id1172005012068\" data-summary=\"General One-Way ANOVA Table with 3 rows and 4 columns.\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"vn\">Nguồn biến thiên</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Tổng các bình phương (<em data-effect=\"italics\">SS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Bậc tự do (<em data-effect=\"italics\">df</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Bình phương trung bình (<em data-effect=\"italics\">MS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">F</em></th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"vn\">Yếu tố <span data-type=\"newline\"><br></span>(giữa các nhóm)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">SS</em>(Yếu tố) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Giữa các nhóm) <span data-type=\"newline\"><br></span>= 2,2458</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">k</em> – 1 <span data-type=\"newline\"><br></span>= 3 nhóm – 1 <span data-type=\"newline\"><br></span>= 2</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">MS</em>(Yếu tố) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Yếu tố)/(<em data-effect=\"italics\">k</em> – 1)<span data-type=\"newline\"><br></span> = 2,2458/2 <span data-type=\"newline\"><br></span>= 1,1229</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">F</em> =<span data-type=\"newline\"><br></span> <em data-effect=\"italics\">MS</em>(Yếu tố)/<em data-effect=\"italics\">MS</em>(Sai số) <span data-type=\"newline\"><br></span>= 1,1229/2,9792 <span data-type=\"newline\"><br></span>= 0,3769</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">Sai số <span data-type=\"newline\"><br></span>(trong các nhóm)</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">SS</em>(Sai số) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Trong các nhóm) <span data-type=\"newline\"><br></span>= 20,8542</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em> <span data-type=\"newline\"><br></span>= 10 dữ liệu tổng cộng – 3 nhóm <span data-type=\"newline\"><br></span>= 7</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">MS</em>(Sai số) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Sai số)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>) <span data-type=\"newline\"><br></span>= 20,8542/7 <span data-type=\"newline\"><br></span>= 2,9792</td> <td data-align=\"center\" class=\"vn\"> </td></tr> <tr> <td data-align=\"center\" class=\"vn\">Tổng</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">SS</em>(Tổng) <span data-type=\"newline\"><br></span>= 2,2458 + 20,8542 <span data-type=\"newline\"><br></span>= 23,1</td> <td data-align=\"center\" class=\"vn\"><em data-effect=\"italics\">n</em> – 1 <span data-type=\"newline\"><br></span>= 10 dữ liệu – 1 <span data-type=\"newline\"><br></span>= 9</td> <td data-align=\"center\" class=\"vn\"> </td><td data-align=\"center\" class=\"vn\"></td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"eip-id1172005012068\" data-summary=\"General One-Way ANOVA Table with 3 rows and 4 columns.\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"eng\">Source of Variation</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Sum of Squares (<em data-effect=\"italics\">SS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Degrees of Freedom (<em data-effect=\"italics\">df</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Mean Square (<em data-effect=\"italics\">MS</em>)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">F</em></th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"eng\">Factor <span data-type=\"newline\"><br></span>(Between)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">SS</em>(Factor) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Between) <span data-type=\"newline\"><br></span>= 2.2458</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">k</em> – 1 <span data-type=\"newline\"><br></span>= 3 groups – 1 <span data-type=\"newline\"><br></span>= 2</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">MS</em>(Factor) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Factor)/(<em data-effect=\"italics\">k</em> – 1)<span data-type=\"newline\"><br></span> = 2.2458/2 <span data-type=\"newline\"><br></span>= 1.1229</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">F</em> =<span data-type=\"newline\"><br></span> <em data-effect=\"italics\">MS</em>(Factor)/<em data-effect=\"italics\">MS</em>(Error) <span data-type=\"newline\"><br></span>= 1.1229/2.9792 <span data-type=\"newline\"><br></span>= 0.3769</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">Error <span data-type=\"newline\"><br></span>(Within)</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">SS</em>(Error) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Within) <span data-type=\"newline\"><br></span>= 20.8542</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em> <span data-type=\"newline\"><br></span>= 10 total data – 3 groups <span data-type=\"newline\"><br></span>= 7</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">MS</em>(Error) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Error)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>) <span data-type=\"newline\"><br></span>= 20.8542/7 <span data-type=\"newline\"><br></span>= 2.9792</td> <td data-align=\"center\" class=\"eng\"> </td></tr> <tr> <td data-align=\"center\" class=\"eng\">Total</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">SS</em>(Total) <span data-type=\"newline\"><br></span>= 2.2458 + 20.8542 <span data-type=\"newline\"><br></span>= 23.1</td> <td data-align=\"center\" class=\"eng\"><em data-effect=\"italics\">n</em> – 1 <span data-type=\"newline\"><br></span>= 10 total data – 1 <span data-type=\"newline\"><br></span>= 9</td> <td data-align=\"center\" class=\"eng\"> </td><td data-align=\"center\" class=\"eng\"></td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"eip-id1172005012068\" data-summary=\"General One-Way ANOVA Table with 3 rows and 4 columns.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Nguồn biến thiên</div><div class=\"th-en\">Source of Variation</div></th> <th><div class=\"th-vi\">Tổng các bình phương (<em data-effect=\"italics\">SS</em>)</div><div class=\"th-en\">Sum of Squares (<em data-effect=\"italics\">SS</em>)</div></th> <th><div class=\"th-vi\">Bậc tự do (<em data-effect=\"italics\">df</em>)</div><div class=\"th-en\">Degrees of Freedom (<em data-effect=\"italics\">df</em>)</div></th> <th><div class=\"th-vi\">Bình phương trung bình (<em data-effect=\"italics\">MS</em>)</div><div class=\"th-en\">Mean Square (<em data-effect=\"italics\">MS</em>)</div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">F</em></div><div class=\"th-en\"><em data-effect=\"italics\">F</em></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Yếu tố <span data-type=\"newline\"><br></span>(giữa các nhóm)</div><div class=\"cell-en\">Factor <span data-type=\"newline\"><br></span>(Between)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">SS</em>(Yếu tố) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Giữa các nhóm) <span data-type=\"newline\"><br></span>= 2,2458</div><div class=\"cell-en\"><em data-effect=\"italics\">SS</em>(Factor) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Between) <span data-type=\"newline\"><br></span>= 2.2458</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">k</em> – 1 <span data-type=\"newline\"><br></span>= 3 nhóm – 1 <span data-type=\"newline\"><br></span>= 2</div><div class=\"cell-en\"><em data-effect=\"italics\">k</em> – 1 <span data-type=\"newline\"><br></span>= 3 groups – 1 <span data-type=\"newline\"><br></span>= 2</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">MS</em>(Yếu tố) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Yếu tố)/(<em data-effect=\"italics\">k</em> – 1)<span data-type=\"newline\"><br></span> = 2,2458/2 <span data-type=\"newline\"><br></span>= 1,1229</div><div class=\"cell-en\"><em data-effect=\"italics\">MS</em>(Factor) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Factor)/(<em data-effect=\"italics\">k</em> – 1)<span data-type=\"newline\"><br></span> = 2.2458/2 <span data-type=\"newline\"><br></span>= 1.1229</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">F</em> =<span data-type=\"newline\"><br></span> <em data-effect=\"italics\">MS</em>(Yếu tố)/<em data-effect=\"italics\">MS</em>(Sai số) <span data-type=\"newline\"><br></span>= 1,1229/2,9792 <span data-type=\"newline\"><br></span>= 0,3769</div><div class=\"cell-en\"><em data-effect=\"italics\">F</em> =<span data-type=\"newline\"><br></span> <em data-effect=\"italics\">MS</em>(Factor)/<em data-effect=\"italics\">MS</em>(Error) <span data-type=\"newline\"><br></span>= 1.1229/2.9792 <span data-type=\"newline\"><br></span>= 0.3769</div></td> </tr> <tr> <td><div class=\"cell-vi\">Sai số <span data-type=\"newline\"><br></span>(trong các nhóm)</div><div class=\"cell-en\">Error <span data-type=\"newline\"><br></span>(Within)</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">SS</em>(Sai số) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Trong các nhóm) <span data-type=\"newline\"><br></span>= 20,8542</div><div class=\"cell-en\"><em data-effect=\"italics\">SS</em>(Error) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Within) <span data-type=\"newline\"><br></span>= 20.8542</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em> <span data-type=\"newline\"><br></span>= 10 dữ liệu tổng cộng – 3 nhóm <span data-type=\"newline\"><br></span>= 7</div><div class=\"cell-en\"><em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em> <span data-type=\"newline\"><br></span>= 10 total data – 3 groups <span data-type=\"newline\"><br></span>= 7</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">MS</em>(Sai số) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Sai số)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>) <span data-type=\"newline\"><br></span>= 20,8542/7 <span data-type=\"newline\"><br></span>= 2,9792</div><div class=\"cell-en\"><em data-effect=\"italics\">MS</em>(Error) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Error)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>) <span data-type=\"newline\"><br></span>= 20.8542/7 <span data-type=\"newline\"><br></span>= 2.9792</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">Tổng</div><div class=\"cell-en\">Total</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">SS</em>(Tổng) <span data-type=\"newline\"><br></span>= 2,2458 + 20,8542 <span data-type=\"newline\"><br></span>= 23,1</div><div class=\"cell-en\"><em data-effect=\"italics\">SS</em>(Total) <span data-type=\"newline\"><br></span>= 2.2458 + 20.8542 <span data-type=\"newline\"><br></span>= 23.1</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">n</em> – 1 <span data-type=\"newline\"><br></span>= 10 dữ liệu – 1 <span data-type=\"newline\"><br></span>= 9</div><div class=\"cell-en\"><em data-effect=\"italics\">n</em> – 1 <span data-type=\"newline\"><br></span>= 10 total data – 1 <span data-type=\"newline\"><br></span>= 9</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"></div><div class=\"cell-en\"></div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Source of Variation",
+          "vi": "Nguồn biến thiên",
+          "enHtml": "Source of Variation",
+          "viHtml": "Nguồn biến thiên"
+        },
+        {
+          "en": "Sum of Squares (SS)",
+          "vi": "Tổng các bình phương (SS)",
+          "enHtml": "Sum of Squares (<em data-effect=\"italics\">SS</em>)",
+          "viHtml": "Tổng các bình phương (<em data-effect=\"italics\">SS</em>)"
+        },
+        {
+          "en": "Degrees of Freedom (df)",
+          "vi": "Bậc tự do (df)",
+          "enHtml": "Degrees of Freedom (<em data-effect=\"italics\">df</em>)",
+          "viHtml": "Bậc tự do (<em data-effect=\"italics\">df</em>)"
+        },
+        {
+          "en": "Mean Square (MS)",
+          "vi": "Bình phương trung bình (MS)",
+          "enHtml": "Mean Square (<em data-effect=\"italics\">MS</em>)",
+          "viHtml": "Bình phương trung bình (<em data-effect=\"italics\">MS</em>)"
+        },
+        {
+          "en": "F",
+          "vi": "F",
+          "enHtml": "<em data-effect=\"italics\">F</em>",
+          "viHtml": "<em data-effect=\"italics\">F</em>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Factor (Between)",
+            "vi": "Yếu tố (giữa các nhóm)",
+            "enHtml": "Factor <span data-type=\"newline\"><br></span>(Between)",
+            "viHtml": "Yếu tố <span data-type=\"newline\"><br></span>(giữa các nhóm)"
+          },
+          {
+            "en": "SS(Factor) = SS(Between) = 2.2458",
+            "vi": "SS(Yếu tố) = SS(Giữa các nhóm) = 2,2458",
+            "enHtml": "<em data-effect=\"italics\">SS</em>(Factor) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Between) <span data-type=\"newline\"><br></span>= 2.2458",
+            "viHtml": "<em data-effect=\"italics\">SS</em>(Yếu tố) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Giữa các nhóm) <span data-type=\"newline\"><br></span>= 2,2458"
+          },
+          {
+            "en": "k – 1 = 3 groups – 1 = 2",
+            "vi": "k – 1 = 3 nhóm – 1 = 2",
+            "enHtml": "<em data-effect=\"italics\">k</em> – 1 <span data-type=\"newline\"><br></span>= 3 groups – 1 <span data-type=\"newline\"><br></span>= 2",
+            "viHtml": "<em data-effect=\"italics\">k</em> – 1 <span data-type=\"newline\"><br></span>= 3 nhóm – 1 <span data-type=\"newline\"><br></span>= 2"
+          },
+          {
+            "en": "MS(Factor) = SS(Factor)/(k – 1) = 2.2458/2 = 1.1229",
+            "vi": "MS(Yếu tố) = SS(Yếu tố)/(k – 1) = 2,2458/2 = 1,1229",
+            "enHtml": "<em data-effect=\"italics\">MS</em>(Factor) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Factor)/(<em data-effect=\"italics\">k</em> – 1)<span data-type=\"newline\"><br></span> = 2.2458/2 <span data-type=\"newline\"><br></span>= 1.1229",
+            "viHtml": "<em data-effect=\"italics\">MS</em>(Yếu tố) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Yếu tố)/(<em data-effect=\"italics\">k</em> – 1)<span data-type=\"newline\"><br></span> = 2,2458/2 <span data-type=\"newline\"><br></span>= 1,1229"
+          },
+          {
+            "en": "F = MS(Factor)/MS(Error) = 1.1229/2.9792 = 0.3769",
+            "vi": "F = MS(Yếu tố)/MS(Sai số) = 1,1229/2,9792 = 0,3769",
+            "enHtml": "<em data-effect=\"italics\">F</em> =<span data-type=\"newline\"><br></span> <em data-effect=\"italics\">MS</em>(Factor)/<em data-effect=\"italics\">MS</em>(Error) <span data-type=\"newline\"><br></span>= 1.1229/2.9792 <span data-type=\"newline\"><br></span>= 0.3769",
+            "viHtml": "<em data-effect=\"italics\">F</em> =<span data-type=\"newline\"><br></span> <em data-effect=\"italics\">MS</em>(Yếu tố)/<em data-effect=\"italics\">MS</em>(Sai số) <span data-type=\"newline\"><br></span>= 1,1229/2,9792 <span data-type=\"newline\"><br></span>= 0,3769"
+          }
+        ],
+        [
+          {
+            "en": "Error (Within)",
+            "vi": "Sai số (trong các nhóm)",
+            "enHtml": "Error <span data-type=\"newline\"><br></span>(Within)",
+            "viHtml": "Sai số <span data-type=\"newline\"><br></span>(trong các nhóm)"
+          },
+          {
+            "en": "SS(Error) = SS(Within) = 20.8542",
+            "vi": "SS(Sai số) = SS(Trong các nhóm) = 20,8542",
+            "enHtml": "<em data-effect=\"italics\">SS</em>(Error) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Within) <span data-type=\"newline\"><br></span>= 20.8542",
+            "viHtml": "<em data-effect=\"italics\">SS</em>(Sai số) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Trong các nhóm) <span data-type=\"newline\"><br></span>= 20,8542"
+          },
+          {
+            "en": "n – k = 10 total data – 3 groups = 7",
+            "vi": "n – k = 10 dữ liệu tổng cộng – 3 nhóm = 7",
+            "enHtml": "<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em> <span data-type=\"newline\"><br></span>= 10 total data – 3 groups <span data-type=\"newline\"><br></span>= 7",
+            "viHtml": "<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em> <span data-type=\"newline\"><br></span>= 10 dữ liệu tổng cộng – 3 nhóm <span data-type=\"newline\"><br></span>= 7"
+          },
+          {
+            "en": "MS(Error) = SS(Error)/(n – k) = 20.8542/7 = 2.9792",
+            "vi": "MS(Sai số) = SS(Sai số)/(n – k) = 20,8542/7 = 2,9792",
+            "enHtml": "<em data-effect=\"italics\">MS</em>(Error) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Error)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>) <span data-type=\"newline\"><br></span>= 20.8542/7 <span data-type=\"newline\"><br></span>= 2.9792",
+            "viHtml": "<em data-effect=\"italics\">MS</em>(Sai số) <span data-type=\"newline\"><br></span>= <em data-effect=\"italics\">SS</em>(Sai số)/(<em data-effect=\"italics\">n</em> – <em data-effect=\"italics\">k</em>) <span data-type=\"newline\"><br></span>= 20,8542/7 <span data-type=\"newline\"><br></span>= 2,9792"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "Total",
+            "viHtml": "Tổng"
+          },
+          {
+            "en": "SS(Total) = 2.2458 + 20.8542 = 23.1",
+            "vi": "SS(Tổng) = 2,2458 + 20,8542 = 23,1",
+            "enHtml": "<em data-effect=\"italics\">SS</em>(Total) <span data-type=\"newline\"><br></span>= 2.2458 + 20.8542 <span data-type=\"newline\"><br></span>= 23.1",
+            "viHtml": "<em data-effect=\"italics\">SS</em>(Tổng) <span data-type=\"newline\"><br></span>= 2,2458 + 20,8542 <span data-type=\"newline\"><br></span>= 23,1"
+          },
+          {
+            "en": "n – 1 = 10 total data – 1 = 9",
+            "vi": "n – 1 = 10 dữ liệu – 1 = 9",
+            "enHtml": "<em data-effect=\"italics\">n</em> – 1 <span data-type=\"newline\"><br></span>= 10 total data – 1 <span data-type=\"newline\"><br></span>= 9",
+            "viHtml": "<em data-effect=\"italics\">n</em> – 1 <span data-type=\"newline\"><br></span>= 10 dữ liệu – 1 <span data-type=\"newline\"><br></span>= 9"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idp19091024",
+      "type": "callout",
+      "titleVi": "Thử làm 13.1",
+      "titleEn": "Try It 13.1",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm48661072\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp24724224\"><div class=\"os-problem-container\"> <p id=\"fs-idp86837680-vn\" class=\"vn\">Trong một thí nghiệm nhằm tìm hiểu ảnh hưởng của các loại lớp phủ đất khác nhau đến sản lượng cà chua dùng để thái lát, sinh viên Marist College trồng cây cà chua trong những điều kiện phủ đất khác nhau. Mỗi nhóm gồm ba cây được áp dụng một trong các phương án sau:</p> <ul id=\"fs-idp86838320\"> <li class=\"vn\">Đất trống</li> <li class=\"vn\">Lớp phủ đất thương mại</li> <li class=\"vn\">Nhựa đen</li> <li class=\"vn\">Rơm</li> <li class=\"vn\">Phân ủ</li> </ul> <p id=\"fs-idm49310544-vn\" class=\"vn\">Tất cả cây đều được trồng trong cùng điều kiện và thuộc cùng một giống. Sinh viên ghi lại khối lượng (tính bằng gam) cà chua thu hoạch từ mỗi cây trong số <em data-effect=\"italics\">n</em> = 15 cây:</p> <div class=\"os-table\" id=\"fs-idm49309984\"><table data-id=\"fs-idm49309984\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"vn\">Đất trống: <em data-effect=\"italics\">n</em><sub>1</sub> = 3</th> <th scope=\"col\" class=\"vn\">Lớp phủ mặt đất: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</th> <th scope=\"col\" class=\"vn\">Nhựa: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</th> <th scope=\"col\" class=\"vn\">Rơm: <em data-effect=\"italics\">n</em><sub>4</sub> = 3</th> <th scope=\"col\" class=\"vn\">Phân trộn: <em data-effect=\"italics\">n</em><sub>5</sub> = 3</th></tr> </thead><tbody> <tr><td class=\"vn\">2.625</td> <td class=\"vn\">5.348</td> <td class=\"vn\">6.583</td> <td class=\"vn\">7.285</td> <td class=\"vn\">6.277</td></tr> <tr><td class=\"vn\">2.997</td> <td class=\"vn\">5.682</td> <td class=\"vn\">8.560</td> <td class=\"vn\">6.897</td> <td class=\"vn\">7.818</td></tr> <tr><td class=\"vn\">4.915</td> <td class=\"vn\">5.482</td> <td class=\"vn\">3.830</td> <td class=\"vn\">9.230</td> <td class=\"vn\">8.677</td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">13.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> <p id=\"fs-idp30767328-vn\" class=\"vn\"><span data-type=\"newline\"><br></span>Lập bảng ANOVA một yếu tố.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm48661072\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp24724224\"><div class=\"os-problem-container\"> <p id=\"fs-idp86837680\" class=\"eng\">As part of an experiment to see how different types of soil cover would affect slicing tomato production, Marist College students grew tomato plants under different soil cover conditions. Groups of three plants each had one of the following treatments</p> <ul id=\"fs-idp86838320\"> <li class=\"eng\">bare soil</li> <li class=\"eng\">a commercial ground cover</li> <li class=\"eng\">black plastic</li> <li class=\"eng\">straw</li> <li class=\"eng\">compost</li> </ul> <p id=\"fs-idm49310544\" class=\"eng\">All plants grew under the same conditions and were the same variety. Students recorded the weight (in grams) of tomatoes produced by each of the <em data-effect=\"italics\">n</em> = 15 plants:</p> <div class=\"os-table\" id=\"fs-idm49309984\"><table data-id=\"fs-idm49309984\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"eng\">Bare: <em data-effect=\"italics\">n</em><sub>1</sub> = 3</th> <th scope=\"col\" class=\"eng\">Ground Cover: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</th> <th scope=\"col\" class=\"eng\">Plastic: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</th> <th scope=\"col\" class=\"eng\">Straw: <em data-effect=\"italics\">n</em><sub>4</sub> = 3</th> <th scope=\"col\" class=\"eng\">Compost: <em data-effect=\"italics\">n</em><sub>5</sub> = 3</th></tr> </thead><tbody> <tr><td class=\"eng\">2,625</td> <td class=\"eng\">5,348</td> <td class=\"eng\">6,583</td> <td class=\"eng\">7,285</td> <td class=\"eng\">6,277</td></tr> <tr><td class=\"eng\">2,997</td> <td class=\"eng\">5,682</td> <td class=\"eng\">8,560</td> <td class=\"eng\">6,897</td> <td class=\"eng\">7,818</td></tr> <tr><td class=\"eng\">4,915</td> <td class=\"eng\">5,482</td> <td class=\"eng\">3,830</td> <td class=\"eng\">9,230</td> <td class=\"eng\">8,677</td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">13.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <p id=\"fs-idp30767328\" class=\"eng\"><span data-type=\"newline\"><br></span>Create the one-way ANOVA table.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm48661072\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp24724224\"><div class=\"os-problem-container\"> <p id=\"fs-idp86837680\" class=\"eng sub-en\">As part of an experiment to see how different types of soil cover would affect slicing tomato production, Marist College students grew tomato plants under different soil cover conditions. Groups of three plants each had one of the following treatments</p><p id=\"fs-idp86837680-vn\" class=\"vn sub-vi\">Trong một thí nghiệm nhằm tìm hiểu ảnh hưởng của các loại lớp phủ đất khác nhau đến sản lượng cà chua dùng để thái lát, sinh viên Marist College trồng cây cà chua trong những điều kiện phủ đất khác nhau. Mỗi nhóm gồm ba cây được áp dụng một trong các phương án sau:</p> <ul id=\"fs-idp86838320\"> <li class=\"eng sub-en\">bare soil</li><li class=\"vn sub-vi\">Đất trống</li> <li class=\"eng sub-en\">a commercial ground cover</li><li class=\"vn sub-vi\">Lớp phủ đất thương mại</li> <li class=\"eng sub-en\">black plastic</li><li class=\"vn sub-vi\">Nhựa đen</li> <li class=\"eng sub-en\">straw</li><li class=\"vn sub-vi\">Rơm</li> <li class=\"eng sub-en\">compost</li><li class=\"vn sub-vi\">Phân ủ</li> </ul> <p id=\"fs-idm49310544\" class=\"eng sub-en\">All plants grew under the same conditions and were the same variety. Students recorded the weight (in grams) of tomatoes produced by each of the <em data-effect=\"italics\">n</em> = 15 plants:</p><p id=\"fs-idm49310544-vn\" class=\"vn sub-vi\">Tất cả cây đều được trồng trong cùng điều kiện và thuộc cùng một giống. Sinh viên ghi lại khối lượng (tính bằng gam) cà chua thu hoạch từ mỗi cây trong số <em data-effect=\"italics\">n</em> = 15 cây:</p> <div class=\"os-table\" id=\"fs-idm49309984\"><table data-id=\"fs-idm49309984\" data-summary=\"\"><thead> <tr><th scope=\"col\" class=\"eng hidden\">Bare: <em data-effect=\"italics\">n</em><sub>1</sub> = 3</th><th scope=\"col\" class=\"vn visible\">Đất trống: <em data-effect=\"italics\">n</em><sub>1</sub> = 3</th> <th scope=\"col\" class=\"eng hidden\">Ground Cover: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</th><th scope=\"col\" class=\"vn visible\">Lớp phủ mặt đất: <em data-effect=\"italics\">n</em><sub>2</sub> = 3</th> <th scope=\"col\" class=\"eng hidden\">Plastic: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</th><th scope=\"col\" class=\"vn visible\">Nhựa: <em data-effect=\"italics\">n</em><sub>3</sub> = 3</th> <th scope=\"col\" class=\"eng hidden\">Straw: <em data-effect=\"italics\">n</em><sub>4</sub> = 3</th><th scope=\"col\" class=\"vn visible\">Rơm: <em data-effect=\"italics\">n</em><sub>4</sub> = 3</th> <th scope=\"col\" class=\"eng hidden\">Compost: <em data-effect=\"italics\">n</em><sub>5</sub> = 3</th><th scope=\"col\" class=\"vn visible\">Phân trộn: <em data-effect=\"italics\">n</em><sub>5</sub> = 3</th></tr> </thead><tbody> <tr><td class=\"eng hidden\">2,625</td><td class=\"vn visible\">2.625</td> <td class=\"eng hidden\">5,348</td><td class=\"vn visible\">5.348</td> <td class=\"eng hidden\">6,583</td><td class=\"vn visible\">6.583</td> <td class=\"eng hidden\">7,285</td><td class=\"vn visible\">7.285</td> <td class=\"eng hidden\">6,277</td><td class=\"vn visible\">6.277</td></tr> <tr><td class=\"eng hidden\">2,997</td><td class=\"vn visible\">2.997</td> <td class=\"eng hidden\">5,682</td><td class=\"vn visible\">5.682</td> <td class=\"eng hidden\">8,560</td><td class=\"vn visible\">8.560</td> <td class=\"eng hidden\">6,897</td><td class=\"vn visible\">6.897</td> <td class=\"eng hidden\">7,818</td><td class=\"vn visible\">7.818</td></tr> <tr><td class=\"eng hidden\">4,915</td><td class=\"vn visible\">4.915</td> <td class=\"eng hidden\">5,482</td><td class=\"vn visible\">5.482</td> <td class=\"eng hidden\">3,830</td><td class=\"vn visible\">3.830</td> <td class=\"eng hidden\">9,230</td><td class=\"vn visible\">9.230</td> <td class=\"eng hidden\">8,677</td><td class=\"vn visible\">8.677</td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">13.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">13.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> <p id=\"fs-idp30767328\" class=\"eng sub-en\"><span data-type=\"newline\"><br></span>Create the one-way ANOVA table.</p><p id=\"fs-idp30767328-vn\" class=\"vn sub-vi\"><span data-type=\"newline\"><br></span>Lập bảng ANOVA một yếu tố.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "As part of an experiment to see how different types of soil cover would affect slicing tomato production, Marist College students grew tomato plants under different soil cover conditions. Groups of three plants each had one of the following treatments",
+          "vi": "Trong một thí nghiệm nhằm tìm hiểu ảnh hưởng của các loại lớp phủ đất khác nhau đến sản lượng cà chua dùng để thái lát, sinh viên Marist College trồng cây cà chua trong những điều kiện phủ đất khác nhau. Mỗi nhóm gồm ba cây được áp dụng một trong các phương án sau:",
+          "enClean": "As part of an experiment to see how different types of soil cover would affect slicing tomato production, Marist College students grew tomato plants under different soil cover conditions. Groups of three plants each had one of the following treatments",
+          "viClean": "Trong một thí nghiệm nhằm tìm hiểu ảnh hưởng của các loại lớp phủ đất khác nhau đến sản lượng cà chua dùng để thái lát, sinh viên Marist College trồng cây cà chua trong những điều kiện phủ đất khác nhau. Mỗi nhóm gồm ba cây được áp dụng một trong các phương án sau:"
+        },
+        {
+          "en": "All plants grew under the same conditions and were the same variety.  Students recorded the weight (in grams) of tomatoes produced by each of the <em data-effect=\"italics\">n</em> = 15 plants:",
+          "vi": "Tất cả cây đều được trồng trong cùng điều kiện và thuộc cùng một giống. Sinh viên ghi lại khối lượng (tính bằng gam) cà chua thu hoạch từ mỗi cây trong số <em data-effect=\"italics\">n</em> = 15 cây:",
+          "enClean": "All plants grew under the same conditions and were the same variety. Students recorded the weight (in grams) of tomatoes produced by each of the n = 15 plants:",
+          "viClean": "Tất cả cây đều được trồng trong cùng điều kiện và thuộc cùng một giống. Sinh viên ghi lại khối lượng (tính bằng gam) cà chua thu hoạch từ mỗi cây trong số n = 15 cây:"
+        },
+        {
+          "en": "<span data-type=\"newline\"><br></span>Create the one-way ANOVA table.",
+          "vi": "<span data-type=\"newline\"><br></span>Lập bảng ANOVA một yếu tố.",
+          "enClean": "Create the one-way ANOVA table.",
+          "viClean": "Lập bảng ANOVA một yếu tố."
+        }
+      ],
+      "items": [
+        {
+          "en": "bare soil",
+          "vi": "Đất trống"
+        },
+        {
+          "en": "a commercial ground cover",
+          "vi": "Lớp phủ đất thương mại"
+        },
+        {
+          "en": "black plastic",
+          "vi": "Nhựa đen"
+        },
+        {
+          "en": "straw",
+          "vi": "Rơm"
+        },
+        {
+          "en": "compost",
+          "vi": "Phân ủ"
+        }
+      ]
+    },
+    {
+      "id": "element-260",
+      "type": "paragraph",
+      "en": "<strong>The one-way ANOVA hypothesis test is always right-tailed</strong> because larger <em data-effect=\"italics\">F</em>-values are way out in the right tail of the <em data-effect=\"italics\">F</em>-distribution curve and tend to make us reject <em data-effect=\"italics\">H<sub>0</sub></em>.",
+      "vi": "<strong>Kiểm định giả thuyết ANOVA một yếu tố luôn là kiểm định một phía bên phải</strong> vì các giá trị <em data-effect=\"italics\">F</em> lớn nằm xa về phía đuôi phải của đường cong phân phối <em data-effect=\"italics\">F</em> và thường khiến ta bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>.",
+      "enClean": "The one-way ANOVA hypothesis test is always right-tailed because larger F-values are way out in the right tail of the F-distribution curve and tend to make us reject H0.",
+      "viClean": "Kiểm định giả thuyết ANOVA một yếu tố luôn là kiểm định một phía bên phải vì các giá trị F lớn nằm xa về phía đuôi phải của đường cong phân phối F và thường khiến ta bác bỏ H0."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Notation",
+      "vi": "Ký hiệu",
+      "enClean": "Notation",
+      "viClean": "Ký hiệu"
+    },
+    {
+      "id": "element-999",
+      "type": "paragraph",
+      "en": "The notation for the <em data-effect=\"italics\">F</em> distribution is <em data-effect=\"italics\">F</em> ~ <em data-effect=\"italics\">F</em><sub><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>),<em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>)</sub>",
+      "vi": "Ký hiệu của phân phối <em data-effect=\"italics\">F</em> là <em data-effect=\"italics\">F</em> ~ <em data-effect=\"italics\">F</em><sub><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>),<em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>)</sub>",
+      "enClean": "The notation for the F distribution is F ~ Fdf(num),df(denom)",
+      "viClean": "Ký hiệu của phân phối F là F ~ Fdf(num),df(denom)"
+    },
+    {
+      "id": "element-966",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>) = <em data-effect=\"italics\">df</em><sub>between</sub> and <em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>) = <em data-effect=\"italics\">df</em><sub>within</sub>",
+      "vi": "Trong đó <em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>) = <em data-effect=\"italics\">df</em><sub>between</sub> và <em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>) = <em data-effect=\"italics\">df</em><sub>within</sub>",
+      "enClean": "where df(num) = dfbetween and df(denom) = dfwithin",
+      "viClean": "Trong đó df(num) = dfbetween và df(denom) = dfwithin"
+    },
+    {
+      "id": "element-181",
+      "type": "paragraph",
+      "en": "The mean for the <em data-effect=\"italics\">F</em> distribution is  <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mi>d</mi><mo>⁢</mo><mrow><mi>f</mi><mo>⁡</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>d</mi><mo>⁢</mo><mi>e</mi><mo>⁢</mo><mi>n</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>m</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></mrow><mrow><mrow><mi>d</mi><mo>⁢</mo><mrow><mi>f</mi><mo>⁡</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>d</mi><mo>⁢</mo><mi>e</mi><mo>⁢</mo><mi>n</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>m</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></mrow><mo>–</mo><mn>2</mn></mrow></mfrac></mrow></mrow></math></span>",
+      "vi": "Trung bình của phân phối <em data-effect=\"italics\">F</em> là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mi>d</mi><mo>⁢</mo><mrow><mi>f</mi><mo>⁡</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>d</mi><mo>⁢</mo><mi>e</mi><mo>⁢</mo><mi>n</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>m</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></mrow><mrow><mrow><mi>d</mi><mo>⁢</mo><mrow><mi>f</mi><mo>⁡</mo><mrow><mo stretchy=\"false\">(</mo><mrow><mi>d</mi><mo>⁢</mo><mi>e</mi><mo>⁢</mo><mi>n</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>m</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></mrow><mo>–</mo><mn>2</mn></mrow></mfrac></mrow></mrow></math></span>",
+      "enClean": "The mean for the F distribution is μ=(df(denom))/(df(denom)–2)",
+      "viClean": "Trung bình của phân phối F là μ=(df(denom))/(df(denom)–2)"
+    }
+  ]
+}

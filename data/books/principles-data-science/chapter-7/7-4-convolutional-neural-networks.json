@@ -1,0 +1,222 @@
+{
+  "slug": "7-4-convolutional-neural-networks",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-7",
+  "titleVi": "7.4 Mạng nơ-ron tích chập",
+  "totalBlocks": 19,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">7.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Convolutional Neural Networks</span>",
+      "vi": "<span class=\"os-number\">7.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Mạng nơ-ron tích chập</span>",
+      "enClean": "7.4 Convolutional Neural Networks",
+      "viClean": "7.4 Mạng nơ-ron tích chập"
+    },
+    {
+      "id": "page_fbeaf814-9624-4b77-a698-ca74c7f99d08_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">7.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Convolutional Neural Networks</span>",
+      "vi": "<span class=\"os-number\">7.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Mạng nơ-ron tích chập</span>",
+      "enClean": "7.4 Convolutional Neural Networks",
+      "viClean": "7.4 Mạng nơ-ron tích chập"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you should be able to:",
+      "items": [
+        {
+          "en": "7.4.1 Define convolutional neural networks and describe some problems where they may perform better than standard neural networks.",
+          "vi": "7.4.1 Định nghĩa mạng nơ-ron tích chập và mô tả một số bài toán mà mạng này có thể giải quyết tốt hơn mạng nơ-ron tiêu chuẩn."
+        },
+        {
+          "en": "7.4.2 Describe feature maps.",
+          "vi": "7.4.2 Mô tả bản đồ đặc trưng."
+        },
+        {
+          "en": "7.4.3 Train and test a convolutional neural network on image data and discuss the results.",
+          "vi": "7.4.3 Huấn luyện và kiểm thử mạng nơ-ron tích chập trên dữ liệu hình ảnh, đồng thời thảo luận về kết quả."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00001\" group-by=\"C\">Convolutional neural networks (CNNs)</span> are a powerful class of neural network models developed to process structured, grid-like data, such as images, making use of the mathematical operation of <em data-effect=\"italics\">convolution</em> (which is similar to applying a filter or mask to an image). CNNs are useful for image classification, locating objects within images, edge detection, and capturing spatial relationships that exist within an image. We’ll discuss these applications, and we'll explore the concept of <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">feature maps</span>, which are the output of convolutional layers in CNNs and represent the learned features of the input data. By the end of this section, you should see how to train and test a CNN to classify image data using Python.",
+      "vi": "<span data-type=\"term\" id=\"term-00001\" group-by=\"C\">Mạng nơ-ron tích chập (CNN)</span> là một lớp mô hình mạng nơ-ron mạnh mẽ, được phát triển để xử lý dữ liệu có cấu trúc dạng lưới, chẳng hạn như hình ảnh, bằng cách sử dụng phép toán <em data-effect=\"italics\">tích chập</em> (tương tự như áp dụng một bộ lọc hoặc mặt nạ lên hình ảnh). CNN hữu ích trong phân loại hình ảnh, xác định vị trí đối tượng trong hình ảnh, phát hiện cạnh và nắm bắt các mối quan hệ không gian tồn tại trong hình ảnh. Chúng ta sẽ thảo luận về các ứng dụng này và tìm hiểu khái niệm <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">bản đồ đặc trưng</span>, là đầu ra của các lớp tích chập trong CNN và biểu diễn các đặc trưng đã học được từ dữ liệu đầu vào. Đến cuối phần này, bạn sẽ biết cách huấn luyện và kiểm thử CNN để phân loại dữ liệu hình ảnh bằng Python.",
+      "enClean": "Convolutional neural networks (CNNs) are a powerful class of neural network models developed to process structured, grid-like data, such as images, making use of the mathematical operation of convolution (which is similar to applying a filter or mask to an image). CNNs are useful for image classification, locating objects within images, edge detection, and capturing spatial relationships that exist within an image. We’ll discuss these applications, and we'll explore the concept of feature maps, which are the output of convolutional layers in CNNs and represent the learned features of the input data. By the end of this section, you should see how to train and test a CNN to classify image data using Python.",
+      "viClean": "Mạng nơ-ron tích chập (CNN) là một lớp mô hình mạng nơ-ron mạnh mẽ, được phát triển để xử lý dữ liệu có cấu trúc dạng lưới, chẳng hạn như hình ảnh, bằng cách sử dụng phép toán tích chập (tương tự như áp dụng một bộ lọc hoặc mặt nạ lên hình ảnh). CNN hữu ích trong phân loại hình ảnh, xác định vị trí đối tượng trong hình ảnh, phát hiện cạnh và nắm bắt các mối quan hệ không gian tồn tại trong hình ảnh. Chúng ta sẽ thảo luận về các ứng dụng này và tìm hiểu khái niệm bản đồ đặc trưng, là đầu ra của các lớp tích chập trong CNN và biểu diễn các đặc trưng đã học được từ dữ liệu đầu vào. Đến cuối phần này, bạn sẽ biết cách huấn luyện và kiểm thử CNN để phân loại dữ liệu hình ảnh bằng Python."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "The Components of Convolutional Neural Networks",
+      "vi": "Các thành phần của mạng nơ-ron tích chập",
+      "enClean": "The Components of Convolutional Neural Networks",
+      "viClean": "Các thành phần của mạng nơ-ron tích chập"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "CNNs consist of multiple hidden layers, including convolutional layers, pooling layers, and fully connected layers. The key components of a CNN are as follows:",
+      "vi": "CNN gồm nhiều lớp ẩn, trong đó có các lớp tích chập, các lớp gộp và các lớp kết nối đầy đủ. Các thành phần chính của CNN gồm:",
+      "enClean": "CNNs consist of multiple hidden layers, including convolutional layers, pooling layers, and fully connected layers. The key components of a CNN are as follows:",
+      "viClean": "CNN gồm nhiều lớp ẩn, trong đó có các lớp tích chập, các lớp gộp và các lớp kết nối đầy đủ. Các thành phần chính của CNN gồm:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\"><span data-type=\"term\" id=\"term-00003\" group-by=\"C\">Các lớp tích chập</span>: Các lớp này áp dụng các “bộ lọc” lên dữ liệu đầu vào để nhận diện những đặc trưng cấu trúc riêng biệt, chẳng hạn như các đường hoặc cạnh thẳng đứng hay nằm ngang trong hình ảnh. Đây là nơi thực hiện các phép toán tích chập và tạo ra bản đồ đặc trưng; chúng ta sẽ tìm hiểu sâu hơn về các chủ đề này ở phần sau của chương.</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00004\" group-by=\"P\">Các lớp gộp</span>: Các lớp gộp <em data-effect=\"italics\">giảm lấy mẫu</em> các bản đồ đặc trưng do các lớp tích chập tạo ra, qua đó giảm số chiều không gian của dữ liệu nhưng vẫn giữ lại thông tin quan trọng. Ví dụ, xét danh sách dữ liệu [0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2]. Dữ liệu này có thể được nén thành [0, 1, 0, 2]. (Trong các ứng dụng thực tế, người ta sử dụng một phương pháp tính trung bình hoặc bỏ phiếu nào đó để xác định các giá trị sau khi giảm lấy mẫu.)</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Các lớp kết nối đầy đủ</span>: Các lớp này thường được dùng ở cuối mạng để thực hiện các tác vụ phân loại hoặc hồi quy dựa trên những đặc trưng đã học được do các lớp tích chập trích xuất. Các lớp kết nối đầy đủ nối từng nơ-ron ở một lớp với mọi nơ-ron ở lớp tiếp theo, như trong mạng nơ-ron truyền thống.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\"><span data-type=\"term\" id=\"term-00003\" group-by=\"C\">Convolutional layers</span>: These layers apply “filters” to the input data that are capable of picking up on distinct structural features, such as vertical or horizontal lines/edges in an image. This is where the mathematical convolution operations are applied and feature maps produced, topics we shall discuss further later in the chapter.</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00004\" group-by=\"P\">Pooling layers</span>: Pooling layers <em data-effect=\"italics\">down-sample</em> the feature maps produced by the convolutional layers, reducing the spatial dimensions of the data while retaining important information. To illustrate, consider the list of data [0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2]. This data can be compressed to [0, 1, 0, 2]. (In real applications, some kind of averaging or voting procedure is used to determine the down-sampled values.)</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Fully connected layers</span>: These layers are typically used at the end of the network to perform classification or regression tasks based on the learned features extracted by the convolutional layers. Fully connected layers connect every neuron in one layer to every neuron in the next layer, as in a traditional neural network.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00003\" group-by=\"C\">Convolutional layers</span>: These layers apply “filters” to the input data that are capable of picking up on distinct structural features, such as vertical or horizontal lines/edges in an image. This is where the mathematical convolution operations are applied and feature maps produced, topics we shall discuss further later in the chapter.</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00003\" group-by=\"C\">Các lớp tích chập</span>: Các lớp này áp dụng các “bộ lọc” lên dữ liệu đầu vào để nhận diện những đặc trưng cấu trúc riêng biệt, chẳng hạn như các đường hoặc cạnh thẳng đứng hay nằm ngang trong hình ảnh. Đây là nơi thực hiện các phép toán tích chập và tạo ra bản đồ đặc trưng; chúng ta sẽ tìm hiểu sâu hơn về các chủ đề này ở phần sau của chương.</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00004\" group-by=\"P\">Pooling layers</span>: Pooling layers <em data-effect=\"italics\">down-sample</em> the feature maps produced by the convolutional layers, reducing the spatial dimensions of the data while retaining important information. To illustrate, consider the list of data [0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2]. This data can be compressed to [0, 1, 0, 2]. (In real applications, some kind of averaging or voting procedure is used to determine the down-sampled values.)</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00004\" group-by=\"P\">Các lớp gộp</span>: Các lớp gộp <em data-effect=\"italics\">giảm lấy mẫu</em> các bản đồ đặc trưng do các lớp tích chập tạo ra, qua đó giảm số chiều không gian của dữ liệu nhưng vẫn giữ lại thông tin quan trọng. Ví dụ, xét danh sách dữ liệu [0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2]. Dữ liệu này có thể được nén thành [0, 1, 0, 2]. (Trong các ứng dụng thực tế, người ta sử dụng một phương pháp tính trung bình hoặc bỏ phiếu nào đó để xác định các giá trị sau khi giảm lấy mẫu.)</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Fully connected layers</span>: These layers are typically used at the end of the network to perform classification or regression tasks based on the learned features extracted by the convolutional layers. Fully connected layers connect every neuron in one layer to every neuron in the next layer, as in a traditional neural network.</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Các lớp kết nối đầy đủ</span>: Các lớp này thường được dùng ở cuối mạng để thực hiện các tác vụ phân loại hoặc hồi quy dựa trên những đặc trưng đã học được do các lớp tích chập trích xuất. Các lớp kết nối đầy đủ nối từng nơ-ron ở một lớp với mọi nơ-ron ở lớp tiếp theo, như trong mạng nơ-ron truyền thống.</li> </ul>",
+      "items": [
+        {
+          "en": "Convolutional layers: These layers apply “filters” to the input data that are capable of picking up on distinct structural features, such as vertical or horizontal lines/edges in an image. This is where the mathematical convolution operations are applied and feature maps produced, topics we shall discuss further later in the chapter.",
+          "vi": "Các lớp tích chập: Các lớp này áp dụng các “bộ lọc” lên dữ liệu đầu vào để nhận diện những đặc trưng cấu trúc riêng biệt, chẳng hạn như các đường hoặc cạnh thẳng đứng hay nằm ngang trong hình ảnh. Đây là nơi thực hiện các phép toán tích chập và tạo ra bản đồ đặc trưng; chúng ta sẽ tìm hiểu sâu hơn về các chủ đề này ở phần sau của chương."
+        },
+        {
+          "en": "Pooling layers: Pooling layers down-sample the feature maps produced by the convolutional layers, reducing the spatial dimensions of the data while retaining important information. To illustrate, consider the list of data [0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2]. This data can be compressed to [0, 1, 0, 2]. (In real applications, some kind of averaging or voting procedure is used to determine the down-sampled values.)",
+          "vi": "Các lớp gộp: Các lớp gộp giảm lấy mẫu các bản đồ đặc trưng do các lớp tích chập tạo ra, qua đó giảm số chiều không gian của dữ liệu nhưng vẫn giữ lại thông tin quan trọng. Ví dụ, xét danh sách dữ liệu [0, 0, 0, 1, 1, 1, 0, 0, 0, 2, 2, 2]. Dữ liệu này có thể được nén thành [0, 1, 0, 2]. (Trong các ứng dụng thực tế, người ta sử dụng một phương pháp tính trung bình hoặc bỏ phiếu nào đó để xác định các giá trị sau khi giảm lấy mẫu.)"
+        },
+        {
+          "en": "Fully connected layers: These layers are typically used at the end of the network to perform classification or regression tasks based on the learned features extracted by the convolutional layers. Fully connected layers connect every neuron in one layer to every neuron in the next layer, as in a traditional neural network.",
+          "vi": "Các lớp kết nối đầy đủ: Các lớp này thường được dùng ở cuối mạng để thực hiện các tác vụ phân loại hoặc hồi quy dựa trên những đặc trưng đã học được do các lớp tích chập trích xuất. Các lớp kết nối đầy đủ nối từng nơ-ron ở một lớp với mọi nơ-ron ở lớp tiếp theo, như trong mạng nơ-ron truyền thống."
+        }
+      ]
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "CNNs excel in tasks that include capturing spatial patterns and finding hierarchical features in images. In addition to image classification and object detection, CNNs can be used for <span data-type=\"term\" id=\"term-00007\" group-by=\"s\">semantic segmentation</span>, which involves classifying each pixel of an image into a specific category or class. For example, in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 7.11\">Figure 7.11</a>, the parts of an image are analyzed and marked as different types, such as <em data-effect=\"italics\">buildings</em>, <em data-effect=\"italics\">vehicles</em>, and <em data-effect=\"italics\">road</em>. This kind of classification is an important aspect of developing safe self-driving cars.",
+      "vi": "CNN có hiệu quả cao trong các tác vụ cần nắm bắt mẫu không gian và tìm các đặc trưng phân cấp trong ảnh. Ngoài phân loại ảnh và phát hiện đối tượng, CNN còn có thể được dùng cho <span data-type=\"term\" id=\"term-00007\" group-by=\"s\">phân đoạn ngữ nghĩa</span>, tức là phân loại từng điểm ảnh thành một danh mục hoặc lớp cụ thể. Ví dụ, trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 7.11\">Hình 7.11</a>, các phần của ảnh được phân tích và đánh dấu theo các loại khác nhau, chẳng hạn như <em data-effect=\"italics\">tòa nhà</em>, <em data-effect=\"italics\">phương tiện</em> và <em data-effect=\"italics\">đường</em>. Kiểu phân loại này là một khía cạnh quan trọng trong việc phát triển xe tự lái an toàn.",
+      "enClean": "CNNs excel in tasks that include capturing spatial patterns and finding hierarchical features in images. In addition to image classification and object detection, CNNs can be used for semantic segmentation, which involves classifying each pixel of an image into a specific category or class. For example, in Figure 7.11, the parts of an image are analyzed and marked as different types, such as buildings, vehicles, and road. This kind of classification is an important aspect of developing safe self-driving cars.",
+      "viClean": "CNN có hiệu quả cao trong các tác vụ cần nắm bắt mẫu không gian và tìm các đặc trưng phân cấp trong ảnh. Ngoài phân loại ảnh và phát hiện đối tượng, CNN còn có thể được dùng cho phân đoạn ngữ nghĩa, tức là phân loại từng điểm ảnh thành một danh mục hoặc lớp cụ thể. Ví dụ, trong Hình 7.11, các phần của ảnh được phân tích và đánh dấu theo các loại khác nhau, chẳng hạn như tòa nhà, phương tiện và đường. Kiểu phân loại này là một khía cạnh quan trọng trong việc phát triển xe tự lái an toàn."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/49e8e4e9e45d6544267db1643aba11e63b60f64e.jpg",
+      "number": "7.11",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Phân đoạn ngữ nghĩa của một ảnh. Ô tô nhỏ được hiển thị bằng màu xanh lam, xe van hoặc xe tải lớn bằng màu vàng, biển báo giao thông bằng màu đỏ, còn các tòa nhà và vật cản khác bằng màu nâu. (nguồn ảnh: “Semantic Segmentation Image Annotation Kotwel” của Kotwel Inc./Flickr, CC BY 2.0)",
+      "captionEn": "Semantic Segmentation of an Image. Small cars appear in blue, large vans/trucks in yellow, traffic signs in red, and buildings and other barriers in brown. (credit: \"Semantic Segmentation Image Annotation Kotwel\" by Kotwel Inc./Flickr, CC BY 2.0)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Feature Maps",
+      "vi": "Bản đồ đặc trưng",
+      "enClean": "Feature Maps",
+      "viClean": "Bản đồ đặc trưng"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "In a typical CNN, after the data has been sent through convolutional and pooling layers, the CNN can then start to extract various features from the input. This step relies on filters or kernels that are specifically designed to pick up on specific patterns or features, such as edges, textures, or shapes, in different regions of the input data. The output of applying these filters to the input data results in <span data-type=\"term\" id=\"term-00006\" group-by=\"f\">feature maps</span>, which are essentially two-dimensional arrays of values representing the activations of the filters across the spatial dimensions of the input. Each element of a feature map corresponds to the activation of a specific filter at a particular location in the input data.",
+      "vi": "Trong một CNN điển hình, sau khi dữ liệu được đưa qua các lớp tích chập và lớp gộp, CNN có thể bắt đầu trích xuất nhiều đặc trưng khác nhau từ đầu vào. Bước này dựa vào các bộ lọc hoặc hạt nhân được thiết kế chuyên biệt để nhận diện những mẫu hoặc đặc trưng cụ thể, chẳng hạn như cạnh, kết cấu hoặc hình dạng, tại các vùng khác nhau của dữ liệu đầu vào. Kết quả khi áp dụng các bộ lọc này lên dữ liệu đầu vào là các <span data-type=\"term\" id=\"term-00006\" group-by=\"f\">bản đồ đặc trưng</span>, về cơ bản là các mảng hai chiều gồm những giá trị biểu diễn sự kích hoạt của các bộ lọc trên các số chiều không gian của đầu vào. Mỗi phần tử trong bản đồ đặc trưng tương ứng với mức kích hoạt của một bộ lọc cụ thể tại một vị trí nhất định trong dữ liệu đầu vào.",
+      "enClean": "In a typical CNN, after the data has been sent through convolutional and pooling layers, the CNN can then start to extract various features from the input. This step relies on filters or kernels that are specifically designed to pick up on specific patterns or features, such as edges, textures, or shapes, in different regions of the input data. The output of applying these filters to the input data results in feature maps, which are essentially two-dimensional arrays of values representing the activations of the filters across the spatial dimensions of the input. Each element of a feature map corresponds to the activation of a specific filter at a particular location in the input data.",
+      "viClean": "Trong một CNN điển hình, sau khi dữ liệu được đưa qua các lớp tích chập và lớp gộp, CNN có thể bắt đầu trích xuất nhiều đặc trưng khác nhau từ đầu vào. Bước này dựa vào các bộ lọc hoặc hạt nhân được thiết kế chuyên biệt để nhận diện những mẫu hoặc đặc trưng cụ thể, chẳng hạn như cạnh, kết cấu hoặc hình dạng, tại các vùng khác nhau của dữ liệu đầu vào. Kết quả khi áp dụng các bộ lọc này lên dữ liệu đầu vào là các bản đồ đặc trưng, về cơ bản là các mảng hai chiều gồm những giá trị biểu diễn sự kích hoạt của các bộ lọc trên các số chiều không gian của đầu vào. Mỗi phần tử trong bản đồ đặc trưng tương ứng với mức kích hoạt của một bộ lọc cụ thể tại một vị trí nhất định trong dữ liệu đầu vào."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Feature maps play a crucial role in the representation learning process of CNNs. They capture hierarchical features at different levels of abstraction, with early layers capturing low-level features (e.g., edges, corners) and deeper layers capturing more complex and abstract features (e.g., object parts, semantic concepts). By stacking multiple convolutional layers, CNNs learn to progressively extract (and abstract) features from raw input data, enabling them to effectively model complex patterns and relationships in the data.",
+      "vi": "Bản đồ đặc trưng giữ vai trò thiết yếu trong quá trình học biểu diễn của CNN. Chúng nắm bắt các đặc trưng phân cấp ở những mức độ trừu tượng khác nhau: các lớp ban đầu nắm bắt đặc trưng mức thấp (ví dụ: cạnh, góc), còn các lớp sâu hơn nắm bắt đặc trưng phức tạp và trừu tượng hơn (ví dụ: bộ phận của đối tượng, khái niệm ngữ nghĩa). Bằng cách xếp chồng nhiều lớp tích chập, CNN học cách trích xuất đặc trưng theo từng bước (và trừu tượng hóa chúng) từ dữ liệu đầu vào thô, nhờ đó mô hình hóa hiệu quả các mẫu và mối quan hệ phức tạp trong dữ liệu.",
+      "enClean": "Feature maps play a crucial role in the representation learning process of CNNs. They capture hierarchical features at different levels of abstraction, with early layers capturing low-level features (e.g., edges, corners) and deeper layers capturing more complex and abstract features (e.g., object parts, semantic concepts). By stacking multiple convolutional layers, CNNs learn to progressively extract (and abstract) features from raw input data, enabling them to effectively model complex patterns and relationships in the data.",
+      "viClean": "Bản đồ đặc trưng giữ vai trò thiết yếu trong quá trình học biểu diễn của CNN. Chúng nắm bắt các đặc trưng phân cấp ở những mức độ trừu tượng khác nhau: các lớp ban đầu nắm bắt đặc trưng mức thấp (ví dụ: cạnh, góc), còn các lớp sâu hơn nắm bắt đặc trưng phức tạp và trừu tượng hơn (ví dụ: bộ phận của đối tượng, khái niệm ngữ nghĩa). Bằng cách xếp chồng nhiều lớp tích chập, CNN học cách trích xuất đặc trưng theo từng bước (và trừu tượng hóa chúng) từ dữ liệu đầu vào thô, nhờ đó mô hình hóa hiệu quả các mẫu và mối quan hệ phức tạp trong dữ liệu."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Examples of some common features that may be captured in feature maps include the following:",
+      "vi": "Một số ví dụ về các đặc trưng thường được nắm bắt trong bản đồ đặc trưng gồm:",
+      "enClean": "Examples of some common features that may be captured in feature maps include the following:",
+      "viClean": "Một số ví dụ về các đặc trưng thường được nắm bắt trong bản đồ đặc trưng gồm:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Cạnh và kết cấu. Đây là những đặc trưng cơ bản hữu ích để nhận dạng chữ số hoặc chữ cái, cũng như xác định ranh giới rõ nét giữa các phần của ảnh.</li> <li class=\"vn\">Biến thiên màu sắc và cường độ. Việc xác định chính xác thông tin màu sắc từ ảnh kỹ thuật số thường rất khó. Cùng một màu có thể trông khác biệt đáng kể tùy thuộc vào các yếu tố như ánh sáng, màu sắc xung quanh và cường độ.</li> <li class=\"vn\">Hình dạng và cấu trúc. Dựa trên các đặc trưng phát hiện cạnh, có thể tạo nên hình dạng và cấu trúc lớn hơn dưới dạng các đặc trưng mức cao hơn.</li> <li class=\"vn\">Bộ phận của đối tượng và mẫu mức cao. Ở mức cao hơn nữa trong hệ thống phân cấp đặc trưng ảnh, đối tượng có thể được phân tích thành các bộ phận, và CNN có thể phát hiện những mẫu khó nhận thấy.</li> <li class=\"vn\">Các khái niệm ngữ nghĩa (xem <em data-effect=\"italics\">phân đoạn ngữ nghĩa</em> đã đề cập trước đó). Ngoài lĩnh vực phân tích ảnh, các bản đồ đặc trưng có thể được tổng hợp để phát hiện những khái niệm ngữ nghĩa, tức là các phần dữ liệu kết hợp với nhau để tạo thành đối tượng hoặc ý tưởng có ý nghĩa. Học cách nhận diện các khái niệm ngữ nghĩa là yếu tố then chốt để các mô hình học ngôn ngữ tự nhiên hoạt động thành công.</li> <li class=\"vn\">Động lực học theo thời gian. Trong dữ liệu tuần tự, chẳng hạn như tín hiệu âm thanh hoặc dữ liệu chuỗi thời gian, các bản đồ đặc trưng có thể nắm bắt động lực học theo thời gian và các mẫu biến đổi theo thời gian. Những đặc trưng này giúp mạng hiểu các phụ thuộc theo thời gian và đưa ra dự đoán dựa trên đầu vào tuần tự.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">Edges and textures. These are the fundamental features useful in recognizing digits or letters as well as well-defined boundaries between parts of images.</li> <li class=\"eng\">Color and intensity variations. Determining actual color information from a digital image is often very difficult. The same color may appear drastically different depending on factors such as lighting, surrounding colors, and intensity.</li> <li class=\"eng\">Shapes and structures. Building upon edge-detection features, shapes and larger structures can be built up as higher-level features.</li> <li class=\"eng\">Object parts and high-level patterns. Even higher in the hierarchy of image features, objects may be analyzed into parts, and non-obvious patterns may be discovered by the CNN.</li> <li class=\"eng\">Semantic concepts (see <em data-effect=\"italics\">semantic segmentation</em>, mentioned previously). Outside of the realm of image analysis, feature maps may be synthesized to detect semantic concepts—that is, parts of the data that work together to form meaningful objects or ideas. Learning to recognize semantic concepts is key to the successful operation of natural language learning models.</li> <li class=\"eng\">Temporal dynamics. In sequential data, such as audio signals or time series data, feature maps may capture temporal dynamics and patterns over time. These features help the network understand temporal dependencies and make predictions based on sequential input.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Edges and textures. These are the fundamental features useful in recognizing digits or letters as well as well-defined boundaries between parts of images.</li><li class=\"vn sub-vi\">Cạnh và kết cấu. Đây là những đặc trưng cơ bản hữu ích để nhận dạng chữ số hoặc chữ cái, cũng như xác định ranh giới rõ nét giữa các phần của ảnh.</li> <li class=\"eng sub-en\">Color and intensity variations. Determining actual color information from a digital image is often very difficult. The same color may appear drastically different depending on factors such as lighting, surrounding colors, and intensity.</li><li class=\"vn sub-vi\">Biến thiên màu sắc và cường độ. Việc xác định chính xác thông tin màu sắc từ ảnh kỹ thuật số thường rất khó. Cùng một màu có thể trông khác biệt đáng kể tùy thuộc vào các yếu tố như ánh sáng, màu sắc xung quanh và cường độ.</li> <li class=\"eng sub-en\">Shapes and structures. Building upon edge-detection features, shapes and larger structures can be built up as higher-level features.</li><li class=\"vn sub-vi\">Hình dạng và cấu trúc. Dựa trên các đặc trưng phát hiện cạnh, có thể tạo nên hình dạng và cấu trúc lớn hơn dưới dạng các đặc trưng mức cao hơn.</li> <li class=\"eng sub-en\">Object parts and high-level patterns. Even higher in the hierarchy of image features, objects may be analyzed into parts, and non-obvious patterns may be discovered by the CNN.</li><li class=\"vn sub-vi\">Bộ phận của đối tượng và mẫu mức cao. Ở mức cao hơn nữa trong hệ thống phân cấp đặc trưng ảnh, đối tượng có thể được phân tích thành các bộ phận, và CNN có thể phát hiện những mẫu khó nhận thấy.</li> <li class=\"eng sub-en\">Semantic concepts (see <em data-effect=\"italics\">semantic segmentation</em>, mentioned previously). Outside of the realm of image analysis, feature maps may be synthesized to detect semantic concepts—that is, parts of the data that work together to form meaningful objects or ideas. Learning to recognize semantic concepts is key to the successful operation of natural language learning models.</li><li class=\"vn sub-vi\">Các khái niệm ngữ nghĩa (xem <em data-effect=\"italics\">phân đoạn ngữ nghĩa</em> đã đề cập trước đó). Ngoài lĩnh vực phân tích ảnh, các bản đồ đặc trưng có thể được tổng hợp để phát hiện những khái niệm ngữ nghĩa, tức là các phần dữ liệu kết hợp với nhau để tạo thành đối tượng hoặc ý tưởng có ý nghĩa. Học cách nhận diện các khái niệm ngữ nghĩa là yếu tố then chốt để các mô hình học ngôn ngữ tự nhiên hoạt động thành công.</li> <li class=\"eng sub-en\">Temporal dynamics. In sequential data, such as audio signals or time series data, feature maps may capture temporal dynamics and patterns over time. These features help the network understand temporal dependencies and make predictions based on sequential input.</li><li class=\"vn sub-vi\">Động lực học theo thời gian. Trong dữ liệu tuần tự, chẳng hạn như tín hiệu âm thanh hoặc dữ liệu chuỗi thời gian, các bản đồ đặc trưng có thể nắm bắt động lực học theo thời gian và các mẫu biến đổi theo thời gian. Những đặc trưng này giúp mạng hiểu các phụ thuộc theo thời gian và đưa ra dự đoán dựa trên đầu vào tuần tự.</li> </ul>",
+      "items": [
+        {
+          "en": "Edges and textures. These are the fundamental features useful in recognizing digits or letters as well as well-defined boundaries between parts of images.",
+          "vi": "Cạnh và kết cấu. Đây là những đặc trưng cơ bản hữu ích để nhận dạng chữ số hoặc chữ cái, cũng như xác định ranh giới rõ nét giữa các phần của ảnh."
+        },
+        {
+          "en": "Color and intensity variations. Determining actual color information from a digital image is often very difficult. The same color may appear drastically different depending on factors such as lighting, surrounding colors, and intensity.",
+          "vi": "Biến thiên màu sắc và cường độ. Việc xác định chính xác thông tin màu sắc từ ảnh kỹ thuật số thường rất khó. Cùng một màu có thể trông khác biệt đáng kể tùy thuộc vào các yếu tố như ánh sáng, màu sắc xung quanh và cường độ."
+        },
+        {
+          "en": "Shapes and structures. Building upon edge-detection features, shapes and larger structures can be built up as higher-level features.",
+          "vi": "Hình dạng và cấu trúc. Dựa trên các đặc trưng phát hiện cạnh, có thể tạo nên hình dạng và cấu trúc lớn hơn dưới dạng các đặc trưng mức cao hơn."
+        },
+        {
+          "en": "Object parts and high-level patterns. Even higher in the hierarchy of image features, objects may be analyzed into parts, and non-obvious patterns may be discovered by the CNN.",
+          "vi": "Bộ phận của đối tượng và mẫu mức cao. Ở mức cao hơn nữa trong hệ thống phân cấp đặc trưng ảnh, đối tượng có thể được phân tích thành các bộ phận, và CNN có thể phát hiện những mẫu khó nhận thấy."
+        },
+        {
+          "en": "Semantic concepts (see semantic segmentation, mentioned previously). Outside of the realm of image analysis, feature maps may be synthesized to detect semantic concepts—that is, parts of the data that work together to form meaningful objects or ideas. Learning to recognize semantic concepts is key to the successful operation of natural language learning models.",
+          "vi": "Các khái niệm ngữ nghĩa (xem phân đoạn ngữ nghĩa đã đề cập trước đó). Ngoài lĩnh vực phân tích ảnh, các bản đồ đặc trưng có thể được tổng hợp để phát hiện những khái niệm ngữ nghĩa, tức là các phần dữ liệu kết hợp với nhau để tạo thành đối tượng hoặc ý tưởng có ý nghĩa. Học cách nhận diện các khái niệm ngữ nghĩa là yếu tố then chốt để các mô hình học ngôn ngữ tự nhiên hoạt động thành công."
+        },
+        {
+          "en": "Temporal dynamics. In sequential data, such as audio signals or time series data, feature maps may capture temporal dynamics and patterns over time. These features help the network understand temporal dependencies and make predictions based on sequential input.",
+          "vi": "Động lực học theo thời gian. Trong dữ liệu tuần tự, chẳng hạn như tín hiệu âm thanh hoặc dữ liệu chuỗi thời gian, các bản đồ đặc trưng có thể nắm bắt động lực học theo thời gian và các mẫu biến đổi theo thời gian. Những đặc trưng này giúp mạng hiểu các phụ thuộc theo thời gian và đưa ra dự đoán dựa trên đầu vào tuần tự."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Image Analysis Using CNNs",
+      "vi": "Phân tích hình ảnh bằng CNN",
+      "enClean": "Image Analysis Using CNNs",
+      "viClean": "Phân tích hình ảnh bằng CNN"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "Image analysis using semantic segmentation is a computer vision task that involves assigning semantic labels (meanings) to each pixel in an image, thus dividing the image into semantically meaningful regions or segments. Unlike traditional image classification tasks, where the goal is to assign a single label to the entire image, semantic segmentation provides a pixel-level understanding of the scene by labeling each pixel with the corresponding class or category it belongs to.",
+      "vi": "Phân tích hình ảnh bằng phương pháp phân đoạn ngữ nghĩa là một tác vụ thị giác máy tính, trong đó mỗi điểm ảnh trong ảnh được gán một nhãn ngữ nghĩa (ý nghĩa), qua đó chia ảnh thành các vùng hoặc phân đoạn có ý nghĩa ngữ nghĩa. Khác với các tác vụ phân loại hình ảnh truyền thống, vốn nhằm gán một nhãn duy nhất cho toàn bộ ảnh, phân đoạn ngữ nghĩa cung cấp cách hiểu cảnh ở cấp độ điểm ảnh bằng cách gán cho mỗi điểm ảnh lớp hoặc danh mục tương ứng.",
+      "enClean": "Image analysis using semantic segmentation is a computer vision task that involves assigning semantic labels (meanings) to each pixel in an image, thus dividing the image into semantically meaningful regions or segments. Unlike traditional image classification tasks, where the goal is to assign a single label to the entire image, semantic segmentation provides a pixel-level understanding of the scene by labeling each pixel with the corresponding class or category it belongs to.",
+      "viClean": "Phân tích hình ảnh bằng phương pháp phân đoạn ngữ nghĩa là một tác vụ thị giác máy tính, trong đó mỗi điểm ảnh trong ảnh được gán một nhãn ngữ nghĩa (ý nghĩa), qua đó chia ảnh thành các vùng hoặc phân đoạn có ý nghĩa ngữ nghĩa. Khác với các tác vụ phân loại hình ảnh truyền thống, vốn nhằm gán một nhãn duy nhất cho toàn bộ ảnh, phân đoạn ngữ nghĩa cung cấp cách hiểu cảnh ở cấp độ điểm ảnh bằng cách gán cho mỗi điểm ảnh lớp hoặc danh mục tương ứng."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "In semantic segmentation, each pixel in the image is assigned a label that represents the object or category it belongs to, such as “person,” “vehicle,” “tree,” or “road.” The output is a segmented image where different regions or objects are delineated by distinct colors or labels (as shown in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 7.11\">Figure 7.11</a>). This fine-grained understanding of the image allows for more detailed analysis and interpretation of visual scenes, making semantic segmentation a crucial task in various computer vision applications, including autonomous driving, medical image analysis, scene understanding, and augmented reality.",
+      "vi": "Trong phân đoạn ngữ nghĩa, mỗi điểm ảnh trong ảnh được gán một nhãn biểu thị đối tượng hoặc danh mục mà điểm ảnh đó thuộc về, chẳng hạn như “người”, “phương tiện”, “cây” hoặc “đường”. Đầu ra là một ảnh đã phân đoạn, trong đó các vùng hoặc đối tượng khác nhau được phân định bằng màu sắc hoặc nhãn riêng biệt (như minh họa trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 7.11\">Hình 7.11</a>). Cách hiểu chi tiết này về hình ảnh cho phép phân tích và diễn giải cảnh trực quan sâu hơn, khiến phân đoạn ngữ nghĩa trở thành một tác vụ thiết yếu trong nhiều ứng dụng thị giác máy tính, bao gồm lái xe tự động, phân tích ảnh y tế, hiểu cảnh và thực tế tăng cường.",
+      "enClean": "In semantic segmentation, each pixel in the image is assigned a label that represents the object or category it belongs to, such as “person,” “vehicle,” “tree,” or “road.” The output is a segmented image where different regions or objects are delineated by distinct colors or labels (as shown in Figure 7.11). This fine-grained understanding of the image allows for more detailed analysis and interpretation of visual scenes, making semantic segmentation a crucial task in various computer vision applications, including autonomous driving, medical image analysis, scene understanding, and augmented reality.",
+      "viClean": "Trong phân đoạn ngữ nghĩa, mỗi điểm ảnh trong ảnh được gán một nhãn biểu thị đối tượng hoặc danh mục mà điểm ảnh đó thuộc về, chẳng hạn như “người”, “phương tiện”, “cây” hoặc “đường”. Đầu ra là một ảnh đã phân đoạn, trong đó các vùng hoặc đối tượng khác nhau được phân định bằng màu sắc hoặc nhãn riêng biệt (như minh họa trong Hình 7.11). Cách hiểu chi tiết này về hình ảnh cho phép phân tích và diễn giải cảnh trực quan sâu hơn, khiến phân đoạn ngữ nghĩa trở thành một tác vụ thiết yếu trong nhiều ứng dụng thị giác máy tính, bao gồm lái xe tự động, phân tích ảnh y tế, hiểu cảnh và thực tế tăng cường."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "Semantic segmentation is typically performed using deep learning techniques, particularly convolutional neural networks, which have shown remarkable success in capturing spatial dependencies and learning complex visual patterns. By training CNNs on annotated datasets containing images and corresponding pixel-level labels, semantic segmentation models can learn to accurately segment objects and scenes in unseen images, enabling a wide range of advanced visual perception tasks.",
+      "vi": "Phân đoạn ngữ nghĩa thường được thực hiện bằng các kỹ thuật học sâu, đặc biệt là mạng nơ-ron tích chập, vốn đã cho thấy hiệu quả vượt trội trong việc nắm bắt các phụ thuộc không gian và học các mẫu thị giác phức tạp. Bằng cách huấn luyện CNN trên các tập dữ liệu đã được gán nhãn, bao gồm hình ảnh và nhãn tương ứng ở cấp độ điểm ảnh, các mô hình phân đoạn ngữ nghĩa có thể học cách phân đoạn chính xác đối tượng và cảnh trong những hình ảnh chưa từng gặp, qua đó hỗ trợ nhiều tác vụ nâng cao về nhận thức thị giác.",
+      "enClean": "Semantic segmentation is typically performed using deep learning techniques, particularly convolutional neural networks, which have shown remarkable success in capturing spatial dependencies and learning complex visual patterns. By training CNNs on annotated datasets containing images and corresponding pixel-level labels, semantic segmentation models can learn to accurately segment objects and scenes in unseen images, enabling a wide range of advanced visual perception tasks.",
+      "viClean": "Phân đoạn ngữ nghĩa thường được thực hiện bằng các kỹ thuật học sâu, đặc biệt là mạng nơ-ron tích chập, vốn đã cho thấy hiệu quả vượt trội trong việc nắm bắt các phụ thuộc không gian và học các mẫu thị giác phức tạp. Bằng cách huấn luyện CNN trên các tập dữ liệu đã được gán nhãn, bao gồm hình ảnh và nhãn tương ứng ở cấp độ điểm ảnh, các mô hình phân đoạn ngữ nghĩa có thể học cách phân đoạn chính xác đối tượng và cảnh trong những hình ảnh chưa từng gặp, qua đó hỗ trợ nhiều tác vụ nâng cao về nhận thức thị giác."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "The process of training a CNN to perform sematic segmentation is more involved than in image classification tasks. It is a supervised learning task, in that the training set must have labels assigned to each region of each image. The tedious work of labeling regions of images falls to human researchers.",
+      "vi": "Quá trình huấn luyện CNN để thực hiện phân đoạn ngữ nghĩa phức tạp hơn so với các tác vụ phân loại hình ảnh. Đây là một tác vụ học có giám sát, vì tập huấn luyện phải có nhãn được gán cho từng vùng trong mỗi hình ảnh. Công việc tẻ nhạt là gán nhãn các vùng trong hình ảnh do các nhà nghiên cứu thực hiện.",
+      "enClean": "The process of training a CNN to perform sematic segmentation is more involved than in image classification tasks. It is a supervised learning task, in that the training set must have labels assigned to each region of each image. The tedious work of labeling regions of images falls to human researchers.",
+      "viClean": "Quá trình huấn luyện CNN để thực hiện phân đoạn ngữ nghĩa phức tạp hơn so với các tác vụ phân loại hình ảnh. Đây là một tác vụ học có giám sát, vì tập huấn luyện phải có nhãn được gán cho từng vùng trong mỗi hình ảnh. Công việc tẻ nhạt là gán nhãn các vùng trong hình ảnh do các nhà nghiên cứu thực hiện."
+    }
+  ]
+}

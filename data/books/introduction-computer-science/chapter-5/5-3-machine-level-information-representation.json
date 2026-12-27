@@ -1,0 +1,678 @@
+{
+  "slug": "5-3-machine-level-information-representation",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-5",
+  "titleVi": "5.3 Biểu diễn thông tin ở cấp độ máy",
+  "totalBlocks": 49,
+  "blocks": [
+    {
+      "id": "page_df1cad17-d002-42ec-ba61-0aecff8b776c_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">5.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Machine-Level Information Representation</span>",
+      "vi": "<span class=\"os-number\">5.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Biểu diễn thông tin ở cấp độ máy</span>",
+      "enClean": "5.3 Machine-Level Information Representation",
+      "viClean": "5.3 Biểu diễn thông tin ở cấp độ máy"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Interpret binary numbers",
+          "vi": "Diễn giải các số nhị phân"
+        },
+        {
+          "en": "Explain the use of standard character codes to represent letters and symbols",
+          "vi": "Giải thích cách sử dụng các mã ký tự chuẩn để biểu diễn chữ cái và ký hiệu"
+        },
+        {
+          "en": "Define fractional binary numbers and explain how they are used",
+          "vi": "Định nghĩa các số nhị phân có phần thập phân và giải thích cách sử dụng chúng"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "In this section we look at two very important and widely used types of information: numbers and text. The reason we concentrate on these two types is because they are standardized, and almost all computers store them in the same format, unlike other types of information that have many different formats, some of which are proprietary.",
+      "vi": "Trong mục này, chúng ta tìm hiểu hai loại thông tin rất quan trọng và được sử dụng rộng rãi: số và văn bản. Lý do chúng ta tập trung vào hai loại này là vì chúng đã được chuẩn hóa và hầu hết máy tính đều lưu trữ chúng theo cùng một định dạng, không giống như các loại thông tin khác có nhiều định dạng khác nhau, trong đó một số định dạng là độc quyền.",
+      "enClean": "In this section we look at two very important and widely used types of information: numbers and text. The reason we concentrate on these two types is because they are standardized, and almost all computers store them in the same format, unlike other types of information that have many different formats, some of which are proprietary.",
+      "viClean": "Trong mục này, chúng ta tìm hiểu hai loại thông tin rất quan trọng và được sử dụng rộng rãi: số và văn bản. Lý do chúng ta tập trung vào hai loại này là vì chúng đã được chuẩn hóa và hầu hết máy tính đều lưu trữ chúng theo cùng một định dạng, không giống như các loại thông tin khác có nhiều định dạng khác nhau, trong đó một số định dạng là độc quyền."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "It is important to know that a series of bits does not have a meaning by itself. For example, in order to interpret or translate the binary number 0011 as a decimal number, you need to know whether it is an unsigned or a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"s\">signed integer</span>. Therefore, we need to understand how the different types of information are presented in binary.",
+      "vi": "Điều quan trọng cần biết là một chuỗi bit tự nó không mang ý nghĩa. Ví dụ, để diễn giải hoặc chuyển đổi số nhị phân 0011 thành số thập phân, bạn cần biết đó là số nguyên không dấu hay <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"s\">số nguyên có dấu</span>. Vì vậy, chúng ta cần hiểu cách biểu diễn các loại thông tin khác nhau dưới dạng nhị phân.",
+      "enClean": "It is important to know that a series of bits does not have a meaning by itself. For example, in order to interpret or translate the binary number 0011 as a decimal number, you need to know whether it is an unsigned or a signed integer. Therefore, we need to understand how the different types of information are presented in binary.",
+      "viClean": "Điều quan trọng cần biết là một chuỗi bit tự nó không mang ý nghĩa. Ví dụ, để diễn giải hoặc chuyển đổi số nhị phân 0011 thành số thập phân, bạn cần biết đó là số nguyên không dấu hay số nguyên có dấu. Vì vậy, chúng ta cần hiểu cách biểu diễn các loại thông tin khác nhau dưới dạng nhị phân."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Integer Numbers Representation",
+      "vi": "Biểu diễn số nguyên",
+      "enClean": "Integer Numbers Representation",
+      "viClean": "Biểu diễn số nguyên"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "As human beings, we always think in numbers, specifically decimals. Whenever you mention a number, it is usually in decimal form; that is, base-10. But what does base-10 mean? It means the value of the number is calculated by scanning the number from right to left. And as you pass by a digit, multiply it by 10 to the power of the position of that digit. The number at the far right, called the least significant digit, has position 0. The one after is at position 1, and so on. <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.11\">Figure 5.11</a>(a) shows this process.",
+      "vi": "Là con người, chúng ta luôn suy nghĩ bằng các con số, cụ thể là số thập phân. Mỗi khi nhắc đến một con số, thông thường đó là số thập phân, tức là số ở cơ số 10. Nhưng cơ số 10 có nghĩa là gì? Điều đó có nghĩa là giá trị của số được tính bằng cách duyệt các chữ số từ phải sang trái. Khi đi qua mỗi chữ số, ta nhân chữ số đó với 10 lũy thừa vị trí của nó. Chữ số ngoài cùng bên phải, được gọi là chữ số có trọng số thấp nhất, có vị trí 0. Chữ số kế tiếp ở vị trí 1, và cứ tiếp tục như vậy. <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.11\">Hình 5.11</a>(a) minh họa quá trình này.",
+      "enClean": "As human beings, we always think in numbers, specifically decimals. Whenever you mention a number, it is usually in decimal form; that is, base-10. But what does base-10 mean? It means the value of the number is calculated by scanning the number from right to left. And as you pass by a digit, multiply it by 10 to the power of the position of that digit. The number at the far right, called the least significant digit, has position 0. The one after is at position 1, and so on. Figure 5.11(a) shows this process.",
+      "viClean": "Là con người, chúng ta luôn suy nghĩ bằng các con số, cụ thể là số thập phân. Mỗi khi nhắc đến một con số, thông thường đó là số thập phân, tức là số ở cơ số 10. Nhưng cơ số 10 có nghĩa là gì? Điều đó có nghĩa là giá trị của số được tính bằng cách duyệt các chữ số từ phải sang trái. Khi đi qua mỗi chữ số, ta nhân chữ số đó với 10 lũy thừa vị trí của nó. Chữ số ngoài cùng bên phải, được gọi là chữ số có trọng số thấp nhất, có vị trí 0. Chữ số kế tiếp ở vị trí 1, và cứ tiếp tục như vậy. Hình 5.11(a) minh họa quá trình này."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-5-3-1.vi.webp",
+      "number": "5.11",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Điểm khác biệt duy nhất giữa (a) hệ thập phân và (b) hệ nhị phân là cơ số. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The only difference between (a) decimal and (b) binary is the base. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "What about binary numbers? Binary numbers use base-2 and are presented as a series of 1s and 0s. In order to go from binary to the equivalent decimal, we need to differentiate between the ways unsigned integers and signed integers are represented in binary.",
+      "vi": "Còn các số nhị phân thì sao? Số nhị phân sử dụng cơ số 2 và được biểu diễn dưới dạng một chuỗi các chữ số 1 và 0. Để chuyển từ số nhị phân sang số thập phân tương đương, chúng ta cần phân biệt cách biểu diễn số nguyên không dấu và số nguyên có dấu trong hệ nhị phân.",
+      "enClean": "What about binary numbers? Binary numbers use base-2 and are presented as a series of 1s and 0s. In order to go from binary to the equivalent decimal, we need to differentiate between the ways unsigned integers and signed integers are represented in binary.",
+      "viClean": "Còn các số nhị phân thì sao? Số nhị phân sử dụng cơ số 2 và được biểu diễn dưới dạng một chuỗi các chữ số 1 và 0. Để chuyển từ số nhị phân sang số thập phân tương đương, chúng ta cần phân biệt cách biểu diễn số nguyên không dấu và số nguyên có dấu trong hệ nhị phân."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00006-vn\" class=\"vn\">Cách tốt nhất để hiểu rõ cách chuyển đổi số sang hệ nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để <a href=\"https://openstax.org/r/76DecimalBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from decimal to binary and vice versa\">chuyển đổi bất kỳ số nào từ hệ thập phân sang hệ nhị phân và ngược lại</a>, đồng thời tìm hiểu thêm về cách thực hiện thủ công.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00006\" class=\"eng\">The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to <a href=\"https://openstax.org/r/76DecimalBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from decimal to binary and vice versa\">convert any number from decimal to binary and vice versa</a> and to read more about how to do it manually.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00006\" class=\"eng sub-en\">The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to <a href=\"https://openstax.org/r/76DecimalBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from decimal to binary and vice versa\">convert any number from decimal to binary and vice versa</a> and to read more about how to do it manually.</p><p id=\"para-00006-vn\" class=\"vn sub-vi\">Cách tốt nhất để hiểu rõ cách chuyển đổi số sang hệ nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để <a href=\"https://openstax.org/r/76DecimalBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from decimal to binary and vice versa\">chuyển đổi bất kỳ số nào từ hệ thập phân sang hệ nhị phân và ngược lại</a>, đồng thời tìm hiểu thêm về cách thực hiện thủ công.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to <a href=\"https://openstax.org/r/76DecimalBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from decimal to binary and vice versa\">convert any number from decimal to binary and vice versa</a> and to read more about how to do it manually.",
+          "vi": "Cách tốt nhất để hiểu rõ cách chuyển đổi số sang hệ nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để <a href=\"https://openstax.org/r/76DecimalBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from decimal to binary and vice versa\">chuyển đổi bất kỳ số nào từ hệ thập phân sang hệ nhị phân và ngược lại</a>, đồng thời tìm hiểu thêm về cách thực hiện thủ công.",
+          "enClean": "The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to convert any number from decimal to binary and vice versa and to read more about how to do it manually.",
+          "viClean": "Cách tốt nhất để hiểu rõ cách chuyển đổi số sang hệ nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để chuyển đổi bất kỳ số nào từ hệ thập phân sang hệ nhị phân và ngược lại, đồng thời tìm hiểu thêm về cách thực hiện thủ công."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Unsigned Integer Numbers Representation",
+      "vi": "Biểu diễn số nguyên không dấu",
+      "enClean": "Unsigned Integer Numbers Representation",
+      "viClean": "Biểu diễn số nguyên không dấu"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "An <span data-type=\"term\" id=\"term-00002\" group-by=\"u\">unsigned integer</span> is a non-negative integer that starts from 0. If you see a number in binary and you are told that this number represents an unsigned number, you can get its decimal equivalent in the same way as base-10 integers but using base-2 instead. <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.11\">Figure 5.11</a>(b) shows the operation of getting the decimal equivalent of the binary number 101 by starting from the right and moving left. The least significant bit has a position 0, the next one has position 1, and so on. As you pass by each element, add <em data-effect=\"italics\">X</em> × 2<em data-effect=\"italics\"><sup>p</sup></em>, where <em data-effect=\"italics\">p</em> is the position of the digit and <em data-effect=\"italics\">X</em> is the digit itself (0 or 1), to the total sum.",
+      "vi": "<span data-type=\"term\" id=\"term-00002\" group-by=\"u\">Số nguyên không dấu</span> là số nguyên không âm, bắt đầu từ 0. Nếu gặp một số ở dạng nhị phân và biết rằng số đó biểu diễn một số không dấu, bạn có thể tìm giá trị thập phân tương đương theo cách tương tự như với số nguyên cơ số 10, nhưng sử dụng cơ số 2. <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.11\">Hình 5.11</a>(b) minh họa phép tính giá trị thập phân tương đương của số nhị phân 101, bắt đầu từ phải sang trái. Bit có trọng số thấp nhất ở vị trí 0, bit kế tiếp ở vị trí 1, và cứ tiếp tục như vậy. Khi đi qua mỗi phần tử, hãy cộng <em data-effect=\"italics\">X</em> × 2<em data-effect=\"italics\"><sup>p</sup></em> vào tổng, trong đó <em data-effect=\"italics\">p</em> là vị trí của chữ số và <em data-effect=\"italics\">X</em> là chính chữ số đó (0 hoặc 1).",
+      "enClean": "An unsigned integer is a non-negative integer that starts from 0. If you see a number in binary and you are told that this number represents an unsigned number, you can get its decimal equivalent in the same way as base-10 integers but using base-2 instead. Figure 5.11(b) shows the operation of getting the decimal equivalent of the binary number 101 by starting from the right and moving left. The least significant bit has a position 0, the next one has position 1, and so on. As you pass by each element, add X × 2p, where p is the position of the digit and X is the digit itself (0 or 1), to the total sum.",
+      "viClean": "Số nguyên không dấu là số nguyên không âm, bắt đầu từ 0. Nếu gặp một số ở dạng nhị phân và biết rằng số đó biểu diễn một số không dấu, bạn có thể tìm giá trị thập phân tương đương theo cách tương tự như với số nguyên cơ số 10, nhưng sử dụng cơ số 2. Hình 5.11(b) minh họa phép tính giá trị thập phân tương đương của số nhị phân 101, bắt đầu từ phải sang trái. Bit có trọng số thấp nhất ở vị trí 0, bit kế tiếp ở vị trí 1, và cứ tiếp tục như vậy. Khi đi qua mỗi phần tử, hãy cộng X × 2p vào tổng, trong đó p là vị trí của chữ số và X là chính chữ số đó (0 hoặc 1)."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "One important thing to keep in mind is the range of numbers that can be presented by an unsigned number. One bit can present two values only: 1 and 0. Two bits can present four values: 00, 01, 10, and 11 which correspond to 0, 1, 2, and 3. Three bits can present eight values. In general <em data-effect=\"italics\">n</em> bits can present 2<em data-effect=\"italics\"><sup>n</sup></em> values, which is the range from 0 to 2<em data-effect=\"italics\"><sup>n</sup></em> – 1. As you can see, there are no negative numbers. To be able to present negative numbers, we need to use signed numbers.",
+      "vi": "Một điều quan trọng cần lưu ý là phạm vi các số có thể được biểu diễn bằng số không dấu. Một bit chỉ có thể biểu diễn hai giá trị: 1 và 0. Hai bit có thể biểu diễn bốn giá trị: 00, 01, 10 và 11, tương ứng với 0, 1, 2 và 3. Ba bit có thể biểu diễn tám giá trị. Nói chung, <em data-effect=\"italics\">n</em> bit có thể biểu diễn 2<em data-effect=\"italics\"><sup>n</sup></em> giá trị, trong phạm vi từ 0 đến 2<em data-effect=\"italics\"><sup>n</sup></em> – 1. Như bạn thấy, không có số âm. Để biểu diễn số âm, chúng ta cần sử dụng số có dấu.",
+      "enClean": "One important thing to keep in mind is the range of numbers that can be presented by an unsigned number. One bit can present two values only: 1 and 0. Two bits can present four values: 00, 01, 10, and 11 which correspond to 0, 1, 2, and 3. Three bits can present eight values. In general n bits can present 2n values, which is the range from 0 to 2n – 1. As you can see, there are no negative numbers. To be able to present negative numbers, we need to use signed numbers.",
+      "viClean": "Một điều quan trọng cần lưu ý là phạm vi các số có thể được biểu diễn bằng số không dấu. Một bit chỉ có thể biểu diễn hai giá trị: 1 và 0. Hai bit có thể biểu diễn bốn giá trị: 00, 01, 10 và 11, tương ứng với 0, 1, 2 và 3. Ba bit có thể biểu diễn tám giá trị. Nói chung, n bit có thể biểu diễn 2n giá trị, trong phạm vi từ 0 đến 2n – 1. Như bạn thấy, không có số âm. Để biểu diễn số âm, chúng ta cần sử dụng số có dấu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Signed Integer Numbers Representation",
+      "vi": "Biểu diễn số nguyên có dấu",
+      "enClean": "Signed Integer Numbers Representation",
+      "viClean": "Biểu diễn số nguyên có dấu"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00003\" group-by=\"s\">signed integer</span> is an integer that can be negative or positive. The word <em data-effect=\"italics\">signed</em> means that they have a sign of + or –. To present negative numbers, designers experimented with several options before picking the de facto choice. The obvious option is to use the most significant bit (i.e., the leftmost bit) as a sign bit where 0 means positive and 1 means negative. The rest of the number is treated with a method called sign-magnitude. Is it a good option? Let us look at the first column of <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>. It represents the sign-magnitude for a 3-bit number. We see two things.",
+      "vi": "<span data-type=\"term\" id=\"term-00003\" group-by=\"s\">Số nguyên có dấu</span> là số nguyên có thể âm hoặc dương. Từ <em data-effect=\"italics\">có dấu</em> có nghĩa là số đó mang dấu + hoặc –. Để biểu diễn số âm, các nhà thiết kế đã thử nghiệm một số phương án trước khi chọn phương án được sử dụng phổ biến trên thực tế. Phương án hiển nhiên là dùng bit có trọng số cao nhất (tức bit ngoài cùng bên trái) làm bit dấu, trong đó 0 biểu thị số dương và 1 biểu thị số âm. Các bit còn lại được xử lý theo phương thức gọi là dấu và độ lớn. Đây có phải là một phương án tốt không? Hãy xem cột đầu tiên của <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Hình 5.12</a>. Cột này biểu diễn dạng dấu và độ lớn cho số 3 bit. Ta thấy hai điều.",
+      "enClean": "A signed integer is an integer that can be negative or positive. The word signed means that they have a sign of + or –. To present negative numbers, designers experimented with several options before picking the de facto choice. The obvious option is to use the most significant bit (i.e., the leftmost bit) as a sign bit where 0 means positive and 1 means negative. The rest of the number is treated with a method called sign-magnitude. Is it a good option? Let us look at the first column of Figure 5.12. It represents the sign-magnitude for a 3-bit number. We see two things.",
+      "viClean": "Số nguyên có dấu là số nguyên có thể âm hoặc dương. Từ có dấu có nghĩa là số đó mang dấu + hoặc –. Để biểu diễn số âm, các nhà thiết kế đã thử nghiệm một số phương án trước khi chọn phương án được sử dụng phổ biến trên thực tế. Phương án hiển nhiên là dùng bit có trọng số cao nhất (tức bit ngoài cùng bên trái) làm bit dấu, trong đó 0 biểu thị số dương và 1 biểu thị số âm. Các bit còn lại được xử lý theo phương thức gọi là dấu và độ lớn. Đây có phải là một phương án tốt không? Hãy xem cột đầu tiên của Hình 5.12. Cột này biểu diễn dạng dấu và độ lớn cho số 3 bit. Ta thấy hai điều."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-5-3-2.vi.webp",
+      "number": "5.12",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Bù hai là cách biểu diễn được lựa chọn cho các số có dấu. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Two’s complement is the representation of choice for signed numbers. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "First, there are two presentations of 0 (+0 and –0), which is a waste of data. Second, the numbers are not mirrored around 0. That is, usually, the number after 0 is +1 and the one before 0 is –1. This is not realized here. The importance of this mirror is to make the hardware a bit simpler.",
+      "vi": "Thứ nhất, có hai cách biểu diễn số 0 (+0 và –0), gây lãng phí dữ liệu. Thứ hai, các số không đối xứng quanh 0. Thông thường, số đứng sau 0 là +1 và số đứng trước 0 là –1. Cách biểu diễn này không có tính chất đó. Tính đối xứng này giúp phần cứng đơn giản hơn một chút.",
+      "enClean": "First, there are two presentations of 0 (+0 and –0), which is a waste of data. Second, the numbers are not mirrored around 0. That is, usually, the number after 0 is +1 and the one before 0 is –1. This is not realized here. The importance of this mirror is to make the hardware a bit simpler.",
+      "viClean": "Thứ nhất, có hai cách biểu diễn số 0 (+0 và –0), gây lãng phí dữ liệu. Thứ hai, các số không đối xứng quanh 0. Thông thường, số đứng sau 0 là +1 và số đứng trước 0 là –1. Cách biểu diễn này không có tính chất đó. Tính đối xứng này giúp phần cứng đơn giản hơn một chút."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "The second method to try is a bit less intuitive. It is called the <span data-type=\"term\" id=\"term-00004\" group-by=\"o\">one’s complement</span> method of a binary number, which is obtained by flipping each 1 in the original number to 0 and each 0 to 1. For example, 101 has its one’s complement as 010. The one’s complement method is explained in more detail:",
+      "vi": "Phương pháp thứ hai có phần kém trực quan hơn. Phương pháp này được gọi là phương thức <span data-type=\"term\" id=\"term-00004\" group-by=\"o\">bù một</span> của một số nhị phân, được tạo ra bằng cách đảo mỗi bit 1 trong số ban đầu thành 0 và mỗi bit 0 thành 1. Ví dụ, số 101 có số bù một là 010. Phương pháp bù một được giải thích chi tiết hơn như sau:",
+      "enClean": "The second method to try is a bit less intuitive. It is called the one’s complement method of a binary number, which is obtained by flipping each 1 in the original number to 0 and each 0 to 1. For example, 101 has its one’s complement as 010. The one’s complement method is explained in more detail:",
+      "viClean": "Phương pháp thứ hai có phần kém trực quan hơn. Phương pháp này được gọi là phương thức bù một của một số nhị phân, được tạo ra bằng cách đảo mỗi bit 1 trong số ban đầu thành 0 và mỗi bit 0 thành 1. Ví dụ, số 101 có số bù một là 010. Phương pháp bù một được giải thích chi tiết hơn như sau:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Kiểm tra bit có trọng số cao nhất. Nếu bit này là 1, số đó là số âm và được biểu diễn ở dạng bù một. Để tìm số ban đầu, ta lấy bù một của số đó.</li> <li class=\"vn\">Bù một của số bù một chính là số ban đầu. Ví dụ, bù một của 101 là 010. Bù một của 010 là 101.</li> <li class=\"vn\">Xét cột thứ hai của <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Hình 5.12</a>, ta lấy một số như 110. Bit có trọng số cao nhất của số này là 1, nên đây là số âm được biểu diễn ở dạng bù một. Để biết giá trị ban đầu, ta cần lấy bù một lần nữa. Bù một của 110 là 001, tương ứng với số thập phân 1, nên kết quả là –1.</li> <li class=\"vn\">Nếu bit có trọng số cao nhất là 0, số đó là số dương. Để tìm giá trị thập phân tương đương, ta xem số đó như một số không dấu. Với số 010, bit có trọng số cao nhất là 0, nên số đó là số dương và giá trị thập phân tương đương của 010 là 2. Do đó, kết quả là +2.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">Check the most significant bit and if it is 1, the number is negative and is represented in its one’s complement form. To get the original number, you need to get its one’s complement.</li> <li class=\"eng\">The one’s complement of the one’s complement is the original number. For example, the one’s complement of 101 is 010. The one’s complement of 010 is 101.</li> <li class=\"eng\">Looking at the second column of <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>, let us take a number such as 110. Its most significant bit is 1 so the number is negative and in its one’s complement form. To know its original value, we need to get its one’s complement again. The one’s complement of 110 is 001 which corresponds to decimal number 1, so the result is –1.</li> <li class=\"eng\">If the most significant bit is 0, then the number is positive, and to get its decimal equivalent, we treat it as if it is unsigned. With the number 010, the most significant bit is 0, so the number is positive and the decimal equivalent of 010 is 2. Therefore, the result is +2.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Check the most significant bit and if it is 1, the number is negative and is represented in its one’s complement form. To get the original number, you need to get its one’s complement.</li><li class=\"vn sub-vi\">Kiểm tra bit có trọng số cao nhất. Nếu bit này là 1, số đó là số âm và được biểu diễn ở dạng bù một. Để tìm số ban đầu, ta lấy bù một của số đó.</li> <li class=\"eng sub-en\">The one’s complement of the one’s complement is the original number. For example, the one’s complement of 101 is 010. The one’s complement of 010 is 101.</li><li class=\"vn sub-vi\">Bù một của số bù một chính là số ban đầu. Ví dụ, bù một của 101 là 010. Bù một của 010 là 101.</li> <li class=\"eng sub-en\">Looking at the second column of <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>, let us take a number such as 110. Its most significant bit is 1 so the number is negative and in its one’s complement form. To know its original value, we need to get its one’s complement again. The one’s complement of 110 is 001 which corresponds to decimal number 1, so the result is –1.</li><li class=\"vn sub-vi\">Xét cột thứ hai của <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Hình 5.12</a>, ta lấy một số như 110. Bit có trọng số cao nhất của số này là 1, nên đây là số âm được biểu diễn ở dạng bù một. Để biết giá trị ban đầu, ta cần lấy bù một lần nữa. Bù một của 110 là 001, tương ứng với số thập phân 1, nên kết quả là –1.</li> <li class=\"eng sub-en\">If the most significant bit is 0, then the number is positive, and to get its decimal equivalent, we treat it as if it is unsigned. With the number 010, the most significant bit is 0, so the number is positive and the decimal equivalent of 010 is 2. Therefore, the result is +2.</li><li class=\"vn sub-vi\">Nếu bit có trọng số cao nhất là 0, số đó là số dương. Để tìm giá trị thập phân tương đương, ta xem số đó như một số không dấu. Với số 010, bit có trọng số cao nhất là 0, nên số đó là số dương và giá trị thập phân tương đương của 010 là 2. Do đó, kết quả là +2.</li> </ul>",
+      "items": [
+        {
+          "en": "Check the most significant bit and if it is 1, the number is negative and is represented in its one’s complement form. To get the original number, you need to get its one’s complement.",
+          "vi": "Kiểm tra bit có trọng số cao nhất. Nếu bit này là 1, số đó là số âm và được biểu diễn ở dạng bù một. Để tìm số ban đầu, ta lấy bù một của số đó."
+        },
+        {
+          "en": "The one’s complement of the one’s complement is the original number. For example, the one’s complement of 101 is 010. The one’s complement of 010 is 101.",
+          "vi": "Bù một của số bù một chính là số ban đầu. Ví dụ, bù một của 101 là 010. Bù một của 010 là 101."
+        },
+        {
+          "en": "Looking at the second column of Figure 5.12, let us take a number such as 110. Its most significant bit is 1 so the number is negative and in its one’s complement form. To know its original value, we need to get its one’s complement again. The one’s complement of 110 is 001 which corresponds to decimal number 1, so the result is –1.",
+          "vi": "Xét cột thứ hai của Hình 5.12, ta lấy một số như 110. Bit có trọng số cao nhất của số này là 1, nên đây là số âm được biểu diễn ở dạng bù một. Để biết giá trị ban đầu, ta cần lấy bù một lần nữa. Bù một của 110 là 001, tương ứng với số thập phân 1, nên kết quả là –1."
+        },
+        {
+          "en": "If the most significant bit is 0, then the number is positive, and to get its decimal equivalent, we treat it as if it is unsigned. With the number 010, the most significant bit is 0, so the number is positive and the decimal equivalent of 010 is 2. Therefore, the result is +2.",
+          "vi": "Nếu bit có trọng số cao nhất là 0, số đó là số dương. Để tìm giá trị thập phân tương đương, ta xem số đó như một số không dấu. Với số 010, bit có trọng số cao nhất là 0, nên số đó là số dương và giá trị thập phân tương đương của 010 là 2. Do đó, kết quả là +2."
+        }
+      ]
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Is the one’s complement a good method? There is a mirroring effect around the +3/–3. But we still have the two presentations of 0. The third method is called the two’s complement, which is the least intuitive method. It is important to note that what is good for machines is not intuitive or easy for human beings!",
+      "vi": "Bù một có phải là một phương thức tốt không? Có sự đối xứng quanh +3/–3. Tuy nhiên, vẫn có hai cách biểu diễn số 0. Phương pháp thứ ba được gọi là bù hai, đây là phương thức kém trực quan nhất. Cần lưu ý rằng những gì phù hợp với máy móc không nhất thiết phải trực quan hay dễ hiểu đối với con người!",
+      "enClean": "Is the one’s complement a good method? There is a mirroring effect around the +3/–3. But we still have the two presentations of 0. The third method is called the two’s complement, which is the least intuitive method. It is important to note that what is good for machines is not intuitive or easy for human beings!",
+      "viClean": "Bù một có phải là một phương thức tốt không? Có sự đối xứng quanh +3/–3. Tuy nhiên, vẫn có hai cách biểu diễn số 0. Phương pháp thứ ba được gọi là bù hai, đây là phương thức kém trực quan nhất. Cần lưu ý rằng những gì phù hợp với máy móc không nhất thiết phải trực quan hay dễ hiểu đối với con người!"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The <span data-type=\"term\" id=\"term-00005\" group-by=\"t\">two’s complement</span> of a binary number is simply the one’s complement with 1 added to the result. For example, to get the one’s complement of 011, we do it in two steps. First, we get the one’s complement: 011 is 100. Second, we add 1 to the result: 100 + 1 = 101, and 101 is the two’s complement of 011. Now that we know the definition of two’s complement, let us see how we can get the decimal equivalent of a binary number. We perform a very similar technique as the one’s complement but use the two’s complement.",
+      "vi": "<span data-type=\"term\" id=\"term-00005\" group-by=\"t\">Bù hai</span> của một số nhị phân đơn giản là bù một cộng thêm 1 vào kết quả. Ví dụ, để tìm bù hai của 011, ta thực hiện hai bước. Trước tiên, ta tìm bù một: bù một của 011 là 100. Tiếp theo, ta cộng 1 vào kết quả: 100 + 1 = 101; vậy 101 là bù hai của 011. Giờ đã biết định nghĩa bù hai, hãy cùng tìm hiểu cách xác định giá trị thập phân tương đương của một số nhị phân. Ta thực hiện một phương thức rất giống với phương thức bù một, nhưng sử dụng bù hai.",
+      "enClean": "The two’s complement of a binary number is simply the one’s complement with 1 added to the result. For example, to get the one’s complement of 011, we do it in two steps. First, we get the one’s complement: 011 is 100. Second, we add 1 to the result: 100 + 1 = 101, and 101 is the two’s complement of 011. Now that we know the definition of two’s complement, let us see how we can get the decimal equivalent of a binary number. We perform a very similar technique as the one’s complement but use the two’s complement.",
+      "viClean": "Bù hai của một số nhị phân đơn giản là bù một cộng thêm 1 vào kết quả. Ví dụ, để tìm bù hai của 011, ta thực hiện hai bước. Trước tiên, ta tìm bù một: bù một của 011 là 100. Tiếp theo, ta cộng 1 vào kết quả: 100 + 1 = 101; vậy 101 là bù hai của 011. Giờ đã biết định nghĩa bù hai, hãy cùng tìm hiểu cách xác định giá trị thập phân tương đương của một số nhị phân. Ta thực hiện một phương thức rất giống với phương thức bù một, nhưng sử dụng bù hai."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Look at the most significant bit. If it is 0, the number is positive, and the decimal equivalent can be calculated as if the number is unsigned. For example, 011 is positive and the decimal equivalent is +3. If the most significant bit is 1, then the number is negative, and it is written in its two’s complement form. Also, the two’s complement of the two’s complement brings the original number so 101 has the most significant bit of 1. The number is negative and written in its two’s complement form.",
+      "vi": "Xét bit có trọng số cao nhất. Nếu bit này là 0, số đó là số dương và có thể tính giá trị thập phân tương đương như đối với số không dấu. Ví dụ, 011 là số dương và giá trị thập phân tương đương là +3. Nếu bit có trọng số cao nhất là 1, số đó là số âm và được viết ở dạng bù hai. Ngoài ra, lấy bù hai của số bù hai sẽ thu được số ban đầu. Vì vậy, 101 có bit có trọng số cao nhất là 1; số này là số âm và được viết ở dạng bù hai.",
+      "enClean": "Look at the most significant bit. If it is 0, the number is positive, and the decimal equivalent can be calculated as if the number is unsigned. For example, 011 is positive and the decimal equivalent is +3. If the most significant bit is 1, then the number is negative, and it is written in its two’s complement form. Also, the two’s complement of the two’s complement brings the original number so 101 has the most significant bit of 1. The number is negative and written in its two’s complement form.",
+      "viClean": "Xét bit có trọng số cao nhất. Nếu bit này là 0, số đó là số dương và có thể tính giá trị thập phân tương đương như đối với số không dấu. Ví dụ, 011 là số dương và giá trị thập phân tương đương là +3. Nếu bit có trọng số cao nhất là 1, số đó là số âm và được viết ở dạng bù hai. Ngoài ra, lấy bù hai của số bù hai sẽ thu được số ban đầu. Vì vậy, 101 có bit có trọng số cao nhất là 1; số này là số âm và được viết ở dạng bù hai."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "The two’s complement of 101 is 011, which corresponds to 3. The number 101 represents –3, as you can see in the third column of <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>. A close look at the figure shows that even though the two’s complement is not the most intuitive method, it is the most efficient. Since we have only one presentation of 0, we can see from the figure that with three bits, the two’s complement method can present up to –4, which we did not find in the other two methods.",
+      "vi": "Bù hai của 101 là 011, tương ứng với 3. Số 101 biểu diễn –3, như có thể thấy ở cột thứ ba của <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Hình 5.12</a>. Quan sát kỹ hình cho thấy, dù bù hai không phải là phương thức trực quan nhất, đây lại là phương thức hiệu quả nhất. Vì chỉ có một cách biểu diễn số 0, ta có thể thấy trong hình rằng với ba bit, phương thức bù hai có thể biểu diễn đến –4, giá trị không có trong hai phương thức còn lại.",
+      "enClean": "The two’s complement of 101 is 011, which corresponds to 3. The number 101 represents –3, as you can see in the third column of Figure 5.12. A close look at the figure shows that even though the two’s complement is not the most intuitive method, it is the most efficient. Since we have only one presentation of 0, we can see from the figure that with three bits, the two’s complement method can present up to –4, which we did not find in the other two methods.",
+      "viClean": "Bù hai của 101 là 011, tương ứng với 3. Số 101 biểu diễn –3, như có thể thấy ở cột thứ ba của Hình 5.12. Quan sát kỹ hình cho thấy, dù bù hai không phải là phương thức trực quan nhất, đây lại là phương thức hiệu quả nhất. Vì chỉ có một cách biểu diễn số 0, ta có thể thấy trong hình rằng với ba bit, phương thức bù hai có thể biểu diễn đến –4, giá trị không có trong hai phương thức còn lại."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Another important issue with the two’s complement is that the hardware implementation of it is very efficient because we can use the same piece of hardware for both addition and subtraction and for both signed and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"u\">unsigned integer</span>s. Therefore, a two’s complement presentation of a signed number is the standard presentation in all <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">computer system</span>s.",
+      "vi": "Một vấn đề quan trọng khác của biểu diễn bù hai là việc triển khai bằng phần cứng rất hiệu quả, vì có thể sử dụng cùng một phần cứng cho cả phép cộng lẫn phép trừ, cũng như cho cả <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"u\">số nguyên không dấu</span> và số nguyên có dấu. Vì vậy, biểu diễn số có dấu bằng bù hai là cách biểu diễn tiêu chuẩn trong mọi <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">hệ thống máy tính</span>.",
+      "enClean": "Another important issue with the two’s complement is that the hardware implementation of it is very efficient because we can use the same piece of hardware for both addition and subtraction and for both signed and unsigned integers. Therefore, a two’s complement presentation of a signed number is the standard presentation in all computer systems.",
+      "viClean": "Một vấn đề quan trọng khác của biểu diễn bù hai là việc triển khai bằng phần cứng rất hiệu quả, vì có thể sử dụng cùng một phần cứng cho cả phép cộng lẫn phép trừ, cũng như cho cả số nguyên không dấu và số nguyên có dấu. Vì vậy, biểu diễn số có dấu bằng bù hai là cách biểu diễn tiêu chuẩn trong mọi hệ thống máy tính."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "With <em data-effect=\"italics\">n</em> bits, the range of numbers that can be presented is [–2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup>, +2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup> – 1]. You can see that this range contains 2<em data-effect=\"italics\"><sup>n</sup></em> different numbers, exactly like <em data-effect=\"italics\">n</em>-bit unsigned integer numbers. The only difference is that in the signed range, half the range is negative, while in an unsigned integer, the whole range is positive.",
+      "vi": "Với <em data-effect=\"italics\">n</em> bit, phạm vi các số có thể biểu diễn là [–2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup>, +2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup> – 1]. Có thể thấy phạm vi này chứa 2<em data-effect=\"italics\"><sup>n</sup></em> số khác nhau, đúng như số nguyên không dấu <em data-effect=\"italics\">n</em> bit. Điểm khác biệt duy nhất là trong phạm vi số có dấu, một nửa các giá trị là số âm, còn với số nguyên không dấu, toàn bộ phạm vi đều là số dương.",
+      "enClean": "With n bits, the range of numbers that can be presented is [–2n – 1, +2n – 1 – 1]. You can see that this range contains 2n different numbers, exactly like n-bit unsigned integer numbers. The only difference is that in the signed range, half the range is negative, while in an unsigned integer, the whole range is positive.",
+      "viClean": "Với n bit, phạm vi các số có thể biểu diễn là [–2n – 1, +2n – 1 – 1]. Có thể thấy phạm vi này chứa 2n số khác nhau, đúng như số nguyên không dấu n bit. Điểm khác biệt duy nhất là trong phạm vi số có dấu, một nửa các giá trị là số âm, còn với số nguyên không dấu, toàn bộ phạm vi đều là số dương."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Lastly, let us look at how additions and subtractions are done. The process is similar to a decimal by starting from the right and a possible carry propagates to the left. Additionally, the subtraction is nothing but an addition; that is, A – B is the same as A + two’s complement of B. When we add two numbers in decimal, it is straightforward. With binary, it is also straightforward. Just remember the information in <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 5.2\">Table 5.2</a>; op1 and op2 are the two inputs to the addition operation.",
+      "vi": "Cuối cùng, hãy xem cách thực hiện phép cộng và phép trừ. Quy trình này tương tự như phép cộng trong hệ thập phân: bắt đầu từ bên phải và số nhớ, nếu có, sẽ truyền sang bên trái. Ngoài ra, phép trừ thực chất là phép cộng; tức là A – B tương đương với A cộng số bù hai của B. Phép cộng hai số trong hệ thập phân rất đơn giản. Với hệ nhị phân cũng vậy. Chỉ cần nhớ thông tin trong <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 5.2\">Bảng 5.2</a>; op1 và op2 là hai đầu vào của phép cộng.",
+      "enClean": "Lastly, let us look at how additions and subtractions are done. The process is similar to a decimal by starting from the right and a possible carry propagates to the left. Additionally, the subtraction is nothing but an addition; that is, A – B is the same as A + two’s complement of B. When we add two numbers in decimal, it is straightforward. With binary, it is also straightforward. Just remember the information in Table 5.2; op1 and op2 are the two inputs to the addition operation.",
+      "viClean": "Cuối cùng, hãy xem cách thực hiện phép cộng và phép trừ. Quy trình này tương tự như phép cộng trong hệ thập phân: bắt đầu từ bên phải và số nhớ, nếu có, sẽ truyền sang bên trái. Ngoài ra, phép trừ thực chất là phép cộng; tức là A – B tương đương với A cộng số bù hai của B. Phép cộng hai số trong hệ thập phân rất đơn giản. Với hệ nhị phân cũng vậy. Chỉ cần nhớ thông tin trong Bảng 5.2; op1 và op2 là hai đầu vào của phép cộng."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "5.2",
+      "numberVi": "Bảng 5.2",
+      "numberEn": "Table 5.2",
+      "titleVi": "Op1 và Op2 của phép cộng",
+      "titleEn": "Op1 and Op2 Inputs to the Addition Operation",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"table-00001\" data-summary=\" \" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"vn\">Toán hạng 1</th> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"vn\">Toán hạng 2</th> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"vn\">Số nhớ</th> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>0</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>0</strong></td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>0</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>1</strong></td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>0</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>1</strong></td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>1</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\"><strong>1</strong></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"table-00001\" data-summary=\" \" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"eng\">Op1</th> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"eng\">Op2</th> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"eng\">Carry</th> <th data-valign=\"top\" data-align=\"left\" scope=\"col\" class=\"eng\">Sum</th> </tr> </thead><tbody> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>0</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>0</strong></td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>0</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>1</strong></td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">0</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>0</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>1</strong></td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">1</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>1</strong></td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\"><strong>1</strong></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"table-00001\" data-summary=\" \" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th><div class=\"th-vi\">Toán hạng 1</div><div class=\"th-en\">Op1</div></th> <th><div class=\"th-vi\">Toán hạng 2</div><div class=\"th-en\">Op2</div></th> <th><div class=\"th-vi\">Số nhớ</div><div class=\"th-en\">Carry</div></th> <th><div class=\"th-vi\">Tổng</div><div class=\"th-en\">Sum</div></th> </tr> </thead><tbody> <tr valign=\"top\"> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\"><strong>0</strong></div><div class=\"cell-en\"><strong>0</strong></div></td> <td><div class=\"cell-vi\"><strong>0</strong></div><div class=\"cell-en\"><strong>0</strong></div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"><strong>0</strong></div><div class=\"cell-en\"><strong>0</strong></div></td> <td><div class=\"cell-vi\"><strong>1</strong></div><div class=\"cell-en\"><strong>1</strong></div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\"><strong>0</strong></div><div class=\"cell-en\"><strong>0</strong></div></td> <td><div class=\"cell-vi\"><strong>1</strong></div><div class=\"cell-en\"><strong>1</strong></div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"><strong>1</strong></div><div class=\"cell-en\"><strong>1</strong></div></td> <td><div class=\"cell-vi\"><strong>1</strong></div><div class=\"cell-en\"><strong>1</strong></div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Op1",
+          "vi": "Toán hạng 1",
+          "enHtml": "Op1",
+          "viHtml": "Toán hạng 1"
+        },
+        {
+          "en": "Op2",
+          "vi": "Toán hạng 2",
+          "enHtml": "Op2",
+          "viHtml": "Toán hạng 2"
+        },
+        {
+          "en": "Carry",
+          "vi": "Số nhớ",
+          "enHtml": "Carry",
+          "viHtml": "Số nhớ"
+        },
+        {
+          "en": "Sum",
+          "vi": "Tổng",
+          "enHtml": "Sum",
+          "viHtml": "Tổng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "<strong>0</strong>",
+            "viHtml": "<strong>0</strong>"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "<strong>0</strong>",
+            "viHtml": "<strong>0</strong>"
+          }
+        ],
+        [
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "<strong>0</strong>",
+            "viHtml": "<strong>0</strong>"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "<strong>1</strong>",
+            "viHtml": "<strong>1</strong>"
+          }
+        ],
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "<strong>0</strong>",
+            "viHtml": "<strong>0</strong>"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "<strong>1</strong>",
+            "viHtml": "<strong>1</strong>"
+          }
+        ],
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "<strong>1</strong>",
+            "viHtml": "<strong>1</strong>"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "<strong>1</strong>",
+            "viHtml": "<strong>1</strong>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Let us apply this to numbers longer than one bit. In <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.13\">Figure 5.13</a>, the left side of the example is a traditional decimal addition as done on paper by hand. The right side of the example shows what computers do. Computers, as we already know by now, use only 1s and 0s. So, if they add 1 to 1, for example, the result is not 2 because computers do not know 2. The result of 1 + 1 is 10, which is the binary representation of 2. From this 10, the 0 is the result and 1 is used as carry.",
+      "vi": "Hãy áp dụng cách này cho các số dài hơn một bit. Trong <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.13\">Hình 5.13</a>, phía bên trái của ví dụ minh họa phép cộng thập phân truyền thống được thực hiện bằng tay trên giấy. Phía bên phải cho thấy cách máy tính thực hiện. Như chúng ta đã biết, máy tính chỉ sử dụng các chữ số 1 và 0. Vì vậy, chẳng hạn, khi cộng 1 với 1, kết quả không phải là 2, bởi máy tính không biết đến số 2. Kết quả của 1 + 1 là 10, tức biểu diễn nhị phân của số 2. Trong kết quả 10 này, 0 là kết quả và 1 được dùng làm số nhớ.",
+      "enClean": "Let us apply this to numbers longer than one bit. In Figure 5.13, the left side of the example is a traditional decimal addition as done on paper by hand. The right side of the example shows what computers do. Computers, as we already know by now, use only 1s and 0s. So, if they add 1 to 1, for example, the result is not 2 because computers do not know 2. The result of 1 + 1 is 10, which is the binary representation of 2. From this 10, the 0 is the result and 1 is used as carry.",
+      "viClean": "Hãy áp dụng cách này cho các số dài hơn một bit. Trong Hình 5.13, phía bên trái của ví dụ minh họa phép cộng thập phân truyền thống được thực hiện bằng tay trên giấy. Phía bên phải cho thấy cách máy tính thực hiện. Như chúng ta đã biết, máy tính chỉ sử dụng các chữ số 1 và 0. Vì vậy, chẳng hạn, khi cộng 1 với 1, kết quả không phải là 2, bởi máy tính không biết đến số 2. Kết quả của 1 + 1 là 10, tức biểu diễn nhị phân của số 2. Trong kết quả 10 này, 0 là kết quả và 1 được dùng làm số nhớ."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-5-3-3.vi.webp",
+      "number": "5.13",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hình này minh họa sự khác biệt giữa phép cộng truyền thống và phép tính trên máy tính. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "This illustrates the difference between traditional addition versus computer computation. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Hãy suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Vì sao dùng số nguyên?",
+      "subtitleEn": "Why Integers?",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00020-vn\" class=\"vn\">Một số thực được biểu diễn trên máy tính dưới dạng số dấu phẩy động độ chính xác đơn chiếm bốn byte. Một số nguyên cũng chiếm bốn byte. Tuy nhiên, phạm vi các số mà số dấu phẩy động có thể biểu diễn lớn hơn nhiều so với phạm vi của số nguyên.</p> <ul id=\"list-00007\"> <li class=\"vn\">Vậy tại sao ngay từ đầu chúng ta lại dùng số nguyên?</li> </ul> <p id=\"para-00022-vn\" class=\"vn\">Máy tính xử lý số dấu phẩy động chậm hơn nhiều vì phần cứng dành cho số dấu phẩy động phức tạp hơn nhiều so với phần cứng dành cho số nguyên. Do đó, thực hiện các phép tính bằng số nguyên sẽ giúp tăng tốc độ xử lý. Chúng ta cũng chỉ dùng số dấu phẩy động khi thực sự cần thiết.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00020\" class=\"eng\">A real number, represented on a computer as a single precision floating point, takes four bytes. An integer also takes four bytes. Yet, the range of numbers that a floating point can represent is much larger than the integer.</p> <ul id=\"list-00007\"> <li class=\"eng\">Why do we use an integer in the first place?</li> </ul> <p id=\"para-00022\" class=\"eng\">Computers are much slower dealing with floating points because the hardware for a floating point is much more complicated than the one for an integer, and it is better to make things faster by performing computations with an integer. We also only use floating points if it is an absolute need.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00020\" class=\"eng sub-en\">A real number, represented on a computer as a single precision floating point, takes four bytes. An integer also takes four bytes. Yet, the range of numbers that a floating point can represent is much larger than the integer.</p><p id=\"para-00020-vn\" class=\"vn sub-vi\">Một số thực được biểu diễn trên máy tính dưới dạng số dấu phẩy động độ chính xác đơn chiếm bốn byte. Một số nguyên cũng chiếm bốn byte. Tuy nhiên, phạm vi các số mà số dấu phẩy động có thể biểu diễn lớn hơn nhiều so với phạm vi của số nguyên.</p> <ul id=\"list-00007\"> <li class=\"eng sub-en\">Why do we use an integer in the first place?</li><li class=\"vn sub-vi\">Vậy tại sao ngay từ đầu chúng ta lại dùng số nguyên?</li> </ul> <p id=\"para-00022\" class=\"eng sub-en\">Computers are much slower dealing with floating points because the hardware for a floating point is much more complicated than the one for an integer, and it is better to make things faster by performing computations with an integer. We also only use floating points if it is an absolute need.</p><p id=\"para-00022-vn\" class=\"vn sub-vi\">Máy tính xử lý số dấu phẩy động chậm hơn nhiều vì phần cứng dành cho số dấu phẩy động phức tạp hơn nhiều so với phần cứng dành cho số nguyên. Do đó, thực hiện các phép tính bằng số nguyên sẽ giúp tăng tốc độ xử lý. Chúng ta cũng chỉ dùng số dấu phẩy động khi thực sự cần thiết.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A real number, represented on a computer as a single precision floating point, takes four bytes. An integer also takes four bytes. Yet, the range of numbers that a floating point can represent is much larger than the integer.",
+          "vi": "Một số thực được biểu diễn trên máy tính dưới dạng số dấu phẩy động độ chính xác đơn chiếm bốn byte. Một số nguyên cũng chiếm bốn byte. Tuy nhiên, phạm vi các số mà số dấu phẩy động có thể biểu diễn lớn hơn nhiều so với phạm vi của số nguyên.",
+          "enClean": "A real number, represented on a computer as a single precision floating point, takes four bytes. An integer also takes four bytes. Yet, the range of numbers that a floating point can represent is much larger than the integer.",
+          "viClean": "Một số thực được biểu diễn trên máy tính dưới dạng số dấu phẩy động độ chính xác đơn chiếm bốn byte. Một số nguyên cũng chiếm bốn byte. Tuy nhiên, phạm vi các số mà số dấu phẩy động có thể biểu diễn lớn hơn nhiều so với phạm vi của số nguyên."
+        },
+        {
+          "en": "Computers are much slower dealing with floating points because the hardware for a floating point is much more complicated than the one for an integer, and it is better to make things faster by performing computations with an integer. We also only use floating points if it is an absolute need.",
+          "vi": "Máy tính xử lý số dấu phẩy động chậm hơn nhiều vì phần cứng dành cho số dấu phẩy động phức tạp hơn nhiều so với phần cứng dành cho số nguyên. Do đó, thực hiện các phép tính bằng số nguyên sẽ giúp tăng tốc độ xử lý. Chúng ta cũng chỉ dùng số dấu phẩy động khi thực sự cần thiết.",
+          "enClean": "Computers are much slower dealing with floating points because the hardware for a floating point is much more complicated than the one for an integer, and it is better to make things faster by performing computations with an integer. We also only use floating points if it is an absolute need.",
+          "viClean": "Máy tính xử lý số dấu phẩy động chậm hơn nhiều vì phần cứng dành cho số dấu phẩy động phức tạp hơn nhiều so với phần cứng dành cho số nguyên. Do đó, thực hiện các phép tính bằng số nguyên sẽ giúp tăng tốc độ xử lý. Chúng ta cũng chỉ dùng số dấu phẩy động khi thực sự cần thiết."
+        }
+      ],
+      "items": [
+        {
+          "en": "Why do we use an integer in the first place?",
+          "vi": "Vậy tại sao ngay từ đầu chúng ta lại dùng số nguyên?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Character Representation",
+      "vi": "Biểu diễn ký tự",
+      "enClean": "Character Representation",
+      "viClean": "Biểu diễn ký tự"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "Remember that what is stored inside the computer is not only integers. If you look at a keyboard you see a bunch of characters, digits, and symbols and when you press a key, that symbol appears on the screen. But how do computers recognize these characters and deal with them?",
+      "vi": "Hãy nhớ rằng những gì được lưu trữ bên trong máy tính không chỉ là số nguyên. Khi nhìn vào bàn phím, bạn sẽ thấy nhiều ký tự, chữ số và ký hiệu; khi nhấn một phím, ký hiệu đó sẽ xuất hiện trên màn hình. Nhưng máy tính nhận biết và xử lý những ký tự này như thế nào?",
+      "enClean": "Remember that what is stored inside the computer is not only integers. If you look at a keyboard you see a bunch of characters, digits, and symbols and when you press a key, that symbol appears on the screen. But how do computers recognize these characters and deal with them?",
+      "viClean": "Hãy nhớ rằng những gì được lưu trữ bên trong máy tính không chỉ là số nguyên. Khi nhìn vào bàn phím, bạn sẽ thấy nhiều ký tự, chữ số và ký hiệu; khi nhấn một phím, ký hiệu đó sẽ xuất hiện trên màn hình. Nhưng máy tính nhận biết và xử lý những ký tự này như thế nào?"
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Each printable and non-printable character on the keyboard has a unit code or unique binary number. These codes are known as <span data-type=\"term\" id=\"term-00008\" group-by=\"A\">American Standard Code for Information Interchange (ASCII)</span>. Capital letters have different codes from lowercase letters. For example, “A” has a different code than “a.” Decimal digits also have their own code. The code is 7-bit length, which covers 128 characters. This encoding has been extended to 8 bits to encompass non-printable characters as well (i.e., characters on the keyboard that cannot be printed on the screen: can you guess them?). The reason to have standardized codes across all machines is to allow computers of different brands, specifications, and sizes to work together. This code was approved in 1963, before personal computers existed, and then revised in 1965, 1967, 1968, 1977, and 1986. Now, all computers use this code to represent the characters.",
+      "vi": "Mỗi ký tự có thể in và không thể in trên bàn phím đều có một mã riêng, tức một số nhị phân duy nhất. Các mã này được gọi là <span data-type=\"term\" id=\"term-00008\" group-by=\"A\">mã chuẩn của Mỹ cho trao đổi thông tin (ASCII)</span>. Chữ cái viết hoa có mã khác với chữ cái viết thường. Ví dụ, “A” có mã khác với “a”. Các chữ số thập phân cũng có mã riêng. Mã này có độ dài 7 bit, bao quát 128 ký tự. Mã hóa này đã được mở rộng lên 8 bit để bao gồm cả các ký tự không thể in (tức là những ký tự trên bàn phím không thể hiển thị trên màn hình; bạn có đoán được đó là những ký tự nào không?). Việc chuẩn hóa mã trên tất cả các máy nhằm cho phép máy tính thuộc các nhãn hiệu, cấu hình và kích thước khác nhau hoạt động cùng nhau. Mã này được phê chuẩn vào năm 1963, trước khi máy tính cá nhân ra đời, sau đó được sửa đổi vào các năm 1965, 1967, 1968, 1977 và 1986. Hiện nay, tất cả máy tính đều dùng mã này để biểu diễn ký tự.",
+      "enClean": "Each printable and non-printable character on the keyboard has a unit code or unique binary number. These codes are known as American Standard Code for Information Interchange (ASCII). Capital letters have different codes from lowercase letters. For example, “A” has a different code than “a.” Decimal digits also have their own code. The code is 7-bit length, which covers 128 characters. This encoding has been extended to 8 bits to encompass non-printable characters as well (i.e., characters on the keyboard that cannot be printed on the screen: can you guess them?). The reason to have standardized codes across all machines is to allow computers of different brands, specifications, and sizes to work together. This code was approved in 1963, before personal computers existed, and then revised in 1965, 1967, 1968, 1977, and 1986. Now, all computers use this code to represent the characters.",
+      "viClean": "Mỗi ký tự có thể in và không thể in trên bàn phím đều có một mã riêng, tức một số nhị phân duy nhất. Các mã này được gọi là mã chuẩn của Mỹ cho trao đổi thông tin (ASCII). Chữ cái viết hoa có mã khác với chữ cái viết thường. Ví dụ, “A” có mã khác với “a”. Các chữ số thập phân cũng có mã riêng. Mã này có độ dài 7 bit, bao quát 128 ký tự. Mã hóa này đã được mở rộng lên 8 bit để bao gồm cả các ký tự không thể in (tức là những ký tự trên bàn phím không thể hiển thị trên màn hình; bạn có đoán được đó là những ký tự nào không?). Việc chuẩn hóa mã trên tất cả các máy nhằm cho phép máy tính thuộc các nhãn hiệu, cấu hình và kích thước khác nhau hoạt động cùng nhau. Mã này được phê chuẩn vào năm 1963, trước khi máy tính cá nhân ra đời, sau đó được sửa đổi vào các năm 1965, 1967, 1968, 1977 và 1986. Hiện nay, tất cả máy tính đều dùng mã này để biểu diễn ký tự."
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "You may realize that 128 characters, or even 256 ones, cannot include all written languages which is why there are new encoding standards such as Universal Coded Character Set (UCS) and Unicode that encompass all written languages and incorporate ASCII as the first 128 codes, which is backward compatible, allowing for the integration with older legacy systems.",
+      "vi": "Bạn có thể nhận thấy rằng 128, thậm chí 256 ký tự, không thể bao quát tất cả các ngôn ngữ viết. Vì vậy, đã có những chuẩn mã hóa mới như Tập hợp ký tự mã hóa phổ quát (UCS) và Unicode, bao quát tất cả các ngôn ngữ viết và tích hợp ASCII làm 128 mã đầu tiên. Cách này tương thích ngược, cho phép tích hợp với các hệ thống cũ.",
+      "enClean": "You may realize that 128 characters, or even 256 ones, cannot include all written languages which is why there are new encoding standards such as Universal Coded Character Set (UCS) and Unicode that encompass all written languages and incorporate ASCII as the first 128 codes, which is backward compatible, allowing for the integration with older legacy systems.",
+      "viClean": "Bạn có thể nhận thấy rằng 128, thậm chí 256 ký tự, không thể bao quát tất cả các ngôn ngữ viết. Vì vậy, đã có những chuẩn mã hóa mới như Tập hợp ký tự mã hóa phổ quát (UCS) và Unicode, bao quát tất cả các ngôn ngữ viết và tích hợp ASCII làm 128 mã đầu tiên. Cách này tương thích ngược, cho phép tích hợp với các hệ thống cũ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Real Numbers (Floating Points)",
+      "vi": "Số thực (số dấu phẩy động)",
+      "enClean": "Real Numbers (Floating Points)",
+      "viClean": "Số thực (số dấu phẩy động)"
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "There is no computer worth its salt that cannot present and manipulate real numbers. A real number, such as 3,14, is also called a <span data-type=\"term\" id=\"term-00009\" group-by=\"f\">floating point number</span> because there is a decimal point somewhere in the middle. In most HLLs, a single precision floating point number requires four bytes of storage such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"i\">integers</span> (signed and unsigned).",
+      "vi": "Không có máy tính đúng nghĩa nào lại không thể biểu diễn và xử lý số thực. Một số thực, chẳng hạn như 3,14, còn được gọi là <span data-type=\"term\" id=\"term-00009\" group-by=\"f\">số dấu phẩy động</span> vì dấu thập phân nằm ở một vị trí nào đó giữa các chữ số. Trong hầu hết các ngôn ngữ lập trình bậc cao (HLL), một số dấu phẩy động độ chính xác đơn cần bốn byte bộ lưu trữ, tương tự như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"i\">số nguyên</span> (có dấu và không dấu).",
+      "enClean": "There is no computer worth its salt that cannot present and manipulate real numbers. A real number, such as 3,14, is also called a floating point number because there is a decimal point somewhere in the middle. In most HLLs, a single precision floating point number requires four bytes of storage such as integers (signed and unsigned).",
+      "viClean": "Không có máy tính đúng nghĩa nào lại không thể biểu diễn và xử lý số thực. Một số thực, chẳng hạn như 3,14, còn được gọi là số dấu phẩy động vì dấu thập phân nằm ở một vị trí nào đó giữa các chữ số. Trong hầu hết các ngôn ngữ lập trình bậc cao (HLL), một số dấu phẩy động độ chính xác đơn cần bốn byte bộ lưu trữ, tương tự như số nguyên (có dấu và không dấu)."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Let us start with an easy question: if given a binary floating-point number, for example 1010,010101, how do we get the decimal equivalent? <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.14\">Figure 5.14</a> illustrates how fractional binary numbers are represented. We use the same technique as getting the decimal equivalent of an unsigned integer. The only difference is that the digits at the right, after the floating point, have negative ranks starting from –1. If we have a number such as 11,111, the rank of the first digit after the floating point is –1, the following one is –2, and the leftmost one is –3. The digits at the left of the floating point have the usual rank that starts from 0. Therefore, the decimal equivalent of 11,111 = 2<sup>1</sup> + 2<sup>0</sup> + 2<sup>–1</sup> + 2<sup>–2</sup> + 2<sup>–3</sup> = 2 + 1 + 0,5 + 0,25 + 0,125 = 3,875.",
+      "vi": "Hãy bắt đầu bằng một câu hỏi đơn giản: nếu cho một số dấu phẩy động nhị phân, chẳng hạn 1010,010101, làm thế nào để chuyển số đó sang dạng thập phân? <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.14\">Hình 5.14</a> minh họa cách biểu diễn các số nhị phân có phần thập phân. Ta sử dụng cùng kỹ thuật như khi chuyển số nguyên không dấu sang dạng thập phân. Điểm khác biệt duy nhất là các chữ số ở bên phải dấu phẩy động có thứ hạng âm, bắt đầu từ –1. Với số 11,111, chữ số đầu tiên sau dấu phẩy động có thứ hạng –1, chữ số tiếp theo có thứ hạng –2, còn chữ số ngoài cùng bên trái có thứ hạng –3. Các chữ số ở bên trái dấu phẩy động có thứ hạng thông thường, bắt đầu từ 0. Do đó, giá trị thập phân tương đương của 11,111 = 2<sup>1</sup> + 2<sup>0</sup> + 2<sup>–1</sup> + 2<sup>–2</sup> + 2<sup>–3</sup> = 2 + 1 + 0,5 + 0,25 + 0,125 = 3,875.",
+      "enClean": "Let us start with an easy question: if given a binary floating-point number, for example 1010,010101, how do we get the decimal equivalent? Figure 5.14 illustrates how fractional binary numbers are represented. We use the same technique as getting the decimal equivalent of an unsigned integer. The only difference is that the digits at the right, after the floating point, have negative ranks starting from –1. If we have a number such as 11,111, the rank of the first digit after the floating point is –1, the following one is –2, and the leftmost one is –3. The digits at the left of the floating point have the usual rank that starts from 0. Therefore, the decimal equivalent of 11,111 = 21 + 20 + 2–1 + 2–2 + 2–3 = 2 + 1 + 0,5 + 0,25 + 0,125 = 3,875.",
+      "viClean": "Hãy bắt đầu bằng một câu hỏi đơn giản: nếu cho một số dấu phẩy động nhị phân, chẳng hạn 1010,010101, làm thế nào để chuyển số đó sang dạng thập phân? Hình 5.14 minh họa cách biểu diễn các số nhị phân có phần thập phân. Ta sử dụng cùng kỹ thuật như khi chuyển số nguyên không dấu sang dạng thập phân. Điểm khác biệt duy nhất là các chữ số ở bên phải dấu phẩy động có thứ hạng âm, bắt đầu từ –1. Với số 11,111, chữ số đầu tiên sau dấu phẩy động có thứ hạng –1, chữ số tiếp theo có thứ hạng –2, còn chữ số ngoài cùng bên trái có thứ hạng –3. Các chữ số ở bên trái dấu phẩy động có thứ hạng thông thường, bắt đầu từ 0. Do đó, giá trị thập phân tương đương của 11,111 = 21 + 20 + 2–1 + 2–2 + 2–3 = 2 + 1 + 0,5 + 0,25 + 0,125 = 3,875."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-5-3-4.vi.webp",
+      "number": "5.14",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Số dấu phẩy động vẫn sử dụng cơ số 2, nhưng số mũ ở bên phải dấu thập phân là số âm. (ghi công: Bản quyền Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Floating point uses the same base 2, but after the decimal point the exponent is negative. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00028-vn\" class=\"vn\">Cách tốt nhất để hiểu rõ cách chuyển các số sang dạng nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để <a href=\"https://openstax.org/r/76FloatPoBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from floating point to binary and vice versa\">chuyển đổi bất kỳ số nào từ dạng số dấu phẩy động sang dạng nhị phân và ngược lại</a>, đồng thời tìm hiểu thêm về cách thực hiện thủ công.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00028\" class=\"eng\">The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to <a href=\"https://openstax.org/r/76FloatPoBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from floating point to binary and vice versa\">convert any number from floating point to binary and vice versa</a> and to read more about how to do it manually.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00028\" class=\"eng sub-en\">The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to <a href=\"https://openstax.org/r/76FloatPoBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from floating point to binary and vice versa\">convert any number from floating point to binary and vice versa</a> and to read more about how to do it manually.</p><p id=\"para-00028-vn\" class=\"vn sub-vi\">Cách tốt nhất để hiểu rõ cách chuyển các số sang dạng nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để <a href=\"https://openstax.org/r/76FloatPoBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from floating point to binary and vice versa\">chuyển đổi bất kỳ số nào từ dạng số dấu phẩy động sang dạng nhị phân và ngược lại</a>, đồng thời tìm hiểu thêm về cách thực hiện thủ công.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to <a href=\"https://openstax.org/r/76FloatPoBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from floating point to binary and vice versa\">convert any number from floating point to binary and vice versa</a> and to read more about how to do it manually.",
+          "vi": "Cách tốt nhất để hiểu rõ cách chuyển các số sang dạng nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để <a href=\"https://openstax.org/r/76FloatPoBinary\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to convert any number from floating point to binary and vice versa\">chuyển đổi bất kỳ số nào từ dạng số dấu phẩy động sang dạng nhị phân và ngược lại</a>, đồng thời tìm hiểu thêm về cách thực hiện thủ công.",
+          "enClean": "The best way to get a clear view of how numbers are translated to binary so that computers can deal with them is to see the process in action. Visit this site to convert any number from floating point to binary and vice versa and to read more about how to do it manually.",
+          "viClean": "Cách tốt nhất để hiểu rõ cách chuyển các số sang dạng nhị phân để máy tính có thể xử lý là quan sát quá trình này diễn ra. Truy cập trang web này để chuyển đổi bất kỳ số nào từ dạng số dấu phẩy động sang dạng nhị phân và ngược lại, đồng thời tìm hiểu thêm về cách thực hiện thủ công."
+        }
+      ]
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "But how do we store numbers like 11,111 inside the computer memory or register? The hard part is the position of the floating point itself because it is not known beforehand and can change during computations, which makes it very hard to decide how many bits to reserve for the digits at the right of the floating point and the digits at the left of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"f\">floating point</span>s. If we try to make it a fixed number, say 16 bits and 16 bits, we do not get good precision. Going back to the mathematical representation of decimal floating point numbers, you may recall that we can move the floating point to the left or to the right and keep the final value unchanged by multiplying by 10 to some power. For example, 1,875 is the same as 18,75 × 10<sup>–1</sup>, <sup><!-- no-selfclose --></sup>which is the same as 1875 × 10<sup>–3</sup>, which is the same as 0,1875 × 10, and so on. In binary, we can do the same by multiplying by 2 to the power of something. The number 11,111 is the same as 111,11 × 2<sup>–1</sup> and so on. In fact, we can express any floating point binary number in the form 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>. Except for special cases, such as 0, expressing any binary number in this format requires storing three pieces of information:",
+      "vi": "Nhưng làm thế nào để lưu các số như 11,111 trong bộ nhớ hoặc thanh ghi của máy tính? Khó khăn nằm ở vị trí của dấu phẩy động, vì vị trí này không được biết trước và có thể thay đổi trong quá trình tính toán. Điều đó khiến việc quyết định cần dành bao nhiêu bit cho các chữ số bên phải và bên trái dấu phẩy động trở nên rất khó. Nếu ta cố định số bit, chẳng hạn 16 bit cho mỗi phía, độ chính xác sẽ không cao. Trở lại cách biểu diễn toán học của số thập phân dấu phẩy động, có thể bạn nhớ rằng ta có thể dịch dấu phẩy động sang trái hoặc sang phải mà vẫn giữ nguyên giá trị cuối cùng bằng cách nhân với 10 lũy thừa nào đó. Chẳng hạn, 1,875 bằng 18,75 × 10<sup>–1</sup>, <sup><!-- no-selfclose --></sup>cũng bằng 1875 × 10<sup>–3</sup>, và cũng bằng 0,1875 × 10, v.v. Trong hệ nhị phân, ta có thể làm tương tự bằng cách nhân với 2 lũy thừa nào đó. Số 11,111 bằng 111,11 × 2<sup>–1</sup>, v.v. Trên thực tế, ta có thể biểu diễn mọi số nhị phân dấu phẩy động dưới dạng 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>. Ngoại trừ một số trường hợp đặc biệt như 0, để biểu diễn một số nhị phân theo dạng này cần lưu trữ ba thông tin:",
+      "enClean": "But how do we store numbers like 11,111 inside the computer memory or register? The hard part is the position of the floating point itself because it is not known beforehand and can change during computations, which makes it very hard to decide how many bits to reserve for the digits at the right of the floating point and the digits at the left of the floating points. If we try to make it a fixed number, say 16 bits and 16 bits, we do not get good precision. Going back to the mathematical representation of decimal floating point numbers, you may recall that we can move the floating point to the left or to the right and keep the final value unchanged by multiplying by 10 to some power. For example, 1,875 is the same as 18,75 × 10–1, which is the same as 1875 × 10–3, which is the same as 0,1875 × 10, and so on. In binary, we can do the same by multiplying by 2 to the power of something. The number 11,111 is the same as 111,11 × 2–1 and so on. In fact, we can express any floating point binary number in the form 1.xxxx × 2y. Except for special cases, such as 0, expressing any binary number in this format requires storing three pieces of information:",
+      "viClean": "Nhưng làm thế nào để lưu các số như 11,111 trong bộ nhớ hoặc thanh ghi của máy tính? Khó khăn nằm ở vị trí của dấu phẩy động, vì vị trí này không được biết trước và có thể thay đổi trong quá trình tính toán. Điều đó khiến việc quyết định cần dành bao nhiêu bit cho các chữ số bên phải và bên trái dấu phẩy động trở nên rất khó. Nếu ta cố định số bit, chẳng hạn 16 bit cho mỗi phía, độ chính xác sẽ không cao. Trở lại cách biểu diễn toán học của số thập phân dấu phẩy động, có thể bạn nhớ rằng ta có thể dịch dấu phẩy động sang trái hoặc sang phải mà vẫn giữ nguyên giá trị cuối cùng bằng cách nhân với 10 lũy thừa nào đó. Chẳng hạn, 1,875 bằng 18,75 × 10–1, cũng bằng 1875 × 10–3, và cũng bằng 0,1875 × 10, v.v. Trong hệ nhị phân, ta có thể làm tương tự bằng cách nhân với 2 lũy thừa nào đó. Số 11,111 bằng 111,11 × 2–1, v.v. Trên thực tế, ta có thể biểu diễn mọi số nhị phân dấu phẩy động dưới dạng 1.xxxx × 2y. Ngoại trừ một số trường hợp đặc biệt như 0, để biểu diễn một số nhị phân theo dạng này cần lưu trữ ba thông tin:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Bit dấu cho biết toàn bộ số là số dương (bit dấu bằng 0) hay số âm (bit dấu bằng 1)</li> <li class=\"vn\">Số mũ (giá trị <em data-effect=\"italics\">y</em> trong 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li> <li class=\"vn\">Phần phân số (giá trị xxxx trong 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">The sign bit specifying if the whole number is positive (sign bit of 0) or negative (sign bit of 1)</li> <li class=\"eng\">The exponent (the <em data-effect=\"italics\">y</em> in 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li> <li class=\"eng\">The fraction (the xxxx in 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The sign bit specifying if the whole number is positive (sign bit of 0) or negative (sign bit of 1)</li><li class=\"vn sub-vi\">Bit dấu cho biết toàn bộ số là số dương (bit dấu bằng 0) hay số âm (bit dấu bằng 1)</li> <li class=\"eng sub-en\">The exponent (the <em data-effect=\"italics\">y</em> in 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li><li class=\"vn sub-vi\">Số mũ (giá trị <em data-effect=\"italics\">y</em> trong 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li> <li class=\"eng sub-en\">The fraction (the xxxx in 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li><li class=\"vn sub-vi\">Phần phân số (giá trị xxxx trong 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li> </ul>",
+      "items": [
+        {
+          "en": "The sign bit specifying if the whole number is positive (sign bit of 0) or negative (sign bit of 1)",
+          "vi": "Bit dấu cho biết toàn bộ số là số dương (bit dấu bằng 0) hay số âm (bit dấu bằng 1)"
+        },
+        {
+          "en": "The exponent (the y in 1.xxxx × 2y)",
+          "vi": "Số mũ (giá trị y trong 1.xxxx × 2y)"
+        },
+        {
+          "en": "The fraction (the xxxx in 1.xxxx × 2y)",
+          "vi": "Phần phân số (giá trị xxxx trong 1.xxxx × 2y)"
+        }
+      ]
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "Note we don’t need to store the “1.” because we know that it exists except for some special cases. And this is why one of the names of the floating point format is “the hidden 1 technique.” If we are talking about single precision floating point, it takes 4 bytes (32 bits) and the format is shown in <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.15\">Figure 5.15</a>. One bit is needed for the sign, 8 bits for the exponent, and the rest (32 bits) for the fraction. This format is called <span data-type=\"term\" id=\"term-00012\" group-by=\"I\">IEEE 754</span> format, developed by the Institute of Electrical and Electronics Engineers (IEEE). It is the standard format used by almost all computers that support floating points with very few exceptions.",
+      "vi": "Lưu ý rằng ta không cần lưu trữ “1.” vì biết rằng phần này luôn tồn tại, ngoại trừ một số trường hợp đặc biệt. Đây là lý do một trong những tên gọi của định dạng số dấu phẩy động là “kỹ thuật số 1 ẩn”. Số dấu phẩy động độ chính xác đơn chiếm 4 byte (32 bit), với định dạng được trình bày trong <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.15\">Hình 5.15</a>. Một bit được dùng cho dấu, 8 bit cho số mũ và số bit còn lại (32 bit) cho phần phân số. Định dạng này được gọi là định dạng <span data-type=\"term\" id=\"term-00012\" group-by=\"I\">IEEE 754</span>, do Viện Kỹ sư Điện và Điện tử (IEEE) phát triển. Đây là định dạng tiêu chuẩn được hầu hết máy tính hỗ trợ số dấu phẩy động sử dụng, chỉ có rất ít ngoại lệ.",
+      "enClean": "Note we don’t need to store the “1.” because we know that it exists except for some special cases. And this is why one of the names of the floating point format is “the hidden 1 technique.” If we are talking about single precision floating point, it takes 4 bytes (32 bits) and the format is shown in Figure 5.15. One bit is needed for the sign, 8 bits for the exponent, and the rest (32 bits) for the fraction. This format is called IEEE 754 format, developed by the Institute of Electrical and Electronics Engineers (IEEE). It is the standard format used by almost all computers that support floating points with very few exceptions.",
+      "viClean": "Lưu ý rằng ta không cần lưu trữ “1.” vì biết rằng phần này luôn tồn tại, ngoại trừ một số trường hợp đặc biệt. Đây là lý do một trong những tên gọi của định dạng số dấu phẩy động là “kỹ thuật số 1 ẩn”. Số dấu phẩy động độ chính xác đơn chiếm 4 byte (32 bit), với định dạng được trình bày trong Hình 5.15. Một bit được dùng cho dấu, 8 bit cho số mũ và số bit còn lại (32 bit) cho phần phân số. Định dạng này được gọi là định dạng IEEE 754, do Viện Kỹ sư Điện và Điện tử (IEEE) phát triển. Đây là định dạng tiêu chuẩn được hầu hết máy tính hỗ trợ số dấu phẩy động sử dụng, chỉ có rất ít ngoại lệ."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-5-3-5.vi.webp",
+      "number": "5.15",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "IEEE 754 là tiêu chuẩn được phần lớn máy tính lựa chọn để biểu diễn số dấu phẩy động. (ghi công: Bản quyền Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "IEEE 754 is the standard of choice in most machines to present floating points. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "There is one piece of complexity regarding the exponent—the sign bit is responsible for the sign of the whole number. But, what about the exponent? We need to be able to have positive and negative exponents. If we use the two’s complement format for the exponent, the whole floating point format is overly complicated. The hardware that deals with floating point operations is very complicated and much slower than the one dealing with integers, and we do not want to make it even more complicated. The solution is to shift the range of the numbers presented by the 8 bits of the exponent. What does that mean? With 8 bits, we can present numbers from 0 to 256. What if we subtract 127 from each number? That is, you read the 8 bits, get the decimal equivalent (same way as an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"u\">unsigned integer</span>), then subtract 127. The result will be the range that can be presented is now from –127 to +128. You get the idea.",
+      "vi": "Có một điểm làm tăng độ phức tạp liên quan đến số mũ: bit dấu quyết định dấu của toàn bộ số. Nhưng còn số mũ thì sao? Ta cần biểu diễn được số mũ dương và âm. Nếu dùng định dạng bù hai cho số mũ, toàn bộ định dạng số dấu phẩy động sẽ trở nên quá phức tạp. Phần cứng xử lý các phép toán dấu phẩy động vốn đã rất phức tạp và chậm hơn nhiều so với phần cứng xử lý số nguyên; ta không muốn làm cho nó phức tạp hơn nữa. Giải pháp là dịch chuyển phạm vi các số được biểu diễn bằng 8 bit của số mũ. Điều đó có nghĩa là gì? Với 8 bit, ta có thể biểu diễn các số từ 0 đến 256. Nếu trừ 127 khỏi mỗi số thì sao? Nghĩa là, ta đọc 8 bit, lấy giá trị thập phân tương ứng (theo cách tương tự như với một <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"u\">số nguyên không dấu</span>), rồi trừ 127. Khi đó, phạm vi giá trị có thể biểu diễn sẽ là từ –127 đến +128. Bạn đã hiểu ý tưởng.",
+      "enClean": "There is one piece of complexity regarding the exponent—the sign bit is responsible for the sign of the whole number. But, what about the exponent? We need to be able to have positive and negative exponents. If we use the two’s complement format for the exponent, the whole floating point format is overly complicated. The hardware that deals with floating point operations is very complicated and much slower than the one dealing with integers, and we do not want to make it even more complicated. The solution is to shift the range of the numbers presented by the 8 bits of the exponent. What does that mean? With 8 bits, we can present numbers from 0 to 256. What if we subtract 127 from each number? That is, you read the 8 bits, get the decimal equivalent (same way as an unsigned integer), then subtract 127. The result will be the range that can be presented is now from –127 to +128. You get the idea.",
+      "viClean": "Có một điểm làm tăng độ phức tạp liên quan đến số mũ: bit dấu quyết định dấu của toàn bộ số. Nhưng còn số mũ thì sao? Ta cần biểu diễn được số mũ dương và âm. Nếu dùng định dạng bù hai cho số mũ, toàn bộ định dạng số dấu phẩy động sẽ trở nên quá phức tạp. Phần cứng xử lý các phép toán dấu phẩy động vốn đã rất phức tạp và chậm hơn nhiều so với phần cứng xử lý số nguyên; ta không muốn làm cho nó phức tạp hơn nữa. Giải pháp là dịch chuyển phạm vi các số được biểu diễn bằng 8 bit của số mũ. Điều đó có nghĩa là gì? Với 8 bit, ta có thể biểu diễn các số từ 0 đến 256. Nếu trừ 127 khỏi mỗi số thì sao? Nghĩa là, ta đọc 8 bit, lấy giá trị thập phân tương ứng (theo cách tương tự như với một số nguyên không dấu), rồi trừ 127. Khi đó, phạm vi giá trị có thể biểu diễn sẽ là từ –127 đến +128. Bạn đã hiểu ý tưởng."
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "Another name for the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"I\">IEEE 754</span> format is “excess 127.” Note that 127 is for the single precision. For double precision that takes 64 bits, we subtract 1023, which is roughly half the range. The double precision is shown at the bottom of <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.15\">Figure 5.15</a>. Let us see an example. What is the decimal equivalent of 10111011010110000…0?",
+      "vi": "Một tên gọi khác của định dạng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"I\">chuẩn IEEE 754</span> là “dư 127”. Lưu ý rằng 127 là giá trị dùng cho độ chính xác đơn. Với độ chính xác kép, sử dụng 64 bit, ta trừ 1023, xấp xỉ một nửa phạm vi. Định dạng độ chính xác kép được trình bày ở cuối <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.15\">Hình 5.15</a>. Hãy xem một ví dụ. Giá trị thập phân tương ứng với 10111011010110000…0 là bao nhiêu?",
+      "enClean": "Another name for the IEEE 754 format is “excess 127.” Note that 127 is for the single precision. For double precision that takes 64 bits, we subtract 1023, which is roughly half the range. The double precision is shown at the bottom of Figure 5.15. Let us see an example. What is the decimal equivalent of 10111011010110000…0?",
+      "viClean": "Một tên gọi khác của định dạng chuẩn IEEE 754 là “dư 127”. Lưu ý rằng 127 là giá trị dùng cho độ chính xác đơn. Với độ chính xác kép, sử dụng 64 bit, ta trừ 1023, xấp xỉ một nửa phạm vi. Định dạng độ chính xác kép được trình bày ở cuối Hình 5.15. Hãy xem một ví dụ. Giá trị thập phân tương ứng với 10111011010110000…0 là bao nhiêu?"
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"vn\">Trước tiên, hãy chia số này thành ba thành phần chính: dấu, số mũ và phần phân số. Ta có: <strong>1</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>01110110</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>10110000…0</strong>.</li> <li class=\"vn\">Bit dấu bằng 1, vì vậy toàn bộ số là số âm.</li> <li class=\"vn\">Số mũ = 01110110. Giá trị thập phân tương ứng là 118. Ta trừ 127, do đó số mũ là: 118 – 127 = –9.</li> <li class=\"vn\">Phần còn lại là phần phân số, nhưng ta cần thêm số 1 ẩn. Vì vậy, 1011000…0 trở thành 1,1011, có giá trị thập phân là 1 + 2<sup>–1</sup> + 2<sup>–3</sup> + 2<sup>–4</sup> = 1,6875.</li> <li class=\"vn\">Do đó, toàn bộ số = –1,6875 × 2<sup>–9</sup>.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng\">First, let us divide it into its three main components: sign, exponent, and fraction. This makes it: <strong>1</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>01110110</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>10110000…0</strong>.</li> <li class=\"eng\">Sign bit is 1, so the whole number is negative.</li> <li class=\"eng\">Exponent = 01110110. Its decimal equivalent is 118. We subtract 127. This makes the exponent: 118 – 127 = –9.</li> <li class=\"eng\">The rest is the fraction, but we need to add the hidden one, so 1011000…0 becomes 1,1011, which has a decimal equivalent of 1 + 2<sup>–1</sup> + 2<sup>–3</sup> + 2<sup>–4</sup> = 1,6875.</li> <li class=\"eng\">This makes the whole number = –1,6875 × 2<sup>–9</sup>.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng sub-en\">First, let us divide it into its three main components: sign, exponent, and fraction. This makes it: <strong>1</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>01110110</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>10110000…0</strong>.</li><li class=\"vn sub-vi\">Trước tiên, hãy chia số này thành ba thành phần chính: dấu, số mũ và phần phân số. Ta có: <strong>1</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>01110110</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>10110000…0</strong>.</li> <li class=\"eng sub-en\">Sign bit is 1, so the whole number is negative.</li><li class=\"vn sub-vi\">Bit dấu bằng 1, vì vậy toàn bộ số là số âm.</li> <li class=\"eng sub-en\">Exponent = 01110110. Its decimal equivalent is 118. We subtract 127. This makes the exponent: 118 – 127 = –9.</li><li class=\"vn sub-vi\">Số mũ = 01110110. Giá trị thập phân tương ứng là 118. Ta trừ 127, do đó số mũ là: 118 – 127 = –9.</li> <li class=\"eng sub-en\">The rest is the fraction, but we need to add the hidden one, so 1011000…0 becomes 1,1011, which has a decimal equivalent of 1 + 2<sup>–1</sup> + 2<sup>–3</sup> + 2<sup>–4</sup> = 1,6875.</li><li class=\"vn sub-vi\">Phần còn lại là phần phân số, nhưng ta cần thêm số 1 ẩn. Vì vậy, 1011000…0 trở thành 1,1011, có giá trị thập phân là 1 + 2<sup>–1</sup> + 2<sup>–3</sup> + 2<sup>–4</sup> = 1,6875.</li> <li class=\"eng sub-en\">This makes the whole number = –1,6875 × 2<sup>–9</sup>.</li><li class=\"vn sub-vi\">Do đó, toàn bộ số = –1,6875 × 2<sup>–9</sup>.</li> </ul>",
+      "items": [
+        {
+          "en": "First, let us divide it into its three main components: sign, exponent, and fraction. This makes it: 1 01110110 10110000…0.",
+          "vi": "Trước tiên, hãy chia số này thành ba thành phần chính: dấu, số mũ và phần phân số. Ta có: 1 01110110 10110000…0."
+        },
+        {
+          "en": "Sign bit is 1, so the whole number is negative.",
+          "vi": "Bit dấu bằng 1, vì vậy toàn bộ số là số âm."
+        },
+        {
+          "en": "Exponent = 01110110. Its decimal equivalent is 118. We subtract 127. This makes the exponent: 118 – 127 = –9.",
+          "vi": "Số mũ = 01110110. Giá trị thập phân tương ứng là 118. Ta trừ 127, do đó số mũ là: 118 – 127 = –9."
+        },
+        {
+          "en": "The rest is the fraction, but we need to add the hidden one, so 1011000…0 becomes 1,1011, which has a decimal equivalent of 1 + 2–1 + 2–3 + 2–4 = 1,6875.",
+          "vi": "Phần còn lại là phần phân số, nhưng ta cần thêm số 1 ẩn. Vì vậy, 1011000…0 trở thành 1,1011, có giá trị thập phân là 1 + 2–1 + 2–3 + 2–4 = 1,6875."
+        },
+        {
+          "en": "This makes the whole number = –1,6875 × 2–9.",
+          "vi": "Do đó, toàn bộ số = –1,6875 × 2–9."
+        }
+      ]
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "Before we finish our discussion about floating points, there is the question of 0. How to present the 0? Even if we make all bits 0, the hidden 1 makes the final value a non-zero one. How can we deal with this problem? The representation approach that we have learned so far is called the normalized encoding of the IEEE 754 format. This is used if the exponent is non-zero and is not 11111111. If the exponent is 0 (i.e., 00000000) we are in denormalized encoding (also called subnormal). When we are in this special case, there are some differences in the translation to decimal:",
+      "vi": "Trước khi kết thúc phần thảo luận về số dấu phẩy động, ta cần xét đến số 0. Làm thế nào để biểu diễn số 0? Ngay cả khi đặt tất cả các bit bằng 0, số 1 ẩn vẫn khiến giá trị cuối cùng khác 0. Ta có thể giải quyết vấn đề này như thế nào? Cách biểu diễn mà ta đã tìm hiểu đến nay được gọi là mã hóa chuẩn hóa của định dạng IEEE 754. Cách này được dùng khi số mũ khác 0 và không phải là 11111111. Nếu số mũ bằng 0 (tức là 00000000), ta dùng mã hóa phi chuẩn hóa (còn gọi là mã hóa dưới chuẩn). Trong trường hợp đặc biệt này, cách dịch sang số thập phân có một số điểm khác biệt:",
+      "enClean": "Before we finish our discussion about floating points, there is the question of 0. How to present the 0? Even if we make all bits 0, the hidden 1 makes the final value a non-zero one. How can we deal with this problem? The representation approach that we have learned so far is called the normalized encoding of the IEEE 754 format. This is used if the exponent is non-zero and is not 11111111. If the exponent is 0 (i.e., 00000000) we are in denormalized encoding (also called subnormal). When we are in this special case, there are some differences in the translation to decimal:",
+      "viClean": "Trước khi kết thúc phần thảo luận về số dấu phẩy động, ta cần xét đến số 0. Làm thế nào để biểu diễn số 0? Ngay cả khi đặt tất cả các bit bằng 0, số 1 ẩn vẫn khiến giá trị cuối cùng khác 0. Ta có thể giải quyết vấn đề này như thế nào? Cách biểu diễn mà ta đã tìm hiểu đến nay được gọi là mã hóa chuẩn hóa của định dạng IEEE 754. Cách này được dùng khi số mũ khác 0 và không phải là 11111111. Nếu số mũ bằng 0 (tức là 00000000), ta dùng mã hóa phi chuẩn hóa (còn gọi là mã hóa dưới chuẩn). Trong trường hợp đặc biệt này, cách dịch sang số thập phân có một số điểm khác biệt:"
+    },
+    {
+      "id": "list-00005",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00005\" class=\"reader-content-list\"> <li class=\"vn\">Số mũ được tính bằng 1 trừ độ lệch, thay vì 0 trừ độ lệch. Độ lệch là 127 đối với độ chính xác đơn và 1023 đối với độ chính xác kép.</li> <li class=\"vn\">Không có số 1 ẩn, vì vậy phần phân số có dạng 0.xxxx (23 bit của phần phân số trong độ chính xác đơn), thay vì 1.xxxx….</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00005\" class=\"reader-content-list\"> <li class=\"eng\">The exponent is 1-bias instead of 0-bias. The bias is 127 in single precision and 1023 in double precision.</li> <li class=\"eng\">There is no hidden 1, so the fraction part is 0.xxxx (the 23 bits in the fraction in single precision) instead of 1.xxxx….</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00005\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The exponent is 1-bias instead of 0-bias. The bias is 127 in single precision and 1023 in double precision.</li><li class=\"vn sub-vi\">Số mũ được tính bằng 1 trừ độ lệch, thay vì 0 trừ độ lệch. Độ lệch là 127 đối với độ chính xác đơn và 1023 đối với độ chính xác kép.</li> <li class=\"eng sub-en\">There is no hidden 1, so the fraction part is 0.xxxx (the 23 bits in the fraction in single precision) instead of 1.xxxx….</li><li class=\"vn sub-vi\">Không có số 1 ẩn, vì vậy phần phân số có dạng 0.xxxx (23 bit của phần phân số trong độ chính xác đơn), thay vì 1.xxxx….</li> </ul>",
+      "items": [
+        {
+          "en": "The exponent is 1-bias instead of 0-bias. The bias is 127 in single precision and 1023 in double precision.",
+          "vi": "Số mũ được tính bằng 1 trừ độ lệch, thay vì 0 trừ độ lệch. Độ lệch là 127 đối với độ chính xác đơn và 1023 đối với độ chính xác kép."
+        },
+        {
+          "en": "There is no hidden 1, so the fraction part is 0.xxxx (the 23 bits in the fraction in single precision) instead of 1.xxxx….",
+          "vi": "Không có số 1 ẩn, vì vậy phần phân số có dạng 0.xxxx (23 bit của phần phân số trong độ chính xác đơn), thay vì 1.xxxx…."
+        }
+      ]
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "With these exceptions, we cannot present the 0 (but setting all 32 bits to 0) but can present very small numbers.",
+      "vi": "Với các điểm khác biệt này, ta có thể biểu diễn số 0 (bằng cách đặt cả 32 bit thành 0) và cả các số rất nhỏ.",
+      "enClean": "With these exceptions, we cannot present the 0 (but setting all 32 bits to 0) but can present very small numbers.",
+      "viClean": "Với các điểm khác biệt này, ta có thể biểu diễn số 0 (bằng cách đặt cả 32 bit thành 0) và cả các số rất nhỏ."
+    },
+    {
+      "id": "para-00035",
+      "type": "paragraph",
+      "en": "The case where the exponent is all 1s is called “special values encoding.” If the exponent is all 1s and the fraction is all 0s, it represents infinity. If the exponent is all 1s and the fraction is non-zero, this is called NaN (Not a Number) and raises an exception. This happens when there is a bug in your program that does a division by 0 or the square root of –1, for example.",
+      "vi": "Trường hợp số mũ gồm toàn các bit 1 được gọi là “mã hóa giá trị đặc biệt”. Nếu số mũ gồm toàn các bit 1 và phần phân số gồm toàn các bit 0, giá trị đó biểu diễn vô cực. Nếu số mũ gồm toàn các bit 1 và phần phân số khác 0, giá trị đó được gọi là NaN (không phải là số) và gây ra một ngoại lệ. Điều này xảy ra khi chương trình của bạn có lỗi phần mềm, chẳng hạn như thực hiện phép chia cho 0 hoặc tính căn bậc hai của –1.",
+      "enClean": "The case where the exponent is all 1s is called “special values encoding.” If the exponent is all 1s and the fraction is all 0s, it represents infinity. If the exponent is all 1s and the fraction is non-zero, this is called NaN (Not a Number) and raises an exception. This happens when there is a bug in your program that does a division by 0 or the square root of –1, for example.",
+      "viClean": "Trường hợp số mũ gồm toàn các bit 1 được gọi là “mã hóa giá trị đặc biệt”. Nếu số mũ gồm toàn các bit 1 và phần phân số gồm toàn các bit 0, giá trị đó biểu diễn vô cực. Nếu số mũ gồm toàn các bit 1 và phần phân số khác 0, giá trị đó được gọi là NaN (không phải là số) và gây ra một ngoại lệ. Điều này xảy ra khi chương trình của bạn có lỗi phần mềm, chẳng hạn như thực hiện phép chia cho 0 hoặc tính căn bậc hai của –1."
+    }
+  ]
+}

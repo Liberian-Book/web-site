@@ -1,0 +1,487 @@
+{
+  "slug": "14-6-use-of-r-statistical-analysis-tool-for-regression-analysis",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-14",
+  "titleVi": "14.6 Sử dụng công cụ phân tích thống kê R để phân tích hồi quy",
+  "totalBlocks": 37,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Use of R Statistical Analysis Tool for Regression Analysis</span>",
+      "vi": "<span class=\"os-number\">14.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Sử dụng công cụ phân tích thống kê R để phân tích hồi quy</span>",
+      "enClean": "14.6 Use of R Statistical Analysis Tool for Regression Analysis",
+      "viClean": "14.6 Sử dụng công cụ phân tích thống kê R để phân tích hồi quy"
+    },
+    {
+      "id": "page_ca98fc45-b624-4f66-9fe9-8a599fe55876_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Use of R Statistical Analysis Tool for Regression Analysis</span>",
+      "vi": "<span class=\"os-number\">14.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sử dụng công cụ phân tích thống kê R để phân tích hồi quy</span>",
+      "enClean": "14.6 Use of R Statistical Analysis Tool for Regression Analysis",
+      "viClean": "14.6 Sử dụng công cụ phân tích thống kê R để phân tích hồi quy"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Generate correlation coefficients using the R statistical tool.",
+          "vi": "Tính hệ số tương quan bằng công cụ thống kê R."
+        },
+        {
+          "en": "Generate linear regression models using the R statistical tool.",
+          "vi": "Tạo mô hình hồi quy tuyến tính bằng công cụ thống kê R."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Generate Correlation Coefficients Using the R Statistical Tool",
+      "vi": "Tính hệ số tương quan bằng công cụ thống kê R",
+      "enClean": "Generate Correlation Coefficients Using the R Statistical Tool",
+      "viClean": "Tính hệ số tương quan bằng công cụ thống kê R"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"R\">R</span> is an open-source statistical analysis tool that is widely used in the finance industry. R is available as a free program and provides an integrated suite of functions for data analysis, graphing, and statistical programming. R provides many functions and capabilities for regression analysis.",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"R\">R</span> là công cụ phân tích thống kê mã nguồn mở được sử dụng rộng rãi trong ngành tài chính. R là một chương trình miễn phí, cung cấp bộ chức năng tích hợp để phân tích dữ liệu, lập biểu đồ và lập trình thống kê. R cung cấp nhiều chức năng và khả năng phục vụ phân tích hồi quy.",
+      "enClean": "R is an open-source statistical analysis tool that is widely used in the finance industry. R is available as a free program and provides an integrated suite of functions for data analysis, graphing, and statistical programming. R provides many functions and capabilities for regression analysis.",
+      "viClean": "R là công cụ phân tích thống kê mã nguồn mở được sử dụng rộng rãi trong ngành tài chính. R là một chương trình miễn phí, cung cấp bộ chức năng tích hợp để phân tích dữ liệu, lập biểu đồ và lập trình thống kê. R cung cấp nhiều chức năng và khả năng phục vụ phân tích hồi quy."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Recall that most calculations in R are handled via functions.",
+      "vi": "Xin nhắc lại rằng hầu hết các phép tính trong R được thực hiện thông qua các hàm.",
+      "enClean": "Recall that most calculations in R are handled via functions.",
+      "viClean": "Xin nhắc lại rằng hầu hết các phép tính trong R được thực hiện thông qua các hàm."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "The typical method for using functions in statistical applications is to first create a vector of data values. There are several ways to create vectors in R. For example, the c function is often used to combine values into a vector. For example, this R command will generate a vector called salaries, containing the data values 40,000, 50,000, 75,000, and 92,000:",
+      "vi": "Cách thông thường để sử dụng hàm trong các ứng dụng thống kê là trước tiên tạo một vectơ chứa các giá trị dữ liệu. Có một số cách tạo vectơ trong R. Chẳng hạn, hàm c thường được dùng để kết hợp các giá trị thành một vectơ. Ví dụ, lệnh R sau đây sẽ tạo một vectơ có tên salaries, chứa các giá trị dữ liệu 40.000; 50.000; 75.000 và 92.000:",
+      "enClean": "The typical method for using functions in statistical applications is to first create a vector of data values. There are several ways to create vectors in R. For example, the c function is often used to combine values into a vector. For example, this R command will generate a vector called salaries, containing the data values 40,000, 50,000, 75,000, and 92,000:",
+      "viClean": "Cách thông thường để sử dụng hàm trong các ứng dụng thống kê là trước tiên tạo một vectơ chứa các giá trị dữ liệu. Có một số cách tạo vectơ trong R. Chẳng hạn, hàm c thường được dùng để kết hợp các giá trị thành một vectơ. Ví dụ, lệnh R sau đây sẽ tạo một vectơ có tên salaries, chứa các giá trị dữ liệu 40.000; 50.000; 75.000 và 92.000:"
+    },
+    {
+      "id": "code-8",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; salaries &lt;- c(40000, 50000, 75000, 92000)</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; salaries &lt;- c(40000, 50000, 75000, 92000)</span>\n      </pre>",
+      "enClean": "      > salaries <- c(40000, 50000, 75000, 92000)\n      ",
+      "viClean": "      > salaries <- c(40000, 50000, 75000, 92000)\n      "
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "To calculate the correlation coefficient <em data-effect=\"italics\">r</em>, we use the R command called <em data-effect=\"italics\">cor</em>.",
+      "vi": "Để tính hệ số tương quan <em data-effect=\"italics\">r</em>, ta sử dụng lệnh R có tên <em data-effect=\"italics\">cor</em>.",
+      "enClean": "To calculate the correlation coefficient r, we use the R command called cor.",
+      "viClean": "Để tính hệ số tương quan r, ta sử dụng lệnh R có tên cor."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "As an example, consider the data set in <a href=\"../chapter-14/14-6-use-of-r-statistical-analysis-tool-for-regression-analysis.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 14.8\">Table 14.8</a>, which tracks the return on the S&amp;P 500 versus return on<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"C\"> Coca-Cola</span> stock for a seven-month time period.",
+      "vi": "Ví dụ, hãy xét bộ dữ liệu trong <a href=\"../chapter-14/14-6-use-of-r-statistical-analysis-tool-for-regression-analysis.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.8\">Bảng 14.8</a>, theo dõi tỷ suất sinh lời của S&amp;P 500 so với tỷ suất sinh lời của cổ phiếu<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"C\"> Coca-Cola</span> trong khoảng thời gian bảy tháng.",
+      "enClean": "As an example, consider the data set in Table 14.8, which tracks the return on the S&P 500 versus return on Coca-Cola stock for a seven-month time period.",
+      "viClean": "Ví dụ, hãy xét bộ dữ liệu trong Bảng 14.8, theo dõi tỷ suất sinh lời của S&P 500 so với tỷ suất sinh lời của cổ phiếu Coca-Cola trong khoảng thời gian bảy tháng."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "14.8",
+      "numberVi": "Bảng 14.8",
+      "numberEn": "Table 14.8",
+      "titleVi": "Tỷ suất sinh lời hằng tháng của cổ phiếu Coca-Cola so với tỷ suất sinh lời hằng tháng của S&P 500",
+      "titleEn": "Monthly Returns of Coca-Cola Stock versus Monthly Returns for the S&P 500",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tháng</th> <th data-align=\"center\" scope=\"col\">Tỷ suất sinh lời hằng tháng của S&amp;P 500 (%)</th> <th data-align=\"center\" scope=\"col\">Tỷ suất sinh lời hằng tháng của Coca-Cola (%)</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Tháng 1</td> <td class=\"vn\" data-align=\"right\">8</td> <td class=\"vn\" data-align=\"right\">6</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 2</td> <td class=\"vn\" data-align=\"right\">1</td> <td class=\"vn\" data-align=\"right\">0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 3</td> <td class=\"vn\" data-align=\"right\">0</td> <td class=\"vn\" data-align=\"right\">-2</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 4</td> <td class=\"vn\" data-align=\"right\">2</td> <td class=\"vn\" data-align=\"right\">1</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 5</td> <td class=\"vn\" data-align=\"right\">-3</td> <td class=\"vn\" data-align=\"right\">-1</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 6</td> <td class=\"vn\" data-align=\"right\">7</td> <td class=\"vn\" data-align=\"right\">8</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 7</td> <td class=\"vn\" data-align=\"right\">4</td> <td class=\"vn\" data-align=\"right\">2</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Month</th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00014\">S&amp;P 500</p> <p class=\"eng\" id=\"para-00025\">Monthly</p> <p class=\"eng\" id=\"para-00028\">Return (%)</p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00026\">Coca-Cola</p> <p class=\"eng\" id=\"para-00027\">Monthly</p> <p class=\"eng\" id=\"para-00029\">Return (%)</p></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Jan</td> <td class=\"eng\" data-align=\"right\">8</td> <td class=\"eng\" data-align=\"right\">6</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Feb</td> <td class=\"eng\" data-align=\"right\">1</td> <td class=\"eng\" data-align=\"right\">0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Mar</td> <td class=\"eng\" data-align=\"right\">0</td> <td class=\"eng\" data-align=\"right\">-2</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Apr</td> <td class=\"eng\" data-align=\"right\">2</td> <td class=\"eng\" data-align=\"right\">1</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">May</td> <td class=\"eng\" data-align=\"right\">-3</td> <td class=\"eng\" data-align=\"right\">-1</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Jun</td> <td class=\"eng\" data-align=\"right\">7</td> <td class=\"eng\" data-align=\"right\">8</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Jul</td> <td class=\"eng\" data-align=\"right\">4</td> <td class=\"eng\" data-align=\"right\">2</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Tháng</div><div class=\"th-en\">Month</div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Tỷ suất sinh lời hằng tháng của S&amp;P 500 (%)</div><div class=\"th-en\">S&amp;P 500 Monthly Return (%)</div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Tỷ suất sinh lời hằng tháng của Coca-Cola (%)</div><div class=\"th-en\">Coca-Cola Monthly Return (%)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Tháng 1</div><div class=\"cell-en\">Jan</div></td> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 2</div><div class=\"cell-en\">Feb</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 3</div><div class=\"cell-en\">Mar</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\">-2</div><div class=\"cell-en\">-2</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 4</div><div class=\"cell-en\">Apr</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 5</div><div class=\"cell-en\">May</div></td> <td><div class=\"cell-vi\">-3</div><div class=\"cell-en\">-3</div></td> <td><div class=\"cell-vi\">-1</div><div class=\"cell-en\">-1</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 6</div><div class=\"cell-en\">Jun</div></td> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 7</div><div class=\"cell-en\">Jul</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Month",
+          "vi": "Tháng",
+          "enHtml": "Month",
+          "viHtml": "Tháng"
+        },
+        {
+          "en": "S&P 500 Monthly Return (%)",
+          "vi": "Tỷ suất sinh lời hằng tháng của S&P 500 (%)",
+          "enHtml": "<p class=\"eng\" id=\"para-00014\">S&amp;P 500</p> <p class=\"eng\" id=\"para-00025\">Monthly</p> <p class=\"eng\" id=\"para-00028\">Return (%)</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00014\">S&amp;P 500</p> <p class=\"vn\" id=\"para-00025\">Hằng tháng</p> <p class=\"vn\" id=\"para-00028\">Tỷ suất sinh lời (%)</p>"
+        },
+        {
+          "en": "Coca-Cola Monthly Return (%)",
+          "vi": "Tỷ suất sinh lời hằng tháng của Coca-Cola (%)",
+          "enHtml": "<p class=\"eng\" id=\"para-00026\">Coca-Cola</p> <p class=\"eng\" id=\"para-00027\">Monthly</p> <p class=\"eng\" id=\"para-00029\">Return (%)</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00026\">Coca-Cola</p> <p class=\"vn\" id=\"para-00027\">Hằng tháng</p> <p class=\"vn\" id=\"para-00029\">Tỷ suất sinh lời (%)</p>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Jan",
+            "vi": "Tháng 1",
+            "enHtml": "Jan",
+            "viHtml": "Tháng 1"
+          },
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          }
+        ],
+        [
+          {
+            "en": "Feb",
+            "vi": "Tháng 2",
+            "enHtml": "Feb",
+            "viHtml": "Tháng 2"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          }
+        ],
+        [
+          {
+            "en": "Mar",
+            "vi": "Tháng 3",
+            "enHtml": "Mar",
+            "viHtml": "Tháng 3"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "-2",
+            "viHtml": "-2"
+          }
+        ],
+        [
+          {
+            "en": "Apr",
+            "vi": "Tháng 4",
+            "enHtml": "Apr",
+            "viHtml": "Tháng 4"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          }
+        ],
+        [
+          {
+            "en": "May",
+            "vi": "Tháng 5",
+            "enHtml": "May",
+            "viHtml": "Tháng 5"
+          },
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "-3",
+            "viHtml": "-3"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "-1",
+            "viHtml": "-1"
+          }
+        ],
+        [
+          {
+            "en": "Jun",
+            "vi": "Tháng 6",
+            "enHtml": "Jun",
+            "viHtml": "Tháng 6"
+          },
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          }
+        ],
+        [
+          {
+            "en": "Jul",
+            "vi": "Tháng 7",
+            "enHtml": "Jul",
+            "viHtml": "Tháng 7"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Create two vectors in R, one vector for the S&amp;P 500 returns and a second vector for Coca-Cola returns:",
+      "vi": "Tạo hai vectơ trong R: một vectơ chứa tỷ suất sinh lời của S&amp;P 500 và vectơ còn lại chứa tỷ suất sinh lời của Coca-Cola:",
+      "enClean": "Create two vectors in R, one vector for the S&P 500 returns and a second vector for Coca-Cola returns:",
+      "viClean": "Tạo hai vectơ trong R: một vectơ chứa tỷ suất sinh lời của S&P 500 và vectơ còn lại chứa tỷ suất sinh lời của Coca-Cola:"
+    },
+    {
+      "id": "code-13",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; SP500 &lt;- c(8,1,0,2,-3,7,4)</span>\n\n      <span class=\"red-code\">&gt; CocaCola &lt;- c(6,0,-2,1,-1,8,2)</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; SP500 &lt;- c(8,1,0,2,-3,7,4)</span>\n\n      <span class=\"red-code\">&gt; CocaCola &lt;- c(6,0,-2,1,-1,8,2)</span>\n      </pre>",
+      "enClean": "      > SP500 <- c(8,1,0,2,-3,7,4)\n\n      > CocaCola <- c(6,0,-2,1,-1,8,2)\n      ",
+      "viClean": "      > SP500 <- c(8,1,0,2,-3,7,4)\n\n      > CocaCola <- c(6,0,-2,1,-1,8,2)\n      "
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The R command called <em data-effect=\"italics\">cor</em> returns the correlation coefficient for the <em data-effect=\"italics\">x</em>-data vector and <em data-effect=\"italics\">y</em>-data vector:",
+      "vi": "Lệnh R có tên <em data-effect=\"italics\">cor</em> trả về hệ số tương quan giữa vectơ dữ liệu <em data-effect=\"italics\">x</em> và vectơ dữ liệu <em data-effect=\"italics\">y</em>:",
+      "enClean": "The R command called cor returns the correlation coefficient for the x-data vector and y-data vector:",
+      "viClean": "Lệnh R có tên cor trả về hệ số tương quan giữa vectơ dữ liệu x và vectơ dữ liệu y:"
+    },
+    {
+      "id": "code-15",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; cor(SP500, CocaCola)</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; cor(SP500, CocaCola)</span>\n      </pre>",
+      "enClean": "      > cor(SP500, CocaCola)\n      ",
+      "viClean": "      > cor(SP500, CocaCola)\n      "
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Generate Linear Regression Models Using the R Statistical Tool",
+      "vi": "Tạo mô hình hồi quy tuyến tính bằng công cụ thống kê R",
+      "enClean": "Generate Linear Regression Models Using the R Statistical Tool",
+      "viClean": "Tạo mô hình hồi quy tuyến tính bằng công cụ thống kê R"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "To create a linear model in R, assuming the correlation is significant, the command <em data-effect=\"italics\">lm</em> (for linear model) will provide the slope and <em data-effect=\"italics\">y</em>-intercept for the linear regression equation.",
+      "vi": "Để tạo mô hình tuyến tính trong R, với giả định rằng tương quan có ý nghĩa thống kê, lệnh <em data-effect=\"italics\">lm</em> (viết tắt của linear model, tức mô hình tuyến tính) sẽ cung cấp độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> của phương trình hồi quy tuyến tính.",
+      "enClean": "To create a linear model in R, assuming the correlation is significant, the command lm (for linear model) will provide the slope and y-intercept for the linear regression equation.",
+      "viClean": "Để tạo mô hình tuyến tính trong R, với giả định rằng tương quan có ý nghĩa thống kê, lệnh lm (viết tắt của linear model, tức mô hình tuyến tính) sẽ cung cấp độ dốc và tung độ gốc y của phương trình hồi quy tuyến tính."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The format of the R command is",
+      "vi": "Định dạng của lệnh R là",
+      "enClean": "The format of the R command is",
+      "viClean": "Định dạng của lệnh R là"
+    },
+    {
+      "id": "code-19",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">lm(dependent_variable_vector ~ independent_variable_vector)</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">lm(dependent_variable_vector ~ independent_variable_vector)</span>\n      </pre>",
+      "enClean": "      lm(dependent_variable_vector ~ independent_variable_vector)\n      ",
+      "viClean": "      lm(dependent_variable_vector ~ independent_variable_vector)\n      "
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "Notice the use of the tilde symbol as the separator between the dependent variable vector and the independent variable vector.",
+      "vi": "Lưu ý việc sử dụng ký hiệu dấu ngã làm dấu phân cách giữa vectơ biến phụ thuộc và vectơ biến độc lập.",
+      "enClean": "Notice the use of the tilde symbol as the separator between the dependent variable vector and the independent variable vector.",
+      "viClean": "Lưu ý việc sử dụng ký hiệu dấu ngã làm dấu phân cách giữa vectơ biến phụ thuộc và vectơ biến độc lập."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "We use the returns on Coca-Cola stock as the dependent variable and the returns on the S&amp;P 500 as the independent variable, and thus the R command would be",
+      "vi": "Ta dùng tỷ suất sinh lời của cổ phiếu Coca-Cola làm biến phụ thuộc và tỷ suất sinh lời của S&amp;P 500 làm biến độc lập; do đó, lệnh R sẽ là",
+      "enClean": "We use the returns on Coca-Cola stock as the dependent variable and the returns on the S&P 500 as the independent variable, and thus the R command would be",
+      "viClean": "Ta dùng tỷ suất sinh lời của cổ phiếu Coca-Cola làm biến phụ thuộc và tỷ suất sinh lời của S&P 500 làm biến độc lập; do đó, lệnh R sẽ là"
+    },
+    {
+      "id": "code-22",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; lm(CocaCola ~ SP500)</span>\n\n      <span class=\"blue-code\">Call:</span>\n      \n      <span class=\"blue-code\">lm(formula = CocaCola ~ SP500)</span>\n      \n      <span class=\"blue-code\">Coefficients:</span>\n      \n      <span class=\"blue-code\">(Intercept)    SP500</span>\n      \n      <span class=\"blue-code\"> -0.3453    0.8641</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; lm(CocaCola ~ SP500)</span>\n\n      <span class=\"blue-code\">Call:</span>\n      \n      <span class=\"blue-code\">lm(formula = CocaCola ~ SP500)</span>\n      \n      <span class=\"blue-code\">Coefficients:</span>\n      \n      <span class=\"blue-code\">(Intercept)    SP500</span>\n      \n      <span class=\"blue-code\"> -0.3453    0.8641</span>\n      </pre>",
+      "enClean": "      > lm(CocaCola ~ SP500)\n\n      Call:\n      \n      lm(formula = CocaCola ~ SP500)\n      \n      Coefficients:\n      \n      (Intercept)    SP500\n      \n       -0.3453    0.8641\n      ",
+      "viClean": "      > lm(CocaCola ~ SP500)\n\n      Call:\n      \n      lm(formula = CocaCola ~ SP500)\n      \n      Coefficients:\n      \n      (Intercept)    SP500\n      \n       -0.3453    0.8641\n      "
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The R output provides the value of the <em data-effect=\"italics\">y</em>-intercept as <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0.3453</mn></mrow></math></span> and the value of the slope as 0.8641. Based on this, the linear model would be",
+      "vi": "Kết quả đầu ra của R cho biết tung độ gốc <em data-effect=\"italics\">y</em> là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0,3453</mn></mrow></math></span> và độ dốc là 0,8641. Dựa trên kết quả này, mô hình tuyến tính sẽ là",
+      "enClean": "The R output provides the value of the y-intercept as -0.3453 and the value of the slope as 0.8641. Based on this, the linear model would be",
+      "viClean": "Kết quả đầu ra của R cho biết tung độ gốc y là -0,3453 và độ dốc là 0,8641. Dựa trên kết quả này, mô hình tuyến tính sẽ là"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mo>-</mo><mn>0.3453</mn><mo>+</mo><mn>0.8641</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.21)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mo>-</mo><mn>0,3453</mn><mo>+</mo><mn>0,8641</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.21)</div></div>",
+      "enClean": "y^(^) = a + bx ; y^(^) = - 0.3453 + 0.8641x",
+      "viClean": "y^(^) = a + bx ; y^(^) = - 0,3453 + 0,8641x"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">x</em> represents the value of S&amp;P 500 return and <em data-effect=\"italics\">y</em> represents the value of Coca-Cola stock return.",
+      "vi": "trong đó <em data-effect=\"italics\">x</em> biểu thị giá trị tỷ suất sinh lời của S&amp;P 500 và <em data-effect=\"italics\">y</em> biểu thị giá trị tỷ suất sinh lời của cổ phiếu Coca-Cola.",
+      "enClean": "where x represents the value of S&P 500 return and y represents the value of Coca-Cola stock return.",
+      "viClean": "trong đó x biểu thị giá trị tỷ suất sinh lời của S&P 500 và y biểu thị giá trị tỷ suất sinh lời của cổ phiếu Coca-Cola."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "The results can also be saved as a formula and called “model” using the following R command. To obtain more detailed results for the linear regression, the <em data-effect=\"italics\">summary</em> command can be used, as follows:",
+      "vi": "Kết quả cũng có thể được lưu dưới dạng công thức và đặt tên là “model” bằng lệnh R sau đây. Để nhận được kết quả chi tiết hơn về hồi quy tuyến tính, có thể sử dụng lệnh <em data-effect=\"italics\">summary</em> như sau:",
+      "enClean": "The results can also be saved as a formula and called “model” using the following R command. To obtain more detailed results for the linear regression, the summary command can be used, as follows:",
+      "viClean": "Kết quả cũng có thể được lưu dưới dạng công thức và đặt tên là “model” bằng lệnh R sau đây. Để nhận được kết quả chi tiết hơn về hồi quy tuyến tính, có thể sử dụng lệnh summary như sau:"
+    },
+    {
+      "id": "code-26",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; model &lt;- lm(CocaCola ~ SP500)</span>\n      \n      <span class=\"red-code\">&gt; summary(model)</span>\n      \n      <span class=\"blue-code\">Call:</span>\n      \n      <span class=\"blue-code\">lm(formula = CocaCola ~ SP500)</span>\n      \n      <span class=\"blue-code\">Residuals:</span>\n      \n      <span class=\"blue-code\">  1    2    3    4    5    6    7</span>\n      \n      <span class=\"blue-code\">-0.5672 -0.5188 -1.6547 -0.3828 1.9375 2.2969 -1.1109</span>\n      \n      <span class=\"blue-code\">Coefficients:</span>\n      \n      <span class=\"blue-code\">     Estimate Std. Error t value Pr(&gt;|t|)</span>\n      \n      <span class=\"blue-code\">(Intercept) -0.3453   0.7836 -0.441 0.67783</span>\n      \n      <span class=\"blue-code\">SP500     0.8641   0.1734  4.984 0.00416 **</span>\n      \n      <span class=\"blue-code\">---</span>\n      \n      <span class=\"blue-code\">Signif. codes: 0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1</span>\n      \n      <span class=\"blue-code\">Residual standard error: 1.658 on 5 degrees of freedom</span>\n      \n      <span class=\"blue-code\">Multiple R-squared: 0.8325,  Adjusted R-squared: 0.7989</span>\n      \n      <span class=\"blue-code\">F-statistic: 24.84 on 1 and 5 DF, p-value: 0.004161</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; model &lt;- lm(CocaCola ~ SP500)</span>\n      \n      <span class=\"red-code\">&gt; summary(model)</span>\n      \n      <span class=\"blue-code\">Call:</span>\n      \n      <span class=\"blue-code\">lm(formula = CocaCola ~ SP500)</span>\n      \n      <span class=\"blue-code\">Residuals:</span>\n      \n      <span class=\"blue-code\">  1    2    3    4    5    6    7</span>\n      \n      <span class=\"blue-code\">-0.5672 -0.5188 -1.6547 -0.3828 1.9375 2.2969 -1.1109</span>\n      \n      <span class=\"blue-code\">Coefficients:</span>\n      \n      <span class=\"blue-code\">     Estimate Std. Error t value Pr(&gt;|t|)</span>\n      \n      <span class=\"blue-code\">(Intercept) -0.3453   0.7836 -0.441 0.67783</span>\n      \n      <span class=\"blue-code\">SP500     0.8641   0.1734  4.984 0.00416 **</span>\n      \n      <span class=\"blue-code\">---</span>\n      \n      <span class=\"blue-code\">Signif. codes: 0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1</span>\n      \n      <span class=\"blue-code\">Residual standard error: 1.658 on 5 degrees of freedom</span>\n      \n      <span class=\"blue-code\">Multiple R-squared: 0.8325,  Adjusted R-squared: 0.7989</span>\n      \n      <span class=\"blue-code\">F-statistic: 24.84 on 1 and 5 DF, p-value: 0.004161</span>\n      </pre>",
+      "enClean": "      > model <- lm(CocaCola ~ SP500)\n      \n      > summary(model)\n      \n      Call:\n      \n      lm(formula = CocaCola ~ SP500)\n      \n      Residuals:\n      \n        1    2    3    4    5    6    7\n      \n      -0.5672 -0.5188 -1.6547 -0.3828 1.9375 2.2969 -1.1109\n      \n      Coefficients:\n      \n           Estimate Std. Error t value Pr(>|t|)\n      \n      (Intercept) -0.3453   0.7836 -0.441 0.67783\n      \n      SP500     0.8641   0.1734  4.984 0.00416 **\n      \n      ---\n      \n      Signif. codes: 0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1\n      \n      Residual standard error: 1.658 on 5 degrees of freedom\n      \n      Multiple R-squared: 0.8325,  Adjusted R-squared: 0.7989\n      \n      F-statistic: 24.84 on 1 and 5 DF, p-value: 0.004161\n      ",
+      "viClean": "      > model <- lm(CocaCola ~ SP500)\n      \n      > summary(model)\n      \n      Call:\n      \n      lm(formula = CocaCola ~ SP500)\n      \n      Residuals:\n      \n        1    2    3    4    5    6    7\n      \n      -0.5672 -0.5188 -1.6547 -0.3828 1.9375 2.2969 -1.1109\n      \n      Coefficients:\n      \n           Estimate Std. Error t value Pr(>|t|)\n      \n      (Intercept) -0.3453   0.7836 -0.441 0.67783\n      \n      SP500     0.8641   0.1734  4.984 0.00416 **\n      \n      ---\n      \n      Signif. codes: 0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1\n      \n      Residual standard error: 1.658 on 5 degrees of freedom\n      \n      Multiple R-squared: 0.8325,  Adjusted R-squared: 0.7989\n      \n      F-statistic: 24.84 on 1 and 5 DF, p-value: 0.004161\n      "
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "In this output, the <em data-effect=\"italics\">y</em>-intercept and slope is given, as well as the residuals for each <em data-effect=\"italics\">x</em>-value. The output includes additional statistical details regarding the regression analysis.",
+      "vi": "Trong kết quả này, tung độ gốc và độ dốc được trình bày, cùng với phần dư tương ứng với từng giá trị <em data-effect=\"italics\">x</em>. Kết quả còn bao gồm các chi tiết thống kê bổ sung về phân tích hồi quy.",
+      "enClean": "In this output, the y-intercept and slope is given, as well as the residuals for each x-value. The output includes additional statistical details regarding the regression analysis.",
+      "viClean": "Trong kết quả này, tung độ gốc và độ dốc được trình bày, cùng với phần dư tương ứng với từng giá trị x. Kết quả còn bao gồm các chi tiết thống kê bổ sung về phân tích hồi quy."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Predicted values and prediction intervals can also be generated within R.",
+      "vi": "Có thể tạo giá trị dự báo và khoảng dự báo trong R.",
+      "enClean": "Predicted values and prediction intervals can also be generated within R.",
+      "viClean": "Có thể tạo giá trị dự báo và khoảng dự báo trong R."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "First, we can create a structure in R called a data frame to hold the values of the independent variable for which we want to generate a prediction. For example, we would like to generate the predicted return for Coca-Cola stock, given that the return for the S&amp;P 500 is 6.",
+      "vi": "Trước tiên, ta có thể tạo một cấu trúc trong R gọi là khung dữ liệu để lưu các giá trị của biến độc lập mà ta muốn dùng để tạo giá trị dự báo. Ví dụ, ta muốn dự báo tỷ suất sinh lời của cổ phiếu Coca-Cola khi tỷ suất sinh lời của S&amp;P 500 bằng 6.",
+      "enClean": "First, we can create a structure in R called a data frame to hold the values of the independent variable for which we want to generate a prediction. For example, we would like to generate the predicted return for Coca-Cola stock, given that the return for the S&P 500 is 6.",
+      "viClean": "Trước tiên, ta có thể tạo một cấu trúc trong R gọi là khung dữ liệu để lưu các giá trị của biến độc lập mà ta muốn dùng để tạo giá trị dự báo. Ví dụ, ta muốn dự báo tỷ suất sinh lời của cổ phiếu Coca-Cola khi tỷ suất sinh lời của S&P 500 bằng 6."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "We use the R command called <em data-effect=\"italics\">predict</em>.",
+      "vi": "Ta sử dụng lệnh R có tên <em data-effect=\"italics\">predict</em>.",
+      "enClean": "We use the R command called predict.",
+      "viClean": "Ta sử dụng lệnh R có tên predict."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "To generate a prediction for the linear regression equation called <em data-effect=\"italics\">model</em>, using the data frame where the value of the S&amp;P 500 is 6, the R commands will be",
+      "vi": "Để tạo giá trị dự báo từ phương trình hồi quy tuyến tính có tên <em data-effect=\"italics\">model</em>, sử dụng khung dữ liệu trong đó giá trị của S&amp;P 500 bằng 6, các lệnh R là:",
+      "enClean": "To generate a prediction for the linear regression equation called model, using the data frame where the value of the S&P 500 is 6, the R commands will be",
+      "viClean": "Để tạo giá trị dự báo từ phương trình hồi quy tuyến tính có tên model, sử dụng khung dữ liệu trong đó giá trị của S&P 500 bằng 6, các lệnh R là:"
+    },
+    {
+      "id": "code-32",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; a &lt;- data.frame(SP500=6)</span>\n      \n      <span class=\"red-code\">&gt; predict(model, a)</span>\n      \n      <span class=\"blue-code\">   1</span>\n      \n      <span class=\"blue-code\">4.839062</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; a &lt;- data.frame(SP500=6)</span>\n      \n      <span class=\"red-code\">&gt; predict(model, a)</span>\n      \n      <span class=\"blue-code\">   1</span>\n      \n      <span class=\"blue-code\">4.839062</span>\n      </pre>",
+      "enClean": "      > a <- data.frame(SP500=6)\n      \n      > predict(model, a)\n      \n         1\n      \n      4.839062\n      ",
+      "viClean": "      > a <- data.frame(SP500=6)\n      \n      > predict(model, a)\n      \n         1\n      \n      4.839062\n      "
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "The output from the <em data-effect=\"italics\">predict</em> command indicates that the predicted return for Coca-Cola stock will be 4.8% when the return for the S&amp;P 500 is 6%.",
+      "vi": "Kết quả từ lệnh <em data-effect=\"italics\">predict</em> cho biết tỷ suất sinh lời dự báo của cổ phiếu Coca-Cola là 4,8% khi tỷ suất sinh lời của S&amp;P 500 bằng 6%.",
+      "enClean": "The output from the predict command indicates that the predicted return for Coca-Cola stock will be 4.8% when the return for the S&P 500 is 6%.",
+      "viClean": "Kết quả từ lệnh predict cho biết tỷ suất sinh lời dự báo của cổ phiếu Coca-Cola là 4,8% khi tỷ suất sinh lời của S&P 500 bằng 6%."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "We can extend this analysis to generate a 95% prediction interval for this result by using the following R command, which adds an option to the <em data-effect=\"italics\">predict</em> command to generate a prediction interval:",
+      "vi": "Ta có thể mở rộng phân tích này để tạo khoảng dự báo 95% cho kết quả trên bằng lệnh R sau đây. Lệnh này bổ sung một tùy chọn vào lệnh <em data-effect=\"italics\">predict</em> để tạo khoảng dự báo:",
+      "enClean": "We can extend this analysis to generate a 95% prediction interval for this result by using the following R command, which adds an option to the predict command to generate a prediction interval:",
+      "viClean": "Ta có thể mở rộng phân tích này để tạo khoảng dự báo 95% cho kết quả trên bằng lệnh R sau đây. Lệnh này bổ sung một tùy chọn vào lệnh predict để tạo khoảng dự báo:"
+    },
+    {
+      "id": "code-35",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">      <span class=\"red-code\">&gt; predict(model,a, interval=\"predict\")</span>\n      \n      <span class=\"blue-code\">   fit    lwr   upr</span>\n      \n      <span class=\"blue-code\">1 4.839062 0.05417466 9.62395</span>\n      </pre>",
+      "vi": "<pre class=\"r\">      <span class=\"red-code\">&gt; predict(model,a, interval=\"predict\")</span>\n      \n      <span class=\"blue-code\">   fit    lwr   upr</span>\n      \n      <span class=\"blue-code\">1 4.839062 0.05417466 9.62395</span>\n      </pre>",
+      "enClean": "      > predict(model,a, interval=\"predict\")\n      \n         fit    lwr   upr\n      \n      1 4.839062 0.05417466 9.62395\n      ",
+      "viClean": "      > predict(model,a, interval=\"predict\")\n      \n         fit    lwr   upr\n      \n      1 4.839062 0.05417466 9.62395\n      "
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Thus the 95% prediction interval for Coca-Cola return is (0.05%, 9.62%) when the return for the S&amp;P 500 is 6%.",
+      "vi": "Do đó, khoảng dự báo 95% cho tỷ suất sinh lời của cổ phiếu Coca-Cola là (0,05%; 9,62%) khi tỷ suất sinh lời của S&amp;P 500 bằng 6%.",
+      "enClean": "Thus the 95% prediction interval for Coca-Cola return is (0.05%, 9.62%) when the return for the S&P 500 is 6%.",
+      "viClean": "Do đó, khoảng dự báo 95% cho tỷ suất sinh lời của cổ phiếu Coca-Cola là (0,05%; 9,62%) khi tỷ suất sinh lời của S&P 500 bằng 6%."
+    }
+  ]
+}

@@ -1,0 +1,1195 @@
+{
+  "slug": "16-2-net-present-value-npv-method",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-16",
+  "titleVi": "16.2 Phương pháp giá trị hiện tại thuần",
+  "totalBlocks": 32,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">16.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Net Present Value (NPV) Method</span>",
+      "vi": "<span class=\"os-number\">16.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương pháp giá trị hiện tại thuần (NPV)</span>",
+      "enClean": "16.2 Net Present Value (NPV) Method",
+      "viClean": "16.2 Phương pháp giá trị hiện tại thuần (NPV)"
+    },
+    {
+      "id": "page_49dd2b7a-1414-4c0c-9d61-352872a4d024_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">16.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Net Present Value (NPV) Method</span>",
+      "vi": "<span class=\"os-number\">16.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương pháp giá trị hiện tại thuần (NPV)</span>",
+      "enClean": "16.2 Net Present Value (NPV) Method",
+      "viClean": "16.2 Phương pháp giá trị hiện tại thuần (NPV)"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Define net present value.",
+          "vi": "Định nghĩa giá trị hiện tại thuần."
+        },
+        {
+          "en": "Calculate net present value.",
+          "vi": "Tính giá trị hiện tại thuần."
+        },
+        {
+          "en": "List the advantages and disadvantages of using the net present value method.",
+          "vi": "Liệt kê những ưu điểm và nhược điểm của việc sử dụng phương pháp giá trị hiện tại thuần."
+        },
+        {
+          "en": "Graph an NPV profile.",
+          "vi": "Lập đồ thị NPV."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Net Present Value (NPV) Calculation",
+      "vi": "Tính giá trị hiện tại thuần (NPV)",
+      "enClean": "Net Present Value (NPV) Calculation",
+      "viClean": "Tính giá trị hiện tại thuần (NPV)"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Sam’s purchasing of the embroidery machine involves spending money today in the hopes of making more money in the future. Because the cash inflows and outflows occur in different time periods, they cannot be directly compared to each other. Instead, they must be translated into a common time period using time value of money techniques. By converting all of the cash flows that will occur from a project into present value, or current dollars, the cash inflows from the project can be compared to the cash outflows. If the cash inflows exceed the cash outflows in present value terms, the project will add value and should be accepted. The difference between the present value of the cash inflows and the present value of cash outflows is known as <span data-type=\"term\" id=\"term-00001\" group-by=\"n\">net present value (NPV)</span>.",
+      "vi": "Việc Sam’s mua máy thêu đòi hỏi phải chi tiền hôm nay với hy vọng thu được nhiều tiền hơn trong tương lai. Vì các dòng tiền vào và dòng tiền ra phát sinh ở những thời điểm khác nhau nên không thể so sánh trực tiếp với nhau. Thay vào đó, cần quy đổi chúng về cùng một thời điểm bằng các kỹ thuật giá trị thời gian của tiền. Bằng cách quy đổi tất cả dòng tiền phát sinh từ một dự án về giá trị hiện tại, hay đô la hiện tại, có thể so sánh dòng tiền vào với dòng tiền ra của dự án. Nếu dòng tiền vào lớn hơn dòng tiền ra xét theo giá trị hiện tại, dự án sẽ tạo thêm giá trị và nên được chấp nhận. Chênh lệch giữa giá trị hiện tại của dòng tiền vào và giá trị hiện tại của dòng tiền ra được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"n\">giá trị hiện tại thuần (NPV)</span>.",
+      "enClean": "Sam’s purchasing of the embroidery machine involves spending money today in the hopes of making more money in the future. Because the cash inflows and outflows occur in different time periods, they cannot be directly compared to each other. Instead, they must be translated into a common time period using time value of money techniques. By converting all of the cash flows that will occur from a project into present value, or current dollars, the cash inflows from the project can be compared to the cash outflows. If the cash inflows exceed the cash outflows in present value terms, the project will add value and should be accepted. The difference between the present value of the cash inflows and the present value of cash outflows is known as net present value (NPV).",
+      "viClean": "Việc Sam’s mua máy thêu đòi hỏi phải chi tiền hôm nay với hy vọng thu được nhiều tiền hơn trong tương lai. Vì các dòng tiền vào và dòng tiền ra phát sinh ở những thời điểm khác nhau nên không thể so sánh trực tiếp với nhau. Thay vào đó, cần quy đổi chúng về cùng một thời điểm bằng các kỹ thuật giá trị thời gian của tiền. Bằng cách quy đổi tất cả dòng tiền phát sinh từ một dự án về giá trị hiện tại, hay đô la hiện tại, có thể so sánh dòng tiền vào với dòng tiền ra của dự án. Nếu dòng tiền vào lớn hơn dòng tiền ra xét theo giá trị hiện tại, dự án sẽ tạo thêm giá trị và nên được chấp nhận. Chênh lệch giữa giá trị hiện tại của dòng tiền vào và giá trị hiện tại của dòng tiền ra được gọi là giá trị hiện tại thuần (NPV)."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The equation for NPV can be written as",
+      "vi": "Phương trình tính NPV có thể được viết như sau:",
+      "enClean": "The equation for NPV can be written as",
+      "viClean": "Phương trình tính NPV có thể được viết như sau:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>NPV</mi><mo>=</mo><mi>PV</mi><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>Cash</mi><mi>Inflows</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mi>PV</mi><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>Cash</mi><mi>Outflows</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(16.1)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>NPV</mtext><mo>=</mo><mtext>PV</mtext><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>Dòng tiền vào</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mtext>PV</mtext><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>Dòng tiền ra</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(16.1)</div></div>",
+      "enClean": "NPV = PV(Cash Inflows) - PV(Cash Outflows)",
+      "viClean": "NPV = PV(Dòng tiền vào) - PV(Dòng tiền ra)"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Consider Sam’s Sporting Goods’ decision of whether to purchase the embroidery machine. If we assume that after six years the embroidery machine will be obsolete and the project will end, when placed on a timeline, the project’s expected cash flow is shown in <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 16.3\">Table 16.3</a>:",
+      "vi": "Hãy xem xét quyết định của Sam’s Sporting Goods về việc có nên mua máy thêu hay không. Giả sử sau sáu năm, máy thêu sẽ lỗi thời và dự án kết thúc. Khi biểu diễn trên trục thời gian, dòng tiền dự kiến của dự án được trình bày trong <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.3\">Bảng 16.3</a>:",
+      "enClean": "Consider Sam’s Sporting Goods’ decision of whether to purchase the embroidery machine. If we assume that after six years the embroidery machine will be obsolete and the project will end, when placed on a timeline, the project’s expected cash flow is shown in Table 16.3:",
+      "viClean": "Hãy xem xét quyết định của Sam’s Sporting Goods về việc có nên mua máy thêu hay không. Giả sử sau sáu năm, máy thêu sẽ lỗi thời và dự án kết thúc. Khi biểu diễn trên trục thời gian, dòng tiền dự kiến của dự án được trình bày trong Bảng 16.3:"
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "16.3",
+      "numberVi": "Bảng 16.3",
+      "numberEn": "Table 16.3",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" class=\"timeline-table styled-reader-table\" data-id=\"table-00001\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Năm</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">0</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">1</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">2</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">3</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">4</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">5</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">6</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Dòng tiền (USD)</td> <td class=\"vn\" data-align=\"center\">(16.000)</td> <td class=\"vn\" data-align=\"center\">2.000</td> <td class=\"vn\" data-align=\"center\">4.000</td> <td class=\"vn\" data-align=\"center\">5.000</td> <td class=\"vn\" data-align=\"center\">5.000</td> <td class=\"vn\" data-align=\"center\">5.000</td> <td class=\"vn\" data-align=\"center\">5.000</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" class=\"timeline-table styled-reader-table\" data-id=\"table-00001\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Year</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">0</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">1</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">2</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">3</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">4</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">5</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">6</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Cash Flow ($)</td> <td class=\"eng\" data-align=\"center\">(16,000)</td> <td class=\"eng\" data-align=\"center\">2,000</td> <td class=\"eng\" data-align=\"center\">4,000</td> <td class=\"eng\" data-align=\"center\">5,000</td> <td class=\"eng\" data-align=\"center\">5,000</td> <td class=\"eng\" data-align=\"center\">5,000</td> <td class=\"eng\" data-align=\"center\">5,000</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" class=\"timeline-table styled-reader-table\" data-id=\"table-00001\"><thead> <tr> <th><div class=\"th-vi\">Năm</div><div class=\"th-en\">Year</div></th> <th><div class=\"th-vi\">0</div><div class=\"th-en\">0</div></th> <th><div class=\"th-vi\">1</div><div class=\"th-en\">1</div></th> <th><div class=\"th-vi\">2</div><div class=\"th-en\">2</div></th> <th><div class=\"th-vi\">3</div><div class=\"th-en\">3</div></th> <th><div class=\"th-vi\">4</div><div class=\"th-en\">4</div></th> <th><div class=\"th-vi\">5</div><div class=\"th-en\">5</div></th> <th><div class=\"th-vi\">6</div><div class=\"th-en\">6</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Dòng tiền (USD)</div><div class=\"cell-en\">Cash Flow ($)</div></td> <td><div class=\"cell-vi\">(16.000)</div><div class=\"cell-en\">(16,000)</div></td> <td><div class=\"cell-vi\">2.000</div><div class=\"cell-en\">2,000</div></td> <td><div class=\"cell-vi\">4.000</div><div class=\"cell-en\">4,000</div></td> <td><div class=\"cell-vi\">5.000</div><div class=\"cell-en\">5,000</div></td> <td><div class=\"cell-vi\">5.000</div><div class=\"cell-en\">5,000</div></td> <td><div class=\"cell-vi\">5.000</div><div class=\"cell-en\">5,000</div></td> <td><div class=\"cell-vi\">5.000</div><div class=\"cell-en\">5,000</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Year",
+          "vi": "Năm",
+          "enHtml": "Year",
+          "viHtml": "Năm"
+        },
+        {
+          "en": "0",
+          "vi": "0",
+          "enHtml": "0",
+          "viHtml": "0"
+        },
+        {
+          "en": "1",
+          "vi": "1",
+          "enHtml": "1",
+          "viHtml": "1"
+        },
+        {
+          "en": "2",
+          "vi": "2",
+          "enHtml": "2",
+          "viHtml": "2"
+        },
+        {
+          "en": "3",
+          "vi": "3",
+          "enHtml": "3",
+          "viHtml": "3"
+        },
+        {
+          "en": "4",
+          "vi": "4",
+          "enHtml": "4",
+          "viHtml": "4"
+        },
+        {
+          "en": "5",
+          "vi": "5",
+          "enHtml": "5",
+          "viHtml": "5"
+        },
+        {
+          "en": "6",
+          "vi": "6",
+          "enHtml": "6",
+          "viHtml": "6"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Cash Flow ($)",
+            "vi": "Dòng tiền (USD)",
+            "enHtml": "Cash Flow ($)",
+            "viHtml": "Dòng tiền (USD)"
+          },
+          {
+            "en": "(16,000)",
+            "vi": "(16.000)",
+            "enHtml": "(16,000)",
+            "viHtml": "(16.000)"
+          },
+          {
+            "en": "2,000",
+            "vi": "2.000",
+            "enHtml": "2,000",
+            "viHtml": "2.000"
+          },
+          {
+            "en": "4,000",
+            "vi": "4.000",
+            "enHtml": "4,000",
+            "viHtml": "4.000"
+          },
+          {
+            "en": "5,000",
+            "vi": "5.000",
+            "enHtml": "5,000",
+            "viHtml": "5.000"
+          },
+          {
+            "en": "5,000",
+            "vi": "5.000",
+            "enHtml": "5,000",
+            "viHtml": "5.000"
+          },
+          {
+            "en": "5,000",
+            "vi": "5.000",
+            "enHtml": "5,000",
+            "viHtml": "5.000"
+          },
+          {
+            "en": "5,000",
+            "vi": "5.000",
+            "enHtml": "5,000",
+            "viHtml": "5.000"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Calculating NPV is simply a time value of money problem in which each cash flow is discounted back to the present value. If we assume that the cost of funds for Sam’s is 9%, then the NPV can be calculated as",
+      "vi": "Tính NPV đơn giản là một bài toán về giá trị thời gian của tiền, trong đó mỗi dòng tiền được chiết khấu về giá trị hiện tại. Giả sử chi phí vốn của Sam’s là 9%, ta có thể tính NPV như sau:",
+      "enClean": "Calculating NPV is simply a time value of money problem in which each cash flow is discounted back to the present value. If we assume that the cost of funds for Sam’s is 9%, then the NPV can be calculated as",
+      "viClean": "Tính NPV đơn giản là một bài toán về giá trị thời gian của tiền, trong đó mỗi dòng tiền được chiết khấu về giá trị hiện tại. Giả sử chi phí vốn của Sam’s là 9%, ta có thể tính NPV như sau:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mi>NPV</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>2,000</mn></mrow><msup><mrow><mn>1.09</mn></mrow><mn>1</mn></msup></mfrac><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>4,000</mn></mrow><msup><mrow><mn>1.09</mn></mrow><mn>2</mn></msup></mfrac><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mn>1.09</mn></mrow><mn>3</mn></msup></mfrac><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mn>1.09</mn></mrow><mn>4</mn></msup></mfrac><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mn>1.09</mn></mrow><mn>5</mn></msup></mfrac><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>5,000</mn></mrow><msup><mrow><mn>1.09</mn></mrow><mn>6</mn></msup></mfrac><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mo>$</mo><mn>16,000</mn></mtd></mtr><mtr><mtd></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mo>$</mo><mn>1,834.86</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mo>$</mo><mn>3,366.72</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mo>$</mo><mn>3,860.92</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mo>$</mo><mn>3,542.13</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mo>$</mo><mn>3,249.66</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mo>$</mo><mn>2,981.34</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mo>$</mo><mn>16,000</mn></mtd></mtr><mtr><mtd></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mo>$</mo><mn>2,835.63</mn></mtd></mtr><mtr><mtd></mtd><mtd></mtd><mtd></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(16.2)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mtext>NPV</mtext><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mfrac><mrow><mn>2.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mn>1,09</mn></mrow><mn>1</mn></msup></mfrac><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mfrac><mrow><mn>4.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mn>1,09</mn></mrow><mn>2</mn></msup></mfrac><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mn>1,09</mn></mrow><mn>3</mn></msup></mfrac><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mn>1,09</mn></mrow><mn>4</mn></msup></mfrac><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mn>1,09</mn></mrow><mn>5</mn></msup></mfrac><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mfrac><mrow><mn>5.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mn>1,09</mn></mrow><mn>6</mn></msup></mfrac><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>16.000</mn><mtext>&#xA0;USD</mtext></mtd></mtr><mtr><mtd></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mn>1.834,86</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>3.366,72</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>3.860,92</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>3.542,13</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>3.249,66</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2.981,34</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>16.000</mn><mtext>&#xA0;USD</mtext></mtd></mtr><mtr><mtd></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mn>2.835,63</mn><mtext>&#xA0;USD</mtext></mtd></mtr><mtr><mtd></mtd><mtd></mtd><mtd></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(16.2)</div></div>",
+      "enClean": "NPV = $2,000/(1.09^1) + $4,000/(1.09^2) + $5,000/(1.09^3) + $5,000/(1.09^4) + $5,000/(1.09^5) + $5,000/(1.09^6) - $16,000 ; = $1,834.86 + $3,366.72 + $3,860.92 + $3,542.13 + $3,249.66 + $2,981.34 - $16,000 ; = $2,835.63 ;",
+      "viClean": "NPV = (2.000 USD)/(1,09^1) + (4.000 USD)/(1,09^2) + (5.000 USD)/(1,09^3) + (5.000 USD)/(1,09^4) + (5.000 USD)/(1,09^5) + (5.000 USD)/(1,09^6) - 16.000 USD ; = 1.834,86 USD + 3.366,72 USD + 3.860,92 USD + 3.542,13 USD + 3.249,66 USD + 2.981,34 USD - 16.000 USD ; = 2.835,63 USD ;"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Because the NPV is positive, Sam’s Sporting Goods should purchase the embroidery machine. The value of the firm will increase by $2,835.63 as a result of accepting the project.",
+      "vi": "Vì NPV dương, Sam’s Sporting Goods nên mua máy thêu. Việc chấp nhận dự án sẽ làm tăng giá trị doanh nghiệp thêm 2.835,63 USD.",
+      "enClean": "Because the NPV is positive, Sam’s Sporting Goods should purchase the embroidery machine. The value of the firm will increase by $2,835.63 as a result of accepting the project.",
+      "viClean": "Vì NPV dương, Sam’s Sporting Goods nên mua máy thêu. Việc chấp nhận dự án sẽ làm tăng giá trị doanh nghiệp thêm 2.835,63 USD."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Calculating NPV involves computing the present value of each cash flow and then summing the present values of all cash flows from the project. This project has six future cash flows, so six present values must be computed. Although this is not difficult, it is tedious.",
+      "vi": "Tính NPV bao gồm việc xác định giá trị hiện tại của từng dòng tiền, sau đó cộng giá trị hiện tại của tất cả các dòng tiền từ dự án. Dự án này có sáu dòng tiền trong tương lai, do đó cần tính sáu giá trị hiện tại. Dù không khó, công việc này khá tẻ nhạt.",
+      "enClean": "Calculating NPV involves computing the present value of each cash flow and then summing the present values of all cash flows from the project. This project has six future cash flows, so six present values must be computed. Although this is not difficult, it is tedious.",
+      "viClean": "Tính NPV bao gồm việc xác định giá trị hiện tại của từng dòng tiền, sau đó cộng giá trị hiện tại của tất cả các dòng tiền từ dự án. Dự án này có sáu dòng tiền trong tương lai, do đó cần tính sáu giá trị hiện tại. Dù không khó, công việc này khá tẻ nhạt."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "A financial calculator is able to calculate a series of present values in the background for you, automating much of the process. You simply have to provide the calculator with each cash flow, the time period in which each cash flow occurs, and the discount rate that you want to use to discount the future cash flows to the present.",
+      "vi": "Máy tính tài chính có thể tự động tính một chuỗi giá trị hiện tại ở chế độ nền, giúp bạn tự động hóa phần lớn quy trình. Bạn chỉ cần nhập vào máy tính từng dòng tiền, kỳ phát sinh của mỗi dòng tiền và lãi suất chiết khấu dùng để chiết khấu các dòng tiền trong tương lai về hiện tại.",
+      "enClean": "A financial calculator is able to calculate a series of present values in the background for you, automating much of the process. You simply have to provide the calculator with each cash flow, the time period in which each cash flow occurs, and the discount rate that you want to use to discount the future cash flows to the present.",
+      "viClean": "Máy tính tài chính có thể tự động tính một chuỗi giá trị hiện tại ở chế độ nền, giúp bạn tự động hóa phần lớn quy trình. Bạn chỉ cần nhập vào máy tính từng dòng tiền, kỳ phát sinh của mỗi dòng tiền và lãi suất chiết khấu dùng để chiết khấu các dòng tiền trong tương lai về hiện tại."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Follow the steps in <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 16.4\">Table 16.4</a> for calculating NPV:",
+      "vi": "Thực hiện theo các bước trong <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.4\">Bảng 16.4</a> để tính NPV:",
+      "enClean": "Follow the steps in Table 16.4 for calculating NPV:",
+      "viClean": "Thực hiện theo các bước trong Bảng 16.4 để tính NPV:"
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "16.4",
+      "numberVi": "Bảng 16.4",
+      "numberEn": "Table 16.4",
+      "titleVi": "Các bước tính NPV bằng máy tính<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup>",
+      "titleEn": "Calculator Steps for NPV<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup>",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Chọn bảng tính dòng tiền</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"vn\" data-align=\"left\">CF0</td> <td class=\"vn\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Xóa bảng tính dòng tiền</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"vn\" data-align=\"left\">CF0</td> <td class=\"vn\" data-align=\"right\">0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền ban đầu</td> <td class=\"vn\" data-align=\"left\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">CF₀ =</td> <td class=\"vn\" data-align=\"right\">-16,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ nhất</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C01 =</td> <td class=\"vn\" data-align=\"right\">2,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F01 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền cho năm thứ hai</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C02 =</td> <td class=\"vn\" data-align=\"right\">4,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F02 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">6</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền cho năm thứ ba</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C03 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F03 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">7</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền cho năm thứ tư</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C04 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F04 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">8</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ năm</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C05 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F05 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">9</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ sáu</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C06 =</td> <td class=\"vn\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F06 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">10</td> <td class=\"vn\" data-align=\"left\">Chọn NPV</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">NPV</span></td> <td class=\"vn\" data-align=\"left\">I</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">11</td> <td class=\"vn\" data-align=\"left\">Nhập lãi suất chiết khấu</td> <td class=\"vn\" data-align=\"left\">9 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">I =</td> <td class=\"vn\" data-align=\"right\">9.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">12</td> <td class=\"vn\" data-align=\"left\">Tính NPV</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></td> <td class=\"vn\" data-align=\"left\">NPV =</td> <td class=\"vn\" data-align=\"right\">2,835.63</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Select cash flow worksheet</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"eng\" data-align=\"left\">CF0</td> <td class=\"eng\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Clear the cash flow worksheet</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"eng\" data-align=\"left\">CF0</td> <td class=\"eng\" data-align=\"right\">0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter initial cash flow</td> <td class=\"eng\" data-align=\"left\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">CF0 =</td> <td class=\"eng\" data-align=\"right\">-16,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the first year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C01 =</td> <td class=\"eng\" data-align=\"right\">2,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F01 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the second year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C02 =</td> <td class=\"eng\" data-align=\"right\">4,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F02 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">6</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the third year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C03 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F03 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">7</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the fourth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C04 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F04 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">8</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the fifth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C05 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F05 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">9</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the sixth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C06 =</td> <td class=\"eng\" data-align=\"right\">5,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F06 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">10</td> <td class=\"eng\" data-align=\"left\">Select NPV</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">NPV</span></td> <td class=\"eng\" data-align=\"left\">I</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">11</td> <td class=\"eng\" data-align=\"left\">Enter discount rate</td> <td class=\"eng\" data-align=\"left\">9 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">I =</td> <td class=\"eng\" data-align=\"right\">9.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">12</td> <td class=\"eng\" data-align=\"left\">Compute NPV</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></td> <td class=\"eng\" data-align=\"left\">NPV =</td> <td class=\"eng\" data-align=\"right\">2,835.63</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Bước</div><div class=\"th-en\">Step</div></th> <th><div class=\"th-vi\">Mô tả</div><div class=\"th-en\">Description</div></th> <th><div class=\"th-vi\">Nhập</div><div class=\"th-en\">Enter</div></th> <th><div class=\"th-vi\">Hiển thị</div><div class=\"th-en\">Display</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">Chọn bảng tính dòng tiền</div><div class=\"cell-en\">Select cash flow worksheet</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">CF</span></div><div class=\"cell-en\"><span class=\"primary-function\">CF</span></div></td> <td><div class=\"cell-vi\">CF0</div><div class=\"cell-en\">CF0</div></td> <td><div class=\"cell-vi\">XXXX</div><div class=\"cell-en\">XXXX</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">Xóa bảng tính dòng tiền</div><div class=\"cell-en\">Clear the cash flow worksheet</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div></td> <td><div class=\"cell-vi\">CF0</div><div class=\"cell-en\">CF0</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền ban đầu</div><div class=\"cell-en\">Enter initial cash flow</div></td> <td><div class=\"cell-vi\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">CF₀ =</div><div class=\"cell-en\">CF0 =</div></td> <td><div class=\"cell-vi\">-16,000.00</div><div class=\"cell-en\">-16,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền của năm thứ nhất</div><div class=\"cell-en\">Enter cash flow for the first year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C01 =</div><div class=\"cell-en\">C01 =</div></td> <td><div class=\"cell-vi\">2,000.00</div><div class=\"cell-en\">2,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F01 =</div><div class=\"cell-en\">F01 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền cho năm thứ hai</div><div class=\"cell-en\">Enter cash flow for the second year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C02 =</div><div class=\"cell-en\">C02 =</div></td> <td><div class=\"cell-vi\">4,000.00</div><div class=\"cell-en\">4,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F02 =</div><div class=\"cell-en\">F02 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền cho năm thứ ba</div><div class=\"cell-en\">Enter cash flow for the third year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C03 =</div><div class=\"cell-en\">C03 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F03 =</div><div class=\"cell-en\">F03 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền cho năm thứ tư</div><div class=\"cell-en\">Enter cash flow for the fourth year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C04 =</div><div class=\"cell-en\">C04 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F04 =</div><div class=\"cell-en\">F04 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền của năm thứ năm</div><div class=\"cell-en\">Enter cash flow for the fifth year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C05 =</div><div class=\"cell-en\">C05 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F05 =</div><div class=\"cell-en\">F05 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">Nhập dòng tiền của năm thứ sáu</div><div class=\"cell-en\">Enter cash flow for the sixth year</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">C06 =</div><div class=\"cell-en\">C06 =</div></td> <td><div class=\"cell-vi\">5,000.00</div><div class=\"cell-en\">5,000.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">F06 =</div><div class=\"cell-en\">F06 =</div></td> <td><div class=\"cell-vi\">1.0</div><div class=\"cell-en\">1.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">Chọn NPV</div><div class=\"cell-en\">Select NPV</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">NPV</span></div><div class=\"cell-en\"><span class=\"primary-function\">NPV</span></div></td> <td><div class=\"cell-vi\">I</div><div class=\"cell-en\">I</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">Nhập lãi suất chiết khấu</div><div class=\"cell-en\">Enter discount rate</div></td> <td><div class=\"cell-vi\">9 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">9 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">I =</div><div class=\"cell-en\">I =</div></td> <td><div class=\"cell-vi\">9.00</div><div class=\"cell-en\">9.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">Tính NPV</div><div class=\"cell-en\">Compute NPV</div></td> <td><div class=\"cell-vi\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></div><div class=\"cell-en\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></div></td> <td><div class=\"cell-vi\">NPV =</div><div class=\"cell-en\">NPV =</div></td> <td><div class=\"cell-vi\">2,835.63</div><div class=\"cell-en\">2,835.63</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Step",
+          "vi": "Bước",
+          "enHtml": "Step",
+          "viHtml": "Bước"
+        },
+        {
+          "en": "Description",
+          "vi": "Mô tả",
+          "enHtml": "Description",
+          "viHtml": "Mô tả"
+        },
+        {
+          "en": "Enter",
+          "vi": "Nhập",
+          "enHtml": "Enter",
+          "viHtml": "Nhập"
+        },
+        {
+          "en": "Display",
+          "vi": "Hiển thị",
+          "enHtml": "Display",
+          "viHtml": "Hiển thị"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "Select cash flow worksheet",
+            "vi": "Chọn bảng tính dòng tiền",
+            "enHtml": "Select cash flow worksheet",
+            "viHtml": "Chọn bảng tính dòng tiền"
+          },
+          {
+            "en": "CF",
+            "vi": "CF",
+            "enHtml": "<span class=\"primary-function\">CF</span>",
+            "viHtml": "<span class=\"primary-function\">CF</span>"
+          },
+          {
+            "en": "CF0",
+            "vi": "CF0",
+            "enHtml": "CF0",
+            "viHtml": "CF0"
+          },
+          {
+            "en": "XXXX",
+            "vi": "XXXX",
+            "enHtml": "XXXX",
+            "viHtml": "XXXX"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "Clear the cash flow worksheet",
+            "vi": "Xóa bảng tính dòng tiền",
+            "enHtml": "Clear the cash flow worksheet",
+            "viHtml": "Xóa bảng tính dòng tiền"
+          },
+          {
+            "en": "2ND [CLR WORK]",
+            "vi": "2ND [CLR WORK]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[XÓA THAO TÁC]</span>"
+          },
+          {
+            "en": "CF0",
+            "vi": "CF0",
+            "enHtml": "CF0",
+            "viHtml": "CF0"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "Enter initial cash flow",
+            "vi": "Nhập dòng tiền ban đầu",
+            "enHtml": "Enter initial cash flow",
+            "viHtml": "Nhập dòng tiền ban đầu"
+          },
+          {
+            "en": "16000 +/- ENTER",
+            "vi": "16000 +/- ENTER",
+            "enHtml": "16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "16000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "CF0 =",
+            "vi": "CF₀ =",
+            "enHtml": "CF0 =",
+            "viHtml": "CF₀ ="
+          },
+          {
+            "en": "16,000.00",
+            "vi": "16,000.00",
+            "enHtml": "-16,000.00",
+            "viHtml": "-16,000.00"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "Enter cash flow for the first year",
+            "vi": "Nhập dòng tiền của năm thứ nhất",
+            "enHtml": "Enter cash flow for the first year",
+            "viHtml": "Nhập dòng tiền của năm thứ nhất"
+          },
+          {
+            "en": "↓ 2000 ENTER",
+            "vi": "↓ 2000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 2000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C01 =",
+            "vi": "C01 =",
+            "enHtml": "C01 =",
+            "viHtml": "C01 ="
+          },
+          {
+            "en": "2,000.00",
+            "vi": "2,000.00",
+            "enHtml": "2,000.00",
+            "viHtml": "2,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F01 =",
+            "vi": "F01 =",
+            "enHtml": "F01 =",
+            "viHtml": "F01 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "Enter cash flow for the second year",
+            "vi": "Nhập dòng tiền cho năm thứ hai",
+            "enHtml": "Enter cash flow for the second year",
+            "viHtml": "Nhập dòng tiền cho năm thứ hai"
+          },
+          {
+            "en": "↓ 4000 ENTER",
+            "vi": "↓ 4000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 4000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C02 =",
+            "vi": "C02 =",
+            "enHtml": "C02 =",
+            "viHtml": "C02 ="
+          },
+          {
+            "en": "4,000.00",
+            "vi": "4,000.00",
+            "enHtml": "4,000.00",
+            "viHtml": "4,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F02 =",
+            "vi": "F02 =",
+            "enHtml": "F02 =",
+            "viHtml": "F02 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "Enter cash flow for the third year",
+            "vi": "Nhập dòng tiền cho năm thứ ba",
+            "enHtml": "Enter cash flow for the third year",
+            "viHtml": "Nhập dòng tiền cho năm thứ ba"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C03 =",
+            "vi": "C03 =",
+            "enHtml": "C03 =",
+            "viHtml": "C03 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F03 =",
+            "vi": "F03 =",
+            "enHtml": "F03 =",
+            "viHtml": "F03 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "Enter cash flow for the fourth year",
+            "vi": "Nhập dòng tiền cho năm thứ tư",
+            "enHtml": "Enter cash flow for the fourth year",
+            "viHtml": "Nhập dòng tiền cho năm thứ tư"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C04 =",
+            "vi": "C04 =",
+            "enHtml": "C04 =",
+            "viHtml": "C04 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F04 =",
+            "vi": "F04 =",
+            "enHtml": "F04 =",
+            "viHtml": "F04 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "Enter cash flow for the fifth year",
+            "vi": "Nhập dòng tiền của năm thứ năm",
+            "enHtml": "Enter cash flow for the fifth year",
+            "viHtml": "Nhập dòng tiền của năm thứ năm"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C05 =",
+            "vi": "C05 =",
+            "enHtml": "C05 =",
+            "viHtml": "C05 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F05 =",
+            "vi": "F05 =",
+            "enHtml": "F05 =",
+            "viHtml": "F05 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "Enter cash flow for the sixth year",
+            "vi": "Nhập dòng tiền của năm thứ sáu",
+            "enHtml": "Enter cash flow for the sixth year",
+            "viHtml": "Nhập dòng tiền của năm thứ sáu"
+          },
+          {
+            "en": "↓ 5000 ENTER",
+            "vi": "↓ 5000 ENTER",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; 5000 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "C06 =",
+            "vi": "C06 =",
+            "enHtml": "C06 =",
+            "viHtml": "C06 ="
+          },
+          {
+            "en": "5,000.00",
+            "vi": "5,000.00",
+            "enHtml": "5,000.00",
+            "viHtml": "5,000.00"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "F06 =",
+            "vi": "F06 =",
+            "enHtml": "F06 =",
+            "viHtml": "F06 ="
+          },
+          {
+            "en": "1.0",
+            "vi": "1.0",
+            "enHtml": "1.0",
+            "viHtml": "1.0"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "Select NPV",
+            "vi": "Chọn NPV",
+            "enHtml": "Select NPV",
+            "viHtml": "Chọn NPV"
+          },
+          {
+            "en": "NPV",
+            "vi": "NPV",
+            "enHtml": "<span class=\"primary-function\">NPV</span>",
+            "viHtml": "<span class=\"primary-function\">NPV</span>"
+          },
+          {
+            "en": "I",
+            "vi": "I",
+            "enHtml": "I",
+            "viHtml": "I"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "Enter discount rate",
+            "vi": "Nhập lãi suất chiết khấu",
+            "enHtml": "Enter discount rate",
+            "viHtml": "Nhập lãi suất chiết khấu"
+          },
+          {
+            "en": "9 ENTER",
+            "vi": "9 ENTER",
+            "enHtml": "9 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "9 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "I =",
+            "vi": "I =",
+            "enHtml": "I =",
+            "viHtml": "I ="
+          },
+          {
+            "en": "9.00",
+            "vi": "9.00",
+            "enHtml": "9.00",
+            "viHtml": "9.00"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "Compute NPV",
+            "vi": "Tính NPV",
+            "enHtml": "Compute NPV",
+            "viHtml": "Tính NPV"
+          },
+          {
+            "en": "↓ CPT",
+            "vi": "↓ CPT",
+            "enHtml": "↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span>",
+            "viHtml": "↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span>"
+          },
+          {
+            "en": "NPV =",
+            "vi": "NPV =",
+            "enHtml": "NPV =",
+            "viHtml": "NPV ="
+          },
+          {
+            "en": "2,835.63",
+            "vi": "2,835.63",
+            "enHtml": "2,835.63",
+            "viHtml": "2,835.63"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "Giá trị hiện tại thuần",
+      "subtitleEn": "Net Present Value",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00010\">Video này đưa ra một ví dụ khác về <a href=\"https://openstax.org/r/how-to-use-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to how to use NPV\">cách sử dụng NPV</a> để đánh giá xem có nên chấp nhận hay từ chối một dự án.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00010\">This video provides another example of <a href=\"https://openstax.org/r/how-to-use-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to how to use NPV\">how to use NPV</a> to evaluate whether a project should be accepted or rejected.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00010\">This video provides another example of <a href=\"https://openstax.org/r/how-to-use-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to how to use NPV\">how to use NPV</a> to evaluate whether a project should be accepted or rejected.</p><p class=\"vn sub-vi\" id=\"para-00010\">Video này đưa ra một ví dụ khác về <a href=\"https://openstax.org/r/how-to-use-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to how to use NPV\">cách sử dụng NPV</a> để đánh giá xem có nên chấp nhận hay từ chối một dự án.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "This video provides another example of <a href=\"https://openstax.org/r/how-to-use-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to how to use NPV\">how to use NPV</a> to evaluate whether a project should be accepted or rejected.",
+          "vi": "Video này đưa ra một ví dụ khác về <a href=\"https://openstax.org/r/how-to-use-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to how to use NPV\">cách sử dụng NPV</a> để đánh giá xem có nên chấp nhận hay từ chối một dự án.",
+          "enClean": "This video provides another example of how to use NPV to evaluate whether a project should be accepted or rejected.",
+          "viClean": "Video này đưa ra một ví dụ khác về cách sử dụng NPV để đánh giá xem có nên chấp nhận hay từ chối một dự án."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Advantages",
+      "vi": "Ưu điểm",
+      "enClean": "Advantages",
+      "viClean": "Ưu điểm"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "The NPV method solves several of the listed problems with the payback period approach. First, the NPV method uses the time value of money concept. All of the cash flows are discounted back to their present value to be compared. Second, the NPV method provides a clear decision criterion. Projects with a positive NPV should be accepted, and projects with a negative NPV should be rejected. Third, the discount rate used to discount future cash flows to the present can be increased or decreased to adjust for the riskiness of the project’s cash flows.",
+      "vi": "Phương pháp NPV khắc phục một số hạn chế của phương pháp thời gian hoàn vốn. Thứ nhất, phương pháp NPV vận dụng khái niệm giá trị thời gian của tiền. Tất cả các dòng tiền đều được chiết khấu về giá trị hiện tại để so sánh. Thứ hai, phương pháp NPV đưa ra tiêu chí quyết định rõ ràng: chấp nhận các dự án có NPV dương và từ chối các dự án có NPV âm. Thứ ba, có thể tăng hoặc giảm lãi suất chiết khấu dùng để chiết khấu các dòng tiền tương lai về hiện tại nhằm điều chỉnh theo mức độ rủi ro của dòng tiền dự án.",
+      "enClean": "The NPV method solves several of the listed problems with the payback period approach. First, the NPV method uses the time value of money concept. All of the cash flows are discounted back to their present value to be compared. Second, the NPV method provides a clear decision criterion. Projects with a positive NPV should be accepted, and projects with a negative NPV should be rejected. Third, the discount rate used to discount future cash flows to the present can be increased or decreased to adjust for the riskiness of the project’s cash flows.",
+      "viClean": "Phương pháp NPV khắc phục một số hạn chế của phương pháp thời gian hoàn vốn. Thứ nhất, phương pháp NPV vận dụng khái niệm giá trị thời gian của tiền. Tất cả các dòng tiền đều được chiết khấu về giá trị hiện tại để so sánh. Thứ hai, phương pháp NPV đưa ra tiêu chí quyết định rõ ràng: chấp nhận các dự án có NPV dương và từ chối các dự án có NPV âm. Thứ ba, có thể tăng hoặc giảm lãi suất chiết khấu dùng để chiết khấu các dòng tiền tương lai về hiện tại nhằm điều chỉnh theo mức độ rủi ro của dòng tiền dự án."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Disadvantages",
+      "vi": "Nhược điểm",
+      "enClean": "Disadvantages",
+      "viClean": "Nhược điểm"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "The NPV method can be difficult for someone without a finance background to understand. Also, the NPV method can be problematic when available capital resources are limited. The NPV method provides a criterion for whether or not a project is a good project. It does not always provide a good solution when a company must make a choice between several acceptable projects because funds are not available to pursue them all.",
+      "vi": "Người không có nền tảng về tài chính có thể khó hiểu phương pháp NPV. Ngoài ra, phương pháp NPV có thể không phù hợp khi nguồn vốn sẵn có bị hạn chế. Phương pháp NPV đưa ra tiêu chí để xác định một dự án có đáng thực hiện hay không. Tuy nhiên, phương pháp này không phải lúc nào cũng đưa ra giải pháp tốt khi công ty phải lựa chọn giữa nhiều dự án đều được chấp nhận nhưng không có đủ vốn để thực hiện tất cả.",
+      "enClean": "The NPV method can be difficult for someone without a finance background to understand. Also, the NPV method can be problematic when available capital resources are limited. The NPV method provides a criterion for whether or not a project is a good project. It does not always provide a good solution when a company must make a choice between several acceptable projects because funds are not available to pursue them all.",
+      "viClean": "Người không có nền tảng về tài chính có thể khó hiểu phương pháp NPV. Ngoài ra, phương pháp NPV có thể không phù hợp khi nguồn vốn sẵn có bị hạn chế. Phương pháp NPV đưa ra tiêu chí để xác định một dự án có đáng thực hiện hay không. Tuy nhiên, phương pháp này không phải lúc nào cũng đưa ra giải pháp tốt khi công ty phải lựa chọn giữa nhiều dự án đều được chấp nhận nhưng không có đủ vốn để thực hiện tất cả."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Tính NPV",
+      "subtitleEn": "Calculating NVP",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"> <p class=\"vn\" id=\"para-00013\">Giả sử công ty bạn đang cân nhắc một dự án có chi phí 30.000 USD trong năm nay. Dòng tiền vào từ dự án này dự kiến là 6.000 USD vào năm tới và 8.000 USD vào năm tiếp theo. Dòng tiền vào dự kiến tăng 2.000 USD mỗi năm, đạt 18.000 USD vào năm thứ 7, là năm cuối cùng của dự án. Bạn biết rằng chi phí sử dụng vốn của công ty là 9%. Hãy dùng máy tính tài chính để tính NPV nhằm xác định liệu đây có phải là dự án tốt để công ty thực hiện hay không (xem <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.5\">Bảng 16.5</a>).</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"> <p class=\"vn\" id=\"para-00014\"><strong>Lời giải:</strong></p> <div class=\"os-table\" id=\"table-00003\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00003\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Chọn bảng tính dòng tiền</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"vn\" data-align=\"left\">CF0</td> <td class=\"vn\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Xóa bảng tính dòng tiền</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"vn\" data-align=\"left\">CF0</td> <td class=\"vn\" data-align=\"right\">0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền ban đầu</td> <td class=\"vn\" data-align=\"left\">30000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">CF₀ =</td> <td class=\"vn\" data-align=\"right\">-30,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ nhất</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 6000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C01 =</td> <td class=\"vn\" data-align=\"right\">6,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F01 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền năm thứ hai</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 8000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C02 =</td> <td class=\"vn\" data-align=\"right\">8,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F02 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">6</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền năm thứ ba</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 10000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C03 =</td> <td class=\"vn\" data-align=\"right\">10,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F03 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">7</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền năm thứ tư</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 12000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C04 =</td> <td class=\"vn\" data-align=\"right\">12,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F04 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">8</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ năm</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 14000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C05 =</td> <td class=\"vn\" data-align=\"right\">14,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F05 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">9</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ sáu</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 16000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C06 =</td> <td class=\"vn\" data-align=\"right\">16,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F06 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">10</td> <td class=\"vn\" data-align=\"left\">Nhập dòng tiền của năm thứ bảy</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 18000 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">C07 =</td> <td class=\"vn\" data-align=\"right\">18,000.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">F07 =</td> <td class=\"vn\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">11</td> <td class=\"vn\" data-align=\"left\">Chọn NPV</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">NPV</span></td> <td class=\"vn\" data-align=\"left\">I</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">12</td> <td class=\"vn\" data-align=\"left\">Nhập lãi suất chiết khấu</td> <td class=\"vn\" data-align=\"left\">9 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">I =</td> <td class=\"vn\" data-align=\"right\">9.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">13</td> <td class=\"vn\" data-align=\"left\">Tính NPV</td> <td class=\"vn\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></td> <td class=\"vn\" data-align=\"left\">NPV =</td> <td class=\"vn\" data-align=\"right\">26,946.90</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label vn\">Bảng</span> <span class=\"os-number\">16.5</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Các bước tính NPV bằng máy tính</span> <span class=\"os-divider\"> </span> </div> </div> <p class=\"vn\" id=\"para-00015\">Giá trị hiện tại thuần (NPV) của dự án này là 26.946,90 USD. Việc thực hiện dự án sẽ tạo ra giá trị hiện tại thuần là 26.946,90 USD; do đó, đây là một dự án tốt và nên được thực hiện.</p> </section> </details> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"> <p class=\"eng\" id=\"para-00013\">Suppose your company is considering a project that will cost $30,000 this year. The cash inflow from this project is expected to be $6,000 next year and $8,000 the following year. The cash inflow is expected to increase by $2,000 yearly, resulting in a cash inflow of $18,000 in year 7, the final year of the project. You know that your company’s cost of funds is 9%. Use a financial calculator to calculate NPV to determine whether this is a good project for your company to undertake (see <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 16.5\">Table 16.5</a>).</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"> <p class=\"eng\" id=\"para-00014\"><strong>Solution:</strong></p> <div class=\"os-table\" id=\"table-00003\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00003\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Select cash flow worksheet</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"eng\" data-align=\"left\">CF0</td> <td class=\"eng\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Clear the cash flow worksheet</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"eng\" data-align=\"left\">CF0</td> <td class=\"eng\" data-align=\"right\">0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter initial cash flow</td> <td class=\"eng\" data-align=\"left\">30000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">CF0 =</td> <td class=\"eng\" data-align=\"right\">-30,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the first year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 6000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C01 =</td> <td class=\"eng\" data-align=\"right\">6,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F01 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the second year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 8000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C02 =</td> <td class=\"eng\" data-align=\"right\">8,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F02 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">6</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the third year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 10000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C03 =</td> <td class=\"eng\" data-align=\"right\">10,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F03 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">7</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the fourth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 12000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C04 =</td> <td class=\"eng\" data-align=\"right\">12,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F04 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">8</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the fifth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 14000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C05 =</td> <td class=\"eng\" data-align=\"right\">14,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F05 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">9</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the sixth year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 16000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C06 =</td> <td class=\"eng\" data-align=\"right\">16,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F06 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">10</td> <td class=\"eng\" data-align=\"left\">Enter cash flow for the seventh year</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 18000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">C07 =</td> <td class=\"eng\" data-align=\"right\">18,000.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">F07 =</td> <td class=\"eng\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">11</td> <td class=\"eng\" data-align=\"left\">Select NPV</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">NPV</span></td> <td class=\"eng\" data-align=\"left\">I</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">12</td> <td class=\"eng\" data-align=\"left\">Enter discount rate</td> <td class=\"eng\" data-align=\"left\">9 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">I =</td> <td class=\"eng\" data-align=\"right\">9.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">13</td> <td class=\"eng\" data-align=\"left\">Compute NPV</td> <td class=\"eng\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></td> <td class=\"eng\" data-align=\"left\">NPV =</td> <td class=\"eng\" data-align=\"right\">26,946.90</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng\">Table </span> <span class=\"os-number\">16.5</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">Calculator Steps for NPV</span> <span class=\"os-divider\"> </span> </div> </div> <p class=\"eng\" id=\"para-00015\">The NPV for this project is $26,946.90. Undertaking this project will add a net present value of $26,946.90; therefore, this is a good project that should be undertaken.</p> </section> </details> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"> <p class=\"eng sub-en\" id=\"para-00013\">Suppose your company is considering a project that will cost $30,000 this year. The cash inflow from this project is expected to be $6,000 next year and $8,000 the following year. The cash inflow is expected to increase by $2,000 yearly, resulting in a cash inflow of $18,000 in year 7, the final year of the project. You know that your company’s cost of funds is 9%. Use a financial calculator to calculate NPV to determine whether this is a good project for your company to undertake (see <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 16.5\">Table 16.5</a>).</p><p class=\"vn sub-vi\" id=\"para-00013\">Giả sử công ty bạn đang cân nhắc một dự án có chi phí 30.000 USD trong năm nay. Dòng tiền vào từ dự án này dự kiến là 6.000 USD vào năm tới và 8.000 USD vào năm tiếp theo. Dòng tiền vào dự kiến tăng 2.000 USD mỗi năm, đạt 18.000 USD vào năm thứ 7, là năm cuối cùng của dự án. Bạn biết rằng chi phí sử dụng vốn của công ty là 9%. Hãy dùng máy tính tài chính để tính NPV nhằm xác định liệu đây có phải là dự án tốt để công ty thực hiện hay không (xem <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.5\">Bảng 16.5</a>).</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"> <p class=\"eng sub-en\" id=\"para-00014\"><strong>Solution:</strong></p><p class=\"vn sub-vi\" id=\"para-00014\"><strong>Lời giải:</strong></p> <div class=\"os-table\" id=\"table-00003\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00003\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Step</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Description</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Enter</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"eng hidden\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th><th class=\"vn visible\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\" data-align=\"center\">1</td><td class=\"vn visible\" data-align=\"center\">1</td> <td class=\"eng hidden\" data-align=\"left\">Select cash flow worksheet</td><td class=\"vn visible\" data-align=\"left\">Chọn bảng tính dòng tiền</td> <td class=\"eng hidden\" data-align=\"left\"><span class=\"primary-function\">CF</span></td><td class=\"vn visible\" data-align=\"left\"><span class=\"primary-function\">CF</span></td> <td class=\"eng hidden\" data-align=\"left\">CF0</td><td class=\"vn visible\" data-align=\"left\">CF0</td> <td class=\"eng hidden\" data-align=\"right\">XXXX</td><td class=\"vn visible\" data-align=\"right\">XXXX</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">2</td><td class=\"vn visible\" data-align=\"center\">2</td> <td class=\"eng hidden\" data-align=\"left\">Clear the cash flow worksheet</td><td class=\"vn visible\" data-align=\"left\">Xóa bảng tính dòng tiền</td> <td class=\"eng hidden\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td><td class=\"vn visible\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"eng hidden\" data-align=\"left\">CF0</td><td class=\"vn visible\" data-align=\"left\">CF0</td> <td class=\"eng hidden\" data-align=\"right\">0</td><td class=\"vn visible\" data-align=\"right\">0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">3</td><td class=\"vn visible\" data-align=\"center\">3</td> <td class=\"eng hidden\" data-align=\"left\">Enter initial cash flow</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền ban đầu</td> <td class=\"eng hidden\" data-align=\"left\">30000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">30000 <span class=\"primary-function\">+/-</span> <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">CF0 =</td><td class=\"vn visible\" data-align=\"left\">CF₀ =</td> <td class=\"eng hidden\" data-align=\"right\">-30,000.00</td><td class=\"vn visible\" data-align=\"right\">-30,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">4</td><td class=\"vn visible\" data-align=\"center\">4</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the first year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền của năm thứ nhất</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 6000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 6000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C01 =</td><td class=\"vn visible\" data-align=\"left\">C01 =</td> <td class=\"eng hidden\" data-align=\"right\">6,000.00</td><td class=\"vn visible\" data-align=\"right\">6,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F01 =</td><td class=\"vn visible\" data-align=\"left\">F01 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">5</td><td class=\"vn visible\" data-align=\"center\">5</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the second year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền năm thứ hai</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 8000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 8000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C02 =</td><td class=\"vn visible\" data-align=\"left\">C02 =</td> <td class=\"eng hidden\" data-align=\"right\">8,000.00</td><td class=\"vn visible\" data-align=\"right\">8,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F02 =</td><td class=\"vn visible\" data-align=\"left\">F02 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">6</td><td class=\"vn visible\" data-align=\"center\">6</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the third year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền năm thứ ba</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 10000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 10000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C03 =</td><td class=\"vn visible\" data-align=\"left\">C03 =</td> <td class=\"eng hidden\" data-align=\"right\">10,000.00</td><td class=\"vn visible\" data-align=\"right\">10,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F03 =</td><td class=\"vn visible\" data-align=\"left\">F03 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">7</td><td class=\"vn visible\" data-align=\"center\">7</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the fourth year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền năm thứ tư</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 12000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 12000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C04 =</td><td class=\"vn visible\" data-align=\"left\">C04 =</td> <td class=\"eng hidden\" data-align=\"right\">12,000.00</td><td class=\"vn visible\" data-align=\"right\">12,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F04 =</td><td class=\"vn visible\" data-align=\"left\">F04 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">8</td><td class=\"vn visible\" data-align=\"center\">8</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the fifth year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền của năm thứ năm</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 14000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 14000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C05 =</td><td class=\"vn visible\" data-align=\"left\">C05 =</td> <td class=\"eng hidden\" data-align=\"right\">14,000.00</td><td class=\"vn visible\" data-align=\"right\">14,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F05 =</td><td class=\"vn visible\" data-align=\"left\">F05 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">9</td><td class=\"vn visible\" data-align=\"center\">9</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the sixth year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền của năm thứ sáu</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 16000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 16000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C06 =</td><td class=\"vn visible\" data-align=\"left\">C06 =</td> <td class=\"eng hidden\" data-align=\"right\">16,000.00</td><td class=\"vn visible\" data-align=\"right\">16,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F06 =</td><td class=\"vn visible\" data-align=\"left\">F06 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">10</td><td class=\"vn visible\" data-align=\"center\">10</td> <td class=\"eng hidden\" data-align=\"left\">Enter cash flow for the seventh year</td><td class=\"vn visible\" data-align=\"left\">Nhập dòng tiền của năm thứ bảy</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 18000 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; 18000 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">C07 =</td><td class=\"vn visible\" data-align=\"left\">C07 =</td> <td class=\"eng hidden\" data-align=\"right\">18,000.00</td><td class=\"vn visible\" data-align=\"right\">18,000.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">&nbsp;</td><td class=\"vn visible\" data-align=\"left\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"left\">↓</td><td class=\"vn visible\" data-align=\"left\">↓</td> <td class=\"eng hidden\" data-align=\"left\">F07 =</td><td class=\"vn visible\" data-align=\"left\">F07 =</td> <td class=\"eng hidden\" data-align=\"right\">1.0</td><td class=\"vn visible\" data-align=\"right\">1.0</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">11</td><td class=\"vn visible\" data-align=\"center\">11</td> <td class=\"eng hidden\" data-align=\"left\">Select NPV</td><td class=\"vn visible\" data-align=\"left\">Chọn NPV</td> <td class=\"eng hidden\" data-align=\"left\"><span class=\"primary-function\">NPV</span></td><td class=\"vn visible\" data-align=\"left\"><span class=\"primary-function\">NPV</span></td> <td class=\"eng hidden\" data-align=\"left\">I</td><td class=\"vn visible\" data-align=\"left\">I</td> <td class=\"eng hidden\" data-align=\"right\">0.00</td><td class=\"vn visible\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">12</td><td class=\"vn visible\" data-align=\"center\">12</td> <td class=\"eng hidden\" data-align=\"left\">Enter discount rate</td><td class=\"vn visible\" data-align=\"left\">Nhập lãi suất chiết khấu</td> <td class=\"eng hidden\" data-align=\"left\">9 <span class=\"primary-function\">ENTER</span></td><td class=\"vn visible\" data-align=\"left\">9 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng hidden\" data-align=\"left\">I =</td><td class=\"vn visible\" data-align=\"left\">I =</td> <td class=\"eng hidden\" data-align=\"right\">9.00</td><td class=\"vn visible\" data-align=\"right\">9.00</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">13</td><td class=\"vn visible\" data-align=\"center\">13</td> <td class=\"eng hidden\" data-align=\"left\">Compute NPV</td><td class=\"vn visible\" data-align=\"left\">Tính NPV</td> <td class=\"eng hidden\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></td><td class=\"vn visible\" data-align=\"left\">↓ &nbsp;&nbsp;&nbsp; <span class=\"primary-function\">CPT</span></td> <td class=\"eng hidden\" data-align=\"left\">NPV =</td><td class=\"vn visible\" data-align=\"left\">NPV =</td> <td class=\"eng hidden\" data-align=\"right\">26,946.90</td><td class=\"vn visible\" data-align=\"right\">26,946.90</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng sub-en\">Table </span><span class=\"os-title-label vn sub-vi\">Bảng</span> <span class=\"os-number\">16.5</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng sub-en\" data-type=\"title\">Calculator Steps for NPV</span><span class=\"os-title vn sub-vi\" data-type=\"title\">Các bước tính NPV bằng máy tính</span> <span class=\"os-divider\"> </span> </div> </div> <p class=\"eng sub-en\" id=\"para-00015\">The NPV for this project is $26,946.90. Undertaking this project will add a net present value of $26,946.90; therefore, this is a good project that should be undertaken.</p><p class=\"vn sub-vi\" id=\"para-00015\">Giá trị hiện tại thuần (NPV) của dự án này là 26.946,90 USD. Việc thực hiện dự án sẽ tạo ra giá trị hiện tại thuần là 26.946,90 USD; do đó, đây là một dự án tốt và nên được thực hiện.</p> </section> </details> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Suppose your company is considering a project that will cost $30,000 this year. The cash inflow from this project is expected to be $6,000 next year and $8,000 the following year. The cash inflow is expected to increase by $2,000 yearly, resulting in a cash inflow of $18,000 in year 7, the final year of the project. You know that your company’s cost of funds is 9%. Use a financial calculator to calculate NPV to determine whether this is a good project for your company to undertake (see <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 16.5\">Table 16.5</a>).",
+          "vi": "Giả sử công ty bạn đang cân nhắc một dự án có chi phí 30.000 USD trong năm nay. Dòng tiền vào từ dự án này dự kiến là 6.000 USD vào năm tới và 8.000 USD vào năm tiếp theo. Dòng tiền vào dự kiến tăng 2.000 USD mỗi năm, đạt 18.000 USD vào năm thứ 7, là năm cuối cùng của dự án. Bạn biết rằng chi phí sử dụng vốn của công ty là 9%. Hãy dùng máy tính tài chính để tính NPV nhằm xác định liệu đây có phải là dự án tốt để công ty thực hiện hay không (xem <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.5\">Bảng 16.5</a>).",
+          "enClean": "Suppose your company is considering a project that will cost $30,000 this year. The cash inflow from this project is expected to be $6,000 next year and $8,000 the following year. The cash inflow is expected to increase by $2,000 yearly, resulting in a cash inflow of $18,000 in year 7, the final year of the project. You know that your company’s cost of funds is 9%. Use a financial calculator to calculate NPV to determine whether this is a good project for your company to undertake (see Table 16.5).",
+          "viClean": "Giả sử công ty bạn đang cân nhắc một dự án có chi phí 30.000 đô la trong năm nay. Dòng tiền vào từ dự án này dự kiến là 6.000 đô la vào năm tới và 8.000 đô la vào năm tiếp theo. Dòng tiền vào dự kiến tăng 2.000 đô la mỗi năm, đạt 18.000 đô la vào năm thứ 7, là năm cuối cùng của dự án. Bạn biết rằng chi phí sử dụng vốn của công ty là 9%. Hãy dùng máy tính tài chính để tính NPV nhằm xác định liệu đây có phải là dự án tốt để công ty thực hiện hay không (xem Bảng 16.5)."
+        },
+        {
+          "en": "<strong>Solution:</strong>",
+          "vi": "<strong>Lời giải:</strong>",
+          "enClean": "Solution:",
+          "viClean": "Lời giải:"
+        },
+        {
+          "en": "The NPV for this project is $26,946.90. Undertaking this project will add a net present value of $26,946.90; therefore, this is a good project that should be undertaken.",
+          "vi": "Giá trị hiện tại thuần (NPV) của dự án này là 26.946,90 USD. Việc thực hiện dự án sẽ tạo ra giá trị hiện tại thuần là 26.946,90 USD; do đó, đây là một dự án tốt và nên được thực hiện.",
+          "enClean": "The NPV for this project is $26,946.90. Undertaking this project will add a net present value of $26,946.90; therefore, this is a good project that should be undertaken.",
+          "viClean": "Giá trị hiện tại ròng (NPV) của dự án này là 26.946,90 đô la. Việc thực hiện dự án sẽ tạo ra giá trị hiện tại ròng là 26.946,90 đô la; do đó, đây là một dự án tốt và nên được thực hiện."
+        }
+      ]
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "Tính NPV của chương trình MBA",
+      "subtitleEn": "Calculating the NPV of an MBA Program",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00016\">Có thể sử dụng phép tính NPV làm công cụ ra quyết định khi bạn cân nhắc liệu có nên chi tiền hôm nay để kiếm tiền trong tương lai hay không. Trang web về <a href=\"https://openstax.org/r/calculating-the-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to calculating the NPV on an MBA degree\">tính NPV khi theo học chương trình MBA</a> giúp bạn áp dụng khái niệm này trong môi trường học tập. Chi phí ban đầu để theo học chương trình MBA bao gồm cả học phí và khoản tiền lương mà một sinh viên học toàn thời gian có thể kiếm được nếu không đi học. Vì sao việc tính cả khoản tiền lương bị mất này là phù hợp? Nếu muốn cân nhắc theo học chương trình MBA bán thời gian, cho phép vừa làm việc vừa hoàn thành chương trình, sinh viên cần điều chỉnh phân tích này như thế nào?</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00016\">The NPV calculation can be used as a decision tool when you are deciding whether you should spend money today to make money in the future. This website on <a href=\"https://openstax.org/r/calculating-the-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to calculating the NPV on an MBA degree\">calculating the NPV on an MBA degree</a> lets you apply this concept in an educational setting. The initial cost of the MBA includes both the dollars spent on tuition and the wages that a full-time student could have earned if they were not in school. Why is it appropriate to include these forgone wages in the calculation? What adjustments would students need to make to this analysis if they wanted to consider attending a part-time MBA program that allowed them to continue working while completing the program?</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00016\">The NPV calculation can be used as a decision tool when you are deciding whether you should spend money today to make money in the future. This website on <a href=\"https://openstax.org/r/calculating-the-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to calculating the NPV on an MBA degree\">calculating the NPV on an MBA degree</a> lets you apply this concept in an educational setting. The initial cost of the MBA includes both the dollars spent on tuition and the wages that a full-time student could have earned if they were not in school. Why is it appropriate to include these forgone wages in the calculation? What adjustments would students need to make to this analysis if they wanted to consider attending a part-time MBA program that allowed them to continue working while completing the program?</p><p class=\"vn sub-vi\" id=\"para-00016\">Có thể sử dụng phép tính NPV làm công cụ ra quyết định khi bạn cân nhắc liệu có nên chi tiền hôm nay để kiếm tiền trong tương lai hay không. Trang web về <a href=\"https://openstax.org/r/calculating-the-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to calculating the NPV on an MBA degree\">tính NPV khi theo học chương trình MBA</a> giúp bạn áp dụng khái niệm này trong môi trường học tập. Chi phí ban đầu để theo học chương trình MBA bao gồm cả học phí và khoản tiền lương mà một sinh viên học toàn thời gian có thể kiếm được nếu không đi học. Vì sao việc tính cả khoản tiền lương bị mất này là phù hợp? Nếu muốn cân nhắc theo học chương trình MBA bán thời gian, cho phép vừa làm việc vừa hoàn thành chương trình, sinh viên cần điều chỉnh phân tích này như thế nào?</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The NPV calculation can be used as a decision tool when you are deciding whether you should spend money today to make money in the future. This website on <a href=\"https://openstax.org/r/calculating-the-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to calculating the NPV on an MBA degree\">calculating the NPV on an MBA degree</a> lets you apply this concept in an educational setting. The initial cost of the MBA includes both the dollars spent on tuition and the wages that a full-time student could have earned if they were not in school. Why is it appropriate to include these forgone wages in the calculation? What adjustments would students need to make to this analysis if they wanted to consider attending a part-time MBA program that allowed them to continue working while completing the program?",
+          "vi": "Có thể sử dụng phép tính NPV làm công cụ ra quyết định khi bạn cân nhắc liệu có nên chi tiền hôm nay để kiếm tiền trong tương lai hay không. Trang web về <a href=\"https://openstax.org/r/calculating-the-NPV\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to calculating the NPV on an MBA degree\">tính NPV khi theo học chương trình MBA</a> giúp bạn áp dụng khái niệm này trong môi trường học tập. Chi phí ban đầu để theo học chương trình MBA bao gồm cả học phí và khoản tiền lương mà một sinh viên học toàn thời gian có thể kiếm được nếu không đi học. Vì sao việc tính cả khoản tiền lương bị mất này là phù hợp? Nếu muốn cân nhắc theo học chương trình MBA bán thời gian, cho phép vừa làm việc vừa hoàn thành chương trình, sinh viên cần điều chỉnh phân tích này như thế nào?",
+          "enClean": "The NPV calculation can be used as a decision tool when you are deciding whether you should spend money today to make money in the future. This website on calculating the NPV on an MBA degree lets you apply this concept in an educational setting. The initial cost of the MBA includes both the dollars spent on tuition and the wages that a full-time student could have earned if they were not in school. Why is it appropriate to include these forgone wages in the calculation? What adjustments would students need to make to this analysis if they wanted to consider attending a part-time MBA program that allowed them to continue working while completing the program?",
+          "viClean": "Có thể sử dụng phép tính NPV làm công cụ ra quyết định khi bạn cân nhắc liệu có nên chi tiền hôm nay để kiếm tiền trong tương lai hay không. Trang web về tính NPV khi theo học chương trình MBA giúp bạn áp dụng khái niệm này trong môi trường học tập. Chi phí ban đầu để theo học chương trình MBA bao gồm cả học phí và khoản tiền lương mà một sinh viên học toàn thời gian có thể kiếm được nếu không đi học. Vì sao việc tính cả khoản tiền lương bị mất này là phù hợp? Nếu muốn cân nhắc theo học chương trình MBA bán thời gian, cho phép vừa làm việc vừa hoàn thành chương trình, sinh viên cần điều chỉnh phân tích này như thế nào?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "NPV Profile",
+      "vi": "Đồ thị NPV",
+      "enClean": "NPV Profile",
+      "viClean": "Đồ thị NPV"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "The NPV of a project depends on the expected cash flows from the project and the discount rate used to translate those expected cash flows to the present value. When we used a 9% discount rate, the NPV of the embroidery machine project was $2,836. If a higher discount rate is used, the present value of future cash flows falls, and the NPV of the project falls.",
+      "vi": "NPV của một dự án phụ thuộc vào dòng tiền dự kiến từ dự án và lãi suất chiết khấu được sử dụng để quy đổi dòng tiền dự kiến đó về giá trị hiện tại. Khi sử dụng lãi suất chiết khấu 9%, NPV của dự án mua máy thêu là 2.836 USD. Nếu sử dụng lãi suất chiết khấu cao hơn, giá trị hiện tại của dòng tiền tương lai sẽ giảm và NPV của dự án cũng giảm.",
+      "enClean": "The NPV of a project depends on the expected cash flows from the project and the discount rate used to translate those expected cash flows to the present value. When we used a 9% discount rate, the NPV of the embroidery machine project was $2,836. If a higher discount rate is used, the present value of future cash flows falls, and the NPV of the project falls.",
+      "viClean": "NPV của một dự án phụ thuộc vào dòng tiền dự kiến từ dự án và lãi suất chiết khấu được sử dụng để quy đổi dòng tiền dự kiến đó về giá trị hiện tại. Khi sử dụng lãi suất chiết khấu 9%, NPV của dự án mua máy thêu là 2.836 USD. Nếu sử dụng lãi suất chiết khấu cao hơn, giá trị hiện tại của dòng tiền tương lai sẽ giảm và NPV của dự án cũng giảm."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Theoretically, we should use the firm’s cost to attract capital as the discount rate when calculating NPV. In reality, it is difficult to estimate this cost of capital accurately and confidently. Because the discount rate is an approximate value, we want to determine whether a small error in our estimate is important to our overall conclusion. We can do this by creating an NPV profile, which graphs the NPV at a variety of discount rates and allows us to determine how sensitive the NPV is to changes in the discount rate.",
+      "vi": "Về mặt lý thuyết, khi tính NPV, chúng ta nên sử dụng chi phí huy động vốn của doanh nghiệp làm lãi suất chiết khấu. Trên thực tế, việc ước tính chính xác và đáng tin cậy chi phí sử dụng vốn này rất khó. Vì lãi suất chiết khấu chỉ là một giá trị ước tính, chúng ta cần xác định liệu sai số nhỏ trong ước tính có ảnh hưởng đáng kể đến kết luận chung hay không. Có thể thực hiện việc này bằng cách lập đồ thị NPV, biểu diễn NPV ứng với nhiều mức lãi suất chiết khấu khác nhau, qua đó xác định mức độ nhạy cảm của NPV trước những thay đổi của lãi suất chiết khấu.",
+      "enClean": "Theoretically, we should use the firm’s cost to attract capital as the discount rate when calculating NPV. In reality, it is difficult to estimate this cost of capital accurately and confidently. Because the discount rate is an approximate value, we want to determine whether a small error in our estimate is important to our overall conclusion. We can do this by creating an NPV profile, which graphs the NPV at a variety of discount rates and allows us to determine how sensitive the NPV is to changes in the discount rate.",
+      "viClean": "Về mặt lý thuyết, khi tính NPV, chúng ta nên sử dụng chi phí huy động vốn của doanh nghiệp làm lãi suất chiết khấu. Trên thực tế, việc ước tính chính xác và đáng tin cậy chi phí sử dụng vốn này rất khó. Vì lãi suất chiết khấu chỉ là một giá trị ước tính, chúng ta cần xác định liệu sai số nhỏ trong ước tính có ảnh hưởng đáng kể đến kết luận chung hay không. Có thể thực hiện việc này bằng cách lập đồ thị NPV, biểu diễn NPV ứng với nhiều mức lãi suất chiết khấu khác nhau, qua đó xác định mức độ nhạy cảm của NPV trước những thay đổi của lãi suất chiết khấu."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "To construct an NPV profile for Sam’s, select several discount rates and compute the NPV for the embroidery machine project using each of those discount rates. <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00004\" class=\"autogenerated-content\" aria-label=\"View Table 16.6\">Table 16.6</a> below shows the NPV for several discount rates. Notice that if the discount rate is zero, the NPV is simply the sum of the cash flows. As the discount rate becomes larger, the NPV falls and eventually becomes negative.",
+      "vi": "Để lập đồ thị NPV cho Sam’s, hãy chọn một số mức lãi suất chiết khấu và tính NPV của dự án máy thêu theo từng mức đó. <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00004\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.6\">Bảng 16.6</a> dưới đây cho biết NPV ứng với một số mức lãi suất chiết khấu. Lưu ý rằng nếu lãi suất chiết khấu bằng 0, NPV đơn giản là tổng các dòng tiền. Khi lãi suất chiết khấu tăng, NPV giảm và cuối cùng trở thành số âm.",
+      "enClean": "To construct an NPV profile for Sam’s, select several discount rates and compute the NPV for the embroidery machine project using each of those discount rates. Table 16.6 below shows the NPV for several discount rates. Notice that if the discount rate is zero, the NPV is simply the sum of the cash flows. As the discount rate becomes larger, the NPV falls and eventually becomes negative.",
+      "viClean": "Để lập đồ thị NPV cho Sam’s, hãy chọn một số mức lãi suất chiết khấu và tính NPV của dự án máy thêu theo từng mức đó. Bảng 16.6 dưới đây cho biết NPV ứng với một số mức lãi suất chiết khấu. Lưu ý rằng nếu lãi suất chiết khấu bằng 0, NPV đơn giản là tổng các dòng tiền. Khi lãi suất chiết khấu tăng, NPV giảm và cuối cùng trở thành số âm."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "The information in <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00004\" class=\"autogenerated-content\" aria-label=\"View Table 16.6\">Table 16.6</a> is presented in a graph in <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 16.2\">Figure 16.2</a>. We can see that the graph crosses the horizontal axis at about 14%. To the left, or at lower discount rates, the NPV is positive. If you are confident that the firm’s cost of attracting funds is less than 14%, the company should accept the project. If the cost of capital is more than 14%, however, the NPV is negative, and the company should reject the project.",
+      "vi": "Thông tin trong <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#table-00004\" class=\"autogenerated-content\" aria-label=\"View Bảng 16.6\">Bảng 16.6</a> được trình bày dưới dạng đồ thị trong <a href=\"../chapter-16/16-2-net-present-value-npv-method.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 16.2\">Hình 16.2</a>. Có thể thấy đồ thị cắt trục hoành tại khoảng 14%. Ở phía bên trái, tức là tại các mức lãi suất chiết khấu thấp hơn, NPV dương. Nếu bạn tin chắc rằng chi phí huy động vốn của doanh nghiệp thấp hơn 14%, công ty nên chấp nhận dự án. Tuy nhiên, nếu chi phí sử dụng vốn cao hơn 14%, NPV sẽ âm và công ty nên từ chối dự án.",
+      "enClean": "The information in Table 16.6 is presented in a graph in Figure 16.2. We can see that the graph crosses the horizontal axis at about 14%. To the left, or at lower discount rates, the NPV is positive. If you are confident that the firm’s cost of attracting funds is less than 14%, the company should accept the project. If the cost of capital is more than 14%, however, the NPV is negative, and the company should reject the project.",
+      "viClean": "Thông tin trong Bảng 16.6 được trình bày dưới dạng đồ thị trong Hình 16.2. Có thể thấy đồ thị cắt trục hoành tại khoảng 14%. Ở phía bên trái, tức là tại các mức lãi suất chiết khấu thấp hơn, NPV dương. Nếu bạn tin chắc rằng chi phí huy động vốn của doanh nghiệp thấp hơn 14%, công ty nên chấp nhận dự án. Tuy nhiên, nếu chi phí sử dụng vốn cao hơn 14%, NPV sẽ âm và công ty nên từ chối dự án."
+    },
+    {
+      "id": "table-00004",
+      "type": "table",
+      "number": "16.6",
+      "numberVi": "Bảng 16.6",
+      "numberEn": "Table 16.6",
+      "titleVi": "NPV ứng với các mức lãi suất chiết khấu khác nhau",
+      "titleEn": "NPV for Various Discount Rates",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00004\" class=\"styled-reader-table\"><thead> <tr><th class=\"vn\" data-align=\"center\" scope=\"col\">Lãi suất chiết khấu</th><th class=\"vn\" data-align=\"center\" scope=\"col\">NPV (USD)</th></tr> </thead><tbody> <tr><td class=\"vn\" data-align=\"center\">0%</td><td class=\"vn\" data-align=\"center\">10.000</td></tr> <tr><td class=\"vn\" data-align=\"center\">3%</td><td class=\"vn\" data-align=\"center\">7.231</td></tr> <tr><td class=\"vn\" data-align=\"center\">9%</td><td class=\"vn\" data-align=\"center\">2.836</td></tr> <tr><td class=\"vn\" data-align=\"center\">12%</td><td class=\"vn\" data-align=\"center\">1.081</td></tr> <tr><td class=\"vn\" data-align=\"center\">14%</td><td class=\"vn\" data-align=\"center\">42</td></tr> <tr><td class=\"vn\" data-align=\"center\">15%</td><td class=\"vn\" data-align=\"center\">(442)</td></tr> <tr><td class=\"vn\" data-align=\"center\">18%</td><td class=\"vn\" data-align=\"center\">(1.773)</td></tr> <tr><td class=\"vn\" data-align=\"center\">21%</td><td class=\"vn\" data-align=\"center\">(2.939)</td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00004\" class=\"styled-reader-table\"><thead> <tr><th class=\"eng\" data-align=\"center\" scope=\"col\">Discount Rate</th><th class=\"eng\" data-align=\"center\" scope=\"col\">NPV ($)</th></tr> </thead><tbody> <tr><td class=\"eng\" data-align=\"center\">0%</td><td class=\"eng\" data-align=\"center\">10,000</td></tr> <tr><td class=\"eng\" data-align=\"center\">3%</td><td class=\"eng\" data-align=\"center\">7,231</td></tr> <tr><td class=\"eng\" data-align=\"center\">9%</td><td class=\"eng\" data-align=\"center\">2,836</td></tr> <tr><td class=\"eng\" data-align=\"center\">12%</td><td class=\"eng\" data-align=\"center\">1,081</td></tr> <tr><td class=\"eng\" data-align=\"center\">14%</td><td class=\"eng\" data-align=\"center\">42</td></tr> <tr><td class=\"eng\" data-align=\"center\">15%</td><td class=\"eng\" data-align=\"center\">(442)</td></tr> <tr><td class=\"eng\" data-align=\"center\">18%</td><td class=\"eng\" data-align=\"center\">(1,773)</td></tr> <tr><td class=\"eng\" data-align=\"center\">21%</td><td class=\"eng\" data-align=\"center\">(2,939)</td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00004\" class=\"styled-reader-table\"><thead> <tr><th><div class=\"th-vi\">Lãi suất chiết khấu</div><div class=\"th-en\">Discount Rate</div></th><th><div class=\"th-vi\">NPV (USD)</div><div class=\"th-en\">NPV ($)</div></th></tr> </thead><tbody> <tr><td><div class=\"cell-vi\">0%</div><div class=\"cell-en\">0%</div></td><td><div class=\"cell-vi\">10.000</div><div class=\"cell-en\">10,000</div></td></tr> <tr><td><div class=\"cell-vi\">3%</div><div class=\"cell-en\">3%</div></td><td><div class=\"cell-vi\">7.231</div><div class=\"cell-en\">7,231</div></td></tr> <tr><td><div class=\"cell-vi\">9%</div><div class=\"cell-en\">9%</div></td><td><div class=\"cell-vi\">2.836</div><div class=\"cell-en\">2,836</div></td></tr> <tr><td><div class=\"cell-vi\">12%</div><div class=\"cell-en\">12%</div></td><td><div class=\"cell-vi\">1.081</div><div class=\"cell-en\">1,081</div></td></tr> <tr><td><div class=\"cell-vi\">14%</div><div class=\"cell-en\">14%</div></td><td><div class=\"cell-vi\">42</div><div class=\"cell-en\">42</div></td></tr> <tr><td><div class=\"cell-vi\">15%</div><div class=\"cell-en\">15%</div></td><td><div class=\"cell-vi\">(442)</div><div class=\"cell-en\">(442)</div></td></tr> <tr><td><div class=\"cell-vi\">18%</div><div class=\"cell-en\">18%</div></td><td><div class=\"cell-vi\">(1.773)</div><div class=\"cell-en\">(1,773)</div></td></tr> <tr><td><div class=\"cell-vi\">21%</div><div class=\"cell-en\">21%</div></td><td><div class=\"cell-vi\">(2.939)</div><div class=\"cell-en\">(2,939)</div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Discount Rate",
+          "vi": "Lãi suất chiết khấu",
+          "enHtml": "Discount Rate",
+          "viHtml": "Lãi suất chiết khấu"
+        },
+        {
+          "en": "NPV ($)",
+          "vi": "NPV (USD)",
+          "enHtml": "NPV ($)",
+          "viHtml": "NPV (đô la)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "0%",
+            "vi": "0%",
+            "enHtml": "0%",
+            "viHtml": "0%"
+          },
+          {
+            "en": "10,000",
+            "vi": "10.000",
+            "enHtml": "10,000",
+            "viHtml": "10.000"
+          }
+        ],
+        [
+          {
+            "en": "3%",
+            "vi": "3%",
+            "enHtml": "3%",
+            "viHtml": "3%"
+          },
+          {
+            "en": "7,231",
+            "vi": "7.231",
+            "enHtml": "7,231",
+            "viHtml": "7.231"
+          }
+        ],
+        [
+          {
+            "en": "9%",
+            "vi": "9%",
+            "enHtml": "9%",
+            "viHtml": "9%"
+          },
+          {
+            "en": "2,836",
+            "vi": "2.836",
+            "enHtml": "2,836",
+            "viHtml": "2.836"
+          }
+        ],
+        [
+          {
+            "en": "12%",
+            "vi": "12%",
+            "enHtml": "12%",
+            "viHtml": "12%"
+          },
+          {
+            "en": "1,081",
+            "vi": "1.081",
+            "enHtml": "1,081",
+            "viHtml": "1.081"
+          }
+        ],
+        [
+          {
+            "en": "14%",
+            "vi": "14%",
+            "enHtml": "14%",
+            "viHtml": "14%"
+          },
+          {
+            "en": "42",
+            "vi": "42",
+            "enHtml": "42",
+            "viHtml": "42"
+          }
+        ],
+        [
+          {
+            "en": "15%",
+            "vi": "15%",
+            "enHtml": "15%",
+            "viHtml": "15%"
+          },
+          {
+            "en": "(442)",
+            "vi": "(442)",
+            "enHtml": "(442)",
+            "viHtml": "(442)"
+          }
+        ],
+        [
+          {
+            "en": "18%",
+            "vi": "18%",
+            "enHtml": "18%",
+            "viHtml": "18%"
+          },
+          {
+            "en": "(1,773)",
+            "vi": "(1.773)",
+            "enHtml": "(1,773)",
+            "viHtml": "(1.773)"
+          }
+        ],
+        [
+          {
+            "en": "21%",
+            "vi": "21%",
+            "enHtml": "21%",
+            "viHtml": "21%"
+          },
+          {
+            "en": "(2,939)",
+            "vi": "(2.939)",
+            "enHtml": "(2,939)",
+            "viHtml": "(2.939)"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/1af966dd25bf77444a21d1065e1d3f8ca9a99c34.vi.webp",
+      "number": "16.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đồ thị NPV",
+      "captionEn": "NPV Profile Graph"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích cuối trang",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích cuối trang"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"vn\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus<sup>TM</sup> Professional, nhưng bạn có thể sử dụng các máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus<sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng sub-en\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus<sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li><li class=\"vn sub-vi\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus<sup>TM</sup> Professional, nhưng bạn có thể sử dụng các máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "items": [
+        {
+          "en": "1The specific financial calculator in these examples is the Texas Instruments BA II PlusTM Professional model, but you can use other financial calculators for these types of calculations.",
+          "vi": "1Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II PlusTM Professional, nhưng bạn có thể sử dụng các máy tính tài chính khác để thực hiện những phép tính này."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "slug": "16-6-using-excel-to-make-company-investment-decisions",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-16",
+  "titleVi": "16.6 Sử dụng Excel để đưa ra quyết định đầu tư của doanh nghiệp",
+  "totalBlocks": 34,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">16.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Using Excel to Make Company Investment Decisions</span>",
+      "vi": "<span class=\"os-number\">16.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Sử dụng Excel để đưa ra quyết định đầu tư của doanh nghiệp</span>",
+      "enClean": "16.6 Using Excel to Make Company Investment Decisions",
+      "viClean": "16.6 Sử dụng Excel để đưa ra quyết định đầu tư của doanh nghiệp"
+    },
+    {
+      "id": "page_48e217ba-0cc6-4a17-9782-1b0011a2b439_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">16.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Using Excel to Make Company Investment Decisions</span>",
+      "vi": "<span class=\"os-number\">16.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sử dụng Excel để đưa ra quyết định đầu tư của doanh nghiệp</span>",
+      "enClean": "16.6 Using Excel to Make Company Investment Decisions",
+      "viClean": "16.6 Sử dụng Excel để đưa ra quyết định đầu tư của doanh nghiệp"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate NPV using Excel.",
+          "vi": "Tính NPV bằng Excel."
+        },
+        {
+          "en": "Calculate IRR using Excel.",
+          "vi": "Tính IRR bằng Excel."
+        },
+        {
+          "en": "Create an NPV profile using Excel.",
+          "vi": "Lập biểu đồ NPV bằng Excel."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "A Microsoft <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"E\">Excel</span> spreadsheet provides an alternative to using a financial calculator to automate the arithmetic necessary to calculate NPV and IRR. An advantage of using Excel is that you can quickly change any assumptions or numbers in your problem and recalculate NPV or IRR based on that updated information. Excel is a versatile tool with more than one way to set up most problems. We will consider a couple of straightforward examples of using Excel to calculate NPV and IRR.",
+      "vi": "Bảng tính Microsoft <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"E\">Excel</span> là một phương án thay thế cho máy tính tài chính, giúp tự động hóa các phép tính cần thiết để xác định NPV và IRR. Ưu điểm của việc sử dụng Excel là bạn có thể nhanh chóng thay đổi bất kỳ giả định hoặc con số nào trong bài toán và tính lại NPV hoặc IRR dựa trên thông tin đã cập nhật. Excel là một công cụ linh hoạt, cho phép thiết lập hầu hết các bài toán theo nhiều cách. Chúng ta sẽ xem xét một vài ví dụ đơn giản về cách sử dụng Excel để tính NPV và IRR.",
+      "enClean": "A Microsoft Excel spreadsheet provides an alternative to using a financial calculator to automate the arithmetic necessary to calculate NPV and IRR. An advantage of using Excel is that you can quickly change any assumptions or numbers in your problem and recalculate NPV or IRR based on that updated information. Excel is a versatile tool with more than one way to set up most problems. We will consider a couple of straightforward examples of using Excel to calculate NPV and IRR.",
+      "viClean": "Bảng tính Microsoft Excel là một phương án thay thế cho máy tính tài chính, giúp tự động hóa các phép tính cần thiết để xác định NPV và IRR. Ưu điểm của việc sử dụng Excel là bạn có thể nhanh chóng thay đổi bất kỳ giả định hoặc con số nào trong bài toán và tính lại NPV hoặc IRR dựa trên thông tin đã cập nhật. Excel là một công cụ linh hoạt, cho phép thiết lập hầu hết các bài toán theo nhiều cách. Chúng ta sẽ xem xét một vài ví dụ đơn giản về cách sử dụng Excel để tính NPV và IRR."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Suppose your company is considering a project that will cost $30,000 this year. The cash inflow from this project is expected to be $6,000 next year and $8,000 the following year. The cash inflow is expected to increase by $2,000 yearly, resulting in a cash inflow of $18,000 in year 7, the final year of the project. You know that your company’s cost of funds is 9%. Your company would like to evaluate this project.",
+      "vi": "Giả sử công ty của bạn đang xem xét một dự án có chi phí 30.000 USD trong năm nay. Dòng tiền vào từ dự án này dự kiến là 6.000 USD vào năm tới và 8.000 USD vào năm tiếp theo. Dòng tiền vào dự kiến tăng 2.000 USD mỗi năm, đạt 18.000 USD vào năm thứ 7, cũng là năm cuối cùng của dự án. Bạn biết chi phí vốn của công ty là 9%. Công ty muốn đánh giá dự án này.",
+      "enClean": "Suppose your company is considering a project that will cost $30,000 this year. The cash inflow from this project is expected to be $6,000 next year and $8,000 the following year. The cash inflow is expected to increase by $2,000 yearly, resulting in a cash inflow of $18,000 in year 7, the final year of the project. You know that your company’s cost of funds is 9%. Your company would like to evaluate this project.",
+      "viClean": "Giả sử công ty của bạn đang xem xét một dự án có chi phí 30.000 USD trong năm nay. Dòng tiền vào từ dự án này dự kiến là 6.000 USD vào năm tới và 8.000 USD vào năm tiếp theo. Dòng tiền vào dự kiến tăng 2.000 USD mỗi năm, đạt 18.000 USD vào năm thứ 7, cũng là năm cuối cùng của dự án. Bạn biết chi phí vốn của công ty là 9%. Công ty muốn đánh giá dự án này."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculating NPV Using Excel",
+      "vi": "Tính NPV bằng Excel",
+      "enClean": "Calculating NPV Using Excel",
+      "viClean": "Tính NPV bằng Excel"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "To calculate NPV using Excel, you would begin by placing each year’s expected cash flows in a sheet, as in row 5 in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 16.4\">Figure 16.4</a>. One approach to calculating NPV is to use the formula for discounting future cash flows, as is shown in row 6.",
+      "vi": "Để tính NPV bằng Excel, trước tiên bạn nhập dòng tiền dự kiến của từng năm vào một trang tính, như ở hàng 5 trong <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 16.4\">Hình 16.4</a>. Một cách tính NPV là sử dụng công thức chiết khấu dòng tiền tương lai, như trình bày ở hàng 6.",
+      "enClean": "To calculate NPV using Excel, you would begin by placing each year’s expected cash flows in a sheet, as in row 5 in Figure 16.4. One approach to calculating NPV is to use the formula for discounting future cash flows, as is shown in row 6.",
+      "viClean": "Để tính NPV bằng Excel, trước tiên bạn nhập dòng tiền dự kiến của từng năm vào một trang tính, như ở hàng 5 trong Hình 16.4. Một cách tính NPV là sử dụng công thức chiết khấu dòng tiền tương lai, như trình bày ở hàng 6."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/52e41a626c1a91d1ea22b8bd09caa0c692e1f470.jpg",
+      "number": "16.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Nhập các dòng tiền hiện tại bằng Excel (đơn vị: USD, ngoại trừ chi phí vốn)",
+      "captionEn": "Inserting Present Cash Flows Using Excel ($ except Cost of Funds)"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 16.5\">Figure 16.5</a> shows the present value of each year’s cash flow resulting from the formula. The NPV is then calculated by summing the present values of the cash flows.",
+      "vi": "<a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 16.5\">Hình 16.5</a> cho thấy giá trị hiện tại của dòng tiền mỗi năm được tính theo công thức. Sau đó, NPV được tính bằng cách cộng các giá trị hiện tại của các dòng tiền.",
+      "enClean": "Figure 16.5 shows the present value of each year’s cash flow resulting from the formula. The NPV is then calculated by summing the present values of the cash flows.",
+      "viClean": "Hình 16.5 cho thấy giá trị hiện tại của dòng tiền mỗi năm được tính theo công thức. Sau đó, NPV được tính bằng cách cộng các giá trị hiện tại của các dòng tiền."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "",
+      "titleEn": "",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00006\">Tải xuống <a href=\"https://openstax.org/r/spreadsheet-file\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> bao gồm các hình minh họa Excel quan trọng của chương 16.</p> </div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00006\">Download the <a href=\"https://openstax.org/r/spreadsheet-file\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 16 Excel exhibits.</p> </div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00006\">Download the <a href=\"https://openstax.org/r/spreadsheet-file\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 16 Excel exhibits.</p><p class=\"vn sub-vi\" id=\"para-00006\">Tải xuống <a href=\"https://openstax.org/r/spreadsheet-file\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> bao gồm các hình minh họa Excel quan trọng của chương 16.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Download the <a href=\"https://openstax.org/r/spreadsheet-file\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 16 Excel exhibits.",
+          "vi": "Tải xuống <a href=\"https://openstax.org/r/spreadsheet-file\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> bao gồm các hình minh họa Excel quan trọng của chương 16.",
+          "enClean": "Download the spreadsheet file containing key Chapter 16 Excel exhibits.",
+          "viClean": "Tải xuống tệp bảng tính bao gồm các hình minh họa Excel quan trọng của Chương 16."
+        }
+      ]
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/f1e6dbd93db282f1578b57881397a9e1528ec987.jpg",
+      "number": "16.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "NPV được tính bằng cách cộng các giá trị hiện tại của dòng tiền (đơn vị: USD, ngoại trừ chi phí vốn)",
+      "captionEn": "NPV Calculated by Summing Present Values of Cash Flows ($ except Cost of Funds)"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Alternatively, Excel is programmed with financial functions, including a calculation for NPV. The NPV formula is shown in cell J7 in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 16.6\">Figure 16.6</a> below. However, it is important to pay attention to how Excel defines NPV. The Excel NPV function calculates the sum of the present values of the cash flows occurring from period 1 through the end of the project using the designated discount rate, but it fails to include the initial investment at time period zero at the beginning of the project. The NPV function in cell J6 will return $56,947 for this project. You must subtract the initial cash outflow of $30,000 that occurs at time 0 to get the NPV of $26,947 for the project.",
+      "vi": "Ngoài ra, Excel được lập trình sẵn các hàm tài chính, trong đó có hàm tính NPV. Công thức NPV được trình bày trong ô J7 ở <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 16.6\">Hình 16.6</a> bên dưới. Tuy nhiên, cần lưu ý cách Excel định nghĩa NPV. Hàm NPV của Excel tính tổng giá trị hiện tại của các dòng tiền phát sinh từ kỳ 1 đến hết dự án theo lãi suất chiết khấu được chỉ định, nhưng không bao gồm khoản đầu tư ban đầu tại thời điểm 0, khi dự án bắt đầu. Hàm NPV trong ô J6 cho kết quả 56.947 USD đối với dự án này. Để tính NPV của dự án là 26.947 USD, bạn phải trừ dòng tiền ra ban đầu 30.000 USD phát sinh tại thời điểm 0.",
+      "enClean": "Alternatively, Excel is programmed with financial functions, including a calculation for NPV. The NPV formula is shown in cell J7 in Figure 16.6 below. However, it is important to pay attention to how Excel defines NPV. The Excel NPV function calculates the sum of the present values of the cash flows occurring from period 1 through the end of the project using the designated discount rate, but it fails to include the initial investment at time period zero at the beginning of the project. The NPV function in cell J6 will return $56,947 for this project. You must subtract the initial cash outflow of $30,000 that occurs at time 0 to get the NPV of $26,947 for the project.",
+      "viClean": "Ngoài ra, Excel được lập trình sẵn các hàm tài chính, trong đó có hàm tính NPV. Công thức NPV được trình bày trong ô J7 ở Hình 16.6 bên dưới. Tuy nhiên, cần lưu ý cách Excel định nghĩa NPV. Hàm NPV của Excel tính tổng giá trị hiện tại của các dòng tiền phát sinh từ kỳ 1 đến hết dự án theo lãi suất chiết khấu được chỉ định, nhưng không bao gồm khoản đầu tư ban đầu tại thời điểm 0, khi dự án bắt đầu. Hàm NPV trong ô J6 cho kết quả 56.947 USD đối với dự án này. Để tính NPV của dự án là 26.947 USD, bạn phải trừ dòng tiền ra ban đầu 30.000 USD phát sinh tại thời điểm 0."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "When entering the Excel-programmed NPV function, you must remember to include references only to the cells that contain cash flows from year 1 to the end of the project. Then, subtract the initial investment of year 0 to calculate NPV according to the standard definition of NPV—the present values of the cash inflows minus the present value of the cash outflow. Note: Because of the nonstandard use of the term NPV by Excel, many users prefer to use the method described above rather than this predefined function.",
+      "vi": "Khi nhập hàm NPV được lập trình sẵn trong Excel, bạn cần nhớ chỉ tham chiếu đến các ô chứa dòng tiền từ năm 1 đến hết dự án. Sau đó, trừ khoản đầu tư ban đầu ở năm 0 để tính NPV theo định nghĩa chuẩn: giá trị hiện tại của các dòng tiền vào trừ giá trị hiện tại của dòng tiền ra. Lưu ý: Do Excel sử dụng thuật ngữ NPV theo cách không chuẩn, nhiều người dùng thích phương pháp được mô tả ở trên hơn là sử dụng hàm có sẵn này.",
+      "enClean": "When entering the Excel-programmed NPV function, you must remember to include references only to the cells that contain cash flows from year 1 to the end of the project. Then, subtract the initial investment of year 0 to calculate NPV according to the standard definition of NPV—the present values of the cash inflows minus the present value of the cash outflow. Note: Because of the nonstandard use of the term NPV by Excel, many users prefer to use the method described above rather than this predefined function.",
+      "viClean": "Khi nhập hàm NPV được lập trình sẵn trong Excel, bạn cần nhớ chỉ tham chiếu đến các ô chứa dòng tiền từ năm 1 đến hết dự án. Sau đó, trừ khoản đầu tư ban đầu ở năm 0 để tính NPV theo định nghĩa chuẩn: giá trị hiện tại của các dòng tiền vào trừ giá trị hiện tại của dòng tiền ra. Lưu ý: Do Excel sử dụng thuật ngữ NPV theo cách không chuẩn, nhiều người dùng thích phương pháp được mô tả ở trên hơn là sử dụng hàm có sẵn này."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/7466191e623976070f4bc87564b7fb2239838c24.jpg",
+      "number": "16.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Công thức NPV (đơn vị: USD, ngoại trừ IRR/chi phí vốn)",
+      "captionEn": "NPV Formula ($ except IRR/Cost of Funds)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculating IRR Using Excel",
+      "vi": "Tính IRR bằng Excel",
+      "enClean": "Calculating IRR Using Excel",
+      "viClean": "Tính IRR bằng Excel"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Excel also provide a function for calculating IRR. This function is shown in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 16.7\">Figure 16.7</a>, cell J8. The IRR function properly uses all the project’s cash flows, including the initial cash outflow at time 0, in its calculation, unlike the NPV function. This function will correctly return the IRR of 27.7% for the project. <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 16.8\">Figure 16.8</a> shows the completed spreadsheet.",
+      "vi": "Excel cũng cung cấp một hàm để tính IRR. Hàm này được trình bày tại ô J8 trong <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 16.7\">Hình 16.7</a>. Khác với hàm NPV, hàm IRR sử dụng chính xác toàn bộ dòng tiền của dự án, bao gồm cả dòng tiền ra ban đầu tại thời điểm 0. Hàm này cho kết quả IRR chính xác là 27,7% đối với dự án. <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Hình 16.8\">Hình 16.8</a> trình bày bảng tính đã hoàn thiện.",
+      "enClean": "Excel also provide a function for calculating IRR. This function is shown in Figure 16.7, cell J8. The IRR function properly uses all the project’s cash flows, including the initial cash outflow at time 0, in its calculation, unlike the NPV function. This function will correctly return the IRR of 27.7% for the project. Figure 16.8 shows the completed spreadsheet.",
+      "viClean": "Excel cũng cung cấp một hàm để tính IRR. Hàm này được trình bày tại ô J8 trong Hình 16.7. Khác với hàm NPV, hàm IRR sử dụng chính xác toàn bộ dòng tiền của dự án, bao gồm cả dòng tiền ra ban đầu tại thời điểm 0. Hàm này cho kết quả IRR chính xác là 27,7% đối với dự án. Hình 16.8 trình bày bảng tính đã hoàn thiện."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/21b82dda433ba092c19fa26fd86510b937b88ee6.jpg",
+      "number": "16.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hàm tính IRR (đơn vị: USD, ngoại trừ IRR/chi phí vốn)",
+      "captionEn": "Function for Calculating IRR ($ except IRR/Cost of Funds)"
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/365ac4f5890a0047b0c0bf853a7f7a6c09aa0c9d.vi.webp",
+      "number": "16.8",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Bảng tính cuối cùng (đơn vị: USD, ngoại trừ IRR/chi phí vốn)",
+      "captionEn": "Final Spreadsheet ($ except IRR/Cost of Funds)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Using Excel to Create an NPV Profile",
+      "vi": "Sử dụng Excel để lập đồ thị NPV",
+      "enClean": "Using Excel to Create an NPV Profile",
+      "viClean": "Sử dụng Excel để lập đồ thị NPV"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "Firms often do not know exactly what their cost of attracting capital is, so they must use estimates in their decision-making. Also, the cost of attracting capital can change with economic and market conditions. Especially if markets are volatile, a company may use an NPV profile to see how sensitive their decisions are to changes in financing costs. Excel simplifies the creation of an NPV profile.",
+      "vi": "Các doanh nghiệp thường không biết chính xác chi phí huy động vốn của mình, vì vậy họ phải sử dụng các ước tính khi ra quyết định. Ngoài ra, chi phí huy động vốn có thể thay đổi theo điều kiện kinh tế và thị trường. Đặc biệt khi thị trường biến động mạnh, doanh nghiệp có thể sử dụng đồ thị NPV để xem các quyết định của mình nhạy cảm như thế nào trước những thay đổi trong chi phí tài trợ. Excel giúp đơn giản hóa việc lập đồ thị NPV.",
+      "enClean": "Firms often do not know exactly what their cost of attracting capital is, so they must use estimates in their decision-making. Also, the cost of attracting capital can change with economic and market conditions. Especially if markets are volatile, a company may use an NPV profile to see how sensitive their decisions are to changes in financing costs. Excel simplifies the creation of an NPV profile.",
+      "viClean": "Các doanh nghiệp thường không biết chính xác chi phí huy động vốn của mình, vì vậy họ phải sử dụng các ước tính khi ra quyết định. Ngoài ra, chi phí huy động vốn có thể thay đổi theo điều kiện kinh tế và thị trường. Đặc biệt khi thị trường biến động mạnh, doanh nghiệp có thể sử dụng đồ thị NPV để xem các quyết định của mình nhạy cảm như thế nào trước những thay đổi trong chi phí tài trợ. Excel giúp đơn giản hóa việc lập đồ thị NPV."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "Middleton Manufacturing is considering installing solar panels to heat water and provide lighting throughout its plant. To do so will cost the company $800,000 this year. However, this upgrade will save the company an estimated $150,000 in electrical costs each year for the next 10 years. Constructing an NPV profile of this project will allow Middleton to see how the NPV of the project changes with the cost of attracting funds.",
+      "vi": "Middleton Manufacturing đang cân nhắc lắp đặt các tấm pin mặt trời để đun nước và cung cấp ánh sáng cho toàn bộ nhà máy. Việc này sẽ tiêu tốn của công ty 800.000 USD trong năm nay. Tuy nhiên, nâng cấp này ước tính giúp công ty tiết kiệm 150.000 USD chi phí điện mỗi năm trong 10 năm tới. Lập đồ thị NPV cho dự án sẽ giúp Middleton thấy NPV của dự án thay đổi như thế nào theo chi phí huy động vốn.",
+      "enClean": "Middleton Manufacturing is considering installing solar panels to heat water and provide lighting throughout its plant. To do so will cost the company $800,000 this year. However, this upgrade will save the company an estimated $150,000 in electrical costs each year for the next 10 years. Constructing an NPV profile of this project will allow Middleton to see how the NPV of the project changes with the cost of attracting funds.",
+      "viClean": "Middleton Manufacturing đang cân nhắc lắp đặt các tấm pin mặt trời để đun nước và cung cấp ánh sáng cho toàn bộ nhà máy. Việc này sẽ tiêu tốn của công ty 800.000 USD trong năm nay. Tuy nhiên, nâng cấp này ước tính giúp công ty tiết kiệm 150.000 USD chi phí điện mỗi năm trong 10 năm tới. Lập đồ thị NPV cho dự án sẽ giúp Middleton thấy NPV của dự án thay đổi như thế nào theo chi phí huy động vốn."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "First, the project cash flows must be placed in an Excel spreadsheet, as is shown in cells D2 through N2 in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 16.9\">Figure 16.9</a>. The company’s cost of funds is placed in cell B1; begin by putting in 10% for this rate. Next, the formula for NPV is placed in cell B6; cell B6 shows the NPV of the cash flows in cells D2 through N2, using the rate that is in cell B1.",
+      "vi": "Trước tiên, cần nhập dòng tiền của dự án vào bảng tính Excel, như minh họa trong các ô D2 đến N2 ở <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Hình 16.9\">Hình 16.9</a>. Chi phí vốn của công ty được nhập vào ô B1; hãy bắt đầu bằng cách nhập mức lãi suất 10%. Tiếp theo, nhập công thức tính NPV vào ô B6; ô B6 hiển thị NPV của dòng tiền trong các ô D2 đến N2, sử dụng lãi suất trong ô B1.",
+      "enClean": "First, the project cash flows must be placed in an Excel spreadsheet, as is shown in cells D2 through N2 in Figure 16.9. The company’s cost of funds is placed in cell B1; begin by putting in 10% for this rate. Next, the formula for NPV is placed in cell B6; cell B6 shows the NPV of the cash flows in cells D2 through N2, using the rate that is in cell B1.",
+      "viClean": "Trước tiên, cần nhập dòng tiền của dự án vào bảng tính Excel, như minh họa trong các ô D2 đến N2 ở Hình 16.9. Chi phí vốn của công ty được nhập vào ô B1; hãy bắt đầu bằng cách nhập mức lãi suất 10%. Tiếp theo, nhập công thức tính NPV vào ô B6; ô B6 hiển thị NPV của dòng tiền trong các ô D2 đến N2, sử dụng lãi suất trong ô B1."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "For reference, compute IRR in cell B4. Calculating IRR is not necessary for creating the NPV profile. However, it gives a good reference point. Remember that if the IRR of a project is greater than the firm’s cost of attracting capital, then the NPV will be positive; if the IRR of a project is less than the firm’s cost of attracting capital, then the NPV will be negative.",
+      "vi": "Để tham khảo, hãy tính IRR trong ô B4. Việc tính IRR không cần thiết để lập đồ thị NPV, nhưng đây là một mốc tham chiếu hữu ích. Hãy nhớ rằng nếu IRR của dự án cao hơn chi phí huy động vốn của doanh nghiệp thì NPV sẽ dương; nếu IRR của dự án thấp hơn chi phí huy động vốn của doanh nghiệp thì NPV sẽ âm.",
+      "enClean": "For reference, compute IRR in cell B4. Calculating IRR is not necessary for creating the NPV profile. However, it gives a good reference point. Remember that if the IRR of a project is greater than the firm’s cost of attracting capital, then the NPV will be positive; if the IRR of a project is less than the firm’s cost of attracting capital, then the NPV will be negative.",
+      "viClean": "Để tham khảo, hãy tính IRR trong ô B4. Việc tính IRR không cần thiết để lập đồ thị NPV, nhưng đây là một mốc tham chiếu hữu ích. Hãy nhớ rằng nếu IRR của dự án cao hơn chi phí huy động vốn của doanh nghiệp thì NPV sẽ dương; nếu IRR của dự án thấp hơn chi phí huy động vốn của doanh nghiệp thì NPV sẽ âm."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "An NPV profile is created by calculating the NPV of the project for a variety of possible costs of attracting capital. In other words, you want to calculate NPV using the project cash flows in cells D2 through N2, using a variety of discount rates in cell B1. This is accomplished by using the Excel data table function. The data table function shows how the outcome of an Excel formula changes when one of the cells in the spreadsheet changes. In this instance, you want to determine how the value of the NPV formula (cell B6) changes when the discount rate (cell B1) changes.",
+      "vi": "Đồ thị NPV được lập bằng cách tính NPV của dự án với nhiều mức chi phí huy động vốn có thể xảy ra. Nói cách khác, cần tính NPV dựa trên dòng tiền của dự án trong các ô D2 đến N2, với nhiều mức lãi suất chiết khấu khác nhau trong ô B1. Có thể thực hiện việc này bằng chức năng bảng dữ liệu của Excel. Chức năng bảng dữ liệu cho biết kết quả của một công thức Excel thay đổi như thế nào khi một trong các ô trên bảng tính thay đổi. Trong trường hợp này, cần xác định giá trị của công thức NPV (ô B6) thay đổi như thế nào khi lãi suất chiết khấu (ô B1) thay đổi.",
+      "enClean": "An NPV profile is created by calculating the NPV of the project for a variety of possible costs of attracting capital. In other words, you want to calculate NPV using the project cash flows in cells D2 through N2, using a variety of discount rates in cell B1. This is accomplished by using the Excel data table function. The data table function shows how the outcome of an Excel formula changes when one of the cells in the spreadsheet changes. In this instance, you want to determine how the value of the NPV formula (cell B6) changes when the discount rate (cell B1) changes.",
+      "viClean": "Đồ thị NPV được lập bằng cách tính NPV của dự án với nhiều mức chi phí huy động vốn có thể xảy ra. Nói cách khác, cần tính NPV dựa trên dòng tiền của dự án trong các ô D2 đến N2, với nhiều mức lãi suất chiết khấu khác nhau trong ô B1. Có thể thực hiện việc này bằng chức năng bảng dữ liệu của Excel. Chức năng bảng dữ liệu cho biết kết quả của một công thức Excel thay đổi như thế nào khi một trong các ô trên bảng tính thay đổi. Trong trường hợp này, cần xác định giá trị của công thức NPV (ô B6) thay đổi như thế nào khi lãi suất chiết khấu (ô B1) thay đổi."
+    },
+    {
+      "id": "fig-00006",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/916de6b55babe49a150693fa75e7bfe407fffd24.vi.webp",
+      "number": "16.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Dòng tiền của dự án được nhập vào Excel",
+      "captionEn": "Project Cash Flows Inserted into Excel"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "To do this, enter the range of interest rates that you want to consider down a column, beginning in cell A7. This example shows rates from 1% to 20% entered in cells A7 through A26. Your Excel file should now look like the screenshot in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 16.9\">Figure 16.9</a>.",
+      "vi": "Để thực hiện việc này, hãy nhập dải lãi suất cần xem xét vào một cột, bắt đầu từ ô A7. Ví dụ này nhập các mức lãi suất từ 1% đến 20% vào các ô A7 đến A26. Lúc này, tệp Excel của bạn sẽ trông giống như ảnh chụp màn hình trong <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Hình 16.9\">Hình 16.9</a>.",
+      "enClean": "To do this, enter the range of interest rates that you want to consider down a column, beginning in cell A7. This example shows rates from 1% to 20% entered in cells A7 through A26. Your Excel file should now look like the screenshot in Figure 16.9.",
+      "viClean": "Để thực hiện việc này, hãy nhập dải lãi suất cần xem xét vào một cột, bắt đầu từ ô A7. Ví dụ này nhập các mức lãi suất từ 1% đến 20% vào các ô A7 đến A26. Lúc này, tệp Excel của bạn sẽ trông giống như ảnh chụp màn hình trong Hình 16.9."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Next, highlight the cells containing the NPV calculation and the range of discount rates. Thus, you will highlight cells A6 through A26 and B6 through B26 (see <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 16.10\">Figure 16.10</a>). Click Data at the top of the Excel menu so that you see the What-If Analysis feature. Choose Data Table. Because the various discount rates you want to use are in a column, use the “Column input cell” option. Enter “B1” in this box. You are telling Excel to calculate NPV using each of the numbers in this column as the cost of attracting funds in cell B1. Click OK.",
+      "vi": "Tiếp theo, hãy tô sáng các ô chứa phép tính NPV và dải lãi suất chiết khấu. Cụ thể, hãy tô sáng các ô từ A6 đến A26 và từ B6 đến B26 (xem <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Hình 16.10\">Hình 16.10</a>). Nhấp vào Data ở phía trên menu Excel để hiển thị tính năng What-If Analysis. Chọn Data Table. Vì các lãi suất chiết khấu bạn muốn sử dụng nằm trong một cột, hãy chọn tùy chọn “Column input cell”. Nhập “B1” vào ô này. Thao tác này yêu cầu Excel tính NPV bằng cách lần lượt sử dụng từng giá trị trong cột làm chi phí huy động vốn tại ô B1. Nhấp OK.",
+      "enClean": "Next, highlight the cells containing the NPV calculation and the range of discount rates. Thus, you will highlight cells A6 through A26 and B6 through B26 (see Figure 16.10). Click Data at the top of the Excel menu so that you see the What-If Analysis feature. Choose Data Table. Because the various discount rates you want to use are in a column, use the “Column input cell” option. Enter “B1” in this box. You are telling Excel to calculate NPV using each of the numbers in this column as the cost of attracting funds in cell B1. Click OK.",
+      "viClean": "Tiếp theo, hãy tô sáng các ô chứa phép tính NPV và dải lãi suất chiết khấu. Cụ thể, hãy tô sáng các ô từ A6 đến A26 và từ B6 đến B26 (xem Hình 16.10). Nhấp vào Data ở phía trên menu Excel để hiển thị tính năng What-If Analysis. Chọn Data Table. Vì các lãi suất chiết khấu bạn muốn sử dụng nằm trong một cột, hãy chọn tùy chọn “Column input cell”. Nhập “B1” vào ô này. Thao tác này yêu cầu Excel tính NPV bằng cách lần lượt sử dụng từng giá trị trong cột làm chi phí huy động vốn tại ô B1. Nhấp OK."
+    },
+    {
+      "id": "fig-00007",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/d9b2b521690d2aaa11f223edd989035b4cecb3d0.vi.webp",
+      "number": "16.10",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tạo bảng dữ liệu trong Excel",
+      "captionEn": "Creating a Data Table in Excel"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "After clicking OK, the cells in column B next to the list of various discount rates will fill with the NPVs corresponding to each of the rates. This is shown in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 16.11\">Figure 16.11</a>.",
+      "vi": "Sau khi nhấp OK, các ô trong cột B bên cạnh danh sách các lãi suất chiết khấu sẽ được điền các giá trị NPV tương ứng với từng mức lãi suất. Kết quả được trình bày trong <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Hình 16.11\">Hình 16.11</a>.",
+      "enClean": "After clicking OK, the cells in column B next to the list of various discount rates will fill with the NPVs corresponding to each of the rates. This is shown in Figure 16.11.",
+      "viClean": "Sau khi nhấp OK, các ô trong cột B bên cạnh danh sách các lãi suất chiết khấu sẽ được điền các giá trị NPV tương ứng với từng mức lãi suất. Kết quả được trình bày trong Hình 16.11."
+    },
+    {
+      "id": "fig-00008",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/e7337e4e10614d0edbdb735a71959ca96f8e1567.vi.webp",
+      "number": "16.11",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "NPV được tính theo các mức lãi suất chiết khấu khác nhau",
+      "captionEn": "NPV Calculated for Various Discount Rates"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Now that the various NPVs are calculated, you can create the NPV profile graph. To create the graph, begin by highlighting the discount rates and NPVs that are in cells A7 through A26 and B7 through B26. Next, go to the Insert tab in the menu at the top of Excel. Several different chart options will be available; choose Scatter. You will end up with a chart that looks like the one in <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 16.12\">Figure 16.12</a>. You can customize the chart by renaming it, labeling the axes, and making other cosmetic changes if you like.",
+      "vi": "Sau khi tính được các giá trị NPV, bạn có thể tạo đồ thị NPV. Để tạo đồ thị, trước tiên hãy tô sáng các lãi suất chiết khấu và giá trị NPV trong các ô từ A7 đến A26 và từ B7 đến B26. Tiếp theo, vào thẻ Insert trên thanh menu ở phía trên Excel. Bạn sẽ thấy một số tùy chọn biểu đồ; hãy chọn Scatter. Kết quả là một biểu đồ tương tự như biểu đồ trong <a href=\"../chapter-16/16-6-using-excel-to-make-company-investment-decisions.html#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Hình 16.12\">Hình 16.12</a>. Nếu muốn, bạn có thể tùy chỉnh biểu đồ bằng cách đổi tên, đặt nhãn cho các trục và thực hiện những thay đổi hình thức khác.",
+      "enClean": "Now that the various NPVs are calculated, you can create the NPV profile graph. To create the graph, begin by highlighting the discount rates and NPVs that are in cells A7 through A26 and B7 through B26. Next, go to the Insert tab in the menu at the top of Excel. Several different chart options will be available; choose Scatter. You will end up with a chart that looks like the one in Figure 16.12. You can customize the chart by renaming it, labeling the axes, and making other cosmetic changes if you like.",
+      "viClean": "Sau khi tính được các giá trị NPV, bạn có thể tạo đồ thị NPV. Để tạo đồ thị, trước tiên hãy tô sáng các lãi suất chiết khấu và giá trị NPV trong các ô từ A7 đến A26 và từ B7 đến B26. Tiếp theo, vào thẻ Insert trên thanh menu ở phía trên Excel. Bạn sẽ thấy một số tùy chọn biểu đồ; hãy chọn Scatter. Kết quả là một biểu đồ tương tự như biểu đồ trong Hình 16.12. Nếu muốn, bạn có thể tùy chỉnh biểu đồ bằng cách đổi tên, đặt nhãn cho các trục và thực hiện những thay đổi hình thức khác."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "You will notice that the NPV profile crosses the <em data-effect=\"italics\">x</em>-axis between 13% and 14%; remember that the NPV will be zero when the discount rate that is used to calculate the NPV is equal to the project’s IRR, which we previously calculated to be 13.43%. If the firm’s cost of raising funds is lower than 13.43%, the NPV profile shows that the project has a positive NPV, and the project should be accepted. Conversely, if the firm’s cost of raising funds is greater than 13.43%, the NPV of this project will be negative, and the project should not be accepted.",
+      "vi": "Bạn sẽ nhận thấy đồ thị NPV cắt trục <em data-effect=\"italics\">x</em> trong khoảng từ 13% đến 14%; hãy nhớ rằng NPV bằng không khi lãi suất chiết khấu dùng để tính NPV bằng IRR của dự án, mà trước đó chúng ta đã tính được là 13,43%. Nếu chi phí huy động vốn của doanh nghiệp thấp hơn 13,43%, đồ thị NPV cho thấy dự án có NPV dương và nên được chấp nhận. Ngược lại, nếu chi phí huy động vốn của doanh nghiệp cao hơn 13,43%, NPV của dự án sẽ âm và không nên chấp nhận dự án.",
+      "enClean": "You will notice that the NPV profile crosses the x-axis between 13% and 14%; remember that the NPV will be zero when the discount rate that is used to calculate the NPV is equal to the project’s IRR, which we previously calculated to be 13.43%. If the firm’s cost of raising funds is lower than 13.43%, the NPV profile shows that the project has a positive NPV, and the project should be accepted. Conversely, if the firm’s cost of raising funds is greater than 13.43%, the NPV of this project will be negative, and the project should not be accepted.",
+      "viClean": "Bạn sẽ nhận thấy đồ thị NPV cắt trục x trong khoảng từ 13% đến 14%; hãy nhớ rằng NPV bằng không khi lãi suất chiết khấu dùng để tính NPV bằng IRR của dự án, mà trước đó chúng ta đã tính được là 13,43%. Nếu chi phí huy động vốn của doanh nghiệp thấp hơn 13,43%, đồ thị NPV cho thấy dự án có NPV dương và nên được chấp nhận. Ngược lại, nếu chi phí huy động vốn của doanh nghiệp cao hơn 13,43%, NPV của dự án sẽ âm và không nên chấp nhận dự án."
+    },
+    {
+      "id": "fig-00009",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/41625c7a6ff39431e4ae22ff14c910f55ab3dd2f.vi.webp",
+      "number": "16.12",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đồ thị NPV được tạo bằng Excel",
+      "captionEn": "NPV Profile Created Using Excel"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Middleton Manufacturing can use this NPV profile to evaluate its solar panel installation project. If the managers think that the cost of attracting funds for the company is 10%, then the project has a positive NPV of $121,685 and the company should install the panels. The NPV profile shows that if the managers are underestimating the cost of funds even by 30% and it will really cost Middleton 13% to attract funds, the project is still a good project. The cost of attracting funds would have to be higher than 13.43% for the solar panel project to be rejected.",
+      "vi": "Middleton Manufacturing có thể sử dụng đồ thị NPV này để đánh giá dự án lắp đặt các tấm pin mặt trời. Nếu các nhà quản lý cho rằng chi phí huy động vốn của công ty là 10%, dự án có NPV dương 121.685 USD và công ty nên lắp đặt các tấm pin. Đồ thị NPV cho thấy rằng ngay cả khi các nhà quản lý đánh giá thấp chi phí vốn tới 30%, khiến chi phí huy động vốn thực tế của Middleton lên đến 13%, dự án vẫn có hiệu quả. Chi phí huy động vốn phải cao hơn 13,43% thì dự án pin mặt trời mới bị bác bỏ.",
+      "enClean": "Middleton Manufacturing can use this NPV profile to evaluate its solar panel installation project. If the managers think that the cost of attracting funds for the company is 10%, then the project has a positive NPV of $121,685 and the company should install the panels. The NPV profile shows that if the managers are underestimating the cost of funds even by 30% and it will really cost Middleton 13% to attract funds, the project is still a good project. The cost of attracting funds would have to be higher than 13.43% for the solar panel project to be rejected.",
+      "viClean": "Middleton Manufacturing có thể sử dụng đồ thị NPV này để đánh giá dự án lắp đặt các tấm pin mặt trời. Nếu các nhà quản lý cho rằng chi phí huy động vốn của công ty là 10%, dự án có NPV dương 121.685 USD và công ty nên lắp đặt các tấm pin. Đồ thị NPV cho thấy rằng ngay cả khi các nhà quản lý đánh giá thấp chi phí vốn tới 30%, khiến chi phí huy động vốn thực tế của Middleton lên đến 13%, dự án vẫn có hiệu quả. Chi phí huy động vốn phải cao hơn 13,43% thì dự án pin mặt trời mới bị bác bỏ."
+    }
+  ]
+}

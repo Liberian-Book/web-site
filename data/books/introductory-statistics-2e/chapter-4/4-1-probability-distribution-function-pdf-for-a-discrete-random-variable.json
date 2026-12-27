@@ -1,0 +1,318 @@
+{
+  "slug": "4-1-probability-distribution-function-pdf-for-a-discrete-random-variable",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-4",
+  "titleVi": "4.1 Hàm phân phối xác suất",
+  "totalBlocks": 16,
+  "blocks": [
+    {
+      "id": "page_5fc88cd3-b01f-4b10-b20e-72faabd269bf_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">4.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Probability Distribution Function (PDF) for a Discrete Random Variable</span>",
+      "vi": "<span class=\"os-number\">4.1</span> <span data-type=\"\" itemprop=\"\" class=\"os-text\">Hàm phân phối xác suất (PDF) của biến ngẫu nhiên rời rạc</span>",
+      "enClean": "4.1 Probability Distribution Function (PDF) for a Discrete Random Variable",
+      "viClean": "4.1 Hàm phân phối xác suất (PDF) của biến ngẫu nhiên rời rạc"
+    },
+    {
+      "id": "element-1652",
+      "type": "paragraph",
+      "en": "A discrete <span data-type=\"term\" id=\"term-00001\" group-by=\"p\">probability distribution function</span> has two characteristics:",
+      "vi": "Một <span data-type=\"term\" id=\"term-00001\" group-by=\"p\">hàm phân phối xác suất</span> rời rạc có hai đặc điểm:",
+      "enClean": "A discrete probability distribution function has two characteristics:",
+      "viClean": "Một hàm phân phối xác suất rời rạc có hai đặc điểm:"
+    },
+    {
+      "id": "element-yu2",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"element-yu2\" type=\"1\" class=\"reader-content-list\"><li class=\"vn\">Mỗi xác suất nằm trong khoảng từ không đến một, kể cả hai đầu mút.</li> <li class=\"vn\">Tổng các xác suất bằng một.</li> </ol>",
+      "listHtmlEn": "<ol id=\"element-yu2\" type=\"1\" class=\"reader-content-list\"><li class=\"eng\">Each probability is between zero and one, inclusive.</li> <li class=\"eng\">The sum of the probabilities is one.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"element-yu2\" type=\"1\" class=\"reader-content-list\"><li class=\"eng sub-en\">Each probability is between zero and one, inclusive.</li><li class=\"vn sub-vi\">Mỗi xác suất nằm trong khoảng từ không đến một, kể cả hai đầu mút.</li> <li class=\"eng sub-en\">The sum of the probabilities is one.</li><li class=\"vn sub-vi\">Tổng các xác suất bằng một.</li> </ol>",
+      "items": [
+        {
+          "en": "Each probability is between zero and one, inclusive.",
+          "vi": "Mỗi xác suất nằm trong khoảng từ không đến một, kể cả hai đầu mút."
+        },
+        {
+          "en": "The sum of the probabilities is one.",
+          "vi": "Tổng các xác suất bằng một."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.1</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.1</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.1",
+      "viClean": "Ví dụ 4.1"
+    },
+    {
+      "id": "element-165",
+      "type": "paragraph",
+      "en": "A child psychologist is interested in the number of times a newborn baby's crying wakes its mother after midnight. For a random sample of 50 mothers, the following information was obtained. Let <em data-effect=\"italics\">X</em> = the number of times per week a newborn baby's crying wakes its mother after midnight. For this example, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5.",
+      "vi": "Một nhà tâm lý học trẻ em quan tâm đến số lần tiếng khóc của trẻ sơ sinh đánh thức mẹ sau nửa đêm. Với một mẫu ngẫu nhiên gồm 50 người mẹ, thu được thông tin sau. Gọi <em data-effect=\"italics\">X</em> = số lần mỗi tuần tiếng khóc của trẻ sơ sinh đánh thức mẹ sau nửa đêm. Trong ví dụ này, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5.",
+      "enClean": "A child psychologist is interested in the number of times a newborn baby's crying wakes its mother after midnight. For a random sample of 50 mothers, the following information was obtained. Let X = the number of times per week a newborn baby's crying wakes its mother after midnight. For this example, x = 0, 1, 2, 3, 4, 5.",
+      "viClean": "Một nhà tâm lý học trẻ em quan tâm đến số lần tiếng khóc của trẻ sơ sinh đánh thức mẹ sau nửa đêm. Với một mẫu ngẫu nhiên gồm 50 người mẹ, thu được thông tin sau. Gọi X = số lần mỗi tuần tiếng khóc của trẻ sơ sinh đánh thức mẹ sau nửa đêm. Trong ví dụ này, x = 0, 1, 2, 3, 4, 5."
+    },
+    {
+      "id": "fs-idp70402976",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = probability that <em data-effect=\"italics\">X</em> takes on a value <em data-effect=\"italics\">x</em>.",
+      "vi": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = xác suất để <em data-effect=\"italics\">X</em> nhận giá trị <em data-effect=\"italics\">x</em>.",
+      "enClean": "P(x) = probability that X takes on a value x.",
+      "viClean": "P(x) = xác suất để X nhận giá trị x."
+    },
+    {
+      "id": "M02_Ch04_tbl001",
+      "type": "table",
+      "number": "4.2",
+      "numberVi": "Bảng 4.2",
+      "numberEn": "Table 4.2",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M02_Ch04_tbl001\" data-summary=\"PDF table for the the number of times a newborn wakes its mother after midnight and probabilities.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead><tbody> <tr> <td class=\"vn\">0</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">1</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">2</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mn>23</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </td> </tr> <tr> <td class=\"vn\">3</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mn>9</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">4</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </td> </tr> <tr> <td class=\"vn\">5</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M02_Ch04_tbl001\" data-summary=\"PDF table for the the number of times a newborn wakes its mother after midnight and probabilities.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">x</em></th> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead><tbody> <tr> <td class=\"eng\">0</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">1</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">2</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mn>23</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </td> </tr> <tr> <td class=\"eng\">3</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mn>9</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">4</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </td> </tr> <tr> <td class=\"eng\">5</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M02_Ch04_tbl001\" data-summary=\"PDF table for the the number of times a newborn wakes its mother after midnight and probabilities.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">x</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</div><div class=\"th-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></div><div class=\"cell-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></div><div class=\"cell-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mn>23</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </div><div class=\"cell-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mn>23</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mn>9</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></div><div class=\"cell-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mn>9</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </div><div class=\"cell-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </div><div class=\"cell-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math> </div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "x",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">x</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "P(x)",
+          "vi": "P(x)",
+          "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)",
+          "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "P(x = 0) = (2)/(50)",
+            "vi": "P(x = 0) = (2)/(50)",
+            "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>",
+            "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "P(x = 1) = (11)/(50)",
+            "vi": "P(x = 1) = (11)/(50)",
+            "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>",
+            "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>11</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "P(x = 2) = (23)/(50)",
+            "vi": "P(x = 2) = (23)/(50)",
+            "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mn>23</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>",
+            "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mn>23</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "P(x = 3) = (9)/(50)",
+            "vi": "P(x = 3) = (9)/(50)",
+            "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mn>9</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>",
+            "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mn>9</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "P(x = 4) = (4)/(50)",
+            "vi": "P(x = 4) = (4)/(50)",
+            "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>",
+            "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "P(x = 5) = (1)/(50)",
+            "vi": "P(x = 5) = (1)/(50)",
+            "enHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>",
+            "viHtml": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "element-260",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> takes on the values 0, 1, 2, 3, 4, 5. This is a discrete PDF because:",
+      "vi": "<em data-effect=\"italics\">X</em> nhận các giá trị 0, 1, 2, 3, 4, 5. Đây là một hàm phân phối xác suất rời rạc vì:",
+      "enClean": "X takes on the values 0, 1, 2, 3, 4, 5. This is a discrete PDF because:",
+      "viClean": "X nhận các giá trị 0, 1, 2, 3, 4, 5. Đây là một hàm phân phối xác suất rời rạc vì:"
+    },
+    {
+      "id": "enumprac",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"enumprac\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\">Mỗi <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) nằm trong khoảng từ không đến một, kể cả hai đầu mút.</li> <li class=\"vn\">Tổng các xác suất bằng một, tức là</li></ol>",
+      "listHtmlEn": "<ol id=\"enumprac\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\">Each <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) is between zero and one, inclusive.</li> <li class=\"eng\">The sum of the probabilities is one, that is, </li></ol>",
+      "listHtmlBilingual": "<ol id=\"enumprac\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Each <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) is between zero and one, inclusive.</li><li class=\"vn sub-vi\">Mỗi <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) nằm trong khoảng từ không đến một, kể cả hai đầu mút.</li> <li class=\"eng sub-en\">The sum of the probabilities is one, that is, </li><li class=\"vn sub-vi\">Tổng các xác suất bằng một, tức là</li></ol>",
+      "items": [
+        {
+          "en": "Each P(x) is between zero and one, inclusive.",
+          "vi": "Mỗi P(x) nằm trong khoảng từ không đến một, kể cả hai đầu mút."
+        },
+        {
+          "en": "The sum of the probabilities is one, that is,",
+          "vi": "Tổng các xác suất bằng một, tức là"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm96796576",
+      "type": "callout",
+      "titleVi": "Thử làm 4.1",
+      "titleEn": "Try It 4.1",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp42457440\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp103638368\"><div class=\"os-problem-container\"> <p id=\"fs-idp104932624-vn\" class=\"vn\">Một nhà nghiên cứu tại bệnh viện quan tâm đến số lần bệnh nhân hậu phẫu trung bình gọi y tá trong một ca trực kéo dài 12 giờ. Với một mẫu ngẫu nhiên gồm 50 bệnh nhân, thu được thông tin sau. Gọi <em data-effect=\"italics\">X</em> = số lần một bệnh nhân gọi y tá trong một ca trực kéo dài 12 giờ. Trong bài tập này, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = xác suất để <em data-effect=\"italics\">X</em> nhận giá trị <em data-effect=\"italics\">x</em>. Vì sao đây là một hàm phân phối xác suất rời rạc (hai lý do)?</p> <div class=\"os-table\" id=\"fs-idp71433824\"><table data-id=\"fs-idp71433824\" data-summary=\"Exercise 1 Table\"><thead> <tr> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead><tbody> <tr> <td class=\"vn\">0</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">1</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>8</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">2</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>16</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">3</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>14</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">4</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">5</td> <td class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">4.3</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp42457440\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp103638368\"><div class=\"os-problem-container\"> <p id=\"fs-idp104932624\" class=\"eng\">A hospital researcher is interested in the number of times the average post-op patient will ring the nurse during a 12-hour shift. For a random sample of 50 patients, the following information was obtained. Let <em data-effect=\"italics\">X</em> = the number of times a patient rings the nurse during a 12-hour shift. For this exercise, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = the probability that <em data-effect=\"italics\">X</em> takes on value <em data-effect=\"italics\">x</em>. Why is this a discrete probability distribution function (two reasons)?</p> <div class=\"os-table\" id=\"fs-idp71433824\"><table data-id=\"fs-idp71433824\" data-summary=\"Exercise 1 Table\"><thead> <tr> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">x</em></th> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead><tbody> <tr> <td class=\"eng\">0</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">1</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>8</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">2</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>16</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">3</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>14</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">4</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">5</td> <td class=\"eng\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">4.3</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp42457440\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp103638368\"><div class=\"os-problem-container\"> <p id=\"fs-idp104932624\" class=\"eng sub-en\">A hospital researcher is interested in the number of times the average post-op patient will ring the nurse during a 12-hour shift. For a random sample of 50 patients, the following information was obtained. Let <em data-effect=\"italics\">X</em> = the number of times a patient rings the nurse during a 12-hour shift. For this exercise, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = the probability that <em data-effect=\"italics\">X</em> takes on value <em data-effect=\"italics\">x</em>. Why is this a discrete probability distribution function (two reasons)?</p><p id=\"fs-idp104932624-vn\" class=\"vn sub-vi\">Một nhà nghiên cứu tại bệnh viện quan tâm đến số lần bệnh nhân hậu phẫu trung bình gọi y tá trong một ca trực kéo dài 12 giờ. Với một mẫu ngẫu nhiên gồm 50 bệnh nhân, thu được thông tin sau. Gọi <em data-effect=\"italics\">X</em> = số lần một bệnh nhân gọi y tá trong một ca trực kéo dài 12 giờ. Trong bài tập này, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = xác suất để <em data-effect=\"italics\">X</em> nhận giá trị <em data-effect=\"italics\">x</em>. Vì sao đây là một hàm phân phối xác suất rời rạc (hai lý do)?</p> <div class=\"os-table\" id=\"fs-idp71433824\"><table data-id=\"fs-idp71433824\" data-summary=\"Exercise 1 Table\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\"><em data-effect=\"italics\">x</em></th><th scope=\"col\" class=\"vn visible\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th><th scope=\"col\" class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">0</td><td class=\"vn visible\">0</td> <td class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td><td class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 0) = <math display=\"inline\"><mrow><mrow><mfrac><mn>4</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng hidden\">1</td><td class=\"vn visible\">1</td> <td class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>8</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td><td class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 1) = <math display=\"inline\"><mrow><mrow><mfrac><mn>8</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng hidden\">2</td><td class=\"vn visible\">2</td> <td class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>16</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td><td class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 2) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>16</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng hidden\">3</td><td class=\"vn visible\">3</td> <td class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>14</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td><td class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 3) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>14</mn></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng hidden\">4</td><td class=\"vn visible\">4</td> <td class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td><td class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4) = <math display=\"inline\"><mrow><mrow><mfrac><mn>6</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> <tr> <td class=\"eng hidden\">5</td><td class=\"vn visible\">5</td> <td class=\"eng hidden\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td><td class=\"vn visible\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5) = <math display=\"inline\"><mrow><mrow><mfrac><mn>2</mn><mrow><mn>50</mn></mrow></mfrac></mrow></mrow></math></td> </tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">4.3</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">4.3</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A hospital researcher is interested in the number of times the average post-op patient will ring the nurse during a 12-hour shift. For a random sample of 50 patients, the following information was obtained. Let <em data-effect=\"italics\">X</em> = the number of times a patient rings the nurse during a 12-hour shift. For this exercise, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = the probability that <em data-effect=\"italics\">X</em> takes on value <em data-effect=\"italics\">x</em>. Why is this a discrete probability distribution function (two reasons)?",
+          "vi": "Một nhà nghiên cứu tại bệnh viện quan tâm đến số lần bệnh nhân hậu phẫu trung bình gọi y tá trong một ca trực kéo dài 12 giờ. Với một mẫu ngẫu nhiên gồm 50 bệnh nhân, thu được thông tin sau. Gọi <em data-effect=\"italics\">X</em> = số lần một bệnh nhân gọi y tá trong một ca trực kéo dài 12 giờ. Trong bài tập này, <em data-effect=\"italics\">x</em> = 0, 1, 2, 3, 4, 5. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) = xác suất để <em data-effect=\"italics\">X</em> nhận giá trị <em data-effect=\"italics\">x</em>. Vì sao đây là một hàm phân phối xác suất rời rạc (hai lý do)?",
+          "enClean": "A hospital researcher is interested in the number of times the average post-op patient will ring the nurse during a 12-hour shift. For a random sample of 50 patients, the following information was obtained. Let X = the number of times a patient rings the nurse during a 12-hour shift. For this exercise, x = 0, 1, 2, 3, 4, 5. P(x) = the probability that X takes on value x. Why is this a discrete probability distribution function (two reasons)?",
+          "viClean": "Một nhà nghiên cứu tại bệnh viện quan tâm đến số lần bệnh nhân hậu phẫu trung bình gọi y tá trong một ca trực kéo dài 12 giờ. Với một mẫu ngẫu nhiên gồm 50 bệnh nhân, thu được thông tin sau. Gọi X = số lần một bệnh nhân gọi y tá trong một ca trực kéo dài 12 giờ. Trong bài tập này, x = 0, 1, 2, 3, 4, 5. P(x) = xác suất để X nhận giá trị x. Vì sao đây là một hàm phân phối xác suất rời rạc (hai lý do)?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.2</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.2</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.2",
+      "viClean": "Ví dụ 4.2"
+    },
+    {
+      "id": "element-500",
+      "type": "paragraph",
+      "en": "Suppose Nancy has classes <strong>three days</strong> a week. She attends classes three days a week <strong>80%</strong> of the time, <strong>two days 15%</strong> of the time, <strong>one day 4%</strong> of the time, and <strong>no days 1%</strong> of the time. Suppose one week is randomly selected.",
+      "vi": "Giả sử Nancy có các buổi học <strong>ba ngày</strong> mỗi tuần. Cô đi học ba ngày mỗi tuần trong <strong>80%</strong> số tuần, <strong>hai ngày trong 15%</strong> số tuần, <strong>một ngày trong 4%</strong> số tuần và <strong>không ngày nào trong 1%</strong> số tuần. Giả sử chọn ngẫu nhiên một tuần.",
+      "enClean": "Suppose Nancy has classes three days a week. She attends classes three days a week 80% of the time, two days 15% of the time, one day 4% of the time, and no days 1% of the time. Suppose one week is randomly selected.",
+      "viClean": "Giả sử Nancy có các buổi học ba ngày mỗi tuần. Cô đi học ba ngày mỗi tuần trong 80% số tuần, hai ngày trong 15% số tuần, một ngày trong 4% số tuần và không ngày nào trong 1% số tuần. Giả sử chọn ngẫu nhiên một tuần."
+    },
+    {
+      "id": "eip-idp158961632",
+      "type": "paragraph",
+      "number": "4.4",
+      "en": "Question 4.4. a. Let <em data-effect=\"italics\">X</em> = the number of days Nancy ____________________.",
+      "vi": "Câu 4.4. a. Gọi <em data-effect=\"italics\">X</em> = số ngày Nancy ____________________.",
+      "enClean": "Question 4.4. a. Let X = the number of days Nancy ____________________.",
+      "viClean": "Câu 4.4. a. Gọi X = số ngày Nancy ____________________."
+    },
+    {
+      "id": "eip-idm2356304",
+      "type": "paragraph",
+      "en": "c. Suppose one week is randomly chosen. Construct a probability distribution table (called a PDF table) like the one in <a href=\"/books/introductory-statistics-2e/4-1-probability-distribution-function-pdf-for-a-discrete-random-variable#example1\" class=\"autogenerated-content\" aria-label=\"Go to Example 4.1\" data-page-slug=\"4-1-probability-distribution-function-pdf-for-a-discrete-random-variable\" data-page-fragment=\"example1\">Example 4.1</a>. The table should have two columns labeled <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>). What does the <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) column sum to?",
+      "vi": "c. Giả sử chọn ngẫu nhiên một tuần. Hãy lập một bảng phân phối xác suất (gọi là bảng PDF) giống như bảng trong Ví dụ 4.1. Bảng cần có hai cột có nhãn <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>). Tổng các giá trị trong cột <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>) bằng bao nhiêu?",
+      "enClean": "c. Suppose one week is randomly chosen. Construct a probability distribution table (called a PDF table) like the one in Example 4.1. The table should have two columns labeled x and P(x). What does the P(x) column sum to?",
+      "viClean": "c. Giả sử chọn ngẫu nhiên một tuần. Hãy lập một bảng phân phối xác suất (gọi là bảng PDF) giống như bảng trong Ví dụ 4.1. Bảng cần có hai cột có nhãn x và P(x). Tổng các giá trị trong cột P(x) bằng bao nhiêu?"
+    },
+    {
+      "id": "eip-idp214323360",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">a. Gọi <em data-effect=\"italics\">X</em> = số ngày Nancy đi học mỗi tuần.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">b. 0, 1, 2 và 3<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">c.</p>\n<div class=\"os-table\" id=\"eip-idp64719200\"><table data-id=\"eip-idp64719200\" data-summary=\"Bảng PDF về số lần Nancy đi học mỗi tuần và các xác suất tương ứng.\"> <thead> <tr> <th scope=\"col\" class=\"\"><em data-effect=\"italics\">x</em></th> <th scope=\"col\" class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead> <tbody> <tr> <td class=\"\">0</td> <td class=\"\">0,01</td> </tr> <tr> <td class=\"\">1</td> <td class=\"\">0,04</td> </tr> <tr> <td class=\"\">2</td> <td class=\"\">0,15</td> </tr> <tr> <td class=\"\">3</td> <td class=\"\">0,80</td> </tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">4.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>a. Let <em data-effect=\"italics\">X</em> = the number of days Nancy attends class per week.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>b. 0, 1, 2, and 3<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>c.</p>\n<div class=\"os-table\" id=\"eip-idp64719200\"><table data-id=\"eip-idp64719200\" data-summary=\"PDF table of the number of times Nancy attends class per week and probabilities.\">\n  <thead>\n<tr>\n    <th scope=\"col\" class=\"\"><em data-effect=\"italics\">x</em></th>\n    <th scope=\"col\" class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th>\n  </tr>\n</thead>\n  <tbody>\n  <tr>\n    <td class=\"\">0</td>\n    <td class=\"\">0.01</td>\n  </tr>\n  <tr>\n    <td class=\"\">1</td>\n    <td class=\"\">0.04</td>\n  </tr>\n  <tr>\n    <td class=\"\">2</td>\n    <td class=\"\">0.15</td>\n  </tr>\n  <tr>\n    <td class=\"\">3</td>\n    <td class=\"\">0.80</td>\n  </tr>\n</tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">4.4</span>\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-divider\"> </span>\n</div>\n</div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">a. Let <em data-effect=\"italics\">X</em> = the number of days Nancy attends class per week.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">a. Gọi <em data-effect=\"italics\">X</em> = số ngày Nancy đi học mỗi tuần.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">b. 0, 1, 2, and 3<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">b. 0, 1, 2 và 3<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">c.</p><p class=\"vn sub-vi\">c.</p>\n<div class=\"eng sub-en\"><div class=\"os-table\" id=\"eip-idp64719200\"><table data-id=\"eip-idp64719200\" data-summary=\"PDF table of the number of times Nancy attends class per week and probabilities.\">\n  <thead>\n<tr>\n    <th scope=\"col\" class=\"\"><em data-effect=\"italics\">x</em></th>\n    <th scope=\"col\" class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th>\n  </tr>\n</thead>\n  <tbody>\n  <tr>\n    <td class=\"\">0</td>\n    <td class=\"\">0.01</td>\n  </tr>\n  <tr>\n    <td class=\"\">1</td>\n    <td class=\"\">0.04</td>\n  </tr>\n  <tr>\n    <td class=\"\">2</td>\n    <td class=\"\">0.15</td>\n  </tr>\n  <tr>\n    <td class=\"\">3</td>\n    <td class=\"\">0.80</td>\n  </tr>\n</tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">4.4</span>\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-divider\"> </span>\n</div>\n</div></div><div class=\"vn sub-vi\"><div class=\"os-table\" id=\"eip-idp64719200\"><table data-id=\"eip-idp64719200\" data-summary=\"Bảng PDF về số lần Nancy đi học mỗi tuần và các xác suất tương ứng.\"> <thead> <tr> <th scope=\"col\" class=\"\"><em data-effect=\"italics\">x</em></th> <th scope=\"col\" class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead> <tbody> <tr> <td class=\"\">0</td> <td class=\"\">0,01</td> </tr> <tr> <td class=\"\">1</td> <td class=\"\">0,04</td> </tr> <tr> <td class=\"\">2</td> <td class=\"\">0,15</td> </tr> <tr> <td class=\"\">3</td> <td class=\"\">0,80</td> </tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">4.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "a. Let <em data-effect=\"italics\">X</em> = the number of days Nancy attends class per week.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "a. Gọi <em data-effect=\"italics\">X</em> = số ngày Nancy đi học mỗi tuần.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "a. Let X = the number of days Nancy attends class per week.",
+          "viClean": "a. Gọi X = số ngày Nancy đi học mỗi tuần."
+        },
+        {
+          "en": "b. 0, 1, 2, and 3<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "b. 0, 1, 2 và 3<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "b. 0, 1, 2, and 3",
+          "viClean": "b. 0, 1, 2 và 3"
+        },
+        {
+          "en": "c.",
+          "vi": "c.",
+          "enClean": "c.",
+          "viClean": "c."
+        },
+        {
+          "en": "<div class=\"os-table\" id=\"eip-idp64719200\"><table data-id=\"eip-idp64719200\" data-summary=\"PDF table of the number of times Nancy attends class per week and probabilities.\">\n  <thead>\n<tr>\n    <th scope=\"col\" class=\"\"><em data-effect=\"italics\">x</em></th>\n    <th scope=\"col\" class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th>\n  </tr>\n</thead>\n  <tbody>\n  <tr>\n    <td class=\"\">0</td>\n    <td class=\"\">0.01</td>\n  </tr>\n  <tr>\n    <td class=\"\">1</td>\n    <td class=\"\">0.04</td>\n  </tr>\n  <tr>\n    <td class=\"\">2</td>\n    <td class=\"\">0.15</td>\n  </tr>\n  <tr>\n    <td class=\"\">3</td>\n    <td class=\"\">0.80</td>\n  </tr>\n</tbody>\n</table><div class=\"os-caption-container\">\n  <span class=\"os-title-label\">Table </span>\n  <span class=\"os-number\">4.4</span>\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-divider\"> </span>\n</div>\n</div>",
+          "vi": "<div class=\"os-table\" id=\"eip-idp64719200\"><table data-id=\"eip-idp64719200\" data-summary=\"Bảng PDF về số lần Nancy đi học mỗi tuần và các xác suất tương ứng.\"> <thead> <tr> <th scope=\"col\" class=\"\"><em data-effect=\"italics\">x</em></th> <th scope=\"col\" class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em>)</th> </tr> </thead> <tbody> <tr> <td class=\"\">0</td> <td class=\"\">0,01</td> </tr> <tr> <td class=\"\">1</td> <td class=\"\">0,04</td> </tr> <tr> <td class=\"\">2</td> <td class=\"\">0,15</td> </tr> <tr> <td class=\"\">3</td> <td class=\"\">0,80</td> </tr> </tbody> </table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">4.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div>",
+          "enClean": "x P(x) 0 0.01 1 0.04 2 0.15 3 0.80 Table 4.4",
+          "viClean": "x P(x) 0 0,01 1 0,04 2 0,15 3 0,80 Bảng 4.4"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm157100592",
+      "type": "callout",
+      "titleVi": "Thử làm 4.2",
+      "titleEn": "Try It 4.2",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp17767152\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm59642592\"><div class=\"os-problem-container\"> <p id=\"fs-idp10711280-vn\" class=\"vn\">Jeremiah tập bóng rổ hai ngày mỗi tuần. Trong 90% số tuần, cậu ấy tham gia cả hai buổi tập. Trong 8% số tuần, cậu ấy tham gia một buổi tập. Trong 2% số tuần, cậu ấy không tham gia buổi tập nào. <em data-effect=\"italics\">X</em> là gì và nhận những giá trị nào?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp17767152\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm59642592\"><div class=\"os-problem-container\"> <p id=\"fs-idp10711280\" class=\"eng\">Jeremiah has basketball practice two days a week. Ninety percent of the time, he attends both practices. Eight percent of the time, he attends one practice. Two percent of the time, he does not attend either practice. What is <em data-effect=\"italics\">X</em> and what values does it take on?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp17767152\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm59642592\"><div class=\"os-problem-container\"> <p id=\"fs-idp10711280\" class=\"eng sub-en\">Jeremiah has basketball practice two days a week. Ninety percent of the time, he attends both practices. Eight percent of the time, he attends one practice. Two percent of the time, he does not attend either practice. What is <em data-effect=\"italics\">X</em> and what values does it take on?</p><p id=\"fs-idp10711280-vn\" class=\"vn sub-vi\">Jeremiah tập bóng rổ hai ngày mỗi tuần. Trong 90% số tuần, cậu ấy tham gia cả hai buổi tập. Trong 8% số tuần, cậu ấy tham gia một buổi tập. Trong 2% số tuần, cậu ấy không tham gia buổi tập nào. <em data-effect=\"italics\">X</em> là gì và nhận những giá trị nào?</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Jeremiah has basketball practice two days a week. Ninety percent of the time, he attends both practices. Eight percent of the time, he attends one practice. Two percent of the time, he does not attend either practice. What is <em data-effect=\"italics\">X</em> and what values does it take on?",
+          "vi": "Jeremiah tập bóng rổ hai ngày mỗi tuần. Trong 90% số tuần, cậu ấy tham gia cả hai buổi tập. Trong 8% số tuần, cậu ấy tham gia một buổi tập. Trong 2% số tuần, cậu ấy không tham gia buổi tập nào. <em data-effect=\"italics\">X</em> là gì và nhận những giá trị nào?",
+          "enClean": "Jeremiah has basketball practice two days a week. Ninety percent of the time, he attends both practices. Eight percent of the time, he attends one practice. Two percent of the time, he does not attend either practice. What is X and what values does it take on?",
+          "viClean": "Jeremiah tập bóng rổ hai ngày mỗi tuần. Trong 90% số tuần, cậu ấy tham gia cả hai buổi tập. Trong 8% số tuần, cậu ấy tham gia một buổi tập. Trong 2% số tuần, cậu ấy không tham gia buổi tập nào. X là gì và nhận những giá trị nào?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "slug": "4-4-analysis-of-variance-anova",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-4",
+  "titleVi": "4.4 Phân tích phương sai",
+  "totalBlocks": 39,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">4.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Analysis of Variance (ANOVA)</span>",
+      "vi": "<span class=\"os-number\">4.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân tích phương sai</span>",
+      "enClean": "4.4 Analysis of Variance (ANOVA)",
+      "viClean": "4.4 Phân tích phương sai"
+    },
+    {
+      "id": "page_104734b7-51bf-40d0-ad58-c136a886bcbb_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">4.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Analysis of Variance (ANOVA)</span>",
+      "vi": "<span class=\"os-number\">4.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân tích phương sai</span>",
+      "enClean": "4.4 Analysis of Variance (ANOVA)",
+      "viClean": "4.4 Phân tích phương sai"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you should be able to:",
+      "items": [
+        {
+          "en": "4.4.1 Set up and apply one-way analysis of variance hypothesis test.",
+          "vi": "4.4.1 Thiết lập và thực hiện kiểm định giả thuyết phân tích phương sai một yếu tố."
+        },
+        {
+          "en": "4.4.2 Use Python to conduct one-way analysis of variance.",
+          "vi": "4.4.2 Sử dụng Python để thực hiện phân tích phương sai một yếu tố."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "In <a href=\"/books/principles-data-science/4-2-hypothesis-testing#sect-00002\" aria-label=\"Go to Testing Claims Based on One Sample\" data-page-slug=\"4-2-hypothesis-testing\" data-page-uuid=\"3fe3590c-2b78-4edc-996a-9ce770af2720\" data-page-fragment=\"sect-00002\">Testing Claims Based on One Sample</a>, we reviewed methods to conduct hypothesis testing for two means; however, there are scenarios where a researcher might want to compare three or more means to determine if any of the means are different from one another. For example, a medical researcher might want to compare three different pain relief medications to compare the average time to provide relief from a migraine headache. <span data-type=\"term\" id=\"term-00001\" group-by=\"A\">Analysis of variance (ANOVA)</span> is a statistical method that allows a researcher to compare three or more means and determine if the means are all statistically the same or if at least one mean is different from the others. The <span data-type=\"term\" id=\"term-00002\" group-by=\"o\">one-way ANOVA</span> focuses on one independent variable. For two independent variables, a method called “two-way ANOVA” is applicable, but this method is beyond the scope of this text. We explore the one-way ANOVA next.",
+      "vi": "Trong <a href=\"/books/principles-data-science/4-2-hypothesis-testing#sect-00002\" aria-label=\"Go to Testing Claims Based on One Sample\" data-page-slug=\"4-2-hypothesis-testing\" data-page-uuid=\"3fe3590c-2b78-4edc-996a-9ce770af2720\" data-page-fragment=\"sect-00002\">Kiểm định các nhận định dựa trên một mẫu</a>, chúng ta đã xem xét các phương pháp kiểm định giả thuyết về hai trung bình; tuy nhiên, có những tình huống nhà nghiên cứu muốn so sánh ba trung bình trở lên để xác định liệu có trung bình nào khác biệt hay không. Chẳng hạn, một nhà nghiên cứu y khoa có thể muốn so sánh ba loại thuốc giảm đau khác nhau để so sánh thời gian trung bình cần thiết để làm dịu cơn đau nửa đầu. <span data-type=\"term\" id=\"term-00001\" group-by=\"A\">Phân tích phương sai (ANOVA)</span> là một phương pháp thống kê cho phép nhà nghiên cứu so sánh từ ba trung bình trở lên và xác định liệu tất cả các trung bình có bằng nhau về mặt thống kê hay có ít nhất một trung bình khác với những trung bình còn lại. <span data-type=\"term\" id=\"term-00002\" group-by=\"o\">ANOVA một yếu tố</span> tập trung vào một biến độc lập. Với hai biến độc lập, có thể áp dụng phương pháp gọi là “ANOVA hai yếu tố”, nhưng phương pháp này nằm ngoài phạm vi của tài liệu này. Tiếp theo, chúng ta sẽ tìm hiểu ANOVA một yếu tố.",
+      "enClean": "In Testing Claims Based on One Sample, we reviewed methods to conduct hypothesis testing for two means; however, there are scenarios where a researcher might want to compare three or more means to determine if any of the means are different from one another. For example, a medical researcher might want to compare three different pain relief medications to compare the average time to provide relief from a migraine headache. Analysis of variance (ANOVA) is a statistical method that allows a researcher to compare three or more means and determine if the means are all statistically the same or if at least one mean is different from the others. The one-way ANOVA focuses on one independent variable. For two independent variables, a method called “two-way ANOVA” is applicable, but this method is beyond the scope of this text. We explore the one-way ANOVA next.",
+      "viClean": "Trong Kiểm định các nhận định dựa trên một mẫu, chúng ta đã xem xét các phương pháp kiểm định giả thuyết về hai trung bình; tuy nhiên, có những tình huống nhà nghiên cứu muốn so sánh ba trung bình trở lên để xác định liệu có trung bình nào khác biệt hay không. Chẳng hạn, một nhà nghiên cứu y khoa có thể muốn so sánh ba loại thuốc giảm đau khác nhau để so sánh thời gian trung bình cần thiết để làm dịu cơn đau nửa đầu. Phân tích phương sai (ANOVA) là một phương pháp thống kê cho phép nhà nghiên cứu so sánh từ ba trung bình trở lên và xác định liệu tất cả các trung bình có bằng nhau về mặt thống kê hay có ít nhất một trung bình khác với những trung bình còn lại. ANOVA một yếu tố tập trung vào một biến độc lập. Với hai biến độc lập, có thể áp dụng phương pháp gọi là “ANOVA hai yếu tố”, nhưng phương pháp này nằm ngoài phạm vi của tài liệu này. Tiếp theo, chúng ta sẽ tìm hiểu ANOVA một yếu tố."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "One-Way ANOVA",
+      "vi": "ANOVA một yếu tố",
+      "enClean": "One-Way ANOVA",
+      "viClean": "ANOVA một yếu tố"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "To compare three or more means, the sample sizes for each group can be different sample sizes (samples sizes do not need to be identical). For one-way ANOVA hypothesis testing, we will follow the same general outline of steps for hypothesis testing that was discussed in <a href=\"/books/principles-data-science/4-2-hypothesis-testing\" aria-label=\"Go to Hypothesis Testing\" data-page-slug=\"4-2-hypothesis-testing\" data-page-uuid=\"3fe3590c-2b78-4edc-996a-9ce770af2720\" data-page-fragment=\"\">Hypothesis Testing</a>.",
+      "vi": "Để so sánh từ ba trung bình trở lên, cỡ mẫu của mỗi nhóm có thể khác nhau (các cỡ mẫu không cần phải giống nhau). Khi kiểm định giả thuyết bằng ANOVA một yếu tố, chúng ta sẽ tuân theo quy trình gồm các bước tổng quát tương tự như quy trình kiểm định giả thuyết đã trình bày trong <a href=\"/books/principles-data-science/4-2-hypothesis-testing\" aria-label=\"Go to Hypothesis Testing\" data-page-slug=\"4-2-hypothesis-testing\" data-page-uuid=\"3fe3590c-2b78-4edc-996a-9ce770af2720\" data-page-fragment=\"\">Kiểm định giả thuyết</a>.",
+      "enClean": "To compare three or more means, the sample sizes for each group can be different sample sizes (samples sizes do not need to be identical). For one-way ANOVA hypothesis testing, we will follow the same general outline of steps for hypothesis testing that was discussed in Hypothesis Testing.",
+      "viClean": "Để so sánh từ ba trung bình trở lên, cỡ mẫu của mỗi nhóm có thể khác nhau (các cỡ mẫu không cần phải giống nhau). Khi kiểm định giả thuyết bằng ANOVA một yếu tố, chúng ta sẽ tuân theo quy trình gồm các bước tổng quát tương tự như quy trình kiểm định giả thuyết đã trình bày trong Kiểm định giả thuyết."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "The first step will be to write the null and alternative hypotheses. For one-way ANOVA, the null and alternative hypotheses are always stated as the following:",
+      "vi": "Bước đầu tiên là viết giả thuyết không và giả thuyết đối. Với ANOVA một yếu tố, giả thuyết không và giả thuyết đối luôn được phát biểu như sau:",
+      "enClean": "The first step will be to write the null and alternative hypotheses. For one-way ANOVA, the null and alternative hypotheses are always stated as the following:",
+      "viClean": "Bước đầu tiên là viết giả thuyết không và giả thuyết đối. Với ANOVA một yếu tố, giả thuyết không và giả thuyết đối luôn được phát biểu như sau:"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "<math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mn>0</mn></msub></annotation-xml></semantics></math>: All population means are equal: <math display=\"inline\"><semantics><mrow><msub><mi>µ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>3</mn></msub><mo>=</mo><mo>…</mo></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>µ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>3</mn></msub><mo>=</mo><mo>…</mo></annotation-xml></semantics></math>",
+      "vi": "<math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mn>0</mn></msub></annotation-xml></semantics></math>: Tất cả các trung bình tổng thể đều bằng nhau: <math display=\"inline\"><semantics><mrow><msub><mi>µ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>3</mn></msub><mo>=</mo><mo>…</mo></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>µ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>µ</mi><mn>3</mn></msub><mo>=</mo><mo>…</mo></annotation-xml></semantics></math>",
+      "enClean": "H0H0: All population means are equal: µ1=µ2=µ3=…µ1=µ2=µ3=…",
+      "viClean": "H0H0: Tất cả các trung bình tổng thể đều bằng nhau: µ1=µ2=µ3=…µ1=µ2=µ3=…"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "<math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mi>a</mi></msub></annotation-xml></semantics></math>: At least one population mean is different from the others.",
+      "vi": "<math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mi>a</mi></msub></annotation-xml></semantics></math>: Ít nhất một trung bình tổng thể khác với các trung bình còn lại.",
+      "enClean": "HaHa: At least one population mean is different from the others.",
+      "viClean": "HaHa: Ít nhất một trung bình tổng thể khác với các trung bình còn lại."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Here are the requirements to use this procedure:",
+      "vi": "Sau đây là các điều kiện cần đáp ứng để sử dụng quy trình này:",
+      "enClean": "Here are the requirements to use this procedure:",
+      "viClean": "Sau đây là các điều kiện cần đáp ứng để sử dụng quy trình này:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00002\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\">Các mẫu được chọn ngẫu nhiên từ những phân phối xấp xỉ chuẩn.</li> <li class=\"vn\">Các mẫu độc lập với nhau.</li> <li class=\"vn\">Phương sai của các tổng thể xấp xỉ bằng nhau.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00002\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\">The samples are random and selected from approximately normal distributions.</li> <li class=\"eng\">The samples are independent of one another.</li> <li class=\"eng\">The population variances are approximately equal.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00002\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The samples are random and selected from approximately normal distributions.</li><li class=\"vn sub-vi\">Các mẫu được chọn ngẫu nhiên từ những phân phối xấp xỉ chuẩn.</li> <li class=\"eng sub-en\">The samples are independent of one another.</li><li class=\"vn sub-vi\">Các mẫu độc lập với nhau.</li> <li class=\"eng sub-en\">The population variances are approximately equal.</li><li class=\"vn sub-vi\">Phương sai của các tổng thể xấp xỉ bằng nhau.</li> </ol>",
+      "items": [
+        {
+          "en": "The samples are random and selected from approximately normal distributions.",
+          "vi": "Các mẫu được chọn ngẫu nhiên từ những phân phối xấp xỉ chuẩn."
+        },
+        {
+          "en": "The samples are independent of one another.",
+          "vi": "Các mẫu độc lập với nhau."
+        },
+        {
+          "en": "The population variances are approximately equal.",
+          "vi": "Phương sai của các tổng thể xấp xỉ bằng nhau."
+        }
+      ]
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "In this discussion, we assume that the population variances are not equal.",
+      "vi": "Trong phần thảo luận này, chúng ta giả định rằng phương sai của các tổng thể bằng nhau.",
+      "enClean": "In this discussion, we assume that the population variances are not equal.",
+      "viClean": "Trong phần thảo luận này, chúng ta giả định rằng phương sai của các tổng thể bằng nhau."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "When these requirements are met, the <em data-effect=\"italics\">F</em>-distribution is used as the basis for conducting the hypothesis test.",
+      "vi": "Khi đáp ứng các điều kiện này, phân phối <em data-effect=\"italics\">F</em> được dùng làm cơ sở để tiến hành kiểm định giả thuyết.",
+      "enClean": "When these requirements are met, the F-distribution is used as the basis for conducting the hypothesis test.",
+      "viClean": "Khi đáp ứng các điều kiện này, phân phối F được dùng làm cơ sở để tiến hành kiểm định giả thuyết."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The <span data-type=\"term\" id=\"term-00003\" group-by=\"F\"><em data-effect=\"italics\">F</em>-distribution</span> is a skewed distribution (skewed to the right), and the shape of the distribution depends on two different degrees of freedom, referred to as degrees of freedom for the numerator and degrees of freedom for the denominator.",
+      "vi": "<span data-type=\"term\" id=\"term-00003\" group-by=\"F\">Phân phối <em data-effect=\"italics\">F</em></span> là phân phối lệch (lệch phải), và hình dạng của phân phối phụ thuộc vào hai bậc tự do khác nhau, lần lượt được gọi là bậc tự do của tử số và bậc tự do của mẫu số.",
+      "enClean": "The F-distribution is a skewed distribution (skewed to the right), and the shape of the distribution depends on two different degrees of freedom, referred to as degrees of freedom for the numerator and degrees of freedom for the denominator.",
+      "viClean": "Phân phối F là phân phối lệch (lệch phải), và hình dạng của phân phối phụ thuộc vào hai bậc tự do khác nhau, lần lượt được gọi là bậc tự do của tử số và bậc tự do của mẫu số."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.10\">Figure 4.10</a> shows the typical shape of the F-distribution:",
+      "vi": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.10\">Hình 4.10</a> cho thấy hình dạng điển hình của phân phối F:",
+      "enClean": "Figure 4.10 shows the typical shape of the F-distribution:",
+      "viClean": "Hình 4.10 cho thấy hình dạng điển hình của phân phối F:"
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/266170adab2f43f9c07b29463367bcf97b9e8bb4.vi.webp",
+      "number": "4.10",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hình dạng của phân phối F",
+      "captionEn": "Shape of the F-Distribution"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "The test statistic for this hypothesis test will be the ratio of two variances, namely the ratio of the variance between samples to the ratio of the variances within the samples.",
+      "vi": "Thống kê kiểm định cho phép kiểm định giả thuyết này là tỷ số của hai phương sai, cụ thể là tỷ số giữa phương sai giữa các mẫu và phương sai trong các mẫu.",
+      "enClean": "The test statistic for this hypothesis test will be the ratio of two variances, namely the ratio of the variance between samples to the ratio of the variances within the samples.",
+      "viClean": "Thống kê kiểm định cho phép kiểm định giả thuyết này là tỷ số của hai phương sai, cụ thể là tỷ số giữa phương sai giữa các mẫu và phương sai trong các mẫu."
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mtext>Test Statistic</mtext><mspace width=\"0.2em\"></mspace><mo>=</mo><mfrac><mrow><mtext>Variance between samples</mtext></mrow><mrow><mtext>Variance within samples</mtext></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mtext>Test Statistic</mtext><mspace width=\"0.2em\"></mspace><mo>=</mo><mfrac><mrow><mtext>Variance between samples</mtext></mrow><mrow><mtext>Variance within samples</mtext></mrow></mfrac></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mtext>Thống kê kiểm định</mtext><mspace width=\"0.2em\"></mspace><mo>=</mo><mfrac><mrow><mtext>Phương sai giữa các mẫu</mtext></mrow><mrow><mtext>Phương sai trong các mẫu</mtext></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mtext>Thống kê kiểm định</mtext><mspace width=\"0.2em\"></mspace><mo>=</mo><mfrac><mrow><mtext>Phương sai giữa các mẫu</mtext></mrow><mrow><mtext>Phương sai trong các mẫu</mtext></mrow></mfrac></annotation-xml></semantics></math></div>",
+      "enClean": "Test Statistic = Variance between samples Variance within samples",
+      "viClean": "Thống kê kiểm định = Phương sai giữa các mẫu Phương sai trong các mẫu"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The numerator of the test statistic (variance between samples) is sometimes referred to as variation due to treatment or explained variation.",
+      "vi": "Tử số của thống kê kiểm định (phương sai giữa các mẫu) đôi khi được gọi là biến thiên do tác động hoặc biến thiên được giải thích.",
+      "enClean": "The numerator of the test statistic (variance between samples) is sometimes referred to as variation due to treatment or explained variation.",
+      "viClean": "Tử số của thống kê kiểm định (phương sai giữa các mẫu) đôi khi được gọi là biến thiên do tác động hoặc biến thiên được giải thích."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The denominator of the test statistic (variance within samples) is sometimes referred to as variation due to error, or unexplained variation.",
+      "vi": "Mẫu số của thống kê kiểm định (phương sai trong các mẫu) đôi khi được gọi là biến thiên do sai số hoặc biến thiên không được giải thích.",
+      "enClean": "The denominator of the test statistic (variance within samples) is sometimes referred to as variation due to error, or unexplained variation.",
+      "viClean": "Mẫu số của thống kê kiểm định (phương sai trong các mẫu) đôi khi được gọi là biến thiên do sai số hoặc biến thiên không được giải thích."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "The details for a manual calculation of the test statistic are provided next; however, it is very common to use software for ANOVA analysis.",
+      "vi": "Dưới đây là các bước tính thống kê kiểm định bằng phương pháp thủ công; tuy nhiên, việc sử dụng phần mềm để phân tích ANOVA là rất phổ biến.",
+      "enClean": "The details for a manual calculation of the test statistic are provided next; however, it is very common to use software for ANOVA analysis.",
+      "viClean": "Dưới đây là các bước tính thống kê kiểm định bằng phương pháp thủ công; tuy nhiên, việc sử dụng phần mềm để phân tích ANOVA là rất phổ biến."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "For the purposes of this discussion, we will assume we are comparing three means, but keep in mind the ANOVA method can be applied to three or more means.",
+      "vi": "Trong phần thảo luận này, ta giả sử đang so sánh ba giá trị trung bình, nhưng cần lưu ý rằng phương pháp ANOVA có thể áp dụng cho ba giá trị trung bình trở lên.",
+      "enClean": "For the purposes of this discussion, we will assume we are comparing three means, but keep in mind the ANOVA method can be applied to three or more means.",
+      "viClean": "Trong phần thảo luận này, ta giả sử đang so sánh ba giá trị trung bình, nhưng cần lưu ý rằng phương pháp ANOVA có thể áp dụng cho ba giá trị trung bình trở lên."
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00003\" type=\"1\" class=\"reader-content-list\"> <li class=\"vn\">Tính giá trị trung bình của từng mẫu trong ba mẫu. Ký hiệu các giá trị trung bình này là <math display=\"inline\"><semantics><mrow><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></annotation-xml></semantics></math>. Tính phương sai của từng mẫu trong ba mẫu. Ký hiệu các phương sai này là <math display=\"inline\"><semantics><mrow><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math>.</li> <li class=\"vn\">Tính giá trị trung bình chung (ký hiệu là <math display=\"inline\"><semantics><mrow><mover><mi>x</mi><mtext>=</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mtext>=</mtext></mover></annotation-xml></semantics></math>). Giá trị này bằng tổng tất cả các giá trị dữ liệu của ba mẫu chia cho tổng cỡ mẫu.</li> <li class=\"vn\">Tính đại lượng được gọi là “tổng bình phương giữa các nhóm (SSB)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00002\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></annotation-xml></semantics></math></div></li> <li class=\"vn\">Tính đại lượng được gọi là “tổng bình phương trong các nhóm (SSW)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00003\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math></div></li> <li class=\"vn\">Tính bậc tự do của tử số (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math>) và bậc tự do của mẫu số (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math>).<span data-type=\"newline\"><br></span> Bậc tự do của tử số được tính bằng số nhóm trừ đi 1. Ví dụ, nếu một nhà nghiên cứu y khoa so sánh ba loại thuốc giảm đau khác nhau để xác định thời gian trung bình thuốc phát huy tác dụng giảm đau nửa đầu, thì có ba nhóm; do đó, bậc tự do của tử số là <math display=\"inline\"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></annotation-xml></semantics></math>.<span data-type=\"newline\"><br></span> Bậc tự do của mẫu số được tính bằng tổng cỡ mẫu trừ đi số nhóm.</li> <li class=\"vn\">Tính đại lượng được gọi là “bình phương trung bình giữa các nhóm (MSB)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00004\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></annotation-xml></semantics></math></div></li> <li class=\"vn\">Tính đại lượng được gọi là “bình phương trung bình trong các nhóm (MSW)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00005\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></annotation-xml></semantics></math></div></li> <li class=\"vn\">Tính thống kê kiểm định (<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>) theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00006\"><math display=\"block\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></div></li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00003\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng\">Find the mean for each of the three samples. Label these means as <math display=\"inline\"><semantics><mrow><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></annotation-xml></semantics></math>. Find the variance for each of the three samples. Label these variances as <math display=\"inline\"><semantics><mrow><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math>.</li> <li class=\"eng\">Find the grand mean (label this as <math display=\"inline\"><semantics><mrow><mover><mi>x</mi><mtext>=</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mtext>=</mtext></mover></annotation-xml></semantics></math>). This is the sum of all the data values from the three samples, divided by the overall sample size.</li> <li class=\"eng\">Calculate the quantity called “sum of squares between (SSB)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00002\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></annotation-xml></semantics></math></div></li> <li class=\"eng\">Calculate the quantity called “sum of squares within (SSW)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00003\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math></div></li> <li class=\"eng\">Calculate the degrees of freedom for the numerator (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math>) and degrees of freedom for the denominator (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math>).<span data-type=\"newline\"><br></span> For degrees of freedom for the numerator, this is calculated as the number of groups minus 1. For example, if a medical researcher is comparing three different pain relief medications to compare the average time to provide relief from a migraine headache, there are three groups, and thus the degrees of freedom for the numerator would be <math display=\"inline\"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></annotation-xml></semantics></math>.<span data-type=\"newline\"><br></span> For degrees of freedom for the denominator, this is calculated as the total of the sample sizes minus the number of groups.</li> <li class=\"eng\">Calculate the quantity called “mean square between (MSB)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00004\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></annotation-xml></semantics></math></div></li> <li class=\"eng\">Calculate the quantity called “mean square within (MSW)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00005\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></annotation-xml></semantics></math></div></li> <li class=\"eng\">Calculate the test statistic (<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>), according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00006\"><math display=\"block\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></div></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00003\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Find the mean for each of the three samples. Label these means as <math display=\"inline\"><semantics><mrow><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></annotation-xml></semantics></math>. Find the variance for each of the three samples. Label these variances as <math display=\"inline\"><semantics><mrow><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math>.</li><li class=\"vn sub-vi\">Tính giá trị trung bình của từng mẫu trong ba mẫu. Ký hiệu các giá trị trung bình này là <math display=\"inline\"><semantics><mrow><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>,</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub></annotation-xml></semantics></math>. Tính phương sai của từng mẫu trong ba mẫu. Ký hiệu các phương sai này là <math display=\"inline\"><semantics><mrow><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math>.</li> <li class=\"eng sub-en\">Find the grand mean (label this as <math display=\"inline\"><semantics><mrow><mover><mi>x</mi><mtext>=</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mtext>=</mtext></mover></annotation-xml></semantics></math>). This is the sum of all the data values from the three samples, divided by the overall sample size.</li><li class=\"vn sub-vi\">Tính giá trị trung bình chung (ký hiệu là <math display=\"inline\"><semantics><mrow><mover><mi>x</mi><mtext>=</mtext></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mtext>=</mtext></mover></annotation-xml></semantics></math>). Giá trị này bằng tổng tất cả các giá trị dữ liệu của ba mẫu chia cho tổng cỡ mẫu.</li> <li class=\"eng sub-en\">Calculate the quantity called “sum of squares between (SSB)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00002\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></annotation-xml></semantics></math></div></li><li class=\"vn sub-vi\">Tính đại lượng được gọi là “tổng bình phương giữa các nhóm (SSB)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00002\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>B</mi><mo>=</mo><msub><mi>n</mi><mn>1</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>1</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>2</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msub><mi>n</mi><mn>3</mn></msub><msup><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>–</mo></mover><mn>3</mn></msub><mo>−</mo><mover><mi>x</mi><mtext>=</mtext></mover><mo>)</mo></mrow><mn>2</mn></msup></annotation-xml></semantics></math></div></li> <li class=\"eng sub-en\">Calculate the quantity called “sum of squares within (SSW)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00003\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math></div></li><li class=\"vn sub-vi\">Tính đại lượng được gọi là “tổng bình phương trong các nhóm (SSW)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00003\"><math display=\"block\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></mrow><annotation-xml encoding=\"MathML-Content\"><mi>S</mi><mi>S</mi><mi>W</mi><mo>=</mo><mo>(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo>(</mo><msub><mi>n</mi><mn>3</mn></msub><mo>−</mo><mn>1</mn><mo>)</mo><msubsup><mi>s</mi><mn>3</mn><mn>2</mn></msubsup></annotation-xml></semantics></math></div></li> <li class=\"eng sub-en\">Calculate the degrees of freedom for the numerator (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math>) and degrees of freedom for the denominator (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math>).<span data-type=\"newline\"><br></span> For degrees of freedom for the numerator, this is calculated as the number of groups minus 1. For example, if a medical researcher is comparing three different pain relief medications to compare the average time to provide relief from a migraine headache, there are three groups, and thus the degrees of freedom for the numerator would be <math display=\"inline\"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></annotation-xml></semantics></math>.<span data-type=\"newline\"><br></span> For degrees of freedom for the denominator, this is calculated as the total of the sample sizes minus the number of groups.</li><li class=\"vn sub-vi\">Tính bậc tự do của tử số (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math>) và bậc tự do của mẫu số (<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math>).<span data-type=\"newline\"><br></span> Bậc tự do của tử số được tính bằng số nhóm trừ đi 1. Ví dụ, nếu một nhà nghiên cứu y khoa so sánh ba loại thuốc giảm đau khác nhau để xác định thời gian trung bình thuốc phát huy tác dụng giảm đau nửa đầu, thì có ba nhóm; do đó, bậc tự do của tử số là <math display=\"inline\"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></annotation-xml></semantics></math>.<span data-type=\"newline\"><br></span> Bậc tự do của mẫu số được tính bằng tổng cỡ mẫu trừ đi số nhóm.</li> <li class=\"eng sub-en\">Calculate the quantity called “mean square between (MSB)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00004\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></annotation-xml></semantics></math></div></li><li class=\"vn sub-vi\">Tính đại lượng được gọi là “bình phương trung bình giữa các nhóm (MSB)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00004\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>B</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mfrac></annotation-xml></semantics></math></div></li> <li class=\"eng sub-en\">Calculate the quantity called “mean square within (MSW)” according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00005\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></annotation-xml></semantics></math></div></li><li class=\"vn sub-vi\">Tính đại lượng được gọi là “bình phương trung bình trong các nhóm (MSW)” theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00005\"><math display=\"block\"><semantics><mrow><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi><mi>S</mi><mi>W</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>S</mi><mi>W</mi></mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mfrac></annotation-xml></semantics></math></div></li> <li class=\"eng sub-en\">Calculate the test statistic (<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>), according to the following formula:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00006\"><math display=\"block\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></div></li><li class=\"vn sub-vi\">Tính thống kê kiểm định (<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>) theo công thức sau:<span data-type=\"newline\"><br></span> <div data-type=\"equation\" class=\"unnumbered\" id=\"eq-00006\"><math display=\"block\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></div></li> </ol>",
+      "items": [
+        {
+          "en": "Find the mean for each of the three samples. Label these means as x–1,x–2,x–3x–1,x–2,x–3. Find the variance for each of the three samples. Label these variances as s12,s22,s32s12,s22,s32.",
+          "vi": "Tính giá trị trung bình của từng mẫu trong ba mẫu. Ký hiệu các giá trị trung bình này là x–1,x–2,x–3x–1,x–2,x–3. Tính phương sai của từng mẫu trong ba mẫu. Ký hiệu các phương sai này là s12,s22,s32s12,s22,s32."
+        },
+        {
+          "en": "Find the grand mean (label this as x=x=). This is the sum of all the data values from the three samples, divided by the overall sample size.",
+          "vi": "Tính giá trị trung bình chung (ký hiệu là x=x=). Giá trị này bằng tổng tất cả các giá trị dữ liệu của ba mẫu chia cho tổng cỡ mẫu."
+        },
+        {
+          "en": "Calculate the quantity called “sum of squares between (SSB)” according to the following formula: SSB=n1(x–1−x=)2+n2(x–2−x=)2+n3(x–3−x=)2SSB=n1(x–1−x=)2+n2(x–2−x=)2+n3(x–3−x=)2",
+          "vi": "Tính đại lượng được gọi là “tổng bình phương giữa các nhóm (SSB)” theo công thức sau: SSB=n1(x–1−x=)2+n2(x–2−x=)2+n3(x–3−x=)2SSB=n1(x–1−x=)2+n2(x–2−x=)2+n3(x–3−x=)2"
+        },
+        {
+          "en": "Calculate the quantity called “sum of squares within (SSW)” according to the following formula: SSW=(n1−1)s12+(n2−1)s22+(n3−1)s32SSW=(n1−1)s12+(n2−1)s22+(n3−1)s32",
+          "vi": "Tính đại lượng được gọi là “tổng bình phương trong các nhóm (SSW)” theo công thức sau: SSW=(n1−1)s12+(n2−1)s22+(n3−1)s32SSW=(n1−1)s12+(n2−1)s22+(n3−1)s32"
+        },
+        {
+          "en": "Calculate the degrees of freedom for the numerator (dfndfn) and degrees of freedom for the denominator (dfddfd). For degrees of freedom for the numerator, this is calculated as the number of groups minus 1. For example, if a medical researcher is comparing three different pain relief medications to compare the average time to provide relief from a migraine headache, there are three groups, and thus the degrees of freedom for the numerator would be 3−1=23−1=2. For degrees of freedom for the denominator, this is calculated as the total of the sample sizes minus the number of groups.",
+          "vi": "Tính bậc tự do của tử số (dfndfn) và bậc tự do của mẫu số (dfddfd). Bậc tự do của tử số được tính bằng số nhóm trừ đi 1. Ví dụ, nếu một nhà nghiên cứu y khoa so sánh ba loại thuốc giảm đau khác nhau để xác định thời gian trung bình thuốc phát huy tác dụng giảm đau nửa đầu, thì có ba nhóm; do đó, bậc tự do của tử số là 3−1=23−1=2. Bậc tự do của mẫu số được tính bằng tổng cỡ mẫu trừ đi số nhóm."
+        },
+        {
+          "en": "Calculate the quantity called “mean square between (MSB)” according to the following formula: MSB=SSBdfnMSB=SSBdfn",
+          "vi": "Tính đại lượng được gọi là “bình phương trung bình giữa các nhóm (MSB)” theo công thức sau: MSB=SSBdfnMSB=SSBdfn"
+        },
+        {
+          "en": "Calculate the quantity called “mean square within (MSW)” according to the following formula: MSW=SSWdfdMSW=SSWdfd",
+          "vi": "Tính đại lượng được gọi là “bình phương trung bình trong các nhóm (MSW)” theo công thức sau: MSW=SSWdfdMSW=SSWdfd"
+        },
+        {
+          "en": "Calculate the test statistic (FF), according to the following formula: F=MSBMSWF=MSBMSW",
+          "vi": "Tính thống kê kiểm định (FF) theo công thức sau: F=MSBMSWF=MSBMSW"
+        }
+      ]
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Once the test statistic is obtained, the <em data-effect=\"italics\">p</em>-value is calculated as the area to the right of the test statistic under the <math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>-distribution curve (note that the ANOVA hypothesis test is always considered a “right-tail” test).",
+      "vi": "Sau khi xác định được thống kê kiểm định, giá trị <em data-effect=\"italics\">p</em> được tính bằng diện tích bên phải thống kê kiểm định dưới đường cong phân phối <math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math> (lưu ý rằng kiểm định giả thuyết ANOVA luôn là kiểm định “đuôi phải”).",
+      "enClean": "Once the test statistic is obtained, the p-value is calculated as the area to the right of the test statistic under the FF-distribution curve (note that the ANOVA hypothesis test is always considered a “right-tail” test).",
+      "viClean": "Sau khi xác định được thống kê kiểm định, giá trị p được tính bằng diện tích bên phải thống kê kiểm định dưới đường cong phân phối FF (lưu ý rằng kiểm định giả thuyết ANOVA luôn là kiểm định “đuôi phải”)."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Usually, the results of these computations are organized in an ANOVA summary table like <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 4.17\">Table 4.17</a>.",
+      "vi": "Thông thường, kết quả của các phép tính này được trình bày trong một bảng tóm tắt ANOVA, chẳng hạn như <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 4.17\">Bảng 4.17</a>.",
+      "enClean": "Usually, the results of these computations are organized in an ANOVA summary table like Table 4.17.",
+      "viClean": "Thông thường, kết quả của các phép tính này được trình bày trong một bảng tóm tắt ANOVA, chẳng hạn như Bảng 4.17."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "4.17",
+      "numberVi": "Bảng 4.17",
+      "numberEn": "Table 4.17",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Bảng tóm tắt ANOVA",
+      "captionEn": "ANOVA Summary Table",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"6\" data-ratio=\"1,1,1,1,2,2\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"2*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Độ biến thiên</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Tổng bình phương</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Bậc tự do</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Bình phương trung bình</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Thống kê kiểm định&nbsp;<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math></strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong><em data-effect=\"italics\">Giá trị </em><em data-effect=\"italics\">p</em></strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Giữa các nhóm</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">SSB</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math></td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">MSB</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></td> <td class=\"vn\" data-valign=\"top\" data-align=\"right\">Diện tích nằm bên phải giá trị thống kê kiểm định F</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Trong các nhóm</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">SSW</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math></td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">MSW</td> <td class=\"vn\" colspan=\"2\" data-valign=\"top\" data-align=\"right\">N/A</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"6\" data-ratio=\"1,1,1,1,2,2\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"2*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Variation</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Sum of Squares</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Degrees of Freedom</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Mean Squares</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong><math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>&nbsp;Test&nbsp;Statistic</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong><em data-effect=\"italics\">p</em>-value</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Between</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">SSB</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math></td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">MSB</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></td> <td class=\"eng\" data-valign=\"top\" data-align=\"right\">Area&nbsp;to&nbsp;the&nbsp;right&nbsp;of&nbsp;the&nbsp;F&nbsp;test&nbsp;statistic</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Within</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">SSW</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math></td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">MSW</td> <td class=\"eng\" colspan=\"2\" data-valign=\"top\" data-align=\"right\">N/A</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"6\" data-ratio=\"1,1,1,1,2,2\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"2*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Độ biến thiên</strong></div><div class=\"th-en\"><strong>Variation</strong></div></th> <th><div class=\"th-vi\"><strong>Tổng bình phương</strong></div><div class=\"th-en\"><strong>Sum of Squares</strong></div></th> <th><div class=\"th-vi\"><strong>Bậc tự do</strong></div><div class=\"th-en\"><strong>Degrees of Freedom</strong></div></th> <th><div class=\"th-vi\"><strong>Bình phương trung bình</strong></div><div class=\"th-en\"><strong>Mean Squares</strong></div></th> <th><div class=\"th-vi\"><strong>Thống kê kiểm định&nbsp;<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math></strong></div><div class=\"th-en\"><strong><math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>&nbsp;Test&nbsp;Statistic</strong></div></th> <th><div class=\"th-vi\"><strong><em data-effect=\"italics\">Giá trị </em><em data-effect=\"italics\">p</em></strong></div><div class=\"th-en\"><strong><em data-effect=\"italics\">p</em>-value</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Giữa các nhóm</div><div class=\"cell-en\">Between</div></td> <td><div class=\"cell-vi\">SSB</div><div class=\"cell-en\">SSB</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math></div><div class=\"cell-en\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math></div></td> <td><div class=\"cell-vi\">MSB</div><div class=\"cell-en\">MSB</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></div><div class=\"cell-en\"><math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math></div></td> <td><div class=\"cell-vi\">Diện tích nằm bên phải giá trị thống kê kiểm định F</div><div class=\"cell-en\">Area&nbsp;to&nbsp;the&nbsp;right&nbsp;of&nbsp;the&nbsp;F&nbsp;test&nbsp;statistic</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trong các nhóm</div><div class=\"cell-en\">Within</div></td> <td><div class=\"cell-vi\">SSW</div><div class=\"cell-en\">SSW</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math></div><div class=\"cell-en\"><math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math></div></td> <td><div class=\"cell-vi\">MSW</div><div class=\"cell-en\">MSW</div></td> <td><div class=\"cell-vi\">N/A</div><div class=\"cell-en\">N/A</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Variation",
+          "vi": "Độ biến thiên",
+          "enHtml": "<strong>Variation</strong>",
+          "viHtml": "<strong>Độ biến thiên</strong>"
+        },
+        {
+          "en": "Sum of Squares",
+          "vi": "Tổng bình phương",
+          "enHtml": "<strong>Sum of Squares</strong>",
+          "viHtml": "<strong>Tổng bình phương</strong>"
+        },
+        {
+          "en": "Degrees of Freedom",
+          "vi": "Bậc tự do",
+          "enHtml": "<strong>Degrees of Freedom</strong>",
+          "viHtml": "<strong>Bậc tự do</strong>"
+        },
+        {
+          "en": "Mean Squares",
+          "vi": "Bình phương trung bình",
+          "enHtml": "<strong>Mean Squares</strong>",
+          "viHtml": "<strong>Bình phương trung bình</strong>"
+        },
+        {
+          "en": "FF Test Statistic",
+          "vi": "Thống kê kiểm định F",
+          "enHtml": "<strong><math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math>&nbsp;Test&nbsp;Statistic</strong>",
+          "viHtml": "<strong>Thống kê kiểm định&nbsp;<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math></strong>"
+        },
+        {
+          "en": "p-value",
+          "vi": "Giá trị p",
+          "enHtml": "<strong><em data-effect=\"italics\">p</em>-value</strong>",
+          "viHtml": "<strong><em data-effect=\"italics\">Giá trị </em><em data-effect=\"italics\">p</em></strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Between",
+            "vi": "Giữa các nhóm",
+            "enHtml": "Between",
+            "viHtml": "Giữa các nhóm"
+          },
+          {
+            "en": "SSB",
+            "vi": "SSB",
+            "enHtml": "SSB",
+            "viHtml": "SSB"
+          },
+          {
+            "en": "dfndfn",
+            "vi": "dfndfn",
+            "enHtml": "<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math>",
+            "viHtml": "<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>n</mi></msub></annotation-xml></semantics></math>"
+          },
+          {
+            "en": "MSB",
+            "vi": "MSB",
+            "enHtml": "MSB",
+            "viHtml": "MSB"
+          },
+          {
+            "en": "MSBMSWMSBMSW",
+            "vi": "MSBMSWMSBMSW",
+            "enHtml": "<math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math>",
+            "viHtml": "<math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>M</mi><mi>S</mi><mi>B</mi></mrow><mrow><mi>M</mi><mi>S</mi><mi>W</mi></mrow></mfrac></annotation-xml></semantics></math>"
+          },
+          {
+            "en": "Area to the right of the F test statistic",
+            "vi": "Diện tích nằm bên phải giá trị thống kê kiểm định F",
+            "enHtml": "Area&nbsp;to&nbsp;the&nbsp;right&nbsp;of&nbsp;the&nbsp;F&nbsp;test&nbsp;statistic",
+            "viHtml": "Diện tích nằm bên phải giá trị thống kê kiểm định F"
+          }
+        ],
+        [
+          {
+            "en": "Within",
+            "vi": "Trong các nhóm",
+            "enHtml": "Within",
+            "viHtml": "Trong các nhóm"
+          },
+          {
+            "en": "SSW",
+            "vi": "SSW",
+            "enHtml": "SSW",
+            "viHtml": "SSW"
+          },
+          {
+            "en": "dfddfd",
+            "vi": "dfddfd",
+            "enHtml": "<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math>",
+            "viHtml": "<math display=\"inline\"><semantics><mrow><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mi>d</mi><mi>f</mi></mrow><mi>d</mi></msub></annotation-xml></semantics></math>"
+          },
+          {
+            "en": "MSW",
+            "vi": "MSW",
+            "enHtml": "MSW",
+            "viHtml": "MSW"
+          },
+          {
+            "en": "N/A",
+            "vi": "N/A",
+            "enHtml": "N/A",
+            "viHtml": "N/A"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sect-00003",
+      "type": "heading",
+      "level": 3,
+      "en": "Using Python for One-Way ANOVA",
+      "vi": "Sử dụng Python để thực hiện ANOVA một yếu tố",
+      "enClean": "Using Python for One-Way ANOVA",
+      "viClean": "Sử dụng Python để thực hiện ANOVA một yếu tố"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "As mentioned earlier, due to the complexity of these calculations, technology is typically used to calculate the test statistic and <em data-effect=\"italics\">p</em>-value.",
+      "vi": "Như đã đề cập trước đó, do các phép tính này phức tạp, người ta thường sử dụng công nghệ để tính thống kê kiểm định và giá trị <em data-effect=\"italics\">p</em>.",
+      "enClean": "As mentioned earlier, due to the complexity of these calculations, technology is typically used to calculate the test statistic and p-value.",
+      "viClean": "Như đã đề cập trước đó, do các phép tính này phức tạp, người ta thường sử dụng công nghệ để tính thống kê kiểm định và giá trị p."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Using Python, the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"f\"><code data-type=\"code\"><span class=\"green-code\">f_oneway</span>()</code></span> function is provided as part of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\"><code data-type=\"code\"><span class=\"green-code\">scipy</span></code> library</span>, and this function provides both the test statistic and <em data-effect=\"italics\">p</em>-value for a one-way ANOVA hypothesis test.",
+      "vi": "Trong Python, hàm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"f\"><code data-type=\"code\"><span class=\"green-code\">f_oneway</span>()</code></span> thuộc thư viện <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\"><code data-type=\"code\"><span class=\"green-code\">scipy</span></code></span> cung cấp cả thống kê kiểm định và giá trị <em data-effect=\"italics\">p</em> cho kiểm định giả thuyết ANOVA một yếu tố.",
+      "enClean": "Using Python, the f_oneway() function is provided as part of the scipy library, and this function provides both the test statistic and p-value for a one-way ANOVA hypothesis test.",
+      "viClean": "Trong Python, hàm f_oneway() thuộc thư viện scipy cung cấp cả thống kê kiểm định và giá trị p cho kiểm định giả thuyết ANOVA một yếu tố."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "The syntax is to call the function with the data arrays as arguments, as in:",
+      "vi": "Cú pháp là gọi hàm với các mảng dữ liệu làm đối số, như sau:",
+      "enClean": "The syntax is to call the function with the data arrays as arguments, as in:",
+      "viClean": "Cú pháp là gọi hàm với các mảng dữ liệu làm đối số, như sau:"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "<code data-type=\"code\"><span class=\"green-code\">f_oneway</span>(<span class=\"green-code\">Array1, Array2, Array3, …</span>)</code>",
+      "vi": "<code data-type=\"code\"><span class=\"green-code\">f_oneway</span>(<span class=\"green-code\">Array1, Array2, Array3, …</span>)</code>",
+      "enClean": "f_oneway(Array1, Array2, Array3, …)",
+      "viClean": "f_oneway(Array1, Array2, Array3, …)"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "The function returns both the F test statistic and the <em data-effect=\"italics\">p</em>-value for the one-way ANOVA hypothesis test.",
+      "vi": "Hàm trả về cả thống kê kiểm định F và giá trị <em data-effect=\"italics\">p</em> cho kiểm định giả thuyết ANOVA một yếu tố.",
+      "enClean": "The function returns both the F test statistic and the p-value for the one-way ANOVA hypothesis test.",
+      "viClean": "Hàm trả về cả thống kê kiểm định F và giá trị p cho kiểm định giả thuyết ANOVA một yếu tố."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "The details of this Python function are shown in <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 4.25\">Example 4.25</a>.",
+      "vi": "Chi tiết về hàm Python này được trình bày trong <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 4.25\">Ví dụ 4.25</a>.",
+      "enClean": "The details of this Python function are shown in Example 4.25.",
+      "viClean": "Chi tiết về hàm Python này được trình bày trong Ví dụ 4.25."
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "Here is a step-by-step example to illustrate this ANOVA hypothesis testing process.",
+      "vi": "Sau đây là ví dụ từng bước minh họa quy trình kiểm định giả thuyết ANOVA này.",
+      "enClean": "Here is a step-by-step example to illustrate this ANOVA hypothesis testing process.",
+      "viClean": "Sau đây là ví dụ từng bước minh họa quy trình kiểm định giả thuyết ANOVA này."
+    },
+    {
+      "id": "exam-00001",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.25</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.25</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.25",
+      "viClean": "Ví dụ 4.25"
+    },
+    {
+      "id": "prob-00001",
+      "type": "paragraph",
+      "en": "An airline manager claims that the average arrival delays for flights from Boston to Dallas are the same for three airlines: Airlines A, B, and C. The following arrival delay data (in minutes) is collected on samples of flights for the three airlines (<a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 4.18\">Table 4.18</a>):",
+      "vi": "Một nhà quản lý hãng hàng không khẳng định rằng độ trễ trung bình khi đến của các chuyến bay từ Boston đến Dallas là như nhau ở ba hãng hàng không: A, B và C. Dữ liệu về độ trễ khi đến (tính bằng phút) được thu thập từ các mẫu chuyến bay của ba hãng hàng không (<a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 4.18\">Bảng 4.18</a>):",
+      "enClean": "An airline manager claims that the average arrival delays for flights from Boston to Dallas are the same for three airlines: Airlines A, B, and C. The following arrival delay data (in minutes) is collected on samples of flights for the three airlines (Table 4.18):",
+      "viClean": "Một nhà quản lý hãng hàng không khẳng định rằng độ trễ trung bình khi đến của các chuyến bay từ Boston đến Dallas là như nhau ở ba hãng hàng không: A, B và C. Dữ liệu về độ trễ khi đến (tính bằng phút) được thu thập từ các mẫu chuyến bay của ba hãng hàng không (Bảng 4.18):"
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "4.18",
+      "numberVi": "Bảng 4.18",
+      "numberEn": "Table 4.18",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Dữ liệu về độ trễ khi đến (tính bằng phút) của ba hãng hàng không",
+      "captionEn": "Arrival Delay Data (in Minutes) for Three Airlines",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"3\" data-ratio=\"1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Hãng hàng không A</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Hãng hàng không B</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Hãng hàng không C</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">8</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">13</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">11</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">12</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">0</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">15</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">7</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">2</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">9</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">9</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">7</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">11</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">11</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">6</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">12</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">4</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">5</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">N/A</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"3\" data-ratio=\"1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Airline A</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Airline B</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Airline C</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">8</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">13</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">11</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">12</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">0</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">15</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">7</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">9</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">9</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">7</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">11</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">11</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">6</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">12</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">4</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">5</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">N/A</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"3\" data-ratio=\"1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Hãng hàng không A</strong></div><div class=\"th-en\"><strong>Airline A</strong></div></th> <th><div class=\"th-vi\"><strong>Hãng hàng không B</strong></div><div class=\"th-en\"><strong>Airline B</strong></div></th> <th><div class=\"th-vi\"><strong>Hãng hàng không C</strong></div><div class=\"th-en\"><strong>Airline C</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">13</div><div class=\"cell-en\">13</div></td> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> </tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">0</div><div class=\"cell-en\">0</div></td> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">N/A</div><div class=\"cell-en\">N/A</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Airline A",
+          "vi": "Hãng hàng không A",
+          "enHtml": "<strong>Airline A</strong>",
+          "viHtml": "<strong>Hãng hàng không A</strong>"
+        },
+        {
+          "en": "Airline B",
+          "vi": "Hãng hàng không B",
+          "enHtml": "<strong>Airline B</strong>",
+          "viHtml": "<strong>Hãng hàng không B</strong>"
+        },
+        {
+          "en": "Airline C",
+          "vi": "Hãng hàng không C",
+          "enHtml": "<strong>Airline C</strong>",
+          "viHtml": "<strong>Hãng hàng không C</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "13",
+            "vi": "13",
+            "enHtml": "13",
+            "viHtml": "13"
+          },
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "0",
+            "vi": "0",
+            "enHtml": "0",
+            "viHtml": "0"
+          },
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "N/A",
+            "vi": "N/A",
+            "enHtml": "N/A",
+            "viHtml": "N/A"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Use this sample data to test the claim that the average arrival delays are the same for three airlines: Airlines A, B, and C. Use a level of significance of 0.05 for this analysis. Assume the samples are independent and taken from approximately normal distributions and each population has approximately the same variance.",
+      "vi": "Hãy sử dụng dữ liệu mẫu này để kiểm định khẳng định rằng độ trễ trung bình khi đến là như nhau đối với ba hãng hàng không: Hãng hàng không A, B và C. Sử dụng mức ý nghĩa 0,05 cho phân tích này. Giả sử các mẫu độc lập, được lấy từ các phân phối xấp xỉ chuẩn và mỗi tổng thể có phương sai xấp xỉ bằng nhau.",
+      "enClean": "Use this sample data to test the claim that the average arrival delays are the same for three airlines: Airlines A, B, and C. Use a level of significance of 0.05 for this analysis. Assume the samples are independent and taken from approximately normal distributions and each population has approximately the same variance.",
+      "viClean": "Hãy sử dụng dữ liệu mẫu này để kiểm định khẳng định rằng độ trễ trung bình khi đến là như nhau đối với ba hãng hàng không: Hãng hàng không A, B và C. Sử dụng mức ý nghĩa 0,05 cho phân tích này. Giả sử các mẫu độc lập, được lấy từ các phân phối xấp xỉ chuẩn và mỗi tổng thể có phương sai xấp xỉ bằng nhau."
+    },
+    {
+      "id": "sol-00001",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00028\">Bước đầu tiên trong quy trình kiểm định giả thuyết là viết giả thuyết không và giả thuyết đối dựa trên khẳng định.</p> <p id=\"para-00029\">Đối với phép kiểm định giả thuyết ANOVA, cách thiết lập giả thuyết không và giả thuyết đối được trình bày dưới đây. Lưu ý rằng khẳng định nêu “độ trễ trung bình khi đến là như nhau đối với ba hãng hàng không”, tương ứng với giả thuyết không.</p> <p id=\"para-00030\"><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mn>0</mn></msub></annotation-xml></semantics></math>: Cả ba trung bình tổng thể đều bằng nhau: <math display=\"inline\"><semantics><mrow><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></annotation-xml></semantics></math> [Khẳng định]</p> <p id=\"para-00031\"><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mi>a</mi></msub></annotation-xml></semantics></math>: Ít nhất một trung bình tổng thể khác với các trung bình còn lại.</p> <p id=\"para-00032\">Chương trình Python sau đây tính thống kê kiểm định F và giá trị <em data-effect=\"italics\">p</em> tương ứng cho phân tích ANOVA này:</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\" id=\"note-00001\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Mã Python</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    \n    <span class=\"hljs-comment\"># import libraries</span>\n    <span class=\"hljs-keyword\">import</span> numpy <span class=\"hljs-keyword\">as</span> np\n    <span class=\"hljs-keyword\">from</span> scipy.stats &nbsp;<span class=\"hljs-keyword\">import</span> f_oneway\n    &nbsp;\n    <span class=\"hljs-comment\"># enter airline arrival data</span>\n    \n    AirlineA = np.array([<span class=\"hljs-number\">8</span>, <span class=\"hljs-number\">12</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">4</span>])\n    AirlineB = np.array([<span class=\"hljs-number\">13</span>, <span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">5</span>])\n    AirlineC = np.array([<span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">15</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">12</span>])\n    \n    <span class=\"hljs-comment\">#f_oneway function returns both the test statistic and p-value</span>\n    f_oneway(AirlineA, AirlineB, AirlineC)\n    </pre>&nbsp; <p id=\"para-00033\">Kết quả đầu ra sẽ có dạng như sau:</p> <pre data-type=\"code\">F_onewayResult(statistic=4.388264306955828, pvalue=0.03314999857295516)</pre> <p id=\"para-00034\">Từ kết quả đầu ra Python này, thống kê kiểm định là <math display=\"inline\"><semantics><mrow><mi>F</mi><mo>=</mo><mn>4,388</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mn>4,388</mn></annotation-xml></semantics></math> và giá trị <em data-effect=\"italics\">p</em> là 0,033.</p> </div></section></div> <p id=\"para-00035\">Bước cuối cùng trong quy trình kiểm định giả thuyết là đưa ra quyết định cuối cùng về giả thuyết không. Điều này được thực hiện bằng cách so sánh giá trị <em data-effect=\"italics\">p</em> với mức ý nghĩa. Trong ví dụ này, giá trị <em data-effect=\"italics\">p</em> là 0,033 và mức ý nghĩa là 0,05: vì giá trị <em data-effect=\"italics\">p</em> <math display=\"inline\"><semantics><mrow><mo>&lt;</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>&lt;</mo></annotation-xml></semantics></math> mức ý nghĩa, quyết định là “bác bỏ giả thuyết không”.</p> <p id=\"para-00036\">Kết luận: Quyết định là bác bỏ giả thuyết không. Khẳng định tương ứng với giả thuyết không. Trường hợp này tương ứng với hàng thứ nhất trong <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 4.18\">Bảng 4.18</a> và do đó kết luận là: Có đủ bằng chứng để bác bỏ khẳng định rằng độ trễ trung bình khi đến là như nhau đối với ba hãng hàng không. Điều này hàm ý rằng ít nhất một trong các giá trị trung bình khác với các giá trị còn lại.</p> <p id=\"para-00037\">Lưu ý: Phương pháp kiểm định ANOVA không chỉ rõ giá trị trung bình nào khác với các giá trị còn lại. Cần thực hiện thêm phân tích thống kê để xác định điều này.</p>",
+      "bodyHtmlEn": "<p id=\"para-00028\">The first step in the hypothesis testing procedure is to write the null and alternative hypothesis based on the claim.</p> <p id=\"para-00029\">For an ANOVA hypothesis test, the setup of the null and alternative hypotheses is shown here. Notice that the claim mentions “the average arrival delays are the same for three airlines,” which corresponds to the null hypothesis.</p> <p id=\"para-00030\"><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mn>0</mn></msub></annotation-xml></semantics></math>: All three population means are equal: <math display=\"inline\"><semantics><mrow><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></annotation-xml></semantics></math> [Claim]</p> <p id=\"para-00031\"><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mi>a</mi></msub></annotation-xml></semantics></math>: At least one population mean is different from the others.</p> <p id=\"para-00032\">The following Python program generates the corresponding F test statistic and <em data-effect=\"italics\">p</em>-value for this ANOVA analysis:</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\" id=\"note-00001\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Python Code</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    \n    <span class=\"hljs-comment\"># import libraries</span>\n    <span class=\"hljs-keyword\">import</span> numpy <span class=\"hljs-keyword\">as</span> np\n    <span class=\"hljs-keyword\">from</span> scipy.stats &nbsp;<span class=\"hljs-keyword\">import</span> f_oneway\n    &nbsp;\n    <span class=\"hljs-comment\"># enter airline arrival data</span>\n    \n    AirlineA = np.array([<span class=\"hljs-number\">8</span>, <span class=\"hljs-number\">12</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">4</span>])\n    AirlineB = np.array([<span class=\"hljs-number\">13</span>, <span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">5</span>])\n    AirlineC = np.array([<span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">15</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">12</span>])\n    \n    <span class=\"hljs-comment\">#f_oneway function returns both the test statistic and p-value</span>\n    f_oneway(AirlineA, AirlineB, AirlineC)\n    </pre>&nbsp; <p id=\"para-00033\">The resulting output will look like this:</p> <pre data-type=\"code\">F_onewayResult(statistic=4.388264306955828, pvalue=0.03314999857295516)</pre> <p id=\"para-00034\">From this Python output, the test statistic is <math display=\"inline\"><semantics><mrow><mi>F</mi><mo>=</mo><mn>4.388</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mn>4.388</mn></annotation-xml></semantics></math> and the <em data-effect=\"italics\">p</em>-value is 0.033.</p> </div></section></div> <p id=\"para-00035\">The final step in the hypothesis testing procedure is to come to a final decision regarding the null hypothesis. This is accomplished by comparing the <em data-effect=\"italics\">p</em>-value with the level of significance. In this example, the <em data-effect=\"italics\">p</em>-value is 0.033 and the level of significance is 0.05: since the <em data-effect=\"italics\">p</em>-value <math display=\"inline\"><semantics><mrow><mo>&lt;</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>&lt;</mo></annotation-xml></semantics></math> level of significance, the decision is to “reject the null hypothesis.”</p> <p id=\"para-00036\">Conclusion: The decision is to reject the null hypothesis. The claim corresponds to the null hypothesis. This scenario corresponds to the first row in <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 4.18\">Table 4.18</a> and thus the conclusion is: There is enough evidence to reject the claim that the average arrival delays are the same for three airlines. This implies that at least one of the means is different from the others.</p> <p id=\"para-00037\">Note: The ANOVA test method does not specify which mean is different from the others. Further statistical analysis is needed to make this determination.</p>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00028\">Bước đầu tiên trong quy trình kiểm định giả thuyết là viết giả thuyết không và giả thuyết đối dựa trên khẳng định.</p> <p id=\"para-00029\">Đối với phép kiểm định giả thuyết ANOVA, cách thiết lập giả thuyết không và giả thuyết đối được trình bày dưới đây. Lưu ý rằng khẳng định nêu “độ trễ trung bình khi đến là như nhau đối với ba hãng hàng không”, tương ứng với giả thuyết không.</p> <p id=\"para-00030\"><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mn>0</mn></msub></annotation-xml></semantics></math>: Cả ba trung bình tổng thể đều bằng nhau: <math display=\"inline\"><semantics><mrow><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></annotation-xml></semantics></math> [Khẳng định]</p> <p id=\"para-00031\"><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mi>a</mi></msub></annotation-xml></semantics></math>: Ít nhất một trung bình tổng thể khác với các trung bình còn lại.</p> <p id=\"para-00032\">Chương trình Python sau đây tính thống kê kiểm định F và giá trị <em data-effect=\"italics\">p</em> tương ứng cho phân tích ANOVA này:</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\" id=\"note-00001\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Mã Python</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    \n    <span class=\"hljs-comment\"># import libraries</span>\n    <span class=\"hljs-keyword\">import</span> numpy <span class=\"hljs-keyword\">as</span> np\n    <span class=\"hljs-keyword\">from</span> scipy.stats &nbsp;<span class=\"hljs-keyword\">import</span> f_oneway\n    &nbsp;\n    <span class=\"hljs-comment\"># enter airline arrival data</span>\n    \n    AirlineA = np.array([<span class=\"hljs-number\">8</span>, <span class=\"hljs-number\">12</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">4</span>])\n    AirlineB = np.array([<span class=\"hljs-number\">13</span>, <span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">5</span>])\n    AirlineC = np.array([<span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">15</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">12</span>])\n    \n    <span class=\"hljs-comment\">#f_oneway function returns both the test statistic and p-value</span>\n    f_oneway(AirlineA, AirlineB, AirlineC)\n    </pre>&nbsp; <p id=\"para-00033\">Kết quả đầu ra sẽ có dạng như sau:</p> <pre data-type=\"code\">F_onewayResult(statistic=4.388264306955828, pvalue=0.03314999857295516)</pre> <p id=\"para-00034\">Từ kết quả đầu ra Python này, thống kê kiểm định là <math display=\"inline\"><semantics><mrow><mi>F</mi><mo>=</mo><mn>4.388</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mn>4.388</mn></annotation-xml></semantics></math> và giá trị <em data-effect=\"italics\">p</em> là 0,033.</p> </div></section></div> <p id=\"para-00035\">Bước cuối cùng trong quy trình kiểm định giả thuyết là đưa ra quyết định cuối cùng về giả thuyết không. Điều này được thực hiện bằng cách so sánh giá trị <em data-effect=\"italics\">p</em> với mức ý nghĩa. Trong ví dụ này, giá trị <em data-effect=\"italics\">p</em> là 0,033 và mức ý nghĩa là 0,05: vì giá trị <em data-effect=\"italics\">p</em> <math display=\"inline\"><semantics><mrow><mo>&lt;</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>&lt;</mo></annotation-xml></semantics></math> mức ý nghĩa, quyết định là “bác bỏ giả thuyết không”.</p> <p id=\"para-00036\">Kết luận: Quyết định là bác bỏ giả thuyết không. Khẳng định tương ứng với giả thuyết không. Trường hợp này tương ứng với hàng thứ nhất trong <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 4.18\">Bảng 4.18</a> và do đó kết luận là: Có đủ bằng chứng để bác bỏ khẳng định rằng độ trễ trung bình khi đến là như nhau đối với ba hãng hàng không. Điều này hàm ý rằng ít nhất một trong các giá trị trung bình khác với các giá trị còn lại.</p> <p id=\"para-00037\">Lưu ý: Phương pháp kiểm định ANOVA không chỉ rõ giá trị trung bình nào khác với các giá trị còn lại. Cần thực hiện thêm phân tích thống kê để xác định điều này.</p></div><div class=\"col-en\"><p>The first step in the hypothesis testing procedure is to write the null and alternative hypothesis based on the claim.</p> <p>For an ANOVA hypothesis test, the setup of the null and alternative hypotheses is shown here. Notice that the claim mentions “the average arrival delays are the same for three airlines,” which corresponds to the null hypothesis.</p> <p><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mn>0</mn></msub></annotation-xml></semantics></math>: All three population means are equal: <math display=\"inline\"><semantics><mrow><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>µ</mi><mi>A</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>B</mi></msub><mo>=</mo><msub><mi>µ</mi><mi>C</mi></msub></annotation-xml></semantics></math> [Claim]</p> <p><math display=\"inline\"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>H</mi><mi>a</mi></msub></annotation-xml></semantics></math>: At least one population mean is different from the others.</p> <p>The following Python program generates the corresponding F test statistic and <em data-effect=\"italics\">p</em>-value for this ANOVA analysis:</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Python Code</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    \n    <span class=\"hljs-comment\"># import libraries</span>\n    <span class=\"hljs-keyword\">import</span> numpy <span class=\"hljs-keyword\">as</span> np\n    <span class=\"hljs-keyword\">from</span> scipy.stats &nbsp;<span class=\"hljs-keyword\">import</span> f_oneway\n    &nbsp;\n    <span class=\"hljs-comment\"># enter airline arrival data</span>\n    \n    AirlineA = np.array([<span class=\"hljs-number\">8</span>, <span class=\"hljs-number\">12</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">4</span>])\n    AirlineB = np.array([<span class=\"hljs-number\">13</span>, <span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">5</span>])\n    AirlineC = np.array([<span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">15</span>, <span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">11</span>, <span class=\"hljs-number\">12</span>])\n    \n    <span class=\"hljs-comment\">#f_oneway function returns both the test statistic and p-value</span>\n    f_oneway(AirlineA, AirlineB, AirlineC)\n    </pre>&nbsp; <p>The resulting output will look like this:</p> <pre data-type=\"code\">F_onewayResult(statistic=4.388264306955828, pvalue=0.03314999857295516)</pre> <p>From this Python output, the test statistic is <math display=\"inline\"><semantics><mrow><mi>F</mi><mo>=</mo><mn>4.388</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi><mo>=</mo><mn>4.388</mn></annotation-xml></semantics></math> and the <em data-effect=\"italics\">p</em>-value is 0.033.</p> </div></section></div> <p>The final step in the hypothesis testing procedure is to come to a final decision regarding the null hypothesis. This is accomplished by comparing the <em data-effect=\"italics\">p</em>-value with the level of significance. In this example, the <em data-effect=\"italics\">p</em>-value is 0.033 and the level of significance is 0.05: since the <em data-effect=\"italics\">p</em>-value <math display=\"inline\"><semantics><mrow><mo>&lt;</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>&lt;</mo></annotation-xml></semantics></math> level of significance, the decision is to “reject the null hypothesis.”</p> <p>Conclusion: The decision is to reject the null hypothesis. The claim corresponds to the null hypothesis. This scenario corresponds to the first row in <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 4.18\">Table 4.18</a> and thus the conclusion is: There is enough evidence to reject the claim that the average arrival delays are the same for three airlines. This implies that at least one of the means is different from the others.</p> <p>Note: The ANOVA test method does not specify which mean is different from the others. Further statistical analysis is needed to make this determination.</p></div></div>",
+      "paragraphs": []
+    }
+  ]
+}

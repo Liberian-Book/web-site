@@ -1,0 +1,198 @@
+{
+  "slug": "12-9-regression-fuel-efficiency",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-12",
+  "titleVi": "12.9 Hồi quy: Hiệu suất nhiên liệu",
+  "totalBlocks": 15,
+  "blocks": [
+    {
+      "id": "page_11d2c29c-8809-4cd3-af13-ee7f1dc9e46b_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">12.9</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Regression (Fuel Efficiency)</span>",
+      "vi": "12.9 Hồi quy: Hiệu suất nhiên liệu",
+      "enClean": "12.9 Regression (Fuel Efficiency)",
+      "viClean": "12.9 Hồi quy: Hiệu suất nhiên liệu"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Regression (Fuel Efficiency)</span>",
+      "vi": "<span class=\"os-subtitle-label\">Hồi quy (hiệu suất nhiên liệu)</span>",
+      "enClean": "Regression (Fuel Efficiency)",
+      "viClean": "Hồi quy (hiệu suất nhiên liệu)"
+    },
+    {
+      "id": "id7738260",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id7843117",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcomes",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcomes",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\">Sinh viên sẽ tính và lập đường phù hợp nhất giữa hai biến số.</li> <li class=\"vn\">Sinh viên sẽ đánh giá mối quan hệ giữa hai biến số để xác định liệu mối quan hệ đó có ý nghĩa thống kê hay không.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\">The student will calculate and construct the line of best fit between two variables.</li> <li class=\"eng\">The student will evaluate the relationship between two variables to determine if that relationship is significant. </li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\">The student will calculate and construct the line of best fit between two variables.</li><li class=\"vn sub-vi\">Sinh viên sẽ tính và lập đường phù hợp nhất giữa hai biến số.</li> <li class=\"eng sub-en\">The student will evaluate the relationship between two variables to determine if that relationship is significant. </li><li class=\"vn sub-vi\">Sinh viên sẽ đánh giá mối quan hệ giữa hai biến số để xác định liệu mối quan hệ đó có ý nghĩa thống kê hay không.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will calculate and construct the line of best fit between two variables.",
+          "vi": "Sinh viên sẽ tính và lập đường phù hợp nhất giữa hai biến số."
+        },
+        {
+          "en": "The student will evaluate the relationship between two variables to determine if that relationship is significant.",
+          "vi": "Sinh viên sẽ đánh giá mối quan hệ giữa hai biến số để xác định liệu mối quan hệ đó có ý nghĩa thống kê hay không."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp36246160",
+      "type": "paragraph",
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "fs-idp36246160-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">Find a reputable source that provides information on total fuel efficiency (in miles per gallon) and weight (in pounds) of new model cars with automatic transmissions. We will use this data to determine the relationship, if any, between the fuel efficiency of a car and its weight.\n</span>",
+      "vi": "Tìm một nguồn đáng tin cậy cung cấp thông tin về tổng hiệu suất nhiên liệu (tính bằng dặm trên mỗi gallon) và trọng lượng (tính bằng pound) của các mẫu xe ô tô mới sử dụng hộp số tự động. Ta sẽ sử dụng dữ liệu này để xác định mối quan hệ, nếu có, giữa hiệu suất nhiên liệu của một chiếc ô tô và trọng lượng của nó.",
+      "enClean": "Find a reputable source that provides information on total fuel efficiency (in miles per gallon) and weight (in pounds) of new model cars with automatic transmissions. We will use this data to determine the relationship, if any, between the fuel efficiency of a car and its weight.",
+      "viClean": "Tìm một nguồn đáng tin cậy cung cấp thông tin về tổng hiệu suất nhiên liệu (tính bằng dặm trên mỗi gallon) và trọng lượng (tính bằng pound) của các mẫu xe ô tô mới sử dụng hộp số tự động. Ta sẽ sử dụng dữ liệu này để xác định mối quan hệ, nếu có, giữa hiệu suất nhiên liệu của một chiếc ô tô và trọng lượng của nó."
+    },
+    {
+      "id": "fs-idp98195168",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-idp98195168\" class=\"reader-content-list\"> <li><span class=\"vn\">Dùng bộ tạo số ngẫu nhiên của bạn để chọn ngẫu nhiên 20 chiếc xe trong danh sách, rồi ghi lại trọng lượng và hiệu suất nhiên liệu của chúng vào </span><a href=\"#id7895697570\" class=\"autogenerated-content\" aria-label=\"View Table 12.12\">Bảng 12.12</a><span class=\"vn\">. </span><div class=\"os-table\" id=\"id7895697570\"><table data-id=\"id7895697570\" data-summary=\"Blank table with weight in the first column and fuel efficiency in the second column. 40 empty cells.\"><thead> <tr> <th scope=\"col\" class=\"vn\">Trọng lượng</th> <th scope=\"col\" class=\"vn\">Mức tiêu hao nhiên liệu</th> </tr> </thead><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li class=\"vn\">Biến số nào nên là biến số phụ thuộc và biến số nào nên là biến số độc lập? Vì sao?</li> <li><span class=\"vn\">Vẽ biểu đồ phân tán “trọng lượng” theo “hiệu suất nhiên liệu” bằng tay. Biểu diễn các điểm trên giấy kẻ ô. Ghi nhãn hai trục bằng từ ngữ. Chọn thang đo chính xác cho cả hai trục.</span><div class=\"os-figure\" id=\"id21784687\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id21784687\"><span data-type=\"media\" id=\"id21784693\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-9-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.26</span></figcaption></figure></div></li> </ol>",
+      "listHtmlEn": "<ol id=\"fs-idp98195168\" class=\"reader-content-list\"> <li><span class=\"eng\">Using your random number generator, randomly select 20 cars from the list and record their weights and fuel efficiency into </span><a href=\"#id7895697570\" class=\"autogenerated-content\" aria-label=\"View Table 12.12\">Table 12.12</a><span class=\"eng\">. </span><div class=\"os-table\" id=\"id7895697570\"><table data-id=\"id7895697570\" data-summary=\"Blank table with weight in the first column and fuel efficiency in the second column. 40 empty cells.\"><thead> <tr> <th scope=\"col\" class=\"eng\">Weight</th> <th scope=\"col\" class=\"eng\">Fuel Efficiency</th> </tr> </thead><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </li> <li class=\"eng\">Which variable should be the dependent variable and which should be the independent variable? Why?</li> <li><span class=\"eng\">By hand, do a scatterplot of “weight” vs. “fuel efficiency”. Plot the points on graph paper. Label both axes with words. Scale both axes accurately. </span><div class=\"os-figure\" id=\"id21784687\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id21784687\"><span data-type=\"media\" id=\"id21784693\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-9-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.26</span> </figcaption></figure></div></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"fs-idp98195168\" class=\"reader-content-list\"> <li><span class=\"eng sub-en\">Using your random number generator, randomly select 20 cars from the list and record their weights and fuel efficiency into <a href=\"#id7895697570\" class=\"autogenerated-content\" aria-label=\"View Table 12.12\">Table 12.12</a>. </span><span class=\"vn sub-vi\">Dùng bộ tạo số ngẫu nhiên của bạn để chọn ngẫu nhiên 20 chiếc xe trong danh sách, rồi ghi lại trọng lượng và hiệu suất nhiên liệu của chúng vào <a href=\"#id7895697570\" class=\"autogenerated-content\" aria-label=\"View Table 12.12\">Bảng 12.12</a>. </span><div class=\"os-table\" id=\"id7895697570\"><table data-id=\"id7895697570\" data-summary=\"Blank table with weight in the first column and fuel efficiency in the second column. 40 empty cells.\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Weight</th><th scope=\"col\" class=\"vn visible\">Trọng lượng</th> <th scope=\"col\" class=\"eng hidden\">Fuel Efficiency</th><th scope=\"col\" class=\"vn visible\">Mức tiêu hao nhiên liệu</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li class=\"eng sub-en\">Which variable should be the dependent variable and which should be the independent variable? Why?</li><li class=\"vn sub-vi\">Biến số nào nên là biến số phụ thuộc và biến số nào nên là biến số độc lập? Vì sao?</li> <li><span class=\"eng sub-en\">By hand, do a scatterplot of “weight” vs. “fuel efficiency”. Plot the points on graph paper. Label both axes with words. Scale both axes accurately. </span><span class=\"vn sub-vi\">Vẽ biểu đồ phân tán “trọng lượng” theo “hiệu suất nhiên liệu” bằng tay. Biểu diễn các điểm trên giấy kẻ ô. Ghi nhãn hai trục bằng từ ngữ. Chọn thang đo chính xác cho cả hai trục.</span><div class=\"os-figure\" id=\"id21784687\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id21784687\"><span data-type=\"media\" id=\"id21784693\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-9-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.26</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.26</span></figcaption></figure></div></li> </ol>",
+      "items": [
+        {
+          "en": "Using your random number generator, randomly select 20 cars from the list and record their weights and fuel efficiency into .",
+          "vi": "Dùng bộ tạo số ngẫu nhiên của bạn để chọn ngẫu nhiên 20 chiếc xe trong danh sách, rồi ghi lại trọng lượng và hiệu suất nhiên liệu của chúng vào Bảng 12.12."
+        },
+        {
+          "en": "Which variable should be the dependent variable and which should be the independent variable? Why?",
+          "vi": "Biến số nào nên là biến số phụ thuộc và biến số nào nên là biến số độc lập? Vì sao?"
+        },
+        {
+          "en": "By hand, do a scatterplot of “weight” vs. “fuel efficiency”. Plot the points on graph paper. Label both axes with words. Scale both axes accurately.",
+          "vi": "Vẽ biểu đồ phân tán “trọng lượng” theo “hiệu suất nhiên liệu” bằng tay. Biểu diễn các điểm trên giấy kẻ ô. Ghi nhãn hai trục bằng từ ngữ. Chọn thang đo chính xác cho cả hai trục."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm70550048",
+      "type": "paragraph",
+      "en": "Analyze the Data",
+      "vi": "Phân tích dữ liệu",
+      "enClean": "Analyze the Data",
+      "viClean": "Phân tích dữ liệu"
+    },
+    {
+      "id": "fs-idm70550048-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\nEnter your data into your calculator or computer. Write the linear equation, rounding to 4 decimal places.</span>",
+      "vi": "Nhập dữ liệu của bạn vào máy tính cầm tay hoặc máy tính. Viết phương trình tuyến tính, làm tròn đến 4 chữ số thập phân.",
+      "enClean": "Enter your data into your calculator or computer. Write the linear equation, rounding to 4 decimal places.",
+      "viClean": "Nhập dữ liệu của bạn vào máy tính cầm tay hoặc máy tính. Viết phương trình tuyến tính, làm tròn đến 4 chữ số thập phân."
+    },
+    {
+      "id": "fs-idp56557248",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-idp56557248\" class=\"reader-content-list\"> <li><span class=\"vn\">Tính các giá trị sau:</span><ol id=\"fs-idp7856912\" type=\"a\"> <li class=\"vn\"><em data-effect=\"italics\">a</em> = ______</li> <li class=\"vn\"><em data-effect=\"italics\">b</em> = ______</li> <li class=\"vn\">Hệ số tương quan = ______</li> <li class=\"vn\"><em data-effect=\"italics\">n</em> = ______</li> <li class=\"vn\">Phương trình: <em data-effect=\"italics\">ŷ</em> = ______</li> </ol> </li> <li class=\"vn\">Dùng máy tính để hiển thị đồ thị đường hồi quy. Vẽ phác đường hồi quy trên cùng hệ trục với biểu đồ phân tán của bạn.</li> </ol>",
+      "listHtmlEn": "<ol id=\"fs-idp56557248\" class=\"reader-content-list\"> <li><span class=\"eng\"> Calculate the following: </span><ol id=\"fs-idp7856912\" type=\"a\"> <li class=\"eng\"><em data-effect=\"italics\">a</em> = ______</li> <li class=\"eng\"><em data-effect=\"italics\">b</em> = ______</li> <li class=\"eng\">correlation = ______</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = ______</li> <li class=\"eng\">equation: <em data-effect=\"italics\">ŷ</em> = ______</li> </ol> </li> <li class=\"eng\">Obtain the graph of the regression line on your calculator. Sketch the regression line on the same axes as your scatter plot.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"fs-idp56557248\" class=\"reader-content-list\"> <li><span class=\"eng sub-en\"> Calculate the following: </span><span class=\"vn sub-vi\">Tính các giá trị sau:</span><ol id=\"fs-idp7856912\" type=\"a\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">a</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">a</em> = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">b</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">b</em> = ______</li> <li class=\"eng sub-en\">correlation = ______</li><li class=\"vn sub-vi\">Hệ số tương quan = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">n</em> = ______</li> <li class=\"eng sub-en\">equation: <em data-effect=\"italics\">ŷ</em> = ______</li><li class=\"vn sub-vi\">Phương trình: <em data-effect=\"italics\">ŷ</em> = ______</li> </ol> </li> <li class=\"eng sub-en\">Obtain the graph of the regression line on your calculator. Sketch the regression line on the same axes as your scatter plot.</li><li class=\"vn sub-vi\">Dùng máy tính để hiển thị đồ thị đường hồi quy. Vẽ phác đường hồi quy trên cùng hệ trục với biểu đồ phân tán của bạn.</li> </ol>",
+      "items": [
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các giá trị sau:"
+        },
+        {
+          "en": "Obtain the graph of the regression line on your calculator. Sketch the regression line on the same axes as your scatter plot.",
+          "vi": "Dùng máy tính để hiển thị đồ thị đường hồi quy. Vẽ phác đường hồi quy trên cùng hệ trục với biểu đồ phân tán của bạn."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"vn\">Hệ số tương quan có ý nghĩa thống kê không? Hãy giải thích cách bạn xác định điều này bằng các câu hoàn chỉnh.</li> <li data-mark-suffix=\".\" class=\"vn\">Mối quan hệ này là tương quan dương hay tương quan âm? Hãy giải thích cách bạn nhận biết và ý nghĩa của điều này xét theo khối lượng và hiệu suất nhiên liệu.</li> <li data-mark-suffix=\".\" class=\"vn\">Trong một hoặc hai câu hoàn chỉnh, hãy nêu ý nghĩa thực tiễn của hệ số góc đường bình phương tối thiểu xét theo hiệu suất nhiên liệu và khối lượng.</li> <li data-mark-suffix=\".\" class=\"vn\">Hãy dự đoán hiệu suất nhiên liệu của một chiếc ô tô nặng 4.000 pound. Nêu đơn vị.</li> <li data-mark-suffix=\".\" class=\"vn\">Có thể dùng đường bình phương tối thiểu để dự đoán hiệu suất nhiên liệu của một chiếc ô tô nặng 10.000 pound không? Hãy giải thích vì sao.</li> <li data-mark-suffix=\".\"><span class=\"vn\">Hãy trả lời từng câu hỏi bằng các câu hoàn chỉnh.</span><ol id=\"list-9769782345\" type=\"a\"> <li class=\"vn\">Đường thẳng có vẻ phù hợp với dữ liệu không? Giải thích vì sao.</li> <li class=\"vn\">Hệ số tương quan cho biết điều gì về mối quan hệ giữa hiệu suất nhiên liệu và trọng lượng của ô tô? Đây có phải là điều bạn dự đoán không?</li></ol></li> <li data-mark-suffix=\".\" class=\"vn\">Có giá trị ngoại lai nào không? Nếu có, điểm nào là giá trị ngoại lai?</li> </ol>",
+      "listHtmlEn": "<ol data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng\"> Is the correlation significant? Explain how you determined this in complete sentences.</li> <li data-mark-suffix=\".\" class=\"eng\">Is the relationship a positive one or a negative one? Explain how you can tell and what this means in terms of weight and fuel efficiency.</li> <li data-mark-suffix=\".\" class=\"eng\">In one or two complete sentences, what is the practical interpretation of the slope of the least squares line in terms of fuel efficiency and weight?</li> <li data-mark-suffix=\".\" class=\"eng\">For a car that weighs 4,000 pounds, predict its fuel efficiency. Include units.</li> <li data-mark-suffix=\".\" class=\"eng\">Can we predict the fuel efficiency of a car that weighs 10,000 pounds using the least squares line? Explain why or why not.</li> <li data-mark-suffix=\".\"><span class=\"eng\">Answer each question in complete sentences. </span><ol id=\"list-9769782345\" type=\"a\"> <li class=\"eng\">Does the line seem to fit the data? Why or why not?</li> <li class=\"eng\">What does the correlation imply about the relationship between fuel efficiency and weight of a car? Is this what you expected?</li></ol></li> <li data-mark-suffix=\".\" class=\"eng\"> Are there any outliers? If so, which point is an outlier?</li> </ol>",
+      "listHtmlBilingual": "<ol data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng sub-en\"> Is the correlation significant? Explain how you determined this in complete sentences.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Hệ số tương quan có ý nghĩa thống kê không? Hãy giải thích cách bạn xác định điều này bằng các câu hoàn chỉnh.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Is the relationship a positive one or a negative one? Explain how you can tell and what this means in terms of weight and fuel efficiency.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Mối quan hệ này là tương quan dương hay tương quan âm? Hãy giải thích cách bạn nhận biết và ý nghĩa của điều này xét theo khối lượng và hiệu suất nhiên liệu.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">In one or two complete sentences, what is the practical interpretation of the slope of the least squares line in terms of fuel efficiency and weight?</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Trong một hoặc hai câu hoàn chỉnh, hãy nêu ý nghĩa thực tiễn của hệ số góc đường bình phương tối thiểu xét theo hiệu suất nhiên liệu và khối lượng.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">For a car that weighs 4,000 pounds, predict its fuel efficiency. Include units.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Hãy dự đoán hiệu suất nhiên liệu của một chiếc ô tô nặng 4.000 pound. Nêu đơn vị.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Can we predict the fuel efficiency of a car that weighs 10,000 pounds using the least squares line? Explain why or why not.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Có thể dùng đường bình phương tối thiểu để dự đoán hiệu suất nhiên liệu của một chiếc ô tô nặng 10.000 pound không? Hãy giải thích vì sao.</li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Answer each question in complete sentences. </span><span class=\"vn sub-vi\">Hãy trả lời từng câu hỏi bằng các câu hoàn chỉnh.</span><ol id=\"list-9769782345\" type=\"a\"> <li class=\"eng sub-en\">Does the line seem to fit the data? Why or why not?</li><li class=\"vn sub-vi\">Đường thẳng có vẻ phù hợp với dữ liệu không? Giải thích vì sao.</li> <li class=\"eng sub-en\">What does the correlation imply about the relationship between fuel efficiency and weight of a car? Is this what you expected?</li><li class=\"vn sub-vi\">Hệ số tương quan cho biết điều gì về mối quan hệ giữa hiệu suất nhiên liệu và trọng lượng của ô tô? Đây có phải là điều bạn dự đoán không?</li></ol></li> <li data-mark-suffix=\".\" class=\"eng sub-en\"> Are there any outliers? If so, which point is an outlier?</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Có giá trị ngoại lai nào không? Nếu có, điểm nào là giá trị ngoại lai?</li> </ol>",
+      "items": [
+        {
+          "en": "Is the correlation significant? Explain how you determined this in complete sentences.",
+          "vi": "Hệ số tương quan có ý nghĩa thống kê không? Hãy giải thích cách bạn xác định điều này bằng các câu hoàn chỉnh."
+        },
+        {
+          "en": "Is the relationship a positive one or a negative one? Explain how you can tell and what this means in terms of weight and fuel efficiency.",
+          "vi": "Mối quan hệ này là tương quan dương hay tương quan âm? Hãy giải thích cách bạn nhận biết và ý nghĩa của điều này xét theo khối lượng và hiệu suất nhiên liệu."
+        },
+        {
+          "en": "In one or two complete sentences, what is the practical interpretation of the slope of the least squares line in terms of fuel efficiency and weight?",
+          "vi": "Trong một hoặc hai câu hoàn chỉnh, hãy nêu ý nghĩa thực tiễn của hệ số góc đường bình phương tối thiểu xét theo hiệu suất nhiên liệu và khối lượng."
+        },
+        {
+          "en": "For a car that weighs 4,000 pounds, predict its fuel efficiency. Include units.",
+          "vi": "Hãy dự đoán hiệu suất nhiên liệu của một chiếc ô tô nặng 4.000 pound. Nêu đơn vị."
+        },
+        {
+          "en": "Can we predict the fuel efficiency of a car that weighs 10,000 pounds using the least squares line? Explain why or why not.",
+          "vi": "Có thể dùng đường bình phương tối thiểu để dự đoán hiệu suất nhiên liệu của một chiếc ô tô nặng 10.000 pound không? Hãy giải thích vì sao."
+        },
+        {
+          "en": "Answer each question in complete sentences.",
+          "vi": "Hãy trả lời từng câu hỏi bằng các câu hoàn chỉnh."
+        },
+        {
+          "en": "Are there any outliers? If so, which point is an outlier?",
+          "vi": "Có giá trị ngoại lai nào không? Nếu có, điểm nào là giá trị ngoại lai?"
+        }
+      ]
+    }
+  ]
+}

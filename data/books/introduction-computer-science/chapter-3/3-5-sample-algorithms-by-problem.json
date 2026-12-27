@@ -1,0 +1,564 @@
+{
+  "slug": "3-5-sample-algorithms-by-problem",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-3",
+  "titleVi": "3.5 Các thuật toán mẫu theo từng bài toán",
+  "totalBlocks": 61,
+  "blocks": [
+    {
+      "id": "page_8ec4c91c-c297-47de-bfae-ad19854b8fb2_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">3.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sample Algorithms by Problem</span>",
+      "vi": "<span class=\"os-number\">3.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thuật toán mẫu theo từng bài toán</span>",
+      "enClean": "3.5 Sample Algorithms by Problem",
+      "viClean": "3.5 Các thuật toán mẫu theo từng bài toán"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Discover algorithms that solve data structure problems",
+          "vi": "Khám phá các thuật toán giải quyết bài toán cấu trúc dữ liệu"
+        },
+        {
+          "en": "Understand graph problems and related algorithms",
+          "vi": "Hiểu các bài toán đồ thị và những thuật toán liên quan"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Earlier, we introduced several computing problems, like searching for a target value in a list or implementing an abstract data type (lists, sets, maps, priority queues, graphs). Although every computational problem is unique, these types of problems often share significant similarities with other problems. Computer scientists have identified many canonical problems that represent these common problem templates. Although each of these canonical problems may have many algorithmic solutions, computer scientists have also identified canonical algorithms for solving these problems. In this section, we will introduce canonical problems and survey canonical algorithms for each problem.",
+      "vi": "Trước đó, chúng ta đã giới thiệu một số bài toán tính toán, chẳng hạn như tìm vị trí của giá trị cần tìm trong danh sách hoặc triển khai một kiểu dữ liệu trừu tượng (danh sách, tập hợp, ánh xạ (map), hàng đợi ưu tiên, đồ thị). Mặc dù mỗi bài toán tính toán đều có nét riêng, các loại bài toán này thường có nhiều điểm tương đồng đáng kể với những bài toán khác. Các nhà khoa học máy tính đã xác định nhiều bài toán kinh điển đại diện cho những khuôn mẫu bài toán phổ biến này. Mặc dù mỗi bài toán kinh điển có thể có nhiều lời giải bằng thuật toán, các nhà khoa học máy tính cũng đã xác định những thuật toán kinh điển để giải quyết các bài toán đó. Trong mục này, chúng ta sẽ giới thiệu các bài toán kinh điển và khảo sát những thuật toán kinh điển cho từng bài toán.",
+      "enClean": "Earlier, we introduced several computing problems, like searching for a target value in a list or implementing an abstract data type (lists, sets, maps, priority queues, graphs). Although every computational problem is unique, these types of problems often share significant similarities with other problems. Computer scientists have identified many canonical problems that represent these common problem templates. Although each of these canonical problems may have many algorithmic solutions, computer scientists have also identified canonical algorithms for solving these problems. In this section, we will introduce canonical problems and survey canonical algorithms for each problem.",
+      "viClean": "Trước đó, chúng ta đã giới thiệu một số bài toán tính toán, chẳng hạn như tìm vị trí của giá trị cần tìm trong danh sách hoặc triển khai một kiểu dữ liệu trừu tượng (danh sách, tập hợp, ánh xạ (map), hàng đợi ưu tiên, đồ thị). Mặc dù mỗi bài toán tính toán đều có nét riêng, các loại bài toán này thường có nhiều điểm tương đồng đáng kể với những bài toán khác. Các nhà khoa học máy tính đã xác định nhiều bài toán kinh điển đại diện cho những khuôn mẫu bài toán phổ biến này. Mặc dù mỗi bài toán kinh điển có thể có nhiều lời giải bằng thuật toán, các nhà khoa học máy tính cũng đã xác định những thuật toán kinh điển để giải quyết các bài toán đó. Trong mục này, chúng ta sẽ giới thiệu các bài toán kinh điển và khảo sát những thuật toán kinh điển cho từng bài toán."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Data Structure Problems",
+      "vi": "Các bài toán cấu trúc dữ liệu",
+      "enClean": "Data Structure Problems",
+      "viClean": "Các bài toán cấu trúc dữ liệu"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Data structure problems are not only useful for implementing data structures, but also as fundamental algorithm design patterns for organizing data to enable efficient solutions to almost every other computing problem.",
+      "vi": "Các bài toán cấu trúc dữ liệu không chỉ hữu ích trong việc triển khai cấu trúc dữ liệu mà còn là những mẫu thiết kế thuật toán nền tảng để tổ chức dữ liệu, qua đó cho phép tìm ra lời giải hiệu quả cho hầu hết các bài toán tính toán khác.",
+      "enClean": "Data structure problems are not only useful for implementing data structures, but also as fundamental algorithm design patterns for organizing data to enable efficient solutions to almost every other computing problem.",
+      "viClean": "Các bài toán cấu trúc dữ liệu không chỉ hữu ích trong việc triển khai cấu trúc dữ liệu mà còn là những mẫu thiết kế thuật toán nền tảng để tổ chức dữ liệu, qua đó cho phép tìm ra lời giải hiệu quả cho hầu hết các bài toán tính toán khác."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Searching",
+      "vi": "Tìm kiếm",
+      "enClean": "Searching",
+      "viClean": "Tìm kiếm"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Searching is the problem of retrieving a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"t\">target</span> element from a collection of elements. Searching in a linear data structure, such as an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"a\">array list</span>, can be done using either <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\">sequential search</span> or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"b\">binary search</span>.",
+      "vi": "Tìm kiếm là bài toán lấy ra phần tử <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"t\">cần tìm</span> từ một tập hợp các phần tử. Có thể tìm kiếm trong cấu trúc dữ liệu tuyến tính, chẳng hạn như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"a\">danh sách mảng</span>, bằng cách sử dụng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\">tìm kiếm tuần tự</span> hoặc <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"b\">tìm kiếm nhị phân</span>.",
+      "enClean": "Searching is the problem of retrieving a target element from a collection of elements. Searching in a linear data structure, such as an array list, can be done using either sequential search or binary search.",
+      "viClean": "Tìm kiếm là bài toán lấy ra phần tử cần tìm từ một tập hợp các phần tử. Có thể tìm kiếm trong cấu trúc dữ liệu tuyến tính, chẳng hạn như danh sách mảng, bằng cách sử dụng tìm kiếm tuần tự hoặc tìm kiếm nhị phân."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Sequential Search Algorithm",
+      "vi": "Thuật toán tìm kiếm tuần tự",
+      "enClean": "Sequential Search Algorithm",
+      "viClean": "Thuật toán tìm kiếm tuần tự"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00007\" group-by=\"s\">sequential search algorithm</span> is a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"s\">searching</span> algorithm that sequentially checks the collection element-by-element for the target. The runtime of sequential search is in O(<em data-effect=\"italics\">N</em>) with respect to <em data-effect=\"italics\">N</em>, the number of elements in the list (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.22\">Figure 3.22</a>).",
+      "vi": "<span data-type=\"term\" id=\"term-00007\" group-by=\"s\">Thuật toán tìm kiếm tuần tự</span> là một thuật toán <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"s\">tìm kiếm</span> kiểm tra lần lượt từng phần tử trong tập hợp để xác định phần tử cần tìm. Thời gian chạy của thuật toán tìm kiếm tuần tự là O(<em data-effect=\"italics\">N</em>) theo <em data-effect=\"italics\">N</em>, trong đó <em data-effect=\"italics\">N</em> là số phần tử trong danh sách (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.22\">Hình 3.22</a>).",
+      "enClean": "A sequential search algorithm is a searching algorithm that sequentially checks the collection element-by-element for the target. The runtime of sequential search is in O(N) with respect to N, the number of elements in the list (Figure 3.22).",
+      "viClean": "Thuật toán tìm kiếm tuần tự là một thuật toán tìm kiếm kiểm tra lần lượt từng phần tử trong tập hợp để xác định phần tử cần tìm. Thời gian chạy của thuật toán tìm kiếm tuần tự là O(N) theo N, trong đó N là số phần tử trong danh sách (Hình 3.22)."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-1.vi.webp",
+      "number": "3.22",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tìm kiếm tuần tự là thuật toán tìm kiếm kiểm tra lần lượt từng phần tử trong tập hợp để xác định phần tử cần tìm. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Sequential search is a search algorithm that checks the collection element by element to find a target element. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Binary Search Algorithm",
+      "vi": "Thuật toán tìm kiếm nhị phân",
+      "enClean": "Binary Search Algorithm",
+      "viClean": "Thuật toán tìm kiếm nhị phân"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00009\" group-by=\"b\">binary search algorithm</span> recursively narrows down the possible locations for the target in the sorted list. Initially, the algorithm has no information—the target can be anywhere in the entire range of the sorted list. By comparing the target to the middle element of the range, we can rule-out half of the elements in the range. This process can be repeated until we have found the expected location of the target in the sorted list. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"r\">runtime</span> of binary search is in O(log <em data-effect=\"italics\">N</em>) with respect to <em data-effect=\"italics\">N</em>, the number of elements in the sorted list, so long as indexing is a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"c\">constant-time operation</span> (see <a href=\"./3-2-algorithm-design-and-discovery.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.11\" data-page-slug=\"3-2-algorithm-design-and-discovery\" data-page-uuid=\"1f09da28-3dd4-4967-9474-244dd4739c05\" data-page-fragment=\"fig-00003\">Figure 3.11</a>).",
+      "vi": "<span data-type=\"term\" id=\"term-00009\" group-by=\"b\">Thuật toán tìm kiếm nhị phân</span> thu hẹp một cách đệ quy các vị trí có thể chứa phần tử cần tìm trong danh sách đã sắp xếp. Ban đầu, thuật toán chưa có thông tin nào, vì phần tử đích có thể nằm ở bất kỳ vị trí nào trong toàn bộ phạm vi của danh sách đã sắp xếp. Bằng cách so sánh phần tử cần tìm với phần tử ở giữa phạm vi, ta có thể loại bỏ một nửa số phần tử trong phạm vi đó. Quá trình này có thể được lặp lại cho đến khi tìm thấy vị trí dự kiến của phần tử cần tìm trong danh sách đã sắp xếp. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"r\">Thời gian chạy</span> của tìm kiếm nhị phân là O(log <em data-effect=\"italics\">N</em>) theo <em data-effect=\"italics\">N</em>, trong đó <em data-effect=\"italics\">N</em> là số phần tử trong danh sách đã sắp xếp, miễn là việc truy cập theo chỉ số là một <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"c\">thao tác có thời gian hằng số</span> (xem <a href=\"./3-2-algorithm-design-and-discovery.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.11\" data-page-slug=\"3-2-algorithm-design-and-discovery\" data-page-uuid=\"1f09da28-3dd4-4967-9474-244dd4739c05\" data-page-fragment=\"fig-00003\">Hình 3.11</a>).",
+      "enClean": "A binary search algorithm recursively narrows down the possible locations for the target in the sorted list. Initially, the algorithm has no information—the target can be anywhere in the entire range of the sorted list. By comparing the target to the middle element of the range, we can rule-out half of the elements in the range. This process can be repeated until we have found the expected location of the target in the sorted list. The runtime of binary search is in O(log N) with respect to N, the number of elements in the sorted list, so long as indexing is a constant-time operation (see Figure 3.11).",
+      "viClean": "Thuật toán tìm kiếm nhị phân thu hẹp một cách đệ quy các vị trí có thể chứa phần tử cần tìm trong danh sách đã sắp xếp. Ban đầu, thuật toán chưa có thông tin nào, vì phần tử đích có thể nằm ở bất kỳ vị trí nào trong toàn bộ phạm vi của danh sách đã sắp xếp. Bằng cách so sánh phần tử cần tìm với phần tử ở giữa phạm vi, ta có thể loại bỏ một nửa số phần tử trong phạm vi đó. Quá trình này có thể được lặp lại cho đến khi tìm thấy vị trí dự kiến của phần tử cần tìm trong danh sách đã sắp xếp. Thời gian chạy của tìm kiếm nhị phân là O(log N) theo N, trong đó N là số phần tử trong danh sách đã sắp xếp, miễn là việc truy cập theo chỉ số là một thao tác có thời gian hằng số (xem Hình 3.11)."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Although the sequential search algorithm works with any collection type such as lists, sets, dictionaries, and priority queues, the binary search algorithm relies on a sorted list with access to elements by <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"i\">index</span>. Consequently, binary search is efficient on array lists that provide constant-time access to the element at any index and inefficient on linked lists, which do not enable constant-time access to elements by index. Binary search relies on the structure of the sorted list to repeatedly rule-out half of the remaining elements.",
+      "vi": "Mặc dù thuật toán tìm kiếm tuần tự hoạt động với mọi loại tập hợp, chẳng hạn như danh sách, tập hợp, từ điển và hàng đợi ưu tiên, thuật toán tìm kiếm nhị phân đòi hỏi một danh sách đã sắp xếp, trong đó có thể truy cập các phần tử bằng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"i\">chỉ số</span>. Do đó, tìm kiếm nhị phân hiệu quả trên danh sách mảng, vốn cho phép truy cập phần tử tại bất kỳ chỉ số nào trong thời gian hằng số, nhưng kém hiệu quả trên danh sách liên kết, vốn không cho phép truy cập phần tử theo chỉ số trong thời gian hằng số. Tìm kiếm nhị phân dựa vào cấu trúc của danh sách đã sắp xếp để liên tục loại bỏ một nửa số phần tử còn lại.",
+      "enClean": "Although the sequential search algorithm works with any collection type such as lists, sets, dictionaries, and priority queues, the binary search algorithm relies on a sorted list with access to elements by index. Consequently, binary search is efficient on array lists that provide constant-time access to the element at any index and inefficient on linked lists, which do not enable constant-time access to elements by index. Binary search relies on the structure of the sorted list to repeatedly rule-out half of the remaining elements.",
+      "viClean": "Mặc dù thuật toán tìm kiếm tuần tự hoạt động với mọi loại tập hợp, chẳng hạn như danh sách, tập hợp, từ điển và hàng đợi ưu tiên, thuật toán tìm kiếm nhị phân đòi hỏi một danh sách đã sắp xếp, trong đó có thể truy cập các phần tử bằng chỉ số. Do đó, tìm kiếm nhị phân hiệu quả trên danh sách mảng, vốn cho phép truy cập phần tử tại bất kỳ chỉ số nào trong thời gian hằng số, nhưng kém hiệu quả trên danh sách liên kết, vốn không cho phép truy cập phần tử theo chỉ số trong thời gian hằng số. Tìm kiếm nhị phân dựa vào cấu trúc của danh sách đã sắp xếp để liên tục loại bỏ một nửa số phần tử còn lại."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "Binary search trees represent the concept of binary search in a tree data structure by arranging elements in the tree in sorted order from left to right. Ideally, the root node represents the middle element in the sorted tree and each child roughly divides each subtree in half. But, in the worst case, a binary search tree can look exactly like a linked list where each node contains either zero children or one child. Although such a tree still arranges its elements in sorted order from left to right, comparing the target to each node only reduces the size of the problem by one element rather than ruling out half of the remaining elements—the worst-case binary search tree degrades to sequential search. Balanced binary search trees, such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"A\">AVL tree</span>s, addressed this worst-case scenario by maintaining the AVL property of balance between left and right subtrees.",
+      "vi": "Cây tìm kiếm nhị phân thể hiện ý tưởng tìm kiếm nhị phân bằng cấu trúc dữ liệu cây, sắp xếp các phần tử trong cây theo thứ tự tăng dần từ trái sang phải. Lý tưởng nhất, nút gốc biểu diễn phần tử ở giữa cây đã sắp xếp và mỗi nút con chia cây con tương ứng thành hai phần có kích thước gần bằng nhau. Tuy nhiên, trong trường hợp xấu nhất, cây tìm kiếm nhị phân có thể trông hệt như một danh sách liên kết, trong đó mỗi nút có không nút con nào hoặc chỉ có một nút con. Dù cây như vậy vẫn sắp xếp các phần tử theo thứ tự từ trái sang phải, việc so sánh phần tử đích với từng nút chỉ làm giảm kích thước bài toán đi một phần tử, thay vì loại bỏ một nửa số phần tử còn lại; khi đó, cây tìm kiếm nhị phân suy giảm thành tìm kiếm tuần tự. Các cây tìm kiếm nhị phân cân bằng, chẳng hạn như cây <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"A\">AVL</span>, giải quyết tình huống xấu nhất này bằng cách duy trì tính cân bằng giữa cây con trái và cây con phải theo thuộc tính AVL.",
+      "enClean": "Binary search trees represent the concept of binary search in a tree data structure by arranging elements in the tree in sorted order from left to right. Ideally, the root node represents the middle element in the sorted tree and each child roughly divides each subtree in half. But, in the worst case, a binary search tree can look exactly like a linked list where each node contains either zero children or one child. Although such a tree still arranges its elements in sorted order from left to right, comparing the target to each node only reduces the size of the problem by one element rather than ruling out half of the remaining elements—the worst-case binary search tree degrades to sequential search. Balanced binary search trees, such as AVL trees, addressed this worst-case scenario by maintaining the AVL property of balance between left and right subtrees.",
+      "viClean": "Cây tìm kiếm nhị phân thể hiện ý tưởng tìm kiếm nhị phân bằng cấu trúc dữ liệu cây, sắp xếp các phần tử trong cây theo thứ tự tăng dần từ trái sang phải. Lý tưởng nhất, nút gốc biểu diễn phần tử ở giữa cây đã sắp xếp và mỗi nút con chia cây con tương ứng thành hai phần có kích thước gần bằng nhau. Tuy nhiên, trong trường hợp xấu nhất, cây tìm kiếm nhị phân có thể trông hệt như một danh sách liên kết, trong đó mỗi nút có không nút con nào hoặc chỉ có một nút con. Dù cây như vậy vẫn sắp xếp các phần tử theo thứ tự từ trái sang phải, việc so sánh phần tử đích với từng nút chỉ làm giảm kích thước bài toán đi một phần tử, thay vì loại bỏ một nửa số phần tử còn lại; khi đó, cây tìm kiếm nhị phân suy giảm thành tìm kiếm tuần tự. Các cây tìm kiếm nhị phân cân bằng, chẳng hạn như cây AVL, giải quyết tình huống xấu nhất này bằng cách duy trì tính cân bằng giữa cây con trái và cây con phải theo thuộc tính AVL."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Sorting",
+      "vi": "Sắp xếp",
+      "enClean": "Sorting",
+      "viClean": "Sắp xếp"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Sorting is the problem of rearranging elements into a logical order, typically from least-valued (smallest) to greatest-valued (largest). Sorting is a fundamental problem not only because of the tasks that it directly solves, but also because it is a foundation for many other algorithms such as the binary search algorithm or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"K\">Kruskal’s algorithm</span> for the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"m\">minimum spanning tree problem</span>.",
+      "vi": "Sắp xếp là bài toán sắp xếp lại các phần tử theo một thứ tự logic, thường là từ giá trị nhỏ nhất đến giá trị lớn nhất. Sắp xếp là một bài toán nền tảng không chỉ vì những tác vụ mà nó trực tiếp giải quyết, mà còn vì đây là cơ sở của nhiều thuật toán khác, chẳng hạn như thuật toán tìm kiếm nhị phân hoặc <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"K\">thuật toán Kruskal</span> để giải <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"m\">bài toán cây khung nhỏ nhất</span>.",
+      "enClean": "Sorting is the problem of rearranging elements into a logical order, typically from least-valued (smallest) to greatest-valued (largest). Sorting is a fundamental problem not only because of the tasks that it directly solves, but also because it is a foundation for many other algorithms such as the binary search algorithm or Kruskal’s algorithm for the minimum spanning tree problem.",
+      "viClean": "Sắp xếp là bài toán sắp xếp lại các phần tử theo một thứ tự logic, thường là từ giá trị nhỏ nhất đến giá trị lớn nhất. Sắp xếp là một bài toán nền tảng không chỉ vì những tác vụ mà nó trực tiếp giải quyết, mà còn vì đây là cơ sở của nhiều thuật toán khác, chẳng hạn như thuật toán tìm kiếm nhị phân hoặc thuật toán Kruskal để giải bài toán cây khung nhỏ nhất."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The most common type of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"s\">sorting</span> algorithm solves the problem of <span data-type=\"term\" id=\"term-00018\" group-by=\"c\">comparison sorting</span>, or sorting a list of elements where elements are not assigned numeric values but rather defined in relation to other elements. For simplicity, the data are typically assumed to be stored in an array list for indexed access, and the sorting algorithm can either return a new sorted list or rearrange the elements in the array list so that they appear in sorted order.",
+      "vi": "Loại thuật toán <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"s\">sắp xếp</span> phổ biến nhất giải quyết bài toán <span data-type=\"term\" id=\"term-00018\" group-by=\"c\">sắp xếp so sánh</span>, tức là sắp xếp một danh sách các phần tử không được gán giá trị số mà được xác định theo quan hệ với các phần tử khác. Để đơn giản, dữ liệu thường được giả định là lưu trong một danh sách mảng để có thể truy cập theo chỉ số; thuật toán sắp xếp có thể trả về một danh sách mới đã sắp xếp hoặc sắp xếp lại các phần tử trong danh sách mảng để chúng xuất hiện theo thứ tự đã sắp xếp.",
+      "enClean": "The most common type of sorting algorithm solves the problem of comparison sorting, or sorting a list of elements where elements are not assigned numeric values but rather defined in relation to other elements. For simplicity, the data are typically assumed to be stored in an array list for indexed access, and the sorting algorithm can either return a new sorted list or rearrange the elements in the array list so that they appear in sorted order.",
+      "viClean": "Loại thuật toán sắp xếp phổ biến nhất giải quyết bài toán sắp xếp so sánh, tức là sắp xếp một danh sách các phần tử không được gán giá trị số mà được xác định theo quan hệ với các phần tử khác. Để đơn giản, dữ liệu thường được giả định là lưu trong một danh sách mảng để có thể truy cập theo chỉ số; thuật toán sắp xếp có thể trả về một danh sách mới đã sắp xếp hoặc sắp xếp lại các phần tử trong danh sách mảng để chúng xuất hiện theo thứ tự đã sắp xếp."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Merge Sort Algorithm",
+      "vi": "Thuật toán sắp xếp trộn",
+      "enClean": "Merge Sort Algorithm",
+      "viClean": "Thuật toán sắp xếp trộn"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"m\">merge sort algorithm</span> recursively divides the data into sublists until sublists are one element long—which we know are sorted—and then merges adjacent sorted sublists to eventually return the sorted list. The merge operation combines two sorted sublists to produce a new, larger sorted sublist containing all the elements in sorted order. The actual rearranging of elements occurs by repeatedly applying the merge operation on pairs of adjacent sorted sublists, starting with the smallest single-element sublists, to larger two-element sublists, and eventually reaching the two halves of the entire list of elements. The runtime of merge sort is in O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) with respect to <em data-effect=\"italics\">N</em>, the number of elements (see <a href=\"./3-4-algorithmic-paradigms.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.17\" data-page-slug=\"3-4-algorithmic-paradigms\" data-page-uuid=\"f526651c-8205-4c51-ab37-36d009b8404f\" data-page-fragment=\"fig-00002\">Figure 3.17</a>).",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"m\">Thuật toán sắp xếp trộn</span> chia dữ liệu đệ quy thành các danh sách con cho đến khi mỗi danh sách con chỉ còn một phần tử (mà ta biết là đã được sắp xếp) rồi trộn các danh sách con đã sắp xếp kề nhau để cuối cùng thu được danh sách đã sắp xếp. Phép trộn kết hợp hai danh sách con đã sắp xếp để tạo thành một danh sách con mới, lớn hơn, chứa tất cả các phần tử theo thứ tự đã sắp xếp. Việc sắp xếp lại các phần tử thực sự diễn ra bằng cách liên tục áp dụng phép trộn lên từng cặp danh sách con đã sắp xếp kề nhau, bắt đầu từ các danh sách con nhỏ nhất chỉ có một phần tử, rồi đến các danh sách con có hai phần tử, và cuối cùng là hai nửa của toàn bộ danh sách phần tử. Thời gian chạy của thuật toán sắp xếp trộn thuộc O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) theo <em data-effect=\"italics\">N</em>, số lượng phần tử (xem <a href=\"./3-4-algorithmic-paradigms.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.17\" data-page-slug=\"3-4-algorithmic-paradigms\" data-page-uuid=\"f526651c-8205-4c51-ab37-36d009b8404f\" data-page-fragment=\"fig-00002\">Hình 3.17</a>).",
+      "enClean": "A merge sort algorithm recursively divides the data into sublists until sublists are one element long—which we know are sorted—and then merges adjacent sorted sublists to eventually return the sorted list. The merge operation combines two sorted sublists to produce a new, larger sorted sublist containing all the elements in sorted order. The actual rearranging of elements occurs by repeatedly applying the merge operation on pairs of adjacent sorted sublists, starting with the smallest single-element sublists, to larger two-element sublists, and eventually reaching the two halves of the entire list of elements. The runtime of merge sort is in O(N log N) with respect to N, the number of elements (see Figure 3.17).",
+      "viClean": "Thuật toán sắp xếp trộn chia dữ liệu đệ quy thành các danh sách con cho đến khi mỗi danh sách con chỉ còn một phần tử (mà ta biết là đã được sắp xếp) rồi trộn các danh sách con đã sắp xếp kề nhau để cuối cùng thu được danh sách đã sắp xếp. Phép trộn kết hợp hai danh sách con đã sắp xếp để tạo thành một danh sách con mới, lớn hơn, chứa tất cả các phần tử theo thứ tự đã sắp xếp. Việc sắp xếp lại các phần tử thực sự diễn ra bằng cách liên tục áp dụng phép trộn lên từng cặp danh sách con đã sắp xếp kề nhau, bắt đầu từ các danh sách con nhỏ nhất chỉ có một phần tử, rồi đến các danh sách con có hai phần tử, và cuối cùng là hai nửa của toàn bộ danh sách phần tử. Thời gian chạy của thuật toán sắp xếp trộn thuộc O(N log N) theo N, số lượng phần tử (xem Hình 3.17)."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Quicksort Algorithm",
+      "vi": "Thuật toán sắp xếp nhanh",
+      "enClean": "Quicksort Algorithm",
+      "viClean": "Thuật toán sắp xếp nhanh"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00020\" group-by=\"q\">quicksort algorithm</span> recursively sorts data by applying the binary search tree algorithm design pattern to partition data around pivot elements. Whereas the merge sort algorithm rearranges elements by repeatedly merging sorted sublists after each recursive subproblem, the quicksort algorithm rearranges elements by partitioning data before each recursive subproblem. The partition operation takes a pivot and rearranges the elements into three sections, from left to right: the sublist of all elements less than the pivot, the pivot element, and the sublist of all elements greater than (or equal to) the pivot. Each of the two sublists resulting from the partition operation is a recursive quicksort subproblem; when both of the sublists are sorted, the entire list will be sorted. The runtime of quicksort depends on the choice of each pivot element during the execution of the recursive algorithm, but in practice, for most of the inputs, the runtime is in O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) with respect to <em data-effect=\"italics\">N</em>, the number of elements (<a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.23\">Figure 3.23</a>).",
+      "vi": "<span data-type=\"term\" id=\"term-00020\" group-by=\"q\">Thuật toán sắp xếp nhanh</span> sắp xếp dữ liệu đệ quy bằng cách áp dụng mẫu thiết kế thuật toán cây tìm kiếm nhị phân để phân hoạch dữ liệu quanh các phần tử chốt. Trong khi thuật toán sắp xếp trộn sắp xếp lại các phần tử bằng cách liên tục trộn các danh sách con đã sắp xếp sau mỗi bài toán con đệ quy, thuật toán sắp xếp nhanh sắp xếp lại các phần tử bằng cách phân hoạch dữ liệu trước mỗi bài toán con đệ quy. Phép phân hoạch lấy một phần tử chốt và sắp xếp lại các phần tử thành ba phần từ trái sang phải: danh sách con gồm tất cả các phần tử nhỏ hơn phần tử chốt, phần tử chốt và danh sách con gồm tất cả các phần tử lớn hơn hoặc bằng phần tử chốt. Mỗi danh sách con trong hai danh sách thu được từ phép phân hoạch là một bài toán con đệ quy của thuật toán sắp xếp nhanh; khi cả hai danh sách con đều được sắp xếp, toàn bộ danh sách sẽ được sắp xếp. Thời gian chạy của thuật toán sắp xếp nhanh phụ thuộc vào việc chọn từng phần tử chốt trong quá trình thực hiện thuật toán đệ quy, nhưng trên thực tế, với hầu hết dữ liệu đầu vào, thời gian chạy thuộc O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) theo <em data-effect=\"italics\">N</em>, số lượng phần tử (<a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.23\">Hình 3.23</a>).",
+      "enClean": "A quicksort algorithm recursively sorts data by applying the binary search tree algorithm design pattern to partition data around pivot elements. Whereas the merge sort algorithm rearranges elements by repeatedly merging sorted sublists after each recursive subproblem, the quicksort algorithm rearranges elements by partitioning data before each recursive subproblem. The partition operation takes a pivot and rearranges the elements into three sections, from left to right: the sublist of all elements less than the pivot, the pivot element, and the sublist of all elements greater than (or equal to) the pivot. Each of the two sublists resulting from the partition operation is a recursive quicksort subproblem; when both of the sublists are sorted, the entire list will be sorted. The runtime of quicksort depends on the choice of each pivot element during the execution of the recursive algorithm, but in practice, for most of the inputs, the runtime is in O(N log N) with respect to N, the number of elements (Figure 3.23).",
+      "viClean": "Thuật toán sắp xếp nhanh sắp xếp dữ liệu đệ quy bằng cách áp dụng mẫu thiết kế thuật toán cây tìm kiếm nhị phân để phân hoạch dữ liệu quanh các phần tử chốt. Trong khi thuật toán sắp xếp trộn sắp xếp lại các phần tử bằng cách liên tục trộn các danh sách con đã sắp xếp sau mỗi bài toán con đệ quy, thuật toán sắp xếp nhanh sắp xếp lại các phần tử bằng cách phân hoạch dữ liệu trước mỗi bài toán con đệ quy. Phép phân hoạch lấy một phần tử chốt và sắp xếp lại các phần tử thành ba phần từ trái sang phải: danh sách con gồm tất cả các phần tử nhỏ hơn phần tử chốt, phần tử chốt và danh sách con gồm tất cả các phần tử lớn hơn hoặc bằng phần tử chốt. Mỗi danh sách con trong hai danh sách thu được từ phép phân hoạch là một bài toán con đệ quy của thuật toán sắp xếp nhanh; khi cả hai danh sách con đều được sắp xếp, toàn bộ danh sách sẽ được sắp xếp. Thời gian chạy của thuật toán sắp xếp nhanh phụ thuộc vào việc chọn từng phần tử chốt trong quá trình thực hiện thuật toán đệ quy, nhưng trên thực tế, với hầu hết dữ liệu đầu vào, thời gian chạy thuộc O(N log N) theo N, số lượng phần tử (Hình 3.23)."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-2.vi.webp",
+      "number": "3.23",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Thuật toán sắp xếp nhanh là thuật toán sắp xếp theo phương pháp chia để trị, sắp xếp các phần tử bằng cách phân hoạch đệ quy chúng quanh một phần tử chốt. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Quicksort is a divide and conquer sorting algorithm that sorts elements by recursively partitioning elements around a pivot. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Heapsort Algorithm",
+      "vi": "Thuật toán sắp xếp vun đống",
+      "enClean": "Heapsort Algorithm",
+      "viClean": "Thuật toán sắp xếp vun đống"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00021\" group-by=\"h\">heapsort algorithm</span> adds all elements to a binary heap <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"p\">priority queue</span> data structure using the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"c\">comparison operation</span> to determine priority value, and returns the sorted list by repeatedly removing from the priority queue element by element. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"r\">runtime</span> of heapsort is in O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) with respect to <em data-effect=\"italics\">N</em>, the number of elements. The logarithmic time factor is due to the time it takes to add or remove each element from the binary heap (<a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.24\">Figure 3.24</a>).",
+      "vi": "<span data-type=\"term\" id=\"term-00021\" group-by=\"h\">Thuật toán sắp xếp vun đống</span> thêm tất cả các phần tử vào cấu trúc dữ liệu <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"p\">hàng đợi ưu tiên</span> là đống nhị phân, sử dụng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"c\">phép so sánh</span> để xác định giá trị ưu tiên, rồi trả về danh sách đã sắp xếp bằng cách lần lượt lấy từng phần tử ra khỏi hàng đợi ưu tiên. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"r\">Thời gian chạy</span> của thuật toán sắp xếp vun đống thuộc O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) theo <em data-effect=\"italics\">N</em>, số lượng phần tử. Thừa số thời gian logarit là do thời gian cần để thêm hoặc lấy từng phần tử ra khỏi đống nhị phân (<a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.24\">Hình 3.24</a>).",
+      "enClean": "A heapsort algorithm adds all elements to a binary heap priority queue data structure using the comparison operation to determine priority value, and returns the sorted list by repeatedly removing from the priority queue element by element. The runtime of heapsort is in O(N log N) with respect to N, the number of elements. The logarithmic time factor is due to the time it takes to add or remove each element from the binary heap (Figure 3.24).",
+      "viClean": "Thuật toán sắp xếp vun đống thêm tất cả các phần tử vào cấu trúc dữ liệu hàng đợi ưu tiên là đống nhị phân, sử dụng phép so sánh để xác định giá trị ưu tiên, rồi trả về danh sách đã sắp xếp bằng cách lần lượt lấy từng phần tử ra khỏi hàng đợi ưu tiên. Thời gian chạy của thuật toán sắp xếp vun đống thuộc O(N log N) theo N, số lượng phần tử. Thừa số thời gian logarit là do thời gian cần để thêm hoặc lấy từng phần tử ra khỏi đống nhị phân (Hình 3.24)."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-3.vi.webp",
+      "number": "3.24",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Thuật toán sắp xếp vun đống sử dụng cấu trúc dữ liệu đống nhị phân để sắp xếp các phần tử bằng cách thêm rồi lấy tất cả các phần tử ra khỏi đống. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Heapsort uses the binary heap data structure to sort elements by adding and then removing all elements from the heap. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Many comparison sorting algorithms share the same O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) runtime bound with respect to <em data-effect=\"italics\">N</em>, the number of elements. Computer scientists have shown with a combinatorial proof that, in the worst case, a comparison sorting algorithm cannot do better than O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) comparisons. It is impossible to design a worst-case O(<em data-effect=\"italics\">N</em>) runtime comparison sorting algorithm. In fact, a commonly used version of heapsort (which is also asymptotically faster) is to first build a binary heap (i.e., first arrange the input numbers in an array, then repeatedly call a function to turn the original array into a binary heap; one can show that the running time of this part is linear in <em data-effect=\"italics\">N</em>, which is why this is faster than constructing the heap by adding numbers one by one), then remove elements one by one from the end of the heap.",
+      "vi": "Nhiều thuật toán sắp xếp so sánh có cùng giới hạn thời gian chạy O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) theo <em data-effect=\"italics\">N</em>, số lượng phần tử. Các nhà khoa học máy tính đã chứng minh bằng lập luận tổ hợp rằng, trong trường hợp xấu nhất, một thuật toán sắp xếp so sánh không thể thực hiện ít hơn O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>) phép so sánh. Không thể thiết kế một thuật toán sắp xếp so sánh có thời gian chạy O(<em data-effect=\"italics\">N</em>) trong trường hợp xấu nhất. Trên thực tế, một phiên bản thuật toán sắp xếp vun đống thường được sử dụng (cũng nhanh hơn về mặt tiệm cận) trước tiên sẽ xây dựng một đống nhị phân (tức là, trước hết sắp xếp các số đầu vào trong một mảng, sau đó gọi lặp lại một hàm để chuyển mảng ban đầu thành đống nhị phân; có thể chứng minh rằng thời gian chạy của bước này tuyến tính theo <em data-effect=\"italics\">N</em>, vì vậy cách này nhanh hơn việc xây dựng đống bằng cách thêm từng số một), rồi lần lượt lấy các phần tử ra từ cuối đống.",
+      "enClean": "Many comparison sorting algorithms share the same O(N log N) runtime bound with respect to N, the number of elements. Computer scientists have shown with a combinatorial proof that, in the worst case, a comparison sorting algorithm cannot do better than O(N log N) comparisons. It is impossible to design a worst-case O(N) runtime comparison sorting algorithm. In fact, a commonly used version of heapsort (which is also asymptotically faster) is to first build a binary heap (i.e., first arrange the input numbers in an array, then repeatedly call a function to turn the original array into a binary heap; one can show that the running time of this part is linear in N, which is why this is faster than constructing the heap by adding numbers one by one), then remove elements one by one from the end of the heap.",
+      "viClean": "Nhiều thuật toán sắp xếp so sánh có cùng giới hạn thời gian chạy O(N log N) theo N, số lượng phần tử. Các nhà khoa học máy tính đã chứng minh bằng lập luận tổ hợp rằng, trong trường hợp xấu nhất, một thuật toán sắp xếp so sánh không thể thực hiện ít hơn O(N log N) phép so sánh. Không thể thiết kế một thuật toán sắp xếp so sánh có thời gian chạy O(N) trong trường hợp xấu nhất. Trên thực tế, một phiên bản thuật toán sắp xếp vun đống thường được sử dụng (cũng nhanh hơn về mặt tiệm cận) trước tiên sẽ xây dựng một đống nhị phân (tức là, trước hết sắp xếp các số đầu vào trong một mảng, sau đó gọi lặp lại một hàm để chuyển mảng ban đầu thành đống nhị phân; có thể chứng minh rằng thời gian chạy của bước này tuyến tính theo N, vì vậy cách này nhanh hơn việc xây dựng đống bằng cách thêm từng số một), rồi lần lượt lấy các phần tử ra từ cuối đống."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "But not all sorting problems are comparison sorting problems. In fact, a commonly used version of heapsort (which is also asymptotically faster) is to first build a binary heap (i.e., first arrange the input numbers in an array, then repeatedly call a function to turn the original array into a binary heap. One can show that the running time of this part is linear in <em data-effect=\"italics\">N</em>, which is why this is faster than constructing the heap by adding numbers one by one), then remove elements one by one from the end of the heap as explained previously.",
+      "vi": "Tuy nhiên, không phải mọi bài toán sắp xếp đều là bài toán sắp xếp so sánh. Trên thực tế, một phiên bản thuật toán sắp xếp vun đống thường được sử dụng (cũng nhanh hơn về mặt tiệm cận) trước tiên sẽ xây dựng một đống nhị phân (tức là, trước hết sắp xếp các số đầu vào trong một mảng, sau đó gọi lặp lại một hàm để chuyển mảng ban đầu thành đống nhị phân. Có thể chứng minh rằng thời gian chạy của bước này tuyến tính theo <em data-effect=\"italics\">N</em>, vì vậy cách này nhanh hơn việc xây dựng đống bằng cách thêm từng số một), rồi lần lượt lấy các phần tử ra từ cuối đống như đã giải thích trước đó.",
+      "enClean": "But not all sorting problems are comparison sorting problems. In fact, a commonly used version of heapsort (which is also asymptotically faster) is to first build a binary heap (i.e., first arrange the input numbers in an array, then repeatedly call a function to turn the original array into a binary heap. One can show that the running time of this part is linear in N, which is why this is faster than constructing the heap by adding numbers one by one), then remove elements one by one from the end of the heap as explained previously.",
+      "viClean": "Tuy nhiên, không phải mọi bài toán sắp xếp đều là bài toán sắp xếp so sánh. Trên thực tế, một phiên bản thuật toán sắp xếp vun đống thường được sử dụng (cũng nhanh hơn về mặt tiệm cận) trước tiên sẽ xây dựng một đống nhị phân (tức là, trước hết sắp xếp các số đầu vào trong một mảng, sau đó gọi lặp lại một hàm để chuyển mảng ban đầu thành đống nhị phân. Có thể chứng minh rằng thời gian chạy của bước này tuyến tính theo N, vì vậy cách này nhanh hơn việc xây dựng đống bằng cách thêm từng số một), rồi lần lượt lấy các phần tử ra từ cuối đống như đã giải thích trước đó."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Another type of sorting problem that is not restricted to pairwise comparisons is known as <span data-type=\"term\" id=\"term-00025\" group-by=\"c\">count sorting</span>, or sorting a list of elements by organizing elements into categories and rearranging the categories into a logical order. For example, the problem of sorting a deck of cards can be seen as a count sorting problem if we put the cards into numeric stacks and then rearrange the stacks into a logical order. By changing the assumptions of the problem, count sorting algorithms can run in O(<em data-effect=\"italics\">N</em>) time by first assigning each element to its respective category and then unpacking each category so that elements appear in sorted order.",
+      "vi": "Một loại bài toán sắp xếp khác, không bị giới hạn ở các phép so sánh từng cặp, được gọi là <span data-type=\"term\" id=\"term-00025\" group-by=\"c\">sắp xếp đếm</span>, tức là sắp xếp danh sách các phần tử bằng cách phân loại chúng thành các nhóm rồi sắp xếp lại các nhóm theo một thứ tự hợp lý. Ví dụ, bài toán sắp xếp một bộ bài có thể được xem là bài toán sắp xếp đếm nếu ta xếp các lá bài thành những chồng theo giá trị số rồi sắp xếp lại các chồng theo một thứ tự hợp lý. Khi thay đổi các giả định của bài toán, thuật toán sắp xếp đếm có thể chạy trong thời gian O(<em data-effect=\"italics\">N</em>) bằng cách trước tiên đưa mỗi phần tử vào nhóm tương ứng, sau đó lấy các phần tử ra khỏi từng nhóm để chúng xuất hiện theo thứ tự đã sắp xếp.",
+      "enClean": "Another type of sorting problem that is not restricted to pairwise comparisons is known as count sorting, or sorting a list of elements by organizing elements into categories and rearranging the categories into a logical order. For example, the problem of sorting a deck of cards can be seen as a count sorting problem if we put the cards into numeric stacks and then rearrange the stacks into a logical order. By changing the assumptions of the problem, count sorting algorithms can run in O(N) time by first assigning each element to its respective category and then unpacking each category so that elements appear in sorted order.",
+      "viClean": "Một loại bài toán sắp xếp khác, không bị giới hạn ở các phép so sánh từng cặp, được gọi là sắp xếp đếm, tức là sắp xếp danh sách các phần tử bằng cách phân loại chúng thành các nhóm rồi sắp xếp lại các nhóm theo một thứ tự hợp lý. Ví dụ, bài toán sắp xếp một bộ bài có thể được xem là bài toán sắp xếp đếm nếu ta xếp các lá bài thành những chồng theo giá trị số rồi sắp xếp lại các chồng theo một thứ tự hợp lý. Khi thay đổi các giả định của bài toán, thuật toán sắp xếp đếm có thể chạy trong thời gian O(N) bằng cách trước tiên đưa mỗi phần tử vào nhóm tương ứng, sau đó lấy các phần tử ra khỏi từng nhóm để chúng xuất hiện theo thứ tự đã sắp xếp."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Hashing",
+      "vi": "Băm dữ liệu",
+      "enClean": "Hashing",
+      "viClean": "Băm dữ liệu"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Hashing is the problem of designing efficient algorithms which map each object to an integer so that most (if not all) objects will be assigned distinct integers. Although <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"h\">hashing</span> algorithms are often specific to each data type, there exist some general approaches for designing hashing algorithms. The hash value of a simple data type such as an integer can just be the value of the integer itself. The hash value of a string of text can be some mathematical combination of the numeric value of each character in the string. Likewise, the hash value of a collection such as a list can be some combination of the underlying numeric data within each element in the collection.",
+      "vi": "Băm dữ liệu là bài toán thiết kế các thuật toán hiệu quả để ánh xạ mỗi đối tượng thành một số nguyên sao cho phần lớn (nếu không phải tất cả) các đối tượng được gán các số nguyên khác nhau. Mặc dù thuật toán <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"h\">băm dữ liệu</span> thường được thiết kế riêng cho từng kiểu dữ liệu, vẫn có một số phương pháp tổng quát để thiết kế các thuật toán băm dữ liệu. Giá trị băm của một kiểu dữ liệu đơn giản như số nguyên có thể chính là giá trị của số nguyên đó. Giá trị băm của một chuỗi văn bản có thể là một tổ hợp toán học nào đó của giá trị số của từng ký tự trong chuỗi. Tương tự, giá trị băm của một tập hợp như danh sách có thể là một tổ hợp nào đó của dữ liệu số bên trong mỗi phần tử của tập hợp.",
+      "enClean": "Hashing is the problem of designing efficient algorithms which map each object to an integer so that most (if not all) objects will be assigned distinct integers. Although hashing algorithms are often specific to each data type, there exist some general approaches for designing hashing algorithms. The hash value of a simple data type such as an integer can just be the value of the integer itself. The hash value of a string of text can be some mathematical combination of the numeric value of each character in the string. Likewise, the hash value of a collection such as a list can be some combination of the underlying numeric data within each element in the collection.",
+      "viClean": "Băm dữ liệu là bài toán thiết kế các thuật toán hiệu quả để ánh xạ mỗi đối tượng thành một số nguyên sao cho phần lớn (nếu không phải tất cả) các đối tượng được gán các số nguyên khác nhau. Mặc dù thuật toán băm dữ liệu thường được thiết kế riêng cho từng kiểu dữ liệu, vẫn có một số phương pháp tổng quát để thiết kế các thuật toán băm dữ liệu. Giá trị băm của một kiểu dữ liệu đơn giản như số nguyên có thể chính là giá trị của số nguyên đó. Giá trị băm của một chuỗi văn bản có thể là một tổ hợp toán học nào đó của giá trị số của từng ký tự trong chuỗi. Tương tự, giá trị băm của một tập hợp như danh sách có thể là một tổ hợp nào đó của dữ liệu số bên trong mỗi phần tử của tập hợp."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Hashing has a variety of applications spanning computer systems, database systems, computer security, and searching algorithms. For example, hashing algorithms are often used designing secure systems for protecting stored passwords even after a security breach occurs. In the context of data structure problems, hashing offers a different approach than binary search. Instead of relying on pairwise comparisons to narrow down the expected location of an element in a sorted list in logarithmic time, hashing search algorithms can instead directly index an element by hash value in constant time. If binary search trees implement sets and maps by applying the concept of binary search, a <span data-type=\"term\" id=\"term-00027\" group-by=\"h\">hash table</span> implements sets and maps by applying the concept of hashing (<a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 3.25\">Figure 3.25</a>). Rather than organize elements in sorted order from left to right as in a binary search tree, hash tables store and retrieve elements in an array indexed by hash value.",
+      "vi": "Băm dữ liệu có nhiều ứng dụng trong các hệ thống máy tính, hệ thống cơ sở dữ liệu, an ninh máy tính và các thuật toán tìm kiếm. Ví dụ, thuật toán băm dữ liệu thường được dùng để thiết kế các hệ thống an toàn nhằm bảo vệ mật khẩu được lưu trữ, kể cả khi xảy ra sự cố vi phạm an ninh. Trong bối cảnh các bài toán cấu trúc dữ liệu, băm dữ liệu cung cấp một phương pháp khác với tìm kiếm nhị phân. Thay vì dựa vào các phép so sánh từng cặp để thu hẹp vị trí dự kiến của một phần tử trong danh sách đã sắp xếp trong thời gian logarit, thuật toán tìm kiếm bằng băm dữ liệu có thể truy cập trực tiếp phần tử theo giá trị băm trong thời gian hằng số. Nếu cây tìm kiếm nhị phân triển khai tập hợp và ánh xạ bằng cách áp dụng khái niệm tìm kiếm nhị phân, thì <span data-type=\"term\" id=\"term-00027\" group-by=\"h\">bảng băm</span> triển khai tập hợp và ánh xạ bằng cách áp dụng khái niệm băm dữ liệu (<a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 3.25\">Hình 3.25</a>). Thay vì sắp xếp các phần tử theo thứ tự tăng dần từ trái sang phải như trong cây tìm kiếm nhị phân, bảng băm lưu trữ và truy xuất các phần tử trong một mảng, với chỉ số là giá trị băm.",
+      "enClean": "Hashing has a variety of applications spanning computer systems, database systems, computer security, and searching algorithms. For example, hashing algorithms are often used designing secure systems for protecting stored passwords even after a security breach occurs. In the context of data structure problems, hashing offers a different approach than binary search. Instead of relying on pairwise comparisons to narrow down the expected location of an element in a sorted list in logarithmic time, hashing search algorithms can instead directly index an element by hash value in constant time. If binary search trees implement sets and maps by applying the concept of binary search, a hash table implements sets and maps by applying the concept of hashing (Figure 3.25). Rather than organize elements in sorted order from left to right as in a binary search tree, hash tables store and retrieve elements in an array indexed by hash value.",
+      "viClean": "Băm dữ liệu có nhiều ứng dụng trong các hệ thống máy tính, hệ thống cơ sở dữ liệu, an ninh máy tính và các thuật toán tìm kiếm. Ví dụ, thuật toán băm dữ liệu thường được dùng để thiết kế các hệ thống an toàn nhằm bảo vệ mật khẩu được lưu trữ, kể cả khi xảy ra sự cố vi phạm an ninh. Trong bối cảnh các bài toán cấu trúc dữ liệu, băm dữ liệu cung cấp một phương pháp khác với tìm kiếm nhị phân. Thay vì dựa vào các phép so sánh từng cặp để thu hẹp vị trí dự kiến của một phần tử trong danh sách đã sắp xếp trong thời gian logarit, thuật toán tìm kiếm bằng băm dữ liệu có thể truy cập trực tiếp phần tử theo giá trị băm trong thời gian hằng số. Nếu cây tìm kiếm nhị phân triển khai tập hợp và ánh xạ bằng cách áp dụng khái niệm tìm kiếm nhị phân, thì bảng băm triển khai tập hợp và ánh xạ bằng cách áp dụng khái niệm băm dữ liệu (Hình 3.25). Thay vì sắp xếp các phần tử theo thứ tự tăng dần từ trái sang phải như trong cây tìm kiếm nhị phân, bảng băm lưu trữ và truy xuất các phần tử trong một mảng, với chỉ số là giá trị băm."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-4.vi.webp",
+      "number": "3.25",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Cấu trúc dữ liệu bảng băm áp dụng phương pháp băm dữ liệu để triển khai các kiểu dữ liệu trừu tượng như tập hợp và ánh xạ, nhưng phải xử lý các xung đột băm giữa những phần tử có cùng giá trị băm. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Hash tables data structures apply hashing to implement abstract data types such as sets and maps, but must handle collisions between elements that share the same hash value. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Hashing search algorithms are often preferred over binary search algorithms for their runtime benefits, but they come with unique drawbacks. Ideally, different objects would hash to different hash values. But the combinatorial explosion of possibilities for unique strings or collections of complex data means that a <span data-type=\"term\" id=\"term-00028\" group-by=\"c\">collision</span>, or a situation in which multiple objects hash to the same integer index value, is inevitable since integers in a computer can typically only represent a certain, fixed range of integer numbers. Combinatorial explosion is not only a problem for the design of efficient algorithms, but also the design of efficient data structures too.",
+      "vi": "Thuật toán tìm kiếm bằng băm dữ liệu thường được ưu tiên hơn thuật toán tìm kiếm nhị phân nhờ lợi thế về thời gian chạy, nhưng chúng cũng có những nhược điểm riêng. Lý tưởng nhất là các đối tượng khác nhau sẽ được băm thành các giá trị băm khác nhau. Tuy nhiên, sự bùng nổ tổ hợp của các khả năng đối với chuỗi hoặc tập hợp dữ liệu phức tạp khiến <span data-type=\"term\" id=\"term-00028\" group-by=\"c\">xung đột băm</span>, tức  tình huống nhiều đối tượng được băm thành cùng một giá trị chỉ số nguyên, là điều không thể tránh khỏi, vì số nguyên trong máy tính thường chỉ biểu diễn được một phạm vi số nguyên hữu hạn, cố định. Sự bùng nổ tổ hợp không chỉ là vấn đề khi thiết kế các thuật toán hiệu quả mà còn là vấn đề khi thiết kế các cấu trúc dữ liệu hiệu quả.",
+      "enClean": "Hashing search algorithms are often preferred over binary search algorithms for their runtime benefits, but they come with unique drawbacks. Ideally, different objects would hash to different hash values. But the combinatorial explosion of possibilities for unique strings or collections of complex data means that a collision, or a situation in which multiple objects hash to the same integer index value, is inevitable since integers in a computer can typically only represent a certain, fixed range of integer numbers. Combinatorial explosion is not only a problem for the design of efficient algorithms, but also the design of efficient data structures too.",
+      "viClean": "Thuật toán tìm kiếm bằng băm dữ liệu thường được ưu tiên hơn thuật toán tìm kiếm nhị phân nhờ lợi thế về thời gian chạy, nhưng chúng cũng có những nhược điểm riêng. Lý tưởng nhất là các đối tượng khác nhau sẽ được băm thành các giá trị băm khác nhau. Tuy nhiên, sự bùng nổ tổ hợp của các khả năng đối với chuỗi hoặc tập hợp dữ liệu phức tạp khiến xung đột băm, tức tình huống nhiều đối tượng được băm thành cùng một giá trị chỉ số nguyên, là điều không thể tránh khỏi, vì số nguyên trong máy tính thường chỉ biểu diễn được một phạm vi số nguyên hữu hạn, cố định. Sự bùng nổ tổ hợp không chỉ là vấn đề khi thiết kế các thuật toán hiệu quả mà còn là vấn đề khi thiết kế các cấu trúc dữ liệu hiệu quả."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Graph Problems",
+      "vi": "Các bài toán đồ thị",
+      "enClean": "Graph Problems",
+      "viClean": "Các bài toán đồ thị"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "While data structure problems focus primarily on storage and retrieval of elements in a collection, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"g\">graph problem</span>s include a wide variety of computing problems involving the graph data structure. Unlike other data structures, graphs include not only elements (vertices) but also relationships between elements (edges). Graph problems often ask algorithm designers to explore the graph in order to answer questions about elements and the relationships between elements.",
+      "vi": "Trong khi các bài toán cấu trúc dữ liệu chủ yếu tập trung vào việc lưu trữ và truy xuất các phần tử trong một tập hợp, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"g\">bài toán đồ thị</span> bao gồm nhiều bài toán tính toán liên quan đến cấu trúc dữ liệu đồ thị. Khác với các cấu trúc dữ liệu khác, đồ thị không chỉ gồm các phần tử (đỉnh) mà còn có các mối quan hệ giữa các phần tử (cạnh). Các bài toán đồ thị thường yêu cầu người thiết kế thuật toán khám phá đồ thị để trả lời các câu hỏi về các phần tử và mối quan hệ giữa chúng.",
+      "enClean": "While data structure problems focus primarily on storage and retrieval of elements in a collection, graph problems include a wide variety of computing problems involving the graph data structure. Unlike other data structures, graphs include not only elements (vertices) but also relationships between elements (edges). Graph problems often ask algorithm designers to explore the graph in order to answer questions about elements and the relationships between elements.",
+      "viClean": "Trong khi các bài toán cấu trúc dữ liệu chủ yếu tập trung vào việc lưu trữ và truy xuất các phần tử trong một tập hợp, bài toán đồ thị bao gồm nhiều bài toán tính toán liên quan đến cấu trúc dữ liệu đồ thị. Khác với các cấu trúc dữ liệu khác, đồ thị không chỉ gồm các phần tử (đỉnh) mà còn có các mối quan hệ giữa các phần tử (cạnh). Các bài toán đồ thị thường yêu cầu người thiết kế thuật toán khám phá đồ thị để trả lời các câu hỏi về các phần tử và mối quan hệ giữa chúng."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Traversal",
+      "vi": "Duyệt",
+      "enClean": "Traversal",
+      "viClean": "Duyệt"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "Traversal is the problem of exploring all the vertices in a graph. Graph data structures differ from tree data structures in that there is no explicit root node to begin the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"t\">traversal</span> and edges can connect back to other parts of the graph. In general, there is no guarantee of hierarchy in a graph. Graph traversal algorithms such as depth-first search and breadth-first search begin at an arbitrary start vertex and explore outwards from the start vertex while keeping track of a set of explored vertices.",
+      "vi": "Duyệt là bài toán khám phá tất cả các đỉnh trong một đồ thị. Cấu trúc dữ liệu đồ thị khác với cấu trúc dữ liệu cây ở chỗ không có nút gốc tường minh để bắt đầu <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"t\">việc duyệt</span>, và các cạnh có thể nối ngược lại những phần khác của đồ thị. Nhìn chung, đồ thị không nhất thiết có cấu trúc phân cấp. Các thuật toán duyệt đồ thị như tìm kiếm theo chiều sâu (DFS) và tìm kiếm theo chiều rộng (BFS) bắt đầu từ một đỉnh xuất phát bất kỳ, rồi khám phá các đỉnh ở phía ngoài đỉnh đó đồng thời theo dõi tập hợp các đỉnh đã được khám phá.",
+      "enClean": "Traversal is the problem of exploring all the vertices in a graph. Graph data structures differ from tree data structures in that there is no explicit root node to begin the traversal and edges can connect back to other parts of the graph. In general, there is no guarantee of hierarchy in a graph. Graph traversal algorithms such as depth-first search and breadth-first search begin at an arbitrary start vertex and explore outwards from the start vertex while keeping track of a set of explored vertices.",
+      "viClean": "Duyệt là bài toán khám phá tất cả các đỉnh trong một đồ thị. Cấu trúc dữ liệu đồ thị khác với cấu trúc dữ liệu cây ở chỗ không có nút gốc tường minh để bắt đầu việc duyệt, và các cạnh có thể nối ngược lại những phần khác của đồ thị. Nhìn chung, đồ thị không nhất thiết có cấu trúc phân cấp. Các thuật toán duyệt đồ thị như tìm kiếm theo chiều sâu (DFS) và tìm kiếm theo chiều rộng (BFS) bắt đầu từ một đỉnh xuất phát bất kỳ, rồi khám phá các đỉnh ở phía ngoài đỉnh đó đồng thời theo dõi tập hợp các đỉnh đã được khám phá."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Depth-First Search",
+      "vi": "Tìm kiếm theo chiều sâu",
+      "enClean": "Depth-First Search",
+      "viClean": "Tìm kiếm theo chiều sâu"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00031\" group-by=\"d\">depth-first search</span> is a graph traversal algorithm that recursively explores each neighbor, continuing as far possible along each subproblem depth-first (<a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 3.26\">Figure 3.26</a>). Explored vertices are added to a global set to ensure that the algorithm only explores each vertex once. The runtime of depth-first search is in O(|<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">E</em>|) with respect to |<em data-effect=\"italics\">V</em>|, the number of vertices, and |<em data-effect=\"italics\">E</em>|, the number of edges.",
+      "vi": "<span data-type=\"term\" id=\"term-00031\" group-by=\"d\">Tìm kiếm theo chiều sâu (DFS)</span> là một thuật toán duyệt đồ thị, đệ quy khám phá từng đỉnh kề và tiếp tục đi sâu nhất có thể theo từng bài toán con (<a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 3.26\">Hình 3.26</a>). Các đỉnh đã được khám phá được thêm vào một tập hợp toàn cục để bảo đảm thuật toán chỉ khám phá mỗi đỉnh một lần. Thời gian chạy của tìm kiếm theo chiều sâu là O(|<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">E</em>|), với |<em data-effect=\"italics\">V</em>| là số đỉnh và |<em data-effect=\"italics\">E</em>| là số cạnh.",
+      "enClean": "A depth-first search is a graph traversal algorithm that recursively explores each neighbor, continuing as far possible along each subproblem depth-first (Figure 3.26). Explored vertices are added to a global set to ensure that the algorithm only explores each vertex once. The runtime of depth-first search is in O(|V| + |E|) with respect to |V|, the number of vertices, and |E|, the number of edges.",
+      "viClean": "Tìm kiếm theo chiều sâu (DFS) là một thuật toán duyệt đồ thị, đệ quy khám phá từng đỉnh kề và tiếp tục đi sâu nhất có thể theo từng bài toán con (Hình 3.26). Các đỉnh đã được khám phá được thêm vào một tập hợp toàn cục để bảo đảm thuật toán chỉ khám phá mỗi đỉnh một lần. Thời gian chạy của tìm kiếm theo chiều sâu là O(|V| + |E|), với |V| là số đỉnh và |E| là số cạnh."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-5.webp",
+      "number": "3.26",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tìm kiếm theo chiều sâu là một thuật toán duyệt đồ thị, đi sâu nhất có thể theo một đường đi từ đỉnh bắt đầu trước khi quay lui. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Depth-first search is a graph traversal algorithm that continues as far down a path as possible from a start vertex before backtracking. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Breadth-First Search",
+      "vi": "Tìm kiếm theo chiều rộng",
+      "enClean": "Breadth-First Search",
+      "viClean": "Tìm kiếm theo chiều rộng"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00032\" group-by=\"b\">breadth-first search</span> iteratively explores each neighbor, expanding the search level-by-level breadth-first (<a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 3.27\">Figure 3.27</a>). Explored vertices are also added to a global set to ensure that the algorithm explores each vertex once and in the correct level-order. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"r\">runtime</span> of breadth-first search is also in O(|<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">E</em>|) with respect to |<em data-effect=\"italics\">V</em>|, the number of vertices, and |<em data-effect=\"italics\">E</em>|, the number of edges.",
+      "vi": "<span data-type=\"term\" id=\"term-00032\" group-by=\"b\">Tìm kiếm theo chiều rộng (BFS)</span> khám phá lần lượt từng đỉnh kề, mở rộng phạm vi tìm kiếm theo từng mức (<a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 3.27\">Hình 3.27</a>). Các đỉnh đã được khám phá cũng được thêm vào một tập hợp toàn cục để bảo đảm thuật toán khám phá mỗi đỉnh một lần và theo đúng thứ tự mức. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"r\">Thời gian chạy</span> của tìm kiếm theo chiều rộng cũng là O(|<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">E</em>|), với |<em data-effect=\"italics\">V</em>| là số đỉnh và |<em data-effect=\"italics\">E</em>| là số cạnh.",
+      "enClean": "A breadth-first search iteratively explores each neighbor, expanding the search level-by-level breadth-first (Figure 3.27). Explored vertices are also added to a global set to ensure that the algorithm explores each vertex once and in the correct level-order. The runtime of breadth-first search is also in O(|V| + |E|) with respect to |V|, the number of vertices, and |E|, the number of edges.",
+      "viClean": "Tìm kiếm theo chiều rộng (BFS) khám phá lần lượt từng đỉnh kề, mở rộng phạm vi tìm kiếm theo từng mức (Hình 3.27). Các đỉnh đã được khám phá cũng được thêm vào một tập hợp toàn cục để bảo đảm thuật toán khám phá mỗi đỉnh một lần và theo đúng thứ tự mức. Thời gian chạy của tìm kiếm theo chiều rộng cũng là O(|V| + |E|), với |V| là số đỉnh và |E| là số cạnh."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Graph traversal algorithms are the foundational algorithm design patterns for most graph processing algorithms. Many algorithms require some amount of exploration, and that exploration typically starts at some vertex and continues processing each reachable vertex at most once. A <span data-type=\"term\" id=\"term-00034\" group-by=\"r\">reachable vertex</span> can be reached if a path or sequence of edges from the start vertex exists. As opposed to depth-first search, breadth-first search has the benefit of exploring vertices closer to the start before exploring vertices further from the start, which can be useful for solving problems such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00035\" group-by=\"u\">unweighted shortest path</span>s.",
+      "vi": "Các thuật toán duyệt đồ thị là những mẫu thiết kế thuật toán nền tảng cho hầu hết các thuật toán xử lý đồ thị. Nhiều thuật toán đòi hỏi một mức độ khám phá nhất định; quá trình này thường bắt đầu tại một đỉnh và tiếp tục xử lý mỗi đỉnh có thể tiếp cận nhiều nhất một lần. Một <span data-type=\"term\" id=\"term-00034\" group-by=\"r\">đỉnh có thể tiếp cận</span> là đỉnh có thể đến được nếu tồn tại một đường đi hoặc một chuỗi cạnh từ đỉnh bắt đầu đến đỉnh đó. So với tìm kiếm theo chiều sâu, tìm kiếm theo chiều rộng có ưu điểm là khám phá các đỉnh gần đỉnh bắt đầu trước khi khám phá các đỉnh ở xa hơn; điều này hữu ích khi giải các bài toán như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00035\" group-by=\"u\">đường đi ngắn nhất không trọng số</span>.",
+      "enClean": "Graph traversal algorithms are the foundational algorithm design patterns for most graph processing algorithms. Many algorithms require some amount of exploration, and that exploration typically starts at some vertex and continues processing each reachable vertex at most once. A reachable vertex can be reached if a path or sequence of edges from the start vertex exists. As opposed to depth-first search, breadth-first search has the benefit of exploring vertices closer to the start before exploring vertices further from the start, which can be useful for solving problems such as unweighted shortest paths.",
+      "viClean": "Các thuật toán duyệt đồ thị là những mẫu thiết kế thuật toán nền tảng cho hầu hết các thuật toán xử lý đồ thị. Nhiều thuật toán đòi hỏi một mức độ khám phá nhất định; quá trình này thường bắt đầu tại một đỉnh và tiếp tục xử lý mỗi đỉnh có thể tiếp cận nhiều nhất một lần. Một đỉnh có thể tiếp cận là đỉnh có thể đến được nếu tồn tại một đường đi hoặc một chuỗi cạnh từ đỉnh bắt đầu đến đỉnh đó. So với tìm kiếm theo chiều sâu, tìm kiếm theo chiều rộng có ưu điểm là khám phá các đỉnh gần đỉnh bắt đầu trước khi khám phá các đỉnh ở xa hơn; điều này hữu ích khi giải các bài toán như đường đi ngắn nhất không trọng số."
+    },
+    {
+      "id": "fig-00006",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-6.webp",
+      "number": "3.27",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tìm kiếm theo chiều sâu là một thuật toán duyệt đồ thị, đi sâu nhất có thể theo một đường đi từ đỉnh bắt đầu trước khi quay lui. Tìm kiếm theo chiều rộng là một thuật toán duyệt đồ thị, khám phá lần lượt từng mức và mở rộng dần ra từ đỉnh bắt đầu. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Depth-first search is a graph traversal algorithm that continues as far down a path as possible from a start vertex before backtracking. Breadth-first search is a graph traversal algorithm that explores level by level expanding outward from the start vertex. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Minimum Spanning Trees",
+      "vi": "Cây khung nhỏ nhất",
+      "enClean": "Minimum Spanning Trees",
+      "viClean": "Cây khung nhỏ nhất"
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "Minimum spanning trees is the problem of finding a lowest-cost way to connect all the vertices to each other, where <em data-effect=\"italics\">cost</em> is the sum of the selected edge weights. The two canonical <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00036\" group-by=\"g\">greedy algorithm</span>s for finding a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00037\" group-by=\"m\">minimum spanning tree</span> in a graph are <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00038\" group-by=\"K\">Kruskal’s algorithm</span> and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00039\" group-by=\"P\">Prim’s algorithm</span>. Both algorithms repeatedly apply the rule of selecting the next lowest-weight edge to an unconnected part of the graph. The output of a minimum spanning tree algorithm is a set of |<em data-effect=\"italics\">V</em>| - 1 edges connecting all the vertices in the graph with the least total sum of edge weights, where |<em data-effect=\"italics\">V</em>| is the number of vertices.",
+      "vi": "Cây khung nhỏ nhất là bài toán tìm cách kết nối tất cả các đỉnh với nhau sao cho chi phí thấp nhất, trong đó <em data-effect=\"italics\">chi phí</em> là tổng trọng số của các cạnh được chọn. Hai <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00036\" group-by=\"g\">thuật toán tham lam</span> kinh điển để tìm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00037\" group-by=\"m\">cây khung nhỏ nhất</span> trong một đồ thị là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00038\" group-by=\"K\">thuật toán Kruskal</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00039\" group-by=\"P\">thuật toán Prim</span>. Cả hai thuật toán đều lặp lại quy tắc chọn cạnh có trọng số thấp nhất tiếp theo để nối với một phần chưa được kết nối của đồ thị. Đầu ra của thuật toán tìm cây khung nhỏ nhất là một tập hợp gồm |<em data-effect=\"italics\">V</em>| - 1 cạnh, kết nối tất cả các đỉnh trong đồ thị với tổng trọng số cạnh nhỏ nhất, trong đó |<em data-effect=\"italics\">V</em>| là số đỉnh.",
+      "enClean": "Minimum spanning trees is the problem of finding a lowest-cost way to connect all the vertices to each other, where cost is the sum of the selected edge weights. The two canonical greedy algorithms for finding a minimum spanning tree in a graph are Kruskal’s algorithm and Prim’s algorithm. Both algorithms repeatedly apply the rule of selecting the next lowest-weight edge to an unconnected part of the graph. The output of a minimum spanning tree algorithm is a set of |V| - 1 edges connecting all the vertices in the graph with the least total sum of edge weights, where |V| is the number of vertices.",
+      "viClean": "Cây khung nhỏ nhất là bài toán tìm cách kết nối tất cả các đỉnh với nhau sao cho chi phí thấp nhất, trong đó chi phí là tổng trọng số của các cạnh được chọn. Hai thuật toán tham lam kinh điển để tìm cây khung nhỏ nhất trong một đồ thị là thuật toán Kruskal và thuật toán Prim. Cả hai thuật toán đều lặp lại quy tắc chọn cạnh có trọng số thấp nhất tiếp theo để nối với một phần chưa được kết nối của đồ thị. Đầu ra của thuật toán tìm cây khung nhỏ nhất là một tập hợp gồm |V| - 1 cạnh, kết nối tất cả các đỉnh trong đồ thị với tổng trọng số cạnh nhỏ nhất, trong đó |V| là số đỉnh."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Kruskal’s Algorithm",
+      "vi": "Thuật toán Kruskal",
+      "enClean": "Kruskal’s Algorithm",
+      "viClean": "Thuật toán Kruskal"
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "Kruskal’s algorithm begins by considering each vertex as an independent \"island,\" and the goal of the algorithm is to repeatedly connect islands by selecting the lowest-cost edges. A specialized data structure (called <em data-effect=\"italics\">disjoint sets</em>) is typically used to keep track of the independent islands. The runtime of Kruskal’s algorithm is in O(|<em data-effect=\"italics\">E</em>| log |<em data-effect=\"italics\">E</em>|) with respect to |<em data-effect=\"italics\">E</em>|, the number of edges (<a href=\"#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 3.28\">Figure 3.28</a>).",
+      "vi": "Thuật toán Kruskal bắt đầu bằng cách xem mỗi đỉnh là một “hòn đảo” độc lập; mục tiêu của thuật toán là liên tục kết nối các hòn đảo bằng cách chọn những cạnh có chi phí thấp nhất. Thông thường, một cấu trúc dữ liệu chuyên biệt (gọi là <em data-effect=\"italics\">các tập hợp rời nhau</em>) được dùng để theo dõi các hòn đảo độc lập. Thời gian chạy của thuật toán Kruskal là O(|<em data-effect=\"italics\">E</em>| log |<em data-effect=\"italics\">E</em>|), xét theo |<em data-effect=\"italics\">E</em>|, số cạnh (<a href=\"#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 3.28\">Hình 3.28</a>).",
+      "enClean": "Kruskal’s algorithm begins by considering each vertex as an independent \"island,\" and the goal of the algorithm is to repeatedly connect islands by selecting the lowest-cost edges. A specialized data structure (called disjoint sets) is typically used to keep track of the independent islands. The runtime of Kruskal’s algorithm is in O(|E| log |E|) with respect to |E|, the number of edges (Figure 3.28).",
+      "viClean": "Thuật toán Kruskal bắt đầu bằng cách xem mỗi đỉnh là một “hòn đảo” độc lập; mục tiêu của thuật toán là liên tục kết nối các hòn đảo bằng cách chọn những cạnh có chi phí thấp nhất. Thông thường, một cấu trúc dữ liệu chuyên biệt (gọi là các tập hợp rời nhau) được dùng để theo dõi các hòn đảo độc lập. Thời gian chạy của thuật toán Kruskal là O(|E| log |E|), xét theo |E|, số cạnh (Hình 3.28)."
+    },
+    {
+      "id": "fig-00007",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-7.vi.webp",
+      "number": "3.28",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Thuật toán Kruskal liên tục chọn cạnh nhẹ nhất tiếp theo để kết nối hai “hòn đảo” độc lập. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Kruskal’s algorithm repeatedly selects the next lightest edge that connects two independent \"islands.\" (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Prim’s Algorithm",
+      "vi": "Thuật toán Prim",
+      "enClean": "Prim’s Algorithm",
+      "viClean": "Thuật toán Prim"
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Prim’s algorithm grows a minimum spanning tree one edge at a time by selecting the lowest-weight edge to an unexplored vertex. The runtime of Prim’s algorithm is in O(|<em data-effect=\"italics\">E</em>| log |<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">V</em>| log |<em data-effect=\"italics\">V</em>|) with respect to |<em data-effect=\"italics\">V</em>|, the number of vertices, and |<em data-effect=\"italics\">E</em>|, the number of edges (<a href=\"#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 3.29\">Figure 3.29</a>).",
+      "vi": "Thuật toán Prim xây dựng cây khung nhỏ nhất từng cạnh một bằng cách chọn cạnh có trọng số thấp nhất dẫn đến một đỉnh chưa được khám phá. Thời gian chạy của thuật toán Prim là O(|<em data-effect=\"italics\">E</em>| log |<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">V</em>| log |<em data-effect=\"italics\">V</em>|), xét theo |<em data-effect=\"italics\">V</em>|, số đỉnh, và |<em data-effect=\"italics\">E</em>|, số cạnh (<a href=\"#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 3.29\">Hình 3.29</a>).",
+      "enClean": "Prim’s algorithm grows a minimum spanning tree one edge at a time by selecting the lowest-weight edge to an unexplored vertex. The runtime of Prim’s algorithm is in O(|E| log |V| + |V| log |V|) with respect to |V|, the number of vertices, and |E|, the number of edges (Figure 3.29).",
+      "viClean": "Thuật toán Prim xây dựng cây khung nhỏ nhất từng cạnh một bằng cách chọn cạnh có trọng số thấp nhất dẫn đến một đỉnh chưa được khám phá. Thời gian chạy của thuật toán Prim là O(|E| log |V| + |V| log |V|), xét theo |V|, số đỉnh, và |E|, số cạnh (Hình 3.29)."
+    },
+    {
+      "id": "fig-00008",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-8.vi.webp",
+      "number": "3.29",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Thuật toán Prim mở rộng từ đỉnh bắt đầu bằng cách liên tục chọn cạnh nhẹ nhất tiếp theo dẫn đến một đỉnh chưa được tiếp cận. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Prim’s algorithm expands outward from the start vertex by repeatedly selecting the next lightest edge to an unreached vertex. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Shortest Paths",
+      "vi": "Đường đi ngắn nhất",
+      "enClean": "Shortest Paths",
+      "viClean": "Đường đi ngắn nhất"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "The output of a shortest paths algorithm is a <span data-type=\"term\" id=\"term-00040\" group-by=\"s\">shortest paths tree</span>, the lowest-cost way to get from one vertex to every other vertex in a graph (<a href=\"#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 3.30\">Figure 3.30</a>). The <span data-type=\"term\" id=\"term-00041\" group-by=\"u\">unweighted shortest path</span> is the problem of finding the shortest paths in terms of the number of edges. Given a start vertex, breadth-first search can compute the unweighted shortest paths tree from the start vertex to every other reachable vertex in the graph by maintaining a map data structure of the path used to reach each vertex.",
+      "vi": "Đầu ra của thuật toán tìm đường đi ngắn nhất là một <span data-type=\"term\" id=\"term-00040\" group-by=\"s\">cây đường đi ngắn nhất</span>, biểu thị cách có chi phí thấp nhất để đi từ một đỉnh đến mọi đỉnh khác trong đồ thị (<a href=\"#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 3.30\">Hình 3.30</a>). <span data-type=\"term\" id=\"term-00041\" group-by=\"u\">Đường đi ngắn nhất không trọng số</span> là bài toán tìm các đường đi ngắn nhất xét theo số cạnh. Với một đỉnh bắt đầu cho trước, tìm kiếm theo chiều rộng (BFS) có thể tính cây đường đi ngắn nhất không trọng số từ đỉnh bắt đầu đến mọi đỉnh có thể tiếp cận khác trong đồ thị bằng cách duy trì một cấu trúc dữ liệu ánh xạ (map) lưu đường đi được dùng để đến từng đỉnh.",
+      "enClean": "The output of a shortest paths algorithm is a shortest paths tree, the lowest-cost way to get from one vertex to every other vertex in a graph (Figure 3.30). The unweighted shortest path is the problem of finding the shortest paths in terms of the number of edges. Given a start vertex, breadth-first search can compute the unweighted shortest paths tree from the start vertex to every other reachable vertex in the graph by maintaining a map data structure of the path used to reach each vertex.",
+      "viClean": "Đầu ra của thuật toán tìm đường đi ngắn nhất là một cây đường đi ngắn nhất, biểu thị cách có chi phí thấp nhất để đi từ một đỉnh đến mọi đỉnh khác trong đồ thị (Hình 3.30). Đường đi ngắn nhất không trọng số là bài toán tìm các đường đi ngắn nhất xét theo số cạnh. Với một đỉnh bắt đầu cho trước, tìm kiếm theo chiều rộng (BFS) có thể tính cây đường đi ngắn nhất không trọng số từ đỉnh bắt đầu đến mọi đỉnh có thể tiếp cận khác trong đồ thị bằng cách duy trì một cấu trúc dữ liệu ánh xạ (map) lưu đường đi được dùng để đến từng đỉnh."
+    },
+    {
+      "id": "fig-00009",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-9.webp",
+      "number": "3.30",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hình minh họa ba cây đường đi ngắn nhất, biểu thị cách có chi phí thấp nhất để đi từ đỉnh bắt đầu đến mọi đỉnh khác trong đồ thị. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Three shortest paths trees of the lowest-cost way to get from the start vertex to every other vertex in the graph are shown. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Weighted Shortest Path",
+      "vi": "Đường đi ngắn nhất có trọng số",
+      "enClean": "Weighted Shortest Path",
+      "viClean": "Đường đi ngắn nhất có trọng số"
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00042\" group-by=\"w\">weighted shortest path</span> is the problem of finding the shortest paths in terms of the sum of the edge weights. Earlier, we introduced Prim’s algorithm, a minimum spanning tree algorithm that maintains a priority queue of edges in the graph ordered by weight and repeatedly selects the next lowest-cost edge to an unconnected part of the graph.",
+      "vi": "<span data-type=\"term\" id=\"term-00042\" group-by=\"w\">Đường đi ngắn nhất có trọng số</span> là bài toán tìm các đường đi ngắn nhất xét theo tổng trọng số của các cạnh. Trước đó, chúng ta đã giới thiệu thuật toán Prim, một thuật toán cây khung nhỏ nhất duy trì hàng đợi ưu tiên gồm các cạnh trong đồ thị được sắp xếp theo trọng số, rồi liên tục chọn cạnh có chi phí thấp nhất tiếp theo để nối với một phần chưa được kết nối của đồ thị.",
+      "enClean": "A weighted shortest path is the problem of finding the shortest paths in terms of the sum of the edge weights. Earlier, we introduced Prim’s algorithm, a minimum spanning tree algorithm that maintains a priority queue of edges in the graph ordered by weight and repeatedly selects the next lowest-cost edge to an unconnected part of the graph.",
+      "viClean": "Đường đi ngắn nhất có trọng số là bài toán tìm các đường đi ngắn nhất xét theo tổng trọng số của các cạnh. Trước đó, chúng ta đã giới thiệu thuật toán Prim, một thuật toán cây khung nhỏ nhất duy trì hàng đợi ưu tiên gồm các cạnh trong đồ thị được sắp xếp theo trọng số, rồi liên tục chọn cạnh có chi phí thấp nhất tiếp theo để nối với một phần chưa được kết nối của đồ thị."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Hãy suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Đường đi ngắn nhất có trọng số để chỉ đường",
+      "subtitleEn": "Weighted Shortest Paths for Navigation Directions",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00030-vn\" class=\"vn\">Một trong những ứng dụng trực tiếp nhất của bài toán đường đi ngắn nhất là đề xuất các tuyến đường chỉ dẫn trong bản đồ thực tế. Nhiều ứng dụng dùng khoảng cách làm thước đo trọng số của cạnh, vì vậy đường đi ngắn nhất giữa hai điểm biểu thị tuyến đường thực tế có tổng khoảng cách nhỏ nhất giữa hai địa điểm.</p> <p id=\"para-00031-vn\" class=\"vn\">Thước đo khoảng cách không xét đến những yếu tố nào khi đề xuất một tuyến đường? Ngay cả khi dùng thuật toán đường đi ngắn nhất để đề xuất tuyến đường, những giá trị nào vẫn được đặt làm trọng tâm và nhấn mạnh?</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00030\" class=\"eng\">One of the most direct applications of the shortest paths problem is to provide recommended routes for navigation directions in real-world mapping. Many applications use distance as the metric for edge weight, so the shortest path between two points represents the real-world route with the smallest distance between the two places.</p> <p id=\"para-00031\" class=\"eng\">What does a distance metric not consider when providing a recommended route? What values are centered and emphasized by even using a shortest paths algorithm for recommending routes?</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00030\" class=\"eng sub-en\">One of the most direct applications of the shortest paths problem is to provide recommended routes for navigation directions in real-world mapping. Many applications use distance as the metric for edge weight, so the shortest path between two points represents the real-world route with the smallest distance between the two places.</p><p id=\"para-00030-vn\" class=\"vn sub-vi\">Một trong những ứng dụng trực tiếp nhất của bài toán đường đi ngắn nhất là đề xuất các tuyến đường chỉ dẫn trong bản đồ thực tế. Nhiều ứng dụng dùng khoảng cách làm thước đo trọng số của cạnh, vì vậy đường đi ngắn nhất giữa hai điểm biểu thị tuyến đường thực tế có tổng khoảng cách nhỏ nhất giữa hai địa điểm.</p> <p id=\"para-00031\" class=\"eng sub-en\">What does a distance metric not consider when providing a recommended route? What values are centered and emphasized by even using a shortest paths algorithm for recommending routes?</p><p id=\"para-00031-vn\" class=\"vn sub-vi\">Thước đo khoảng cách không xét đến những yếu tố nào khi đề xuất một tuyến đường? Ngay cả khi dùng thuật toán đường đi ngắn nhất để đề xuất tuyến đường, những giá trị nào vẫn được đặt làm trọng tâm và nhấn mạnh?</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "One of the most direct applications of the shortest paths problem is to provide recommended routes for navigation directions in real-world mapping. Many applications use distance as the metric for edge weight, so the shortest path between two points represents the real-world route with the smallest distance between the two places.",
+          "vi": "Một trong những ứng dụng trực tiếp nhất của bài toán đường đi ngắn nhất là đề xuất các tuyến đường chỉ dẫn trong bản đồ thực tế. Nhiều ứng dụng dùng khoảng cách làm thước đo trọng số của cạnh, vì vậy đường đi ngắn nhất giữa hai điểm biểu thị tuyến đường thực tế có tổng khoảng cách nhỏ nhất giữa hai địa điểm.",
+          "enClean": "One of the most direct applications of the shortest paths problem is to provide recommended routes for navigation directions in real-world mapping. Many applications use distance as the metric for edge weight, so the shortest path between two points represents the real-world route with the smallest distance between the two places.",
+          "viClean": "Một trong những ứng dụng trực tiếp nhất của bài toán đường đi ngắn nhất là đề xuất các tuyến đường chỉ dẫn trong bản đồ thực tế. Nhiều ứng dụng dùng khoảng cách làm thước đo trọng số của cạnh, vì vậy đường đi ngắn nhất giữa hai điểm biểu thị tuyến đường thực tế có tổng khoảng cách nhỏ nhất giữa hai địa điểm."
+        },
+        {
+          "en": "What does a distance metric not consider when providing a recommended route? What values are centered and emphasized by even using a shortest paths algorithm for recommending routes?",
+          "vi": "Thước đo khoảng cách không xét đến những yếu tố nào khi đề xuất một tuyến đường? Ngay cả khi dùng thuật toán đường đi ngắn nhất để đề xuất tuyến đường, những giá trị nào vẫn được đặt làm trọng tâm và nhấn mạnh?",
+          "enClean": "What does a distance metric not consider when providing a recommended route? What values are centered and emphasized by even using a shortest paths algorithm for recommending routes?",
+          "viClean": "Thước đo khoảng cách không xét đến những yếu tố nào khi đề xuất một tuyến đường? Ngay cả khi dùng thuật toán đường đi ngắn nhất để đề xuất tuyến đường, những giá trị nào vẫn được đặt làm trọng tâm và nhấn mạnh?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Dijkstra’s Algorithm",
+      "vi": "Thuật toán Dijkstra",
+      "enClean": "Dijkstra’s Algorithm",
+      "viClean": "Thuật toán Dijkstra"
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00043\" group-by=\"D\">Dijkstra’s algorithm</span> maintains a priority queue of vertices in the graph ordered by distance from the start and repeatedly selects the next shortest path to an unconnected part of the graph. Dijkstra’s algorithm is almost identical to Prim’s algorithm except processing shortest paths (sequences of edges) rather than individual edges. Dijkstra’s algorithm grows a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00044\" group-by=\"s\">shortest paths tree</span> one shortest path at a time by selecting the next shortest path to an unexplored vertex. The runtime of Dijkstra’s algorithm is in O(|<em data-effect=\"italics\">E</em>| log |<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">V</em>| log |<em data-effect=\"italics\">V</em>|) with respect to |<em data-effect=\"italics\">V</em>|, the number of vertices, and |<em data-effect=\"italics\">E</em>|, the number of edges (<a href=\"#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 3.31\">Figure 3.31</a>).",
+      "vi": "<span data-type=\"term\" id=\"term-00043\" group-by=\"D\">Thuật toán Dijkstra</span> duy trì một hàng đợi ưu tiên gồm các đỉnh trong đồ thị, được sắp xếp theo khoảng cách từ điểm bắt đầu, rồi liên tục chọn đường đi ngắn nhất tiếp theo đến một phần chưa được kết nối của đồ thị. Thuật toán Dijkstra gần như giống hệt thuật toán Prim, ngoại trừ việc xử lý các đường đi ngắn nhất (chuỗi cạnh) thay vì từng cạnh riêng lẻ. Thuật toán Dijkstra mở rộng một <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00044\" group-by=\"s\">cây đường đi ngắn nhất</span> theo từng đường đi ngắn nhất, bằng cách chọn đường đi ngắn nhất tiếp theo đến một đỉnh chưa được khám phá. Thời gian chạy của thuật toán Dijkstra là O(|<em data-effect=\"italics\">E</em>| log |<em data-effect=\"italics\">V</em>| + |<em data-effect=\"italics\">V</em>| log |<em data-effect=\"italics\">V</em>|), xét theo |<em data-effect=\"italics\">V</em>|, số đỉnh, và |<em data-effect=\"italics\">E</em>|, số cạnh (<a href=\"#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 3.31\">Hình 3.31</a>).",
+      "enClean": "Dijkstra’s algorithm maintains a priority queue of vertices in the graph ordered by distance from the start and repeatedly selects the next shortest path to an unconnected part of the graph. Dijkstra’s algorithm is almost identical to Prim’s algorithm except processing shortest paths (sequences of edges) rather than individual edges. Dijkstra’s algorithm grows a shortest paths tree one shortest path at a time by selecting the next shortest path to an unexplored vertex. The runtime of Dijkstra’s algorithm is in O(|E| log |V| + |V| log |V|) with respect to |V|, the number of vertices, and |E|, the number of edges (Figure 3.31).",
+      "viClean": "Thuật toán Dijkstra duy trì một hàng đợi ưu tiên gồm các đỉnh trong đồ thị, được sắp xếp theo khoảng cách từ điểm bắt đầu, rồi liên tục chọn đường đi ngắn nhất tiếp theo đến một phần chưa được kết nối của đồ thị. Thuật toán Dijkstra gần như giống hệt thuật toán Prim, ngoại trừ việc xử lý các đường đi ngắn nhất (chuỗi cạnh) thay vì từng cạnh riêng lẻ. Thuật toán Dijkstra mở rộng một cây đường đi ngắn nhất theo từng đường đi ngắn nhất, bằng cách chọn đường đi ngắn nhất tiếp theo đến một đỉnh chưa được khám phá. Thời gian chạy của thuật toán Dijkstra là O(|E| log |V| + |V| log |V|), xét theo |V|, số đỉnh, và |E|, số cạnh (Hình 3.31)."
+    },
+    {
+      "id": "fig-00010",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-3-5-10.vi.webp",
+      "number": "3.31",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Thuật toán Dijkstra mở rộng ra ngoài từ đỉnh bắt đầu bằng cách liên tục chọn đường đi có chi phí thấp nhất tiếp theo đến một đỉnh chưa được tiếp cận. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Dijkstra’s algorithm expands outward from the start vertex by repeatedly selecting the next lowest-cost path to an unreached vertex. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    }
+  ]
+}

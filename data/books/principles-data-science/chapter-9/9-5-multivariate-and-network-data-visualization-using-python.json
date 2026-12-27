@@ -1,0 +1,1116 @@
+{
+  "slug": "9-5-multivariate-and-network-data-visualization-using-python",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-9",
+  "titleVi": "9.5 Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng ngôn ngữ lập trình Python",
+  "totalBlocks": 47,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">9.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Multivariate and Network Data Visualization Using Python</span>",
+      "vi": "<span class=\"os-number\">9.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng Python</span>",
+      "enClean": "9.5 Multivariate and Network Data Visualization Using Python",
+      "viClean": "9.5 Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng Python"
+    },
+    {
+      "id": "page_2a5565d8-8807-41c9-9489-96e10d101ce7_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">9.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Multivariate and Network Data Visualization Using Python</span>",
+      "vi": "<span class=\"os-number\">9.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng Python</span>",
+      "enClean": "9.5 Multivariate and Network Data Visualization Using Python",
+      "viClean": "9.5 Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng Python"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you should be able to:",
+      "items": [
+        {
+          "en": "9.5.1 Produce labeled scatterplots and scatterplots with variable density points, different colors, etc. to indicate additional information.",
+          "vi": "9.5.1 Tạo biểu đồ phân tán có nhãn và biểu đồ phân tán với mật độ điểm biến đổi, màu sắc khác nhau, v.v. để biểu thị thông tin bổ sung."
+        },
+        {
+          "en": "9.5.2 Create and interpret correlation heatmaps from multidimensional data.",
+          "vi": "9.5.2 Tạo và diễn giải bản đồ nhiệt tương quan từ dữ liệu đa chiều."
+        },
+        {
+          "en": "9.5.3 Create and interpret graphs of three-dimensional data using a variety of methods.",
+          "vi": "9.5.3 Tạo và diễn giải đồ thị dữ liệu ba chiều bằng nhiều phương pháp khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "A data scientist or researcher is often interested in generating more advanced visual representations such as scatterplots, correlation maps, and three-dimensional (3D) representations of data. Visualizations or graphs produced in a 3D format are especially important to convey a realistic view of the world around us. For example, on a manufacturing line, a 3D visualization of a mechanical component can be much easier to interpret than a two-dimensional blueprint drawing. 3D graphs can offer insights and perspectives that might be hidden or unavailable in a two-dimensional view.",
+      "vi": "Nhà khoa học dữ liệu hoặc nhà nghiên cứu thường quan tâm đến việc tạo ra các biểu diễn trực quan nâng cao hơn, chẳng hạn như biểu đồ phân tán, bản đồ tương quan và biểu diễn dữ liệu ba chiều (3D). Trực quan hóa hoặc đồ thị được tạo ở định dạng 3D đặc biệt quan trọng để truyền tải hình ảnh chân thực về thế giới xung quanh chúng ta. Ví dụ, trên dây chuyền sản xuất, trực quan hóa 3D một bộ phận cơ khí có thể dễ diễn giải hơn nhiều so với bản vẽ kỹ thuật hai chiều. Đồ thị 3D có thể cung cấp những hiểu biết và góc nhìn mà biểu diễn hai chiều có thể che khuất hoặc không thể hiện được.",
+      "enClean": "A data scientist or researcher is often interested in generating more advanced visual representations such as scatterplots, correlation maps, and three-dimensional (3D) representations of data. Visualizations or graphs produced in a 3D format are especially important to convey a realistic view of the world around us. For example, on a manufacturing line, a 3D visualization of a mechanical component can be much easier to interpret than a two-dimensional blueprint drawing. 3D graphs can offer insights and perspectives that might be hidden or unavailable in a two-dimensional view.",
+      "viClean": "Nhà khoa học dữ liệu hoặc nhà nghiên cứu thường quan tâm đến việc tạo ra các biểu diễn trực quan nâng cao hơn, chẳng hạn như biểu đồ phân tán, bản đồ tương quan và biểu diễn dữ liệu ba chiều (3D). Trực quan hóa hoặc đồ thị được tạo ở định dạng 3D đặc biệt quan trọng để truyền tải hình ảnh chân thực về thế giới xung quanh chúng ta. Ví dụ, trên dây chuyền sản xuất, trực quan hóa 3D một bộ phận cơ khí có thể dễ diễn giải hơn nhiều so với bản vẽ kỹ thuật hai chiều. Đồ thị 3D có thể cung cấp những hiểu biết và góc nhìn mà biểu diễn hai chiều có thể che khuất hoặc không thể hiện được."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "3D visualizations are especially useful when mapping large datasets such as population density maps or global supply chain routes. In these situations, Python tools such as <code data-type=\"code\"><span class=\"green-code\">geopandas</span></code> or 3D plotting routines available as part of <code data-type=\"code\"><span class=\"green-code\">matplotlib</span></code> can be used to visualize relationships, patterns, and connections in large datasets.",
+      "vi": "Trực quan hóa 3D đặc biệt hữu ích khi lập bản đồ các tập dữ liệu lớn, chẳng hạn như bản đồ mật độ dân số hoặc các tuyến đường chuỗi cung ứng toàn cầu. Trong những trường hợp này, có thể sử dụng các công cụ Python như <code data-type=\"code\"><span class=\"green-code\">geopandas</span></code> hoặc các thủ tục vẽ đồ thị 3D có sẵn trong <code data-type=\"code\"><span class=\"green-code\">matplotlib</span></code> để trực quan hóa các mối quan hệ, mô hình và kết nối trong các tập dữ liệu lớn.",
+      "enClean": "3D visualizations are especially useful when mapping large datasets such as population density maps or global supply chain routes. In these situations, Python tools such as geopandas or 3D plotting routines available as part of matplotlib can be used to visualize relationships, patterns, and connections in large datasets.",
+      "viClean": "Trực quan hóa 3D đặc biệt hữu ích khi lập bản đồ các tập dữ liệu lớn, chẳng hạn như bản đồ mật độ dân số hoặc các tuyến đường chuỗi cung ứng toàn cầu. Trong những trường hợp này, có thể sử dụng các công cụ Python như geopandas hoặc các thủ tục vẽ đồ thị 3D có sẵn trong matplotlib để trực quan hóa các mối quan hệ, mô hình và kết nối trong các tập dữ liệu lớn."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "As we saw in <a href=\"/books/principles-data-science/6-introduction\" aria-label=\"Go to Decision-Making Using Machine Learning Basics\" data-page-slug=\"6-introduction\" data-page-uuid=\"c3285068-c901-46ed-bc16-ff548763ed16\" data-page-fragment=\"\">Decision-Making Using Machine Learning Basics</a>, data collection and analysis of very large datasets, or <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"b\">big data</span>, </em>has become more common as businesses, government agencies, and other organizations collect huge volumes of data on a real-time basis. Some examples of big data include social media data, which generates very large datasets every second, including images, videos, posts, likes, shares, comments, etc. Data visualization for social media data might include <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"d\">dashboards</span> to visualize trends and engagement on hot topics of the day (see more on these in <a href=\"/books/principles-data-science/10-introduction\" aria-label=\"Go to Reporting Results\" data-page-slug=\"10-introduction\" data-page-uuid=\"993400d8-2742-4cc0-966b-e23ffba5bcb0\" data-page-fragment=\"\">Reporting Results</a>), or geospatial maps to show the geographic distribution of users and associated demographics.",
+      "vi": "Như đã thấy trong <a href=\"/books/principles-data-science/6-introduction\" aria-label=\"Go to Decision-Making Using Machine Learning Basics\" data-page-slug=\"6-introduction\" data-page-uuid=\"c3285068-c901-46ed-bc16-ff548763ed16\" data-page-fragment=\"\">Ra quyết định bằng kiến thức cơ bản về học máy</a>, việc thu thập và phân tích các tập dữ liệu rất lớn, hay <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"b\">dữ liệu lớn</span>, </em>đã trở nên phổ biến hơn khi doanh nghiệp, cơ quan chính phủ và các tổ chức khác thu thập khối lượng dữ liệu khổng lồ theo thời gian thực. Một số ví dụ về dữ liệu lớn là dữ liệu mạng xã hội, tạo ra các tập dữ liệu rất lớn mỗi giây, bao gồm hình ảnh, video, bài đăng, lượt thích, lượt chia sẻ, bình luận, v.v. Trực quan hóa dữ liệu mạng xã hội có thể bao gồm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"d\">bảng điều khiển</span> để trực quan hóa xu thế và mức độ tương tác với các chủ đề nóng trong ngày (xem thêm nội dung này trong <a href=\"/books/principles-data-science/10-introduction\" aria-label=\"Go to Reporting Results\" data-page-slug=\"10-introduction\" data-page-uuid=\"993400d8-2742-4cc0-966b-e23ffba5bcb0\" data-page-fragment=\"\">Báo cáo kết quả</a>), hoặc bản đồ không gian địa lý để thể hiện sự phân bố địa lý của người dùng và các đặc điểm nhân khẩu học liên quan.",
+      "enClean": "As we saw in Decision-Making Using Machine Learning Basics, data collection and analysis of very large datasets, or big data, has become more common as businesses, government agencies, and other organizations collect huge volumes of data on a real-time basis. Some examples of big data include social media data, which generates very large datasets every second, including images, videos, posts, likes, shares, comments, etc. Data visualization for social media data might include dashboards to visualize trends and engagement on hot topics of the day (see more on these in Reporting Results), or geospatial maps to show the geographic distribution of users and associated demographics.",
+      "viClean": "Như đã thấy trong Ra quyết định bằng kiến thức cơ bản về học máy, việc thu thập và phân tích các tập dữ liệu rất lớn, hay dữ liệu lớn, đã trở nên phổ biến hơn khi doanh nghiệp, cơ quan chính phủ và các tổ chức khác thu thập khối lượng dữ liệu khổng lồ theo thời gian thực. Một số ví dụ về dữ liệu lớn là dữ liệu mạng xã hội, tạo ra các tập dữ liệu rất lớn mỗi giây, bao gồm hình ảnh, video, bài đăng, lượt thích, lượt chia sẻ, bình luận, v.v. Trực quan hóa dữ liệu mạng xã hội có thể bao gồm bảng điều khiển để trực quan hóa xu thế và mức độ tương tác với các chủ đề nóng trong ngày (xem thêm nội dung này trong Báo cáo kết quả), hoặc bản đồ không gian địa lý để thể hiện sự phân bố địa lý của người dùng và các đặc điểm nhân khẩu học liên quan."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "In this section, we explore more advanced visualization techniques such as scatterplots with variable density points, correlation heatmaps, and three-dimensional type analysis.",
+      "vi": "Trong mục này, chúng ta tìm hiểu các kỹ thuật trực quan hóa nâng cao hơn, chẳng hạn như biểu đồ phân tán với mật độ điểm biến đổi, bản đồ nhiệt tương quan và phân tích dữ liệu ba chiều.",
+      "enClean": "In this section, we explore more advanced visualization techniques such as scatterplots with variable density points, correlation heatmaps, and three-dimensional type analysis.",
+      "viClean": "Trong mục này, chúng ta tìm hiểu các kỹ thuật trực quan hóa nâng cao hơn, chẳng hạn như biểu đồ phân tán với mật độ điểm biến đổi, bản đồ nhiệt tương quan và phân tích dữ liệu ba chiều."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Scatterplots, Revisited",
+      "vi": "Xem lại biểu đồ phân tán",
+      "enClean": "Scatterplots, Revisited",
+      "viClean": "Xem lại biểu đồ phân tán"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00003\" group-by=\"s\">scatterplot</span> is a graphing method for bivariate data, which is paired data in which each value of one variable is paired with a value of a second variable, which plots <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> data for two numeric quantities, and the goal is to determine if there is a correlation or dependency between the two quantities. Scatterplots were discussed extensively in <a href=\"/books/principles-data-science/4-introduction\" aria-label=\"Go to Inferential Statistics and Regression Analysis\" data-page-slug=\"4-introduction\" data-page-uuid=\"2bf4b33e-507f-4173-9060-cae7165e8156\" data-page-fragment=\"\">Inferential Statistics and Regression Analysis</a> as a key element in correlation and regression analysis. Recall that in a scatterplot, the independent, or explanatory, quantity is labeled as the <em data-effect=\"italics\">x</em>-variable, and the dependent, or response, quantity is labeled as the <em data-effect=\"italics\">y</em>-variable.",
+      "vi": "<span data-type=\"term\" id=\"term-00003\" group-by=\"s\">Biểu đồ phân tán</span> là phương pháp biểu diễn dữ liệu hai biến, tức dữ liệu ghép cặp trong đó mỗi giá trị của một biến được ghép với một giá trị của biến thứ hai. Biểu đồ này biểu diễn dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> của hai đại lượng số, nhằm xác định xem giữa chúng có tương quan hay phụ thuộc lẫn nhau hay không. Biểu đồ phân tán đã được thảo luận kỹ trong <a href=\"/books/principles-data-science/4-introduction\" aria-label=\"Go to Inferential Statistics and Regression Analysis\" data-page-slug=\"4-introduction\" data-page-uuid=\"2bf4b33e-507f-4173-9060-cae7165e8156\" data-page-fragment=\"\">Thống kê suy diễn và phân tích hồi quy</a>, với vai trò là một yếu tố then chốt trong phân tích tương quan và phân tích hồi quy. Hãy nhớ rằng trong biểu đồ phân tán, đại lượng độc lập, hay đại lượng giải thích, được ký hiệu là biến <em data-effect=\"italics\">x</em>, còn đại lượng phụ thuộc, hay đại lượng đáp ứng, được ký hiệu là biến <em data-effect=\"italics\">y</em>.",
+      "enClean": "A scatterplot is a graphing method for bivariate data, which is paired data in which each value of one variable is paired with a value of a second variable, which plots (x,y)(x,y) data for two numeric quantities, and the goal is to determine if there is a correlation or dependency between the two quantities. Scatterplots were discussed extensively in Inferential Statistics and Regression Analysis as a key element in correlation and regression analysis. Recall that in a scatterplot, the independent, or explanatory, quantity is labeled as the x-variable, and the dependent, or response, quantity is labeled as the y-variable.",
+      "viClean": "Biểu đồ phân tán là phương pháp biểu diễn dữ liệu hai biến, tức dữ liệu ghép cặp trong đó mỗi giá trị của một biến được ghép với một giá trị của biến thứ hai. Biểu đồ này biểu diễn dữ liệu (x,y)(x,y) của hai đại lượng số, nhằm xác định xem giữa chúng có tương quan hay phụ thuộc lẫn nhau hay không. Biểu đồ phân tán đã được thảo luận kỹ trong Thống kê suy diễn và phân tích hồi quy, với vai trò là một yếu tố then chốt trong phân tích tương quan và phân tích hồi quy. Hãy nhớ rằng trong biểu đồ phân tán, đại lượng độc lập, hay đại lượng giải thích, được ký hiệu là biến x, còn đại lượng phụ thuộc, hay đại lượng đáp ứng, được ký hiệu là biến y."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "When generating scatterplots in <a href=\"/books/principles-data-science/4-introduction\" aria-label=\"Go to Inferential Statistics and Regression Analysis\" data-page-slug=\"4-introduction\" data-page-uuid=\"2bf4b33e-507f-4173-9060-cae7165e8156\" data-page-fragment=\"\">Inferential Statistics and Regression Analysis</a>, the <code data-type=\"code\"><span class=\"green-code\">plt.scatter</span>()</code> function was used, which is part of the Python <code data-type=\"code\"><span class=\"green-code\">matplotlib</span></code> library. In <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Correlation and Linear Regression Analysis</a>, an example scatterplot was generated to plot revenue vs. advertising spend for a company.",
+      "vi": "Khi tạo biểu đồ phân tán trong <a href=\"/books/principles-data-science/4-introduction\" aria-label=\"Go to Inferential Statistics and Regression Analysis\" data-page-slug=\"4-introduction\" data-page-uuid=\"2bf4b33e-507f-4173-9060-cae7165e8156\" data-page-fragment=\"\">Thống kê suy diễn và phân tích hồi quy</a>, ta đã sử dụng hàm <code data-type=\"code\"><span class=\"green-code\">plt.scatter</span>()</code>, thuộc thư viện <code data-type=\"code\"><span class=\"green-code\">matplotlib</span></code> của Python. Trong <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Phân tích tương quan và hồi quy tuyến tính</a>, một biểu đồ phân tán được tạo để biểu diễn doanh thu theo chi phí quảng cáo của một công ty.",
+      "enClean": "When generating scatterplots in Inferential Statistics and Regression Analysis, the plt.scatter() function was used, which is part of the Python matplotlib library. In Correlation and Linear Regression Analysis, an example scatterplot was generated to plot revenue vs. advertising spend for a company.",
+      "viClean": "Khi tạo biểu đồ phân tán trong Thống kê suy diễn và phân tích hồi quy, ta đã sử dụng hàm plt.scatter(), thuộc thư viện matplotlib của Python. Trong Phân tích tương quan và hồi quy tuyến tính, một biểu đồ phân tán được tạo để biểu diễn doanh thu theo chi phí quảng cáo của một công ty."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The Python code for that example is reproduced as follows:",
+      "vi": "Mã Python của ví dụ đó được trình bày lại như sau:",
+      "enClean": "The Python code for that example is reproduced as follows:",
+      "viClean": "Mã Python của ví dụ đó được trình bày lại như sau:"
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Mã Python",
+      "titleEn": "Python Code",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker <span class=\"hljs-comment\"># Define the x-data, which is the amount spent on advertising</span> x = [<span class=\"hljs-number\">49</span>, <span class=\"hljs-number\">145</span>, <span class=\"hljs-number\">57</span>, <span class=\"hljs-number\">153</span>, <span class=\"hljs-number\">92</span>, <span class=\"hljs-number\">83</span>, <span class=\"hljs-number\">117</span>, <span class=\"hljs-number\">142</span>, <span class=\"hljs-number\">69</span>, <span class=\"hljs-number\">106</span>, <span class=\"hljs-number\">109</span>, <span class=\"hljs-number\">121</span>] <span class=\"hljs-comment\"># Define the y-data, which is revenue</span> y = [<span class=\"hljs-number\">12210</span>, <span class=\"hljs-number\">17590</span>, <span class=\"hljs-number\">13215</span>, <span class=\"hljs-number\">19200</span>, <span class=\"hljs-number\">14600</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">17100</span>, <span class=\"hljs-number\">18400</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">15500</span>, <span class=\"hljs-number\">16300</span>, <span class=\"hljs-number\">17020</span>] <span class=\"hljs-comment\"># Use the scatter function to generate a time series graph</span> plt.scatter(x, y) <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Revenue versus Advertising for a Company\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Advertising $000\"</span>) plt.ylabel(<span class=\"hljs-string\">\"Revenue $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span> plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"vn\" id=\"para-00009\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00001\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/52628c105b7ff7a2689f03238d5224f2109d8276.vi.webp\" data-media-type=\"image/png\" alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\" width=\"1472\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/52628c105b7ff7a2689f03238d5224f2109d8276.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker <span class=\"hljs-comment\"># Define the x-data, which is the amount spent on advertising</span> x = [<span class=\"hljs-number\">49</span>, <span class=\"hljs-number\">145</span>, <span class=\"hljs-number\">57</span>, <span class=\"hljs-number\">153</span>, <span class=\"hljs-number\">92</span>, <span class=\"hljs-number\">83</span>, <span class=\"hljs-number\">117</span>, <span class=\"hljs-number\">142</span>, <span class=\"hljs-number\">69</span>, <span class=\"hljs-number\">106</span>, <span class=\"hljs-number\">109</span>, <span class=\"hljs-number\">121</span>] <span class=\"hljs-comment\"># Define the y-data, which is revenue</span> y = [<span class=\"hljs-number\">12210</span>, <span class=\"hljs-number\">17590</span>, <span class=\"hljs-number\">13215</span>, <span class=\"hljs-number\">19200</span>, <span class=\"hljs-number\">14600</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">17100</span>, <span class=\"hljs-number\">18400</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">15500</span>, <span class=\"hljs-number\">16300</span>, <span class=\"hljs-number\">17020</span>] <span class=\"hljs-comment\"># Use the scatter function to generate a time series graph</span> plt.scatter(x, y) <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Revenue versus Advertising for a Company\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Advertising $000\"</span>) plt.ylabel(<span class=\"hljs-string\">\"Revenue $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span> plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"eng\" id=\"para-00009\">The resulting output will look like this:</p> <div class=\"os-figure\" id=\"fig-00001\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/52628c105b7ff7a2689f03238d5224f2109d8276.jpg\" data-media-type=\"image/png\" alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\" width=\"1472\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/52628c105b7ff7a2689f03238d5224f2109d8276.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker <span class=\"hljs-comment\"># Define the x-data, which is the amount spent on advertising</span> x = [<span class=\"hljs-number\">49</span>, <span class=\"hljs-number\">145</span>, <span class=\"hljs-number\">57</span>, <span class=\"hljs-number\">153</span>, <span class=\"hljs-number\">92</span>, <span class=\"hljs-number\">83</span>, <span class=\"hljs-number\">117</span>, <span class=\"hljs-number\">142</span>, <span class=\"hljs-number\">69</span>, <span class=\"hljs-number\">106</span>, <span class=\"hljs-number\">109</span>, <span class=\"hljs-number\">121</span>] <span class=\"hljs-comment\"># Define the y-data, which is revenue</span> y = [<span class=\"hljs-number\">12210</span>, <span class=\"hljs-number\">17590</span>, <span class=\"hljs-number\">13215</span>, <span class=\"hljs-number\">19200</span>, <span class=\"hljs-number\">14600</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">17100</span>, <span class=\"hljs-number\">18400</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">15500</span>, <span class=\"hljs-number\">16300</span>, <span class=\"hljs-number\">17020</span>] <span class=\"hljs-comment\"># Use the scatter function to generate a time series graph</span> plt.scatter(x, y) <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Revenue versus Advertising for a Company\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Advertising $000\"</span>) plt.ylabel(<span class=\"hljs-string\">\"Revenue $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span> plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"eng sub-en\" id=\"para-00009\">The resulting output will look like this:</p><p class=\"vn sub-vi\" id=\"para-00009\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00001\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/52628c105b7ff7a2689f03238d5224f2109d8276.vi.webp\" data-media-type=\"image/png\" alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. There are 12 data points showing an increase from left to right.\" width=\"1472\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/52628c105b7ff7a2689f03238d5224f2109d8276.jpg\"></button></span> </figure></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The resulting output will look like this:",
+          "vi": "Kết quả đầu ra sẽ có dạng như sau:",
+          "enClean": "The resulting output will look like this:",
+          "viClean": "Kết quả đầu ra sẽ có dạng như sau:"
+        }
+      ]
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "We can augment this scatterplot by adding color to indicate the revenue level (<em data-effect=\"italics\">y</em>-value).",
+      "vi": "Ta có thể bổ sung biểu đồ phân tán này bằng cách thêm màu để biểu thị mức doanh thu (giá trị <em data-effect=\"italics\">y</em>).",
+      "enClean": "We can augment this scatterplot by adding color to indicate the revenue level (y-value).",
+      "viClean": "Ta có thể bổ sung biểu đồ phân tán này bằng cách thêm màu để biểu thị mức doanh thu (giá trị y)."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "To do this, use the <em data-effect=\"italics\">c</em> parameter in the <code data-type=\"code\"><span class=\"green-code\">plt.scatter</span></code> function to specify that the color of the points will be based on the <em data-effect=\"italics\">y</em>-value of the data point. The parameter <code data-type=\"code\"><span class=\"green-code\">cmap</span></code> allows the user to specify the color palette to be used such as “hot,” coolwarm,” etc.",
+      "vi": "Để thực hiện việc này, hãy dùng tham số <em data-effect=\"italics\">c</em> trong hàm <code data-type=\"code\"><span class=\"green-code\">plt.scatter</span></code> để quy định màu của các điểm dựa trên giá trị <em data-effect=\"italics\">y</em> của điểm dữ liệu. Tham số <code data-type=\"code\"><span class=\"green-code\">cmap</span></code> cho phép người dùng chọn bảng màu cần sử dụng, chẳng hạn như “hot”, “coolwarm”, v.v.",
+      "enClean": "To do this, use the c parameter in the plt.scatter function to specify that the color of the points will be based on the y-value of the data point. The parameter cmap allows the user to specify the color palette to be used such as “hot,” coolwarm,” etc.",
+      "viClean": "Để thực hiện việc này, hãy dùng tham số c trong hàm plt.scatter để quy định màu của các điểm dựa trên giá trị y của điểm dữ liệu. Tham số cmap cho phép người dùng chọn bảng màu cần sử dụng, chẳng hạn như “hot”, “coolwarm”, v.v."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "In addition, a color bar can be added to the scatterplot so the user can interpret the color scale.",
+      "vi": "Ngoài ra, có thể thêm thanh màu vào biểu đồ phân tán để người dùng diễn giải thang màu.",
+      "enClean": "In addition, a color bar can be added to the scatterplot so the user can interpret the color scale.",
+      "viClean": "Ngoài ra, có thể thêm thanh màu vào biểu đồ phân tán để người dùng diễn giải thang màu."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Here is a revised Python code and scatterplot that includes the color enhancement for the data points:",
+      "vi": "Dưới đây là mã Python đã chỉnh sửa và biểu đồ phân tán có bổ sung màu cho các điểm dữ liệu:",
+      "enClean": "Here is a revised Python code and scatterplot that includes the color enhancement for the data points:",
+      "viClean": "Dưới đây là mã Python đã chỉnh sửa và biểu đồ phân tán có bổ sung màu cho các điểm dữ liệu:"
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Mã Python",
+      "titleEn": "Python Code",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker <span class=\"hljs-comment\"># Define the x-data, which is the amount spent on advertising</span> x = [<span class=\"hljs-number\">49</span>, <span class=\"hljs-number\">145</span>, <span class=\"hljs-number\">57</span>, <span class=\"hljs-number\">153</span>, <span class=\"hljs-number\">92</span>, <span class=\"hljs-number\">83</span>, <span class=\"hljs-number\">117</span>, <span class=\"hljs-number\">142</span>, <span class=\"hljs-number\">69</span>, <span class=\"hljs-number\">106</span>, <span class=\"hljs-number\">109</span>, <span class=\"hljs-number\">121</span>] <span class=\"hljs-comment\"># Define the y-data, which is revenue</span> y = [<span class=\"hljs-number\">12210</span>, <span class=\"hljs-number\">17590</span>, <span class=\"hljs-number\">13215</span>, <span class=\"hljs-number\">19200</span>, <span class=\"hljs-number\">14600</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">17100</span>, <span class=\"hljs-number\">18400</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">15500</span>, <span class=\"hljs-number\">16300</span>, <span class=\"hljs-number\">17020</span>] <span class=\"hljs-comment\"># Use the scatter function to generate a scatterplot</span> <span class=\"hljs-comment\"># Specify that the color of the data point will be based on revenue (y)</span> <span class=\"hljs-comment\"># Specify the 'coolwarm' color palette</span> plt.scatter(x, y, c=y, cmap=<span class=\"hljs-string\">'coolwarm'</span>) <span class=\"hljs-comment\"># Plot a color bar so the user can interpret the color scale</span> cbar = plt.colorbar() <span class=\"hljs-comment\"># Define a function to format the color bar ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_colorbar_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the color bar ticks</span> cbar.ax.yaxis.set_major_formatter(ticker.FuncFormatter(format_colorbar_ticks)) <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Revenue versus Advertising for a Company\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Advertising $000\"</span>) plt.ylabel(<span class=\"hljs-string\">\"Revenue $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the y-axis ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span> plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"vn\" id=\"para-00014\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00002\"><figure class=\"unnumbered\" data-id=\"fig-00002\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/dc261b73b48bd097bac3404ebdc115cb97785e92.vi.webp\" data-media-type=\"image/png\" alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" width=\"1478\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/dc261b73b48bd097bac3404ebdc115cb97785e92.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker <span class=\"hljs-comment\"># Define the x-data, which is the amount spent on advertising</span> x = [<span class=\"hljs-number\">49</span>, <span class=\"hljs-number\">145</span>, <span class=\"hljs-number\">57</span>, <span class=\"hljs-number\">153</span>, <span class=\"hljs-number\">92</span>, <span class=\"hljs-number\">83</span>, <span class=\"hljs-number\">117</span>, <span class=\"hljs-number\">142</span>, <span class=\"hljs-number\">69</span>, <span class=\"hljs-number\">106</span>, <span class=\"hljs-number\">109</span>, <span class=\"hljs-number\">121</span>] <span class=\"hljs-comment\"># Define the y-data, which is revenue</span> y = [<span class=\"hljs-number\">12210</span>, <span class=\"hljs-number\">17590</span>, <span class=\"hljs-number\">13215</span>, <span class=\"hljs-number\">19200</span>, <span class=\"hljs-number\">14600</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">17100</span>, <span class=\"hljs-number\">18400</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">15500</span>, <span class=\"hljs-number\">16300</span>, <span class=\"hljs-number\">17020</span>] <span class=\"hljs-comment\"># Use the scatter function to generate a scatterplot</span> <span class=\"hljs-comment\"># Specify that the color of the data point will be based on revenue (y)</span> <span class=\"hljs-comment\"># Specify the 'coolwarm' color palette</span> plt.scatter(x, y, c=y, cmap=<span class=\"hljs-string\">'coolwarm'</span>) <span class=\"hljs-comment\"># Plot a color bar so the user can interpret the color scale</span> cbar = plt.colorbar() <span class=\"hljs-comment\"># Define a function to format the color bar ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_colorbar_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the color bar ticks</span> cbar.ax.yaxis.set_major_formatter(ticker.FuncFormatter(format_colorbar_ticks)) <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Revenue versus Advertising for a Company\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Advertising $000\"</span>) plt.ylabel(<span class=\"hljs-string\">\"Revenue $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the y-axis ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span> plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"eng\" id=\"para-00014\">The resulting output will look like this:</p> <div class=\"os-figure\" id=\"fig-00002\"><figure class=\"unnumbered\" data-id=\"fig-00002\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/dc261b73b48bd097bac3404ebdc115cb97785e92.jpg\" data-media-type=\"image/png\" alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" width=\"1478\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/dc261b73b48bd097bac3404ebdc115cb97785e92.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker <span class=\"hljs-comment\"># Define the x-data, which is the amount spent on advertising</span> x = [<span class=\"hljs-number\">49</span>, <span class=\"hljs-number\">145</span>, <span class=\"hljs-number\">57</span>, <span class=\"hljs-number\">153</span>, <span class=\"hljs-number\">92</span>, <span class=\"hljs-number\">83</span>, <span class=\"hljs-number\">117</span>, <span class=\"hljs-number\">142</span>, <span class=\"hljs-number\">69</span>, <span class=\"hljs-number\">106</span>, <span class=\"hljs-number\">109</span>, <span class=\"hljs-number\">121</span>] <span class=\"hljs-comment\"># Define the y-data, which is revenue</span> y = [<span class=\"hljs-number\">12210</span>, <span class=\"hljs-number\">17590</span>, <span class=\"hljs-number\">13215</span>, <span class=\"hljs-number\">19200</span>, <span class=\"hljs-number\">14600</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">17100</span>, <span class=\"hljs-number\">18400</span>, <span class=\"hljs-number\">14100</span>, <span class=\"hljs-number\">15500</span>, <span class=\"hljs-number\">16300</span>, <span class=\"hljs-number\">17020</span>] <span class=\"hljs-comment\"># Use the scatter function to generate a scatterplot</span> <span class=\"hljs-comment\"># Specify that the color of the data point will be based on revenue (y)</span> <span class=\"hljs-comment\"># Specify the 'coolwarm' color palette</span> plt.scatter(x, y, c=y, cmap=<span class=\"hljs-string\">'coolwarm'</span>) <span class=\"hljs-comment\"># Plot a color bar so the user can interpret the color scale</span> cbar = plt.colorbar() <span class=\"hljs-comment\"># Define a function to format the color bar ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_colorbar_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the color bar ticks</span> cbar.ax.yaxis.set_major_formatter(ticker.FuncFormatter(format_colorbar_ticks)) <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Revenue versus Advertising for a Company\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Advertising $000\"</span>) plt.ylabel(<span class=\"hljs-string\">\"Revenue $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the y-axis ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span> plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"eng sub-en\" id=\"para-00014\">The resulting output will look like this:</p><p class=\"vn sub-vi\" id=\"para-00014\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00002\"><figure class=\"unnumbered\" data-id=\"fig-00002\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/dc261b73b48bd097bac3404ebdc115cb97785e92.vi.webp\" data-media-type=\"image/png\" alt=\"A scatterplot labeled revenue versus advertising for a company. The X axis is labeled Advertising $000 and ranges from 60 to 140. The Y axis is labeled Revenue $000 and ranges from 12,000 to 19,000. A color key with blue (13,000) as the lowest value and red (19,000) as the highest value runs along the right side of the graph. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" width=\"1478\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/dc261b73b48bd097bac3404ebdc115cb97785e92.jpg\"></button></span> </figure></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The resulting output will look like this:",
+          "vi": "Kết quả đầu ra sẽ có dạng như sau:",
+          "enClean": "The resulting output will look like this:",
+          "viClean": "Kết quả đầu ra sẽ có dạng như sau:"
+        }
+      ]
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "A typical application for this capability is to plot the color of the datapoint on a scatterplot based on the value of a third variable. For example, a real estate professional may be interested in the correlation between home price, square footage of the home, and location in terms of distance in miles from the center of a city. The scatterplot can be created based on <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> data, where <em data-effect=\"italics\">x</em> is the square footage of the home, <em data-effect=\"italics\">y</em> is the price of the home, and <em data-effect=\"italics\">z</em> is the distance from center of the city, represented by the color of the point.",
+      "vi": "Một ứng dụng điển hình của khả năng này là biểu diễn màu của điểm dữ liệu trên biểu đồ phân tán dựa trên giá trị của biến thứ ba. Chẳng hạn, một chuyên gia bất động sản có thể quan tâm đến mối tương quan giữa giá nhà, diện tích nhà và vị trí, xét theo khoảng cách tính bằng dặm (1 dặm ≈ 1,61 km) từ trung tâm thành phố. Có thể tạo biểu đồ phân tán dựa trên dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math>, trong đó <em data-effect=\"italics\">x</em> là diện tích nhà, <em data-effect=\"italics\">y</em> là giá nhà và <em data-effect=\"italics\">z</em> là khoảng cách đến trung tâm thành phố, được biểu thị bằng màu của điểm.",
+      "enClean": "A typical application for this capability is to plot the color of the datapoint on a scatterplot based on the value of a third variable. For example, a real estate professional may be interested in the correlation between home price, square footage of the home, and location in terms of distance in miles from the center of a city. The scatterplot can be created based on (x,y)(x,y) data, where x is the square footage of the home, y is the price of the home, and z is the distance from center of the city, represented by the color of the point.",
+      "viClean": "Một ứng dụng điển hình của khả năng này là biểu diễn màu của điểm dữ liệu trên biểu đồ phân tán dựa trên giá trị của biến thứ ba. Chẳng hạn, một chuyên gia bất động sản có thể quan tâm đến mối tương quan giữa giá nhà, diện tích nhà và vị trí, xét theo khoảng cách tính bằng dặm (1 dặm ≈ 1,61 km) từ trung tâm thành phố. Có thể tạo biểu đồ phân tán dựa trên dữ liệu (x,y)(x,y), trong đó x là diện tích nhà, y là giá nhà và z là khoảng cách đến trung tâm thành phố, được biểu thị bằng màu của điểm."
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Mã Python",
+      "titleEn": "Python Code",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-comment\"># import the matplotlib library</span> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-comment\"># define the x-data, which is square footage of a home</span> x = [<span class=\"hljs-number\">2100</span>, <span class=\"hljs-number\">2378</span>, <span class=\"hljs-number\">1983</span>, <span class=\"hljs-number\">1422</span>, <span class=\"hljs-number\">2764</span>, <span class=\"hljs-number\">1901</span>, <span class=\"hljs-number\">1198</span>, <span class=\"hljs-number\">1785</span>, <span class=\"hljs-number\">1556</span>, <span class=\"hljs-number\">2931</span>, <span class=\"hljs-number\">3071</span>, <span class=\"hljs-number\">1688</span>] <span class=\"hljs-comment\"># define the y-data, which is the corresponding home price in 000</span> y = [<span class=\"hljs-number\">390</span>, <span class=\"hljs-number\">427</span>, <span class=\"hljs-number\">350</span>, <span class=\"hljs-number\">285</span>, <span class=\"hljs-number\">479</span>, <span class=\"hljs-number\">299</span>, <span class=\"hljs-number\">250</span>, <span class=\"hljs-number\">310</span>, <span class=\"hljs-number\">290</span>, <span class=\"hljs-number\">495</span>, <span class=\"hljs-number\">515</span>, <span class=\"hljs-number\">284</span>] <span class=\"hljs-comment\"># define the z-data, which is the corresponding distance from city center</span> z = [<span class=\"hljs-number\">4.8</span>, <span class=\"hljs-number\">0.5</span>, <span class=\"hljs-number\">0.9</span>, <span class=\"hljs-number\">1.5</span>, <span class=\"hljs-number\">0.8</span>, <span class=\"hljs-number\">4.2</span>, <span class=\"hljs-number\">3.1</span>, <span class=\"hljs-number\">0.1</span>, <span class=\"hljs-number\">2.2</span>, <span class=\"hljs-number\">1.5</span>, <span class=\"hljs-number\">4.1</span>, <span class=\"hljs-number\">0.7</span>] <span class=\"hljs-comment\"># use the scatter function to generate a time series graph</span> <span class=\"hljs-comment\"># specify that the color of the data point will be based on revenue (y)</span> <span class=\"hljs-comment\"># specify the hot color palette</span> plt.scatter(x, y, c = z, cmap=<span class=\"hljs-string\">'hot'</span>) <span class=\"hljs-comment\"># also plot a color bar so user can interpret the color scale</span> plt.colorbar() <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Home Price versus Square Footage (Color = Miles from Center City)\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Square Footage\"</span>) plt.ylabel (<span class=\"hljs-string\">\"Home Price $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the x-axis</span> plt.gca().xaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) </pre> <p class=\"vn\" id=\"para-00016\">Kết quả đầu ra sẽ trông như sau:</p> <div class=\"os-figure\" id=\"fig-00003\"><figure class=\"unnumbered\" data-id=\"fig-00003\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/e1b6a7a8e8f22688bfb195df581163137c8aeb92.vi.webp\" data-media-type=\"image/png\" alt=\"A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" width=\"1448\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/e1b6a7a8e8f22688bfb195df581163137c8aeb92.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-comment\"># import the matplotlib library</span> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-comment\"># define the x-data, which is square footage of a home</span> x = [<span class=\"hljs-number\">2100</span>, <span class=\"hljs-number\">2378</span>, <span class=\"hljs-number\">1983</span>, <span class=\"hljs-number\">1422</span>, <span class=\"hljs-number\">2764</span>, <span class=\"hljs-number\">1901</span>, <span class=\"hljs-number\">1198</span>, <span class=\"hljs-number\">1785</span>, <span class=\"hljs-number\">1556</span>, <span class=\"hljs-number\">2931</span>, <span class=\"hljs-number\">3071</span>, <span class=\"hljs-number\">1688</span>] <span class=\"hljs-comment\"># define the y-data, which is the corresponding home price in 000</span> y = [<span class=\"hljs-number\">390</span>, <span class=\"hljs-number\">427</span>, <span class=\"hljs-number\">350</span>, <span class=\"hljs-number\">285</span>, <span class=\"hljs-number\">479</span>, <span class=\"hljs-number\">299</span>, <span class=\"hljs-number\">250</span>, <span class=\"hljs-number\">310</span>, <span class=\"hljs-number\">290</span>, <span class=\"hljs-number\">495</span>, <span class=\"hljs-number\">515</span>, <span class=\"hljs-number\">284</span>] <span class=\"hljs-comment\"># define the z-data, which is the corresponding distance from city center</span> z = [<span class=\"hljs-number\">4.8</span>, <span class=\"hljs-number\">0.5</span>, <span class=\"hljs-number\">0.9</span>, <span class=\"hljs-number\">1.5</span>, <span class=\"hljs-number\">0.8</span>, <span class=\"hljs-number\">4.2</span>, <span class=\"hljs-number\">3.1</span>, <span class=\"hljs-number\">0.1</span>, <span class=\"hljs-number\">2.2</span>, <span class=\"hljs-number\">1.5</span>, <span class=\"hljs-number\">4.1</span>, <span class=\"hljs-number\">0.7</span>] <span class=\"hljs-comment\"># use the scatter function to generate a time series graph</span> <span class=\"hljs-comment\"># specify that the color of the data point will be based on revenue (y)</span> <span class=\"hljs-comment\"># specify the hot color palette</span> plt.scatter(x, y, c = z, cmap=<span class=\"hljs-string\">'hot'</span>) <span class=\"hljs-comment\"># also plot a color bar so user can interpret the color scale</span> plt.colorbar() <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Home Price versus Square Footage (Color = Miles from Center City)\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Square Footage\"</span>) plt.ylabel (<span class=\"hljs-string\">\"Home Price $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the x-axis</span> plt.gca().xaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) </pre> <p class=\"eng\" id=\"para-00016\">The resulting output will look like this:</p> <div class=\"os-figure\" id=\"fig-00003\"><figure class=\"unnumbered\" data-id=\"fig-00003\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/e1b6a7a8e8f22688bfb195df581163137c8aeb92.jpg\" data-media-type=\"image/png\" alt=\"A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" width=\"1448\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/e1b6a7a8e8f22688bfb195df581163137c8aeb92.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-comment\"># import the matplotlib library</span> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-comment\"># define the x-data, which is square footage of a home</span> x = [<span class=\"hljs-number\">2100</span>, <span class=\"hljs-number\">2378</span>, <span class=\"hljs-number\">1983</span>, <span class=\"hljs-number\">1422</span>, <span class=\"hljs-number\">2764</span>, <span class=\"hljs-number\">1901</span>, <span class=\"hljs-number\">1198</span>, <span class=\"hljs-number\">1785</span>, <span class=\"hljs-number\">1556</span>, <span class=\"hljs-number\">2931</span>, <span class=\"hljs-number\">3071</span>, <span class=\"hljs-number\">1688</span>] <span class=\"hljs-comment\"># define the y-data, which is the corresponding home price in 000</span> y = [<span class=\"hljs-number\">390</span>, <span class=\"hljs-number\">427</span>, <span class=\"hljs-number\">350</span>, <span class=\"hljs-number\">285</span>, <span class=\"hljs-number\">479</span>, <span class=\"hljs-number\">299</span>, <span class=\"hljs-number\">250</span>, <span class=\"hljs-number\">310</span>, <span class=\"hljs-number\">290</span>, <span class=\"hljs-number\">495</span>, <span class=\"hljs-number\">515</span>, <span class=\"hljs-number\">284</span>] <span class=\"hljs-comment\"># define the z-data, which is the corresponding distance from city center</span> z = [<span class=\"hljs-number\">4.8</span>, <span class=\"hljs-number\">0.5</span>, <span class=\"hljs-number\">0.9</span>, <span class=\"hljs-number\">1.5</span>, <span class=\"hljs-number\">0.8</span>, <span class=\"hljs-number\">4.2</span>, <span class=\"hljs-number\">3.1</span>, <span class=\"hljs-number\">0.1</span>, <span class=\"hljs-number\">2.2</span>, <span class=\"hljs-number\">1.5</span>, <span class=\"hljs-number\">4.1</span>, <span class=\"hljs-number\">0.7</span>] <span class=\"hljs-comment\"># use the scatter function to generate a time series graph</span> <span class=\"hljs-comment\"># specify that the color of the data point will be based on revenue (y)</span> <span class=\"hljs-comment\"># specify the hot color palette</span> plt.scatter(x, y, c = z, cmap=<span class=\"hljs-string\">'hot'</span>) <span class=\"hljs-comment\"># also plot a color bar so user can interpret the color scale</span> plt.colorbar() <span class=\"hljs-comment\"># Add a title using the title function</span> plt.title(<span class=\"hljs-string\">\"Home Price versus Square Footage (Color = Miles from Center City)\"</span>) <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span> plt.xlabel(<span class=\"hljs-string\">\"Square Footage\"</span>) plt.ylabel (<span class=\"hljs-string\">\"Home Price $000\"</span>) <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span> <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span> &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span> <span class=\"hljs-comment\"># Apply the custom formatter to the x-axis</span> plt.gca().xaxis.set_major_formatter(ticker.FuncFormatter(format_ticks)) </pre> <p class=\"eng sub-en\" id=\"para-00016\">The resulting output will look like this:</p><p class=\"vn sub-vi\" id=\"para-00016\">Kết quả đầu ra sẽ trông như sau:</p> <div class=\"os-figure\" id=\"fig-00003\"><figure class=\"unnumbered\" data-id=\"fig-00003\"> <span data-type=\"media\" data-alt=\"A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\"><button type=\"button\" aria-label=\"Click to enlarge image of A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/e1b6a7a8e8f22688bfb195df581163137c8aeb92.vi.webp\" data-media-type=\"image/png\" alt=\"A scatterplot labeled home prices versus square footage (color = miles from city center). The X axis is labeled square footage and ranges from 1,250 to 3,000. The Y axis is labeled home price $000 and ranges from 250 to 500. A color key with red (1) as the lowest value and yellow (4) as the highest value runs along the right side of the graph representing miles from city center. There are 12 data points showing an increase from left to right with the colors aligning with the key.\" width=\"1448\" height=\"1125\" loading=\"lazy\" data-original-src=\"../assets/e1b6a7a8e8f22688bfb195df581163137c8aeb92.jpg\"></button></span> </figure></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The resulting output will look like this:",
+          "vi": "Kết quả đầu ra sẽ trông như sau:",
+          "enClean": "The resulting output will look like this:",
+          "viClean": "Kết quả đầu ra sẽ trông như sau:"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Correlation Heatmaps",
+      "vi": "Bản đồ nhiệt tương quan",
+      "enClean": "Correlation Heatmaps",
+      "viClean": "Bản đồ nhiệt tương quan"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Recall from <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Correlation and Linear Regression Analysis</a> that <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"c\">correlation analysis</span> is used to determine if one quantity is related to or correlates with another quantity. For example, you know that the value of a car is correlated with the age of the car where, in general, the older the car, the less its value. A numeric correlation coefficient (<em data-effect=\"italics\">r</em>) was calculated that provided information on both the strength and direction of the correlation.",
+      "vi": "Như đã nhắc đến trong <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Phân tích tương quan và hồi quy tuyến tính</a>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"c\">phân tích tương quan</span> được dùng để xác định xem đại lượng này có liên quan hoặc tương quan với đại lượng khác hay không. Ví dụ, giá trị của một chiếc ô tô tương quan với tuổi của chiếc xe; nhìn chung, xe càng cũ thì giá trị càng thấp. Hệ số tương quan dạng số (<em data-effect=\"italics\">r</em>) được tính toán để cung cấp thông tin về cả độ mạnh và chiều của mối tương quan.",
+      "enClean": "Recall from Correlation and Linear Regression Analysis that correlation analysis is used to determine if one quantity is related to or correlates with another quantity. For example, you know that the value of a car is correlated with the age of the car where, in general, the older the car, the less its value. A numeric correlation coefficient (r) was calculated that provided information on both the strength and direction of the correlation.",
+      "viClean": "Như đã nhắc đến trong Phân tích tương quan và hồi quy tuyến tính, phân tích tương quan được dùng để xác định xem đại lượng này có liên quan hoặc tương quan với đại lượng khác hay không. Ví dụ, giá trị của một chiếc ô tô tương quan với tuổi của chiếc xe; nhìn chung, xe càng cũ thì giá trị càng thấp. Hệ số tương quan dạng số (r) được tính toán để cung cấp thông tin về cả độ mạnh và chiều của mối tương quan."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">value</em> of <em data-effect=\"italics\">r</em> gives us this information:",
+      "vi": "<em data-effect=\"italics\">Giá trị</em> của <em data-effect=\"italics\">r</em> cung cấp cho ta thông tin sau:",
+      "enClean": "The value of r gives us this information:",
+      "viClean": "Giá trị của r cung cấp cho ta thông tin sau:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Giá trị của <em data-effect=\"italics\">r</em> luôn nằm trong khoảng từ <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> đến <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>. Độ lớn của hệ số tương quan <em data-effect=\"italics\">r</em> cho biết độ mạnh của mối quan hệ tuyến tính giữa hai biến. Các giá trị <em data-effect=\"italics\">r</em> gần <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> hoặc <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math> cho thấy mối quan hệ tuyến tính mạnh hơn. Các giá trị <em data-effect=\"italics\">r</em> gần 0 cho thấy tương quan yếu.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">The value of <em data-effect=\"italics\">r</em> is always between <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>. The size of the correlation <em data-effect=\"italics\">r</em> indicates the strength of the linear relationship between the two variables. Values of <em data-effect=\"italics\">r</em> close to <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> or to <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math> indicate a stronger linear relationship. Values of <em data-effect=\"italics\">r</em> close to zero indicate weak correlation.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The value of <em data-effect=\"italics\">r</em> is always between <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>. The size of the correlation <em data-effect=\"italics\">r</em> indicates the strength of the linear relationship between the two variables. Values of <em data-effect=\"italics\">r</em> close to <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> or to <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math> indicate a stronger linear relationship. Values of <em data-effect=\"italics\">r</em> close to zero indicate weak correlation.</li><li class=\"vn sub-vi\">Giá trị của <em data-effect=\"italics\">r</em> luôn nằm trong khoảng từ <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> đến <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>. Độ lớn của hệ số tương quan <em data-effect=\"italics\">r</em> cho biết độ mạnh của mối quan hệ tuyến tính giữa hai biến. Các giá trị <em data-effect=\"italics\">r</em> gần <math display=\"inline\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>−</mo><mn>1</mn></annotation-xml></semantics></math> hoặc <math display=\"inline\"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mo>+</mo><mn>1</mn></annotation-xml></semantics></math> cho thấy mối quan hệ tuyến tính mạnh hơn. Các giá trị <em data-effect=\"italics\">r</em> gần 0 cho thấy tương quan yếu.</li> </ul>",
+      "items": [
+        {
+          "en": "The value of r is always between −1−1 and +1+1. The size of the correlation r indicates the strength of the linear relationship between the two variables. Values of r close to −1−1 or to +1+1 indicate a stronger linear relationship. Values of r close to zero indicate weak correlation.",
+          "vi": "Giá trị của r luôn nằm trong khoảng từ −1−1 đến +1+1. Độ lớn của hệ số tương quan r cho biết độ mạnh của mối quan hệ tuyến tính giữa hai biến. Các giá trị r gần −1−1 hoặc +1+1 cho thấy mối quan hệ tuyến tính mạnh hơn. Các giá trị r gần 0 cho thấy tương quan yếu."
+        }
+      ]
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">sign</em> of <em data-effect=\"italics\">r</em> gives us this information:",
+      "vi": "<em data-effect=\"italics\">Dấu</em> của <em data-effect=\"italics\">r</em> cung cấp cho ta thông tin sau:",
+      "enClean": "The sign of r gives us this information:",
+      "viClean": "Dấu của r cung cấp cho ta thông tin sau:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Giá trị dương của <em data-effect=\"italics\">r</em> nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng tăng; khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y</em> có xu hướng giảm (<em data-effect=\"italics\">tương quan dương</em>).</li> <li class=\"vn\">Giá trị âm của <em data-effect=\"italics\">r</em> nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng giảm; khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y </em>có xu hướng tăng (<em data-effect=\"italics\">tương quan âm</em>).</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">A positive value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to increase, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to decrease (<em data-effect=\"italics\">positive correlation</em>).</li> <li class=\"eng\">A negative value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to decrease, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y </em>tends to increase (<em data-effect=\"italics\">negative correlation</em>).</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">A positive value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to increase, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to decrease (<em data-effect=\"italics\">positive correlation</em>).</li><li class=\"vn sub-vi\">Giá trị dương của <em data-effect=\"italics\">r</em> nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng tăng; khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y</em> có xu hướng giảm (<em data-effect=\"italics\">tương quan dương</em>).</li> <li class=\"eng sub-en\">A negative value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to decrease, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y </em>tends to increase (<em data-effect=\"italics\">negative correlation</em>).</li><li class=\"vn sub-vi\">Giá trị âm của <em data-effect=\"italics\">r</em> nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng giảm; khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y </em>có xu hướng tăng (<em data-effect=\"italics\">tương quan âm</em>).</li> </ul>",
+      "items": [
+        {
+          "en": "A positive value of r means that when x increases, y tends to increase, and when x decreases, y tends to decrease (positive correlation).",
+          "vi": "Giá trị dương của r nghĩa là khi x tăng, y có xu hướng tăng; khi x giảm, y có xu hướng giảm (tương quan dương)."
+        },
+        {
+          "en": "A negative value of r means that when x increases, y tends to decrease, and when x decreases, y tends to increase (negative correlation).",
+          "vi": "Giá trị âm của r nghĩa là khi x tăng, y có xu hướng giảm; khi x giảm, y có xu hướng tăng (tương quan âm)."
+        }
+      ]
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Data scientists often collect data on more than two variables and then are interested in the various correlations between the variables. Of particular interest are those pairs of variables with stronger correlations. A convenient way to visualize this data is with a <span data-type=\"term\" id=\"term-00005\" group-by=\"c\">correlation heatmap</span>,<strong> </strong>which assigns a color palette to the various values of the correlation coefficient for the two variables.",
+      "vi": "Các nhà khoa học dữ liệu thường thu thập dữ liệu về nhiều hơn hai biến, rồi quan tâm đến các mối tương quan khác nhau giữa những biến đó. Đặc biệt, họ chú ý đến các cặp biến có tương quan mạnh. Một cách thuận tiện để trực quan hóa dữ liệu này là dùng <span data-type=\"term\" id=\"term-00005\" group-by=\"c\">bản đồ nhiệt tương quan</span>,<strong> </strong>trong đó gán một bảng màu cho các giá trị khác nhau của hệ số tương quan giữa hai biến.",
+      "enClean": "Data scientists often collect data on more than two variables and then are interested in the various correlations between the variables. Of particular interest are those pairs of variables with stronger correlations. A convenient way to visualize this data is with a correlation heatmap, which assigns a color palette to the various values of the correlation coefficient for the two variables.",
+      "viClean": "Các nhà khoa học dữ liệu thường thu thập dữ liệu về nhiều hơn hai biến, rồi quan tâm đến các mối tương quan khác nhau giữa những biến đó. Đặc biệt, họ chú ý đến các cặp biến có tương quan mạnh. Một cách thuận tiện để trực quan hóa dữ liệu này là dùng bản đồ nhiệt tương quan, trong đó gán một bảng màu cho các giá trị khác nhau của hệ số tương quan giữa hai biến."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "Python provides a mechanism to calculate a correlation matrix, which shows the value of <em data-effect=\"italics\">r</em> for each pair of variables in a dataset using the <code data-type=\"code\"><span class=\"green-code\">corr</span>()</code>. This correlation matrix is typically used by researchers to identify those variables having stronger correlations. A correlation heatmap is a visual representation of the correlation matrix that implements color coding to visualize those variables with stronger correlations and those variables with weaker correlations.",
+      "vi": "Python cung cấp cơ chế tính toán ma trận tương quan, thể hiện giá trị <em data-effect=\"italics\">r</em> của từng cặp biến trong một tập dữ liệu bằng hàm <code data-type=\"code\"><span class=\"green-code\">corr</span>()</code>. Các nhà nghiên cứu thường dùng ma trận tương quan này để xác định những biến có tương quan mạnh. Bản đồ nhiệt tương quan là cách biểu diễn trực quan ma trận tương quan, sử dụng mã màu để thể hiện những biến có tương quan mạnh và những biến có tương quan yếu.",
+      "enClean": "Python provides a mechanism to calculate a correlation matrix, which shows the value of r for each pair of variables in a dataset using the corr(). This correlation matrix is typically used by researchers to identify those variables having stronger correlations. A correlation heatmap is a visual representation of the correlation matrix that implements color coding to visualize those variables with stronger correlations and those variables with weaker correlations.",
+      "viClean": "Python cung cấp cơ chế tính toán ma trận tương quan, thể hiện giá trị r của từng cặp biến trong một tập dữ liệu bằng hàm corr(). Các nhà nghiên cứu thường dùng ma trận tương quan này để xác định những biến có tương quan mạnh. Bản đồ nhiệt tương quan là cách biểu diễn trực quan ma trận tương quan, sử dụng mã màu để thể hiện những biến có tương quan mạnh và những biến có tương quan yếu."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "Typically, darker colors are used to indicate variables with higher correlations and lighter colors are used to indicate variables with weaker correlations.",
+      "vi": "Thông thường, các màu tối hơn biểu thị những biến có tương quan cao hơn, còn các màu sáng hơn biểu thị những biến có tương quan yếu hơn.",
+      "enClean": "Typically, darker colors are used to indicate variables with higher correlations and lighter colors are used to indicate variables with weaker correlations.",
+      "viClean": "Thông thường, các màu tối hơn biểu thị những biến có tương quan cao hơn, còn các màu sáng hơn biểu thị những biến có tương quan yếu hơn."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "As an example of a correlation heatmap, we can use an available dataset from the Seaborn library related to car crash data found here at the <a href=\"https://openstax.org/r/seabornblob\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to car crashes dataset\">car crashes dataset</a>; the fields in the dataset are shown in <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 9.5\">Table 9.5</a>.",
+      "vi": "Làm ví dụ về bản đồ nhiệt tương quan, ta có thể sử dụng một tập dữ liệu có sẵn trong thư viện Seaborn về các vụ tai nạn ô tô, có tại <a href=\"https://openstax.org/r/seabornblob\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to car crashes dataset\">tập dữ liệu về các vụ tai nạn ô tô</a>; các trường trong tập dữ liệu được trình bày trong <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 9.5\">Bảng 9.5</a>.",
+      "enClean": "As an example of a correlation heatmap, we can use an available dataset from the Seaborn library related to car crash data found here at the car crashes dataset; the fields in the dataset are shown in Table 9.5.",
+      "viClean": "Làm ví dụ về bản đồ nhiệt tương quan, ta có thể sử dụng một tập dữ liệu có sẵn trong thư viện Seaborn về các vụ tai nạn ô tô, có tại tập dữ liệu về các vụ tai nạn ô tô; các trường trong tập dữ liệu được trình bày trong Bảng 9.5."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "9.5",
+      "numberVi": "Bảng 9.5",
+      "numberEn": "Table 9.5",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Các trường và mô tả của tập dữ liệu “Car_Crashes” từ thư viện Seaborn",
+      "captionEn": "Fields and Descriptions for the “Car_Crashes” Dataset from the Seaborn Library",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,3\"><colgroup><col data-width=\"1*\"><col data-width=\"3*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Tên trường</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Mô tả trường</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">abbrev</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tên viết tắt của tiểu bang</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">total</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tổng số vụ tai nạn ô tô được báo cáo tại tiểu bang</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">speeding</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tỷ lệ phần trăm các vụ tai nạn ô tô có tốc độ cao là yếu tố góp phần gây ra</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">alcohol</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tỷ lệ phần trăm các vụ tai nạn ô tô có liên quan đến rượu</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">not_distracted</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe không bị phân tâm</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">no_previous</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe chưa từng gặp tai nạn trước đó</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">ins_premium</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Phí bảo hiểm trên mỗi phương tiện được bảo hiểm</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">ins_losses</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Tổn thất bảo hiểm phát sinh trên mỗi phương tiện được bảo hiểm</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,3\"><colgroup><col data-width=\"1*\"><col data-width=\"3*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Field Name</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Field Description</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">abbrev</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Abbreviation of the state name</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">total</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Total number of car crashes reported in the state</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">speeding</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Percentage of car crashes in which speeding was a contributing factor</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">alcohol</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Percentage of car crashes in which alcohol was involved</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">not_distracted</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Percentage of car crashes where the driver was not distracted</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">no_previous</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Percentage of car crashes where the driver had no previous accidents</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">ins_premium</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Insurance premium per insured vehicle</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">ins_losses</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Insurance losses incurred per insured vehicle</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,3\"><colgroup><col data-width=\"1*\"><col data-width=\"3*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Tên trường</strong></div><div class=\"th-en\"><strong>Field Name</strong></div></th> <th><div class=\"th-vi\"><strong>Mô tả trường</strong></div><div class=\"th-en\"><strong>Field Description</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">abbrev</div><div class=\"cell-en\">abbrev</div></td> <td><div class=\"cell-vi\">Tên viết tắt của tiểu bang</div><div class=\"cell-en\">Abbreviation of the state name</div></td> </tr> <tr> <td><div class=\"cell-vi\">total</div><div class=\"cell-en\">total</div></td> <td><div class=\"cell-vi\">Tổng số vụ tai nạn ô tô được báo cáo tại tiểu bang</div><div class=\"cell-en\">Total number of car crashes reported in the state</div></td> </tr> <tr> <td><div class=\"cell-vi\">speeding</div><div class=\"cell-en\">speeding</div></td> <td><div class=\"cell-vi\">Tỷ lệ phần trăm các vụ tai nạn ô tô có tốc độ cao là yếu tố góp phần gây ra</div><div class=\"cell-en\">Percentage of car crashes in which speeding was a contributing factor</div></td> </tr> <tr> <td><div class=\"cell-vi\">alcohol</div><div class=\"cell-en\">alcohol</div></td> <td><div class=\"cell-vi\">Tỷ lệ phần trăm các vụ tai nạn ô tô có liên quan đến rượu</div><div class=\"cell-en\">Percentage of car crashes in which alcohol was involved</div></td> </tr> <tr> <td><div class=\"cell-vi\">not_distracted</div><div class=\"cell-en\">not_distracted</div></td> <td><div class=\"cell-vi\">Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe không bị phân tâm</div><div class=\"cell-en\">Percentage of car crashes where the driver was not distracted</div></td> </tr> <tr> <td><div class=\"cell-vi\">no_previous</div><div class=\"cell-en\">no_previous</div></td> <td><div class=\"cell-vi\">Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe chưa từng gặp tai nạn trước đó</div><div class=\"cell-en\">Percentage of car crashes where the driver had no previous accidents</div></td> </tr> <tr> <td><div class=\"cell-vi\">ins_premium</div><div class=\"cell-en\">ins_premium</div></td> <td><div class=\"cell-vi\">Phí bảo hiểm trên mỗi phương tiện được bảo hiểm</div><div class=\"cell-en\">Insurance premium per insured vehicle</div></td> </tr> <tr> <td><div class=\"cell-vi\">ins_losses</div><div class=\"cell-en\">ins_losses</div></td> <td><div class=\"cell-vi\">Tổn thất bảo hiểm phát sinh trên mỗi phương tiện được bảo hiểm</div><div class=\"cell-en\">Insurance losses incurred per insured vehicle</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Field Name",
+          "vi": "Tên trường",
+          "enHtml": "<strong>Field Name</strong>",
+          "viHtml": "<strong>Tên trường</strong>"
+        },
+        {
+          "en": "Field Description",
+          "vi": "Mô tả trường",
+          "enHtml": "<strong>Field Description</strong>",
+          "viHtml": "<strong>Mô tả trường</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "abbrev",
+            "vi": "abbrev",
+            "enHtml": "abbrev",
+            "viHtml": "abbrev"
+          },
+          {
+            "en": "Abbreviation of the state name",
+            "vi": "Tên viết tắt của tiểu bang",
+            "enHtml": "Abbreviation of the state name",
+            "viHtml": "Tên viết tắt của tiểu bang"
+          }
+        ],
+        [
+          {
+            "en": "total",
+            "vi": "total",
+            "enHtml": "total",
+            "viHtml": "total"
+          },
+          {
+            "en": "Total number of car crashes reported in the state",
+            "vi": "Tổng số vụ tai nạn ô tô được báo cáo tại tiểu bang",
+            "enHtml": "Total number of car crashes reported in the state",
+            "viHtml": "Tổng số vụ tai nạn ô tô được báo cáo tại tiểu bang"
+          }
+        ],
+        [
+          {
+            "en": "speeding",
+            "vi": "speeding",
+            "enHtml": "speeding",
+            "viHtml": "speeding"
+          },
+          {
+            "en": "Percentage of car crashes in which speeding was a contributing factor",
+            "vi": "Tỷ lệ phần trăm các vụ tai nạn ô tô có tốc độ cao là yếu tố góp phần gây ra",
+            "enHtml": "Percentage of car crashes in which speeding was a contributing factor",
+            "viHtml": "Tỷ lệ phần trăm các vụ tai nạn ô tô có tốc độ cao là yếu tố góp phần gây ra"
+          }
+        ],
+        [
+          {
+            "en": "alcohol",
+            "vi": "alcohol",
+            "enHtml": "alcohol",
+            "viHtml": "alcohol"
+          },
+          {
+            "en": "Percentage of car crashes in which alcohol was involved",
+            "vi": "Tỷ lệ phần trăm các vụ tai nạn ô tô có liên quan đến rượu",
+            "enHtml": "Percentage of car crashes in which alcohol was involved",
+            "viHtml": "Tỷ lệ phần trăm các vụ tai nạn ô tô có liên quan đến rượu"
+          }
+        ],
+        [
+          {
+            "en": "not_distracted",
+            "vi": "not_distracted",
+            "enHtml": "not_distracted",
+            "viHtml": "not_distracted"
+          },
+          {
+            "en": "Percentage of car crashes where the driver was not distracted",
+            "vi": "Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe không bị phân tâm",
+            "enHtml": "Percentage of car crashes where the driver was not distracted",
+            "viHtml": "Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe không bị phân tâm"
+          }
+        ],
+        [
+          {
+            "en": "no_previous",
+            "vi": "no_previous",
+            "enHtml": "no_previous",
+            "viHtml": "no_previous"
+          },
+          {
+            "en": "Percentage of car crashes where the driver had no previous accidents",
+            "vi": "Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe chưa từng gặp tai nạn trước đó",
+            "enHtml": "Percentage of car crashes where the driver had no previous accidents",
+            "viHtml": "Tỷ lệ phần trăm các vụ tai nạn ô tô mà người lái xe chưa từng gặp tai nạn trước đó"
+          }
+        ],
+        [
+          {
+            "en": "ins_premium",
+            "vi": "ins_premium",
+            "enHtml": "ins_premium",
+            "viHtml": "ins_premium"
+          },
+          {
+            "en": "Insurance premium per insured vehicle",
+            "vi": "Phí bảo hiểm trên mỗi phương tiện được bảo hiểm",
+            "enHtml": "Insurance premium per insured vehicle",
+            "viHtml": "Phí bảo hiểm trên mỗi phương tiện được bảo hiểm"
+          }
+        ],
+        [
+          {
+            "en": "ins_losses",
+            "vi": "ins_losses",
+            "enHtml": "ins_losses",
+            "viHtml": "ins_losses"
+          },
+          {
+            "en": "Insurance losses incurred per insured vehicle",
+            "vi": "Tổn thất bảo hiểm phát sinh trên mỗi phương tiện được bảo hiểm",
+            "enHtml": "Insurance losses incurred per insured vehicle",
+            "viHtml": "Tổn thất bảo hiểm phát sinh trên mỗi phương tiện được bảo hiểm"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "There are 50 records in the dataset (one record per state). The first five lines of the dataset appear in <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 9.6\">Table 9.6</a>.",
+      "vi": "Tập dữ liệu có 50 bản ghi (mỗi tiểu bang một bản ghi). Năm dòng đầu tiên của tập dữ liệu được trình bày trong <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 9.6\">Bảng 9.6</a>.",
+      "enClean": "There are 50 records in the dataset (one record per state). The first five lines of the dataset appear in Table 9.6.",
+      "viClean": "Tập dữ liệu có 50 bản ghi (mỗi tiểu bang một bản ghi). Năm dòng đầu tiên của tập dữ liệu được trình bày trong Bảng 9.6."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "9.6",
+      "numberVi": "Bảng 9.6",
+      "numberEn": "Table 9.6",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Trích đoạn tập dữ liệu “Car_Crashes”",
+      "captionEn": "“Car_Crashes” Dataset Excerpt",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"8\" data-ratio=\"1,1,1,1,1,1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>total</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>speeding</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>alcohol</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>not_distracted</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>no_previous</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>ins_premium</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>ins_losses</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>abbrev</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">18,8</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">7,332</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">5,64</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">18,048</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">15,04</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">784,55</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">145,08</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">AL</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">18,1</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">7,421</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">4,525</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">16,29</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">17,014</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">1053,48</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">133,93</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">AK</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">18,6</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">6,51</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">5,208</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">15,624</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">17,856</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">899,47</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">110,35</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">AZ</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">22,4</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">4,032</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">5,824</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">21,056</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">21,28</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">827,34</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">142,39</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">AR</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">12</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">4,2</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">3,36</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">10,92</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">10,68</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">878,41</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"right\">165,63</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">CA</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"8\" data-ratio=\"1,1,1,1,1,1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>total</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>speeding</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>alcohol</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>not_distracted</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>no_previous</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>ins_premium</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>ins_losses</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>abbrev</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">18.8</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">7.332</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">5.64</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">18.048</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">15.04</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">784.55</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">145.08</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">AL</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">18.1</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">7.421</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">4.525</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">16.29</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">17.014</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">1053.48</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">133.93</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">AK</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">18.6</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">6.51</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">5.208</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">15.624</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">17.856</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">899.47</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">110.35</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">AZ</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">22.4</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">4.032</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">5.824</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">21.056</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">21.28</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">827.34</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">142.39</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">AR</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">12</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">4.2</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">3.36</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">10.92</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">10.68</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">878.41</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"right\">165.63</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">CA</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"8\" data-ratio=\"1,1,1,1,1,1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>total</strong></div><div class=\"th-en\"><strong>total</strong></div></th> <th><div class=\"th-vi\"><strong>speeding</strong></div><div class=\"th-en\"><strong>speeding</strong></div></th> <th><div class=\"th-vi\"><strong>alcohol</strong></div><div class=\"th-en\"><strong>alcohol</strong></div></th> <th><div class=\"th-vi\"><strong>not_distracted</strong></div><div class=\"th-en\"><strong>not_distracted</strong></div></th> <th><div class=\"th-vi\"><strong>no_previous</strong></div><div class=\"th-en\"><strong>no_previous</strong></div></th> <th><div class=\"th-vi\"><strong>ins_premium</strong></div><div class=\"th-en\"><strong>ins_premium</strong></div></th> <th><div class=\"th-vi\"><strong>ins_losses</strong></div><div class=\"th-en\"><strong>ins_losses</strong></div></th> <th><div class=\"th-vi\"><strong>abbrev</strong></div><div class=\"th-en\"><strong>abbrev</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">18,8</div><div class=\"cell-en\">18.8</div></td> <td><div class=\"cell-vi\">7,332</div><div class=\"cell-en\">7.332</div></td> <td><div class=\"cell-vi\">5,64</div><div class=\"cell-en\">5.64</div></td> <td><div class=\"cell-vi\">18,048</div><div class=\"cell-en\">18.048</div></td> <td><div class=\"cell-vi\">15,04</div><div class=\"cell-en\">15.04</div></td> <td><div class=\"cell-vi\">784,55</div><div class=\"cell-en\">784.55</div></td> <td><div class=\"cell-vi\">145,08</div><div class=\"cell-en\">145.08</div></td> <td><div class=\"cell-vi\">AL</div><div class=\"cell-en\">AL</div></td> </tr> <tr> <td><div class=\"cell-vi\">18,1</div><div class=\"cell-en\">18.1</div></td> <td><div class=\"cell-vi\">7,421</div><div class=\"cell-en\">7.421</div></td> <td><div class=\"cell-vi\">4,525</div><div class=\"cell-en\">4.525</div></td> <td><div class=\"cell-vi\">16,29</div><div class=\"cell-en\">16.29</div></td> <td><div class=\"cell-vi\">17,014</div><div class=\"cell-en\">17.014</div></td> <td><div class=\"cell-vi\">1053,48</div><div class=\"cell-en\">1053.48</div></td> <td><div class=\"cell-vi\">133,93</div><div class=\"cell-en\">133.93</div></td> <td><div class=\"cell-vi\">AK</div><div class=\"cell-en\">AK</div></td> </tr> <tr> <td><div class=\"cell-vi\">18,6</div><div class=\"cell-en\">18.6</div></td> <td><div class=\"cell-vi\">6,51</div><div class=\"cell-en\">6.51</div></td> <td><div class=\"cell-vi\">5,208</div><div class=\"cell-en\">5.208</div></td> <td><div class=\"cell-vi\">15,624</div><div class=\"cell-en\">15.624</div></td> <td><div class=\"cell-vi\">17,856</div><div class=\"cell-en\">17.856</div></td> <td><div class=\"cell-vi\">899,47</div><div class=\"cell-en\">899.47</div></td> <td><div class=\"cell-vi\">110,35</div><div class=\"cell-en\">110.35</div></td> <td><div class=\"cell-vi\">AZ</div><div class=\"cell-en\">AZ</div></td> </tr> <tr> <td><div class=\"cell-vi\">22,4</div><div class=\"cell-en\">22.4</div></td> <td><div class=\"cell-vi\">4,032</div><div class=\"cell-en\">4.032</div></td> <td><div class=\"cell-vi\">5,824</div><div class=\"cell-en\">5.824</div></td> <td><div class=\"cell-vi\">21,056</div><div class=\"cell-en\">21.056</div></td> <td><div class=\"cell-vi\">21,28</div><div class=\"cell-en\">21.28</div></td> <td><div class=\"cell-vi\">827,34</div><div class=\"cell-en\">827.34</div></td> <td><div class=\"cell-vi\">142,39</div><div class=\"cell-en\">142.39</div></td> <td><div class=\"cell-vi\">AR</div><div class=\"cell-en\">AR</div></td> </tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">4,2</div><div class=\"cell-en\">4.2</div></td> <td><div class=\"cell-vi\">3,36</div><div class=\"cell-en\">3.36</div></td> <td><div class=\"cell-vi\">10,92</div><div class=\"cell-en\">10.92</div></td> <td><div class=\"cell-vi\">10,68</div><div class=\"cell-en\">10.68</div></td> <td><div class=\"cell-vi\">878,41</div><div class=\"cell-en\">878.41</div></td> <td><div class=\"cell-vi\">165,63</div><div class=\"cell-en\">165.63</div></td> <td><div class=\"cell-vi\">CA</div><div class=\"cell-en\">CA</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "total",
+          "vi": "total",
+          "enHtml": "<strong>total</strong>",
+          "viHtml": "<strong>total</strong>"
+        },
+        {
+          "en": "speeding",
+          "vi": "speeding",
+          "enHtml": "<strong>speeding</strong>",
+          "viHtml": "<strong>speeding</strong>"
+        },
+        {
+          "en": "alcohol",
+          "vi": "alcohol",
+          "enHtml": "<strong>alcohol</strong>",
+          "viHtml": "<strong>alcohol</strong>"
+        },
+        {
+          "en": "not_distracted",
+          "vi": "not_distracted",
+          "enHtml": "<strong>not_distracted</strong>",
+          "viHtml": "<strong>not_distracted</strong>"
+        },
+        {
+          "en": "no_previous",
+          "vi": "no_previous",
+          "enHtml": "<strong>no_previous</strong>",
+          "viHtml": "<strong>no_previous</strong>"
+        },
+        {
+          "en": "ins_premium",
+          "vi": "ins_premium",
+          "enHtml": "<strong>ins_premium</strong>",
+          "viHtml": "<strong>ins_premium</strong>"
+        },
+        {
+          "en": "ins_losses",
+          "vi": "ins_losses",
+          "enHtml": "<strong>ins_losses</strong>",
+          "viHtml": "<strong>ins_losses</strong>"
+        },
+        {
+          "en": "abbrev",
+          "vi": "abbrev",
+          "enHtml": "<strong>abbrev</strong>",
+          "viHtml": "<strong>abbrev</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "18.8",
+            "vi": "18,8",
+            "enHtml": "18.8",
+            "viHtml": "18,8"
+          },
+          {
+            "en": "7.332",
+            "vi": "7,332",
+            "enHtml": "7.332",
+            "viHtml": "7,332"
+          },
+          {
+            "en": "5.64",
+            "vi": "5,64",
+            "enHtml": "5.64",
+            "viHtml": "5,64"
+          },
+          {
+            "en": "18.048",
+            "vi": "18,048",
+            "enHtml": "18.048",
+            "viHtml": "18,048"
+          },
+          {
+            "en": "15.04",
+            "vi": "15,04",
+            "enHtml": "15.04",
+            "viHtml": "15,04"
+          },
+          {
+            "en": "784.55",
+            "vi": "784,55",
+            "enHtml": "784.55",
+            "viHtml": "784,55"
+          },
+          {
+            "en": "145.08",
+            "vi": "145,08",
+            "enHtml": "145.08",
+            "viHtml": "145,08"
+          },
+          {
+            "en": "AL",
+            "vi": "AL",
+            "enHtml": "AL",
+            "viHtml": "AL"
+          }
+        ],
+        [
+          {
+            "en": "18.1",
+            "vi": "18,1",
+            "enHtml": "18.1",
+            "viHtml": "18,1"
+          },
+          {
+            "en": "7.421",
+            "vi": "7,421",
+            "enHtml": "7.421",
+            "viHtml": "7,421"
+          },
+          {
+            "en": "4.525",
+            "vi": "4,525",
+            "enHtml": "4.525",
+            "viHtml": "4,525"
+          },
+          {
+            "en": "16.29",
+            "vi": "16,29",
+            "enHtml": "16.29",
+            "viHtml": "16,29"
+          },
+          {
+            "en": "17.014",
+            "vi": "17,014",
+            "enHtml": "17.014",
+            "viHtml": "17,014"
+          },
+          {
+            "en": "1053.48",
+            "vi": "1053,48",
+            "enHtml": "1053.48",
+            "viHtml": "1053,48"
+          },
+          {
+            "en": "133.93",
+            "vi": "133,93",
+            "enHtml": "133.93",
+            "viHtml": "133,93"
+          },
+          {
+            "en": "AK",
+            "vi": "AK",
+            "enHtml": "AK",
+            "viHtml": "AK"
+          }
+        ],
+        [
+          {
+            "en": "18.6",
+            "vi": "18,6",
+            "enHtml": "18.6",
+            "viHtml": "18,6"
+          },
+          {
+            "en": "6.51",
+            "vi": "6,51",
+            "enHtml": "6.51",
+            "viHtml": "6,51"
+          },
+          {
+            "en": "5.208",
+            "vi": "5,208",
+            "enHtml": "5.208",
+            "viHtml": "5,208"
+          },
+          {
+            "en": "15.624",
+            "vi": "15,624",
+            "enHtml": "15.624",
+            "viHtml": "15,624"
+          },
+          {
+            "en": "17.856",
+            "vi": "17,856",
+            "enHtml": "17.856",
+            "viHtml": "17,856"
+          },
+          {
+            "en": "899.47",
+            "vi": "899,47",
+            "enHtml": "899.47",
+            "viHtml": "899,47"
+          },
+          {
+            "en": "110.35",
+            "vi": "110,35",
+            "enHtml": "110.35",
+            "viHtml": "110,35"
+          },
+          {
+            "en": "AZ",
+            "vi": "AZ",
+            "enHtml": "AZ",
+            "viHtml": "AZ"
+          }
+        ],
+        [
+          {
+            "en": "22.4",
+            "vi": "22,4",
+            "enHtml": "22.4",
+            "viHtml": "22,4"
+          },
+          {
+            "en": "4.032",
+            "vi": "4,032",
+            "enHtml": "4.032",
+            "viHtml": "4,032"
+          },
+          {
+            "en": "5.824",
+            "vi": "5,824",
+            "enHtml": "5.824",
+            "viHtml": "5,824"
+          },
+          {
+            "en": "21.056",
+            "vi": "21,056",
+            "enHtml": "21.056",
+            "viHtml": "21,056"
+          },
+          {
+            "en": "21.28",
+            "vi": "21,28",
+            "enHtml": "21.28",
+            "viHtml": "21,28"
+          },
+          {
+            "en": "827.34",
+            "vi": "827,34",
+            "enHtml": "827.34",
+            "viHtml": "827,34"
+          },
+          {
+            "en": "142.39",
+            "vi": "142,39",
+            "enHtml": "142.39",
+            "viHtml": "142,39"
+          },
+          {
+            "en": "AR",
+            "vi": "AR",
+            "enHtml": "AR",
+            "viHtml": "AR"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "4.2",
+            "vi": "4,2",
+            "enHtml": "4.2",
+            "viHtml": "4,2"
+          },
+          {
+            "en": "3.36",
+            "vi": "3,36",
+            "enHtml": "3.36",
+            "viHtml": "3,36"
+          },
+          {
+            "en": "10.92",
+            "vi": "10,92",
+            "enHtml": "10.92",
+            "viHtml": "10,92"
+          },
+          {
+            "en": "10.68",
+            "vi": "10,68",
+            "enHtml": "10.68",
+            "viHtml": "10,68"
+          },
+          {
+            "en": "878.41",
+            "vi": "878,41",
+            "enHtml": "878.41",
+            "viHtml": "878,41"
+          },
+          {
+            "en": "165.63",
+            "vi": "165,63",
+            "enHtml": "165.63",
+            "viHtml": "165,63"
+          },
+          {
+            "en": "CA",
+            "vi": "CA",
+            "enHtml": "CA",
+            "viHtml": "CA"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "The short Python program that follows can be used to generate a correlation heatmap for the variables in the dataset; it makes use of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"h\"><code data-type=\"code\"><span class=\"green-code\">heatmap</span></code></span> function available in the <code data-type=\"code\"><span class=\"green-code\">Seaborn</span></code> library (see also <a href=\"/books/principles-data-science/6-introduction\" aria-label=\"Go to Decision-Making Using Machine Learning Basics\" data-page-slug=\"6-introduction\" data-page-uuid=\"c3285068-c901-46ed-bc16-ff548763ed16\" data-page-fragment=\"\">Decision-Making Using Machine Learning Basics</a>).",
+      "vi": "Có thể dùng chương trình Python ngắn sau đây để tạo bản đồ nhiệt tương quan cho các biến trong tập dữ liệu; chương trình sử dụng hàm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"h\"><code data-type=\"code\"><span class=\"green-code\">heatmap</span></code></span> có trong thư viện <code data-type=\"code\"><span class=\"green-code\">Seaborn</span></code> (xem thêm <a href=\"/books/principles-data-science/6-introduction\" aria-label=\"Go to Decision-Making Using Machine Learning Basics\" data-page-slug=\"6-introduction\" data-page-uuid=\"c3285068-c901-46ed-bc16-ff548763ed16\" data-page-fragment=\"\">Ra quyết định bằng kiến thức cơ bản về học máy</a>).",
+      "enClean": "The short Python program that follows can be used to generate a correlation heatmap for the variables in the dataset; it makes use of the heatmap function available in the Seaborn library (see also Decision-Making Using Machine Learning Basics).",
+      "viClean": "Có thể dùng chương trình Python ngắn sau đây để tạo bản đồ nhiệt tương quan cho các biến trong tập dữ liệu; chương trình sử dụng hàm heatmap có trong thư viện Seaborn (xem thêm Ra quyết định bằng kiến thức cơ bản về học máy)."
+    },
+    {
+      "id": "note-00004",
+      "type": "callout",
+      "titleVi": "Mã Python",
+      "titleEn": "Python Code",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> seaborn <span class=\"hljs-keyword\">as</span> sns <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-comment\"># Load the car_crashes dataset from seaborn library</span> dataset = sns.load_dataset(<span class=\"hljs-string\">\"car_crashes\"</span>) <span class=\"hljs-comment\"># Select only numeric columns</span> numeric_columns = dataset.select_dtypes(include=[<span class=\"hljs-string\">'number'</span>]) <span class=\"hljs-comment\"># Calculate the correlation matrix</span> correlation_matrix = numeric_columns.corr() <span class=\"hljs-comment\"># Generate the correlation heatmap using the Reds color palette</span> sns.heatmap(correlation_matrix, cmap=<span class=\"hljs-string\">'Reds'</span>, annot=<span class=\"hljs-literal\">True</span>, fmt=<span class=\"hljs-string\">\".2f\"</span>) <span class=\"hljs-comment\"># Add a Title to the plot</span> plt.title(<span class=\"hljs-string\">'Correlation Heatmap for Variables in Car Crashes Dataset'</span>) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"vn\" id=\"para-00026\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00004\"><figure class=\"unnumbered\" data-id=\"fig-00004\"> <span data-type=\"media\" data-alt=\"Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\"><button type=\"button\" aria-label=\"Click to enlarge image of Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4b26735c49ab44b6035f31853f81031d03383a84.vi.webp\" data-media-type=\"image/png\" alt=\"Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\" width=\"1388\" height=\"1200\" loading=\"lazy\" data-original-src=\"../assets/4b26735c49ab44b6035f31853f81031d03383a84.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> seaborn <span class=\"hljs-keyword\">as</span> sns <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-comment\"># Load the car_crashes dataset from seaborn library</span> dataset = sns.load_dataset(<span class=\"hljs-string\">\"car_crashes\"</span>) <span class=\"hljs-comment\"># Select only numeric columns</span> numeric_columns = dataset.select_dtypes(include=[<span class=\"hljs-string\">'number'</span>]) <span class=\"hljs-comment\"># Calculate the correlation matrix</span> correlation_matrix = numeric_columns.corr() <span class=\"hljs-comment\"># Generate the correlation heatmap using the Reds color palette</span> sns.heatmap(correlation_matrix, cmap=<span class=\"hljs-string\">'Reds'</span>, annot=<span class=\"hljs-literal\">True</span>, fmt=<span class=\"hljs-string\">\".2f\"</span>) <span class=\"hljs-comment\"># Add a Title to the plot</span> plt.title(<span class=\"hljs-string\">'Correlation Heatmap for Variables in Car Crashes Dataset'</span>) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"eng\" id=\"para-00026\">The resulting output will look like this:</p> <div class=\"os-figure\" id=\"fig-00004\"><figure class=\"unnumbered\" data-id=\"fig-00004\"> <span data-type=\"media\" data-alt=\"Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\"><button type=\"button\" aria-label=\"Click to enlarge image of Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4b26735c49ab44b6035f31853f81031d03383a84.jpg\" data-media-type=\"image/png\" alt=\"Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\" width=\"1388\" height=\"1200\" loading=\"lazy\" data-original-src=\"../assets/4b26735c49ab44b6035f31853f81031d03383a84.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> seaborn <span class=\"hljs-keyword\">as</span> sns <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-comment\"># Load the car_crashes dataset from seaborn library</span> dataset = sns.load_dataset(<span class=\"hljs-string\">\"car_crashes\"</span>) <span class=\"hljs-comment\"># Select only numeric columns</span> numeric_columns = dataset.select_dtypes(include=[<span class=\"hljs-string\">'number'</span>]) <span class=\"hljs-comment\"># Calculate the correlation matrix</span> correlation_matrix = numeric_columns.corr() <span class=\"hljs-comment\"># Generate the correlation heatmap using the Reds color palette</span> sns.heatmap(correlation_matrix, cmap=<span class=\"hljs-string\">'Reds'</span>, annot=<span class=\"hljs-literal\">True</span>, fmt=<span class=\"hljs-string\">\".2f\"</span>) <span class=\"hljs-comment\"># Add a Title to the plot</span> plt.title(<span class=\"hljs-string\">'Correlation Heatmap for Variables in Car Crashes Dataset'</span>) <span class=\"hljs-comment\"># Show the plot</span> plt.show() </pre> <p class=\"eng sub-en\" id=\"para-00026\">The resulting output will look like this:</p><p class=\"vn sub-vi\" id=\"para-00026\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00004\"><figure class=\"unnumbered\" data-id=\"fig-00004\"> <span data-type=\"media\" data-alt=\"Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\"><button type=\"button\" aria-label=\"Click to enlarge image of Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4b26735c49ab44b6035f31853f81031d03383a84.vi.webp\" data-media-type=\"image/png\" alt=\"Heatmap showing correlation between variables in a car crash dataset. The variables are total, speeding, alcohol, not distracted, no previous, insurance minimum, and insurance losses. A color key with pink (0.0) as the lowest value and dark red (1.0) as the highest value runs along the right side of the graph. The strongest positive correlations are observed between total crashes and speeding, alcohol use, and distraction.\" width=\"1388\" height=\"1200\" loading=\"lazy\" data-original-src=\"../assets/4b26735c49ab44b6035f31853f81031d03383a84.jpg\"></button></span> </figure></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The resulting output will look like this:",
+          "vi": "Kết quả đầu ra sẽ có dạng như sau:",
+          "enClean": "The resulting output will look like this:",
+          "viClean": "Kết quả đầu ra sẽ có dạng như sau:"
+        }
+      ]
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Notice in the correlation heatmap that dark-red coloring is visible on the diagonal from the upper left to the lower right corner of the matrix. This dark shading represents a correlation coefficient of 1.0 since any variable is considered to be perfectly correlated with itself.",
+      "vi": "Trong bản đồ nhiệt tương quan, hãy chú ý đến vùng màu đỏ sẫm nằm trên đường chéo từ góc trên bên trái đến góc dưới bên phải của ma trận. Vùng màu này biểu thị hệ số tương quan bằng 1,0, vì mọi biến đều được xem là tương quan hoàn hảo với chính nó.",
+      "enClean": "Notice in the correlation heatmap that dark-red coloring is visible on the diagonal from the upper left to the lower right corner of the matrix. This dark shading represents a correlation coefficient of 1.0 since any variable is considered to be perfectly correlated with itself.",
+      "viClean": "Trong bản đồ nhiệt tương quan, hãy chú ý đến vùng màu đỏ sẫm nằm trên đường chéo từ góc trên bên trái đến góc dưới bên phải của ma trận. Vùng màu này biểu thị hệ số tương quan bằng 1,0, vì mọi biến đều được xem là tương quan hoàn hảo với chính nó."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Visualizing Three-Dimensional Data",
+      "vi": "Trực quan hóa dữ liệu ba chiều",
+      "enClean": "Visualizing Three-Dimensional Data",
+      "viClean": "Trực quan hóa dữ liệu ba chiều"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "Let’s say you are taking an anatomy class, and an instructor attempts to verbally describe the human nervous system. Compare this to an interactive 3D model of the human nervous system, where a student can view the nervous system in three dimensions, rotate the 3D image, and view the nervous system from various angles and perspectives. Let’s say an auto mechanic needs to repair a transmission on a car and attempts to read the written technical service manual to understand how to start the repair. Compare this to an interactive 3D model of the car’s transmission where the mechanic can visualize the exact location for the repair and interact with the 3D model.",
+      "vi": "Giả sử bạn đang học một lớp giải phẫu và giảng viên cố gắng mô tả bằng lời hệ thần kinh của con người. Hãy so sánh cách này với một mô hình 3D tương tác về hệ thần kinh, cho phép sinh viên quan sát hệ thần kinh trong không gian ba chiều, xoay hình ảnh 3D và xem hệ thần kinh từ nhiều góc độ, phối cảnh khác nhau. Giả sử một thợ sửa ô tô cần sửa hộp số và cố gắng đọc tài liệu hướng dẫn dịch vụ kỹ thuật để hiểu cách bắt đầu công việc. Hãy so sánh cách này với một mô hình 3D tương tác của hộp số ô tô, cho phép người thợ xác định trực quan chính xác vị trí cần sửa và tương tác với mô hình 3D.",
+      "enClean": "Let’s say you are taking an anatomy class, and an instructor attempts to verbally describe the human nervous system. Compare this to an interactive 3D model of the human nervous system, where a student can view the nervous system in three dimensions, rotate the 3D image, and view the nervous system from various angles and perspectives. Let’s say an auto mechanic needs to repair a transmission on a car and attempts to read the written technical service manual to understand how to start the repair. Compare this to an interactive 3D model of the car’s transmission where the mechanic can visualize the exact location for the repair and interact with the 3D model.",
+      "viClean": "Giả sử bạn đang học một lớp giải phẫu và giảng viên cố gắng mô tả bằng lời hệ thần kinh của con người. Hãy so sánh cách này với một mô hình 3D tương tác về hệ thần kinh, cho phép sinh viên quan sát hệ thần kinh trong không gian ba chiều, xoay hình ảnh 3D và xem hệ thần kinh từ nhiều góc độ, phối cảnh khác nhau. Giả sử một thợ sửa ô tô cần sửa hộp số và cố gắng đọc tài liệu hướng dẫn dịch vụ kỹ thuật để hiểu cách bắt đầu công việc. Hãy so sánh cách này với một mô hình 3D tương tác của hộp số ô tô, cho phép người thợ xác định trực quan chính xác vị trí cần sửa và tương tác với mô hình 3D."
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "These examples show the advantages and power of three-dimensional perspectives. Visualizing three-dimensional data has many benefits such as spatial perception, depth perception, and an ability to better illustrate the clustering and patterns inherent in the dataset. <span data-type=\"term\" id=\"term-00007\" group-by=\"Symbols\">3D visualization</span> is also useful in simulation and modeling applications.",
+      "vi": "Những ví dụ này cho thấy ưu điểm và sức mạnh của góc nhìn ba chiều. Trực quan hóa dữ liệu ba chiều mang lại nhiều lợi ích, chẳng hạn như khả năng nhận thức không gian và độ sâu, đồng thời giúp minh họa rõ hơn các cụm dữ liệu và quy luật vốn có trong tập dữ liệu. <span data-type=\"term\" id=\"term-00007\" group-by=\"Symbols\">Trực quan hóa 3D</span> cũng hữu ích trong các ứng dụng mô phỏng và mô hình hóa.",
+      "enClean": "These examples show the advantages and power of three-dimensional perspectives. Visualizing three-dimensional data has many benefits such as spatial perception, depth perception, and an ability to better illustrate the clustering and patterns inherent in the dataset. 3D visualization is also useful in simulation and modeling applications.",
+      "viClean": "Những ví dụ này cho thấy ưu điểm và sức mạnh của góc nhìn ba chiều. Trực quan hóa dữ liệu ba chiều mang lại nhiều lợi ích, chẳng hạn như khả năng nhận thức không gian và độ sâu, đồng thời giúp minh họa rõ hơn các cụm dữ liệu và quy luật vốn có trong tập dữ liệu. Trực quan hóa 3D cũng hữu ích trong các ứng dụng mô phỏng và mô hình hóa."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "Three-dimensional visualization is also used as part of multiple linear regression analysis to view a scatterplot in three dimensions and view the corresponding regression plane (see <a href=\"/books/principles-data-science/6-3-machine-learning-in-regression-analysis\" aria-label=\"Go to Machine Learning in Regression Analysis\" data-page-slug=\"6-3-machine-learning-in-regression-analysis\" data-page-uuid=\"a1a6fd92-7615-4b50-a33c-ef8e0d479b42\" data-page-fragment=\"\">Machine Learning in Regression Analysis</a>).",
+      "vi": "Trực quan hóa ba chiều cũng được sử dụng trong phân tích hồi quy tuyến tính bội để xem biểu đồ phân tán trong không gian ba chiều và mặt phẳng hồi quy tương ứng (xem <a href=\"/books/principles-data-science/6-3-machine-learning-in-regression-analysis\" aria-label=\"Go to Machine Learning in Regression Analysis\" data-page-slug=\"6-3-machine-learning-in-regression-analysis\" data-page-uuid=\"a1a6fd92-7615-4b50-a33c-ef8e0d479b42\" data-page-fragment=\"\">Học máy trong phân tích hồi quy</a>).",
+      "enClean": "Three-dimensional visualization is also used as part of multiple linear regression analysis to view a scatterplot in three dimensions and view the corresponding regression plane (see Machine Learning in Regression Analysis).",
+      "viClean": "Trực quan hóa ba chiều cũng được sử dụng trong phân tích hồi quy tuyến tính bội để xem biểu đồ phân tán trong không gian ba chiều và mặt phẳng hồi quy tương ứng (xem Học máy trong phân tích hồi quy)."
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "Python includes several tools and libraries to facilitate 3D visualization and analysis; some tools allow for interactivity such as the ability to zoom in/zoom out, pan, and rotate three-dimensinoal images. Here are some Python modules that support 3D visualization:",
+      "vi": "Python có một số công cụ và thư viện hỗ trợ trực quan hóa và phân tích 3D; một số công cụ cho phép tương tác, chẳng hạn như phóng to, thu nhỏ, dịch chuyển và xoay hình ảnh ba chiều. Dưới đây là một số mô-đun Python hỗ trợ trực quan hóa 3D:",
+      "enClean": "Python includes several tools and libraries to facilitate 3D visualization and analysis; some tools allow for interactivity such as the ability to zoom in/zoom out, pan, and rotate three-dimensinoal images. Here are some Python modules that support 3D visualization:",
+      "viClean": "Python có một số công cụ và thư viện hỗ trợ trực quan hóa và phân tích 3D; một số công cụ cho phép tương tác, chẳng hạn như phóng to, thu nhỏ, dịch chuyển và xoay hình ảnh ba chiều. Dưới đây là một số mô-đun Python hỗ trợ trực quan hóa 3D:"
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"vn\"><a href=\"https://openstax.org/r/matplotlib2\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Matplotlib\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"M\">Matplotlib</span></a> cung cấp các tính năng trực quan hóa 3D, chẳng hạn như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"m\"><code data-type=\"code\"><span class=\"green-code\">mpl.toolkits.mplot3d</span></code></span>.</li> <li class=\"vn\"><a href=\"https://openstax.org/r/plotly\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Plotly\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"P\">Plotly</span></a> là thư viện có khả năng vẽ biểu đồ 3D, biểu đồ bề mặt và nhiều tính năng khác.</li> <li class=\"vn\"><a href=\"https://openstax.org/r/vtk\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to VTK\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"V\">VTK</span></a> là thư viện đồ họa 3D và xử lý ảnh (VTK là viết tắt của Visualization Toolkit).</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng\"><a href=\"https://openstax.org/r/matplotlib2\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Matplotlib\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"M\">Matplotlib</span></a> includes facilities for 3D visualization such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"m\"><code data-type=\"code\"><span class=\"green-code\">mpl.toolkits.mplot3d</span></code></span>.</li> <li class=\"eng\"><a href=\"https://openstax.org/r/plotly\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Plotly\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"P\">Plotly</span></a> is a library that includes 3D plotting capability, surface plots, and more.</li> <li class=\"eng\"><a href=\"https://openstax.org/r/vtk\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to VTK\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"V\">VTK</span></a> is a library for 3D graphics and image processing (VTK stands for Visualization Toolkit).</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><a href=\"https://openstax.org/r/matplotlib2\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Matplotlib\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"M\">Matplotlib</span></a> includes facilities for 3D visualization such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"m\"><code data-type=\"code\"><span class=\"green-code\">mpl.toolkits.mplot3d</span></code></span>.</li><li class=\"vn sub-vi\"><a href=\"https://openstax.org/r/matplotlib2\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Matplotlib\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"M\">Matplotlib</span></a> cung cấp các tính năng trực quan hóa 3D, chẳng hạn như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"m\"><code data-type=\"code\"><span class=\"green-code\">mpl.toolkits.mplot3d</span></code></span>.</li> <li class=\"eng sub-en\"><a href=\"https://openstax.org/r/plotly\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Plotly\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"P\">Plotly</span></a> is a library that includes 3D plotting capability, surface plots, and more.</li><li class=\"vn sub-vi\"><a href=\"https://openstax.org/r/plotly\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Plotly\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"P\">Plotly</span></a> là thư viện có khả năng vẽ biểu đồ 3D, biểu đồ bề mặt và nhiều tính năng khác.</li> <li class=\"eng sub-en\"><a href=\"https://openstax.org/r/vtk\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to VTK\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"V\">VTK</span></a> is a library for 3D graphics and image processing (VTK stands for Visualization Toolkit).</li><li class=\"vn sub-vi\"><a href=\"https://openstax.org/r/vtk\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to VTK\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"V\">VTK</span></a> là thư viện đồ họa 3D và xử lý ảnh (VTK là viết tắt của Visualization Toolkit).</li> </ul>",
+      "items": [
+        {
+          "en": "Matplotlib includes facilities for 3D visualization such as mpl.toolkits.mplot3d.",
+          "vi": "Matplotlib cung cấp các tính năng trực quan hóa 3D, chẳng hạn như mpl.toolkits.mplot3d."
+        },
+        {
+          "en": "Plotly is a library that includes 3D plotting capability, surface plots, and more.",
+          "vi": "Plotly là thư viện có khả năng vẽ biểu đồ 3D, biểu đồ bề mặt và nhiều tính năng khác."
+        },
+        {
+          "en": "VTK is a library for 3D graphics and image processing (VTK stands for Visualization Toolkit).",
+          "vi": "VTK là thư viện đồ họa 3D và xử lý ảnh (VTK là viết tắt của Visualization Toolkit)."
+        }
+      ]
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "To illustrate an example of a 3D scatterplot in Python using <code data-type=\"code\"><span class=\"green-code\">Matplotlib</span></code>, let’s generate Python code to plot the Seaborn “Iris” data, which can be downloaded from the <a href=\"https://openstax.org/r/mwaskom1\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Seaborn repository\">Seaborn repository</a>. (We used this dataset in <a href=\"/books/principles-data-science/1-introduction\" aria-label=\"Go to What Are Data and Data Science?\" data-page-slug=\"1-introduction\" data-page-uuid=\"1d14136b-0193-4791-bdb7-2207a401c053\" data-page-fragment=\"\">What Are Data and Data Science?</a> and <a href=\"/books/principles-data-science/7-introduction\" aria-label=\"Go to Deep Learning and AI Basics\" data-page-slug=\"7-introduction\" data-page-uuid=\"1a93ef88-d27a-4120-a7bd-bb4adc0a24f2\" data-page-fragment=\"\">Deep Learning and AI Basics</a> as well.) The dataset contains 150 rows of data related to measurements for different varieties of iris flowers, but we will only be using a few rows (see <a href=\"#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 9.7\">Table 9.7</a>).",
+      "vi": "Để minh họa biểu đồ phân tán 3D trong Python bằng <code data-type=\"code\"><span class=\"green-code\">Matplotlib</span></code>, hãy tạo mã Python để vẽ dữ liệu “Iris” của Seaborn, có thể tải xuống từ <a href=\"https://openstax.org/r/mwaskom1\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Seaborn repository\">kho lưu trữ Seaborn</a>. (Chúng ta cũng đã sử dụng tập dữ liệu này trong <a href=\"/books/principles-data-science/1-introduction\" aria-label=\"Go to What Are Data and Data Science?\" data-page-slug=\"1-introduction\" data-page-uuid=\"1d14136b-0193-4791-bdb7-2207a401c053\" data-page-fragment=\"\">Dữ liệu và khoa học dữ liệu là gì?</a> và <a href=\"/books/principles-data-science/7-introduction\" aria-label=\"Go to Deep Learning and AI Basics\" data-page-slug=\"7-introduction\" data-page-uuid=\"1a93ef88-d27a-4120-a7bd-bb4adc0a24f2\" data-page-fragment=\"\">Khái niệm cơ bản về học sâu và AI</a>.) Tập dữ liệu gồm 150 hàng dữ liệu về các phép đo của nhiều giống hoa diên vĩ khác nhau, nhưng chúng ta chỉ sử dụng một vài hàng (xem <a href=\"#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 9.7\">Bảng 9.7</a>).",
+      "enClean": "To illustrate an example of a 3D scatterplot in Python using Matplotlib, let’s generate Python code to plot the Seaborn “Iris” data, which can be downloaded from the Seaborn repository. (We used this dataset in What Are Data and Data Science? and Deep Learning and AI Basics as well.) The dataset contains 150 rows of data related to measurements for different varieties of iris flowers, but we will only be using a few rows (see Table 9.7).",
+      "viClean": "Để minh họa biểu đồ phân tán 3D trong Python bằng Matplotlib, hãy tạo mã Python để vẽ dữ liệu “Iris” của Seaborn, có thể tải xuống từ kho lưu trữ Seaborn. (Chúng ta cũng đã sử dụng tập dữ liệu này trong Dữ liệu và khoa học dữ liệu là gì? và Khái niệm cơ bản về học sâu và AI.) Tập dữ liệu gồm 150 hàng dữ liệu về các phép đo của nhiều giống hoa diên vĩ khác nhau, nhưng chúng ta chỉ sử dụng một vài hàng (xem Bảng 9.7)."
+    },
+    {
+      "id": "table-00003",
+      "type": "table",
+      "number": "9.7",
+      "numberVi": "Bảng 9.7",
+      "numberEn": "Table 9.7",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Trích đoạn tập dữ liệu “Iris”",
+      "captionEn": "“Iris” Dataset Excerpt",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00003\" data-columns=\"5\" data-ratio=\"1,1,1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Chiều dài đài hoa</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Chiều rộng đài hoa</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Chiều dài cánh hoa</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Chiều rộng cánh hoa</strong></th> <th class=\"vn\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Loài hoa diên vĩ</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">5.1</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">3.5</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">1.4</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">0.2</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">setosa</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">4.9</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">3.0</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">1.4</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">0.2</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">setosa</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">6.7</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">3.0</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">5.2</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">2.3</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">virginica</td> </tr> <tr> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">5.9</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">3.0</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">5.1</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">1.8</td> <td class=\"vn\" data-valign=\"middle\" data-align=\"center\">virginica</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00003\" data-columns=\"5\" data-ratio=\"1,1,1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Sepal Length</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Sepal Width</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Petal Length</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Petal Width</strong></th> <th class=\"eng\" data-valign=\"middle\" data-align=\"center\" scope=\"col\"><strong>Species of Iris</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">5.1</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">3.5</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">1.4</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">0.2</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">setosa</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">4.9</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">3.0</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">1.4</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">0.2</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">setosa</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">6.7</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">3.0</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">5.2</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">2.3</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">virginica</td> </tr> <tr> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">5.9</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">3.0</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">5.1</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">1.8</td> <td class=\"eng\" data-valign=\"middle\" data-align=\"center\">virginica</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00003\" data-columns=\"5\" data-ratio=\"1,1,1,1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Chiều dài đài hoa</strong></div><div class=\"th-en\"><strong>Sepal Length</strong></div></th> <th><div class=\"th-vi\"><strong>Chiều rộng đài hoa</strong></div><div class=\"th-en\"><strong>Sepal Width</strong></div></th> <th><div class=\"th-vi\"><strong>Chiều dài cánh hoa</strong></div><div class=\"th-en\"><strong>Petal Length</strong></div></th> <th><div class=\"th-vi\"><strong>Chiều rộng cánh hoa</strong></div><div class=\"th-en\"><strong>Petal Width</strong></div></th> <th><div class=\"th-vi\"><strong>Loài hoa diên vĩ</strong></div><div class=\"th-en\"><strong>Species of Iris</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">5.1</div><div class=\"cell-en\">5.1</div></td> <td><div class=\"cell-vi\">3.5</div><div class=\"cell-en\">3.5</div></td> <td><div class=\"cell-vi\">1.4</div><div class=\"cell-en\">1.4</div></td> <td><div class=\"cell-vi\">0.2</div><div class=\"cell-en\">0.2</div></td> <td><div class=\"cell-vi\">setosa</div><div class=\"cell-en\">setosa</div></td> </tr> <tr> <td><div class=\"cell-vi\">4.9</div><div class=\"cell-en\">4.9</div></td> <td><div class=\"cell-vi\">3.0</div><div class=\"cell-en\">3.0</div></td> <td><div class=\"cell-vi\">1.4</div><div class=\"cell-en\">1.4</div></td> <td><div class=\"cell-vi\">0.2</div><div class=\"cell-en\">0.2</div></td> <td><div class=\"cell-vi\">setosa</div><div class=\"cell-en\">setosa</div></td> </tr> <tr> <td><div class=\"cell-vi\">6.7</div><div class=\"cell-en\">6.7</div></td> <td><div class=\"cell-vi\">3.0</div><div class=\"cell-en\">3.0</div></td> <td><div class=\"cell-vi\">5.2</div><div class=\"cell-en\">5.2</div></td> <td><div class=\"cell-vi\">2.3</div><div class=\"cell-en\">2.3</div></td> <td><div class=\"cell-vi\">virginica</div><div class=\"cell-en\">virginica</div></td> </tr> <tr> <td><div class=\"cell-vi\">5.9</div><div class=\"cell-en\">5.9</div></td> <td><div class=\"cell-vi\">3.0</div><div class=\"cell-en\">3.0</div></td> <td><div class=\"cell-vi\">5.1</div><div class=\"cell-en\">5.1</div></td> <td><div class=\"cell-vi\">1.8</div><div class=\"cell-en\">1.8</div></td> <td><div class=\"cell-vi\">virginica</div><div class=\"cell-en\">virginica</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Sepal Length",
+          "vi": "Chiều dài đài hoa",
+          "enHtml": "<strong>Sepal Length</strong>",
+          "viHtml": "<strong>Chiều dài đài hoa</strong>"
+        },
+        {
+          "en": "Sepal Width",
+          "vi": "Chiều rộng đài hoa",
+          "enHtml": "<strong>Sepal Width</strong>",
+          "viHtml": "<strong>Chiều rộng đài hoa</strong>"
+        },
+        {
+          "en": "Petal Length",
+          "vi": "Chiều dài cánh hoa",
+          "enHtml": "<strong>Petal Length</strong>",
+          "viHtml": "<strong>Chiều dài cánh hoa</strong>"
+        },
+        {
+          "en": "Petal Width",
+          "vi": "Chiều rộng cánh hoa",
+          "enHtml": "<strong>Petal Width</strong>",
+          "viHtml": "<strong>Chiều rộng cánh hoa</strong>"
+        },
+        {
+          "en": "Species of Iris",
+          "vi": "Loài hoa diên vĩ",
+          "enHtml": "<strong>Species of Iris</strong>",
+          "viHtml": "<strong>Loài hoa diên vĩ</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "5.1",
+            "vi": "5.1",
+            "enHtml": "5.1",
+            "viHtml": "5.1"
+          },
+          {
+            "en": "3.5",
+            "vi": "3.5",
+            "enHtml": "3.5",
+            "viHtml": "3.5"
+          },
+          {
+            "en": "1.4",
+            "vi": "1.4",
+            "enHtml": "1.4",
+            "viHtml": "1.4"
+          },
+          {
+            "en": "0.2",
+            "vi": "0.2",
+            "enHtml": "0.2",
+            "viHtml": "0.2"
+          },
+          {
+            "en": "setosa",
+            "vi": "setosa",
+            "enHtml": "setosa",
+            "viHtml": "setosa"
+          }
+        ],
+        [
+          {
+            "en": "4.9",
+            "vi": "4.9",
+            "enHtml": "4.9",
+            "viHtml": "4.9"
+          },
+          {
+            "en": "3.0",
+            "vi": "3.0",
+            "enHtml": "3.0",
+            "viHtml": "3.0"
+          },
+          {
+            "en": "1.4",
+            "vi": "1.4",
+            "enHtml": "1.4",
+            "viHtml": "1.4"
+          },
+          {
+            "en": "0.2",
+            "vi": "0.2",
+            "enHtml": "0.2",
+            "viHtml": "0.2"
+          },
+          {
+            "en": "setosa",
+            "vi": "setosa",
+            "enHtml": "setosa",
+            "viHtml": "setosa"
+          }
+        ],
+        [
+          {
+            "en": "6.7",
+            "vi": "6.7",
+            "enHtml": "6.7",
+            "viHtml": "6.7"
+          },
+          {
+            "en": "3.0",
+            "vi": "3.0",
+            "enHtml": "3.0",
+            "viHtml": "3.0"
+          },
+          {
+            "en": "5.2",
+            "vi": "5.2",
+            "enHtml": "5.2",
+            "viHtml": "5.2"
+          },
+          {
+            "en": "2.3",
+            "vi": "2.3",
+            "enHtml": "2.3",
+            "viHtml": "2.3"
+          },
+          {
+            "en": "virginica",
+            "vi": "virginica",
+            "enHtml": "virginica",
+            "viHtml": "virginica"
+          }
+        ],
+        [
+          {
+            "en": "5.9",
+            "vi": "5.9",
+            "enHtml": "5.9",
+            "viHtml": "5.9"
+          },
+          {
+            "en": "3.0",
+            "vi": "3.0",
+            "enHtml": "3.0",
+            "viHtml": "3.0"
+          },
+          {
+            "en": "5.1",
+            "vi": "5.1",
+            "enHtml": "5.1",
+            "viHtml": "5.1"
+          },
+          {
+            "en": "1.8",
+            "vi": "1.8",
+            "enHtml": "1.8",
+            "viHtml": "1.8"
+          },
+          {
+            "en": "virginica",
+            "vi": "virginica",
+            "enHtml": "virginica",
+            "viHtml": "virginica"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "We will use the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"m\"><code data-type=\"code\"><span class=\"green-code\">mpl_toolkits.mplot3d</span>()</code></span> function to generate the three-dimensional scatterplot. First, we will read in the “iris” dataset from the <a href=\"https://openstax.org/r/seabornpydata\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Seaborn library\">Seaborn library</a>. Next, the 3D scatterplot is created using the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"f\"><code data-type=\"code\"><span class=\"green-code\">fig.add.subplot</span>()</code></span> function. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"a\"><code data-type=\"code\"><span class=\"green-code\">ax.scatter</span>()</code></span> function is then used to plot the data points.",
+      "vi": "Chúng ta sẽ sử dụng hàm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"m\"><code data-type=\"code\"><span class=\"green-code\">mpl_toolkits.mplot3d</span>()</code></span> để tạo biểu đồ phân tán ba chiều. Trước tiên, chúng ta sẽ đọc tập dữ liệu “iris” từ <a href=\"https://openstax.org/r/seabornpydata\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Seaborn library\">thư viện Seaborn</a>. Tiếp theo, biểu đồ phân tán 3D được tạo bằng hàm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"f\"><code data-type=\"code\"><span class=\"green-code\">fig.add.subplot</span>()</code></span>. Sau đó, hàm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"a\"><code data-type=\"code\"><span class=\"green-code\">ax.scatter</span>()</code></span> được dùng để biểu diễn các điểm dữ liệu.",
+      "enClean": "We will use the mpl_toolkits.mplot3d() function to generate the three-dimensional scatterplot. First, we will read in the “iris” dataset from the Seaborn library. Next, the 3D scatterplot is created using the fig.add.subplot() function. The ax.scatter() function is then used to plot the data points.",
+      "viClean": "Chúng ta sẽ sử dụng hàm mpl_toolkits.mplot3d() để tạo biểu đồ phân tán ba chiều. Trước tiên, chúng ta sẽ đọc tập dữ liệu “iris” từ thư viện Seaborn. Tiếp theo, biểu đồ phân tán 3D được tạo bằng hàm fig.add.subplot(). Sau đó, hàm ax.scatter() được dùng để biểu diễn các điểm dữ liệu."
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "Here is the Python code:",
+      "vi": "Sau đây là mã Python:",
+      "enClean": "Here is the Python code:",
+      "viClean": "Sau đây là mã Python:"
+    },
+    {
+      "id": "note-00005",
+      "type": "callout",
+      "titleVi": "Mã Python",
+      "titleEn": "Python Code",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">from</span> mpl_toolkits.mplot3d <span class=\"hljs-keyword\">import</span> Axes3D <span class=\"hljs-keyword\">import</span> seaborn <span class=\"hljs-keyword\">as</span> sns <span class=\"hljs-keyword\">import</span> matplotlib.cm <span class=\"hljs-keyword\">as</span> cm <span class=\"hljs-keyword\">import</span> matplotlib.colors <span class=\"hljs-keyword\">as</span> mcolors <span class=\"hljs-keyword\">from</span> matplotlib.patches <span class=\"hljs-keyword\">import</span> Rectangle <span class=\"hljs-comment\"># Load the iris dataset from Seaborn data repository</span> flower = sns.load_dataset(<span class=\"hljs-string\">'iris'</span>) <span class=\"hljs-comment\"># Create a blank figure with a white background</span> fig = plt.figure(figsize=(<span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">8</span>), facecolor=<span class=\"hljs-string\">'white'</span>) <span class=\"hljs-comment\"># Add a subplot to the figure</span> ax = fig.add_subplot(<span class=\"hljs-number\">111</span>, projection=<span class=\"hljs-string\">'3d'</span>) <span class=\"hljs-comment\"># Set the background color of the axes to white</span> ax.set_facecolor(<span class=\"hljs-string\">'white'</span>) <span class=\"hljs-comment\"># Plot data points</span> scatter = ax.scatter(flower[<span class=\"hljs-string\">'sepal_length'</span>], flower[<span class=\"hljs-string\">'sepal_width'</span>], flower[<span class=\"hljs-string\">'petal_length'</span>], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;c=flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes, cmap=<span class=\"hljs-string\">'viridis'</span>, marker=<span class=\"hljs-string\">'o'</span>) <span class=\"hljs-comment\"># Set labels and title</span> ax.set_xlabel(<span class=\"hljs-string\">'Sepal Length (cm)'</span>) ax.set_ylabel(<span class=\"hljs-string\">'Sepal Width (cm)'</span>) ax.set_zlabel(<span class=\"hljs-string\">'Petal Length (cm)'</span>) ax.set_title(<span class=\"hljs-string\">'3D Scatterplot of Iris Dataset by Species'</span>) <span class=\"hljs-comment\"># Map numerical codes to actual species names</span> species_names = {<span class=\"hljs-number\">0</span>: <span class=\"hljs-string\">'setosa'</span>, <span class=\"hljs-number\">1</span>: <span class=\"hljs-string\">'versicolor'</span>, <span class=\"hljs-number\">2</span>: <span class=\"hljs-string\">'virginica'</span>} <span class=\"hljs-comment\"># Create a ScalarMappable object</span> norm = plt.Normalize(flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.<span class=\"hljs-built_in\">min</span>(), &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.<span class=\"hljs-built_in\">max</span>()) sm = plt.cm.ScalarMappable(cmap=<span class=\"hljs-string\">'viridis'</span>, norm=norm) sm.set_array([]) <span class=\"hljs-comment\"># Create the colorbar and adjust its spacing</span> cbar = plt.colorbar(sm, ticks=[<span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>], label=<span class=\"hljs-string\">'Species'</span>, fraction=<span class=\"hljs-number\">0.02</span>, pad=<span class=\"hljs-number\">0.1</span>) <span class=\"hljs-comment\"># Adjust colorbar position to increase space between colorbar and plot</span> cbar.ax.tick_params(labelsize=<span class=\"hljs-number\">10</span>) &nbsp;<span class=\"hljs-comment\"># Adjust the colorbar tick label size if needed</span> <span class=\"hljs-comment\"># Adjust figure layout to provide appropriate space around the plot</span> fig.subplots_adjust(left=<span class=\"hljs-number\">0.1</span>, right=<span class=\"hljs-number\">0.85</span>, top=<span class=\"hljs-number\">0.9</span>, bottom=<span class=\"hljs-number\">0.1</span>) &nbsp;<span class=\"hljs-comment\"># Adjust margins as needed</span> <span class=\"hljs-comment\"># Add legend</span> ax.legend(handles=scatter.legend_elements()[<span class=\"hljs-number\">0</span>], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; labels=[species_names[name] <span class=\"hljs-keyword\">for</span> name <span class=\"hljs-keyword\">in</span> flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.unique()], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; title=<span class=\"hljs-string\">'Species'</span>) plt.show() </pre> <p class=\"vn\" id=\"para-00035\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00005\"><figure class=\"unnumbered\" data-id=\"fig-00005\"> <span data-type=\"media\" data-alt=\"A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\"><button type=\"button\" aria-label=\"Click to enlarge image of A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4450ea82e5a17d9127fa56d3d8faff4c53163b43.vi.webp\" data-media-type=\"image/png\" alt=\"A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\" width=\"1418\" height=\"1260\" loading=\"lazy\" data-original-src=\"../assets/4450ea82e5a17d9127fa56d3d8faff4c53163b43.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">from</span> mpl_toolkits.mplot3d <span class=\"hljs-keyword\">import</span> Axes3D <span class=\"hljs-keyword\">import</span> seaborn <span class=\"hljs-keyword\">as</span> sns <span class=\"hljs-keyword\">import</span> matplotlib.cm <span class=\"hljs-keyword\">as</span> cm <span class=\"hljs-keyword\">import</span> matplotlib.colors <span class=\"hljs-keyword\">as</span> mcolors <span class=\"hljs-keyword\">from</span> matplotlib.patches <span class=\"hljs-keyword\">import</span> Rectangle <span class=\"hljs-comment\"># Load the iris dataset from Seaborn data repository</span> flower = sns.load_dataset(<span class=\"hljs-string\">'iris'</span>) <span class=\"hljs-comment\"># Create a blank figure with a white background</span> fig = plt.figure(figsize=(<span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">8</span>), facecolor=<span class=\"hljs-string\">'white'</span>) <span class=\"hljs-comment\"># Add a subplot to the figure</span> ax = fig.add_subplot(<span class=\"hljs-number\">111</span>, projection=<span class=\"hljs-string\">'3d'</span>) <span class=\"hljs-comment\"># Set the background color of the axes to white</span> ax.set_facecolor(<span class=\"hljs-string\">'white'</span>) <span class=\"hljs-comment\"># Plot data points</span> scatter = ax.scatter(flower[<span class=\"hljs-string\">'sepal_length'</span>], flower[<span class=\"hljs-string\">'sepal_width'</span>], flower[<span class=\"hljs-string\">'petal_length'</span>], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;c=flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes, cmap=<span class=\"hljs-string\">'viridis'</span>, marker=<span class=\"hljs-string\">'o'</span>) <span class=\"hljs-comment\"># Set labels and title</span> ax.set_xlabel(<span class=\"hljs-string\">'Sepal Length (cm)'</span>) ax.set_ylabel(<span class=\"hljs-string\">'Sepal Width (cm)'</span>) ax.set_zlabel(<span class=\"hljs-string\">'Petal Length (cm)'</span>) ax.set_title(<span class=\"hljs-string\">'3D Scatterplot of Iris Dataset by Species'</span>) <span class=\"hljs-comment\"># Map numerical codes to actual species names</span> species_names = {<span class=\"hljs-number\">0</span>: <span class=\"hljs-string\">'setosa'</span>, <span class=\"hljs-number\">1</span>: <span class=\"hljs-string\">'versicolor'</span>, <span class=\"hljs-number\">2</span>: <span class=\"hljs-string\">'virginica'</span>} <span class=\"hljs-comment\"># Create a ScalarMappable object</span> norm = plt.Normalize(flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.<span class=\"hljs-built_in\">min</span>(), &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.<span class=\"hljs-built_in\">max</span>()) sm = plt.cm.ScalarMappable(cmap=<span class=\"hljs-string\">'viridis'</span>, norm=norm) sm.set_array([]) <span class=\"hljs-comment\"># Create the colorbar and adjust its spacing</span> cbar = plt.colorbar(sm, ticks=[<span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>], label=<span class=\"hljs-string\">'Species'</span>, fraction=<span class=\"hljs-number\">0.02</span>, pad=<span class=\"hljs-number\">0.1</span>) <span class=\"hljs-comment\"># Adjust colorbar position to increase space between colorbar and plot</span> cbar.ax.tick_params(labelsize=<span class=\"hljs-number\">10</span>) &nbsp;<span class=\"hljs-comment\"># Adjust the colorbar tick label size if needed</span> <span class=\"hljs-comment\"># Adjust figure layout to provide appropriate space around the plot</span> fig.subplots_adjust(left=<span class=\"hljs-number\">0.1</span>, right=<span class=\"hljs-number\">0.85</span>, top=<span class=\"hljs-number\">0.9</span>, bottom=<span class=\"hljs-number\">0.1</span>) &nbsp;<span class=\"hljs-comment\"># Adjust margins as needed</span> <span class=\"hljs-comment\"># Add legend</span> ax.legend(handles=scatter.legend_elements()[<span class=\"hljs-number\">0</span>], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; labels=[species_names[name] <span class=\"hljs-keyword\">for</span> name <span class=\"hljs-keyword\">in</span> flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.unique()], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; title=<span class=\"hljs-string\">'Species'</span>) plt.show() </pre> <p class=\"eng\" id=\"para-00035\">The resulting output will look like this:</p> <div class=\"os-figure\" id=\"fig-00005\"><figure class=\"unnumbered\" data-id=\"fig-00005\"> <span data-type=\"media\" data-alt=\"A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\"><button type=\"button\" aria-label=\"Click to enlarge image of A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4450ea82e5a17d9127fa56d3d8faff4c53163b43.jpg\" data-media-type=\"image/png\" alt=\"A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\" width=\"1418\" height=\"1260\" loading=\"lazy\" data-original-src=\"../assets/4450ea82e5a17d9127fa56d3d8faff4c53163b43.jpg\"></button></span> </figure></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\"> <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt <span class=\"hljs-keyword\">from</span> mpl_toolkits.mplot3d <span class=\"hljs-keyword\">import</span> Axes3D <span class=\"hljs-keyword\">import</span> seaborn <span class=\"hljs-keyword\">as</span> sns <span class=\"hljs-keyword\">import</span> matplotlib.cm <span class=\"hljs-keyword\">as</span> cm <span class=\"hljs-keyword\">import</span> matplotlib.colors <span class=\"hljs-keyword\">as</span> mcolors <span class=\"hljs-keyword\">from</span> matplotlib.patches <span class=\"hljs-keyword\">import</span> Rectangle <span class=\"hljs-comment\"># Load the iris dataset from Seaborn data repository</span> flower = sns.load_dataset(<span class=\"hljs-string\">'iris'</span>) <span class=\"hljs-comment\"># Create a blank figure with a white background</span> fig = plt.figure(figsize=(<span class=\"hljs-number\">9</span>, <span class=\"hljs-number\">8</span>), facecolor=<span class=\"hljs-string\">'white'</span>) <span class=\"hljs-comment\"># Add a subplot to the figure</span> ax = fig.add_subplot(<span class=\"hljs-number\">111</span>, projection=<span class=\"hljs-string\">'3d'</span>) <span class=\"hljs-comment\"># Set the background color of the axes to white</span> ax.set_facecolor(<span class=\"hljs-string\">'white'</span>) <span class=\"hljs-comment\"># Plot data points</span> scatter = ax.scatter(flower[<span class=\"hljs-string\">'sepal_length'</span>], flower[<span class=\"hljs-string\">'sepal_width'</span>], flower[<span class=\"hljs-string\">'petal_length'</span>], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;c=flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes, cmap=<span class=\"hljs-string\">'viridis'</span>, marker=<span class=\"hljs-string\">'o'</span>) <span class=\"hljs-comment\"># Set labels and title</span> ax.set_xlabel(<span class=\"hljs-string\">'Sepal Length (cm)'</span>) ax.set_ylabel(<span class=\"hljs-string\">'Sepal Width (cm)'</span>) ax.set_zlabel(<span class=\"hljs-string\">'Petal Length (cm)'</span>) ax.set_title(<span class=\"hljs-string\">'3D Scatterplot of Iris Dataset by Species'</span>) <span class=\"hljs-comment\"># Map numerical codes to actual species names</span> species_names = {<span class=\"hljs-number\">0</span>: <span class=\"hljs-string\">'setosa'</span>, <span class=\"hljs-number\">1</span>: <span class=\"hljs-string\">'versicolor'</span>, <span class=\"hljs-number\">2</span>: <span class=\"hljs-string\">'virginica'</span>} <span class=\"hljs-comment\"># Create a ScalarMappable object</span> norm = plt.Normalize(flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.<span class=\"hljs-built_in\">min</span>(), &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.<span class=\"hljs-built_in\">max</span>()) sm = plt.cm.ScalarMappable(cmap=<span class=\"hljs-string\">'viridis'</span>, norm=norm) sm.set_array([]) <span class=\"hljs-comment\"># Create the colorbar and adjust its spacing</span> cbar = plt.colorbar(sm, ticks=[<span class=\"hljs-number\">0</span>, <span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>], label=<span class=\"hljs-string\">'Species'</span>, fraction=<span class=\"hljs-number\">0.02</span>, pad=<span class=\"hljs-number\">0.1</span>) <span class=\"hljs-comment\"># Adjust colorbar position to increase space between colorbar and plot</span> cbar.ax.tick_params(labelsize=<span class=\"hljs-number\">10</span>) &nbsp;<span class=\"hljs-comment\"># Adjust the colorbar tick label size if needed</span> <span class=\"hljs-comment\"># Adjust figure layout to provide appropriate space around the plot</span> fig.subplots_adjust(left=<span class=\"hljs-number\">0.1</span>, right=<span class=\"hljs-number\">0.85</span>, top=<span class=\"hljs-number\">0.9</span>, bottom=<span class=\"hljs-number\">0.1</span>) &nbsp;<span class=\"hljs-comment\"># Adjust margins as needed</span> <span class=\"hljs-comment\"># Add legend</span> ax.legend(handles=scatter.legend_elements()[<span class=\"hljs-number\">0</span>], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; labels=[species_names[name] <span class=\"hljs-keyword\">for</span> name <span class=\"hljs-keyword\">in</span> flower[<span class=\"hljs-string\">'species'</span>].astype(<span class=\"hljs-string\">'category'</span>).cat.codes.unique()], &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; title=<span class=\"hljs-string\">'Species'</span>) plt.show() </pre> <p class=\"eng sub-en\" id=\"para-00035\">The resulting output will look like this:</p><p class=\"vn sub-vi\" id=\"para-00035\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00005\"><figure class=\"unnumbered\" data-id=\"fig-00005\"> <span data-type=\"media\" data-alt=\"A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\"><button type=\"button\" aria-label=\"Click to enlarge image of A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4450ea82e5a17d9127fa56d3d8faff4c53163b43.vi.webp\" data-media-type=\"image/png\" alt=\"A 3D scatter plot of the iris dataset by species showing the relationship between sepal length (cm), sepal width (cm), and petal length (cm) with a color gradient representing species setosa, versicolor, and virginica.\" width=\"1418\" height=\"1260\" loading=\"lazy\" data-original-src=\"../assets/4450ea82e5a17d9127fa56d3d8faff4c53163b43.jpg\"></button></span> </figure></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The resulting output will look like this:",
+          "vi": "Kết quả đầu ra sẽ có dạng như sau:",
+          "enClean": "The resulting output will look like this:",
+          "viClean": "Kết quả đầu ra sẽ có dạng như sau:"
+        }
+      ]
+    },
+    {
+      "id": "note-00006",
+      "type": "callout",
+      "titleVi": "",
+      "titleEn": "",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00049\">Các tập dữ liệu</p> <p class=\"vn\" id=\"para-00036\"><em data-effect=\"italics\">Lưu ý: Các tập dữ liệu chính được đề cập trong mã của chương cũng có thể được <a href=\"https://openstax.org/r/folders14a\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to downloaded here\">tải xuống tại đây</a>.</em></p> </div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00049\">Datasets</p> <p class=\"eng\" id=\"para-00036\"><em data-effect=\"italics\">Note: The primary datasets referenced in the chapter code may also be <a href=\"https://openstax.org/r/folders14a\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to downloaded here\">downloaded here</a>.</em></p> </div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00049\">Datasets</p><p class=\"vn sub-vi\" id=\"para-00049\">Các tập dữ liệu</p> <p class=\"eng sub-en\" id=\"para-00036\"><em data-effect=\"italics\">Note: The primary datasets referenced in the chapter code may also be <a href=\"https://openstax.org/r/folders14a\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to downloaded here\">downloaded here</a>.</em></p><p class=\"vn sub-vi\" id=\"para-00036\"><em data-effect=\"italics\">Lưu ý: Các tập dữ liệu chính được đề cập trong mã của chương cũng có thể được <a href=\"https://openstax.org/r/folders14a\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to downloaded here\">tải xuống tại đây</a>.</em></p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Datasets",
+          "vi": "Các tập dữ liệu",
+          "enClean": "Datasets",
+          "viClean": "Các tập dữ liệu"
+        },
+        {
+          "en": "<em data-effect=\"italics\">Note: The primary datasets referenced in the chapter code may also be <a href=\"https://openstax.org/r/folders14a\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to downloaded here\">downloaded here</a>.</em>",
+          "vi": "<em data-effect=\"italics\">Lưu ý: Các tập dữ liệu chính được đề cập trong mã của chương cũng có thể được <a href=\"https://openstax.org/r/folders14a\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to downloaded here\">tải xuống tại đây</a>.</em>",
+          "enClean": "Note: The primary datasets referenced in the chapter code may also be downloaded here.",
+          "viClean": "Lưu ý: Các tập dữ liệu chính được đề cập trong mã của chương cũng có thể được tải xuống tại đây."
+        }
+      ]
+    }
+  ]
+}

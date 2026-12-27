@@ -1,0 +1,274 @@
+{
+  "slug": "5-6-processor-architectures",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-5",
+  "titleVi": "5.6 Kiến trúc bộ xử lý",
+  "totalBlocks": 28,
+  "blocks": [
+    {
+      "id": "page_c0a99e6e-323a-4fc3-81fa-eb2e32f4c002_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">5.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Processor Architectures</span>",
+      "vi": "<span class=\"os-number\">5.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Kiến trúc bộ xử lý</span>",
+      "enClean": "5.6 Processor Architectures",
+      "viClean": "5.6 Kiến trúc bộ xử lý"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Discuss the history and advancements in traditional processor architectures and computation models",
+          "vi": "Trình bày lịch sử và những tiến bộ trong kiến trúc bộ xử lý truyền thống và các mô hình tính toán"
+        },
+        {
+          "en": "Define heterogeneity and discuss its effect on computer systems",
+          "vi": "Định nghĩa tính dị thể và trình bày ảnh hưởng của nó đối với các hệ thống máy tính"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Processors have a relatively short history that starts in the late 1960s; however, there have been big jumps since then. In this section, we learn about the evolution of processors from the dawn of processor design until today. The main measures of success of processors involve correctness, speed, power, reliability, and security.",
+      "vi": "Bộ xử lý có lịch sử tương đối ngắn, bắt đầu vào cuối thập niên 1960; tuy nhiên, kể từ đó đã có những bước tiến vượt bậc. Trong mục này, chúng ta tìm hiểu quá trình phát triển của bộ xử lý từ buổi đầu của thiết kế bộ xử lý cho đến ngày nay. Các tiêu chí chính để đánh giá mức độ thành công của bộ xử lý bao gồm tính đúng đắn, tốc độ, mức tiêu thụ điện năng, độ tin cậy và tính bảo mật.",
+      "enClean": "Processors have a relatively short history that starts in the late 1960s; however, there have been big jumps since then. In this section, we learn about the evolution of processors from the dawn of processor design until today. The main measures of success of processors involve correctness, speed, power, reliability, and security.",
+      "viClean": "Bộ xử lý có lịch sử tương đối ngắn, bắt đầu vào cuối thập niên 1960; tuy nhiên, kể từ đó đã có những bước tiến vượt bậc. Trong mục này, chúng ta tìm hiểu quá trình phát triển của bộ xử lý từ buổi đầu của thiết kế bộ xử lý cho đến ngày nay. Các tiêu chí chính để đánh giá mức độ thành công của bộ xử lý bao gồm tính đúng đắn, tốc độ, mức tiêu thụ điện năng, độ tin cậy và tính bảo mật."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Speed has been the main measure of success for some time. But then computer designers began to worry about battery life (for portable devices) and the electricity bill (for big machines) so power became a pivotal issue. As computers have invaded almost all aspects of our lives, reliability has become a must because we do not want computers to fail. With the widespread use of the Internet and peoples’ need to be connected all the time, security has also become an issue.",
+      "vi": "Trong một thời gian, tốc độ là tiêu chí chính để đánh giá mức độ thành công. Tuy nhiên, các nhà thiết kế máy tính bắt đầu quan tâm đến thời lượng pin (đối với thiết bị di động) và hóa đơn tiền điện (đối với các máy lớn), khiến mức tiêu thụ điện năng trở thành vấn đề then chốt. Khi máy tính hiện diện trong hầu hết mọi khía cạnh của cuộc sống, độ tin cậy trở thành yêu cầu thiết yếu vì chúng ta không muốn máy tính gặp sự cố. Với việc Internet được sử dụng rộng rãi và nhu cầu luôn kết nối của mọi người, tính bảo mật cũng trở thành một vấn đề đáng quan tâm.",
+      "enClean": "Speed has been the main measure of success for some time. But then computer designers began to worry about battery life (for portable devices) and the electricity bill (for big machines) so power became a pivotal issue. As computers have invaded almost all aspects of our lives, reliability has become a must because we do not want computers to fail. With the widespread use of the Internet and peoples’ need to be connected all the time, security has also become an issue.",
+      "viClean": "Trong một thời gian, tốc độ là tiêu chí chính để đánh giá mức độ thành công. Tuy nhiên, các nhà thiết kế máy tính bắt đầu quan tâm đến thời lượng pin (đối với thiết bị di động) và hóa đơn tiền điện (đối với các máy lớn), khiến mức tiêu thụ điện năng trở thành vấn đề then chốt. Khi máy tính hiện diện trong hầu hết mọi khía cạnh của cuộc sống, độ tin cậy trở thành yêu cầu thiết yếu vì chúng ta không muốn máy tính gặp sự cố. Với việc Internet được sử dụng rộng rãi và nhu cầu luôn kết nối của mọi người, tính bảo mật cũng trở thành một vấn đề đáng quan tâm."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Homogeneous Processor Architectures",
+      "vi": "Kiến trúc bộ xử lý đồng thể",
+      "enClean": "Homogeneous Processor Architectures",
+      "viClean": "Kiến trúc bộ xử lý đồng thể"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "The current processors contain several CPUs inside the chip. If these CPUs are copies of each other, the design is <span data-type=\"term\" id=\"term-00001\" group-by=\"h\">homogeneous</span>. If there are different types of CPUs, some are fast but power hungry while others are slow but power efficient, the design is called <span data-type=\"term\" id=\"term-00002\" group-by=\"h\">heterogeneous</span>. An example of heterogeneous processors is the chip inside the latest MacBook Pro.",
+      "vi": "Các bộ xử lý hiện nay có nhiều CPU bên trong một chip. Nếu các CPU này là những bản sao của nhau, thiết kế đó là <span data-type=\"term\" id=\"term-00001\" group-by=\"h\">đồng thể</span>. Nếu có nhiều loại CPU khác nhau, trong đó một số có tốc độ cao nhưng tiêu thụ nhiều điện năng, còn những CPU khác có tốc độ thấp nhưng tiết kiệm điện, thiết kế đó được gọi là <span data-type=\"term\" id=\"term-00002\" group-by=\"h\">dị thể</span>. Một ví dụ về bộ xử lý dị thể là chip bên trong mẫu MacBook Pro mới nhất.",
+      "enClean": "The current processors contain several CPUs inside the chip. If these CPUs are copies of each other, the design is homogeneous. If there are different types of CPUs, some are fast but power hungry while others are slow but power efficient, the design is called heterogeneous. An example of heterogeneous processors is the chip inside the latest MacBook Pro.",
+      "viClean": "Các bộ xử lý hiện nay có nhiều CPU bên trong một chip. Nếu các CPU này là những bản sao của nhau, thiết kế đó là đồng thể. Nếu có nhiều loại CPU khác nhau, trong đó một số có tốc độ cao nhưng tiêu thụ nhiều điện năng, còn những CPU khác có tốc độ thấp nhưng tiết kiệm điện, thiết kế đó được gọi là dị thể. Một ví dụ về bộ xử lý dị thể là chip bên trong mẫu MacBook Pro mới nhất."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "In its earliest version, a processor was just a big, bulky, black box that got its instruction from memory, executed it, got the next instruction, and so on. What was bad about this simple design? First, having one big bulky circuit made it slow and power hungry. Second, not all instructions took the same amount of time; a floating-point computation took as much as ten times longer than an integer computation. But since this design was one box working with one clock, the clock cycle had to be as big as the slowest instruction. The processor executed at the speed of the slowest instruction; therefore, even though the design was simple, it suffered from performance and power issues. However, physics came to the rescue.",
+      "vi": "Ở phiên bản đầu tiên, bộ xử lý chỉ là một hộp đen lớn, cồng kềnh, nhận lệnh từ bộ nhớ, thực thi lệnh, nhận lệnh tiếp theo, rồi tiếp tục như vậy. Thiết kế đơn giản này có nhược điểm gì? Thứ nhất, việc sử dụng một mạch lớn, cồng kềnh khiến bộ xử lý chậm và tiêu thụ nhiều điện năng. Thứ hai, thời gian thực thi các lệnh không giống nhau; một phép tính dấu phẩy động có thể mất thời gian gấp mười lần một phép tính số nguyên. Tuy nhiên, vì thiết kế này là một hộp duy nhất hoạt động theo một xung nhịp, chu kỳ xung nhịp phải dài bằng thời gian thực thi lệnh chậm nhất. Bộ xử lý hoạt động với tốc độ của lệnh chậm nhất; do đó, dù thiết kế đơn giản, nó vẫn gặp vấn đề về hiệu năng và mức tiêu thụ điện năng. Tuy nhiên, vật lý đã mang đến giải pháp.",
+      "enClean": "In its earliest version, a processor was just a big, bulky, black box that got its instruction from memory, executed it, got the next instruction, and so on. What was bad about this simple design? First, having one big bulky circuit made it slow and power hungry. Second, not all instructions took the same amount of time; a floating-point computation took as much as ten times longer than an integer computation. But since this design was one box working with one clock, the clock cycle had to be as big as the slowest instruction. The processor executed at the speed of the slowest instruction; therefore, even though the design was simple, it suffered from performance and power issues. However, physics came to the rescue.",
+      "viClean": "Ở phiên bản đầu tiên, bộ xử lý chỉ là một hộp đen lớn, cồng kềnh, nhận lệnh từ bộ nhớ, thực thi lệnh, nhận lệnh tiếp theo, rồi tiếp tục như vậy. Thiết kế đơn giản này có nhược điểm gì? Thứ nhất, việc sử dụng một mạch lớn, cồng kềnh khiến bộ xử lý chậm và tiêu thụ nhiều điện năng. Thứ hai, thời gian thực thi các lệnh không giống nhau; một phép tính dấu phẩy động có thể mất thời gian gấp mười lần một phép tính số nguyên. Tuy nhiên, vì thiết kế này là một hộp duy nhất hoạt động theo một xung nhịp, chu kỳ xung nhịp phải dài bằng thời gian thực thi lệnh chậm nhất. Bộ xử lý hoạt động với tốc độ của lệnh chậm nhất; do đó, dù thiết kế đơn giản, nó vẫn gặp vấn đề về hiệu năng và mức tiêu thụ điện năng. Tuy nhiên, vật lý đã mang đến giải pháp."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Các khái niệm trong thực tiễn",
+      "titleEn": "Concepts In Practice",
+      "subtitleVi": "Mạng xã hội và siêu máy tính",
+      "subtitleEn": "Social Media and Supercomputers",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00006-vn\" class=\"vn\">Hàng tỷ người sử dụng các trang mạng xã hội như Facebook, X (trước đây là Twitter), YouTube và Instagram mỗi ngày, đồng thời cùng một lúc. Điều này có nghĩa là chúng ta cần những siêu máy tính có thể phục vụ tất cả những người này, lưu trữ và xử lý lượng dữ liệu khổng lồ trong thời gian ngắn mà không bị ngừng hoạt động. Không thể thực hiện điều này chỉ với một bộ xử lý đa lõi đơn giản; cần đến hàng triệu bộ xử lý đa lõi và hàng nghìn, thậm chí hàng triệu, bộ tăng tốc như GPU, TPU và FPGA.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00006\" class=\"eng\">Billions of people use social media sites such as Facebook, X (formerly Twitter), YouTube, and Instagram every day and at the same time. This means we need supercomputers that can serve all these people, store and manipulate huge amounts of data in a short time, and not go down. This cannot be done with a simple multicore; it requires millions of multicores and thousands, if not millions, of accelerators such as GPUs, TPUs, and FPGAs.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00006\" class=\"eng sub-en\">Billions of people use social media sites such as Facebook, X (formerly Twitter), YouTube, and Instagram every day and at the same time. This means we need supercomputers that can serve all these people, store and manipulate huge amounts of data in a short time, and not go down. This cannot be done with a simple multicore; it requires millions of multicores and thousands, if not millions, of accelerators such as GPUs, TPUs, and FPGAs.</p><p id=\"para-00006-vn\" class=\"vn sub-vi\">Hàng tỷ người sử dụng các trang mạng xã hội như Facebook, X (trước đây là Twitter), YouTube và Instagram mỗi ngày, đồng thời cùng một lúc. Điều này có nghĩa là chúng ta cần những siêu máy tính có thể phục vụ tất cả những người này, lưu trữ và xử lý lượng dữ liệu khổng lồ trong thời gian ngắn mà không bị ngừng hoạt động. Không thể thực hiện điều này chỉ với một bộ xử lý đa lõi đơn giản; cần đến hàng triệu bộ xử lý đa lõi và hàng nghìn, thậm chí hàng triệu, bộ tăng tốc như GPU, TPU và FPGA.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Billions of people use social media sites such as Facebook, X (formerly Twitter), YouTube, and Instagram every day and at the same time. This means we need supercomputers that can serve all these people, store and manipulate huge amounts of data in a short time, and not go down. This cannot be done with a simple multicore; it requires millions of multicores and thousands, if not millions, of accelerators such as GPUs, TPUs, and FPGAs.",
+          "vi": "Hàng tỷ người sử dụng các trang mạng xã hội như Facebook, X (trước đây là Twitter), YouTube và Instagram mỗi ngày, đồng thời cùng một lúc. Điều này có nghĩa là chúng ta cần những siêu máy tính có thể phục vụ tất cả những người này, lưu trữ và xử lý lượng dữ liệu khổng lồ trong thời gian ngắn mà không bị ngừng hoạt động. Không thể thực hiện điều này chỉ với một bộ xử lý đa lõi đơn giản; cần đến hàng triệu bộ xử lý đa lõi và hàng nghìn, thậm chí hàng triệu, bộ tăng tốc như GPU, TPU và FPGA.",
+          "enClean": "Billions of people use social media sites such as Facebook, X (formerly Twitter), YouTube, and Instagram every day and at the same time. This means we need supercomputers that can serve all these people, store and manipulate huge amounts of data in a short time, and not go down. This cannot be done with a simple multicore; it requires millions of multicores and thousands, if not millions, of accelerators such as GPUs, TPUs, and FPGAs.",
+          "viClean": "Hàng tỷ người sử dụng các trang mạng xã hội như Facebook, X (trước đây là Twitter), YouTube và Instagram mỗi ngày, đồng thời cùng một lúc. Điều này có nghĩa là chúng ta cần những siêu máy tính có thể phục vụ tất cả những người này, lưu trữ và xử lý lượng dữ liệu khổng lồ trong thời gian ngắn mà không bị ngừng hoạt động. Không thể thực hiện điều này chỉ với một bộ xử lý đa lõi đơn giản; cần đến hàng triệu bộ xử lý đa lõi và hàng nghìn, thậm chí hàng triệu, bộ tăng tốc như GPU, TPU và FPGA."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Moore’s Law and Dennard Scaling",
+      "vi": "Định luật Moore và quy luật Dennard",
+      "enClean": "Moore’s Law and Dennard Scaling",
+      "viClean": "Định luật Moore và quy luật Dennard"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "In 1965, Gordon Moore (cofounder of Intel) published a short paper that predicted that the number of devices inside the processor would double every 18 months, called <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"M\">Moore’s law</span>. Since transistors are the building blocks of logic gates, and logic gates are the building blocks of pieces such as adders, multipliers, and registers, then more transistors would mean more features implemented in the processor, hopefully leading to better performance. More transistors inside the processor’s chip meant that transistors would get smaller in size, and smaller transistors would mean faster transistors. Not only that, but Robert Dennard from IBM found that as transistors got smaller, the power consumed and dissipated was also reduced in a phenomenon known as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"D\">Dennard scaling</span>.",
+      "vi": "Năm 1965, Gordon Moore (đồng sáng lập Intel) công bố một bài báo ngắn dự đoán rằng số lượng linh kiện bên trong bộ xử lý sẽ tăng gấp đôi sau mỗi 18 tháng; dự đoán này được gọi là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"M\">định luật Moore</span>. Vì transistor là thành phần cấu tạo nên các cổng logic, còn cổng logic là thành phần cấu tạo nên các bộ phận như bộ cộng, bộ nhân và thanh ghi, nên số lượng transistor nhiều hơn đồng nghĩa với việc bộ xử lý có thể tích hợp nhiều tính năng hơn, qua đó hy vọng đạt hiệu năng tốt hơn. Khi số lượng transistor trên chip bộ xử lý tăng lên, kích thước của chúng phải nhỏ hơn; transistor nhỏ hơn sẽ hoạt động nhanh hơn. Không chỉ vậy, Robert Dennard của IBM còn phát hiện rằng khi transistor nhỏ đi, mức năng lượng tiêu thụ và tỏa ra cũng giảm; hiện tượng này được gọi là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"D\">quy luật Dennard</span>.",
+      "enClean": "In 1965, Gordon Moore (cofounder of Intel) published a short paper that predicted that the number of devices inside the processor would double every 18 months, called Moore’s law. Since transistors are the building blocks of logic gates, and logic gates are the building blocks of pieces such as adders, multipliers, and registers, then more transistors would mean more features implemented in the processor, hopefully leading to better performance. More transistors inside the processor’s chip meant that transistors would get smaller in size, and smaller transistors would mean faster transistors. Not only that, but Robert Dennard from IBM found that as transistors got smaller, the power consumed and dissipated was also reduced in a phenomenon known as Dennard scaling.",
+      "viClean": "Năm 1965, Gordon Moore (đồng sáng lập Intel) công bố một bài báo ngắn dự đoán rằng số lượng linh kiện bên trong bộ xử lý sẽ tăng gấp đôi sau mỗi 18 tháng; dự đoán này được gọi là định luật Moore. Vì transistor là thành phần cấu tạo nên các cổng logic, còn cổng logic là thành phần cấu tạo nên các bộ phận như bộ cộng, bộ nhân và thanh ghi, nên số lượng transistor nhiều hơn đồng nghĩa với việc bộ xử lý có thể tích hợp nhiều tính năng hơn, qua đó hy vọng đạt hiệu năng tốt hơn. Khi số lượng transistor trên chip bộ xử lý tăng lên, kích thước của chúng phải nhỏ hơn; transistor nhỏ hơn sẽ hoạt động nhanh hơn. Không chỉ vậy, Robert Dennard của IBM còn phát hiện rằng khi transistor nhỏ đi, mức năng lượng tiêu thụ và tỏa ra cũng giảm; hiện tượng này được gọi là quy luật Dennard."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Traditional Processor Architectures",
+      "vi": "Các kiến trúc bộ xử lý truyền thống",
+      "enClean": "Traditional Processor Architectures",
+      "viClean": "Các kiến trúc bộ xử lý truyền thống"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Figure 5.26</a> shows how the processor evolved from the single cycle implementation to more sophisticated and higher performance designs thanks to Moore’s law and its enabling technology, Dennard scaling.",
+      "vi": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Hình 5.26</a> cho thấy bộ xử lý đã phát triển từ cách triển khai một chu kỳ thành các thiết kế tinh vi hơn, có hiệu năng cao hơn nhờ định luật Moore và công nghệ tạo điều kiện cho định luật này là quy luật Dennard.",
+      "enClean": "Figure 5.26 shows how the processor evolved from the single cycle implementation to more sophisticated and higher performance designs thanks to Moore’s law and its enabling technology, Dennard scaling.",
+      "viClean": "Hình 5.26 cho thấy bộ xử lý đã phát triển từ cách triển khai một chu kỳ thành các thiết kế tinh vi hơn, có hiệu năng cao hơn nhờ định luật Moore và công nghệ tạo điều kiện cho định luật này là quy luật Dennard."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-5-6-1.vi.webp",
+      "number": "5.26",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Trong chưa đầy 70 năm, bộ xử lý đã phát triển từ thiết kế đơn giản triển khai một chu kỳ (a), sang kỹ thuật tạo đường ống lệnh (b), rồi đến thiết kế siêu vô hướng rất tinh vi (c). (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The processor has evolved from the (a) simple design single-cycle implementation to (b) pipelining to the very sophisticated (c) superscalar design in less than 70 years. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "If you think about what this bulky box in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Figure 5.26</a>(a) really does, you reach the following conclusion: it does few things repetitively with each instruction. It fetches an instruction from memory, decodes this instruction to know what needs to be done, and issues the instruction to the correct execution units (e.g., an integer operation to the integer execution unit and a floating-point operation to floating point execution unit).",
+      "vi": "Nếu suy nghĩ về chức năng thực sự của khối phần cứng cồng kềnh trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Hình 5.26</a>(a), bạn sẽ đi đến kết luận sau: khối này thực hiện lặp đi lặp lại một số ít thao tác với mỗi lệnh. Nó lấy lệnh từ bộ nhớ, giải mã lệnh để xác định việc cần làm, rồi chuyển lệnh đến các đơn vị thực thi phù hợp (ví dụ: phép toán số nguyên được chuyển đến đơn vị thực thi số nguyên, còn phép toán số dấu phẩy động được chuyển đến đơn vị thực thi số dấu phẩy động).",
+      "enClean": "If you think about what this bulky box in Figure 5.26(a) really does, you reach the following conclusion: it does few things repetitively with each instruction. It fetches an instruction from memory, decodes this instruction to know what needs to be done, and issues the instruction to the correct execution units (e.g., an integer operation to the integer execution unit and a floating-point operation to floating point execution unit).",
+      "viClean": "Nếu suy nghĩ về chức năng thực sự của khối phần cứng cồng kềnh trong Hình 5.26(a), bạn sẽ đi đến kết luận sau: khối này thực hiện lặp đi lặp lại một số ít thao tác với mỗi lệnh. Nó lấy lệnh từ bộ nhớ, giải mã lệnh để xác định việc cần làm, rồi chuyển lệnh đến các đơn vị thực thi phù hợp (ví dụ: phép toán số nguyên được chuyển đến đơn vị thực thi số nguyên, còn phép toán số dấu phẩy động được chuyển đến đơn vị thực thi số dấu phẩy động)."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "After execution, it writes the result of the operation back to a destination specified by the instruction, which is called the commit. Given this description, why not take the bulky piece of hardware in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Figure 5.26</a>(a) and divide it into these pieces: fetch, decode, issue, execute, and commit? Each piece does the work needed by the following piece in a technique called <span data-type=\"term\" id=\"term-00005\" group-by=\"p\">pipelining</span>, with each piece called a phase (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Figure 5.26</a>(b)). What do we gain from this?",
+      "vi": "Sau khi thực thi, bộ xử lý ghi kết quả phép toán trở lại đích được chỉ định trong lệnh; thao tác này được gọi là xác nhận hoàn tất. Với mô tả trên, tại sao không chia khối phần cứng cồng kềnh trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Hình 5.26</a>(a) thành các phần: nạp lệnh, giải mã, phát lệnh, thực thi và xác nhận hoàn tất? Mỗi phần thực hiện công việc cần thiết trước khi chuyển sang phần tiếp theo theo một kỹ thuật gọi là <span data-type=\"term\" id=\"term-00005\" group-by=\"p\">kỹ thuật tạo đường ống lệnh</span>, trong đó mỗi phần được gọi là một giai đoạn (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Hình 5.26</a>(b)). Chúng ta thu được lợi ích gì từ cách làm này?",
+      "enClean": "After execution, it writes the result of the operation back to a destination specified by the instruction, which is called the commit. Given this description, why not take the bulky piece of hardware in Figure 5.26(a) and divide it into these pieces: fetch, decode, issue, execute, and commit? Each piece does the work needed by the following piece in a technique called pipelining, with each piece called a phase (Figure 5.26(b)). What do we gain from this?",
+      "viClean": "Sau khi thực thi, bộ xử lý ghi kết quả phép toán trở lại đích được chỉ định trong lệnh; thao tác này được gọi là xác nhận hoàn tất. Với mô tả trên, tại sao không chia khối phần cứng cồng kềnh trong Hình 5.26(a) thành các phần: nạp lệnh, giải mã, phát lệnh, thực thi và xác nhận hoàn tất? Mỗi phần thực hiện công việc cần thiết trước khi chuyển sang phần tiếp theo theo một kỹ thuật gọi là kỹ thuật tạo đường ống lệnh, trong đó mỗi phần được gọi là một giai đoạn (Hình 5.26(b)). Chúng ta thu được lợi ích gì từ cách làm này?"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "First, each phase is now much less complicated, less power hungry, and faster. Second, once the fetch phase finishes fetching the first instruction and hands it to the decode phase, the fetch phase hardware is now free to fetch the second instruction. By the time the decode phase is done with instruction 1 and hands it to the issue phase, the fetch phase hands to it instruction 2 and starts fetching instruction 3, which is a form of parallelism.",
+      "vi": "Thứ nhất, mỗi giai đoạn giờ đây đơn giản hơn nhiều, tiêu thụ ít điện năng hơn và nhanh hơn. Thứ hai, ngay khi giai đoạn nạp hoàn tất việc nạp lệnh đầu tiên và chuyển lệnh đó cho giai đoạn giải mã, phần cứng của giai đoạn nạp được giải phóng để nạp lệnh thứ hai. Khi giai đoạn giải mã xử lý xong lệnh 1 và chuyển lệnh đó sang giai đoạn phát lệnh, giai đoạn nạp chuyển lệnh 2 cho giai đoạn giải mã và bắt đầu nạp lệnh 3; đây là một dạng tính song song.",
+      "enClean": "First, each phase is now much less complicated, less power hungry, and faster. Second, once the fetch phase finishes fetching the first instruction and hands it to the decode phase, the fetch phase hardware is now free to fetch the second instruction. By the time the decode phase is done with instruction 1 and hands it to the issue phase, the fetch phase hands to it instruction 2 and starts fetching instruction 3, which is a form of parallelism.",
+      "viClean": "Thứ nhất, mỗi giai đoạn giờ đây đơn giản hơn nhiều, tiêu thụ ít điện năng hơn và nhanh hơn. Thứ hai, ngay khi giai đoạn nạp hoàn tất việc nạp lệnh đầu tiên và chuyển lệnh đó cho giai đoạn giải mã, phần cứng của giai đoạn nạp được giải phóng để nạp lệnh thứ hai. Khi giai đoạn giải mã xử lý xong lệnh 1 và chuyển lệnh đó sang giai đoạn phát lệnh, giai đoạn nạp chuyển lệnh 2 cho giai đoạn giải mã và bắt đầu nạp lệnh 3; đây là một dạng tính song song."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "If we take a snapshot of the pipeline during the execution of the program, we find different pipeline phases working on different instructions. We call this type of parallelism <span data-type=\"term\" id=\"term-00006\" group-by=\"t\">temporal parallelism</span>. The benefit is that this parallelism—or better performance—is done with no involvement from the programmer. The hardware is doing it for you.",
+      "vi": "Nếu chụp nhanh đường ống lệnh trong khi chương trình đang thực thi, ta sẽ thấy các giai đoạn khác nhau của đường ống lệnh đang xử lý những lệnh khác nhau. Ta gọi loại tính song song này là <span data-type=\"term\" id=\"term-00006\" group-by=\"t\">tính song song thời gian</span>. Lợi ích là tính song song này (hay hiệu năng tốt hơn) đạt được mà không cần lập trình viên can thiệp. Phần cứng tự thực hiện việc đó.",
+      "enClean": "If we take a snapshot of the pipeline during the execution of the program, we find different pipeline phases working on different instructions. We call this type of parallelism temporal parallelism. The benefit is that this parallelism—or better performance—is done with no involvement from the programmer. The hardware is doing it for you.",
+      "viClean": "Nếu chụp nhanh đường ống lệnh trong khi chương trình đang thực thi, ta sẽ thấy các giai đoạn khác nhau của đường ống lệnh đang xử lý những lệnh khác nhau. Ta gọi loại tính song song này là tính song song thời gian. Lợi ích là tính song song này (hay hiệu năng tốt hơn) đạt được mà không cần lập trình viên can thiệp. Phần cứng tự thực hiện việc đó."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "With more and more transistors available, designers move to executing several instructions at the same time, which means that several execution units are needed. The other phases must be modified to fetch/decode/issue several instructions at the same time, which is referred to as capability as shown in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Figure 5.26</a>(c). Another type of parallelism is <span data-type=\"term\" id=\"term-00007\" group-by=\"s\">superscalar capability</span>, which is an execution unit that allows several instructions to be executed at the same time using another type of parallelism, <span data-type=\"term\" id=\"term-00008\" group-by=\"s\">spatial parallelism</span>. If you look closely at <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Figure 5.26</a>(c), you realize it combines both the temporal parallelism (from pipelining) and spatial parallelism (from superscalar capability).",
+      "vi": "Khi ngày càng có nhiều transistor, các nhà thiết kế chuyển sang thực thi nhiều lệnh cùng lúc, đồng nghĩa với việc cần có nhiều đơn vị thực thi. Các giai đoạn khác phải được điều chỉnh để nạp/giải mã/phát nhiều lệnh cùng lúc; khả năng này được minh họa trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Hình 5.26</a>(c). Một loại tính song song khác là <span data-type=\"term\" id=\"term-00007\" group-by=\"s\">khả năng siêu vô hướng</span>, tức khả năng của một đơn vị thực thi cho phép thực thi nhiều lệnh cùng lúc bằng một loại tính song song khác là <span data-type=\"term\" id=\"term-00008\" group-by=\"s\">tính song song không gian</span>. Nếu quan sát kỹ <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.26\">Hình 5.26</a>(c), ta sẽ nhận ra hình này kết hợp cả tính song song thời gian (nhờ kỹ thuật tạo đường ống lệnh) lẫn tính song song không gian (nhờ khả năng siêu vô hướng).",
+      "enClean": "With more and more transistors available, designers move to executing several instructions at the same time, which means that several execution units are needed. The other phases must be modified to fetch/decode/issue several instructions at the same time, which is referred to as capability as shown in Figure 5.26(c). Another type of parallelism is superscalar capability, which is an execution unit that allows several instructions to be executed at the same time using another type of parallelism, spatial parallelism. If you look closely at Figure 5.26(c), you realize it combines both the temporal parallelism (from pipelining) and spatial parallelism (from superscalar capability).",
+      "viClean": "Khi ngày càng có nhiều transistor, các nhà thiết kế chuyển sang thực thi nhiều lệnh cùng lúc, đồng nghĩa với việc cần có nhiều đơn vị thực thi. Các giai đoạn khác phải được điều chỉnh để nạp/giải mã/phát nhiều lệnh cùng lúc; khả năng này được minh họa trong Hình 5.26(c). Một loại tính song song khác là khả năng siêu vô hướng, tức khả năng của một đơn vị thực thi cho phép thực thi nhiều lệnh cùng lúc bằng một loại tính song song khác là tính song song không gian. Nếu quan sát kỹ Hình 5.26(c), ta sẽ nhận ra hình này kết hợp cả tính song song thời gian (nhờ kỹ thuật tạo đường ống lệnh) lẫn tính song song không gian (nhờ khả năng siêu vô hướng)."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The next step in enhancing a processor’s performance is to fetch instructions from more than one thread, and you can technically execute two or more programs on the same processor at the same time. This is called <span data-type=\"term\" id=\"term-00009\" group-by=\"s\">simultaneous multithreading (SMT)</span>, which Intel calls hyperthreading technology.",
+      "vi": "Bước tiếp theo để nâng cao hiệu năng của bộ xử lý là nạp lệnh từ nhiều luồng, nhờ đó về mặt kỹ thuật, bạn có thể thực thi đồng thời hai chương trình trở lên trên cùng một bộ xử lý. Cách này được gọi là <span data-type=\"term\" id=\"term-00009\" group-by=\"s\">đa luồng đồng thời (SMT)</span>; Intel gọi công nghệ này là siêu phân luồng.",
+      "enClean": "The next step in enhancing a processor’s performance is to fetch instructions from more than one thread, and you can technically execute two or more programs on the same processor at the same time. This is called simultaneous multithreading (SMT), which Intel calls hyperthreading technology.",
+      "viClean": "Bước tiếp theo để nâng cao hiệu năng của bộ xử lý là nạp lệnh từ nhiều luồng, nhờ đó về mặt kỹ thuật, bạn có thể thực thi đồng thời hai chương trình trở lên trên cùng một bộ xử lý. Cách này được gọi là đa luồng đồng thời (SMT); Intel gọi công nghệ này là siêu phân luồng."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "This last enhancement was introduced in the early 2000s, but something happened around 2004 that pushed both the hardware and software communities to change gears. Dennard scaling stopped and designers kept increasing the frequency of processors to make them faster. This led to a complete stall because increasing frequency resulted in drastic increases in power consumption.",
+      "vi": "Cải tiến cuối cùng này được giới thiệu vào đầu những năm 2000, nhưng một sự kiện xảy ra vào khoảng năm 2004 đã thúc đẩy cả cộng đồng phần cứng lẫn phần mềm thay đổi hướng phát triển. Quy luật Dennard ngừng phát huy hiệu quả, nhưng các nhà thiết kế vẫn tiếp tục tăng tần số bộ xử lý để làm chúng nhanh hơn. Điều này dẫn đến tình trạng đình trệ hoàn toàn, vì việc tăng tần số khiến mức tiêu thụ điện năng tăng mạnh.",
+      "enClean": "This last enhancement was introduced in the early 2000s, but something happened around 2004 that pushed both the hardware and software communities to change gears. Dennard scaling stopped and designers kept increasing the frequency of processors to make them faster. This led to a complete stall because increasing frequency resulted in drastic increases in power consumption.",
+      "viClean": "Cải tiến cuối cùng này được giới thiệu vào đầu những năm 2000, nhưng một sự kiện xảy ra vào khoảng năm 2004 đã thúc đẩy cả cộng đồng phần cứng lẫn phần mềm thay đổi hướng phát triển. Quy luật Dennard ngừng phát huy hiệu quả, nhưng các nhà thiết kế vẫn tiếp tục tăng tần số bộ xử lý để làm chúng nhanh hơn. Điều này dẫn đến tình trạng đình trệ hoàn toàn, vì việc tăng tần số khiến mức tiêu thụ điện năng tăng mạnh."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Multiple Cores",
+      "vi": "Nhiều lõi xử lý",
+      "enClean": "Multiple Cores",
+      "viClean": "Nhiều lõi xử lý"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "With the stop of Dennard scaling and the inability to increase the frequency of the processor, it was time for a drastic change. On one chip, instead of putting one processor, designers decided to put multiple processors called cores inside the same chip which started the multicore era. All the processors we use today, from our watches to big supercomputers, are multicore processors.",
+      "vi": "Khi quy luật Dennard không còn phát huy hiệu quả và không thể tiếp tục tăng tần số bộ xử lý, đã đến lúc cần có một thay đổi lớn. Thay vì đặt một bộ xử lý trên một chip, các nhà thiết kế quyết định tích hợp nhiều bộ xử lý, gọi là các lõi xử lý, vào cùng một chip; điều này mở đầu cho kỷ nguyên đa lõi. Ngày nay, mọi bộ xử lý chúng ta sử dụng, từ đồng hồ đến siêu máy tính lớn, đều là bộ xử lý đa lõi.",
+      "enClean": "With the stop of Dennard scaling and the inability to increase the frequency of the processor, it was time for a drastic change. On one chip, instead of putting one processor, designers decided to put multiple processors called cores inside the same chip which started the multicore era. All the processors we use today, from our watches to big supercomputers, are multicore processors.",
+      "viClean": "Khi quy luật Dennard không còn phát huy hiệu quả và không thể tiếp tục tăng tần số bộ xử lý, đã đến lúc cần có một thay đổi lớn. Thay vì đặt một bộ xử lý trên một chip, các nhà thiết kế quyết định tích hợp nhiều bộ xử lý, gọi là các lõi xử lý, vào cùng một chip; điều này mở đầu cho kỷ nguyên đa lõi. Ngày nay, mọi bộ xử lý chúng ta sử dụng, từ đồng hồ đến siêu máy tính lớn, đều là bộ xử lý đa lõi."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "The trend is to increase the number of cores per chip while decreasing their frequency. Each core in the multicore is an SMT to avoid an increase in power consumption as well as an increase in chip temperature. There is one catch though; all previous techniques (such as pipelining, superscalar, and SMT) were giving us performance without the programmers getting involved. To make use of all the cores in the chip with multicore, programmers must write parallel code that requires the use of a parallel programming language. This is bound to become the norm.",
+      "vi": "Xu hướng hiện nay là tăng số lõi xử lý trên mỗi chip đồng thời giảm tần số của chúng. Mỗi lõi trong bộ xử lý đa lõi đều hỗ trợ đa luồng đồng thời (SMT) nhằm tránh làm tăng mức tiêu thụ điện năng cũng như nhiệt độ của chip. Tuy nhiên, có một điểm cần lưu ý: tất cả các kỹ thuật trước đây (như kỹ thuật tạo đường ống lệnh, khả năng siêu vô hướng và đa luồng đồng thời) đều giúp cải thiện hiệu năng mà không cần lập trình viên can thiệp. Để tận dụng tất cả các lõi xử lý trong chip đa lõi, lập trình viên phải viết mã song song, đòi hỏi sử dụng ngôn ngữ lập trình song song. Đây chắc chắn sẽ trở thành chuẩn mực.",
+      "enClean": "The trend is to increase the number of cores per chip while decreasing their frequency. Each core in the multicore is an SMT to avoid an increase in power consumption as well as an increase in chip temperature. There is one catch though; all previous techniques (such as pipelining, superscalar, and SMT) were giving us performance without the programmers getting involved. To make use of all the cores in the chip with multicore, programmers must write parallel code that requires the use of a parallel programming language. This is bound to become the norm.",
+      "viClean": "Xu hướng hiện nay là tăng số lõi xử lý trên mỗi chip đồng thời giảm tần số của chúng. Mỗi lõi trong bộ xử lý đa lõi đều hỗ trợ đa luồng đồng thời (SMT) nhằm tránh làm tăng mức tiêu thụ điện năng cũng như nhiệt độ của chip. Tuy nhiên, có một điểm cần lưu ý: tất cả các kỹ thuật trước đây (như kỹ thuật tạo đường ống lệnh, khả năng siêu vô hướng và đa luồng đồng thời) đều giúp cải thiện hiệu năng mà không cần lập trình viên can thiệp. Để tận dụng tất cả các lõi xử lý trong chip đa lõi, lập trình viên phải viết mã song song, đòi hỏi sử dụng ngôn ngữ lập trình song song. Đây chắc chắn sẽ trở thành chuẩn mực."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00018-vn\" class=\"vn\">Trong nửa thế kỷ qua, bộ vi xử lý (còn gọi là bộ xử lý) đã phát triển theo nhiều cách. Truy cập trang này để tìm hiểu thêm về <a href=\"https://openstax.org/r/76CMicroproData\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to microprocessor trend data\">dữ liệu xu hướng bộ vi xử lý</a> từ năm 1970 đến nay.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00018\" class=\"eng\">Microprocessors (also known as processors) have evolved in the last half century in many ways. Visit this site to learn more about <a href=\"https://openstax.org/r/76CMicroproData\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to microprocessor trend data\">microprocessor trend data</a> from 1970 to the present.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00018\" class=\"eng sub-en\">Microprocessors (also known as processors) have evolved in the last half century in many ways. Visit this site to learn more about <a href=\"https://openstax.org/r/76CMicroproData\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to microprocessor trend data\">microprocessor trend data</a> from 1970 to the present.</p><p id=\"para-00018-vn\" class=\"vn sub-vi\">Trong nửa thế kỷ qua, bộ vi xử lý (còn gọi là bộ xử lý) đã phát triển theo nhiều cách. Truy cập trang này để tìm hiểu thêm về <a href=\"https://openstax.org/r/76CMicroproData\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to microprocessor trend data\">dữ liệu xu hướng bộ vi xử lý</a> từ năm 1970 đến nay.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Microprocessors (also known as processors) have evolved in the last half century in many ways. Visit this site to learn more about <a href=\"https://openstax.org/r/76CMicroproData\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to microprocessor trend data\">microprocessor trend data</a> from 1970 to the present.",
+          "vi": "Trong nửa thế kỷ qua, bộ vi xử lý (còn gọi là bộ xử lý) đã phát triển theo nhiều cách. Truy cập trang này để tìm hiểu thêm về <a href=\"https://openstax.org/r/76CMicroproData\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to microprocessor trend data\">dữ liệu xu hướng bộ vi xử lý</a> từ năm 1970 đến nay.",
+          "enClean": "Microprocessors (also known as processors) have evolved in the last half century in many ways. Visit this site to learn more about microprocessor trend data from 1970 to the present.",
+          "viClean": "Trong nửa thế kỷ qua, bộ vi xử lý (còn gọi là bộ xử lý) đã phát triển theo nhiều cách. Truy cập trang này để tìm hiểu thêm về dữ liệu xu hướng bộ vi xử lý từ năm 1970 đến nay."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Heterogeneous Processor Architectures",
+      "vi": "Kiến trúc bộ xử lý dị thể",
+      "enClean": "Heterogeneous Processor Architectures",
+      "viClean": "Kiến trúc bộ xử lý dị thể"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Multicore processors are designed to be good on average for most <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"a\">applications</span>. However, they do not give the best performance for every single program. Designers have started introducing chips that have excellent performance, better than multicore, but for a small subset of program types. Examples of these chips are graphics processing units (GPUs), field programmable gate arrays (FPGAs), and tensors processing units (TPUs). The idea is to start the program on a multicore until there is a part where other chips excel. In that case, the multicore sends that piece of code to the other chips, and this gives rise to parallel programming for <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"h\">heterogeneous</span> systems (i.e., <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"c\">computer systems</span> that have chips with different capabilities). Laptops can now have a multicore plus GPU.",
+      "vi": "Bộ xử lý đa lõi được thiết kế để có hiệu năng trung bình tốt đối với hầu hết <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"a\">các ứng dụng</span>. Tuy nhiên, chúng không mang lại hiệu năng tốt nhất cho mọi chương trình. Các nhà thiết kế đã bắt đầu đưa vào những chip có hiệu năng vượt trội, tốt hơn bộ xử lý đa lõi, nhưng chỉ dành cho một tập hợp nhỏ các loại chương trình. Ví dụ về những chip này là bộ xử lý đồ họa (GPU), mảng cổng lập trình được tại hiện trường (FPGA) và bộ xử lý tensor (TPU). Ý tưởng là khởi chạy chương trình trên bộ xử lý đa lõi cho đến khi gặp một phần mà các chip khác xử lý tốt hơn. Khi đó, bộ xử lý đa lõi gửi đoạn mã đó sang các chip khác, từ đó hình thành lập trình song song cho các hệ thống <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"h\">dị thể</span> (tức là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"c\">các hệ thống máy tính</span> có các chip với những khả năng khác nhau). Máy tính xách tay hiện nay có thể được trang bị bộ xử lý đa lõi cùng với GPU.",
+      "enClean": "Multicore processors are designed to be good on average for most applications. However, they do not give the best performance for every single program. Designers have started introducing chips that have excellent performance, better than multicore, but for a small subset of program types. Examples of these chips are graphics processing units (GPUs), field programmable gate arrays (FPGAs), and tensors processing units (TPUs). The idea is to start the program on a multicore until there is a part where other chips excel. In that case, the multicore sends that piece of code to the other chips, and this gives rise to parallel programming for heterogeneous systems (i.e., computer systems that have chips with different capabilities). Laptops can now have a multicore plus GPU.",
+      "viClean": "Bộ xử lý đa lõi được thiết kế để có hiệu năng trung bình tốt đối với hầu hết các ứng dụng. Tuy nhiên, chúng không mang lại hiệu năng tốt nhất cho mọi chương trình. Các nhà thiết kế đã bắt đầu đưa vào những chip có hiệu năng vượt trội, tốt hơn bộ xử lý đa lõi, nhưng chỉ dành cho một tập hợp nhỏ các loại chương trình. Ví dụ về những chip này là bộ xử lý đồ họa (GPU), mảng cổng lập trình được tại hiện trường (FPGA) và bộ xử lý tensor (TPU). Ý tưởng là khởi chạy chương trình trên bộ xử lý đa lõi cho đến khi gặp một phần mà các chip khác xử lý tốt hơn. Khi đó, bộ xử lý đa lõi gửi đoạn mã đó sang các chip khác, từ đó hình thành lập trình song song cho các hệ thống dị thể (tức là các hệ thống máy tính có các chip với những khả năng khác nhau). Máy tính xách tay hiện nay có thể được trang bị bộ xử lý đa lõi cùng với GPU."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Multiple Nodes",
+      "vi": "Nhiều nút",
+      "enClean": "Multiple Nodes",
+      "viClean": "Nhiều nút"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Having multicore plus accelerator chips (e.g., GPUs) on the same board is now the norm and is called a node. But what about big machines that run in the cloud to give us services such as Amazon, Facebook, and X (formerly Twitter)? These big machines are built using thousands, if not millions, of nodes and they need an even more sophisticated way of programming.",
+      "vi": "Việc trang bị bộ xử lý đa lõi cùng các chip tăng tốc (ví dụ: GPU) trên cùng một bo mạch hiện đã trở thành thông lệ; cấu hình này được gọi là một nút. Nhưng còn những máy tính lớn chạy trên đám mây để cung cấp cho chúng ta các dịch vụ như Amazon, Facebook và X (trước đây là Twitter) thì sao? Những máy tính lớn này được xây dựng từ hàng nghìn, thậm chí hàng triệu nút, và cần một phương thức lập trình tinh vi hơn nữa.",
+      "enClean": "Having multicore plus accelerator chips (e.g., GPUs) on the same board is now the norm and is called a node. But what about big machines that run in the cloud to give us services such as Amazon, Facebook, and X (formerly Twitter)? These big machines are built using thousands, if not millions, of nodes and they need an even more sophisticated way of programming.",
+      "viClean": "Việc trang bị bộ xử lý đa lõi cùng các chip tăng tốc (ví dụ: GPU) trên cùng một bo mạch hiện đã trở thành thông lệ; cấu hình này được gọi là một nút. Nhưng còn những máy tính lớn chạy trên đám mây để cung cấp cho chúng ta các dịch vụ như Amazon, Facebook và X (trước đây là Twitter) thì sao? Những máy tính lớn này được xây dựng từ hàng nghìn, thậm chí hàng triệu nút, và cần một phương thức lập trình tinh vi hơn nữa."
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "slug": "20-4-interest-rate-risk",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-20",
+  "titleVi": "20.4 Rủi ro lãi suất",
+  "totalBlocks": 25,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">20.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Interest Rate Risk</span>",
+      "vi": "<span class=\"os-number\">20.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Rủi ro lãi suất</span>",
+      "enClean": "20.4 Interest Rate Risk",
+      "viClean": "20.4 Rủi ro lãi suất"
+    },
+    {
+      "id": "page_d12839d6-413a-4db7-ace5-a62c7760972c_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">20.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Interest Rate Risk</span>",
+      "vi": "<span class=\"os-number\">20.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Rủi ro lãi suất</span>",
+      "enClean": "20.4 Interest Rate Risk",
+      "viClean": "20.4 Rủi ro lãi suất"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Describe interest rate risk.",
+          "vi": "Mô tả rủi ro lãi suất."
+        },
+        {
+          "en": "Explain how a change in interest rates changes the value of cash flows.",
+          "vi": "Giải thích cách lãi suất thay đổi làm thay đổi giá trị của dòng tiền."
+        },
+        {
+          "en": "Describe the use of an interest rate swap.",
+          "vi": "Mô tả việc sử dụng hợp đồng hoán đổi lãi suất."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "An interest rate is simply the price of borrowing money. Just as other prices are volatile, interest rates are also volatile. Just as volatility in other prices leads to uncertain cash flows for a company, volatility in interest rates can also lead to uncertain cash flows.",
+      "vi": "Lãi suất đơn giản là giá của việc vay tiền. Cũng như các mức giá khác biến động, lãi suất cũng biến động. Cũng như sự biến động của các mức giá khác tạo ra dòng tiền không chắc chắn cho doanh nghiệp, sự biến động của lãi suất cũng có thể dẫn đến dòng tiền không chắc chắn.",
+      "enClean": "An interest rate is simply the price of borrowing money. Just as other prices are volatile, interest rates are also volatile. Just as volatility in other prices leads to uncertain cash flows for a company, volatility in interest rates can also lead to uncertain cash flows.",
+      "viClean": "Lãi suất đơn giản là giá của việc vay tiền. Cũng như các mức giá khác biến động, lãi suất cũng biến động. Cũng như sự biến động của các mức giá khác tạo ra dòng tiền không chắc chắn cho doanh nghiệp, sự biến động của lãi suất cũng có thể dẫn đến dòng tiền không chắc chắn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Measuring Interest Rate Risk",
+      "vi": "Đo lường rủi ro lãi suất",
+      "enClean": "Measuring Interest Rate Risk",
+      "viClean": "Đo lường rủi ro lãi suất"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Suppose that a company is supposed to pay a bill of $1,000 in 10 years. The present value of this bill depends on the level of interest rates. If the interest rate is 5%, the present value of the bill is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mo>$</mo><mn>1,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.05</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>10</mn></msup></mfrac><mo>=</mo><mo>$</mo><mn>613.91</mn></mrow></math></span>. If the interest rate rises to 6%, the present value of the bill is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mo>$</mo><mn>1,000</mn></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.06</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>10</mn></msup></mfrac><mo>=</mo><mo>$</mo><mn>558.39</mn></mrow></math></span>. The increase in the interest rate by 1% causes the present value of the expected cash flow to fall by <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>613.91</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>558.39</mn></mrow><mrow><mn>613.91</mn></mrow></mfrac><mo>=</mo><mn>0.0904</mn><mo>=</mo><mn>9.04%</mn></mrow></math></span>.",
+      "vi": "Giả sử một doanh nghiệp sẽ phải thanh toán hóa đơn trị giá 1.000 USD sau 10 năm. Giá trị hiện tại của hóa đơn này phụ thuộc vào mức lãi suất. Nếu lãi suất là 5%, giá trị hiện tại của hóa đơn là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>1.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,05</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>10</mn></msup></mfrac><mo>=</mo><mn>613,91</mn><mtext>&#xA0;USD</mtext></mrow></math></span>. Nếu lãi suất tăng lên 6%, giá trị hiện tại của hóa đơn là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>1.000</mn><mtext>&#xA0;USD</mtext></mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,06</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>10</mn></msup></mfrac><mo>=</mo><mn>558,39</mn><mtext>&#xA0;USD</mtext></mrow></math></span>. Lãi suất tăng 1% khiến giá trị hiện tại của dòng tiền dự kiến giảm <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>613,91</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>558,39</mn></mrow><mrow><mn>613,91</mn></mrow></mfrac><mo>=</mo><mn>0,0904</mn><mo>=</mo><mn>9,04%</mn></mrow></math></span>.",
+      "enClean": "Suppose that a company is supposed to pay a bill of $1,000 in 10 years. The present value of this bill depends on the level of interest rates. If the interest rate is 5%, the present value of the bill is $1,0001 + 0.0510=$613.91$1,0001 + 0.0510=$613.91. If the interest rate rises to 6%, the present value of the bill is $1,0001 + 0.0610=$558.39$1,0001 + 0.0610=$558.39. The increase in the interest rate by 1% causes the present value of the expected cash flow to fall by 613.91 - 558.39613.91=0.0904=9.04%.",
+      "viClean": "Giả sử một doanh nghiệp sẽ phải thanh toán hóa đơn trị giá 1.000 USD sau 10 năm. Giá trị hiện tại của hóa đơn này phụ thuộc vào mức lãi suất. Nếu lãi suất là 5%, giá trị hiện tại của hóa đơn là 1.000 USD(1 + 0,05)10=613,91 USD. Nếu lãi suất tăng lên 6%, giá trị hiện tại của hóa đơn là 1.000 USD(1 + 0,06)10=558,39 USD. Lãi suất tăng 1% khiến giá trị hiện tại của dòng tiền dự kiến giảm 613,91 - 558,39613,91=0,0904=9,04%."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Interest rate risk can be highlighted by looking at bonds. Consider two $1,000 face value bonds with a 5% coupon rate, paid semiannually. One of the bonds matures in five years, and the other bond matures in 30 years. If the market interest rate is 5%, each of these bonds will sell for face value, or $1,000. If, instead, the market interest rate is 6%, the five-year bond will sell for $957.35 and the 30-year bond will sell for $861.62.",
+      "vi": "Có thể thấy rõ rủi ro lãi suất khi xem xét trái phiếu. Hãy xét hai trái phiếu có mệnh giá 1.000 USD và lãi suất coupon 5%, được thanh toán nửa năm một lần. Một trái phiếu đáo hạn sau năm năm, còn trái phiếu kia đáo hạn sau 30 năm. Nếu lãi suất thị trường là 5%, mỗi trái phiếu sẽ được bán bằng mệnh giá, tức 1.000 USD. Ngược lại, nếu lãi suất thị trường là 6%, trái phiếu kỳ hạn năm năm sẽ được bán với giá 957,35 USD, còn trái phiếu kỳ hạn 30 năm sẽ được bán với giá 861,62 USD.",
+      "enClean": "Interest rate risk can be highlighted by looking at bonds. Consider two $1,000 face value bonds with a 5% coupon rate, paid semiannually. One of the bonds matures in five years, and the other bond matures in 30 years. If the market interest rate is 5%, each of these bonds will sell for face value, or $1,000. If, instead, the market interest rate is 6%, the five-year bond will sell for $957.35 and the 30-year bond will sell for $861.62.",
+      "viClean": "Có thể thấy rõ rủi ro lãi suất khi xem xét trái phiếu. Hãy xét hai trái phiếu có mệnh giá 1.000 USD và lãi suất coupon 5%, được thanh toán nửa năm một lần. Một trái phiếu đáo hạn sau năm năm, còn trái phiếu kia đáo hạn sau 30 năm. Nếu lãi suất thị trường là 5%, mỗi trái phiếu sẽ được bán bằng mệnh giá, tức 1.000 USD. Ngược lại, nếu lãi suất thị trường là 6%, trái phiếu kỳ hạn năm năm sẽ được bán với giá 957,35 USD, còn trái phiếu kỳ hạn 30 năm sẽ được bán với giá 861,62 USD."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Notice that as the interest rate rises, the price of both of these bonds will fall. However, the price of the longer-term bond will fall by more than the price of the shorter-term bond. The longer-term bond price will fall by 1.38%; the shorter-term bond price will fall by only 0.43%.",
+      "vi": "Lưu ý rằng khi lãi suất tăng, giá của cả hai trái phiếu đều giảm. Tuy nhiên, giá trái phiếu dài hạn giảm nhiều hơn giá trái phiếu ngắn hạn. Giá trái phiếu dài hạn giảm 1,38%, trong khi giá trái phiếu ngắn hạn chỉ giảm 0,43%.",
+      "enClean": "Notice that as the interest rate rises, the price of both of these bonds will fall. However, the price of the longer-term bond will fall by more than the price of the shorter-term bond. The longer-term bond price will fall by 1.38%; the shorter-term bond price will fall by only 0.43%.",
+      "viClean": "Lưu ý rằng khi lãi suất tăng, giá của cả hai trái phiếu đều giảm. Tuy nhiên, giá trái phiếu dài hạn giảm nhiều hơn giá trái phiếu ngắn hạn. Giá trái phiếu dài hạn giảm 1,38%, trong khi giá trái phiếu ngắn hạn chỉ giảm 0,43%."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Consider two additional $1,000 face value bonds. The difference is that these bonds have a 6% coupon rate, paid semiannually. If a bond has a 6% coupon rate and matures in five years, it will sell for $1,043.76 when the market interest rate is 5%. A 30-year bond that matures in 30 years and has a 6% coupon rate will sell for $1,154.54 when the market interest rate is 5%. However, if the interest rate in the economy is 6%, both of these bonds will sell for a price of $1,000. The price of the five-year bond will drop by 4.19%; the price of the 30-year bond will drop by 13.39%.",
+      "vi": "Xét thêm hai trái phiếu có mệnh giá 1.000 USD. Điểm khác biệt là các trái phiếu này có lãi suất coupon 6%, được thanh toán định kỳ nửa năm. Nếu một trái phiếu có lãi suất coupon 6% và đáo hạn sau năm năm, giá bán sẽ là 1.043,76 USD khi lãi suất thị trường là 5%. Một trái phiếu có lãi suất coupon 6% và đáo hạn sau 30 năm sẽ có giá bán là 1.154,54 USD khi lãi suất thị trường là 5%. Tuy nhiên, nếu lãi suất trong nền kinh tế là 6%, cả hai trái phiếu này đều có giá bán là 1.000 USD. Giá trái phiếu kỳ hạn năm năm sẽ giảm 4,19%; giá trái phiếu kỳ hạn 30 năm sẽ giảm 13,39%.",
+      "enClean": "Consider two additional $1,000 face value bonds. The difference is that these bonds have a 6% coupon rate, paid semiannually. If a bond has a 6% coupon rate and matures in five years, it will sell for $1,043.76 when the market interest rate is 5%. A 30-year bond that matures in 30 years and has a 6% coupon rate will sell for $1,154.54 when the market interest rate is 5%. However, if the interest rate in the economy is 6%, both of these bonds will sell for a price of $1,000. The price of the five-year bond will drop by 4.19%; the price of the 30-year bond will drop by 13.39%.",
+      "viClean": "Xét thêm hai trái phiếu có mệnh giá 1.000 USD. Điểm khác biệt là các trái phiếu này có lãi suất coupon 6%, được thanh toán định kỳ nửa năm. Nếu một trái phiếu có lãi suất coupon 6% và đáo hạn sau năm năm, giá bán sẽ là 1.043,76 USD khi lãi suất thị trường là 5%. Một trái phiếu có lãi suất coupon 6% và đáo hạn sau 30 năm sẽ có giá bán là 1.154,54 USD khi lãi suất thị trường là 5%. Tuy nhiên, nếu lãi suất trong nền kinh tế là 6%, cả hai trái phiếu này đều có giá bán là 1.000 USD. Giá trái phiếu kỳ hạn năm năm sẽ giảm 4,19%; giá trái phiếu kỳ hạn 30 năm sẽ giảm 13,39%."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Tính giá trái phiếu khi lãi suất thay đổi",
+      "subtitleEn": "Calculating Bond Prices as the Interest Rates Changes",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section><div data-type=\"problem\" id=\"prob-00001\"> <p class=\"vn\" id=\"para-00007\">Bạn đang cân nhắc mua một trái phiếu có mệnh giá 10.000 USD, lãi suất coupon 4%, thanh toán định kỳ nửa năm và đáo hạn sau 20 năm. Nếu yêu cầu tỷ suất sinh lời 5% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu? Nếu thay vào đó, bạn yêu cầu tỷ suất sinh lời 8% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu?</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"vn\" id=\"para-00008\"><strong>Lời giải:</strong></p> <p class=\"vn\" id=\"para-00009\">Nếu trái phiếu thanh toán tiền lãi coupon định kỳ nửa năm, cứ sáu tháng bạn sẽ nhận được khoản tiền bằng mệnh giá trái phiếu nhân với lãi suất coupon rồi chia cho hai. Như vậy, bạn sẽ nhận được 40 khoản thanh toán coupon, mỗi khoản <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>0,02</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>200</mn><mtext>&#xA0;USD</mtext></mrow></math></span>. Khi đáo hạn, bạn sẽ nhận một khoản tiền một lần bằng mệnh giá trái phiếu. Hãy làm theo các bước trong <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.3\">Bảng 20.3</a> để tính giá trái phiếu nếu bạn yêu cầu tỷ suất sinh lời 5%, bằng máy tính tài chính.</p> <div class=\"os-table\" id=\"table-00001\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Nhập số khoản thanh toán coupon bạn sẽ nhận được</td> <td class=\"vn\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td> <td class=\"vn\" data-align=\"left\">N =</td> <td class=\"vn\" data-align=\"right\">40</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Nhập tỷ suất sinh lời yêu cầu bán niên</td> <td class=\"vn\" data-align=\"right\">2.5 <span class=\"primary-function\">I/Y</span></td> <td class=\"vn\" data-align=\"left\">I/Y =</td> <td class=\"vn\" data-align=\"right\">2.5</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập khoản thanh toán coupon bán niên</td> <td class=\"vn\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td> <td class=\"vn\" data-align=\"left\">PMT =</td> <td class=\"vn\" data-align=\"right\">200</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Nhập mệnh giá trái phiếu</td> <td class=\"vn\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td> <td class=\"vn\" data-align=\"left\">FV =</td> <td class=\"vn\" data-align=\"right\">10,000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Tính giá trị hiện tại</td> <td class=\"vn\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td> <td class=\"vn\" data-align=\"left\">PV =</td> <td class=\"vn\" data-align=\"right\">-8,744.86</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label vn\">Bảng</span> <span class=\"os-number\">20.3</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Các bước sử dụng máy tính để định giá trái phiếu với tỷ suất sinh lời yêu cầu 5%<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"../chapter-20/20-4-interest-rate-risk.html#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 9\" data-type=\"footnote-link\">9</a></sup></span> <span class=\"os-divider\"> </span> <span class=\"os-caption\"></span> </div> </div> <p class=\"vn\" id=\"para-00010\">Khi tỷ suất sinh lời yêu cầu của bạn là 5%, mức giá cao nhất bạn sẵn lòng trả cho trái phiếu này là 8.744,86 USD.</p> <p class=\"vn\" id=\"para-00011\">Để tính giá trái phiếu khi tỷ suất sinh lời yêu cầu của bạn là 8%, hãy thực hiện quy trình tương tự, thay giá trị I/YR ở bước 2 bằng 4 (xem <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.4\">Bảng 20.4</a>). Tất cả các biến khác vẫn giữ nguyên vì các đặc điểm của trái phiếu không thay đổi.</p> <div class=\"os-table\" id=\"table-00002\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Nhập số khoản thanh toán coupon bạn sẽ nhận được</td> <td class=\"vn\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td> <td class=\"vn\" data-align=\"left\">N =</td> <td class=\"vn\" data-align=\"right\">40</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Nhập tỷ suất sinh lời yêu cầu theo kỳ nửa năm</td> <td class=\"vn\" data-align=\"right\">4 <span class=\"primary-function\">I/Y</span></td> <td class=\"vn\" data-align=\"left\">I/Y =</td> <td class=\"vn\" data-align=\"right\">4</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập khoản thanh toán coupon nửa năm</td> <td class=\"vn\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td> <td class=\"vn\" data-align=\"left\">PMT =</td> <td class=\"vn\" data-align=\"right\">200</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Nhập mệnh giá trái phiếu</td> <td class=\"vn\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td> <td class=\"vn\" data-align=\"left\">FV =</td> <td class=\"vn\" data-align=\"right\">10,000</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Tính giá trị hiện tại</td> <td class=\"vn\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td> <td class=\"vn\" data-align=\"left\">PV =</td> <td class=\"vn\" data-align=\"right\">-6,041.45</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label vn\">Bảng</span> <span class=\"os-number\">20.4</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Các bước sử dụng máy tính để định giá trái phiếu với tỷ suất sinh lời yêu cầu 8%</span> <span class=\"os-divider\"> </span> </div> </div> <p class=\"vn\" id=\"para-00012\">Nếu tỷ suất sinh lời yêu cầu của bạn để đầu tư vào trái phiếu này là 8%, bạn sẽ chỉ sẵn lòng trả 6.041,45 USD để mua trái phiếu.</p> <p class=\"vn\" id=\"para-00013\">Do đó, nếu lãi suất tăng do điều kiện thị trường thay đổi, giá trái phiếu sẽ giảm.</p> </section> </details> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section><div data-type=\"problem\" id=\"prob-00001\"> <p class=\"eng\" id=\"para-00007\">You are considering purchasing a $10,000 face value bond with a 4% coupon rate, paid semiannually, that matures in 20 years. If you require a 5% return to purchase this bond, what is the maximum price you would be willing to pay for the bond? If, instead, you require an 8% return to purchase this bond, what is the maximum price you would be willing to pay for the bond?</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng\" id=\"para-00008\"><strong>Solution:</strong></p> <p class=\"eng\" id=\"para-00009\">If the bond pays coupon interest semiannually, you will receive one-half of the face value of the bond multiplied by the coupon rate every six months. So, you will receive 40 coupon payments of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>10,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0.02</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>200</mn></mrow></math></span>. At maturity, you will receive one lump sum of the face value of the bond. Follow the steps in <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 20.3\">Table 20.3</a> to calculate the price of the bond if you require a 5% return, using a financial calculator.</p> <div class=\"os-table\" id=\"table-00001\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Enter the number of coupon payments you will receive</td> <td class=\"eng\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td> <td class=\"eng\" data-align=\"left\">N =</td> <td class=\"eng\" data-align=\"right\">40</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Enter your semiannual required return</td> <td class=\"eng\" data-align=\"right\">2.5 <span class=\"primary-function\">I/Y</span></td> <td class=\"eng\" data-align=\"left\">I/Y =</td> <td class=\"eng\" data-align=\"right\">2.5</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter the semiannual coupon payment</td> <td class=\"eng\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td> <td class=\"eng\" data-align=\"left\">PMT =</td> <td class=\"eng\" data-align=\"right\">200</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Enter the face value of the bond</td> <td class=\"eng\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td> <td class=\"eng\" data-align=\"left\">FV =</td> <td class=\"eng\" data-align=\"right\">10,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Calculate the present value</td> <td class=\"eng\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td> <td class=\"eng\" data-align=\"left\">PV =</td> <td class=\"eng\" data-align=\"right\">-8,744.86</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng\">Table </span> <span class=\"os-number\">20.3</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">Calculator Step to Price a Bond Requiring a 5% Return<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"../chapter-20/20-4-interest-rate-risk.html#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 9\" data-type=\"footnote-link\">9</a></sup></span> <span class=\"os-divider\"> </span> <span class=\"os-caption\"></span> </div> </div> <p class=\"eng\" id=\"para-00010\">When your required yield is 5%, the most you would be willing to pay for this bond is $8,744.86.</p> <p class=\"eng\" id=\"para-00011\">To calculate the price of the bond if your required return is 8%, use the same process, replacing the I/YR in step 2 with 4 (see <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 20.4\">Table 20.4</a>). All other variables remain the same because the characteristics of the bond have not changed.</p> <div class=\"os-table\" id=\"table-00002\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Enter the number of coupon payments you will receive</td> <td class=\"eng\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td> <td class=\"eng\" data-align=\"left\">N =</td> <td class=\"eng\" data-align=\"right\">40</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Enter your semiannual required return</td> <td class=\"eng\" data-align=\"right\">4 <span class=\"primary-function\">I/Y</span></td> <td class=\"eng\" data-align=\"left\">I/Y =</td> <td class=\"eng\" data-align=\"right\">4</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter the semiannual coupon payment</td> <td class=\"eng\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td> <td class=\"eng\" data-align=\"left\">PMT =</td> <td class=\"eng\" data-align=\"right\">200</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Enter the face value of the bond</td> <td class=\"eng\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td> <td class=\"eng\" data-align=\"left\">FV =</td> <td class=\"eng\" data-align=\"right\">10,000</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Calculate the present value</td> <td class=\"eng\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td> <td class=\"eng\" data-align=\"left\">PV =</td> <td class=\"eng\" data-align=\"right\">-6,041.45</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng\">Table </span> <span class=\"os-number\">20.4</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">Calculator Steps to Price a Bond Requiring an 8% Return</span> <span class=\"os-divider\"> </span> </div> </div> <p class=\"eng\" id=\"para-00012\">If your required return is 8% to invest in this bond, you will be willing to pay only $6,041.45 to purchase the bond.</p> <p class=\"eng\" id=\"para-00013\">Thus, if interest rates rise because of changing market conditions, the price of bonds will fall.</p> </section> </details> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section><div data-type=\"problem\" id=\"prob-00001\"> <p class=\"eng sub-en\" id=\"para-00007\">You are considering purchasing a $10,000 face value bond with a 4% coupon rate, paid semiannually, that matures in 20 years. If you require a 5% return to purchase this bond, what is the maximum price you would be willing to pay for the bond? If, instead, you require an 8% return to purchase this bond, what is the maximum price you would be willing to pay for the bond?</p><p class=\"vn sub-vi\" id=\"para-00007\">Bạn đang cân nhắc mua một trái phiếu có mệnh giá 10.000 USD, lãi suất coupon 4%, thanh toán định kỳ nửa năm và đáo hạn sau 20 năm. Nếu yêu cầu tỷ suất sinh lời 5% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu? Nếu thay vào đó, bạn yêu cầu tỷ suất sinh lời 8% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu?</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng sub-en\" id=\"para-00008\"><strong>Solution:</strong></p><p class=\"vn sub-vi\" id=\"para-00008\"><strong>Lời giải:</strong></p> <p class=\"eng sub-en\" id=\"para-00009\">If the bond pays coupon interest semiannually, you will receive one-half of the face value of the bond multiplied by the coupon rate every six months. So, you will receive 40 coupon payments of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>10,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0.02</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>200</mn></mrow></math></span>. At maturity, you will receive one lump sum of the face value of the bond. Follow the steps in <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 20.3\">Table 20.3</a> to calculate the price of the bond if you require a 5% return, using a financial calculator.</p><p class=\"vn sub-vi\" id=\"para-00009\">Nếu trái phiếu thanh toán tiền lãi coupon định kỳ nửa năm, cứ sáu tháng bạn sẽ nhận được khoản tiền bằng mệnh giá trái phiếu nhân với lãi suất coupon rồi chia cho hai. Như vậy, bạn sẽ nhận được 40 khoản thanh toán coupon, mỗi khoản <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10.000</mn><mtext>&nbsp;USD</mtext><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0,02</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>200</mn><mtext>&nbsp;USD</mtext></mrow></math></span>. Khi đáo hạn, bạn sẽ nhận một khoản tiền một lần bằng mệnh giá trái phiếu. Hãy làm theo các bước trong <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.3\">Bảng 20.3</a> để tính giá trái phiếu nếu bạn yêu cầu tỷ suất sinh lời 5%, bằng máy tính tài chính.</p> <div class=\"os-table\" id=\"table-00001\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\"><thead> <tr> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Step</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Description</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Enter</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"eng hidden\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th><th class=\"vn visible\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\" data-align=\"center\">1</td><td class=\"vn visible\" data-align=\"center\">1</td> <td class=\"eng hidden\" data-align=\"left\">Enter the number of coupon payments you will receive</td><td class=\"vn visible\" data-align=\"left\">Nhập số khoản thanh toán coupon bạn sẽ nhận được</td> <td class=\"eng hidden\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td><td class=\"vn visible\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td> <td class=\"eng hidden\" data-align=\"left\">N =</td><td class=\"vn visible\" data-align=\"left\">N =</td> <td class=\"eng hidden\" data-align=\"right\">40</td><td class=\"vn visible\" data-align=\"right\">40</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">2</td><td class=\"vn visible\" data-align=\"center\">2</td> <td class=\"eng hidden\" data-align=\"left\">Enter your semiannual required return</td><td class=\"vn visible\" data-align=\"left\">Nhập tỷ suất sinh lời yêu cầu bán niên</td> <td class=\"eng hidden\" data-align=\"right\">2.5 <span class=\"primary-function\">I/Y</span></td><td class=\"vn visible\" data-align=\"right\">2.5 <span class=\"primary-function\">I/Y</span></td> <td class=\"eng hidden\" data-align=\"left\">I/Y =</td><td class=\"vn visible\" data-align=\"left\">I/Y =</td> <td class=\"eng hidden\" data-align=\"right\">2.5</td><td class=\"vn visible\" data-align=\"right\">2.5</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">3</td><td class=\"vn visible\" data-align=\"center\">3</td> <td class=\"eng hidden\" data-align=\"left\">Enter the semiannual coupon payment</td><td class=\"vn visible\" data-align=\"left\">Nhập khoản thanh toán coupon bán niên</td> <td class=\"eng hidden\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td><td class=\"vn visible\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td> <td class=\"eng hidden\" data-align=\"left\">PMT =</td><td class=\"vn visible\" data-align=\"left\">PMT =</td> <td class=\"eng hidden\" data-align=\"right\">200</td><td class=\"vn visible\" data-align=\"right\">200</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">4</td><td class=\"vn visible\" data-align=\"center\">4</td> <td class=\"eng hidden\" data-align=\"left\">Enter the face value of the bond</td><td class=\"vn visible\" data-align=\"left\">Nhập mệnh giá trái phiếu</td> <td class=\"eng hidden\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td><td class=\"vn visible\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td> <td class=\"eng hidden\" data-align=\"left\">FV =</td><td class=\"vn visible\" data-align=\"left\">FV =</td> <td class=\"eng hidden\" data-align=\"right\">10,000</td><td class=\"vn visible\" data-align=\"right\">10,000</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">5</td><td class=\"vn visible\" data-align=\"center\">5</td> <td class=\"eng hidden\" data-align=\"left\">Calculate the present value</td><td class=\"vn visible\" data-align=\"left\">Tính giá trị hiện tại</td> <td class=\"eng hidden\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td><td class=\"vn visible\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td> <td class=\"eng hidden\" data-align=\"left\">PV =</td><td class=\"vn visible\" data-align=\"left\">PV =</td> <td class=\"eng hidden\" data-align=\"right\">-8,744.86</td><td class=\"vn visible\" data-align=\"right\">-8,744.86</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng sub-en\">Table </span><span class=\"os-title-label vn sub-vi\">Bảng</span> <span class=\"os-number\">20.3</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng sub-en\" data-type=\"title\">Calculator Step to Price a Bond Requiring a 5% Return<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"../chapter-20/20-4-interest-rate-risk.html#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 9\" data-type=\"footnote-link\">9</a></sup></span><span class=\"os-title vn sub-vi\" data-type=\"title\">Các bước sử dụng máy tính để định giá trái phiếu với tỷ suất sinh lời yêu cầu 5%<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"../chapter-20/20-4-interest-rate-risk.html#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 9\" data-type=\"footnote-link\">9</a></sup></span> <span class=\"os-divider\"> </span> <span class=\"os-caption\"></span> </div> </div> <p class=\"eng sub-en\" id=\"para-00010\">When your required yield is 5%, the most you would be willing to pay for this bond is $8,744.86.</p><p class=\"vn sub-vi\" id=\"para-00010\">Khi tỷ suất sinh lời yêu cầu của bạn là 5%, mức giá cao nhất bạn sẵn lòng trả cho trái phiếu này là 8.744,86 USD.</p> <p class=\"eng sub-en\" id=\"para-00011\">To calculate the price of the bond if your required return is 8%, use the same process, replacing the I/YR in step 2 with 4 (see <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 20.4\">Table 20.4</a>). All other variables remain the same because the characteristics of the bond have not changed.</p><p class=\"vn sub-vi\" id=\"para-00011\">Để tính giá trái phiếu khi tỷ suất sinh lời yêu cầu của bạn là 8%, hãy thực hiện quy trình tương tự, thay giá trị I/YR ở bước 2 bằng 4 (xem <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.4\">Bảng 20.4</a>). Tất cả các biến khác vẫn giữ nguyên vì các đặc điểm của trái phiếu không thay đổi.</p> <div class=\"os-table\" id=\"table-00002\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\"><thead> <tr> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Step</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Description</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"eng hidden\" data-align=\"center\" scope=\"col\">Enter</th><th class=\"vn visible\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"eng hidden\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th><th class=\"vn visible\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\" data-align=\"center\">1</td><td class=\"vn visible\" data-align=\"center\">1</td> <td class=\"eng hidden\" data-align=\"left\">Enter the number of coupon payments you will receive</td><td class=\"vn visible\" data-align=\"left\">Nhập số khoản thanh toán coupon bạn sẽ nhận được</td> <td class=\"eng hidden\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td><td class=\"vn visible\" data-align=\"right\">40 <span class=\"primary-function\">N</span></td> <td class=\"eng hidden\" data-align=\"left\">N =</td><td class=\"vn visible\" data-align=\"left\">N =</td> <td class=\"eng hidden\" data-align=\"right\">40</td><td class=\"vn visible\" data-align=\"right\">40</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">2</td><td class=\"vn visible\" data-align=\"center\">2</td> <td class=\"eng hidden\" data-align=\"left\">Enter your semiannual required return</td><td class=\"vn visible\" data-align=\"left\">Nhập tỷ suất sinh lời yêu cầu theo kỳ nửa năm</td> <td class=\"eng hidden\" data-align=\"right\">4 <span class=\"primary-function\">I/Y</span></td><td class=\"vn visible\" data-align=\"right\">4 <span class=\"primary-function\">I/Y</span></td> <td class=\"eng hidden\" data-align=\"left\">I/Y =</td><td class=\"vn visible\" data-align=\"left\">I/Y =</td> <td class=\"eng hidden\" data-align=\"right\">4</td><td class=\"vn visible\" data-align=\"right\">4</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">3</td><td class=\"vn visible\" data-align=\"center\">3</td> <td class=\"eng hidden\" data-align=\"left\">Enter the semiannual coupon payment</td><td class=\"vn visible\" data-align=\"left\">Nhập khoản thanh toán coupon nửa năm</td> <td class=\"eng hidden\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td><td class=\"vn visible\" data-align=\"right\">200 <span class=\"primary-function\">PMT</span></td> <td class=\"eng hidden\" data-align=\"left\">PMT =</td><td class=\"vn visible\" data-align=\"left\">PMT =</td> <td class=\"eng hidden\" data-align=\"right\">200</td><td class=\"vn visible\" data-align=\"right\">200</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">4</td><td class=\"vn visible\" data-align=\"center\">4</td> <td class=\"eng hidden\" data-align=\"left\">Enter the face value of the bond</td><td class=\"vn visible\" data-align=\"left\">Nhập mệnh giá trái phiếu</td> <td class=\"eng hidden\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td><td class=\"vn visible\" data-align=\"right\">10000 <span class=\"primary-function\">FV</span></td> <td class=\"eng hidden\" data-align=\"left\">FV =</td><td class=\"vn visible\" data-align=\"left\">FV =</td> <td class=\"eng hidden\" data-align=\"right\">10,000</td><td class=\"vn visible\" data-align=\"right\">10,000</td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">5</td><td class=\"vn visible\" data-align=\"center\">5</td> <td class=\"eng hidden\" data-align=\"left\">Calculate the present value</td><td class=\"vn visible\" data-align=\"left\">Tính giá trị hiện tại</td> <td class=\"eng hidden\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td><td class=\"vn visible\" data-align=\"right\"><span class=\"primary-function\">CPT PV</span></td> <td class=\"eng hidden\" data-align=\"left\">PV =</td><td class=\"vn visible\" data-align=\"left\">PV =</td> <td class=\"eng hidden\" data-align=\"right\">-6,041.45</td><td class=\"vn visible\" data-align=\"right\">-6,041.45</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng sub-en\">Table </span><span class=\"os-title-label vn sub-vi\">Bảng</span> <span class=\"os-number\">20.4</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng sub-en\" data-type=\"title\">Calculator Steps to Price a Bond Requiring an 8% Return</span><span class=\"os-title vn sub-vi\" data-type=\"title\">Các bước sử dụng máy tính để định giá trái phiếu với tỷ suất sinh lời yêu cầu 8%</span> <span class=\"os-divider\"> </span> </div> </div> <p class=\"eng sub-en\" id=\"para-00012\">If your required return is 8% to invest in this bond, you will be willing to pay only $6,041.45 to purchase the bond.</p><p class=\"vn sub-vi\" id=\"para-00012\">Nếu tỷ suất sinh lời yêu cầu của bạn để đầu tư vào trái phiếu này là 8%, bạn sẽ chỉ sẵn lòng trả 6.041,45 USD để mua trái phiếu.</p> <p class=\"eng sub-en\" id=\"para-00013\">Thus, if interest rates rise because of changing market conditions, the price of bonds will fall.</p><p class=\"vn sub-vi\" id=\"para-00013\">Do đó, nếu lãi suất tăng do điều kiện thị trường thay đổi, giá trái phiếu sẽ giảm.</p> </section> </details> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "You are considering purchasing a $10,000 face value bond with a 4% coupon rate, paid semiannually, that matures in 20 years. If you require a 5% return to purchase this bond, what is the maximum price you would be willing to pay for the bond? If, instead, you require an 8% return to purchase this bond, what is the maximum price you would be willing to pay for the bond?",
+          "vi": "Bạn đang cân nhắc mua một trái phiếu có mệnh giá 10.000 USD, lãi suất coupon 4%, thanh toán định kỳ nửa năm và đáo hạn sau 20 năm. Nếu yêu cầu tỷ suất sinh lời 5% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu? Nếu thay vào đó, bạn yêu cầu tỷ suất sinh lời 8% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu?",
+          "enClean": "You are considering purchasing a $10,000 face value bond with a 4% coupon rate, paid semiannually, that matures in 20 years. If you require a 5% return to purchase this bond, what is the maximum price you would be willing to pay for the bond? If, instead, you require an 8% return to purchase this bond, what is the maximum price you would be willing to pay for the bond?",
+          "viClean": "Bạn đang cân nhắc mua một trái phiếu có mệnh giá 10.000 USD, lãi suất coupon 4%, thanh toán định kỳ nửa năm và đáo hạn sau 20 năm. Nếu yêu cầu tỷ suất sinh lời 5% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu? Nếu thay vào đó, bạn yêu cầu tỷ suất sinh lời 8% để mua trái phiếu này, mức giá tối đa bạn sẵn sàng trả là bao nhiêu?"
+        },
+        {
+          "en": "<strong>Solution:</strong>",
+          "vi": "<strong>Lời giải:</strong>",
+          "enClean": "Solution:",
+          "viClean": "Lời giải:"
+        },
+        {
+          "en": "If the bond pays coupon interest semiannually, you will receive one-half of the face value of the bond multiplied by the coupon rate every six months. So, you will receive 40 coupon payments of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>10,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0.02</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>200</mn></mrow></math></span>. At maturity, you will receive one lump sum of the face value of the bond. Follow the steps in <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 20.3\">Table 20.3</a> to calculate the price of the bond if you require a 5% return, using a financial calculator.",
+          "vi": "Nếu trái phiếu thanh toán tiền lãi coupon định kỳ nửa năm, cứ sáu tháng bạn sẽ nhận được khoản tiền bằng mệnh giá trái phiếu nhân với lãi suất coupon rồi chia cho hai. Như vậy, bạn sẽ nhận được 40 khoản thanh toán coupon, mỗi khoản <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10.000</mn><mtext>&nbsp;USD</mtext><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0,02</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>200</mn><mtext>&nbsp;USD</mtext></mrow></math></span>. Khi đáo hạn, bạn sẽ nhận một khoản tiền một lần bằng mệnh giá trái phiếu. Hãy làm theo các bước trong <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.3\">Bảng 20.3</a> để tính giá trái phiếu nếu bạn yêu cầu tỷ suất sinh lời 5%, bằng máy tính tài chính.",
+          "enClean": "If the bond pays coupon interest semiannually, you will receive one-half of the face value of the bond multiplied by the coupon rate every six months. So, you will receive 40 coupon payments of $10,000 × 0.02 = $200. At maturity, you will receive one lump sum of the face value of the bond. Follow the steps in Table 20.3 to calculate the price of the bond if you require a 5% return, using a financial calculator.",
+          "viClean": "Nếu trái phiếu thanh toán tiền lãi coupon định kỳ nửa năm, cứ sáu tháng bạn sẽ nhận được khoản tiền bằng mệnh giá trái phiếu nhân với lãi suất coupon rồi chia cho hai. Như vậy, bạn sẽ nhận được 40 khoản thanh toán coupon, mỗi khoản 10.000 USD × 0,02 = 200 USD. Khi đáo hạn, bạn sẽ nhận một khoản tiền một lần bằng mệnh giá trái phiếu. Hãy làm theo các bước trong Bảng 20.3 để tính giá trái phiếu nếu bạn yêu cầu tỷ suất sinh lời 5%, bằng máy tính tài chính."
+        },
+        {
+          "en": "When your required yield is 5%, the most you would be willing to pay for this bond is $8,744.86.",
+          "vi": "Khi tỷ suất sinh lời yêu cầu của bạn là 5%, mức giá cao nhất bạn sẵn lòng trả cho trái phiếu này là 8.744,86 USD.",
+          "enClean": "When your required yield is 5%, the most you would be willing to pay for this bond is $8,744.86.",
+          "viClean": "Khi tỷ suất sinh lời yêu cầu của bạn là 5%, mức giá cao nhất bạn sẵn lòng trả cho trái phiếu này là 8.744,86 USD."
+        },
+        {
+          "en": "To calculate the price of the bond if your required return is 8%, use the same process, replacing the I/YR in step 2 with 4 (see <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 20.4\">Table 20.4</a>). All other variables remain the same because the characteristics of the bond have not changed.",
+          "vi": "Để tính giá trái phiếu khi tỷ suất sinh lời yêu cầu của bạn là 8%, hãy thực hiện quy trình tương tự, thay giá trị I/YR ở bước 2 bằng 4 (xem <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.4\">Bảng 20.4</a>). Tất cả các biến khác vẫn giữ nguyên vì các đặc điểm của trái phiếu không thay đổi.",
+          "enClean": "To calculate the price of the bond if your required return is 8%, use the same process, replacing the I/YR in step 2 with 4 (see Table 20.4). All other variables remain the same because the characteristics of the bond have not changed.",
+          "viClean": "Để tính giá trái phiếu khi tỷ suất sinh lời yêu cầu của bạn là 8%, hãy thực hiện quy trình tương tự, thay giá trị I/YR ở bước 2 bằng 4 (xem Bảng 20.4). Tất cả các biến khác vẫn giữ nguyên vì các đặc điểm của trái phiếu không thay đổi."
+        },
+        {
+          "en": "If your required return is 8% to invest in this bond, you will be willing to pay only $6,041.45 to purchase the bond.",
+          "vi": "Nếu tỷ suất sinh lời yêu cầu của bạn để đầu tư vào trái phiếu này là 8%, bạn sẽ chỉ sẵn lòng trả 6.041,45 USD để mua trái phiếu.",
+          "enClean": "If your required return is 8% to invest in this bond, you will be willing to pay only $6,041.45 to purchase the bond.",
+          "viClean": "Nếu tỷ suất sinh lời yêu cầu của bạn để đầu tư vào trái phiếu này là 8%, bạn sẽ chỉ sẵn lòng trả 6.041,45 đô la để mua trái phiếu."
+        },
+        {
+          "en": "Thus, if interest rates rise because of changing market conditions, the price of bonds will fall.",
+          "vi": "Do đó, nếu lãi suất tăng do điều kiện thị trường thay đổi, giá trái phiếu sẽ giảm.",
+          "enClean": "Thus, if interest rates rise because of changing market conditions, the price of bonds will fall.",
+          "viClean": "Do đó, nếu lãi suất tăng do điều kiện thị trường thay đổi, giá trái phiếu sẽ giảm."
+        }
+      ]
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The sensitivity of bond prices to changes in the interest rate is known as interest rate risk. <span data-type=\"term\" id=\"term-00001\" group-by=\"D\">Duration</span> is an important measure of interest rate risk that incorporates the maturity and coupon rate of a bond as well as the level of current market interest rates. Calculating duration is a complex topic that is beyond the scope of this introductory textbook, but it is useful to note that",
+      "vi": "Mức độ nhạy cảm của giá trái phiếu trước những thay đổi của lãi suất được gọi là rủi ro lãi suất. <span data-type=\"term\" id=\"term-00001\" group-by=\"D\">Thời lượng trái phiếu</span> là một thước đo quan trọng về rủi ro lãi suất, có tính đến kỳ hạn và lãi suất coupon của trái phiếu cũng như mặt bằng lãi suất thị trường hiện hành. Việc tính toán thời lượng trái phiếu là một chủ đề phức tạp, vượt quá phạm vi của giáo trình nhập môn này, nhưng cần lưu ý rằng",
+      "enClean": "The sensitivity of bond prices to changes in the interest rate is known as interest rate risk. Duration is an important measure of interest rate risk that incorporates the maturity and coupon rate of a bond as well as the level of current market interest rates. Calculating duration is a complex topic that is beyond the scope of this introductory textbook, but it is useful to note that",
+      "viClean": "Mức độ nhạy cảm của giá trái phiếu trước những thay đổi của lãi suất được gọi là rủi ro lãi suất. Thời lượng trái phiếu là một thước đo quan trọng về rủi ro lãi suất, có tính đến kỳ hạn và lãi suất coupon của trái phiếu cũng như mặt bằng lãi suất thị trường hiện hành. Việc tính toán thời lượng trái phiếu là một chủ đề phức tạp, vượt quá phạm vi của giáo trình nhập môn này, nhưng cần lưu ý rằng"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">thời lượng trái phiếu càng dài thì giá trái phiếu càng nhạy cảm với những thay đổi của lãi suất;</li> <li class=\"vn\">các yếu tố khác không đổi, thời lượng trái phiếu sẽ dài hơn khi lợi suất thị trường thấp hơn;</li> <li class=\"vn\">các yếu tố khác không đổi, kỳ hạn trái phiếu càng dài thì thời lượng trái phiếu càng dài; và</li> <li class=\"vn\">các yếu tố khác không đổi, lãi suất coupon của trái phiếu càng thấp thì thời lượng trái phiếu càng dài.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">the higher the duration of a bond, the more sensitive the price of the bond will be to interest rate changes;</li> <li class=\"eng\">the duration of a bond will be higher when market yields are lower, all else being equal;</li> <li class=\"eng\">the duration of a bond will be higher the longer the maturity of the bond, all else being equal; and</li> <li class=\"eng\">the duration of a bond will be higher the lower the coupon rate on the bond, all else being equal.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">the higher the duration of a bond, the more sensitive the price of the bond will be to interest rate changes;</li><li class=\"vn sub-vi\">thời lượng trái phiếu càng dài thì giá trái phiếu càng nhạy cảm với những thay đổi của lãi suất;</li> <li class=\"eng sub-en\">the duration of a bond will be higher when market yields are lower, all else being equal;</li><li class=\"vn sub-vi\">các yếu tố khác không đổi, thời lượng trái phiếu sẽ dài hơn khi lợi suất thị trường thấp hơn;</li> <li class=\"eng sub-en\">the duration of a bond will be higher the longer the maturity of the bond, all else being equal; and</li><li class=\"vn sub-vi\">các yếu tố khác không đổi, kỳ hạn trái phiếu càng dài thì thời lượng trái phiếu càng dài; và</li> <li class=\"eng sub-en\">the duration of a bond will be higher the lower the coupon rate on the bond, all else being equal.</li><li class=\"vn sub-vi\">các yếu tố khác không đổi, lãi suất coupon của trái phiếu càng thấp thì thời lượng trái phiếu càng dài.</li> </ul>",
+      "items": [
+        {
+          "en": "the higher the duration of a bond, the more sensitive the price of the bond will be to interest rate changes;",
+          "vi": "thời lượng trái phiếu càng dài thì giá trái phiếu càng nhạy cảm với những thay đổi của lãi suất;"
+        },
+        {
+          "en": "the duration of a bond will be higher when market yields are lower, all else being equal;",
+          "vi": "các yếu tố khác không đổi, thời lượng trái phiếu sẽ dài hơn khi lợi suất thị trường thấp hơn;"
+        },
+        {
+          "en": "the duration of a bond will be higher the longer the maturity of the bond, all else being equal; and",
+          "vi": "các yếu tố khác không đổi, kỳ hạn trái phiếu càng dài thì thời lượng trái phiếu càng dài; và"
+        },
+        {
+          "en": "the duration of a bond will be higher the lower the coupon rate on the bond, all else being equal.",
+          "vi": "các yếu tố khác không đổi, lãi suất coupon của trái phiếu càng thấp thì thời lượng trái phiếu càng dài."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Swap-Based Hedging",
+      "vi": "Phòng ngừa rủi ro bằng hợp đồng hoán đổi",
+      "enClean": "Swap-Based Hedging",
+      "viClean": "Phòng ngừa rủi ro bằng hợp đồng hoán đổi"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "As the name suggests, a <span data-type=\"term\" id=\"term-00002\" group-by=\"s\">swap</span> involves two parties agreeing to swap, or exchange, something. Generally, the two parties, known as counterparties, are swapping obligations to make specified payment streams.",
+      "vi": "Đúng như tên gọi, <span data-type=\"term\" id=\"term-00002\" group-by=\"s\">hợp đồng hoán đổi</span> là thỏa thuận giữa hai bên về việc hoán đổi hoặc trao đổi một thứ gì đó. Nhìn chung, hai bên, được gọi là các bên đối tác, hoán đổi nghĩa vụ thực hiện các chuỗi thanh toán đã xác định.",
+      "enClean": "As the name suggests, a swap involves two parties agreeing to swap, or exchange, something. Generally, the two parties, known as counterparties, are swapping obligations to make specified payment streams.",
+      "viClean": "Đúng như tên gọi, hợp đồng hoán đổi là thỏa thuận giữa hai bên về việc hoán đổi hoặc trao đổi một thứ gì đó. Nhìn chung, hai bên, được gọi là các bên đối tác, hoán đổi nghĩa vụ thực hiện các chuỗi thanh toán đã xác định."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "To illustrate the basics of how an interest rate swap works, let’s consider two hypothetical companies, Alpha and Beta. Alpha is a strong, well-established company with a AAA (triple-A) bond rating. This means that Alpha has the highest rating a company can have. With this high rating, Alpha can borrow at relatively low interest rates. Often, companies in this situation will borrow at a floating rate. This means that their interest rate goes up and down as interest rates in the overall economy vary. The floating rate will be tied to a benchmark rate that is widely quoted in the financial press. Historically, companies have often used the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"L\">London Interbank Offered Rate (LIBOR)</span> as the benchmark rate. Because published quotes for LIBOR will be phased out by 2023, firms are beginning to use alternative rates. As of yet, no single alternative has emerged as the most commonly used rate; therefore, LIBOR will be used in our example. Suppose that Alpha finds that it can borrow money at rate equal to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.25</mn><mo>%</mo></mrow></math></span>; thus, if LIBOR is 2.75%, the company will pay 3.0% to borrow. If the company wants to borrow at a long-term fixed rate, its cost of borrowing will be 5.0%.",
+      "vi": "Để minh họa những nguyên lý cơ bản về cách thức hoạt động của hợp đồng hoán đổi lãi suất, hãy xem xét hai công ty giả định là Alpha và Beta. Alpha là một công ty vững mạnh, có vị thế lâu năm và được xếp hạng trái phiếu AAA (ba chữ A). Điều này có nghĩa Alpha đạt mức xếp hạng cao nhất mà một công ty có thể có. Với mức xếp hạng cao này, Alpha có thể vay vốn với lãi suất tương đối thấp. Trong tình huống này, các công ty thường vay với lãi suất thả nổi. Điều này có nghĩa là lãi suất vay của họ tăng hoặc giảm tùy theo biến động của lãi suất trong toàn bộ nền kinh tế. Lãi suất thả nổi sẽ gắn với một lãi suất tham chiếu được trích dẫn rộng rãi trên báo chí tài chính. Trong lịch sử, các công ty thường sử dụng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"L\">lãi suất chào vay liên ngân hàng London (LIBOR)</span> làm lãi suất tham chiếu. Do các mức LIBOR được công bố sẽ dần bị loại bỏ trước năm 2023, các doanh nghiệp đang bắt đầu sử dụng những lãi suất thay thế. Cho đến nay, chưa có lãi suất thay thế nào trở thành lựa chọn phổ biến nhất; vì vậy, ví dụ này sẽ sử dụng LIBOR. Giả sử Alpha nhận thấy mình có thể vay với lãi suất bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,25</mn><mo>%</mo></mrow></math></span>; do đó, nếu LIBOR là 2,75%, công ty sẽ trả 3,0% để vay vốn. Nếu công ty muốn vay với lãi suất cố định dài hạn, chi phí vay sẽ là 5,0%.",
+      "enClean": "To illustrate the basics of how an interest rate swap works, let’s consider two hypothetical companies, Alpha and Beta. Alpha is a strong, well-established company with a AAA (triple-A) bond rating. This means that Alpha has the highest rating a company can have. With this high rating, Alpha can borrow at relatively low interest rates. Often, companies in this situation will borrow at a floating rate. This means that their interest rate goes up and down as interest rates in the overall economy vary. The floating rate will be tied to a benchmark rate that is widely quoted in the financial press. Historically, companies have often used the London Interbank Offered Rate (LIBOR) as the benchmark rate. Because published quotes for LIBOR will be phased out by 2023, firms are beginning to use alternative rates. As of yet, no single alternative has emerged as the most commonly used rate; therefore, LIBOR will be used in our example. Suppose that Alpha finds that it can borrow money at rate equal to LIBOR+0.25%; thus, if LIBOR is 2.75%, the company will pay 3.0% to borrow. If the company wants to borrow at a long-term fixed rate, its cost of borrowing will be 5.0%.",
+      "viClean": "Để minh họa những nguyên lý cơ bản về cách thức hoạt động của hợp đồng hoán đổi lãi suất, hãy xem xét hai công ty giả định là Alpha và Beta. Alpha là một công ty vững mạnh, có vị thế lâu năm và được xếp hạng trái phiếu AAA (ba chữ A). Điều này có nghĩa Alpha đạt mức xếp hạng cao nhất mà một công ty có thể có. Với mức xếp hạng cao này, Alpha có thể vay vốn với lãi suất tương đối thấp. Trong tình huống này, các công ty thường vay với lãi suất thả nổi. Điều này có nghĩa là lãi suất vay của họ tăng hoặc giảm tùy theo biến động của lãi suất trong toàn bộ nền kinh tế. Lãi suất thả nổi sẽ gắn với một lãi suất tham chiếu được trích dẫn rộng rãi trên báo chí tài chính. Trong lịch sử, các công ty thường sử dụng lãi suất chào vay liên ngân hàng London (LIBOR) làm lãi suất tham chiếu. Do các mức LIBOR được công bố sẽ dần bị loại bỏ trước năm 2023, các doanh nghiệp đang bắt đầu sử dụng những lãi suất thay thế. Cho đến nay, chưa có lãi suất thay thế nào trở thành lựa chọn phổ biến nhất; vì vậy, ví dụ này sẽ sử dụng LIBOR. Giả sử Alpha nhận thấy mình có thể vay với lãi suất bằng LIBOR+0,25%; do đó, nếu LIBOR là 2,75%, công ty sẽ trả 3,0% để vay vốn. Nếu công ty muốn vay với lãi suất cố định dài hạn, chi phí vay sẽ là 5,0%."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "Quá trình chuyển đổi khỏi LIBOR",
+      "subtitleEn": "LIBOR Transition",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00017\">Mặc dù các nguyên tắc cơ bản của giao dịch tài chính vẫn không thay đổi theo thời gian, các công cụ tài chính được sử dụng lại thay đổi theo từng giai đoạn. Đổi mới, quy định và tiến bộ công nghệ dẫn đến những thay đổi này trong các công cụ tài chính. Việc sử dụng LIBOR làm lãi suất tham chiếu sẽ chấm dứt vào đầu những năm 2020. Để tìm hiểu thêm về quá trình chuyển đổi này và tác động của nó đến các công ty, hãy truy cập trang web <a href=\"https://openstax.org/r/About_LIBOR_Transition\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to About LIBOR Transition\">Tìm hiểu về quá trình chuyển đổi khỏi LIBOR</a>.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00017\">Although the basic principles of financial transactions remain the same over time, the particular financial instruments used change from time to time. Innovation, regulation, and technological advances lead to these changes in financial instruments. The use of LIBOR as a benchmark rate is winding down in the early 2020s. To find out more about this transition and how it impacts companies, visit the <a href=\"https://openstax.org/r/About_LIBOR_Transition\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to About LIBOR Transition\">About LIBOR Transition</a> website.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00017\">Although the basic principles of financial transactions remain the same over time, the particular financial instruments used change from time to time. Innovation, regulation, and technological advances lead to these changes in financial instruments. The use of LIBOR as a benchmark rate is winding down in the early 2020s. To find out more about this transition and how it impacts companies, visit the <a href=\"https://openstax.org/r/About_LIBOR_Transition\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to About LIBOR Transition\">About LIBOR Transition</a> website.</p><p class=\"vn sub-vi\" id=\"para-00017\">Mặc dù các nguyên tắc cơ bản của giao dịch tài chính vẫn không thay đổi theo thời gian, các công cụ tài chính được sử dụng lại thay đổi theo từng giai đoạn. Đổi mới, quy định và tiến bộ công nghệ dẫn đến những thay đổi này trong các công cụ tài chính. Việc sử dụng LIBOR làm lãi suất tham chiếu sẽ chấm dứt vào đầu những năm 2020. Để tìm hiểu thêm về quá trình chuyển đổi này và tác động của nó đến các công ty, hãy truy cập trang web <a href=\"https://openstax.org/r/About_LIBOR_Transition\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to About LIBOR Transition\">Tìm hiểu về quá trình chuyển đổi khỏi LIBOR</a>.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Although the basic principles of financial transactions remain the same over time, the particular financial instruments used change from time to time. Innovation, regulation, and technological advances lead to these changes in financial instruments. The use of LIBOR as a benchmark rate is winding down in the early 2020s. To find out more about this transition and how it impacts companies, visit the <a href=\"https://openstax.org/r/About_LIBOR_Transition\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to About LIBOR Transition\">About LIBOR Transition</a> website.",
+          "vi": "Mặc dù các nguyên tắc cơ bản của giao dịch tài chính vẫn không thay đổi theo thời gian, các công cụ tài chính được sử dụng lại thay đổi theo từng giai đoạn. Đổi mới, quy định và tiến bộ công nghệ dẫn đến những thay đổi này trong các công cụ tài chính. Việc sử dụng LIBOR làm lãi suất tham chiếu sẽ chấm dứt vào đầu những năm 2020. Để tìm hiểu thêm về quá trình chuyển đổi này và tác động của nó đến các công ty, hãy truy cập trang web <a href=\"https://openstax.org/r/About_LIBOR_Transition\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to About LIBOR Transition\">Tìm hiểu về quá trình chuyển đổi khỏi LIBOR</a>.",
+          "enClean": "Although the basic principles of financial transactions remain the same over time, the particular financial instruments used change from time to time. Innovation, regulation, and technological advances lead to these changes in financial instruments. The use of LIBOR as a benchmark rate is winding down in the early 2020s. To find out more about this transition and how it impacts companies, visit the About LIBOR Transition website.",
+          "viClean": "Mặc dù các nguyên tắc cơ bản của giao dịch tài chính vẫn không thay đổi theo thời gian, các công cụ tài chính được sử dụng lại thay đổi theo từng giai đoạn. Đổi mới, quy định và tiến bộ công nghệ dẫn đến những thay đổi này trong các công cụ tài chính. Việc sử dụng LIBOR làm lãi suất tham chiếu sẽ chấm dứt vào đầu những năm 2020. Để tìm hiểu thêm về quá trình chuyển đổi này và tác động của nó đến các công ty, hãy truy cập trang web Tìm hiểu về quá trình chuyển đổi khỏi LIBOR."
+        }
+      ]
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Beta has a BBB bond rating. Although this is considered a good, investment-grade rating, it is lower than the rating of Alpha. Because Beta is less creditworthy and a bit riskier than Alpha, it will have to pay a higher interest rate to borrow money. If Beta wants to borrow money at a floating rate, it will need to pay <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn><mi>%</mi><mo>.</mo></mrow></math></span> If LIBOR is 2.75%, Beta must pay 3.5% on its floating rate debt. In order for Beta to borrow at a long-term fixed rate, its cost of borrowing will be 6.75%.",
+      "vi": "Beta được xếp hạng trái phiếu BBB. Mặc dù đây được xem là mức xếp hạng tốt, thuộc cấp độ đầu tư, nhưng vẫn thấp hơn mức xếp hạng của Alpha. Do Beta có mức độ tín nhiệm thấp hơn và rủi ro cao hơn đôi chút so với Alpha, công ty sẽ phải trả lãi suất cao hơn khi vay vốn. Nếu Beta muốn vay với lãi suất thả nổi, công ty sẽ phải trả <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn><mi>%</mi><mo>.</mo></mrow></math></span> Nếu LIBOR là 2,75%, Beta phải trả lãi suất 3,5% cho khoản nợ có lãi suất thả nổi. Để vay với lãi suất cố định dài hạn, chi phí vay của Beta sẽ là 6,75%.",
+      "enClean": "Beta has a BBB bond rating. Although this is considered a good, investment-grade rating, it is lower than the rating of Alpha. Because Beta is less creditworthy and a bit riskier than Alpha, it will have to pay a higher interest rate to borrow money. If Beta wants to borrow money at a floating rate, it will need to pay LIBOR+0.75%. If LIBOR is 2.75%, Beta must pay 3.5% on its floating rate debt. In order for Beta to borrow at a long-term fixed rate, its cost of borrowing will be 6.75%.",
+      "viClean": "Beta được xếp hạng trái phiếu BBB. Mặc dù đây được xem là mức xếp hạng tốt, thuộc cấp độ đầu tư, nhưng vẫn thấp hơn mức xếp hạng của Alpha. Do Beta có mức độ tín nhiệm thấp hơn và rủi ro cao hơn đôi chút so với Alpha, công ty sẽ phải trả lãi suất cao hơn khi vay vốn. Nếu Beta muốn vay với lãi suất thả nổi, công ty sẽ phải trả LIBOR+0,75%. Nếu LIBOR là 2,75%, Beta phải trả lãi suất 3,5% cho khoản nợ có lãi suất thả nổi. Để vay với lãi suất cố định dài hạn, chi phí vay của Beta sẽ là 6,75%."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Let’s consider how these two companies can enter into a swap in which both parties benefit. <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 20.5\">Table 20.5</a> summarizes the situation and the rates at which Alpha and Beta can borrow. It also illustrates a way in which an interest rate swap can benefit both Alpha and Beta.",
+      "vi": "Hãy xem xét cách hai công ty này có thể tham gia một hợp đồng hoán đổi mà cả hai bên đều có lợi. <a href=\"../chapter-20/20-4-interest-rate-risk.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.5\">Bảng 20.5</a> tóm tắt tình hình và các mức lãi suất mà Alpha và Beta có thể vay. Bảng cũng minh họa cách một hợp đồng hoán đổi lãi suất có thể mang lại lợi ích cho cả Alpha và Beta.",
+      "enClean": "Let’s consider how these two companies can enter into a swap in which both parties benefit. Table 20.5 summarizes the situation and the rates at which Alpha and Beta can borrow. It also illustrates a way in which an interest rate swap can benefit both Alpha and Beta.",
+      "viClean": "Hãy xem xét cách hai công ty này có thể tham gia một hợp đồng hoán đổi mà cả hai bên đều có lợi. Bảng 20.5 tóm tắt tình hình và các mức lãi suất mà Alpha và Beta có thể vay. Bảng cũng minh họa cách một hợp đồng hoán đổi lãi suất có thể mang lại lợi ích cho cả Alpha và Beta."
+    },
+    {
+      "id": "table-00003",
+      "type": "table",
+      "number": "20.5",
+      "numberVi": "Bảng 20.5",
+      "numberEn": "Table 20.5",
+      "titleVi": "Ví dụ về thỏa thuận hoán đổi",
+      "titleEn": "Example of a Swap Agreement",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"\" data-id=\"table-00003\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">&nbsp;</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Alpha</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Beta</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"left\">Xếp hạng trái phiếu</td> <td class=\"vn\" data-align=\"right\">AAA</td> <td class=\"vn\" data-align=\"right\">BBB</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Lãi suất thả nổi</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,25</mn></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Lãi suất cố định</td> <td class=\"vn\" data-align=\"right\">5</td> <td class=\"vn\" data-align=\"right\">6,75</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Mức lãi suất công ty lựa chọn</td> <td class=\"vn\" data-align=\"right\">Cố định ở mức 5,0</td> <td class=\"vn\" data-align=\"right\">Thả nổi ở mức <math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Hợp đồng hoán đổi</td> <td class=\"vn\" data-align=\"right\">N/A</td> <td class=\"vn\" data-align=\"right\">N/A</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Beta trả cho Alpha lãi suất cố định</td> <td class=\"vn\" data-align=\"right\">5,5</td> <td class=\"vn\" data-align=\"right\">-5,5</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Alpha trả cho Beta lãi suất thả nổi</td> <td class=\"vn\" data-align=\"right\">-LIBOR</td> <td class=\"vn\" data-align=\"right\">+LIBOR</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Các khoản thanh toán và khoản thu</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mo>-</mo><mn>5,0</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>5,5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mo>-</mo><mo>(</mo><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0,75</mn><mo>)</mo><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>5,5</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Số tiền ròng</td> <td class=\"vn\" data-align=\"right\"><math display=\"inline\"><mrow><mn>0,5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></td> <td class=\"vn\" data-align=\"right\">-6,25</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Lợi ích</td> <td class=\"vn\" data-align=\"right\">0,75</td> <td class=\"vn\" data-align=\"right\">0,5</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"\" data-id=\"table-00003\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">&nbsp;</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Alpha</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Beta</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"left\">Bond rating</td> <td class=\"eng\" data-align=\"right\">AAA</td> <td class=\"eng\" data-align=\"right\">BBB</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Floating rate</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.25</mn></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Fixed rate</td> <td class=\"eng\" data-align=\"right\">5</td> <td class=\"eng\" data-align=\"right\">6.75</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Rate company chooses</td> <td class=\"eng\" data-align=\"right\">Fixed at 5.0</td> <td class=\"eng\" data-align=\"right\">Floating at <math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Swap</td> <td class=\"eng\" data-align=\"right\">N/A</td> <td class=\"eng\" data-align=\"right\">N/A</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Beta pays Alpha fixed rate</td> <td class=\"eng\" data-align=\"right\">5.5</td> <td class=\"eng\" data-align=\"right\">-5.5</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Alpha pays Beta floating rate</td> <td class=\"eng\" data-align=\"right\">-LIBOR</td> <td class=\"eng\" data-align=\"right\">+LIBOR</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Payments and receipts</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mo>-</mo><mn>5.0</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>5.5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mo>-</mo><mo>(</mo><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.75</mn><mo>)</mo><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>5.5</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Net amount</td> <td class=\"eng\" data-align=\"right\"><math display=\"inline\"><mrow><mn>0.5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></td> <td class=\"eng\" data-align=\"right\">-6.25</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Benefit</td> <td class=\"eng\" data-align=\"right\">0.75</td> <td class=\"eng\" data-align=\"right\">0.5</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"\" data-id=\"table-00003\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">&nbsp;</div><div class=\"th-en\">&nbsp;</div></th> <th><div class=\"th-vi\">Alpha</div><div class=\"th-en\">Alpha</div></th> <th><div class=\"th-vi\">Beta</div><div class=\"th-en\">Beta</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Xếp hạng trái phiếu</div><div class=\"cell-en\">Bond rating</div></td> <td><div class=\"cell-vi\">AAA</div><div class=\"cell-en\">AAA</div></td> <td><div class=\"cell-vi\">BBB</div><div class=\"cell-en\">BBB</div></td> </tr> <tr> <td><div class=\"cell-vi\">Lãi suất thả nổi</div><div class=\"cell-en\">Floating rate</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,25</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.25</mn></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Lãi suất cố định</div><div class=\"cell-en\">Fixed rate</div></td> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">6,75</div><div class=\"cell-en\">6.75</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mức lãi suất công ty lựa chọn</div><div class=\"cell-en\">Rate company chooses</div></td> <td><div class=\"cell-vi\">Cố định ở mức 5,0</div><div class=\"cell-en\">Fixed at 5.0</div></td> <td><div class=\"cell-vi\">Thả nổi ở mức <math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn></mrow></math></div><div class=\"cell-en\">Floating at <math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Hợp đồng hoán đổi</div><div class=\"cell-en\">Swap</div></td> <td><div class=\"cell-vi\">N/A</div><div class=\"cell-en\">N/A</div></td> <td><div class=\"cell-vi\">N/A</div><div class=\"cell-en\">N/A</div></td> </tr> <tr> <td><div class=\"cell-vi\">Beta trả cho Alpha lãi suất cố định</div><div class=\"cell-en\">Beta pays Alpha fixed rate</div></td> <td><div class=\"cell-vi\">5,5</div><div class=\"cell-en\">5.5</div></td> <td><div class=\"cell-vi\">-5,5</div><div class=\"cell-en\">-5.5</div></td> </tr> <tr> <td><div class=\"cell-vi\">Alpha trả cho Beta lãi suất thả nổi</div><div class=\"cell-en\">Alpha pays Beta floating rate</div></td> <td><div class=\"cell-vi\">-LIBOR</div><div class=\"cell-en\">-LIBOR</div></td> <td><div class=\"cell-vi\">+LIBOR</div><div class=\"cell-en\">+LIBOR</div></td> </tr> <tr> <td><div class=\"cell-vi\">Các khoản thanh toán và khoản thu</div><div class=\"cell-en\">Payments and receipts</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>-</mo><mn>5,0</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>5,5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>-</mo><mn>5.0</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>5.5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>-</mo><mo>(</mo><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0,75</mn><mo>)</mo><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>5,5</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>-</mo><mo>(</mo><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.75</mn><mo>)</mo><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>5.5</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Số tiền ròng</div><div class=\"cell-en\">Net amount</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mn>0,5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mn>0.5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math></div></td> <td><div class=\"cell-vi\">-6,25</div><div class=\"cell-en\">-6.25</div></td> </tr> <tr> <td><div class=\"cell-vi\">Lợi ích</div><div class=\"cell-en\">Benefit</div></td> <td><div class=\"cell-vi\">0,75</div><div class=\"cell-en\">0.75</div></td> <td><div class=\"cell-vi\">0,5</div><div class=\"cell-en\">0.5</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "",
+          "vi": "",
+          "enHtml": "&nbsp;",
+          "viHtml": "&nbsp;"
+        },
+        {
+          "en": "Alpha",
+          "vi": "Alpha",
+          "enHtml": "Alpha",
+          "viHtml": "Alpha"
+        },
+        {
+          "en": "Beta",
+          "vi": "Beta",
+          "enHtml": "Beta",
+          "viHtml": "Beta"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Bond rating",
+            "vi": "Xếp hạng trái phiếu",
+            "enHtml": "Bond rating",
+            "viHtml": "Xếp hạng trái phiếu"
+          },
+          {
+            "en": "AAA",
+            "vi": "AAA",
+            "enHtml": "AAA",
+            "viHtml": "AAA"
+          },
+          {
+            "en": "BBB",
+            "vi": "BBB",
+            "enHtml": "BBB",
+            "viHtml": "BBB"
+          }
+        ],
+        [
+          {
+            "en": "Floating rate",
+            "vi": "Lãi suất thả nổi",
+            "enHtml": "Floating rate",
+            "viHtml": "Lãi suất thả nổi"
+          },
+          {
+            "en": "LIBOR+0.25",
+            "vi": "LIBOR+0,25",
+            "enHtml": "<math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.25</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,25</mn></mrow></math>"
+          },
+          {
+            "en": "LIBOR+0.75",
+            "vi": "LIBOR+0,75",
+            "enHtml": "<math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Fixed rate",
+            "vi": "Lãi suất cố định",
+            "enHtml": "Fixed rate",
+            "viHtml": "Lãi suất cố định"
+          },
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "6.75",
+            "vi": "6,75",
+            "enHtml": "6.75",
+            "viHtml": "6,75"
+          }
+        ],
+        [
+          {
+            "en": "Rate company chooses",
+            "vi": "Mức lãi suất công ty lựa chọn",
+            "enHtml": "Rate company chooses",
+            "viHtml": "Mức lãi suất công ty lựa chọn"
+          },
+          {
+            "en": "Fixed at 5.0",
+            "vi": "Cố định ở mức 5,0",
+            "enHtml": "Fixed at 5.0",
+            "viHtml": "Cố định ở mức 5,0"
+          },
+          {
+            "en": "Floating at LIBOR+0.75",
+            "vi": "Thả nổi ở mức LIBOR+0,75",
+            "enHtml": "Floating at <math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn></mrow></math>",
+            "viHtml": "Thả nổi ở mức <math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Swap",
+            "vi": "Hợp đồng hoán đổi",
+            "enHtml": "Swap",
+            "viHtml": "Hợp đồng hoán đổi"
+          },
+          {
+            "en": "N/A",
+            "vi": "N/A",
+            "enHtml": "N/A",
+            "viHtml": "N/A"
+          },
+          {
+            "en": "N/A",
+            "vi": "N/A",
+            "enHtml": "N/A",
+            "viHtml": "N/A"
+          }
+        ],
+        [
+          {
+            "en": "Beta pays Alpha fixed rate",
+            "vi": "Beta trả cho Alpha lãi suất cố định",
+            "enHtml": "Beta pays Alpha fixed rate",
+            "viHtml": "Beta trả cho Alpha lãi suất cố định"
+          },
+          {
+            "en": "5.5",
+            "vi": "5,5",
+            "enHtml": "5.5",
+            "viHtml": "5,5"
+          },
+          {
+            "en": "5.5",
+            "vi": "-5,5",
+            "enHtml": "-5.5",
+            "viHtml": "-5,5"
+          }
+        ],
+        [
+          {
+            "en": "Alpha pays Beta floating rate",
+            "vi": "Alpha trả cho Beta lãi suất thả nổi",
+            "enHtml": "Alpha pays Beta floating rate",
+            "viHtml": "Alpha trả cho Beta lãi suất thả nổi"
+          },
+          {
+            "en": "LIBOR",
+            "vi": "-LIBOR",
+            "enHtml": "-LIBOR",
+            "viHtml": "-LIBOR"
+          },
+          {
+            "en": "+LIBOR",
+            "vi": "+LIBOR",
+            "enHtml": "+LIBOR",
+            "viHtml": "+LIBOR"
+          }
+        ],
+        [
+          {
+            "en": "Payments and receipts",
+            "vi": "Các khoản thanh toán và khoản thu",
+            "enHtml": "Payments and receipts",
+            "viHtml": "Các khoản thanh toán và khoản thu"
+          },
+          {
+            "en": "5.0 + 5.5 – LIBOR-5.0 + 5.5 – LIBOR",
+            "vi": "-5,0 + 5,5 – LIBOR",
+            "enHtml": "<math display=\"inline\"><mrow><mo>-</mo><mn>5.0</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>5.5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>-</mo><mn>5,0</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>5,5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math>"
+          },
+          {
+            "en": "(LIBOR + 0.75) – 5.5 + LIBOR-(LIBOR + 0.75) – 5.5 + LIBOR",
+            "vi": "-(LIBOR + 0,75) – 5,5 + LIBOR",
+            "enHtml": "<math display=\"inline\"><mrow><mo>-</mo><mo>(</mo><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.75</mn><mo>)</mo><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>5.5</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>-</mo><mo>(</mo><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0,75</mn><mo>)</mo><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>5,5</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Net amount",
+            "vi": "Số tiền ròng",
+            "enHtml": "Net amount",
+            "viHtml": "Số tiền ròng"
+          },
+          {
+            "en": "0.5 – LIBOR",
+            "vi": "0,5 – LIBOR",
+            "enHtml": "<math display=\"inline\"><mrow><mn>0.5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mn>0,5</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>LIBOR</mi></mrow></math>"
+          },
+          {
+            "en": "6.25",
+            "vi": "-6,25",
+            "enHtml": "-6.25",
+            "viHtml": "-6,25"
+          }
+        ],
+        [
+          {
+            "en": "Benefit",
+            "vi": "Lợi ích",
+            "enHtml": "Benefit",
+            "viHtml": "Lợi ích"
+          },
+          {
+            "en": "0.75",
+            "vi": "0,75",
+            "enHtml": "0.75",
+            "viHtml": "0,75"
+          },
+          {
+            "en": "0.5",
+            "vi": "0,5",
+            "enHtml": "0.5",
+            "viHtml": "0,5"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Alpha borrows in the capital markets at a fixed rate of 5%. Beta chooses to borrow at a floating rate that equals <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.75</mn><mo>%</mo><mo>.</mo><mo>&nbsp;</mo></mrow></math></span> Beta also agrees to pay Alpha a fixed rate of 5.5%. In essence, Beta is paying 5.5% to Alpha, 0.75% to its lender, and LIBOR to its lender.",
+      "vi": "Alpha vay trên thị trường vốn với lãi suất cố định 5%. Beta chọn vay với lãi suất thả nổi bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0,75</mn><mo>%</mo><mo>.</mo><mo>&nbsp;</mo></mrow></math></span> Beta cũng đồng ý trả cho Alpha lãi suất cố định 5,5%. Về bản chất, Beta trả 5,5% cho Alpha, 0,75% cho bên cho vay và LIBOR cho bên cho vay.",
+      "enClean": "Alpha borrows in the capital markets at a fixed rate of 5%. Beta chooses to borrow at a floating rate that equals LIBOR + 0.75%. Beta also agrees to pay Alpha a fixed rate of 5.5%. In essence, Beta is paying 5.5% to Alpha, 0.75% to its lender, and LIBOR to its lender.",
+      "viClean": "Alpha vay trên thị trường vốn với lãi suất cố định 5%. Beta chọn vay với lãi suất thả nổi bằng LIBOR + 0,75%. Beta cũng đồng ý trả cho Alpha lãi suất cố định 5,5%. Về bản chất, Beta trả 5,5% cho Alpha, 0,75% cho bên cho vay và LIBOR cho bên cho vay."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "In return, Alpha promises to pay Beta LIBOR. The exact amount that Alpha will pay to Beta fluctuates as LIBOR fluctuates. However, from Beta’s perspective, the payment of LIBOR it receives from Alpha exactly offsets the payment of LIBOR it makes to its lender. When LIBOR increases, the rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0.75</mn><mi>%</mi></mrow></math></span> that Beta is paying to its lender increases, but the LIBOR rate it receives from Alpha also increases. When LIBOR decreases, Beta receives less from Alpha, but it also pays less to its lender. Because the LIBOR it receives from Alpha is exactly equal to the LIBOR it pays to its lender, Beta’s net amount of interest paid is 6.25%—the 5.5% it pays to Alpha plus the 0.75% it pays to its lender.",
+      "vi": "Đổi lại, Alpha cam kết trả cho Beta LIBOR. Số tiền chính xác mà Alpha trả cho Beta biến động theo LIBOR. Tuy nhiên, từ góc độ của Beta, khoản LIBOR nhận được từ Alpha bù đắp chính xác khoản LIBOR mà Beta trả cho bên cho vay. Khi LIBOR tăng, lãi suất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>+</mo><mn>0,75</mn><mi>%</mi></mrow></math></span> mà Beta trả cho bên cho vay tăng, nhưng lãi suất LIBOR nhận từ Alpha cũng tăng. Khi LIBOR giảm, Beta nhận ít hơn từ Alpha, nhưng đồng thời cũng trả ít hơn cho bên cho vay. Vì LIBOR Beta nhận từ Alpha đúng bằng LIBOR Beta trả cho bên cho vay, tổng tiền lãi ròng Beta phải trả là 6,25%, gồm 5,5% trả cho Alpha và 0,75% trả cho bên cho vay.",
+      "enClean": "In return, Alpha promises to pay Beta LIBOR. The exact amount that Alpha will pay to Beta fluctuates as LIBOR fluctuates. However, from Beta’s perspective, the payment of LIBOR it receives from Alpha exactly offsets the payment of LIBOR it makes to its lender. When LIBOR increases, the rate of LIBOR+0.75% that Beta is paying to its lender increases, but the LIBOR rate it receives from Alpha also increases. When LIBOR decreases, Beta receives less from Alpha, but it also pays less to its lender. Because the LIBOR it receives from Alpha is exactly equal to the LIBOR it pays to its lender, Beta’s net amount of interest paid is 6.25%—the 5.5% it pays to Alpha plus the 0.75% it pays to its lender.",
+      "viClean": "Đổi lại, Alpha cam kết trả cho Beta LIBOR. Số tiền chính xác mà Alpha trả cho Beta biến động theo LIBOR. Tuy nhiên, từ góc độ của Beta, khoản LIBOR nhận được từ Alpha bù đắp chính xác khoản LIBOR mà Beta trả cho bên cho vay. Khi LIBOR tăng, lãi suất LIBOR+0,75% mà Beta trả cho bên cho vay tăng, nhưng lãi suất LIBOR nhận từ Alpha cũng tăng. Khi LIBOR giảm, Beta nhận ít hơn từ Alpha, nhưng đồng thời cũng trả ít hơn cho bên cho vay. Vì LIBOR Beta nhận từ Alpha đúng bằng LIBOR Beta trả cho bên cho vay, tổng tiền lãi ròng Beta phải trả là 6,25%, gồm 5,5% trả cho Alpha và 0,75% trả cho bên cho vay."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "Alpha is in the position of paying 5.0% to its lender and LIBOR to Beta while receiving 5.5% from Beta. This means that Alpha’s net interest paid is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>0.5</mn><mi>%</mi><mo>.</mo></mrow></math></span> Alpha is said to have swapped its fixed interest rate for a floating rate. Because it is paying <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mn>0.5</mn><mi>%</mi></mrow></math></span>, it will experience fluctuating interest rates; however, as a company with a AAA bond rating, it is a strong, creditworthy company that can withstand that interest rate exposure. It would have cost Alpha <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.25</mn><mi>%</mi></mrow></math></span> to borrow the money from its lenders at a variable rate. By participating in this swap arrangement, Alpha has been able to lower its interest rate by 0.75%.",
+      "vi": "Alpha có nghĩa vụ trả lãi suất 5,0% cho bên cho vay và trả LIBOR cho Beta, đồng thời nhận 5,5% từ Beta. Điều này có nghĩa là tiền lãi ròng mà Alpha phải trả là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&#xA0;</mo><mo>–</mo><mo>&#xA0;</mo><mn>0,5</mn><mi>%</mi><mo>.</mo></mrow></math></span>. Alpha được xem là đã hoán đổi lãi suất cố định sang lãi suất thả nổi. Vì phải trả <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&#xA0;</mo><mo>–</mo><mo>&#xA0;</mo><mn>0,5</mn><mi>%</mi></mrow></math></span>, Alpha sẽ chịu mức lãi suất biến động; tuy nhiên, với xếp hạng trái phiếu AAA, đây là một công ty vững mạnh, có mức độ tín nhiệm cao và có thể chịu được rủi ro lãi suất đó. Nếu vay từ các bên cho vay với lãi suất thả nổi, Alpha sẽ phải chịu mức lãi suất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>LIBOR</mi><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,25</mn><mi>%</mi></mrow></math></span>. Thông qua việc tham gia hợp đồng hoán đổi này, Alpha đã giảm được lãi suất 0,75%.",
+      "enClean": "Alpha is in the position of paying 5.0% to its lender and LIBOR to Beta while receiving 5.5% from Beta. This means that Alpha’s net interest paid is LIBOR – 0.5%. Alpha is said to have swapped its fixed interest rate for a floating rate. Because it is paying LIBOR – 0.5%, it will experience fluctuating interest rates; however, as a company with a AAA bond rating, it is a strong, creditworthy company that can withstand that interest rate exposure. It would have cost Alpha LIBOR + 0.25% to borrow the money from its lenders at a variable rate. By participating in this swap arrangement, Alpha has been able to lower its interest rate by 0.75%.",
+      "viClean": "Alpha có nghĩa vụ trả lãi suất 5,0% cho bên cho vay và trả LIBOR cho Beta, đồng thời nhận 5,5% từ Beta. Điều này có nghĩa là tiền lãi ròng mà Alpha phải trả là LIBOR – 0,5%.. Alpha được xem là đã hoán đổi lãi suất cố định sang lãi suất thả nổi. Vì phải trả LIBOR – 0,5%, Alpha sẽ chịu mức lãi suất biến động; tuy nhiên, với xếp hạng trái phiếu AAA, đây là một công ty vững mạnh, có mức độ tín nhiệm cao và có thể chịu được rủi ro lãi suất đó. Nếu vay từ các bên cho vay với lãi suất thả nổi, Alpha sẽ phải chịu mức lãi suất LIBOR + 0,25%. Thông qua việc tham gia hợp đồng hoán đổi này, Alpha đã giảm được lãi suất 0,75%."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "Through this swap arrangement, Beta has been able to fix its interest rate at 6.25% rather than having a variable rate. This predictability is a benefit for a company, especially one that is in a bit more precarious position as far as its creditworthiness and stability. The 6.25% Beta pays as a result of this arrangement is 0.5% below the 6.75% it would have paid if it simply borrowed from its lenders at a fixed rate.",
+      "vi": "Thông qua hợp đồng hoán đổi này, Beta đã cố định được lãi suất ở mức 6,25% thay vì chịu lãi suất thả nổi. Khả năng dự đoán này là một lợi ích đối với doanh nghiệp, đặc biệt là doanh nghiệp có vị thế bấp bênh hơn về mức độ tín nhiệm và tính ổn định. Mức 6,25% mà Beta phải trả theo thỏa thuận này thấp hơn 0,5% so với mức 6,75% mà Beta sẽ phải trả nếu chỉ vay từ các bên cho vay với lãi suất cố định.",
+      "enClean": "Through this swap arrangement, Beta has been able to fix its interest rate at 6.25% rather than having a variable rate. This predictability is a benefit for a company, especially one that is in a bit more precarious position as far as its creditworthiness and stability. The 6.25% Beta pays as a result of this arrangement is 0.5% below the 6.75% it would have paid if it simply borrowed from its lenders at a fixed rate.",
+      "viClean": "Thông qua hợp đồng hoán đổi này, Beta đã cố định được lãi suất ở mức 6,25% thay vì chịu lãi suất thả nổi. Khả năng dự đoán này là một lợi ích đối với doanh nghiệp, đặc biệt là doanh nghiệp có vị thế bấp bênh hơn về mức độ tín nhiệm và tính ổn định. Mức 6,25% mà Beta phải trả theo thỏa thuận này thấp hơn 0,5% so với mức 6,75% mà Beta sẽ phải trả nếu chỉ vay từ các bên cho vay với lãi suất cố định."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích cuối trang",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích cuối trang"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"vn\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">9</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus<sup>TM</sup> Professional; tuy nhiên, bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">9</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus<sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng sub-en\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">9</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus<sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li><li class=\"vn sub-vi\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">9</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus<sup>TM</sup> Professional; tuy nhiên, bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "items": [
+        {
+          "en": "9The specific financial calculator in these examples is the Texas Instruments BA II PlusTM Professional model, but you can use other financial calculators for these types of calculations.",
+          "vi": "9Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II PlusTM Professional; tuy nhiên, bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này."
+        }
+      ]
+    }
+  ]
+}

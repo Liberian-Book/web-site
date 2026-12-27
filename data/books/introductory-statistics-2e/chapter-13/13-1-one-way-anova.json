@@ -1,0 +1,115 @@
+{
+  "slug": "13-1-one-way-anova",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-13",
+  "titleVi": "13.1 ANOVA một yếu tố",
+  "totalBlocks": 10,
+  "blocks": [
+    {
+      "id": "page_98e8e22b-e3f2-4c29-af16-22ad2d87398d_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">One-Way ANOVA</span>",
+      "vi": "<span class=\"os-number\">13.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">ANOVA một yếu tố</span>",
+      "enClean": "13.1 One-Way ANOVA",
+      "viClean": "13.1 ANOVA một yếu tố"
+    },
+    {
+      "id": "fs-idm10364336",
+      "type": "paragraph",
+      "en": "The purpose of a one-way ANOVA test is to determine the existence of a statistically significant difference among several group means. The test actually uses <span data-type=\"term\" id=\"term-00001\" group-by=\"v\">variances</span> to help determine if the means are equal or not. In order to perform a one-way ANOVA test, there are five basic <strong>assumptions</strong> to be fulfilled:",
+      "vi": "Mục đích của kiểm định ANOVA một yếu tố là xác định liệu có sự khác biệt có ý nghĩa thống kê giữa các giá trị trung bình của nhiều nhóm hay không. Trên thực tế, kiểm định sử dụng <span data-type=\"term\" id=\"term-00001\" group-by=\"v\">các phương sai</span> để giúp xác định các giá trị trung bình có bằng nhau hay không. Để thực hiện kiểm định ANOVA một yếu tố, cần thỏa mãn năm <strong>giả định</strong> cơ bản sau:",
+      "enClean": "The purpose of a one-way ANOVA test is to determine the existence of a statistically significant difference among several group means. The test actually uses variances to help determine if the means are equal or not. In order to perform a one-way ANOVA test, there are five basic assumptions to be fulfilled:",
+      "viClean": "Mục đích của kiểm định ANOVA một yếu tố là xác định liệu có sự khác biệt có ý nghĩa thống kê giữa các giá trị trung bình của nhiều nhóm hay không. Trên thực tế, kiểm định sử dụng các phương sai để giúp xác định các giá trị trung bình có bằng nhau hay không. Để thực hiện kiểm định ANOVA một yếu tố, cần thỏa mãn năm giả định cơ bản sau:"
+    },
+    {
+      "id": "list-786879",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-786879\" class=\"reader-content-list\"> <li class=\"vn\">Giả định rằng mỗi tổng thể được lấy mẫu từ đó đều có phân phối chuẩn.</li> <li class=\"vn\">Tất cả các mẫu đều được chọn ngẫu nhiên và độc lập.</li> <li class=\"vn\">Giả định rằng các tổng thể có <span data-type=\"term\" id=\"term-00002\" group-by=\"e\">các độ lệch chuẩn bằng nhau</span> <strong>(hoặc các phương sai bằng nhau)</strong>.</li> <li class=\"vn\">Yếu tố là một biến định tính.</li> <li class=\"vn\">Biến đáp ứng là một biến số (biến định lượng).</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-786879\" class=\"reader-content-list\"> <li class=\"eng\">Each population from which a sample is taken is assumed to be normal.</li> <li class=\"eng\">All samples are randomly selected and independent.</li> <li class=\"eng\"> The populations are assumed to have <span data-type=\"term\" id=\"term-00002\" group-by=\"e\">equal standard deviations</span> <strong>(or variances)</strong>.</li> <li class=\"eng\">The factor is a categorical variable.</li> <li class=\"eng\">The response is a numerical variable.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-786879\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Each population from which a sample is taken is assumed to be normal.</li><li class=\"vn sub-vi\">Giả định rằng mỗi tổng thể được lấy mẫu từ đó đều có phân phối chuẩn.</li> <li class=\"eng sub-en\">All samples are randomly selected and independent.</li><li class=\"vn sub-vi\">Tất cả các mẫu đều được chọn ngẫu nhiên và độc lập.</li> <li class=\"eng sub-en\"> The populations are assumed to have <span data-type=\"term\" id=\"term-00002\" group-by=\"e\">equal standard deviations</span> <strong>(or variances)</strong>.</li><li class=\"vn sub-vi\">Giả định rằng các tổng thể có <span data-type=\"term\" id=\"term-00002\" group-by=\"e\">các độ lệch chuẩn bằng nhau</span> <strong>(hoặc các phương sai bằng nhau)</strong>.</li> <li class=\"eng sub-en\">The factor is a categorical variable.</li><li class=\"vn sub-vi\">Yếu tố là một biến định tính.</li> <li class=\"eng sub-en\">The response is a numerical variable.</li><li class=\"vn sub-vi\">Biến đáp ứng là một biến số (biến định lượng).</li> </ol>",
+      "items": [
+        {
+          "en": "Each population from which a sample is taken is assumed to be normal.",
+          "vi": "Giả định rằng mỗi tổng thể được lấy mẫu từ đó đều có phân phối chuẩn."
+        },
+        {
+          "en": "All samples are randomly selected and independent.",
+          "vi": "Tất cả các mẫu đều được chọn ngẫu nhiên và độc lập."
+        },
+        {
+          "en": "The populations are assumed to have equal standard deviations (or variances).",
+          "vi": "Giả định rằng các tổng thể có các độ lệch chuẩn bằng nhau (hoặc các phương sai bằng nhau)."
+        },
+        {
+          "en": "The factor is a categorical variable.",
+          "vi": "Yếu tố là một biến định tính."
+        },
+        {
+          "en": "The response is a numerical variable.",
+          "vi": "Biến đáp ứng là một biến số (biến định lượng)."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "The Null and Alternative Hypotheses",
+      "vi": "Giả thuyết không và giả thuyết đối",
+      "enClean": "The Null and Alternative Hypotheses",
+      "viClean": "Giả thuyết không và giả thuyết đối"
+    },
+    {
+      "id": "me2",
+      "type": "paragraph",
+      "en": "The null hypothesis is simply that all the group population means are the same. The alternative hypothesis is that at least one pair of means is different. For example, if there are <em data-effect=\"italics\">k</em> groups:",
+      "vi": "Giả thuyết không đơn giản là các giá trị trung bình của các tổng thể thuộc mọi nhóm đều bằng nhau. Giả thuyết đối là có ít nhất một cặp giá trị trung bình khác nhau. Ví dụ, nếu có <em data-effect=\"italics\">k</em> nhóm:",
+      "enClean": "The null hypothesis is simply that all the group population means are the same. The alternative hypothesis is that at least one pair of means is different. For example, if there are k groups:",
+      "viClean": "Giả thuyết không đơn giản là các giá trị trung bình của các tổng thể thuộc mọi nhóm đều bằng nhau. Giả thuyết đối là có ít nhất một cặp giá trị trung bình khác nhau. Ví dụ, nếu có k nhóm:"
+    },
+    {
+      "id": "element-671",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em><sub>1</sub> = <em data-effect=\"italics\">μ</em><sub>2</sub> = <em data-effect=\"italics\">μ</em><sub>3</sub> = ... = <em data-effect=\"italics\">μ<sub>k</sub></em>",
+      "vi": "<em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em><sub>1</sub> = <em data-effect=\"italics\">μ</em><sub>2</sub> = <em data-effect=\"italics\">μ</em><sub>3</sub> = ... = <em data-effect=\"italics\">μ<sub>k</sub></em>",
+      "enClean": "H0: μ1 = μ2 = μ3 = ... = μk",
+      "viClean": "H0: μ1 = μ2 = μ3 = ... = μk"
+    },
+    {
+      "id": "element-952",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">H<sub>a</sub></em>: At least two of the group means <em data-effect=\"italics\">μ</em><sub>1</sub>, <em data-effect=\"italics\">μ</em><sub>2</sub>, <em data-effect=\"italics\">μ</em><sub>3</sub>, ..., <em data-effect=\"italics\">μ<sub>k</sub></em> are not equal. That is, <em data-effect=\"italics\">μ<sub>i</sub></em> ≠ <em data-effect=\"italics\">μ<sub>j</sub></em> for some <em data-effect=\"italics\">i</em> ≠ <em data-effect=\"italics\">j</em>.",
+      "vi": "<em data-effect=\"italics\">H<sub>a</sub></em>: Ít nhất hai trong số các trung bình nhóm <em data-effect=\"italics\">μ</em><sub>1</sub>, <em data-effect=\"italics\">μ</em><sub>2</sub>, <em data-effect=\"italics\">μ</em><sub>3</sub>, ..., <em data-effect=\"italics\">μ<sub>k</sub></em> không bằng nhau. Nghĩa là, <em data-effect=\"italics\">μ<sub>i</sub></em> ≠ <em data-effect=\"italics\">μ<sub>j</sub></em> với một số <em data-effect=\"italics\">i</em> ≠ <em data-effect=\"italics\">j</em>.",
+      "enClean": "Ha: At least two of the group means μ1, μ2, μ3, ..., μk are not equal. That is, μi ≠ μj for some i ≠ j.",
+      "viClean": "Ha: Ít nhất hai trong số các trung bình nhóm μ1, μ2, μ3, ..., μk không bằng nhau. Nghĩa là, μi ≠ μj với một số i ≠ j."
+    },
+    {
+      "id": "eip-969",
+      "type": "paragraph",
+      "en": "The graphs, a set of box plots representing the distribution of values with the group means indicated by a horizontal line through the box, help in the understanding of the hypothesis test. In the first graph (blue box plots), <em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ<sub>1</sub></em> = <em data-effect=\"italics\">μ<sub>2</sub></em> = <em data-effect=\"italics\">μ<sub>3</sub></em> and the three populations have the same distribution if the null hypothesis is true.  The variance of the combined data is approximately the same as the variance of each of the populations.",
+      "vi": "Các đồ thị là một tập hợp biểu đồ hộp biểu diễn phân phối của các giá trị, trong đó trung bình nhóm được thể hiện bằng một đường nằm ngang đi qua hộp, giúp hiểu rõ hơn về kiểm định giả thuyết. Trong đồ thị thứ nhất (các biểu đồ hộp màu xanh lam), <em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ<sub>1</sub></em> = <em data-effect=\"italics\">μ<sub>2</sub></em> = <em data-effect=\"italics\">μ<sub>3</sub></em> và ba tổng thể có cùng phân phối nếu giả thuyết không (H0) đúng. Phương sai của dữ liệu gộp xấp xỉ bằng phương sai của từng tổng thể.",
+      "enClean": "The graphs, a set of box plots representing the distribution of values with the group means indicated by a horizontal line through the box, help in the understanding of the hypothesis test. In the first graph (blue box plots), H0: μ1 = μ2 = μ3 and the three populations have the same distribution if the null hypothesis is true. The variance of the combined data is approximately the same as the variance of each of the populations.",
+      "viClean": "Các đồ thị là một tập hợp biểu đồ hộp biểu diễn phân phối của các giá trị, trong đó trung bình nhóm được thể hiện bằng một đường nằm ngang đi qua hộp, giúp hiểu rõ hơn về kiểm định giả thuyết. Trong đồ thị thứ nhất (các biểu đồ hộp màu xanh lam), H0: μ1 = μ2 = μ3 và ba tổng thể có cùng phân phối nếu giả thuyết không (H0) đúng. Phương sai của dữ liệu gộp xấp xỉ bằng phương sai của từng tổng thể."
+    },
+    {
+      "id": "fs-idp14626496",
+      "type": "paragraph",
+      "en": "If the null hypothesis is false, then the variance of the combined data is larger which is caused by the different means as shown in the second graph (green box plots).",
+      "vi": "Nếu giả thuyết không (H0) sai, phương sai của dữ liệu gộp sẽ lớn hơn do các trung bình khác nhau, như thể hiện trong đồ thị thứ hai (các biểu đồ hộp màu xanh lá cây).",
+      "enClean": "If the null hypothesis is false, then the variance of the combined data is larger which is caused by the different means as shown in the second graph (green box plots).",
+      "viClean": "Nếu giả thuyết không (H0) sai, phương sai của dữ liệu gộp sẽ lớn hơn do các trung bình khác nhau, như thể hiện trong đồ thị thứ hai (các biểu đồ hộp màu xanh lá cây)."
+    },
+    {
+      "id": "fs-idp110803872",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-13-1-1.vi.webp",
+      "number": "13.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "(a) H0 đúng. Tất cả các trung bình đều bằng nhau; sự khác biệt là do sự biến thiên ngẫu nhiên. (b) H0 không đúng. Các trung bình không đồng nhất; sự khác biệt quá lớn để có thể là do sự biến thiên ngẫu nhiên.",
+      "captionEn": "(a) H0 is true. All means are the same; the differences are due to random variation. (b) H0 is not true. The means are not all the same; the differences are too large to be due to random variation."
+    }
+  ]
+}

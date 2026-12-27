@@ -1,0 +1,426 @@
+{
+  "slug": "14-2-linear-regression-analysis",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-14",
+  "titleVi": "14.2 Phân tích hồi quy tuyến tính",
+  "totalBlocks": 44,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Linear Regression Analysis</span>",
+      "vi": "<span class=\"os-number\">14.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân tích hồi quy tuyến tính</span>",
+      "enClean": "14.2 Linear Regression Analysis",
+      "viClean": "14.2 Phân tích hồi quy tuyến tính"
+    },
+    {
+      "id": "page_afda0610-1faa-4299-9f5b-81ba0c55d409_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Linear Regression Analysis</span>",
+      "vi": "<span class=\"os-number\">14.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân tích hồi quy tuyến tính</span>",
+      "enClean": "14.2 Linear Regression Analysis",
+      "viClean": "14.2 Phân tích hồi quy tuyến tính"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Analyze a regression using the method of least squares and residuals.",
+          "vi": "Phân tích hồi quy bằng phương pháp bình phương tối thiểu và phần dư."
+        },
+        {
+          "en": "Test the assumptions for linear regression.",
+          "vi": "Kiểm định các giả định của hồi quy tuyến tính."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Method of Least Squares and Residuals",
+      "vi": "Phương pháp bình phương tối thiểu và phần dư",
+      "enClean": "Method of Least Squares and Residuals",
+      "viClean": "Phương pháp bình phương tối thiểu và phần dư"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Once the correlation coefficient has been calculated and a determination has been made that the correlation is significant, typically a regression model is then developed. In this discussion we will focus on linear regression, where a straight line is used to model the relationship between the two variables. Once a straight-line model is developed, this model can then be used to predict the value of the dependent variable for a specific value of the independent variable.",
+      "vi": "Sau khi tính hệ số tương quan và xác định rằng tương quan có ý nghĩa thống kê, thông thường người ta sẽ xây dựng mô hình hồi quy. Trong phần này, chúng ta tập trung vào hồi quy tuyến tính, trong đó một đường thẳng được dùng để mô hình hóa mối quan hệ giữa hai biến. Sau khi xây dựng mô hình đường thẳng, có thể dùng mô hình này để dự đoán giá trị của biến phụ thuộc ứng với một giá trị cụ thể của biến độc lập.",
+      "enClean": "Once the correlation coefficient has been calculated and a determination has been made that the correlation is significant, typically a regression model is then developed. In this discussion we will focus on linear regression, where a straight line is used to model the relationship between the two variables. Once a straight-line model is developed, this model can then be used to predict the value of the dependent variable for a specific value of the independent variable.",
+      "viClean": "Sau khi tính hệ số tương quan và xác định rằng tương quan có ý nghĩa thống kê, thông thường người ta sẽ xây dựng mô hình hồi quy. Trong phần này, chúng ta tập trung vào hồi quy tuyến tính, trong đó một đường thẳng được dùng để mô hình hóa mối quan hệ giữa hai biến. Sau khi xây dựng mô hình đường thẳng, có thể dùng mô hình này để dự đoán giá trị của biến phụ thuộc ứng với một giá trị cụ thể của biến độc lập."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Recall from algebra that the equation of a straight line is given by",
+      "vi": "Hãy nhớ lại từ môn đại số rằng phương trình đường thẳng được biểu diễn như sau",
+      "enClean": "Recall from algebra that the equation of a straight line is given by",
+      "viClean": "Hãy nhớ lại từ môn đại số rằng phương trình đường thẳng được biểu diễn như sau"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.2)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.2)</div></div>",
+      "enClean": "y = mx + b",
+      "viClean": "y = mx + b"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">m</em> is the slope of the line and <em data-effect=\"italics\">b</em> is the <em data-effect=\"italics\">y</em>-intercept of the line.",
+      "vi": "trong đó <em data-effect=\"italics\">m</em> là độ dốc của đường thẳng và <em data-effect=\"italics\">b</em> là tung độ gốc của đường thẳng.",
+      "enClean": "where m is the slope of the line and b is the y-intercept of the line.",
+      "viClean": "trong đó m là độ dốc của đường thẳng và b là tung độ gốc của đường thẳng."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "The slope measures the steepness of the line, and the <em data-effect=\"italics\">y</em>-intercept is that point on the <em data-effect=\"italics\">y</em>-axis where the graph crosses, or intercepts, the <em data-effect=\"italics\">y</em>-axis.",
+      "vi": "Độ dốc đo độ nghiêng của đường thẳng, còn tung độ gốc là điểm trên trục <em data-effect=\"italics\">y</em> nơi đồ thị cắt trục này.",
+      "enClean": "The slope measures the steepness of the line, and the y-intercept is that point on the y-axis where the graph crosses, or intercepts, the y-axis.",
+      "viClean": "Độ dốc đo độ nghiêng của đường thẳng, còn tung độ gốc là điểm trên trục y nơi đồ thị cắt trục này."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "In linear regression analysis, the equation of the straight line is written in a slightly different way using the model",
+      "vi": "Trong phân tích hồi quy tuyến tính, phương trình đường thẳng được viết theo một cách hơi khác, sử dụng mô hình",
+      "enClean": "In linear regression analysis, the equation of the straight line is written in a slightly different way using the model",
+      "viClean": "Trong phân tích hồi quy tuyến tính, phương trình đường thẳng được viết theo một cách hơi khác, sử dụng mô hình"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.3)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.3)</div></div>",
+      "enClean": "y^(^) = a + bx",
+      "viClean": "y^(^) = a + bx"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "In this format, <em data-effect=\"italics\">b</em> is the slope of the line, and <em data-effect=\"italics\">a</em> is the <em data-effect=\"italics\">y</em>-intercept. The notation <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>y</mi><mo>^</mo></mover></mrow></math></span> is called <em data-effect=\"italics\">y-hat</em> and is used to indicate a predicted value of the dependent variable <em data-effect=\"italics\">y</em> for a certain value of the independent variable <em data-effect=\"italics\">x</em>.",
+      "vi": "Ở dạng này, <em data-effect=\"italics\">b</em> là độ dốc của đường thẳng, còn <em data-effect=\"italics\">a</em> là tung độ gốc. Ký hiệu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>y</mi><mo>^</mo></mover></mrow></math></span> được gọi là <em data-effect=\"italics\">y mũ</em> và dùng để biểu thị giá trị dự đoán của biến phụ thuộc <em data-effect=\"italics\">y</em> ứng với một giá trị nhất định của biến độc lập <em data-effect=\"italics\">x</em>.",
+      "enClean": "In this format, b is the slope of the line, and a is the y-intercept. The notation y^ is called y-hat and is used to indicate a predicted value of the dependent variable y for a certain value of the independent variable x.",
+      "viClean": "Ở dạng này, b là độ dốc của đường thẳng, còn a là tung độ gốc. Ký hiệu y^ được gọi là y mũ và dùng để biểu thị giá trị dự đoán của biến phụ thuộc y ứng với một giá trị nhất định của biến độc lập x."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "If a line extends uphill from left to right, the slope is a positive value, and if the line extends downhill from left to right, the slope is a negative value. Refer to <a href=\"../chapter-14/14-2-linear-regression-analysis.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.3\">Figure 14.3</a>.",
+      "vi": "Nếu đường thẳng đi lên từ trái sang phải thì độ dốc có giá trị dương; nếu đường thẳng đi xuống từ trái sang phải thì độ dốc có giá trị âm. Tham khảo <a href=\"../chapter-14/14-2-linear-regression-analysis.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.3\">Hình 14.3</a>.",
+      "enClean": "If a line extends uphill from left to right, the slope is a positive value, and if the line extends downhill from left to right, the slope is a negative value. Refer to Figure 14.3.",
+      "viClean": "Nếu đường thẳng đi lên từ trái sang phải thì độ dốc có giá trị dương; nếu đường thẳng đi xuống từ trái sang phải thì độ dốc có giá trị âm. Tham khảo Hình 14.3."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/0a2e0db2a471038baeea8dc60a26cfd622dafdb3.vi.webp",
+      "number": "14.3",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Ba đồ thị có thể có của y ^ = a + b x y ^ = a + b x. (a) Nếu b>0b>0, đường thẳng đi lên về phía bên phải. (b) Nếu b=0b=0, đường thẳng nằm ngang. (c) Nếu b<0b<0, đường thẳng đi xuống về phía bên phải.",
+      "captionEn": "Three Possible Graphs of y ^ = a + b x y ^ = a + b x. (a) If b>0b>0, the line slopes upward to the right. (b) If b=0b=0, the line is horizontal. (c) If b<0b<0, the line slopes downward to the right."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "When generating the equation of a line in algebra using <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></math></span>, two (<em data-effect=\"italics\">x, y</em>) points were required to generate the equation. However, in regression analysis, all (<em data-effect=\"italics\">x, y</em>) points in the data set will be utilized to develop the linear regression model.",
+      "vi": "Khi lập phương trình đường thẳng trong đại số bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow></math></span>, cần hai điểm (<em data-effect=\"italics\">x, y</em>) để xác định phương trình. Tuy nhiên, trong phân tích hồi quy, tất cả các điểm (<em data-effect=\"italics\">x, y</em>) trong tập dữ liệu đều được sử dụng để xây dựng mô hình hồi quy tuyến tính.",
+      "enClean": "When generating the equation of a line in algebra using y=mx+b, two (x, y) points were required to generate the equation. However, in regression analysis, all (x, y) points in the data set will be utilized to develop the linear regression model.",
+      "viClean": "Khi lập phương trình đường thẳng trong đại số bằng y=mx+b, cần hai điểm (x, y) để xác định phương trình. Tuy nhiên, trong phân tích hồi quy, tất cả các điểm (x, y) trong tập dữ liệu đều được sử dụng để xây dựng mô hình hồi quy tuyến tính."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The first step in any regression analysis is to create the scatter plot. Then proceed to calculate the correlation coefficient <em data-effect=\"italics\">r</em>, and check this value for significance. If we think that the points show a linear relationship, we would like to draw a line on the scatter plot. This line can be calculated through a process called linear regression. However, we only calculate a regression line if one of the variables helps to explain or predict the other variable. If <em data-effect=\"italics\">x</em> is the independent variable and <em data-effect=\"italics\">y</em> the dependent variable, then we can use a regression line to predict <em data-effect=\"italics\">y</em> for a given value of <em data-effect=\"italics\">x.</em>",
+      "vi": "Bước đầu tiên trong mọi phân tích hồi quy là lập biểu đồ phân tán. Sau đó, tính hệ số tương quan <em data-effect=\"italics\">r</em> và kiểm định ý nghĩa của giá trị này. Nếu nhận thấy các điểm dữ liệu thể hiện mối quan hệ tuyến tính, ta có thể muốn vẽ một đường thẳng trên biểu đồ phân tán. Đường thẳng này được xác định bằng một quy trình gọi là hồi quy tuyến tính. Tuy nhiên, ta chỉ tính đường hồi quy khi một biến giúp giải thích hoặc dự đoán biến còn lại. Nếu <em data-effect=\"italics\">x</em> là biến độc lập và <em data-effect=\"italics\">y</em> là biến phụ thuộc, ta có thể dùng đường hồi quy để dự đoán <em data-effect=\"italics\">y</em> ứng với một giá trị cho trước của <em data-effect=\"italics\">x.</em>",
+      "enClean": "The first step in any regression analysis is to create the scatter plot. Then proceed to calculate the correlation coefficient r, and check this value for significance. If we think that the points show a linear relationship, we would like to draw a line on the scatter plot. This line can be calculated through a process called linear regression. However, we only calculate a regression line if one of the variables helps to explain or predict the other variable. If x is the independent variable and y the dependent variable, then we can use a regression line to predict y for a given value of x.",
+      "viClean": "Bước đầu tiên trong mọi phân tích hồi quy là lập biểu đồ phân tán. Sau đó, tính hệ số tương quan r và kiểm định ý nghĩa của giá trị này. Nếu nhận thấy các điểm dữ liệu thể hiện mối quan hệ tuyến tính, ta có thể muốn vẽ một đường thẳng trên biểu đồ phân tán. Đường thẳng này được xác định bằng một quy trình gọi là hồi quy tuyến tính. Tuy nhiên, ta chỉ tính đường hồi quy khi một biến giúp giải thích hoặc dự đoán biến còn lại. Nếu x là biến độc lập và y là biến phụ thuộc, ta có thể dùng đường hồi quy để dự đoán y ứng với một giá trị cho trước của x."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "As an example of a regression equation, assume that a correlation exists between the monthly amount spent on advertising and the monthly revenue for a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"F\">Fortune 500</span> company. After collecting (<em data-effect=\"italics\">x, y</em>) data for a certain time period, the company determines the regression equation is of the form",
+      "vi": "Để minh họa phương trình hồi quy, giả sử có mối tương quan giữa khoản chi quảng cáo hằng tháng và doanh thu hằng tháng của một công ty thuộc <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"F\">Fortune 500</span>. Sau khi thu thập dữ liệu (<em data-effect=\"italics\">x, y</em>) trong một khoảng thời gian nhất định, công ty xác định phương trình hồi quy có dạng",
+      "enClean": "As an example of a regression equation, assume that a correlation exists between the monthly amount spent on advertising and the monthly revenue for a Fortune 500 company. After collecting (x, y) data for a certain time period, the company determines the regression equation is of the form",
+      "viClean": "Để minh họa phương trình hồi quy, giả sử có mối tương quan giữa khoản chi quảng cáo hằng tháng và doanh thu hằng tháng của một công ty thuộc Fortune 500. Sau khi thu thập dữ liệu (x, y) trong một khoảng thời gian nhất định, công ty xác định phương trình hồi quy có dạng"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.4)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.4)</div></div>",
+      "enClean": "y^(^) = 9,376.7 + 61.8x",
+      "viClean": "y^(^) = 9.376,7 + 61,8x"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">x</em> represents the monthly amount spent on advertising (in thousands of dollars) and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>y</mi><mo>^</mo></mover></mrow></math></span> represents the monthly revenues for the company (in thousands of dollars).",
+      "vi": "Trong đó, <em data-effect=\"italics\">x</em> biểu thị khoản chi quảng cáo hằng tháng (tính bằng nghìn USD) và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>y</mi><mo>^</mo></mover></mrow></math></span> biểu thị doanh thu hằng tháng của công ty (tính bằng nghìn USD).",
+      "enClean": "where x represents the monthly amount spent on advertising (in thousands of dollars) and y^ represents the monthly revenues for the company (in thousands of dollars).",
+      "viClean": "Trong đó, x biểu thị khoản chi quảng cáo hằng tháng (tính bằng nghìn USD) và y^ biểu thị doanh thu hằng tháng của công ty (tính bằng nghìn USD)."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "A scatter plot of the (<em data-effect=\"italics\">x, y</em>) data is shown in <a href=\"../chapter-14/14-2-linear-regression-analysis.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 14.4\">Figure 14.4</a>.",
+      "vi": "Biểu đồ phân tán của dữ liệu (<em data-effect=\"italics\">x, y</em>) được trình bày trong <a href=\"../chapter-14/14-2-linear-regression-analysis.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 14.4\">Hình 14.4</a>.",
+      "enClean": "A scatter plot of the (x, y) data is shown in Figure 14.4.",
+      "viClean": "Biểu đồ phân tán của dữ liệu (x, y) được trình bày trong Hình 14.4."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/3cbea3344e5c711e4195ffedf61b976b1e54642f.vi.webp",
+      "number": "14.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán về doanh thu theo chi phí quảng cáo của một công ty thuộc Fortune 500 (nghìn USD)",
+      "captionEn": "Scatter Plot of Revenue versus Advertising for a Fortune 500 Company ($000s)"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The Fortune 500 company would like to predict the monthly revenue if its executives decide to spend $150,000 in advertising next month. To determine the estimate of monthly revenue, let <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>150</mn></mrow></math></span> in the regression equation and calculate a corresponding value for <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>y</mi><mo>^</mo></mover></mrow></math></span>:",
+      "vi": "Công ty cổ phần thuộc danh sách Fortune 500 muốn dự báo doanh thu hằng tháng nếu ban điều hành quyết định chi 150.000 USD cho quảng cáo trong tháng tới. Để ước tính doanh thu hằng tháng, thay <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>150</mn></mrow></math></span> vào phương trình hồi quy rồi tính giá trị tương ứng của <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>y</mi><mo>^</mo></mover></mrow></math></span>:",
+      "enClean": "The Fortune 500 company would like to predict the monthly revenue if its executives decide to spend $150,000 in advertising next month. To determine the estimate of monthly revenue, let x=150 in the regression equation and calculate a corresponding value for y^:",
+      "viClean": "Công ty cổ phần thuộc danh sách Fortune 500 muốn dự báo doanh thu hằng tháng nếu ban điều hành quyết định chi 150.000 USD cho quảng cáo trong tháng tới. Để ước tính doanh thu hằng tháng, thay x=150 vào phương trình hồi quy rồi tính giá trị tương ứng của y^:"
+    },
+    {
+      "id": "eq-00004",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>150</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>18,646.7</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.5)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>150</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>18.646,7</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.5)</div></div>",
+      "enClean": "y^(^) = 9,376.7 + 61.8x ; y^(^) = 9,376.7 + 61.8(150) ; y^(^) = 18,646.7",
+      "viClean": "y^(^) = 9.376,7 + 61,8x ; y^(^) = 9.376,7 + 61,8(150) ; y^(^) = 18.646,7"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "This predicted value of <em data-effect=\"italics\">y</em> indicates that the anticipated revenue would be $18,646,700, given the advertising spend of $150,000.",
+      "vi": "Giá trị dự báo này của <em data-effect=\"italics\">y</em> cho thấy doanh thu dự kiến sẽ là 18.646.700 USD, với mức chi quảng cáo là 150.000 USD.",
+      "enClean": "This predicted value of y indicates that the anticipated revenue would be $18,646,700, given the advertising spend of $150,000.",
+      "viClean": "Giá trị dự báo này của y cho thấy doanh thu dự kiến sẽ là 18.646.700 USD, với mức chi quảng cáo là 150.000 USD."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Notice that from past data, there may have been a month where the company actually did spend $150,000 on advertising, and thus the company may have an actual result for the monthly revenue. This actual, or observed, amount can be compared to the <span data-type=\"term\" id=\"term-00002\" group-by=\"p\">prediction</span> from the linear regression model to calculate a residual.",
+      "vi": "Lưu ý rằng trong dữ liệu quá khứ, có thể đã có một tháng công ty thực sự chi 150.000 USD cho quảng cáo, do đó công ty có thể có kết quả doanh thu hằng tháng thực tế. Có thể so sánh số liệu thực tế, hay số liệu quan sát được này với <span data-type=\"term\" id=\"term-00002\" group-by=\"p\">giá trị dự báo</span> từ mô hình hồi quy tuyến tính để tính phần dư.",
+      "enClean": "Notice that from past data, there may have been a month where the company actually did spend $150,000 on advertising, and thus the company may have an actual result for the monthly revenue. This actual, or observed, amount can be compared to the prediction from the linear regression model to calculate a residual.",
+      "viClean": "Lưu ý rằng trong dữ liệu quá khứ, có thể đã có một tháng công ty thực sự chi 150.000 USD cho quảng cáo, do đó công ty có thể có kết quả doanh thu hằng tháng thực tế. Có thể so sánh số liệu thực tế, hay số liệu quan sát được này với giá trị dự báo từ mô hình hồi quy tuyến tính để tính phần dư."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00003\" group-by=\"r\">residual</span> is the difference between an observed <em data-effect=\"italics\">y</em>-value and the predicted <em data-effect=\"italics\">y</em>-value obtained from the linear regression equation. As an example, assume that in a previous month, the actual monthly revenue for an advertising spend of $150,000 was $19,200,000, and thus <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>y</mi><mo>=</mo><mn>19,200</mn></mrow></math></span>. The residual for this data point can be calculated as follows:",
+      "vi": "<span data-type=\"term\" id=\"term-00003\" group-by=\"r\">Phần dư</span> là chênh lệch giữa giá trị <em data-effect=\"italics\">y</em> quan sát được và giá trị <em data-effect=\"italics\">y</em> dự báo từ phương trình hồi quy tuyến tính. Ví dụ, giả sử trong một tháng trước đó, doanh thu hằng tháng thực tế khi chi 150.000 USD cho quảng cáo là 19.200.000 USD, do đó <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>y</mi><mo>=</mo><mn>19.200</mn></mrow></math></span>. Có thể tính phần dư của điểm dữ liệu này như sau:",
+      "enClean": "A residual is the difference between an observed y-value and the predicted y-value obtained from the linear regression equation. As an example, assume that in a previous month, the actual monthly revenue for an advertising spend of $150,000 was $19,200,000, and thus y=19,200. The residual for this data point can be calculated as follows:",
+      "viClean": "Phần dư là chênh lệch giữa giá trị y quan sát được và giá trị y dự báo từ phương trình hồi quy tuyến tính. Ví dụ, giả sử trong một tháng trước đó, doanh thu hằng tháng thực tế khi chi 150.000 USD cho quảng cáo là 19.200.000 USD, do đó y=19.200. Có thể tính phần dư của điểm dữ liệu này như sau:"
+    },
+    {
+      "id": "eq-00005",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\"><mtr><mtd><mi>Residual</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>observed</mtext><mo>&nbsp;</mo><mi>y</mi><mtext>-value</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>predicted&nbsp;</mtext><mi>y</mi><mtext>-</mtext><mtext>value</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mi>Residual</mi></mtd><mtd><mo>=</mo></mtd><mtd><mi>y</mi><mo>-</mo><mover><mi>y</mi><mo>^</mo></mover></mtd></mtr><mtr><mtd><mi>Residual</mi></mtd><mtd><mo>=</mo></mtd><mtd><mn>19,200</mn><mo>-</mo><mn>18,646.7</mn><mo>=</mo><mn>553.3</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.6)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\"><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>giá trị</mtext><mo>&#xA0;</mo><mi>y</mi><mo>&#xA0;</mo><mtext>quan sát</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>giá trị</mtext><mo>&#xA0;</mo><mi>y</mi><mo>&#xA0;</mo><mtext>dự báo</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mi>y</mi><mo>-</mo><mover><mi>y</mi><mo>^</mo></mover></mtd></mtr><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mn>19.200</mn><mo>-</mo><mn>18.646,7</mn><mo>=</mo><mn>553,3</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.6)</div></div>",
+      "enClean": "Residual = (observed y-value) - (predicted y-value) ; Residual = y - y^(^) ; Residual = 19,200 - 18,646.7 = 553.3",
+      "viClean": "Phần dư = (giá trị y quan sát) - (giá trị y dự báo) ; Phần dư = y - y^(^) ; Phần dư = 19.200 - 18.646,7 = 553,3"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Notice that residuals can be positive, negative, or zero. If the observed <em data-effect=\"italics\">y</em>-value exactly matches the predicted <em data-effect=\"italics\">y</em>-value, then the residual will be zero. If the observed <em data-effect=\"italics\">y</em>-value is greater than the predicted <em data-effect=\"italics\">y</em>-value, then the residual will be a positive value. If the observed <em data-effect=\"italics\">y</em>-value is less than the predicted <em data-effect=\"italics\">y</em>-value, then the residual will be a negative value.",
+      "vi": "Lưu ý rằng phần dư có thể dương, âm hoặc bằng không. Nếu giá trị <em data-effect=\"italics\">y</em> quan sát được đúng bằng giá trị <em data-effect=\"italics\">y</em> dự báo, phần dư sẽ bằng không. Nếu giá trị <em data-effect=\"italics\">y</em> quan sát được lớn hơn giá trị <em data-effect=\"italics\">y</em> dự báo, phần dư sẽ dương. Nếu giá trị <em data-effect=\"italics\">y</em> quan sát được nhỏ hơn giá trị <em data-effect=\"italics\">y</em> dự báo, phần dư sẽ âm.",
+      "enClean": "Notice that residuals can be positive, negative, or zero. If the observed y-value exactly matches the predicted y-value, then the residual will be zero. If the observed y-value is greater than the predicted y-value, then the residual will be a positive value. If the observed y-value is less than the predicted y-value, then the residual will be a negative value.",
+      "viClean": "Lưu ý rằng phần dư có thể dương, âm hoặc bằng không. Nếu giá trị y quan sát được đúng bằng giá trị y dự báo, phần dư sẽ bằng không. Nếu giá trị y quan sát được lớn hơn giá trị y dự báo, phần dư sẽ dương. Nếu giá trị y quan sát được nhỏ hơn giá trị y dự báo, phần dư sẽ âm."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "When formulating the linear regression line of best fit to the points on the scatter plot, the mathematical analysis generates a linear equation where the sum of the squared residuals is minimized. This analysis is referred to as the <span data-type=\"term\" id=\"term-00004\" group-by=\"m\">method of least squares</span>. The result is that the analysis generates a linear equation that is the “best fit” to the points on the scatter plot, in the sense that the line minimizes the differences between the predicted values and observed values for <em data-effect=\"italics\">y</em>.",
+      "vi": "Khi xác định đường hồi quy tuyến tính phù hợp nhất với các điểm trên biểu đồ phân tán, phân tích toán học tạo ra một phương trình tuyến tính sao cho tổng bình phương các phần dư đạt giá trị nhỏ nhất. Phân tích này được gọi là <span data-type=\"term\" id=\"term-00004\" group-by=\"m\">phương pháp bình phương tối thiểu</span>. Kết quả là phương trình tuyến tính phù hợp nhất với các điểm trên biểu đồ phân tán, theo nghĩa đường thẳng này giảm thiểu chênh lệch giữa các giá trị <em data-effect=\"italics\">y</em> dự báo và quan sát được.",
+      "enClean": "When formulating the linear regression line of best fit to the points on the scatter plot, the mathematical analysis generates a linear equation where the sum of the squared residuals is minimized. This analysis is referred to as the method of least squares. The result is that the analysis generates a linear equation that is the “best fit” to the points on the scatter plot, in the sense that the line minimizes the differences between the predicted values and observed values for y.",
+      "viClean": "Khi xác định đường hồi quy tuyến tính phù hợp nhất với các điểm trên biểu đồ phân tán, phân tích toán học tạo ra một phương trình tuyến tính sao cho tổng bình phương các phần dư đạt giá trị nhỏ nhất. Phân tích này được gọi là phương pháp bình phương tối thiểu. Kết quả là phương trình tuyến tính phù hợp nhất với các điểm trên biểu đồ phân tán, theo nghĩa đường thẳng này giảm thiểu chênh lệch giữa các giá trị y dự báo và quan sát được."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Tính phần dư",
+      "subtitleEn": "Calculating a Residual",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><p class=\"vn\" id=\"para-00020\">Giả sử giám đốc tài chính của một công ty cổ phần đã xây dựng mô hình tuyến tính về mối quan hệ giữa cổ phiếu công ty và lãi suất. Khi lãi suất là 5%, cổ phiếu công ty có giá trị 94 USD. Theo mô hình tuyến tính, khi lãi suất là 5%, giá trị dự báo của cổ phiếu công ty là 99 USD. Hãy tính phần dư của điểm dữ liệu này.</p></div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"vn\" id=\"para-00021\"><strong>Lời giải:</strong></p> <p class=\"vn\" id=\"para-00022\">Phần dư là chênh lệch giữa giá trị <em data-effect=\"italics\">y</em> quan sát được và giá trị <em data-effect=\"italics\">y</em> dự báo từ phương trình hồi quy tuyến tính.</p> <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\"><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>giá trị</mtext><mo>&#xA0;</mo><mi>y</mi><mo>&#xA0;</mo><mtext>quan sát</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>giá trị</mtext><mo>&#xA0;</mo><mi>y</mi><mo>&#xA0;</mo><mtext>dự báo</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mi>y</mi><mo>-</mo><mover><mi>y</mi><mo>^</mo></mover></mtd></mtr><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mn>94</mn><mo>-</mo><mn>99</mn><mo>=</mo><mo>-</mo><mn>5</mn></mtd></mtr></mtable></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">14.7</span> </div> </div></section> </details> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><p class=\"eng\" id=\"para-00020\">Suppose that the chief financial officer of a corporation has created a linear model for the relationship between the company stock and interest rates. When interest rates are at 5%, the company stock has a value of $94. Using the linear model, when interest rates are at 5%, the model predicts the value of the company stock to be $99. Calculate the residual for this data point.</p></div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng\" id=\"para-00021\"><strong>Solution:</strong></p> <p class=\"eng\" id=\"para-00022\">A residual is the difference between an observed <em data-effect=\"italics\">y</em>-value and the predicted <em data-effect=\"italics\">y</em>-value obtained from the linear regression equation</p> <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\"><mtr><mtd><mi>Residual</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>observed</mtext><mo>&nbsp;</mo><mi>y</mi><mtext>-value</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>predicted</mtext><mo>&nbsp;</mo><mi>y</mi><mtext>-value</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mi>Residual</mi></mtd><mtd><mo>=</mo></mtd><mtd><mi>y</mi><mo>-</mo><mover><mi>y</mi><mo>^</mo></mover></mtd></mtr><mtr><mtd><mi>Residual</mi></mtd><mtd><mo>=</mo></mtd><mtd><mn>94</mn><mo>-</mo><mn>99</mn><mo>=</mo><mo>-</mo><mn>5</mn></mtd></mtr></mtable></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">14.7</span> </div> </div></section> </details> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><p class=\"eng sub-en\" id=\"para-00020\">Suppose that the chief financial officer of a corporation has created a linear model for the relationship between the company stock and interest rates. When interest rates are at 5%, the company stock has a value of $94. Using the linear model, when interest rates are at 5%, the model predicts the value of the company stock to be $99. Calculate the residual for this data point.</p><p class=\"vn sub-vi\" id=\"para-00020\">Giả sử giám đốc tài chính của một công ty cổ phần đã xây dựng mô hình tuyến tính về mối quan hệ giữa cổ phiếu công ty và lãi suất. Khi lãi suất là 5%, cổ phiếu công ty có giá trị 94 USD. Theo mô hình tuyến tính, khi lãi suất là 5%, giá trị dự báo của cổ phiếu công ty là 99 USD. Hãy tính phần dư của điểm dữ liệu này.</p></div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng sub-en\" id=\"para-00021\"><strong>Solution:</strong></p><p class=\"vn sub-vi\" id=\"para-00021\"><strong>Lời giải:</strong></p> <p class=\"eng sub-en\" id=\"para-00022\">A residual is the difference between an observed <em data-effect=\"italics\">y</em>-value and the predicted <em data-effect=\"italics\">y</em>-value obtained from the linear regression equation</p><p class=\"vn sub-vi\" id=\"para-00022\">Phần dư là chênh lệch giữa giá trị <em data-effect=\"italics\">y</em> quan sát được và giá trị <em data-effect=\"italics\">y</em> dự báo từ phương trình hồi quy tuyến tính.</p> <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\"><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>giá trị</mtext><mo>&nbsp;</mo><mi>y</mi><mo>&nbsp;</mo><mtext>quan sát</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mtext>giá trị</mtext><mo>&nbsp;</mo><mi>y</mi><mo>&nbsp;</mo><mtext>dự báo</mtext></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mi>y</mi><mo>-</mo><mover><mi>y</mi><mo>^</mo></mover></mtd></mtr><mtr><mtd><mtext>Phần dư</mtext></mtd><mtd><mo>=</mo></mtd><mtd><mn>94</mn><mo>-</mo><mn>99</mn><mo>=</mo><mo>-</mo><mn>5</mn></mtd></mtr></mtable></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">14.7</span> </div> </div></section> </details> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Suppose that the chief financial officer of a corporation has created a linear model for the relationship between the company stock and interest rates. When interest rates are at 5%, the company stock has a value of $94. Using the linear model, when interest rates are at 5%, the model predicts the value of the company stock to be $99. Calculate the residual for this data point.",
+          "vi": "Giả sử giám đốc tài chính của một công ty cổ phần đã xây dựng mô hình tuyến tính về mối quan hệ giữa cổ phiếu công ty và lãi suất. Khi lãi suất là 5%, cổ phiếu công ty có giá trị 94 USD. Theo mô hình tuyến tính, khi lãi suất là 5%, giá trị dự báo của cổ phiếu công ty là 99 USD. Hãy tính phần dư của điểm dữ liệu này.",
+          "enClean": "Suppose that the chief financial officer of a corporation has created a linear model for the relationship between the company stock and interest rates. When interest rates are at 5%, the company stock has a value of $94. Using the linear model, when interest rates are at 5%, the model predicts the value of the company stock to be $99. Calculate the residual for this data point.",
+          "viClean": "Giả sử giám đốc tài chính của một công ty cổ phần đã xây dựng mô hình tuyến tính về mối quan hệ giữa cổ phiếu công ty và lãi suất. Khi lãi suất là 5%, cổ phiếu công ty có giá trị 94 đô la. Theo mô hình tuyến tính, khi lãi suất là 5%, giá trị dự báo của cổ phiếu công ty là 99 đô la. Hãy tính phần dư của điểm dữ liệu này."
+        },
+        {
+          "en": "<strong>Solution:</strong>",
+          "vi": "<strong>Lời giải:</strong>",
+          "enClean": "Solution:",
+          "viClean": "Lời giải:"
+        },
+        {
+          "en": "A residual is the difference between an observed <em data-effect=\"italics\">y</em>-value and the predicted <em data-effect=\"italics\">y</em>-value obtained from the linear regression equation",
+          "vi": "Phần dư là chênh lệch giữa giá trị <em data-effect=\"italics\">y</em> quan sát được và giá trị <em data-effect=\"italics\">y</em> dự báo từ phương trình hồi quy tuyến tính.",
+          "enClean": "A residual is the difference between an observed y-value and the predicted y-value obtained from the linear regression equation",
+          "viClean": "Phần dư là chênh lệch giữa giá trị y quan sát được và giá trị y dự báo từ phương trình hồi quy tuyến tính."
+        }
+      ]
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "The goal in the regression analysis is to determine the coefficients <em data-effect=\"italics\">a</em> and <em data-effect=\"italics\">b</em> in the following regression equation:",
+      "vi": "Mục tiêu của phân tích hồi quy là xác định các hệ số <em data-effect=\"italics\">a</em> và <em data-effect=\"italics\">b</em> trong phương trình hồi quy sau:",
+      "enClean": "The goal in the regression analysis is to determine the coefficients a and b in the following regression equation:",
+      "viClean": "Mục tiêu của phân tích hồi quy là xác định các hệ số a và b trong phương trình hồi quy sau:"
+    },
+    {
+      "id": "eq-00007",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.8)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.8)</div></div>",
+      "enClean": "y^(^) = a + bx",
+      "viClean": "y^(^) = a + bx"
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Once the (<em data-effect=\"italics\">x, y</em>) has been collected, the slope (<em data-effect=\"italics\">b</em>) and <em data-effect=\"italics\">y</em>-intercept (<em data-effect=\"italics\">a</em>) can be calculated using the following formulas:",
+      "vi": "Sau khi thu thập các cặp (<em data-effect=\"italics\">x, y</em>), có thể tính độ dốc (<em data-effect=\"italics\">b</em>) và tung độ gốc (<em data-effect=\"italics\">a</em>) bằng các công thức sau:",
+      "enClean": "Once the (x, y) has been collected, the slope (b) and y-intercept (a) can be calculated using the following formulas:",
+      "viClean": "Sau khi thu thập các cặp (x, y), có thể tính độ dốc (b) và tung độ gốc (a) bằng các công thức sau:"
+    },
+    {
+      "id": "eq-00008",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mi>b</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo/><mfrac><mrow><mi>n</mi><mo>∑</mo><mi>x</mi><mi>y</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow><mrow><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mtd></mtr><mtr><mtd><mi>a</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mfrac><mrow><mo>∑</mo><mi>y</mi></mrow><mi>n</mi></mfrac><mo>&nbsp;</mo><mn>-</mn><mo>&nbsp;</mo><mi>b</mi><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.9)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mi>b</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo/><mfrac><mrow><mi>n</mi><mo>∑</mo><mi>x</mi><mi>y</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow><mrow><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mtd></mtr><mtr><mtd><mi>a</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mfrac><mrow><mo>∑</mo><mi>y</mi></mrow><mi>n</mi></mfrac><mo>&#xA0;</mo><mn>-</mn><mo>&#xA0;</mo><mi>b</mi><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.9)</div></div>",
+      "enClean": "b = (n∑xy - (∑x)(∑y))/(n∑x^2 - ((∑x))^2) ; a = (∑y)/n - b(∑x)/n",
+      "viClean": "b = (n∑xy - (∑x)(∑y))/(n∑x^2 - ((∑x))^2) ; a = (∑y)/n - b(∑x)/n"
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">n</em> refers to the number of data pairs and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></span> indicates sum of the <em data-effect=\"italics\">x</em>-values.",
+      "vi": "trong đó, <em data-effect=\"italics\">n</em> là số cặp dữ liệu và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></span> biểu thị tổng các giá trị <em data-effect=\"italics\">x</em>.",
+      "enClean": "where n refers to the number of data pairs and ∑x indicates sum of the x-values.",
+      "viClean": "trong đó, n là số cặp dữ liệu và ∑x biểu thị tổng các giá trị x."
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "Notice that the formula for the <em data-effect=\"italics\">y</em>-intercept requires the use of the slope result (<em data-effect=\"italics\">b</em>), and thus the slope should be calculated first and the <em data-effect=\"italics\">y</em>-intercept should be calculated second.",
+      "vi": "Lưu ý rằng công thức tính tung độ gốc <em data-effect=\"italics\">y</em> cần sử dụng kết quả tính độ dốc (<em data-effect=\"italics\">b</em>); vì vậy, cần tính độ dốc trước rồi mới tính tung độ gốc <em data-effect=\"italics\">y</em>.",
+      "enClean": "Notice that the formula for the y-intercept requires the use of the slope result (b), and thus the slope should be calculated first and the y-intercept should be calculated second.",
+      "viClean": "Lưu ý rằng công thức tính tung độ gốc y cần sử dụng kết quả tính độ dốc (b); vì vậy, cần tính độ dốc trước rồi mới tính tung độ gốc y."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "When making predictions for <em data-effect=\"italics\">y</em>, it is always important to plot a scatter diagram first. If the scatter plot indicates that there is a linear relationship between the variables, then it is reasonable to use a best-fit line to make predictions for <em data-effect=\"italics\">y,</em> given <em data-effect=\"italics\">x</em> within the domain of <em data-effect=\"italics\">x</em>-values in the sample data, <em data-effect=\"italics\">but not necessarily for </em>x<em data-effect=\"italics\">-values outside that domain</em>.",
+      "vi": "Khi dự báo <em data-effect=\"italics\">y</em>, điều quan trọng là luôn vẽ biểu đồ phân tán trước. Nếu biểu đồ phân tán cho thấy các biến có mối quan hệ tuyến tính, thì có thể sử dụng đường thẳng phù hợp nhất để dự báo <em data-effect=\"italics\">y</em> khi biết <em data-effect=\"italics\">x</em> nằm trong miền giá trị <em data-effect=\"italics\">x</em> của dữ liệu mẫu, <em data-effect=\"italics\">nhưng không nhất thiết áp dụng được với các giá trị </em>x<em data-effect=\"italics\"> nằm ngoài miền đó</em>.",
+      "enClean": "When making predictions for y, it is always important to plot a scatter diagram first. If the scatter plot indicates that there is a linear relationship between the variables, then it is reasonable to use a best-fit line to make predictions for y, given x within the domain of x-values in the sample data, but not necessarily for x-values outside that domain.",
+      "viClean": "Khi dự báo y, điều quan trọng là luôn vẽ biểu đồ phân tán trước. Nếu biểu đồ phân tán cho thấy các biến có mối quan hệ tuyến tính, thì có thể sử dụng đường thẳng phù hợp nhất để dự báo y khi biết x nằm trong miền giá trị x của dữ liệu mẫu, nhưng không nhất thiết áp dụng được với các giá trị x nằm ngoài miền đó."
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "Note: Computer spreadsheets, statistical software, and many calculators can quickly calculate the best-fit line and create the graphs. The calculations tend to be tedious if done by hand.",
+      "vi": "Lưu ý: Bảng tính, phần mềm thống kê và nhiều loại máy tính có thể nhanh chóng tính đường thẳng phù hợp nhất và tạo đồ thị. Nếu tính bằng tay, các phép tính thường khá rườm rà.",
+      "enClean": "Note: Computer spreadsheets, statistical software, and many calculators can quickly calculate the best-fit line and create the graphs. The calculations tend to be tedious if done by hand.",
+      "viClean": "Lưu ý: Bảng tính, phần mềm thống kê và nhiều loại máy tính có thể nhanh chóng tính đường thẳng phù hợp nhất và tạo đồ thị. Nếu tính bằng tay, các phép tính thường khá rườm rà."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Assumptions for Linear Regression",
+      "vi": "Các giả định của hồi quy tuyến tính",
+      "enClean": "Assumptions for Linear Regression",
+      "viClean": "Các giả định của hồi quy tuyến tính"
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "Testing the significance of the correlation coefficient requires that certain assumptions about the data are satisfied. The premise of this test is that the data are a sample of observed points taken from a larger population. We have not examined the entire population because it is not possible or feasible to do so. We are examining the sample to draw a conclusion about whether the linear relationship that we see between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> in the sample data provides strong enough evidence that we can conclude that there is a linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> in the population.",
+      "vi": "Việc kiểm định ý nghĩa thống kê của hệ số tương quan đòi hỏi dữ liệu phải đáp ứng một số giả định nhất định. Cơ sở của phép kiểm định này là dữ liệu được lấy từ một mẫu gồm các điểm quan sát thuộc một tổng thể lớn hơn. Chúng ta không khảo sát toàn bộ tổng thể vì điều đó là không thể hoặc không khả thi. Thay vào đó, chúng ta khảo sát mẫu để kết luận liệu mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> trong dữ liệu mẫu có cung cấp đủ bằng chứng để kết luận rằng tồn tại mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> trong tổng thể hay không.",
+      "enClean": "Testing the significance of the correlation coefficient requires that certain assumptions about the data are satisfied. The premise of this test is that the data are a sample of observed points taken from a larger population. We have not examined the entire population because it is not possible or feasible to do so. We are examining the sample to draw a conclusion about whether the linear relationship that we see between x and y in the sample data provides strong enough evidence that we can conclude that there is a linear relationship between x and y in the population.",
+      "viClean": "Việc kiểm định ý nghĩa thống kê của hệ số tương quan đòi hỏi dữ liệu phải đáp ứng một số giả định nhất định. Cơ sở của phép kiểm định này là dữ liệu được lấy từ một mẫu gồm các điểm quan sát thuộc một tổng thể lớn hơn. Chúng ta không khảo sát toàn bộ tổng thể vì điều đó là không thể hoặc không khả thi. Thay vào đó, chúng ta khảo sát mẫu để kết luận liệu mối quan hệ tuyến tính giữa x và y trong dữ liệu mẫu có cung cấp đủ bằng chứng để kết luận rằng tồn tại mối quan hệ tuyến tính giữa x và y trong tổng thể hay không."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "The regression line equation that we calculate from the sample data gives the best-fit line for our particular sample. We want to use this best-fit line for the sample as an estimate of the best-fit line for the population (<a href=\"../chapter-14/14-2-linear-regression-analysis.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 14.5\">Figure 14.5</a>). Examining the scatter plot and testing the significance of the correlation coefficient helps us determine if it is appropriate to do this.",
+      "vi": "Phương trình đường hồi quy tính từ dữ liệu mẫu cho ta đường thẳng phù hợp nhất với mẫu cụ thể đó. Chúng ta muốn dùng đường thẳng phù hợp nhất của mẫu để ước tính đường thẳng phù hợp nhất của tổng thể (<a href=\"../chapter-14/14-2-linear-regression-analysis.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 14.5\">Hình 14.5</a>). Việc xem xét biểu đồ phân tán và kiểm định ý nghĩa thống kê của hệ số tương quan giúp chúng ta xác định liệu cách làm này có phù hợp hay không.",
+      "enClean": "The regression line equation that we calculate from the sample data gives the best-fit line for our particular sample. We want to use this best-fit line for the sample as an estimate of the best-fit line for the population (Figure 14.5). Examining the scatter plot and testing the significance of the correlation coefficient helps us determine if it is appropriate to do this.",
+      "viClean": "Phương trình đường hồi quy tính từ dữ liệu mẫu cho ta đường thẳng phù hợp nhất với mẫu cụ thể đó. Chúng ta muốn dùng đường thẳng phù hợp nhất của mẫu để ước tính đường thẳng phù hợp nhất của tổng thể (Hình 14.5). Việc xem xét biểu đồ phân tán và kiểm định ý nghĩa thống kê của hệ số tương quan giúp chúng ta xác định liệu cách làm này có phù hợp hay không."
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "These are the assumptions underlying the test of significance:",
+      "vi": "Sau đây là các giả định làm cơ sở cho kiểm định ý nghĩa thống kê:",
+      "enClean": "These are the assumptions underlying the test of significance:",
+      "viClean": "Sau đây là các giả định làm cơ sở cho kiểm định ý nghĩa thống kê:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Trong tổng thể tồn tại mối quan hệ tuyến tính mô tả giá trị trung bình của <em data-effect=\"italics\">y</em> ứng với các giá trị khác nhau của <em data-effect=\"italics\">x</em>. Nói cách khác, giá trị kỳ vọng của <em data-effect=\"italics\">y</em> ứng với mỗi giá trị cụ thể nằm trên một đường thẳng trong tổng thể. (Chúng ta không biết phương trình đường thẳng của tổng thể. Đường hồi quy tính từ mẫu là ước tính tốt nhất của chúng ta về đường thẳng này trong tổng thể.)</li> <li class=\"vn\">Các giá trị <em data-effect=\"italics\">y</em> ứng với một giá trị <em data-effect=\"italics\">x</em> cụ thể có phân phối chuẩn quanh đường thẳng. Điều này hàm ý rằng có nhiều giá trị <em data-effect=\"italics\">y</em> nằm gần đường thẳng hơn là nằm xa đường thẳng. Giả định (1) hàm ý rằng các phân phối chuẩn này có tâm nằm trên đường thẳng: giá trị trung bình của các phân phối chuẩn của các giá trị <em data-effect=\"italics\">y</em> nằm trên đường thẳng.</li> <li class=\"vn\">Độ lệch chuẩn của các giá trị <em data-effect=\"italics\">y</em> trong tổng thể quanh đường thẳng là như nhau tại mỗi giá trị <em data-effect=\"italics\">x</em>. Nói cách khác, các phân phối chuẩn của giá trị <em data-effect=\"italics\">y</em> này đều có cùng hình dạng và độ phân tán quanh đường thẳng.</li> <li class=\"vn\">Các sai số phần dư độc lập với nhau (không có quy luật).</li> <li class=\"vn\">Dữ liệu được tạo ra từ một mẫu ngẫu nhiên được thiết kế tốt hoặc từ một thí nghiệm ngẫu nhiên hóa.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">There is a linear relationship in the population that models the average value of <em data-effect=\"italics\">y</em> for varying values of <em data-effect=\"italics\">x</em>. In other words, the expected value of <em data-effect=\"italics\">y</em> for each particular value lies on a straight line in the population. (We do not know the equation for the line for the population. Our regression line from the sample is our best estimate of this line in the population.)</li> <li class=\"eng\">The <em data-effect=\"italics\">y</em>-values for any particular <em data-effect=\"italics\">x</em>-value are normally distributed about the line. This implies that there are more <em data-effect=\"italics\">y</em>-values scattered closer to the line than are scattered farther away. Assumption (1) implies that these normal distributions are centered on the line: the means of these normal distributions of <em data-effect=\"italics\">y</em>-values lie on the line.</li> <li class=\"eng\">The standard deviations of the population <em data-effect=\"italics\">y</em>-values about the line are equal for each value of <em data-effect=\"italics\">x</em>. In other words, each of these normal distributions of <em data-effect=\"italics\">y</em>-values has the same shape and spread about the line.</li> <li class=\"eng\">The residual errors are mutually independent (no pattern).</li> <li class=\"eng\">The data are produced from a well-designed, random sample or randomized experiment.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">There is a linear relationship in the population that models the average value of <em data-effect=\"italics\">y</em> for varying values of <em data-effect=\"italics\">x</em>. In other words, the expected value of <em data-effect=\"italics\">y</em> for each particular value lies on a straight line in the population. (We do not know the equation for the line for the population. Our regression line from the sample is our best estimate of this line in the population.)</li><li class=\"vn sub-vi\">Trong tổng thể tồn tại mối quan hệ tuyến tính mô tả giá trị trung bình của <em data-effect=\"italics\">y</em> ứng với các giá trị khác nhau của <em data-effect=\"italics\">x</em>. Nói cách khác, giá trị kỳ vọng của <em data-effect=\"italics\">y</em> ứng với mỗi giá trị cụ thể nằm trên một đường thẳng trong tổng thể. (Chúng ta không biết phương trình đường thẳng của tổng thể. Đường hồi quy tính từ mẫu là ước tính tốt nhất của chúng ta về đường thẳng này trong tổng thể.)</li> <li class=\"eng sub-en\">The <em data-effect=\"italics\">y</em>-values for any particular <em data-effect=\"italics\">x</em>-value are normally distributed about the line. This implies that there are more <em data-effect=\"italics\">y</em>-values scattered closer to the line than are scattered farther away. Assumption (1) implies that these normal distributions are centered on the line: the means of these normal distributions of <em data-effect=\"italics\">y</em>-values lie on the line.</li><li class=\"vn sub-vi\">Các giá trị <em data-effect=\"italics\">y</em> ứng với một giá trị <em data-effect=\"italics\">x</em> cụ thể có phân phối chuẩn quanh đường thẳng. Điều này hàm ý rằng có nhiều giá trị <em data-effect=\"italics\">y</em> nằm gần đường thẳng hơn là nằm xa đường thẳng. Giả định (1) hàm ý rằng các phân phối chuẩn này có tâm nằm trên đường thẳng: giá trị trung bình của các phân phối chuẩn của các giá trị <em data-effect=\"italics\">y</em> nằm trên đường thẳng.</li> <li class=\"eng sub-en\">The standard deviations of the population <em data-effect=\"italics\">y</em>-values about the line are equal for each value of <em data-effect=\"italics\">x</em>. In other words, each of these normal distributions of <em data-effect=\"italics\">y</em>-values has the same shape and spread about the line.</li><li class=\"vn sub-vi\">Độ lệch chuẩn của các giá trị <em data-effect=\"italics\">y</em> trong tổng thể quanh đường thẳng là như nhau tại mỗi giá trị <em data-effect=\"italics\">x</em>. Nói cách khác, các phân phối chuẩn của giá trị <em data-effect=\"italics\">y</em> này đều có cùng hình dạng và độ phân tán quanh đường thẳng.</li> <li class=\"eng sub-en\">The residual errors are mutually independent (no pattern).</li><li class=\"vn sub-vi\">Các sai số phần dư độc lập với nhau (không có quy luật).</li> <li class=\"eng sub-en\">The data are produced from a well-designed, random sample or randomized experiment.</li><li class=\"vn sub-vi\">Dữ liệu được tạo ra từ một mẫu ngẫu nhiên được thiết kế tốt hoặc từ một thí nghiệm ngẫu nhiên hóa.</li> </ol>",
+      "items": [
+        {
+          "en": "There is a linear relationship in the population that models the average value of y for varying values of x. In other words, the expected value of y for each particular value lies on a straight line in the population. (We do not know the equation for the line for the population. Our regression line from the sample is our best estimate of this line in the population.)",
+          "vi": "Trong tổng thể tồn tại mối quan hệ tuyến tính mô tả giá trị trung bình của y ứng với các giá trị khác nhau của x. Nói cách khác, giá trị kỳ vọng của y ứng với mỗi giá trị cụ thể nằm trên một đường thẳng trong tổng thể. (Chúng ta không biết phương trình đường thẳng của tổng thể. Đường hồi quy tính từ mẫu là ước tính tốt nhất của chúng ta về đường thẳng này trong tổng thể.)"
+        },
+        {
+          "en": "The y-values for any particular x-value are normally distributed about the line. This implies that there are more y-values scattered closer to the line than are scattered farther away. Assumption (1) implies that these normal distributions are centered on the line: the means of these normal distributions of y-values lie on the line.",
+          "vi": "Các giá trị y ứng với một giá trị x cụ thể có phân phối chuẩn quanh đường thẳng. Điều này hàm ý rằng có nhiều giá trị y nằm gần đường thẳng hơn là nằm xa đường thẳng. Giả định (1) hàm ý rằng các phân phối chuẩn này có tâm nằm trên đường thẳng: giá trị trung bình của các phân phối chuẩn của các giá trị y nằm trên đường thẳng."
+        },
+        {
+          "en": "The standard deviations of the population y-values about the line are equal for each value of x. In other words, each of these normal distributions of y-values has the same shape and spread about the line.",
+          "vi": "Độ lệch chuẩn của các giá trị y trong tổng thể quanh đường thẳng là như nhau tại mỗi giá trị x. Nói cách khác, các phân phối chuẩn của giá trị y này đều có cùng hình dạng và độ phân tán quanh đường thẳng."
+        },
+        {
+          "en": "The residual errors are mutually independent (no pattern).",
+          "vi": "Các sai số phần dư độc lập với nhau (không có quy luật)."
+        },
+        {
+          "en": "The data are produced from a well-designed, random sample or randomized experiment.",
+          "vi": "Dữ liệu được tạo ra từ một mẫu ngẫu nhiên được thiết kế tốt hoặc từ một thí nghiệm ngẫu nhiên hóa."
+        }
+      ]
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/649229a8eb35e7d99d31a76ac104f0e18e86b21f.vi.webp",
+      "number": "14.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đường thẳng phù hợp nhất. Các giá trị y ứng với mỗi giá trị x có phân phối chuẩn quanh đường thẳng với cùng độ lệch chuẩn. Với mỗi giá trị x, giá trị trung bình của các giá trị y nằm trên đường hồi quy. Có nhiều giá trị y nằm gần đường thẳng hơn là nằm phân tán xa đường thẳng.",
+      "captionEn": "Best-Fit Line. The y-values for each x-value are normally distributed about the line with the same standard deviation. For each x-value, the mean of the y-values lies on the regression line. More y-values lie near the line than are scattered further away from the line."
+    }
+  ]
+}

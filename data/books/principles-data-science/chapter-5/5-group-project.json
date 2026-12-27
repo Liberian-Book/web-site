@@ -1,0 +1,117 @@
+{
+  "slug": "5-group-project",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-5",
+  "titleVi": "Dự án nhóm",
+  "totalBlocks": 9,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-text\">Group Project</span>",
+      "vi": "<span class=\"os-text\">Dự án nhóm</span>",
+      "enClean": "Group Project",
+      "viClean": "Dự án nhóm"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-text\">Group Project</span>",
+      "vi": "<span class=\"os-text\">Dự án nhóm</span>",
+      "enClean": "Group Project",
+      "viClean": "Dự án nhóm"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Project A – Smoothing out the Stock Market",
+      "vi": "Dự án A – Làm mượt biến động của thị trường chứng khoán",
+      "enClean": "Project A – Smoothing out the Stock Market",
+      "viClean": "Dự án A – Làm mượt biến động của thị trường chứng khoán"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Predicting the ups and downs of the stock market is a notoriously difficult task. On the other hand, if anyone could obtain accurate forecasts of future stock prices, then they could make a lot of money by buying up stocks at low prices and selling them later at higher prices. It is often useful just to predict whether the trend of a stock is upward or downward in the near future. In this project, you will use standard time series smoothing techniques to estimate trends in the S&amp;P 500 Index.",
+      "vi": "Dự đoán những đợt lên xuống của thị trường chứng khoán vốn nổi tiếng là một nhiệm vụ rất khó. Mặt khác, nếu ai đó có thể đưa ra dự báo chính xác về giá cổ phiếu trong tương lai, họ có thể kiếm được rất nhiều tiền bằng cách mua cổ phiếu khi giá thấp rồi bán lại khi giá cao hơn. Trong tương lai gần, việc chỉ dự đoán xu thế của một cổ phiếu là tăng hay giảm thường đã hữu ích. Trong dự án này, bạn sẽ sử dụng các kỹ thuật làm trơn chuỗi thời gian tiêu chuẩn để ước lượng xu thế của chỉ số S&amp;P 500.",
+      "enClean": "Predicting the ups and downs of the stock market is a notoriously difficult task. On the other hand, if anyone could obtain accurate forecasts of future stock prices, then they could make a lot of money by buying up stocks at low prices and selling them later at higher prices. It is often useful just to predict whether the trend of a stock is upward or downward in the near future. In this project, you will use standard time series smoothing techniques to estimate trends in the S&P 500 Index.",
+      "viClean": "Dự đoán những đợt lên xuống của thị trường chứng khoán vốn nổi tiếng là một nhiệm vụ rất khó. Mặt khác, nếu ai đó có thể đưa ra dự báo chính xác về giá cổ phiếu trong tương lai, họ có thể kiếm được rất nhiều tiền bằng cách mua cổ phiếu khi giá thấp rồi bán lại khi giá cao hơn. Trong tương lai gần, việc chỉ dự đoán xu thế của một cổ phiếu là tăng hay giảm thường đã hữu ích. Trong dự án này, bạn sẽ sử dụng các kỹ thuật làm trơn chuỗi thời gian tiêu chuẩn để ước lượng xu thế của chỉ số S&P 500."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Using the data set <a href=\"https://openstax.org/r/spreadsheetsd1j\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to SP500.csv\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"S\">SP500.csv</span></a>, perform multiple techniques to smooth the time series including simple moving averages with various window lengths and exponential moving averages.",
+      "vi": "Sử dụng tập dữ liệu <a href=\"https://openstax.org/r/spreadsheetsd1j\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to SP500.csv\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"S\">SP500.csv</span></a>, hãy áp dụng nhiều kỹ thuật để làm trơn chuỗi thời gian, bao gồm trung bình trượt đơn giản với các độ dài cửa sổ khác nhau và trung bình trượt hàm mũ.",
+      "enClean": "Using the data set SP500.csv, perform multiple techniques to smooth the time series including simple moving averages with various window lengths and exponential moving averages.",
+      "viClean": "Sử dụng tập dữ liệu SP500.csv, hãy áp dụng nhiều kỹ thuật để làm trơn chuỗi thời gian, bao gồm trung bình trượt đơn giản với các độ dài cửa sổ khác nhau và trung bình trượt hàm mũ."
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00003\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\">Tạo các đường xu thế SMA với kích thước cửa sổ lần lượt là 10, 30, 60 và 120. Vẽ các đường xu thế trên cùng hệ trục với đồ thị gốc và mô tả kết quả. Khi kích thước cửa sổ tăng, đường xu thế thay đổi như thế nào?</li> <li class=\"vn\">Tạo các đường xu thế EMA với <math display=\"inline\"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0,25</mn><mo>;</mo><mn>0,5</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi><mo>=</mo><mn>0,25</mn><mo>;</mo><mn>0,5</mn></annotation-xml></semantics></math> và <math display=\"inline\"><semantics><mrow><mn>0,75</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>0,75</mn></annotation-xml></semantics></math>. Vẽ các đường xu thế trên cùng hệ trục với đồ thị gốc và mô tả kết quả. Khi giá trị của <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math> tăng, đường xu thế thay đổi như thế nào?</li> <li class=\"vn\">Bây giờ, hãy so sánh kết quả ở phần a và phần b. Cả nhóm hãy thảo luận về ưu điểm và nhược điểm của việc sử dụng SMA so với EMA. Khi các tham số (lần lượt là kích thước cửa sổ và <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math>) thay đổi, mỗi phương pháp nhấn mạnh hoặc giảm nhẹ những đặc điểm nào của dữ liệu?</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00003\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\">Produce SMA trendlines with window sizes 10, 30, 60, and 120. Graph the trendlines on the same set of axes as the original graph and describe the results. What happens to the trendline as the window size increases?</li> <li class=\"eng\">Produce EMA trendlines with <math display=\"inline\"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.25</mn><mo>,</mo><mn>0.5</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi><mo>=</mo><mn>0.25</mn><mo>,</mo><mn>0.5</mn></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mn>0.75</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>0.75</mn></annotation-xml></semantics></math>. Graph the trendlines on the same set of axes as the original graph and describe the results. What happens to the trendline as the value of <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math> increases?</li> <li class=\"eng\">Now compare your results from part a and part b. As a group, discuss the advantages and disadvantages of using SMA vs. EMA. What characteristics of the data are emphasized (or de-emphasized) by each method as the parameters (window size and <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math>, respectively) change.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00003\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Produce SMA trendlines with window sizes 10, 30, 60, and 120. Graph the trendlines on the same set of axes as the original graph and describe the results. What happens to the trendline as the window size increases?</li><li class=\"vn sub-vi\">Tạo các đường xu thế SMA với kích thước cửa sổ lần lượt là 10, 30, 60 và 120. Vẽ các đường xu thế trên cùng hệ trục với đồ thị gốc và mô tả kết quả. Khi kích thước cửa sổ tăng, đường xu thế thay đổi như thế nào?</li> <li class=\"eng sub-en\">Produce EMA trendlines with <math display=\"inline\"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.25</mn><mo>,</mo><mn>0.5</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi><mo>=</mo><mn>0.25</mn><mo>,</mo><mn>0.5</mn></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mn>0.75</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>0.75</mn></annotation-xml></semantics></math>. Graph the trendlines on the same set of axes as the original graph and describe the results. What happens to the trendline as the value of <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math> increases?</li><li class=\"vn sub-vi\">Tạo các đường xu thế EMA với <math display=\"inline\"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.25</mn><mo>,</mo><mn>0.5</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi><mo>=</mo><mn>0.25</mn><mo>,</mo><mn>0.5</mn></annotation-xml></semantics></math> và <math display=\"inline\"><semantics><mrow><mn>0.75</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>0.75</mn></annotation-xml></semantics></math>. Vẽ các đường xu thế trên cùng hệ trục với đồ thị gốc và mô tả kết quả. Khi giá trị của <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math> tăng, đường xu thế thay đổi như thế nào?</li> <li class=\"eng sub-en\">Now compare your results from part a and part b. As a group, discuss the advantages and disadvantages of using SMA vs. EMA. What characteristics of the data are emphasized (or de-emphasized) by each method as the parameters (window size and <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math>, respectively) change.</li><li class=\"vn sub-vi\">Bây giờ, hãy so sánh kết quả ở phần a và phần b. Cả nhóm hãy thảo luận về ưu điểm và nhược điểm của việc sử dụng SMA so với EMA. Khi các tham số (lần lượt là kích thước cửa sổ và <math display=\"inline\"><semantics><mrow><mi>α</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>α</mi></annotation-xml></semantics></math>) thay đổi, mỗi phương pháp nhấn mạnh hoặc giảm nhẹ những đặc điểm nào của dữ liệu?</li> </ol>",
+      "items": [
+        {
+          "en": "Produce SMA trendlines with window sizes 10, 30, 60, and 120. Graph the trendlines on the same set of axes as the original graph and describe the results. What happens to the trendline as the window size increases?",
+          "vi": "Tạo các đường xu thế SMA với kích thước cửa sổ lần lượt là 10, 30, 60 và 120. Vẽ các đường xu thế trên cùng hệ trục với đồ thị gốc và mô tả kết quả. Khi kích thước cửa sổ tăng, đường xu thế thay đổi như thế nào?"
+        },
+        {
+          "en": "Produce EMA trendlines with α=0.25,0.5α=0.25,0.5 and 0.750.75. Graph the trendlines on the same set of axes as the original graph and describe the results. What happens to the trendline as the value of αα increases?",
+          "vi": "Tạo các đường xu thế EMA với α=0.25,0.5α=0.25,0.5 và 0.750.75. Vẽ các đường xu thế trên cùng hệ trục với đồ thị gốc và mô tả kết quả. Khi giá trị của αα tăng, đường xu thế thay đổi như thế nào?"
+        },
+        {
+          "en": "Now compare your results from part a and part b. As a group, discuss the advantages and disadvantages of using SMA vs. EMA. What characteristics of the data are emphasized (or de-emphasized) by each method as the parameters (window size and αα, respectively) change.",
+          "vi": "Bây giờ, hãy so sánh kết quả ở phần a và phần b. Cả nhóm hãy thảo luận về ưu điểm và nhược điểm của việc sử dụng SMA so với EMA. Khi các tham số (lần lượt là kích thước cửa sổ và αα) thay đổi, mỗi phương pháp nhấn mạnh hoặc giảm nhẹ những đặc điểm nào của dữ liệu?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Project B – ARIMA Analysis of Coal Consumption",
+      "vi": "Dự án B – Phân tích ARIMA mức tiêu thụ than",
+      "enClean": "Project B – ARIMA Analysis of Coal Consumption",
+      "viClean": "Dự án B – Phân tích ARIMA mức tiêu thụ than"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "As a group, explore the time series in the data set <a href=\"https://openstax.org/r/spreadsheetsd1j\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to MonthlyCoalConsumption.xlsx\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"M\">MonthlyCoalConsumption.xlsx</span></a>.",
+      "vi": "Cả nhóm hãy khám phá chuỗi thời gian trong tập dữ liệu <a href=\"https://openstax.org/r/spreadsheetsd1j\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to MonthlyCoalConsumption.xlsx\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"M\">MonthlyCoalConsumption.xlsx</span></a>.",
+      "enClean": "As a group, explore the time series in the data set MonthlyCoalConsumption.xlsx.",
+      "viClean": "Cả nhóm hãy khám phá chuỗi thời gian trong tập dữ liệu MonthlyCoalConsumption.xlsx."
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00004\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\">Tìm bậc sai phân nhỏ nhất để chuỗi thời gian trở thành dừng.</li> <li class=\"vn\">Sau đó, hãy vẽ biểu đồ ACF và tìm các đỉnh có thể cho thấy tính chu kỳ của thành phần mùa vụ.</li> <li class=\"vn\">Thực hiện phân tích ARIMA cho chuỗi thời gian bằng các tham số <math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math> và <math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math> được xác định dựa trên những phát hiện của bạn về tính chu kỳ và tính dừng, đồng thời thử các giá trị khác nhau của <math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math>. Đánh giá độ chính xác của mô hình bằng cách tính điểm AIC cho từng tổ hợp tham số.</li> <li class=\"vn\">Cả nhóm hãy quyết định những tham số <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></annotation-xml></semantics></math> mà các bạn cho rằng sẽ tạo ra dự báo chính xác nhất. Sau đó, dự báo tối đa 30 đơn vị thời gian trong tương lai và lập các khoảng tin cậy cho những dự báo này. Diễn giải kết quả bằng cách cho biết khả năng các giá trị dự báo nằm trong một khoảng giá trị là bao nhiêu.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00004\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\">Find the smallest order of differencing so that the time series becomes stationary.</li> <li class=\"eng\">Then run an ACF diagram and look for any spikes that might indicate periodicity of a seasonal component.</li> <li class=\"eng\">Run ARIMA analysis of the time series using the parameters for <math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math> established by your findings about periodicity and stationarity, trying different values of <math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math>. Evaluate the model’s accuracy by computing the AIC score for each combination of parameters.</li> <li class=\"eng\">As a group, decide which parameters <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></annotation-xml></semantics></math> you think will give the most accurate forecast. Then forecast up to 30 time units into the future and produce confidence intervals for your forecasts. Interpret your results by indicating how likely your forecasts are to be within a range of values.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00004\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Find the smallest order of differencing so that the time series becomes stationary.</li><li class=\"vn sub-vi\">Tìm bậc sai phân nhỏ nhất để chuỗi thời gian trở thành dừng.</li> <li class=\"eng sub-en\">Then run an ACF diagram and look for any spikes that might indicate periodicity of a seasonal component.</li><li class=\"vn sub-vi\">Sau đó, hãy vẽ biểu đồ ACF và tìm các đỉnh có thể cho thấy tính chu kỳ của thành phần mùa vụ.</li> <li class=\"eng sub-en\">Run ARIMA analysis of the time series using the parameters for <math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math> established by your findings about periodicity and stationarity, trying different values of <math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math>. Evaluate the model’s accuracy by computing the AIC score for each combination of parameters.</li><li class=\"vn sub-vi\">Thực hiện phân tích ARIMA cho chuỗi thời gian bằng các tham số <math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math> và <math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math> được xác định dựa trên những phát hiện của bạn về tính chu kỳ và tính dừng, đồng thời thử các giá trị khác nhau của <math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math>. Đánh giá độ chính xác của mô hình bằng cách tính điểm AIC cho từng tổ hợp tham số.</li> <li class=\"eng sub-en\">As a group, decide which parameters <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></annotation-xml></semantics></math> you think will give the most accurate forecast. Then forecast up to 30 time units into the future and produce confidence intervals for your forecasts. Interpret your results by indicating how likely your forecasts are to be within a range of values.</li><li class=\"vn sub-vi\">Cả nhóm hãy quyết định những tham số <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>p</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>q</mi><mo>)</mo></annotation-xml></semantics></math> mà các bạn cho rằng sẽ tạo ra dự báo chính xác nhất. Sau đó, dự báo tối đa 30 đơn vị thời gian trong tương lai và lập các khoảng tin cậy cho những dự báo này. Diễn giải kết quả bằng cách cho biết khả năng các giá trị dự báo nằm trong một khoảng giá trị là bao nhiêu.</li> </ol>",
+      "items": [
+        {
+          "en": "Find the smallest order of differencing so that the time series becomes stationary.",
+          "vi": "Tìm bậc sai phân nhỏ nhất để chuỗi thời gian trở thành dừng."
+        },
+        {
+          "en": "Then run an ACF diagram and look for any spikes that might indicate periodicity of a seasonal component.",
+          "vi": "Sau đó, hãy vẽ biểu đồ ACF và tìm các đỉnh có thể cho thấy tính chu kỳ của thành phần mùa vụ."
+        },
+        {
+          "en": "Run ARIMA analysis of the time series using the parameters for pp and dd established by your findings about periodicity and stationarity, trying different values of qq. Evaluate the model’s accuracy by computing the AIC score for each combination of parameters.",
+          "vi": "Thực hiện phân tích ARIMA cho chuỗi thời gian bằng các tham số pp và dd được xác định dựa trên những phát hiện của bạn về tính chu kỳ và tính dừng, đồng thời thử các giá trị khác nhau của qq. Đánh giá độ chính xác của mô hình bằng cách tính điểm AIC cho từng tổ hợp tham số."
+        },
+        {
+          "en": "As a group, decide which parameters (p,d,q)(p,d,q) you think will give the most accurate forecast. Then forecast up to 30 time units into the future and produce confidence intervals for your forecasts. Interpret your results by indicating how likely your forecasts are to be within a range of values.",
+          "vi": "Cả nhóm hãy quyết định những tham số (p,d,q)(p,d,q) mà các bạn cho rằng sẽ tạo ra dự báo chính xác nhất. Sau đó, dự báo tối đa 30 đơn vị thời gian trong tương lai và lập các khoảng tin cậy cho những dự báo này. Diễn giải kết quả bằng cách cho biết khả năng các giá trị dự báo nằm trong một khoảng giá trị là bao nhiêu."
+        }
+      ]
+    }
+  ]
+}

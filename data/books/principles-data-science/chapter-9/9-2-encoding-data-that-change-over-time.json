@@ -1,0 +1,555 @@
+{
+  "slug": "9-2-encoding-data-that-change-over-time",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-9",
+  "titleVi": "9.2 Biểu diễn dữ liệu thay đổi theo thời gian",
+  "totalBlocks": 33,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">9.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Encoding Data That Change Over Time</span>",
+      "vi": "<span class=\"os-number\">9.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Biểu diễn dữ liệu thay đổi theo thời gian</span>",
+      "enClean": "9.2 Encoding Data That Change Over Time",
+      "viClean": "9.2 Biểu diễn dữ liệu thay đổi theo thời gian"
+    },
+    {
+      "id": "page_39252e01-296d-47e7-8547-52b466a0d7fb_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">9.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Encoding Data That Change Over Time</span>",
+      "vi": "<span class=\"os-number\">9.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Biểu diễn dữ liệu thay đổi theo thời gian</span>",
+      "enClean": "9.2 Encoding Data That Change Over Time",
+      "viClean": "9.2 Biểu diễn dữ liệu thay đổi theo thời gian"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you should be able to:",
+      "items": [
+        {
+          "en": "9.2.1 Create and interpret labeled graphs to visually identify trends in data over time.",
+          "vi": "9.2.1 Tạo và diễn giải các đồ thị có nhãn để nhận diện trực quan xu thế của dữ liệu theo thời gian."
+        },
+        {
+          "en": "9.2.2 Use Python to generate various data visualizations for time series data.",
+          "vi": "9.2.2 Sử dụng Python để tạo nhiều dạng trực quan hóa dữ liệu chuỗi thời gian."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Researchers are frequently interested in analyzing and interpreting data over time. Recall from <a href=\"/books/principles-data-science/5-introduction\" aria-label=\"Go to Time and Series Forecasting\" data-page-slug=\"5-introduction\" data-page-uuid=\"c7b98f41-72a3-424c-a66d-d6bc3f45cbcb\" data-page-fragment=\"\">Time and Series Forecasting</a> that any set of data that consists of numerical measurements of the same variable collected and organized according to regular time intervals may be regarded as <em data-effect=\"italics\">time series </em>data. A time series graph allows data scientists to visually identify trends in data over time. For example, a college administrator is very interested in tracking enrollment data from semester to semester. A marketing manager is interested in tracking quarterly revenue for a business. An investor might be interested in tracking stock prices on a monthly basis.",
+      "vi": "Các nhà nghiên cứu thường quan tâm đến việc phân tích và diễn giải dữ liệu theo thời gian. Hãy nhớ lại từ <a href=\"/books/principles-data-science/5-introduction\" aria-label=\"Go to Time and Series Forecasting\" data-page-slug=\"5-introduction\" data-page-uuid=\"c7b98f41-72a3-424c-a66d-d6bc3f45cbcb\" data-page-fragment=\"\">Chuỗi thời gian và dự báo</a> rằng bất kỳ tập hợp dữ liệu nào gồm các phép đo bằng số của cùng một biến, được thu thập và sắp xếp theo các khoảng thời gian đều đặn, đều có thể được xem là dữ liệu <em data-effect=\"italics\">chuỗi thời gian</em>. Đồ thị chuỗi thời gian giúp các nhà khoa học dữ liệu nhận diện trực quan xu thế của dữ liệu theo thời gian. Ví dụ, một cán bộ quản lý trường đại học rất quan tâm đến việc theo dõi dữ liệu tuyển sinh qua từng học kỳ. Một nhà quản lý tiếp thị quan tâm đến việc theo dõi doanh thu hàng quý của doanh nghiệp. Một nhà đầu tư có thể quan tâm đến việc theo dõi giá cổ phiếu hằng tháng.",
+      "enClean": "Researchers are frequently interested in analyzing and interpreting data over time. Recall from Time and Series Forecasting that any set of data that consists of numerical measurements of the same variable collected and organized according to regular time intervals may be regarded as time series data. A time series graph allows data scientists to visually identify trends in data over time. For example, a college administrator is very interested in tracking enrollment data from semester to semester. A marketing manager is interested in tracking quarterly revenue for a business. An investor might be interested in tracking stock prices on a monthly basis.",
+      "viClean": "Các nhà nghiên cứu thường quan tâm đến việc phân tích và diễn giải dữ liệu theo thời gian. Hãy nhớ lại từ Chuỗi thời gian và dự báo rằng bất kỳ tập hợp dữ liệu nào gồm các phép đo bằng số của cùng một biến, được thu thập và sắp xếp theo các khoảng thời gian đều đặn, đều có thể được xem là dữ liệu chuỗi thời gian. Đồ thị chuỗi thời gian giúp các nhà khoa học dữ liệu nhận diện trực quan xu thế của dữ liệu theo thời gian. Ví dụ, một cán bộ quản lý trường đại học rất quan tâm đến việc theo dõi dữ liệu tuyển sinh qua từng học kỳ. Một nhà quản lý tiếp thị quan tâm đến việc theo dõi doanh thu hàng quý của doanh nghiệp. Một nhà đầu tư có thể quan tâm đến việc theo dõi giá cổ phiếu hằng tháng."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "In many cases, a time series graph can reveal seasonal patterns to cycles, which is important information to help guide many business decisions, such as planning marketing campaigns or setting optimal inventory levels. Time series graphs also provide important data for forecasting methods, which attempts to predict future trends based on past data.",
+      "vi": "Trong nhiều trường hợp, đồ thị chuỗi thời gian có thể cho thấy các mô hình mùa vụ và chu kỳ; đây là thông tin quan trọng giúp định hướng nhiều quyết định kinh doanh, chẳng hạn như lập kế hoạch cho các chiến dịch tiếp thị hoặc xác định mức tồn kho tối ưu. Đồ thị chuỗi thời gian cũng cung cấp dữ liệu quan trọng cho các phương pháp dự báo, nhằm dự đoán xu thế tương lai dựa trên dữ liệu trong quá khứ.",
+      "enClean": "In many cases, a time series graph can reveal seasonal patterns to cycles, which is important information to help guide many business decisions, such as planning marketing campaigns or setting optimal inventory levels. Time series graphs also provide important data for forecasting methods, which attempts to predict future trends based on past data.",
+      "viClean": "Trong nhiều trường hợp, đồ thị chuỗi thời gian có thể cho thấy các mô hình mùa vụ và chu kỳ; đây là thông tin quan trọng giúp định hướng nhiều quyết định kinh doanh, chẳng hạn như lập kế hoạch cho các chiến dịch tiếp thị hoặc xác định mức tồn kho tối ưu. Đồ thị chuỗi thời gian cũng cung cấp dữ liệu quan trọng cho các phương pháp dự báo, nhằm dự đoán xu thế tương lai dựa trên dữ liệu trong quá khứ."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Refer to <a href=\"/books/principles-data-science/5-1-introduction-to-time-series-analysis#sect-00005\" aria-label=\"Go to Examples of Time Series Data\" data-page-slug=\"5-1-introduction-to-time-series-analysis\" data-page-uuid=\"799ea0fa-9fd5-4354-85a4-8578b37892c5\" data-page-fragment=\"sect-00005\">Examples of Time Series Data</a> for the basics of visualizing time series data in Excel and Python. <a href=\"/books/principles-data-science/5-2-components-of-time-series-analysis#sect-00002\" aria-label=\"Go to The Trend Curve and Trend-Cycle Component\" data-page-slug=\"5-2-components-of-time-series-analysis\" data-page-uuid=\"dc9bfc9f-d7d3-4727-a7c6-1f8d892475b8\" data-page-fragment=\"sect-00002\">The Trend Curve and Trend-Cycle Component</a> explores visualization of a trend curve. Here we’ll explore line charts, trend curves, and the use of Python for time series data visualization in more detail.",
+      "vi": "Tham khảo <a href=\"/books/principles-data-science/5-1-introduction-to-time-series-analysis#sect-00005\" aria-label=\"Go to Examples of Time Series Data\" data-page-slug=\"5-1-introduction-to-time-series-analysis\" data-page-uuid=\"799ea0fa-9fd5-4354-85a4-8578b37892c5\" data-page-fragment=\"sect-00005\">Ví dụ về dữ liệu chuỗi thời gian</a> để tìm hiểu những kiến thức cơ bản về trực quan hóa dữ liệu chuỗi thời gian trong Microsoft Excel và Python. <a href=\"/books/principles-data-science/5-2-components-of-time-series-analysis#sect-00002\" aria-label=\"Go to The Trend Curve and Trend-Cycle Component\" data-page-slug=\"5-2-components-of-time-series-analysis\" data-page-uuid=\"dc9bfc9f-d7d3-4727-a7c6-1f8d892475b8\" data-page-fragment=\"sect-00002\">Đường cong xu thế và thành phần xu thế–chu kỳ</a> tìm hiểu cách trực quan hóa đường cong xu thế. Trong mục này, chúng ta sẽ tìm hiểu chi tiết hơn về biểu đồ đường, đường cong xu thế và cách sử dụng Python để trực quan hóa dữ liệu chuỗi thời gian.",
+      "enClean": "Refer to Examples of Time Series Data for the basics of visualizing time series data in Excel and Python. The Trend Curve and Trend-Cycle Component explores visualization of a trend curve. Here we’ll explore line charts, trend curves, and the use of Python for time series data visualization in more detail.",
+      "viClean": "Tham khảo Ví dụ về dữ liệu chuỗi thời gian để tìm hiểu những kiến thức cơ bản về trực quan hóa dữ liệu chuỗi thời gian trong Microsoft Excel và Python. Đường cong xu thế và thành phần xu thế–chu kỳ tìm hiểu cách trực quan hóa đường cong xu thế. Trong mục này, chúng ta sẽ tìm hiểu chi tiết hơn về biểu đồ đường, đường cong xu thế và cách sử dụng Python để trực quan hóa dữ liệu chuỗi thời gian."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Line Charts and Trend Curves",
+      "vi": "Biểu đồ đường và đường cong xu thế",
+      "enClean": "Line Charts and Trend Curves",
+      "viClean": "Biểu đồ đường và đường cong xu thế"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "A time series graph is used in many fields such as finance, health care, economics, etc. to visualize data measurements over time. To construct a time series graph, the horizontal axis is used to plot the time increments, and the vertical axis is used to plot the values of the variable that we are measuring, such as revenue, enrollment, inventory level, etc. By doing this, we make each point on the graph correspond to a point in time and a measured quantity. The points on the graph are typically connected by straight lines in the order in which they occur. Once the chart is created, a researcher can identify trends or patterns in the data to help guide decision-making.",
+      "vi": "Đồ thị chuỗi thời gian được sử dụng trong nhiều lĩnh vực như tài chính, chăm sóc sức khỏe, kinh tế, v.v. để trực quan hóa các phép đo dữ liệu theo thời gian. Để xây dựng đồ thị chuỗi thời gian, trục ngang biểu diễn các mốc thời gian, còn trục dọc biểu diễn các giá trị của biến được đo, chẳng hạn như doanh thu, số lượng tuyển sinh, mức tồn kho, v.v. Nhờ đó, mỗi điểm trên đồ thị tương ứng với một thời điểm và một đại lượng được đo. Các điểm trên đồ thị thường được nối với nhau bằng những đoạn thẳng theo đúng thứ tự thời gian. Sau khi tạo đồ thị, nhà nghiên cứu có thể nhận diện các xu thế hoặc mô hình trong dữ liệu để hỗ trợ việc ra quyết định.",
+      "enClean": "A time series graph is used in many fields such as finance, health care, economics, etc. to visualize data measurements over time. To construct a time series graph, the horizontal axis is used to plot the time increments, and the vertical axis is used to plot the values of the variable that we are measuring, such as revenue, enrollment, inventory level, etc. By doing this, we make each point on the graph correspond to a point in time and a measured quantity. The points on the graph are typically connected by straight lines in the order in which they occur. Once the chart is created, a researcher can identify trends or patterns in the data to help guide decision-making.",
+      "viClean": "Đồ thị chuỗi thời gian được sử dụng trong nhiều lĩnh vực như tài chính, chăm sóc sức khỏe, kinh tế, v.v. để trực quan hóa các phép đo dữ liệu theo thời gian. Để xây dựng đồ thị chuỗi thời gian, trục ngang biểu diễn các mốc thời gian, còn trục dọc biểu diễn các giá trị của biến được đo, chẳng hạn như doanh thu, số lượng tuyển sinh, mức tồn kho, v.v. Nhờ đó, mỗi điểm trên đồ thị tương ứng với một thời điểm và một đại lượng được đo. Các điểm trên đồ thị thường được nối với nhau bằng những đoạn thẳng theo đúng thứ tự thời gian. Sau khi tạo đồ thị, nhà nghiên cứu có thể nhận diện các xu thế hoặc mô hình trong dữ liệu để hỗ trợ việc ra quyết định."
+    },
+    {
+      "id": "exam-00001",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">9.5</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">9.5</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 9.5",
+      "viClean": "Ví dụ 9.5"
+    },
+    {
+      "id": "prob-00001",
+      "type": "paragraph",
+      "en": "The following data plots the enrollment at a community college over an eight-year time period. Create a times series graph of the data and comment on any trends (<a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 9.3\">Table 9.3</a>).",
+      "vi": "Dữ liệu sau đây thể hiện số lượng sinh viên nhập học tại một trường cao đẳng cộng đồng trong khoảng thời gian tám năm. Hãy tạo biểu đồ chuỗi thời gian từ dữ liệu và nhận xét về các xu thế (<a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 9.3\">Bảng 9.3</a>).",
+      "enClean": "The following data plots the enrollment at a community college over an eight-year time period. Create a times series graph of the data and comment on any trends (Table 9.3).",
+      "viClean": "Dữ liệu sau đây thể hiện số lượng sinh viên nhập học tại một trường cao đẳng cộng đồng trong khoảng thời gian tám năm. Hãy tạo biểu đồ chuỗi thời gian từ dữ liệu và nhận xét về các xu thế (Bảng 9.3)."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "9.3",
+      "numberVi": "Bảng 9.3",
+      "numberEn": "Table 9.3",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Số lượng sinh viên nhập học tại trường cao đẳng cộng đồng",
+      "captionEn": "Community College Enrollment",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Năm</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Số lượng sinh viên nhập học</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">8641</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">2</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">9105</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">3</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">9361</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">4</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">9895</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">5</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">9230</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">6</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">8734</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">7</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">8104</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">8</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">7743</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Year</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Enrollment</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">8641</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">9105</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">3</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">9361</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">4</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">9895</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">5</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">9230</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">6</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">8734</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">7</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">8104</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">8</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">7743</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Năm</strong></div><div class=\"th-en\"><strong>Year</strong></div></th> <th><div class=\"th-vi\"><strong>Số lượng sinh viên nhập học</strong></div><div class=\"th-en\"><strong>Enrollment</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">8641</div><div class=\"cell-en\">8641</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">9105</div><div class=\"cell-en\">9105</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">9361</div><div class=\"cell-en\">9361</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">9895</div><div class=\"cell-en\">9895</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">9230</div><div class=\"cell-en\">9230</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">8734</div><div class=\"cell-en\">8734</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">8104</div><div class=\"cell-en\">8104</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">7743</div><div class=\"cell-en\">7743</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Year",
+          "vi": "Năm",
+          "enHtml": "<strong>Year</strong>",
+          "viHtml": "<strong>Năm</strong>"
+        },
+        {
+          "en": "Enrollment",
+          "vi": "Số lượng sinh viên nhập học",
+          "enHtml": "<strong>Enrollment</strong>",
+          "viHtml": "<strong>Số lượng sinh viên nhập học</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "8641",
+            "vi": "8641",
+            "enHtml": "8641",
+            "viHtml": "8641"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "9105",
+            "vi": "9105",
+            "enHtml": "9105",
+            "viHtml": "9105"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "9361",
+            "vi": "9361",
+            "enHtml": "9361",
+            "viHtml": "9361"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "9895",
+            "vi": "9895",
+            "enHtml": "9895",
+            "viHtml": "9895"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "9230",
+            "vi": "9230",
+            "enHtml": "9230",
+            "viHtml": "9230"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "8734",
+            "vi": "8734",
+            "enHtml": "8734",
+            "viHtml": "8734"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "8104",
+            "vi": "8104",
+            "enHtml": "8104",
+            "viHtml": "8104"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "7743",
+            "vi": "7743",
+            "enHtml": "7743",
+            "viHtml": "7743"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sol-00001",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00007\">Để tạo biểu đồ chuỗi thời gian cho tập dữ liệu này, trước tiên hãy dựng trục hoành bằng cách biểu diễn các mốc thời gian từ năm 1 đến năm 8. Đối với trục tung, hãy sử dụng thang số kéo dài từ 4.000 đến 12.000 vì khoảng này bao quát toàn bộ phạm vi của dữ liệu số về số lượng sinh viên nhập học.</p> <p id=\"para-00008\">Tiếp theo, với mỗi hàng trong bảng, hãy vẽ điểm <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> tương ứng trên biểu đồ. Bằng cách này, mỗi điểm trên biểu đồ sẽ tương ứng với một thời điểm và một đại lượng đo được. Ví dụ, hàng đầu tiên trong bảng cho thấy điểm dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> là (1, 8.641). Để vẽ điểm này, hãy xác định vị trí tương ứng với Năm 1 trên trục hoành và giá trị số lượng sinh viên nhập học là 8.641 trên trục tung. Tại giao điểm giữa vị trí theo phương ngang và vị trí theo phương dọc, hãy chấm một điểm duy nhất để biểu diễn giá trị dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> này. Lặp lại quy trình này cho từng hàng trong bảng. Vì bảng có tám hàng, ta kỳ vọng sẽ thấy tám điểm trên biểu đồ chuỗi thời gian. Cuối cùng, các điểm trên biểu đồ thường được nối với nhau bằng các đoạn thẳng theo đúng thứ tự xuất hiện của chúng (xem kết quả đầu ra Python trong <a href=\"#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 9.6\">Ví dụ 9.6</a>).</p>",
+      "bodyHtmlEn": "<p id=\"para-00007\">To create a time series graph for this dataset, start off by creating the horizontal axis by plotting the time increments, from years 1 to 8. For the vertical axis, used a numeric scale extending from 4,000 to 12,000 since this covers the span of the numeric enrollment data.</p> <p id=\"para-00008\">Then for each row in the table, plot the corresponding <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> point on the graph. By doing this, we make each point on the graph correspond to a point in time and a measured quantity. For example, the first row in the table shows the <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> datapoint of (1, 8641). To plot this point, identify the location that corresponds to Year 1 on the horizontal axis and an enrollment value of 8641 on the vertical axis. At the intersection of the horizontal location and vertical location, plot a single point to represent this <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> data value. Repeat this process for each row in the table. Since there are eight rows in the table, we expect to see eight points on the time series graph. Finally, the points on the graph are typically connected by straight lines in the order in which they occur (see the Python output from <a href=\"#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 9.6\">Example 9.6</a>).</p>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00007\">Để tạo biểu đồ chuỗi thời gian cho tập dữ liệu này, trước tiên hãy dựng trục hoành bằng cách biểu diễn các mốc thời gian từ năm 1 đến năm 8. Đối với trục tung, hãy sử dụng thang số kéo dài từ 4.000 đến 12.000 vì khoảng này bao quát toàn bộ phạm vi của dữ liệu số về số lượng sinh viên nhập học.</p> <p id=\"para-00008\">Tiếp theo, với mỗi hàng trong bảng, hãy vẽ điểm <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> tương ứng trên biểu đồ. Bằng cách này, mỗi điểm trên biểu đồ sẽ tương ứng với một thời điểm và một đại lượng đo được. Ví dụ, hàng đầu tiên trong bảng cho thấy điểm dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> là (1, 8.641). Để vẽ điểm này, hãy xác định vị trí tương ứng với Năm 1 trên trục hoành và giá trị số lượng sinh viên nhập học là 8.641 trên trục tung. Tại giao điểm giữa vị trí theo phương ngang và vị trí theo phương dọc, hãy chấm một điểm duy nhất để biểu diễn giá trị dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> này. Lặp lại quy trình này cho từng hàng trong bảng. Vì bảng có tám hàng, ta kỳ vọng sẽ thấy tám điểm trên biểu đồ chuỗi thời gian. Cuối cùng, các điểm trên biểu đồ thường được nối với nhau bằng các đoạn thẳng theo đúng thứ tự xuất hiện của chúng (xem kết quả đầu ra Python trong <a href=\"#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 9.6\">Ví dụ 9.6</a>).</p></div><div class=\"col-en\"><p>To create a time series graph for this dataset, start off by creating the horizontal axis by plotting the time increments, from years 1 to 8. For the vertical axis, used a numeric scale extending from 4,000 to 12,000 since this covers the span of the numeric enrollment data.</p> <p>Then for each row in the table, plot the corresponding <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> point on the graph. By doing this, we make each point on the graph correspond to a point in time and a measured quantity. For example, the first row in the table shows the <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> datapoint of (1, 8641). To plot this point, identify the location that corresponds to Year 1 on the horizontal axis and an enrollment value of 8641 on the vertical axis. At the intersection of the horizontal location and vertical location, plot a single point to represent this <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> data value. Repeat this process for each row in the table. Since there are eight rows in the table, we expect to see eight points on the time series graph. Finally, the points on the graph are typically connected by straight lines in the order in which they occur (see the Python output from <a href=\"#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 9.6\">Example 9.6</a>).</p></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Using Python for Times Series Data Visualization",
+      "vi": "Trực quan hóa dữ liệu chuỗi thời gian bằng Python",
+      "enClean": "Using Python for Times Series Data Visualization",
+      "viClean": "Trực quan hóa dữ liệu chuỗi thời gian bằng Python"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Data visualization is a very important part of data science, and Python has many built-in graphing capabilities through a package called <code data-type=\"code\"><span class=\"green-code\">matplotlib</span></code>. To import this package into a Python program, use the command:",
+      "vi": "Trực quan hóa dữ liệu là một phần rất quan trọng của khoa học dữ liệu, và Python có nhiều khả năng tạo biểu đồ được tích hợp thông qua gói có tên <code data-type=\"code\"><span class=\"green-code\">matplotlib</span></code>. Để nhập gói này vào chương trình Python, hãy dùng lệnh:",
+      "enClean": "Data visualization is a very important part of data science, and Python has many built-in graphing capabilities through a package called matplotlib. To import this package into a Python program, use the command:",
+      "viClean": "Trực quan hóa dữ liệu là một phần rất quan trọng của khoa học dữ liệu, và Python có nhiều khả năng tạo biểu đồ được tích hợp thông qua gói có tên matplotlib. Để nhập gói này vào chương trình Python, hãy dùng lệnh:"
+    },
+    {
+      "id": "code-14",
+      "type": "paragraph",
+      "en": "<pre class=\"\"><span class=\"green-code\">import matplotlib.pyplot as plt</span></pre>",
+      "vi": "<pre class=\"\"><span class=\"green-code\">import matplotlib.pyplot as plt</span></pre>",
+      "enClean": "import matplotlib.pyplot as plt",
+      "viClean": "import matplotlib.pyplot as plt"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "<code data-type=\"code\"><span class=\"green-code\">Matplotlib</span></code> contains functions such as <code data-type=\"code\"><span class=\"green-code\">plot</span></code> that can be used to generate time series graphs.",
+      "vi": "<code data-type=\"code\"><span class=\"green-code\">Matplotlib</span></code> có các hàm như <code data-type=\"code\"><span class=\"green-code\">plot</span></code>, có thể dùng để tạo biểu đồ chuỗi thời gian.",
+      "enClean": "Matplotlib contains functions such as plot that can be used to generate time series graphs.",
+      "viClean": "Matplotlib có các hàm như plot, có thể dùng để tạo biểu đồ chuỗi thời gian."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "After defining the <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> data to be graphed, the Python function <code data-type=\"code\"><span class=\"green-code\">plt.plot</span>(<span class=\"green-code\">x, y</span>)</code> can be used to generate the time series chart.",
+      "vi": "Sau khi xác định dữ liệu <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> cần biểu diễn, có thể dùng hàm Python <code data-type=\"code\"><span class=\"green-code\">plt.plot</span>(<span class=\"green-code\">x, y</span>)</code> để tạo biểu đồ chuỗi thời gian.",
+      "enClean": "After defining the (x,y)(x,y) data to be graphed, the Python function plt.plot(x, y) can be used to generate the time series chart.",
+      "viClean": "Sau khi xác định dữ liệu (x,y)(x,y) cần biểu diễn, có thể dùng hàm Python plt.plot(x, y) để tạo biểu đồ chuỗi thời gian."
+    },
+    {
+      "id": "exam-00002",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">9.6</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">9.6</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 9.6",
+      "viClean": "Ví dụ 9.6"
+    },
+    {
+      "id": "prob-00002",
+      "type": "paragraph",
+      "en": "Use the <code data-type=\"code\"><span class=\"green-code\">plot</span></code> function in Python to create a time series graph for the dataset shown in <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 9.5\">Example 9.5</a>.",
+      "vi": "Sử dụng hàm <code data-type=\"code\"><span class=\"green-code\">plot</span></code> trong Python để tạo biểu đồ chuỗi thời gian cho tập dữ liệu được trình bày trong <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 9.5\">Ví dụ 9.5</a>.",
+      "enClean": "Use the plot function in Python to create a time series graph for the dataset shown in Example 9.5.",
+      "viClean": "Sử dụng hàm plot trong Python để tạo biểu đồ chuỗi thời gian cho tập dữ liệu được trình bày trong Ví dụ 9.5."
+    },
+    {
+      "id": "sol-00002",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00013\">Trong đoạn mã Python sau, lưu ý rằng hàm <code data-type=\"code\"><span class=\"green-code\">plt.plot</span></code> có tham số dấu đánh dấu (marker) quy định rằng các điểm sẽ được vẽ tại từng điểm <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math>. Ngoài ra, <code data-type=\"code\"><span class=\"green-code\">plt.ylim</span></code> quy định phạm vi cho trục <em data-effect=\"italics\">y</em>.</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\" id=\"note-00001\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Mã Python</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    <span class=\"hljs-comment\"># import the matplotlib library</span>\n    <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt\n    <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker\n    \n    <span class=\"hljs-comment\"># Define the x-data</span>\n    x = [<span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">3</span>, <span class=\"hljs-number\">4</span>, <span class=\"hljs-number\">5</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">8</span>]\n    \n    <span class=\"hljs-comment\"># Define the y-data</span>\n    y = [<span class=\"hljs-number\">8641</span>, <span class=\"hljs-number\">9105</span>, <span class=\"hljs-number\">9361</span>, <span class=\"hljs-number\">9895</span>, <span class=\"hljs-number\">9230</span>, <span class=\"hljs-number\">8734</span>, <span class=\"hljs-number\">8104</span>, <span class=\"hljs-number\">7743</span>]\n    \n    <span class=\"hljs-comment\"># Use the plot function to generate a time series graph</span>\n    plt.plot(x, y, marker=<span class=\"hljs-string\">'o'</span>, linestyle=<span class=\"hljs-string\">'-'</span>)\n    \n    <span class=\"hljs-comment\"># Set the scale for the y-axis</span>\n    plt.ylim(<span class=\"hljs-number\">6000</span>, <span class=\"hljs-number\">11000</span>) &nbsp;<span class=\"hljs-comment\"># This sets the y-axis range from 6000 to 11000</span>\n    \n    <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span>\n    <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span>\n    &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span>\n    \n    <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span>\n    plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks))\n    \n    <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span>\n    plt.xlabel(<span class=\"hljs-string\">\"Year\"</span>)\n    plt.ylabel(<span class=\"hljs-string\">\"Enrollment\"</span>)\n    \n    <span class=\"hljs-comment\"># Add a title using the title function</span>\n    plt.title(<span class=\"hljs-string\">\"Enrollment at a Community College\"</span>)\n    \n    <span class=\"hljs-comment\"># Show the plot</span>\n    plt.show()\n    </pre> <p id=\"para-00014\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00001\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4a9fa9309e0f689f27356c23635cd86db750730b.vi.webp\" alt=\"A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> </figure></div> <p id=\"para-00015\">Biểu đồ cho thấy số lượng sinh viên nhập học tăng dần từ năm 1 đến năm 4, sau đó bắt đầu giảm từ năm 4 đến năm 8.</p> </div></section></div>",
+      "bodyHtmlEn": "<p id=\"para-00013\">In the following Python code, note that the <code data-type=\"code\"><span class=\"green-code\">plt.plot</span></code> with marker specifies that points should be plotted at the various <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> points. In addition, <code data-type=\"code\"><span class=\"green-code\">plt.ylim</span></code> specifies the range for the <em data-effect=\"italics\">y</em>-axis.</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\" id=\"note-00001\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Python Code</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    <span class=\"hljs-comment\"># import the matplotlib library</span>\n    <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt\n    <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker\n    \n    <span class=\"hljs-comment\"># Define the x-data</span>\n    x = [<span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">3</span>, <span class=\"hljs-number\">4</span>, <span class=\"hljs-number\">5</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">8</span>]\n    \n    <span class=\"hljs-comment\"># Define the y-data</span>\n    y = [<span class=\"hljs-number\">8641</span>, <span class=\"hljs-number\">9105</span>, <span class=\"hljs-number\">9361</span>, <span class=\"hljs-number\">9895</span>, <span class=\"hljs-number\">9230</span>, <span class=\"hljs-number\">8734</span>, <span class=\"hljs-number\">8104</span>, <span class=\"hljs-number\">7743</span>]\n    \n    <span class=\"hljs-comment\"># Use the plot function to generate a time series graph</span>\n    plt.plot(x, y, marker=<span class=\"hljs-string\">'o'</span>, linestyle=<span class=\"hljs-string\">'-'</span>)\n    \n    <span class=\"hljs-comment\"># Set the scale for the y-axis</span>\n    plt.ylim(<span class=\"hljs-number\">6000</span>, <span class=\"hljs-number\">11000</span>) &nbsp;<span class=\"hljs-comment\"># This sets the y-axis range from 6000 to 11000</span>\n    \n    <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span>\n    <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span>\n    &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span>\n    \n    <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span>\n    plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks))\n    \n    <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span>\n    plt.xlabel(<span class=\"hljs-string\">\"Year\"</span>)\n    plt.ylabel(<span class=\"hljs-string\">\"Enrollment\"</span>)\n    \n    <span class=\"hljs-comment\"># Add a title using the title function</span>\n    plt.title(<span class=\"hljs-string\">\"Enrollment at a Community College\"</span>)\n    \n    <span class=\"hljs-comment\"># Show the plot</span>\n    plt.show()\n    </pre> <p id=\"para-00014\">The resulting output will look like this:</p> <div class=\"os-figure\" id=\"fig-00001\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4a9fa9309e0f689f27356c23635cd86db750730b.jpg\" alt=\"A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> </figure></div> <p id=\"para-00015\">The graph indicates that the enrollment gradually increased over years 1 to 4 but then began to decrease from years 4 to 8.</p> </div></section></div>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00013\">Trong đoạn mã Python sau, lưu ý rằng hàm <code data-type=\"code\"><span class=\"green-code\">plt.plot</span></code> có tham số dấu đánh dấu (marker) quy định rằng các điểm sẽ được vẽ tại từng điểm <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math>. Ngoài ra, <code data-type=\"code\"><span class=\"green-code\">plt.ylim</span></code> quy định phạm vi cho trục <em data-effect=\"italics\">y</em>.</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\" id=\"note-00001\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Mã Python</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    <span class=\"hljs-comment\"># import the matplotlib library</span>\n    <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt\n    <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker\n    \n    <span class=\"hljs-comment\"># Define the x-data</span>\n    x = [<span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">3</span>, <span class=\"hljs-number\">4</span>, <span class=\"hljs-number\">5</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">8</span>]\n    \n    <span class=\"hljs-comment\"># Define the y-data</span>\n    y = [<span class=\"hljs-number\">8641</span>, <span class=\"hljs-number\">9105</span>, <span class=\"hljs-number\">9361</span>, <span class=\"hljs-number\">9895</span>, <span class=\"hljs-number\">9230</span>, <span class=\"hljs-number\">8734</span>, <span class=\"hljs-number\">8104</span>, <span class=\"hljs-number\">7743</span>]\n    \n    <span class=\"hljs-comment\"># Use the plot function to generate a time series graph</span>\n    plt.plot(x, y, marker=<span class=\"hljs-string\">'o'</span>, linestyle=<span class=\"hljs-string\">'-'</span>)\n    \n    <span class=\"hljs-comment\"># Set the scale for the y-axis</span>\n    plt.ylim(<span class=\"hljs-number\">6000</span>, <span class=\"hljs-number\">11000</span>) &nbsp;<span class=\"hljs-comment\"># This sets the y-axis range from 6000 to 11000</span>\n    \n    <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span>\n    <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span>\n    &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span>\n    \n    <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span>\n    plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks))\n    \n    <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span>\n    plt.xlabel(<span class=\"hljs-string\">\"Year\"</span>)\n    plt.ylabel(<span class=\"hljs-string\">\"Enrollment\"</span>)\n    \n    <span class=\"hljs-comment\"># Add a title using the title function</span>\n    plt.title(<span class=\"hljs-string\">\"Enrollment at a Community College\"</span>)\n    \n    <span class=\"hljs-comment\"># Show the plot</span>\n    plt.show()\n    </pre> <p id=\"para-00014\">Kết quả đầu ra sẽ có dạng như sau:</p> <div class=\"os-figure\" id=\"fig-00001\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4a9fa9309e0f689f27356c23635cd86db750730b.vi.webp\" alt=\"A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> </figure></div> <p id=\"para-00015\">Biểu đồ cho thấy số lượng sinh viên nhập học tăng dần từ năm 1 đến năm 4, sau đó bắt đầu giảm từ năm 4 đến năm 8.</p> </div></section></div></div><div class=\"col-en\"><p>In the following Python code, note that the <code data-type=\"code\"><span class=\"green-code\">plt.plot</span></code> with marker specifies that points should be plotted at the various <math display=\"inline\"><semantics><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></annotation-xml></semantics></math> points. In addition, <code data-type=\"code\"><span class=\"green-code\">plt.ylim</span></code> specifies the range for the <em data-effect=\"italics\">y</em>-axis.</p> <div data-type=\"note\" class=\"python-feature ui-has-child-title\"><header><h3 class=\"os-title\" data-type=\"title\"> <span class=\"os-title-label\">Python Code</span> </h3></header><section> <div class=\"os-note-body\"> <pre data-type=\"code\" class=\"python\" data-lang=\"python\">    <span class=\"hljs-comment\"># import the matplotlib library</span>\n    <span class=\"hljs-keyword\">import</span> matplotlib.pyplot <span class=\"hljs-keyword\">as</span> plt\n    <span class=\"hljs-keyword\">import</span> matplotlib.ticker <span class=\"hljs-keyword\">as</span> ticker\n    \n    <span class=\"hljs-comment\"># Define the x-data</span>\n    x = [<span class=\"hljs-number\">1</span>, <span class=\"hljs-number\">2</span>, <span class=\"hljs-number\">3</span>, <span class=\"hljs-number\">4</span>, <span class=\"hljs-number\">5</span>, <span class=\"hljs-number\">6</span>, <span class=\"hljs-number\">7</span>, <span class=\"hljs-number\">8</span>]\n    \n    <span class=\"hljs-comment\"># Define the y-data</span>\n    y = [<span class=\"hljs-number\">8641</span>, <span class=\"hljs-number\">9105</span>, <span class=\"hljs-number\">9361</span>, <span class=\"hljs-number\">9895</span>, <span class=\"hljs-number\">9230</span>, <span class=\"hljs-number\">8734</span>, <span class=\"hljs-number\">8104</span>, <span class=\"hljs-number\">7743</span>]\n    \n    <span class=\"hljs-comment\"># Use the plot function to generate a time series graph</span>\n    plt.plot(x, y, marker=<span class=\"hljs-string\">'o'</span>, linestyle=<span class=\"hljs-string\">'-'</span>)\n    \n    <span class=\"hljs-comment\"># Set the scale for the y-axis</span>\n    plt.ylim(<span class=\"hljs-number\">6000</span>, <span class=\"hljs-number\">11000</span>) &nbsp;<span class=\"hljs-comment\"># This sets the y-axis range from 6000 to 11000</span>\n    \n    <span class=\"hljs-comment\"># Define a function to format the ticks with commas as thousands separators</span>\n    <span class=\"hljs-function\"><span class=\"hljs-keyword\">def</span> <span class=\"hljs-title\">format_ticks</span>(<span class=\"hljs-params\">value, tick_number</span>):</span>\n    &nbsp; &nbsp; <span class=\"hljs-keyword\">return</span> <span class=\"hljs-string\">f'<span class=\"hljs-subst\">{value:,<span class=\"hljs-number\">.0</span>f}</span>'</span>\n    \n    <span class=\"hljs-comment\"># Apply the custom formatter to the y-axis</span>\n    plt.gca().yaxis.set_major_formatter(ticker.FuncFormatter(format_ticks))\n    \n    <span class=\"hljs-comment\"># Add labels to the x and y axes by using xlabel and ylabel functions</span>\n    plt.xlabel(<span class=\"hljs-string\">\"Year\"</span>)\n    plt.ylabel(<span class=\"hljs-string\">\"Enrollment\"</span>)\n    \n    <span class=\"hljs-comment\"># Add a title using the title function</span>\n    plt.title(<span class=\"hljs-string\">\"Enrollment at a Community College\"</span>)\n    \n    <span class=\"hljs-comment\"># Show the plot</span>\n    plt.show()\n    </pre> <p>The resulting output will look like this:</p> <div class=\"os-figure\"><figure class=\"unnumbered\" data-id=\"fig-00001\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/4a9fa9309e0f689f27356c23635cd86db750730b.jpg\" alt=\"A line graph labeled enrollment at a community college. The X axis representing years ranges from 1 to 8 and the Y axis for enrollment ranges from 6,000 to 12,000. The line created by the 8 data points indicates that the enrollment started at about 8,600, gradually increased over years 1 to 4 to a peak of 9,800, then began to decrease from years 4 to 8 to a low around 7,700.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> </figure></div> <p>The graph indicates that the enrollment gradually increased over years 1 to 4 but then began to decrease from years 4 to 8.</p> </div></section></div></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Guidelines for Creating Effective Visualizations",
+      "vi": "Hướng dẫn tạo hình ảnh trực quan hiệu quả",
+      "enClean": "Guidelines for Creating Effective Visualizations",
+      "viClean": "Hướng dẫn tạo hình ảnh trực quan hiệu quả"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "You have likely come across poorly constructed graphs that are difficult to interpret or possibly misleading in some way. However, if you follow certain guidelines when creating your visualizations, you will be sure your visualizations are effective and represent the data fairly.",
+      "vi": "Có lẽ bạn đã từng thấy những biểu đồ được tạo không tốt, khó diễn giải hoặc có thể gây hiểu lầm theo cách nào đó. Tuy nhiên, nếu tuân theo một số hướng dẫn khi tạo hình ảnh trực quan, bạn sẽ bảo đảm chúng hiệu quả và thể hiện dữ liệu một cách công bằng.",
+      "enClean": "You have likely come across poorly constructed graphs that are difficult to interpret or possibly misleading in some way. However, if you follow certain guidelines when creating your visualizations, you will be sure your visualizations are effective and represent the data fairly.",
+      "viClean": "Có lẽ bạn đã từng thấy những biểu đồ được tạo không tốt, khó diễn giải hoặc có thể gây hiểu lầm theo cách nào đó. Tuy nhiên, nếu tuân theo một số hướng dẫn khi tạo hình ảnh trực quan, bạn sẽ bảo đảm chúng hiệu quả và thể hiện dữ liệu một cách công bằng."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "The first rule is to ensure your graph or chart is clear and easy to understand. You may be familiar with the type of data collected, but your audience may not be. Provide a title and label each axis, including units where appropriate. Provide a data source where appropriate. Use scales for the axes and avoid distortion (i.e., don’t intentionally adjust the scale to produce a desired effect in the graph).",
+      "vi": "Quy tắc đầu tiên là bảo đảm biểu đồ của bạn rõ ràng và dễ hiểu. Bạn có thể quen thuộc với loại dữ liệu được thu thập, nhưng người xem có thể không như vậy. Hãy đặt tiêu đề và ghi nhãn cho từng trục, đồng thời ghi đơn vị khi phù hợp. Khi cần thiết, hãy nêu nguồn dữ liệu. Sử dụng thang đo cho các trục và tránh làm sai lệch biểu đồ (tức là không cố ý điều chỉnh thang đo để tạo ra hiệu ứng mong muốn).",
+      "enClean": "The first rule is to ensure your graph or chart is clear and easy to understand. You may be familiar with the type of data collected, but your audience may not be. Provide a title and label each axis, including units where appropriate. Provide a data source where appropriate. Use scales for the axes and avoid distortion (i.e., don’t intentionally adjust the scale to produce a desired effect in the graph).",
+      "viClean": "Quy tắc đầu tiên là bảo đảm biểu đồ của bạn rõ ràng và dễ hiểu. Bạn có thể quen thuộc với loại dữ liệu được thu thập, nhưng người xem có thể không như vậy. Hãy đặt tiêu đề và ghi nhãn cho từng trục, đồng thời ghi đơn vị khi phù hợp. Khi cần thiết, hãy nêu nguồn dữ liệu. Sử dụng thang đo cho các trục và tránh làm sai lệch biểu đồ (tức là không cố ý điều chỉnh thang đo để tạo ra hiệu ứng mong muốn)."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "The use of colors to differentiate data can be an important part of graphs and displays. Overall, the use of color can make the visualization more appealing and engaging for the viewer. However, there are some important things to keep in mind when using color. Be sure to apply color consistently to represent the same categories. Ensure that there is contrast between different colors to make them easily distinguishable. For example, if you used various shades of blue for the sectors in a pie chart, it might be difficult for the reader to distinguish among them.",
+      "vi": "Việc sử dụng màu sắc để phân biệt dữ liệu có thể đóng vai trò quan trọng trong biểu đồ và hình ảnh trình bày. Nhìn chung, màu sắc có thể làm cho hình ảnh trực quan hấp dẫn và thu hút người xem hơn. Tuy nhiên, cần lưu ý một số điều quan trọng khi sử dụng màu sắc. Hãy dùng màu nhất quán để biểu thị cùng một nhóm. Bảo đảm có độ tương phản giữa các màu khác nhau để dễ phân biệt. Chẳng hạn, nếu dùng nhiều sắc độ xanh lam cho các phần trong biểu đồ tròn, người đọc có thể khó phân biệt chúng.",
+      "enClean": "The use of colors to differentiate data can be an important part of graphs and displays. Overall, the use of color can make the visualization more appealing and engaging for the viewer. However, there are some important things to keep in mind when using color. Be sure to apply color consistently to represent the same categories. Ensure that there is contrast between different colors to make them easily distinguishable. For example, if you used various shades of blue for the sectors in a pie chart, it might be difficult for the reader to distinguish among them.",
+      "viClean": "Việc sử dụng màu sắc để phân biệt dữ liệu có thể đóng vai trò quan trọng trong biểu đồ và hình ảnh trình bày. Nhìn chung, màu sắc có thể làm cho hình ảnh trực quan hấp dẫn và thu hút người xem hơn. Tuy nhiên, cần lưu ý một số điều quan trọng khi sử dụng màu sắc. Hãy dùng màu nhất quán để biểu thị cùng một nhóm. Bảo đảm có độ tương phản giữa các màu khác nhau để dễ phân biệt. Chẳng hạn, nếu dùng nhiều sắc độ xanh lam cho các phần trong biểu đồ tròn, người đọc có thể khó phân biệt chúng."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Keep in mind that some viewers may be color-blind, so it’s a good rule of thumb to use color palettes that are accessible to color-blind individuals. The most basic rule for a color-blind palette is to avoid combining green and red.",
+      "vi": "Hãy lưu ý rằng một số người xem có thể bị mù màu, vì vậy, theo kinh nghiệm, nên sử dụng bảng màu phù hợp với người mù màu. Nguyên tắc cơ bản nhất khi chọn bảng màu cho người mù màu là tránh kết hợp màu xanh lá cây và màu đỏ.",
+      "enClean": "Keep in mind that some viewers may be color-blind, so it’s a good rule of thumb to use color palettes that are accessible to color-blind individuals. The most basic rule for a color-blind palette is to avoid combining green and red.",
+      "viClean": "Hãy lưu ý rằng một số người xem có thể bị mù màu, vì vậy, theo kinh nghiệm, nên sử dụng bảng màu phù hợp với người mù màu. Nguyên tắc cơ bản nhất khi chọn bảng màu cho người mù màu là tránh kết hợp màu xanh lá cây và màu đỏ."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Tìm hiểu thêm",
+      "titleEn": "Exploring Further",
+      "subtitleVi": "Tài nguyên tạo bảng màu phù hợp với người mù màu",
+      "subtitleEn": "Resources for Creating Color-Blind Palettes",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <ul id=\"list-00002\"> <li class=\"vn\">Blog Dataviz Best Practices có các mẹo về cách tạo <a href=\"https://openstax.org/r/datylon\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to The Best Charts for Colorblind Viewers\">những biểu đồ tốt nhất dành cho người mù màu</a>.</li> <li class=\"vn\"><a href=\"https://openstax.org/r/colorblindguide\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to 10 Essential Guidelines for Colorblind Friendly Design\">10 hướng dẫn thiết yếu để thiết kế phù hợp với người mù màu</a> cung cấp thêm thông tin về các dạng mù màu và cách thiết kế trực quan sao cho dễ tiếp cận và hấp dẫn đối với người dùng mù màu.</li> </ul> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <ul id=\"list-00002\"> <li class=\"eng\">The Dataviz Best Practices blog includes tips on creating <a href=\"https://openstax.org/r/datylon\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to The Best Charts for Colorblind Viewers\">The Best Charts for Colorblind Viewers</a>.</li> <li class=\"eng\"><a href=\"https://openstax.org/r/colorblindguide\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to 10 Essential Guidelines for Colorblind Friendly Design\">10 Essential Guidelines for Colorblind Friendly Design</a> offers more information on types of color-blindness and ways to make your visual design accessible for and appealing to color-blind users.</li> </ul> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <ul id=\"list-00002\"> <li class=\"eng sub-en\">The Dataviz Best Practices blog includes tips on creating <a href=\"https://openstax.org/r/datylon\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to The Best Charts for Colorblind Viewers\">The Best Charts for Colorblind Viewers</a>.</li><li class=\"vn sub-vi\">Blog Dataviz Best Practices có các mẹo về cách tạo <a href=\"https://openstax.org/r/datylon\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to The Best Charts for Colorblind Viewers\">những biểu đồ tốt nhất dành cho người mù màu</a>.</li> <li class=\"eng sub-en\"><a href=\"https://openstax.org/r/colorblindguide\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to 10 Essential Guidelines for Colorblind Friendly Design\">10 Essential Guidelines for Colorblind Friendly Design</a> offers more information on types of color-blindness and ways to make your visual design accessible for and appealing to color-blind users.</li><li class=\"vn sub-vi\"><a href=\"https://openstax.org/r/colorblindguide\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to 10 Essential Guidelines for Colorblind Friendly Design\">10 hướng dẫn thiết yếu để thiết kế phù hợp với người mù màu</a> cung cấp thêm thông tin về các dạng mù màu và cách thiết kế trực quan sao cho dễ tiếp cận và hấp dẫn đối với người dùng mù màu.</li> </ul> </div></section>",
+      "paragraphs": [],
+      "items": [
+        {
+          "en": "The Dataviz Best Practices blog includes tips on creating The Best Charts for Colorblind Viewers.",
+          "vi": "Blog Dataviz Best Practices có các mẹo về cách tạo những biểu đồ tốt nhất dành cho người mù màu."
+        },
+        {
+          "en": "10 Essential Guidelines for Colorblind Friendly Design offers more information on types of color-blindness and ways to make your visual design accessible for and appealing to color-blind users.",
+          "vi": "10 hướng dẫn thiết yếu để thiết kế phù hợp với người mù màu cung cấp thêm thông tin về các dạng mù màu và cách thiết kế trực quan sao cho dễ tiếp cận và hấp dẫn đối với người dùng mù màu."
+        }
+      ]
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "You should also be aware that colors can have different meanings in different cultures. Keep the number of colors used in your visual to a minimum. One rule of thumb is to limit the number of colors to three to five to avoid a color palette that is too confusing.",
+      "vi": "Bạn cũng cần lưu ý rằng màu sắc có thể mang ý nghĩa khác nhau trong các nền văn hóa khác nhau. Hãy sử dụng số lượng màu tối thiểu trong hình trực quan. Một kinh nghiệm thường dùng là giới hạn số màu từ ba đến năm để tránh bảng màu quá rối mắt.",
+      "enClean": "You should also be aware that colors can have different meanings in different cultures. Keep the number of colors used in your visual to a minimum. One rule of thumb is to limit the number of colors to three to five to avoid a color palette that is too confusing.",
+      "viClean": "Bạn cũng cần lưu ý rằng màu sắc có thể mang ý nghĩa khác nhau trong các nền văn hóa khác nhau. Hãy sử dụng số lượng màu tối thiểu trong hình trực quan. Một kinh nghiệm thường dùng là giới hạn số màu từ ba đến năm để tránh bảng màu quá rối mắt."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "Create the graph with your audience in mind. If the graph is intended for a general audience, then the graph should be as simple as possible and easy to interpret, perhaps with pie charts or bar charts. Don’t include too many categories in your pie chart; if you have more than about five or six categories, you may want to consider a different type of chart. Consider combining categories where appropriate for simplicity. (Sometimes an “other” category can be used to combine categories with very few counts.) If the graph is intended for a more technical audience or for more complicated types of analyses, then a more detailed display such as a scatterplot with regression line and confidence bounds may be appropriate. (Visualizing data with scatterplots is covered in <a href=\"/books/principles-data-science/9-5-multivariate-and-network-data-visualization-using-python\" aria-label=\"Go to Multivariate and Network Data Visualization Using Python\" data-page-slug=\"9-5-multivariate-and-network-data-visualization-using-python\" data-page-uuid=\"2a5565d8-8807-41c9-9489-96e10d101ce7\" data-page-fragment=\"\">Multivariate and Network Data Visualization Using Python</a>.)",
+      "vi": "Hãy tạo biểu đồ có cân nhắc đến đối tượng người xem. Nếu biểu đồ dành cho công chúng nói chung, biểu đồ nên đơn giản nhất có thể và dễ diễn giải, chẳng hạn như biểu đồ tròn hoặc biểu đồ cột. Đừng đưa quá nhiều nhóm vào biểu đồ tròn; nếu có hơn khoảng năm hoặc sáu nhóm, bạn nên cân nhắc sử dụng loại biểu đồ khác. Khi phù hợp, hãy gộp các nhóm để biểu đồ đơn giản hơn. (Đôi khi có thể dùng nhóm “khác” để gộp những nhóm có số lượng rất ít.) Nếu biểu đồ dành cho đối tượng có chuyên môn kỹ thuật cao hơn hoặc phục vụ các loại phân tích phức tạp hơn, thì có thể phù hợp với hình thức trình bày chi tiết hơn, chẳng hạn như biểu đồ phân tán có đường hồi quy và các giới hạn tin cậy. (Nội dung trực quan hóa dữ liệu bằng biểu đồ phân tán được trình bày trong <a href=\"/books/principles-data-science/9-5-multivariate-and-network-data-visualization-using-python\" aria-label=\"Go to Multivariate and Network Data Visualization Using Python\" data-page-slug=\"9-5-multivariate-and-network-data-visualization-using-python\" data-page-uuid=\"2a5565d8-8807-41c9-9489-96e10d101ce7\" data-page-fragment=\"\">Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng Python</a>.)",
+      "enClean": "Create the graph with your audience in mind. If the graph is intended for a general audience, then the graph should be as simple as possible and easy to interpret, perhaps with pie charts or bar charts. Don’t include too many categories in your pie chart; if you have more than about five or six categories, you may want to consider a different type of chart. Consider combining categories where appropriate for simplicity. (Sometimes an “other” category can be used to combine categories with very few counts.) If the graph is intended for a more technical audience or for more complicated types of analyses, then a more detailed display such as a scatterplot with regression line and confidence bounds may be appropriate. (Visualizing data with scatterplots is covered in Multivariate and Network Data Visualization Using Python.)",
+      "viClean": "Hãy tạo biểu đồ có cân nhắc đến đối tượng người xem. Nếu biểu đồ dành cho công chúng nói chung, biểu đồ nên đơn giản nhất có thể và dễ diễn giải, chẳng hạn như biểu đồ tròn hoặc biểu đồ cột. Đừng đưa quá nhiều nhóm vào biểu đồ tròn; nếu có hơn khoảng năm hoặc sáu nhóm, bạn nên cân nhắc sử dụng loại biểu đồ khác. Khi phù hợp, hãy gộp các nhóm để biểu đồ đơn giản hơn. (Đôi khi có thể dùng nhóm “khác” để gộp những nhóm có số lượng rất ít.) Nếu biểu đồ dành cho đối tượng có chuyên môn kỹ thuật cao hơn hoặc phục vụ các loại phân tích phức tạp hơn, thì có thể phù hợp với hình thức trình bày chi tiết hơn, chẳng hạn như biểu đồ phân tán có đường hồi quy và các giới hạn tin cậy. (Nội dung trực quan hóa dữ liệu bằng biểu đồ phân tán được trình bày trong Trực quan hóa dữ liệu đa biến và dữ liệu mạng bằng Python.)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Selecting the Best Type of Visualization",
+      "vi": "Lựa chọn loại hình trực quan hóa phù hợp nhất",
+      "enClean": "Selecting the Best Type of Visualization",
+      "viClean": "Lựa chọn loại hình trực quan hóa phù hợp nhất"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "When creating graphs and displays to visualize data, the data scientist must consider what type of graph will work best with the collected data and will best convey the message that the data reveals. This section provides some guidance on the optimal type of graph for different scenarios.",
+      "vi": "Khi tạo biểu đồ và hình thức trình bày để trực quan hóa dữ liệu, nhà khoa học dữ liệu cần cân nhắc loại biểu đồ nào phù hợp nhất với dữ liệu đã thu thập và truyền tải tốt nhất thông điệp mà dữ liệu thể hiện. Mục này đưa ra một số hướng dẫn để lựa chọn loại biểu đồ tối ưu cho các tình huống khác nhau.",
+      "enClean": "When creating graphs and displays to visualize data, the data scientist must consider what type of graph will work best with the collected data and will best convey the message that the data reveals. This section provides some guidance on the optimal type of graph for different scenarios.",
+      "viClean": "Khi tạo biểu đồ và hình thức trình bày để trực quan hóa dữ liệu, nhà khoa học dữ liệu cần cân nhắc loại biểu đồ nào phù hợp nhất với dữ liệu đã thu thập và truyền tải tốt nhất thông điệp mà dữ liệu thể hiện. Mục này đưa ra một số hướng dẫn để lựa chọn loại biểu đồ tối ưu cho các tình huống khác nhau."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "Before we discuss how to choose the best visualization, it is important to consider the type of data being presented. Recall that data can be divided into the broad categories of <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"q\">qualitative data</span></em> (describes categories or groups) and <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"q\">quantitative data</span></em> (numeric data) and that quantitative data is further classified as <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"d\">discrete</span></em> (usually counts) and <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"c\">continuous</span></em> (usually measurements that can take on any value within a range). You first need to be clear about the type of data being illustrated.",
+      "vi": "Trước khi thảo luận cách chọn hình thức trực quan hóa phù hợp nhất, điều quan trọng là phải xem xét loại dữ liệu được trình bày. Hãy nhớ rằng dữ liệu có thể được chia thành hai nhóm lớn là <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"q\">dữ liệu định tính</span></em> (mô tả các nhóm hoặc loại) và <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"q\">dữ liệu định lượng</span></em> (dữ liệu số); dữ liệu định lượng còn được phân loại thành <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"d\">rời rạc</span></em> (thường là số đếm) và <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"c\">liên tục</span></em> (thường là các phép đo có thể nhận bất kỳ giá trị nào trong một khoảng). Trước hết, bạn cần xác định rõ loại dữ liệu được minh họa.",
+      "enClean": "Before we discuss how to choose the best visualization, it is important to consider the type of data being presented. Recall that data can be divided into the broad categories of qualitative data (describes categories or groups) and quantitative data (numeric data) and that quantitative data is further classified as discrete (usually counts) and continuous (usually measurements that can take on any value within a range). You first need to be clear about the type of data being illustrated.",
+      "viClean": "Trước khi thảo luận cách chọn hình thức trực quan hóa phù hợp nhất, điều quan trọng là phải xem xét loại dữ liệu được trình bày. Hãy nhớ rằng dữ liệu có thể được chia thành hai nhóm lớn là dữ liệu định tính (mô tả các nhóm hoặc loại) và dữ liệu định lượng (dữ liệu số); dữ liệu định lượng còn được phân loại thành rời rạc (thường là số đếm) và liên tục (thường là các phép đo có thể nhận bất kỳ giá trị nào trong một khoảng). Trước hết, bạn cần xác định rõ loại dữ liệu được minh họa."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Then, carefully consider the goal of the visualization—that is, what are you trying to accomplish with the graph or display? What is your data telling you? How is it distributed, and what patterns or relationships do you want to highlight? You might be interested in comparing different groups of categories, or you may be interested in showing how data is distributed over some interval. Recall from the previous discussion of correlation and regression that we are often interested in showing correlations or relationships between quantitative variables. <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 9.4\">Table 9.4</a> offers some suggestions for picking the most appropriate graphing method based on your goals and type of data.",
+      "vi": "Tiếp theo, hãy cân nhắc kỹ mục tiêu của hình thức trực quan hóa, tức là bạn muốn đạt được điều gì với biểu đồ hoặc hình thức trình bày đó? Dữ liệu cho bạn biết điều gì? Dữ liệu phân bố như thế nào, và bạn muốn làm nổi bật những mẫu hình hoặc mối quan hệ nào? Bạn có thể muốn so sánh các nhóm khác nhau hoặc thể hiện cách dữ liệu phân bố trong một khoảng nào đó. Như đã đề cập trong phần thảo luận trước về tương quan và hồi quy, chúng ta thường muốn thể hiện tương quan hoặc mối quan hệ giữa các biến định lượng. <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 9.4\">Bảng 9.4</a> đưa ra một số gợi ý để chọn phương pháp lập biểu đồ phù hợp nhất dựa trên mục tiêu và loại dữ liệu.",
+      "enClean": "Then, carefully consider the goal of the visualization—that is, what are you trying to accomplish with the graph or display? What is your data telling you? How is it distributed, and what patterns or relationships do you want to highlight? You might be interested in comparing different groups of categories, or you may be interested in showing how data is distributed over some interval. Recall from the previous discussion of correlation and regression that we are often interested in showing correlations or relationships between quantitative variables. Table 9.4 offers some suggestions for picking the most appropriate graphing method based on your goals and type of data.",
+      "viClean": "Tiếp theo, hãy cân nhắc kỹ mục tiêu của hình thức trực quan hóa, tức là bạn muốn đạt được điều gì với biểu đồ hoặc hình thức trình bày đó? Dữ liệu cho bạn biết điều gì? Dữ liệu phân bố như thế nào, và bạn muốn làm nổi bật những mẫu hình hoặc mối quan hệ nào? Bạn có thể muốn so sánh các nhóm khác nhau hoặc thể hiện cách dữ liệu phân bố trong một khoảng nào đó. Như đã đề cập trong phần thảo luận trước về tương quan và hồi quy, chúng ta thường muốn thể hiện tương quan hoặc mối quan hệ giữa các biến định lượng. Bảng 9.4 đưa ra một số gợi ý để chọn phương pháp lập biểu đồ phù hợp nhất dựa trên mục tiêu và loại dữ liệu."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "9.4",
+      "numberVi": "Bảng 9.4",
+      "numberEn": "Table 9.4",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Tóm tắt các phương pháp trực quan hóa dựa trên mục tiêu và dữ liệu",
+      "captionEn": "Summary of Visualization Methods Based on Goals and Data",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"3\" data-ratio=\"2,1,2\"><colgroup><col data-width=\"2*\"><col data-width=\"1*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Mục tiêu của hình thức trực quan hóa</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Loại dữ liệu</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Phương pháp trực quan hóa cần cân nhắc</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Thể hiện sự so sánh giữa các nhóm hoặc hạng mục khác nhau</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Định tính hoặc định lượng</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00003\"> <li class=\"vn\">Biểu đồ thanh hữu ích để so sánh các nhóm hạng mục khác nhau</li> <li class=\"vn\">Biểu đồ cột</li> </ul></td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Thể hiện tương quan hoặc mối quan hệ giữa các biến định lượng</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Định lượng</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00004\"> <li class=\"vn\">Biểu đồ phân tán</li> <li class=\"vn\">Đồ thị chuỗi thời gian</li> <li class=\"vn\">Bản đồ nhiệt</li> </ul></td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Thể hiện cách một tổng thể được chia thành các phần</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Định lượng</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00005\"> <li class=\"vn\">Biểu đồ tròn</li> </ul></td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Thể hiện cách dữ liệu phân bố trên một khoảng</td> <td class=\"vn\" data-valign=\"top\" data-align=\"left\">Định lượng</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00006\"> <li class=\"vn\">Biểu đồ tần số</li> <li class=\"vn\">Biểu đồ hộp</li> </ul></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"3\" data-ratio=\"2,1,2\"><colgroup><col data-width=\"2*\"><col data-width=\"1*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Goal of Visualization</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Type of Data</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Visualization Methods to Consider</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Show a comparison of different groups or categories</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Qualitative or Quantitative</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00003\"> <li class=\"eng\">Bar charts are useful for comparing different groups of categories</li> <li class=\"eng\">Column chart</li> </ul></td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Show correlations or relationships between quantitative variables</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Quantitative</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00004\"> <li class=\"eng\">Scatterplot</li> <li class=\"eng\">Time series graph</li> <li class=\"eng\">Heatmap</li> </ul></td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Show how a whole is divided into parts</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Quantitative</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00005\"> <li class=\"eng\">Pie chart</li> </ul></td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Show how data is distributed over some interval</td> <td class=\"eng\" data-valign=\"top\" data-align=\"left\">Quantitative</td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00006\"> <li class=\"eng\">Histogram</li> <li class=\"eng\">Boxplot</li> </ul></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"3\" data-ratio=\"2,1,2\"><colgroup><col data-width=\"2*\"><col data-width=\"1*\"><col data-width=\"2*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Mục tiêu của hình thức trực quan hóa</strong></div><div class=\"th-en\"><strong>Goal of Visualization</strong></div></th> <th><div class=\"th-vi\"><strong>Loại dữ liệu</strong></div><div class=\"th-en\"><strong>Type of Data</strong></div></th> <th><div class=\"th-vi\"><strong>Phương pháp trực quan hóa cần cân nhắc</strong></div><div class=\"th-en\"><strong>Visualization Methods to Consider</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Thể hiện sự so sánh giữa các nhóm hoặc hạng mục khác nhau</div><div class=\"cell-en\">Show a comparison of different groups or categories</div></td> <td><div class=\"cell-vi\">Định tính hoặc định lượng</div><div class=\"cell-en\">Qualitative or Quantitative</div></td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00003\"> <li class=\"eng sub-en\">Bar charts are useful for comparing different groups of categories</li><li class=\"vn sub-vi\">Biểu đồ thanh hữu ích để so sánh các nhóm hạng mục khác nhau</li> <li class=\"eng sub-en\">Column chart</li><li class=\"vn sub-vi\">Biểu đồ cột</li> </ul></td> </tr> <tr> <td><div class=\"cell-vi\">Thể hiện tương quan hoặc mối quan hệ giữa các biến định lượng</div><div class=\"cell-en\">Show correlations or relationships between quantitative variables</div></td> <td><div class=\"cell-vi\">Định lượng</div><div class=\"cell-en\">Quantitative</div></td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00004\"> <li class=\"eng sub-en\">Scatterplot</li><li class=\"vn sub-vi\">Biểu đồ phân tán</li> <li class=\"eng sub-en\">Time series graph</li><li class=\"vn sub-vi\">Đồ thị chuỗi thời gian</li> <li class=\"eng sub-en\">Heatmap</li><li class=\"vn sub-vi\">Bản đồ nhiệt</li> </ul></td> </tr> <tr> <td><div class=\"cell-vi\">Thể hiện cách một tổng thể được chia thành các phần</div><div class=\"cell-en\">Show how a whole is divided into parts</div></td> <td><div class=\"cell-vi\">Định lượng</div><div class=\"cell-en\">Quantitative</div></td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00005\"> <li class=\"eng sub-en\">Pie chart</li><li class=\"vn sub-vi\">Biểu đồ tròn</li> </ul></td> </tr> <tr> <td><div class=\"cell-vi\">Thể hiện cách dữ liệu phân bố trên một khoảng</div><div class=\"cell-en\">Show how data is distributed over some interval</div></td> <td><div class=\"cell-vi\">Định lượng</div><div class=\"cell-en\">Quantitative</div></td> <td data-valign=\"top\" data-align=\"left\"><ul id=\"list-00006\"> <li class=\"eng sub-en\">Histogram</li><li class=\"vn sub-vi\">Biểu đồ tần số</li> <li class=\"eng sub-en\">Boxplot</li><li class=\"vn sub-vi\">Biểu đồ hộp</li> </ul></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Goal of Visualization",
+          "vi": "Mục tiêu của hình thức trực quan hóa",
+          "enHtml": "<strong>Goal of Visualization</strong>",
+          "viHtml": "<strong>Mục tiêu của hình thức trực quan hóa</strong>"
+        },
+        {
+          "en": "Type of Data",
+          "vi": "Loại dữ liệu",
+          "enHtml": "<strong>Type of Data</strong>",
+          "viHtml": "<strong>Loại dữ liệu</strong>"
+        },
+        {
+          "en": "Visualization Methods to Consider",
+          "vi": "Phương pháp trực quan hóa cần cân nhắc",
+          "enHtml": "<strong>Visualization Methods to Consider</strong>",
+          "viHtml": "<strong>Phương pháp trực quan hóa cần cân nhắc</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Show a comparison of different groups or categories",
+            "vi": "Thể hiện sự so sánh giữa các nhóm hoặc hạng mục khác nhau",
+            "enHtml": "Show a comparison of different groups or categories",
+            "viHtml": "Thể hiện sự so sánh giữa các nhóm hoặc hạng mục khác nhau"
+          },
+          {
+            "en": "Qualitative or Quantitative",
+            "vi": "Định tính hoặc định lượng",
+            "enHtml": "Qualitative or Quantitative",
+            "viHtml": "Định tính hoặc định lượng"
+          },
+          {
+            "en": "Bar charts are useful for comparing different groups of categories Column chart",
+            "vi": "Biểu đồ thanh hữu ích để so sánh các nhóm hạng mục khác nhau Biểu đồ cột",
+            "enHtml": "<ul id=\"list-00003\"> <li class=\"eng\">Bar charts are useful for comparing different groups of categories</li> <li class=\"eng\">Column chart</li> </ul>",
+            "viHtml": "<ul id=\"list-00003\"> <li class=\"vn\">Biểu đồ thanh hữu ích để so sánh các nhóm hạng mục khác nhau</li> <li class=\"vn\">Biểu đồ cột</li> </ul>"
+          }
+        ],
+        [
+          {
+            "en": "Show correlations or relationships between quantitative variables",
+            "vi": "Thể hiện tương quan hoặc mối quan hệ giữa các biến định lượng",
+            "enHtml": "Show correlations or relationships between quantitative variables",
+            "viHtml": "Thể hiện tương quan hoặc mối quan hệ giữa các biến định lượng"
+          },
+          {
+            "en": "Quantitative",
+            "vi": "Định lượng",
+            "enHtml": "Quantitative",
+            "viHtml": "Định lượng"
+          },
+          {
+            "en": "Scatterplot Time series graph Heatmap",
+            "vi": "Biểu đồ phân tán Đồ thị chuỗi thời gian Bản đồ nhiệt",
+            "enHtml": "<ul id=\"list-00004\"> <li class=\"eng\">Scatterplot</li> <li class=\"eng\">Time series graph</li> <li class=\"eng\">Heatmap</li> </ul>",
+            "viHtml": "<ul id=\"list-00004\"> <li class=\"vn\">Biểu đồ phân tán</li> <li class=\"vn\">Đồ thị chuỗi thời gian</li> <li class=\"vn\">Bản đồ nhiệt</li> </ul>"
+          }
+        ],
+        [
+          {
+            "en": "Show how a whole is divided into parts",
+            "vi": "Thể hiện cách một tổng thể được chia thành các phần",
+            "enHtml": "Show how a whole is divided into parts",
+            "viHtml": "Thể hiện cách một tổng thể được chia thành các phần"
+          },
+          {
+            "en": "Quantitative",
+            "vi": "Định lượng",
+            "enHtml": "Quantitative",
+            "viHtml": "Định lượng"
+          },
+          {
+            "en": "Pie chart",
+            "vi": "Biểu đồ tròn",
+            "enHtml": "<ul id=\"list-00005\"> <li class=\"eng\">Pie chart</li> </ul>",
+            "viHtml": "<ul id=\"list-00005\"> <li class=\"vn\">Biểu đồ tròn</li> </ul>"
+          }
+        ],
+        [
+          {
+            "en": "Show how data is distributed over some interval",
+            "vi": "Thể hiện cách dữ liệu phân bố trên một khoảng",
+            "enHtml": "Show how data is distributed over some interval",
+            "viHtml": "Thể hiện cách dữ liệu phân bố trên một khoảng"
+          },
+          {
+            "en": "Quantitative",
+            "vi": "Định lượng",
+            "enHtml": "Quantitative",
+            "viHtml": "Định lượng"
+          },
+          {
+            "en": "Histogram Boxplot",
+            "vi": "Biểu đồ tần số Biểu đồ hộp",
+            "enHtml": "<ul id=\"list-00006\"> <li class=\"eng\">Histogram</li> <li class=\"eng\">Boxplot</li> </ul>",
+            "viHtml": "<ul id=\"list-00006\"> <li class=\"vn\">Biểu đồ tần số</li> <li class=\"vn\">Biểu đồ hộp</li> </ul>"
+          }
+        ]
+      ]
+    }
+  ]
+}

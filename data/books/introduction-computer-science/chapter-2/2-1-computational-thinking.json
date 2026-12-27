@@ -1,0 +1,1124 @@
+{
+  "slug": "2-1-computational-thinking",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-2",
+  "titleVi": "2.1 Tư duy tính toán",
+  "totalBlocks": 68,
+  "blocks": [
+    {
+      "id": "page_bc58a529-1c62-4763-b718-e03330e35ad9_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">2.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Computational Thinking</span>",
+      "vi": "<span class=\"os-number\">2.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Tư duy tính toán</span>",
+      "enClean": "2.1 Computational Thinking",
+      "viClean": "2.1 Tư duy tính toán"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Define computational thinking",
+          "vi": "Định nghĩa tư duy tính toán"
+        },
+        {
+          "en": "Discuss computational thinking examples",
+          "vi": "Thảo luận về các ví dụ tư duy tính toán"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "This chapter presents key aspects of computational thinking, including logical thinking, assessment, decomposition, pattern recognition, abstraction, generalization, componentization, and automation. These elements guide how computer scientists approach problems and create well-designed solution building blocks at both the business and technical levels. Computational thinking often involves a bottom-up approach, focusing on computing in smaller contexts, and seeks to generate innovative solutions by utilizing data structures and algorithms. Additionally, it may make use of existing design building blocks like design patterns and abstract data types to expedite the development of optimal combinations of data structures and algorithms.",
+      "vi": "Chương này trình bày những khía cạnh then chốt của tư duy tính toán, bao gồm tư duy logic, đánh giá, sự phân rã, nhận dạng mẫu, sự trừu tượng hóa, khái quát hóa, cấu phần hóa và tự động hóa. Những yếu tố này định hướng cách các nhà khoa học máy tính tiếp cận bài toán và tạo ra các khối cấu thành giải pháp được thiết kế tốt ở cả cấp độ nghiệp vụ lẫn kỹ thuật. Tư duy tính toán thường áp dụng cách tiếp cận từ dưới lên, tập trung vào việc tính toán trong các bối cảnh nhỏ hơn, đồng thời hướng đến việc tạo ra các giải pháp sáng tạo bằng cách sử dụng cấu trúc dữ liệu và thuật toán. Ngoài ra, tư duy này có thể tận dụng các khối cấu thành thiết kế sẵn có, chẳng hạn như mẫu thiết kế và kiểu dữ liệu trừu tượng, để đẩy nhanh quá trình phát triển các tổ hợp tối ưu của cấu trúc dữ liệu và thuật toán.",
+      "enClean": "This chapter presents key aspects of computational thinking, including logical thinking, assessment, decomposition, pattern recognition, abstraction, generalization, componentization, and automation. These elements guide how computer scientists approach problems and create well-designed solution building blocks at both the business and technical levels. Computational thinking often involves a bottom-up approach, focusing on computing in smaller contexts, and seeks to generate innovative solutions by utilizing data structures and algorithms. Additionally, it may make use of existing design building blocks like design patterns and abstract data types to expedite the development of optimal combinations of data structures and algorithms.",
+      "viClean": "Chương này trình bày những khía cạnh then chốt của tư duy tính toán, bao gồm tư duy logic, đánh giá, sự phân rã, nhận dạng mẫu, sự trừu tượng hóa, khái quát hóa, cấu phần hóa và tự động hóa. Những yếu tố này định hướng cách các nhà khoa học máy tính tiếp cận bài toán và tạo ra các khối cấu thành giải pháp được thiết kế tốt ở cả cấp độ nghiệp vụ lẫn kỹ thuật. Tư duy tính toán thường áp dụng cách tiếp cận từ dưới lên, tập trung vào việc tính toán trong các bối cảnh nhỏ hơn, đồng thời hướng đến việc tạo ra các giải pháp sáng tạo bằng cách sử dụng cấu trúc dữ liệu và thuật toán. Ngoài ra, tư duy này có thể tận dụng các khối cấu thành thiết kế sẵn có, chẳng hạn như mẫu thiết kế và kiểu dữ liệu trừu tượng, để đẩy nhanh quá trình phát triển các tổ hợp tối ưu của cấu trúc dữ liệu và thuật toán."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "What Is Computational Thinking?",
+      "vi": "Tư duy tính toán là gì?",
+      "enClean": "What Is Computational Thinking?",
+      "viClean": "Tư duy tính toán là gì?"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The problem-solving and cognitive process, known as <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">computational thinking</span>, is rooted in principles derived from computer science. It involves breaking down complex problems into smaller, more manageable parts and devising systematic approaches to solve them. Complex problems are situations that are difficult because they involve many different interrelated parts or factors. These problems can be hard to understand and often don’t have simple solutions.",
+      "vi": "Quá trình giải quyết bài toán và nhận thức được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">tư duy tính toán</span>, bắt nguồn từ các nguyên lý của khoa học máy tính. Quá trình này bao gồm việc chia các bài toán phức tạp thành những phần nhỏ hơn, dễ quản lý hơn và xây dựng các phương pháp có hệ thống để giải quyết chúng. Các vấn đề phức tạp là những tình huống khó khăn vì chúng bao gồm nhiều phần hoặc yếu tố khác nhau có liên hệ với nhau. Những bài toán này có thể khó hiểu và thường không có lời giải đơn giản.",
+      "enClean": "The problem-solving and cognitive process, known as computational thinking, is rooted in principles derived from computer science. It involves breaking down complex problems into smaller, more manageable parts and devising systematic approaches to solve them. Complex problems are situations that are difficult because they involve many different interrelated parts or factors. These problems can be hard to understand and often don’t have simple solutions.",
+      "viClean": "Quá trình giải quyết bài toán và nhận thức được gọi là tư duy tính toán, bắt nguồn từ các nguyên lý của khoa học máy tính. Quá trình này bao gồm việc chia các bài toán phức tạp thành những phần nhỏ hơn, dễ quản lý hơn và xây dựng các phương pháp có hệ thống để giải quyết chúng. Các vấn đề phức tạp là những tình huống khó khăn vì chúng bao gồm nhiều phần hoặc yếu tố khác nhau có liên hệ với nhau. Những bài toán này có thể khó hiểu và thường không có lời giải đơn giản."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "While “computational thinking” is still perceived by some as an abstract concept without a universally accepted definition, its core value is to facilitate the application of separate strategies and tools to address complex problems. In problem-solving, computers play a central role, but their effectiveness centers on a prior comprehension of the problem and its potential solutions. Computational thinking serves as the bridge between the problem and its resolution. It empowers solution designers to navigate the complexity of a given problem, separate its components, and formulate possible solutions. These solutions, once developed, can be communicated in a manner that is comprehensible to both computers and humans, adopting effective problem-solving.",
+      "vi": "Mặc dù một số người vẫn xem “tư duy tính toán” là một khái niệm trừu tượng chưa có định nghĩa được chấp nhận rộng rãi, giá trị cốt lõi của tư duy này là hỗ trợ áp dụng các chiến lược và công cụ riêng biệt để giải quyết những bài toán phức tạp. Trong quá trình giải quyết bài toán, máy tính đóng vai trò trung tâm, nhưng hiệu quả của chúng phụ thuộc vào việc hiểu bài toán và các lời giải tiềm năng trước đó. Tư duy tính toán là cầu nối giữa bài toán và lời giải. Tư duy này giúp người thiết kế giải pháp xử lý độ phức tạp của bài toán, tách bài toán thành các thành phần và xây dựng những lời giải khả thi. Sau khi được phát triển, các lời giải này có thể được diễn đạt theo cách mà cả máy tính lẫn con người đều hiểu được, qua đó áp dụng phương pháp giải quyết bài toán hiệu quả.",
+      "enClean": "While “computational thinking” is still perceived by some as an abstract concept without a universally accepted definition, its core value is to facilitate the application of separate strategies and tools to address complex problems. In problem-solving, computers play a central role, but their effectiveness centers on a prior comprehension of the problem and its potential solutions. Computational thinking serves as the bridge between the problem and its resolution. It empowers solution designers to navigate the complexity of a given problem, separate its components, and formulate possible solutions. These solutions, once developed, can be communicated in a manner that is comprehensible to both computers and humans, adopting effective problem-solving.",
+      "viClean": "Mặc dù một số người vẫn xem “tư duy tính toán” là một khái niệm trừu tượng chưa có định nghĩa được chấp nhận rộng rãi, giá trị cốt lõi của tư duy này là hỗ trợ áp dụng các chiến lược và công cụ riêng biệt để giải quyết những bài toán phức tạp. Trong quá trình giải quyết bài toán, máy tính đóng vai trò trung tâm, nhưng hiệu quả của chúng phụ thuộc vào việc hiểu bài toán và các lời giải tiềm năng trước đó. Tư duy tính toán là cầu nối giữa bài toán và lời giải. Tư duy này giúp người thiết kế giải pháp xử lý độ phức tạp của bài toán, tách bài toán thành các thành phần và xây dựng những lời giải khả thi. Sau khi được phát triển, các lời giải này có thể được diễn đạt theo cách mà cả máy tính lẫn con người đều hiểu được, qua đó áp dụng phương pháp giải quyết bài toán hiệu quả."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00005-vn\" class=\"vn\">Tư duy tính toán đóng vai trò trung gian, giúp chúng ta hiểu các bài toán phức tạp, xây dựng lời giải, rồi biểu đạt những lời giải đó theo cách mà máy tính, con người hoặc sự phối hợp giữa cả hai có thể thực hiện. Hãy đọc <a href=\"https://openstax.org/r/76CompThinking\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to good introduction to computational thinking\">bài viết giới thiệu hữu ích về tư duy tính toán</a> của BBC.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00005\" class=\"eng\">Computational thinking serves as the intermediary that helps us read complex problems, formulate solutions, and then express those solutions in a manner that computers, humans, or a collaboration of both can implement. Read this article for a <a href=\"https://openstax.org/r/76CompThinking\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to good introduction to computational thinking\">good introduction to computational thinking</a> from the BBC.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00005\" class=\"eng sub-en\">Computational thinking serves as the intermediary that helps us read complex problems, formulate solutions, and then express those solutions in a manner that computers, humans, or a collaboration of both can implement. Read this article for a <a href=\"https://openstax.org/r/76CompThinking\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to good introduction to computational thinking\">good introduction to computational thinking</a> from the BBC.</p><p id=\"para-00005-vn\" class=\"vn sub-vi\">Tư duy tính toán đóng vai trò trung gian, giúp chúng ta hiểu các bài toán phức tạp, xây dựng lời giải, rồi biểu đạt những lời giải đó theo cách mà máy tính, con người hoặc sự phối hợp giữa cả hai có thể thực hiện. Hãy đọc <a href=\"https://openstax.org/r/76CompThinking\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to good introduction to computational thinking\">bài viết giới thiệu hữu ích về tư duy tính toán</a> của BBC.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Computational thinking serves as the intermediary that helps us read complex problems, formulate solutions, and then express those solutions in a manner that computers, humans, or a collaboration of both can implement. Read this article for a <a href=\"https://openstax.org/r/76CompThinking\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to good introduction to computational thinking\">good introduction to computational thinking</a> from the BBC.",
+          "vi": "Tư duy tính toán đóng vai trò trung gian, giúp chúng ta hiểu các bài toán phức tạp, xây dựng lời giải, rồi biểu đạt những lời giải đó theo cách mà máy tính, con người hoặc sự phối hợp giữa cả hai có thể thực hiện. Hãy đọc <a href=\"https://openstax.org/r/76CompThinking\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to good introduction to computational thinking\">bài viết giới thiệu hữu ích về tư duy tính toán</a> của BBC.",
+          "enClean": "Computational thinking serves as the intermediary that helps us read complex problems, formulate solutions, and then express those solutions in a manner that computers, humans, or a collaboration of both can implement. Read this article for a good introduction to computational thinking from the BBC.",
+          "viClean": "Tư duy tính toán đóng vai trò trung gian, giúp chúng ta hiểu các bài toán phức tạp, xây dựng lời giải, rồi biểu đạt những lời giải đó theo cách mà máy tính, con người hoặc sự phối hợp giữa cả hai có thể thực hiện. Hãy đọc bài viết giới thiệu hữu ích về tư duy tính toán của BBC."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Vision",
+      "vi": "Tầm nhìn",
+      "enClean": "Vision",
+      "viClean": "Tầm nhìn"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "To further qualify computational thinking, Al Aho of the Columbia University Computer Science Department describes computational thinking as “the thought processes involved in formulating problems so their solutions can be represented as computational steps and algorithms.” Jeannette Wing, also of Columbia University, brought the idea of computational thinking to prominence in a paper she wrote in 2006 while at Carnegie Mellon University. She believes that computational thinking details the mental acts needed to compute a solution to a problem either by human actions or machine. Computational thinking encompasses a collection of methods and approaches for resolving (and acquiring the skills to resolve) complex challenges, closely aligned with mathematical thinking through its utilization of abstraction, generalization, modeling, and measurement (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 2.2\">Figure 2.2</a>). However, it differentiates itself by being more definitely aware than mathematics alone in its capacity for computation and the potential advantages it offers.",
+      "vi": "Để làm rõ hơn về tư duy tính toán, Al Aho thuộc Khoa Khoa học Máy tính của Đại học Columbia mô tả tư duy tính toán là “các quá trình tư duy liên quan đến việc xây dựng bài toán sao cho lời giải của chúng có thể được biểu diễn dưới dạng các bước tính toán và thuật toán”. Jeannette Wing, cũng thuộc Đại học Columbia, đã đưa tư duy tính toán trở nên nổi bật qua một bài báo bà viết năm 2006 khi còn làm việc tại Đại học Carnegie Mellon. Bà cho rằng tư duy tính toán mô tả chi tiết các hoạt động tư duy cần thiết để tìm lời giải cho một bài toán bằng hành động của con người hoặc máy móc. Tư duy tính toán bao gồm tập hợp các phương pháp và cách tiếp cận để giải quyết (và rèn luyện kỹ năng giải quyết) những thách thức phức tạp; thông qua việc sử dụng sự trừu tượng hóa, khái quát hóa, mô hình hóa và đo lường, tư duy tính toán có mối liên hệ chặt chẽ với tư duy toán học (<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 2.2\">Hình 2.2</a>). Tuy nhiên, tư duy tính toán khác ở chỗ ý thức rõ hơn toán học thuần túy về năng lực tính toán và những lợi ích mà năng lực này có thể mang lại.",
+      "enClean": "To further qualify computational thinking, Al Aho of the Columbia University Computer Science Department describes computational thinking as “the thought processes involved in formulating problems so their solutions can be represented as computational steps and algorithms.” Jeannette Wing, also of Columbia University, brought the idea of computational thinking to prominence in a paper she wrote in 2006 while at Carnegie Mellon University. She believes that computational thinking details the mental acts needed to compute a solution to a problem either by human actions or machine. Computational thinking encompasses a collection of methods and approaches for resolving (and acquiring the skills to resolve) complex challenges, closely aligned with mathematical thinking through its utilization of abstraction, generalization, modeling, and measurement (Figure 2.2). However, it differentiates itself by being more definitely aware than mathematics alone in its capacity for computation and the potential advantages it offers.",
+      "viClean": "Để làm rõ hơn về tư duy tính toán, Al Aho thuộc Khoa Khoa học Máy tính của Đại học Columbia mô tả tư duy tính toán là “các quá trình tư duy liên quan đến việc xây dựng bài toán sao cho lời giải của chúng có thể được biểu diễn dưới dạng các bước tính toán và thuật toán”. Jeannette Wing, cũng thuộc Đại học Columbia, đã đưa tư duy tính toán trở nên nổi bật qua một bài báo bà viết năm 2006 khi còn làm việc tại Đại học Carnegie Mellon. Bà cho rằng tư duy tính toán mô tả chi tiết các hoạt động tư duy cần thiết để tìm lời giải cho một bài toán bằng hành động của con người hoặc máy móc. Tư duy tính toán bao gồm tập hợp các phương pháp và cách tiếp cận để giải quyết (và rèn luyện kỹ năng giải quyết) những thách thức phức tạp; thông qua việc sử dụng sự trừu tượng hóa, khái quát hóa, mô hình hóa và đo lường, tư duy tính toán có mối liên hệ chặt chẽ với tư duy toán học (Hình 2.2). Tuy nhiên, tư duy tính toán khác ở chỗ ý thức rõ hơn toán học thuần túy về năng lực tính toán và những lợi ích mà năng lực này có thể mang lại."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-1.vi.webp",
+      "number": "2.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Sơ đồ này minh họa các thành phần chính của tư duy tính toán. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "This diagram illustrates the main components of computational thinking. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "Critical thinking is an important skill that can help with computational thinking. It boils down to understanding concepts rather than just mastering technical details for using software, prioritizing comprehension over rote learning. It’s a core skill, not an extra burden on a curriculum checklist, and it uniquely involves humans, not computers, blending problem-solving and critical thinking. Critical thinking focuses on ideas, not tangible items, applying advanced thinking to devise solutions. Critical thinking is essential for everyone and is, comparable to foundational abilities like reading, writing, and arithmetic.",
+      "vi": "Tư duy phản biện là một kỹ năng quan trọng có thể hỗ trợ tư duy tính toán. Cốt lõi của kỹ năng này là hiểu các khái niệm thay vì chỉ nắm vững những chi tiết kỹ thuật khi sử dụng phần mềm, đồng thời ưu tiên sự thấu hiểu hơn việc học thuộc lòng. Đây là kỹ năng cốt lõi, không phải gánh nặng bổ sung trong danh mục chương trình học; kỹ năng này đặc biệt đòi hỏi sự tham gia của con người chứ không phải máy tính, kết hợp giải quyết vấn đề với tư duy phản biện. Tư duy phản biện tập trung vào ý tưởng chứ không phải vật thể hữu hình, vận dụng tư duy bậc cao để xây dựng lời giải. Tư duy phản biện thiết yếu đối với tất cả mọi người, tương tự những năng lực nền tảng như đọc, viết và số học.",
+      "enClean": "Critical thinking is an important skill that can help with computational thinking. It boils down to understanding concepts rather than just mastering technical details for using software, prioritizing comprehension over rote learning. It’s a core skill, not an extra burden on a curriculum checklist, and it uniquely involves humans, not computers, blending problem-solving and critical thinking. Critical thinking focuses on ideas, not tangible items, applying advanced thinking to devise solutions. Critical thinking is essential for everyone and is, comparable to foundational abilities like reading, writing, and arithmetic.",
+      "viClean": "Tư duy phản biện là một kỹ năng quan trọng có thể hỗ trợ tư duy tính toán. Cốt lõi của kỹ năng này là hiểu các khái niệm thay vì chỉ nắm vững những chi tiết kỹ thuật khi sử dụng phần mềm, đồng thời ưu tiên sự thấu hiểu hơn việc học thuộc lòng. Đây là kỹ năng cốt lõi, không phải gánh nặng bổ sung trong danh mục chương trình học; kỹ năng này đặc biệt đòi hỏi sự tham gia của con người chứ không phải máy tính, kết hợp giải quyết vấn đề với tư duy phản biện. Tư duy phản biện tập trung vào ý tưởng chứ không phải vật thể hữu hình, vận dụng tư duy bậc cao để xây dựng lời giải. Tư duy phản biện thiết yếu đối với tất cả mọi người, tương tự những năng lực nền tảng như đọc, viết và số học."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Computational Thinking Concepts",
+      "vi": "Các khái niệm về tư duy tính toán",
+      "enClean": "Computational Thinking Concepts",
+      "viClean": "Các khái niệm về tư duy tính toán"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The description provided by the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"I\">International Society for Technology in Education (ISTE)</span> outlines the key components and dispositions of computational thinking. Let’s explore each characteristic in more detail:",
+      "vi": "Mô tả do <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"I\">Hiệp hội Quốc tế về Công nghệ trong Giáo dục (ISTE)</span> đưa ra nêu rõ các thành phần và khuynh hướng chính của tư duy tính toán. Hãy cùng tìm hiểu chi tiết hơn từng đặc điểm:",
+      "enClean": "The description provided by the International Society for Technology in Education (ISTE) outlines the key components and dispositions of computational thinking. Let’s explore each characteristic in more detail:",
+      "viClean": "Mô tả do Hiệp hội Quốc tế về Công nghệ trong Giáo dục (ISTE) đưa ra nêu rõ các thành phần và khuynh hướng chính của tư duy tính toán. Hãy cùng tìm hiểu chi tiết hơn từng đặc điểm:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Sự phân rã: Quá trình phân tích nhằm chia các khái niệm hoặc bài toán phức tạp thành những phần nhỏ hơn được gọi là <span data-type=\"term\" id=\"term-00003\" group-by=\"d\">sự phân rã</span>. Cách tiếp cận này giúp phân tích và giải quyết bài toán hiệu quả hơn.</li> <li class=\"vn\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"P\">Nhận dạng mẫu</span> (sắp xếp và phân tích dữ liệu một cách logic): Tư duy tính toán nhấn mạnh việc sắp xếp và phân tích dữ liệu một cách logic. Điều này bao gồm khả năng cấu trúc thông tin theo cách hỗ trợ giải quyết bài toán hiệu quả.</li> <li class=\"vn\">Biểu diễn dữ liệu thông qua sự trừu tượng hóa: <span data-type=\"term\" id=\"term-00005\" group-by=\"a\">Sự trừu tượng hóa</span> là sự biểu diễn giản lược các hệ thống hoặc hiện tượng phức tạp. Tư duy tính toán bao gồm việc biểu diễn dữ liệu thông qua sự trừu tượng hóa, chẳng hạn như mô phỏng, trong đó các mô hình được dùng thay thế cho các hệ thống thực.</li> <li class=\"vn\">Tự động hóa thông qua tư duy thuật toán: Việc sử dụng chương trình hoặc ứng dụng máy tính để thực hiện các tác vụ hay phép tính lặp đi lặp lại được xem là <span data-type=\"term\" id=\"term-00006\" group-by=\"a\">tự động hóa</span>.</li> <li class=\"vn\">Nhận diện, phân tích và triển khai giải pháp: Tư duy tính toán nhấn mạnh việc nhận diện, phân tích và triển khai các giải pháp tiềm năng nhằm đạt hiệu quả và hiệu suất tối ưu thông qua sự kết hợp các bước và nguồn lực.</li> <li class=\"vn\">Khái quát hóa và khả năng chuyển giao: Việc khái quát hóa và áp dụng quy trình giải quyết bài toán này cho nhiều dạng bài toán khác nhau cho thấy tính linh hoạt và khả năng ứng dụng của tư duy tính toán.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">Decomposition: The analytical process of breaking down complex concepts or problems into smaller parts is called <span data-type=\"term\" id=\"term-00003\" group-by=\"d\">decomposition</span>. This approach helps analyze and solve problems more effectively.</li> <li class=\"eng\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"P\">Pattern recognition</span> (logically organizing and analyzing data): Computational thinking emphasizes the logical organization and analysis of data. This includes the ability to structure information in a way that facilitates effective problem-solving.</li> <li class=\"eng\">Representing data through abstractions: An <span data-type=\"term\" id=\"term-00005\" group-by=\"a\">abstraction</span> is a simplified representation of complex systems or phenomena. Computational thinking involves representing data through an abstraction, such as a simulation, which uses models as surrogates for real systems.</li> <li class=\"eng\">Automation through algorithmic thinking: Using a program or computer application to perform repetitive tasks or calculations is considered <span data-type=\"term\" id=\"term-00006\" group-by=\"a\">automation</span>.</li> <li class=\"eng\">Identification, analysis, and implementation of solutions: Computational thinking emphasizes identification, analysis, and implementation of potential solutions to achieve optimal efficiency and effectiveness through a combination of steps and resources.</li> <li class=\"eng\">Generalization and transferability: Generalizing and transferring this problem-solving process across a wide variety of problems showcases the adaptability and applicability of computational thinking.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Decomposition: The analytical process of breaking down complex concepts or problems into smaller parts is called <span data-type=\"term\" id=\"term-00003\" group-by=\"d\">decomposition</span>. This approach helps analyze and solve problems more effectively.</li><li class=\"vn sub-vi\">Sự phân rã: Quá trình phân tích nhằm chia các khái niệm hoặc bài toán phức tạp thành những phần nhỏ hơn được gọi là <span data-type=\"term\" id=\"term-00003\" group-by=\"d\">sự phân rã</span>. Cách tiếp cận này giúp phân tích và giải quyết bài toán hiệu quả hơn.</li> <li class=\"eng sub-en\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"P\">Pattern recognition</span> (logically organizing and analyzing data): Computational thinking emphasizes the logical organization and analysis of data. This includes the ability to structure information in a way that facilitates effective problem-solving.</li><li class=\"vn sub-vi\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"P\">Nhận dạng mẫu</span> (sắp xếp và phân tích dữ liệu một cách logic): Tư duy tính toán nhấn mạnh việc sắp xếp và phân tích dữ liệu một cách logic. Điều này bao gồm khả năng cấu trúc thông tin theo cách hỗ trợ giải quyết bài toán hiệu quả.</li> <li class=\"eng sub-en\">Representing data through abstractions: An <span data-type=\"term\" id=\"term-00005\" group-by=\"a\">abstraction</span> is a simplified representation of complex systems or phenomena. Computational thinking involves representing data through an abstraction, such as a simulation, which uses models as surrogates for real systems.</li><li class=\"vn sub-vi\">Biểu diễn dữ liệu thông qua sự trừu tượng hóa: <span data-type=\"term\" id=\"term-00005\" group-by=\"a\">Sự trừu tượng hóa</span> là sự biểu diễn giản lược các hệ thống hoặc hiện tượng phức tạp. Tư duy tính toán bao gồm việc biểu diễn dữ liệu thông qua sự trừu tượng hóa, chẳng hạn như mô phỏng, trong đó các mô hình được dùng thay thế cho các hệ thống thực.</li> <li class=\"eng sub-en\">Automation through algorithmic thinking: Using a program or computer application to perform repetitive tasks or calculations is considered <span data-type=\"term\" id=\"term-00006\" group-by=\"a\">automation</span>.</li><li class=\"vn sub-vi\">Tự động hóa thông qua tư duy thuật toán: Việc sử dụng chương trình hoặc ứng dụng máy tính để thực hiện các tác vụ hay phép tính lặp đi lặp lại được xem là <span data-type=\"term\" id=\"term-00006\" group-by=\"a\">tự động hóa</span>.</li> <li class=\"eng sub-en\">Identification, analysis, and implementation of solutions: Computational thinking emphasizes identification, analysis, and implementation of potential solutions to achieve optimal efficiency and effectiveness through a combination of steps and resources.</li><li class=\"vn sub-vi\">Nhận diện, phân tích và triển khai giải pháp: Tư duy tính toán nhấn mạnh việc nhận diện, phân tích và triển khai các giải pháp tiềm năng nhằm đạt hiệu quả và hiệu suất tối ưu thông qua sự kết hợp các bước và nguồn lực.</li> <li class=\"eng sub-en\">Generalization and transferability: Generalizing and transferring this problem-solving process across a wide variety of problems showcases the adaptability and applicability of computational thinking.</li><li class=\"vn sub-vi\">Khái quát hóa và khả năng chuyển giao: Việc khái quát hóa và áp dụng quy trình giải quyết bài toán này cho nhiều dạng bài toán khác nhau cho thấy tính linh hoạt và khả năng ứng dụng của tư duy tính toán.</li> </ul>",
+      "items": [
+        {
+          "en": "Decomposition: The analytical process of breaking down complex concepts or problems into smaller parts is called decomposition. This approach helps analyze and solve problems more effectively.",
+          "vi": "Sự phân rã: Quá trình phân tích nhằm chia các khái niệm hoặc bài toán phức tạp thành những phần nhỏ hơn được gọi là sự phân rã. Cách tiếp cận này giúp phân tích và giải quyết bài toán hiệu quả hơn."
+        },
+        {
+          "en": "Pattern recognition (logically organizing and analyzing data): Computational thinking emphasizes the logical organization and analysis of data. This includes the ability to structure information in a way that facilitates effective problem-solving.",
+          "vi": "Nhận dạng mẫu (sắp xếp và phân tích dữ liệu một cách logic): Tư duy tính toán nhấn mạnh việc sắp xếp và phân tích dữ liệu một cách logic. Điều này bao gồm khả năng cấu trúc thông tin theo cách hỗ trợ giải quyết bài toán hiệu quả."
+        },
+        {
+          "en": "Representing data through abstractions: An abstraction is a simplified representation of complex systems or phenomena. Computational thinking involves representing data through an abstraction, such as a simulation, which uses models as surrogates for real systems.",
+          "vi": "Biểu diễn dữ liệu thông qua sự trừu tượng hóa: Sự trừu tượng hóa là sự biểu diễn giản lược các hệ thống hoặc hiện tượng phức tạp. Tư duy tính toán bao gồm việc biểu diễn dữ liệu thông qua sự trừu tượng hóa, chẳng hạn như mô phỏng, trong đó các mô hình được dùng thay thế cho các hệ thống thực."
+        },
+        {
+          "en": "Automation through algorithmic thinking: Using a program or computer application to perform repetitive tasks or calculations is considered automation.",
+          "vi": "Tự động hóa thông qua tư duy thuật toán: Việc sử dụng chương trình hoặc ứng dụng máy tính để thực hiện các tác vụ hay phép tính lặp đi lặp lại được xem là tự động hóa."
+        },
+        {
+          "en": "Identification, analysis, and implementation of solutions: Computational thinking emphasizes identification, analysis, and implementation of potential solutions to achieve optimal efficiency and effectiveness through a combination of steps and resources.",
+          "vi": "Nhận diện, phân tích và triển khai giải pháp: Tư duy tính toán nhấn mạnh việc nhận diện, phân tích và triển khai các giải pháp tiềm năng nhằm đạt hiệu quả và hiệu suất tối ưu thông qua sự kết hợp các bước và nguồn lực."
+        },
+        {
+          "en": "Generalization and transferability: Generalizing and transferring this problem-solving process across a wide variety of problems showcases the adaptability and applicability of computational thinking.",
+          "vi": "Khái quát hóa và khả năng chuyển giao: Việc khái quát hóa và áp dụng quy trình giải quyết bài toán này cho nhiều dạng bài toán khác nhau cho thấy tính linh hoạt và khả năng ứng dụng của tư duy tính toán."
+        }
+      ]
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "These abilities are supported and enriched by fundamental abilities integral to computational thinking. These abilities involve the following characteristics: confidence in navigating complexity, resilience in tackling challenging problems, an acceptance of ambiguity, adeptness in addressing open-ended issues, and proficiency in collaborating with others to attain shared objectives or solutions. Another illustration of computational thinking is the three As, which is organized into three phases, as visualized in <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 2.3\">Figure 2.3</a>:",
+      "vi": "Những năng lực này được hỗ trợ và làm phong phú thêm bởi các năng lực nền tảng, vốn là thành phần thiết yếu của tư duy tính toán. Các năng lực này thể hiện qua những đặc điểm sau: tự tin xử lý độ phức tạp, kiên trì giải quyết các bài toán khó, chấp nhận sự mơ hồ, thành thạo trong việc xử lý các vấn đề mở và có khả năng phối hợp với người khác để đạt được mục tiêu hoặc giải pháp chung. Một minh họa khác về tư duy tính toán là ba chữ A, được tổ chức thành ba giai đoạn như thể hiện trong <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 2.3\">Hình 2.3</a>:",
+      "enClean": "These abilities are supported and enriched by fundamental abilities integral to computational thinking. These abilities involve the following characteristics: confidence in navigating complexity, resilience in tackling challenging problems, an acceptance of ambiguity, adeptness in addressing open-ended issues, and proficiency in collaborating with others to attain shared objectives or solutions. Another illustration of computational thinking is the three As, which is organized into three phases, as visualized in Figure 2.3:",
+      "viClean": "Những năng lực này được hỗ trợ và làm phong phú thêm bởi các năng lực nền tảng, vốn là thành phần thiết yếu của tư duy tính toán. Các năng lực này thể hiện qua những đặc điểm sau: tự tin xử lý độ phức tạp, kiên trì giải quyết các bài toán khó, chấp nhận sự mơ hồ, thành thạo trong việc xử lý các vấn đề mở và có khả năng phối hợp với người khác để đạt được mục tiêu hoặc giải pháp chung. Một minh họa khác về tư duy tính toán là ba chữ A, được tổ chức thành ba giai đoạn như thể hiện trong Hình 2.3:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Trừu tượng hóa: Bước đầu tiên là hình thành bài toán.</li> <li class=\"vn\">Tự động hóa: Tiếp theo, trọng tâm chuyển sang diễn đạt giải pháp.</li> <li class=\"vn\">Phân tích: Cuối cùng, quy trình bao gồm thực thi và đánh giá giải pháp.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">Abstraction: The initial step involves problem formulation.</li> <li class=\"eng\">Automation: Next, the focus shifts to expressing the solution.</li> <li class=\"eng\">Analysis: Finally, the process encompasses solution execution and evaluation.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Abstraction: The initial step involves problem formulation.</li><li class=\"vn sub-vi\">Trừu tượng hóa: Bước đầu tiên là hình thành bài toán.</li> <li class=\"eng sub-en\">Automation: Next, the focus shifts to expressing the solution.</li><li class=\"vn sub-vi\">Tự động hóa: Tiếp theo, trọng tâm chuyển sang diễn đạt giải pháp.</li> <li class=\"eng sub-en\">Analysis: Finally, the process encompasses solution execution and evaluation.</li><li class=\"vn sub-vi\">Phân tích: Cuối cùng, quy trình bao gồm thực thi và đánh giá giải pháp.</li> </ol>",
+      "items": [
+        {
+          "en": "Abstraction: The initial step involves problem formulation.",
+          "vi": "Trừu tượng hóa: Bước đầu tiên là hình thành bài toán."
+        },
+        {
+          "en": "Automation: Next, the focus shifts to expressing the solution.",
+          "vi": "Tự động hóa: Tiếp theo, trọng tâm chuyển sang diễn đạt giải pháp."
+        },
+        {
+          "en": "Analysis: Finally, the process encompasses solution execution and evaluation.",
+          "vi": "Phân tích: Cuối cùng, quy trình bao gồm thực thi và đánh giá giải pháp."
+        }
+      ]
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-2.vi.webp",
+      "number": "2.3",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Ba chữ A gồm trừu tượng hóa, tự động hóa và phân tích minh họa sức mạnh của tư duy tính toán. (nguồn ảnh: chỉnh sửa từ tác phẩm “Avalanche on Everest” của Chagai/Wikimedia Commons, Phạm vi công cộng; nguồn ảnh đồ thị: chỉnh sửa từ tác phẩm “Slope stability calculation for a model landslide” của B. Terhost và Bodo Damm/Journal of Geological Research, CC BY)",
+      "captionEn": "The three As—abstraction, automation, analysis—illustrate the power of computational thinking. (credit photo: modification of “Avalanche on Everest” by Chagai/Wikimedia Commons, Public Domain; credit graph: modification of “Slope stability calculation for a model landslide” by B. Terhost and Bodo Damm/Journal of Geological Research, CC BY)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Computational Thinking Techniques",
+      "vi": "Các kỹ thuật tư duy tính toán",
+      "enClean": "Computational Thinking Techniques",
+      "viClean": "Các kỹ thuật tư duy tính toán"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "In today’s technology world, mastering computational thinking techniques is important. These techniques offer a systematic way to solve problems using tools like data structures, which are like containers used to organize and store data efficiently in a computer. They define how data is logically arranged and manipulated, making it easier to access and work with information in algorithms and programs. There are four key techniques (cornerstones) to computational thinking, as illustrated in <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 2.4\">Figure 2.4</a>:",
+      "vi": "Trong thế giới công nghệ ngày nay, việc thành thạo các kỹ thuật tư duy tính toán rất quan trọng. Những kỹ thuật này cung cấp một phương pháp có hệ thống để giải quyết bài toán bằng các công cụ như cấu trúc dữ liệu, vốn giống như những vật chứa dùng để tổ chức và lưu trữ dữ liệu hiệu quả trong máy tính. Chúng xác định cách dữ liệu được sắp xếp và thao tác một cách logic, giúp việc truy cập và xử lý thông tin trong các thuật toán và chương trình trở nên dễ dàng hơn. Có bốn kỹ thuật then chốt (nền tảng) của tư duy tính toán, như minh họa trong <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 2.4\">Hình 2.4</a>:",
+      "enClean": "In today’s technology world, mastering computational thinking techniques is important. These techniques offer a systematic way to solve problems using tools like data structures, which are like containers used to organize and store data efficiently in a computer. They define how data is logically arranged and manipulated, making it easier to access and work with information in algorithms and programs. There are four key techniques (cornerstones) to computational thinking, as illustrated in Figure 2.4:",
+      "viClean": "Trong thế giới công nghệ ngày nay, việc thành thạo các kỹ thuật tư duy tính toán rất quan trọng. Những kỹ thuật này cung cấp một phương pháp có hệ thống để giải quyết bài toán bằng các công cụ như cấu trúc dữ liệu, vốn giống như những vật chứa dùng để tổ chức và lưu trữ dữ liệu hiệu quả trong máy tính. Chúng xác định cách dữ liệu được sắp xếp và thao tác một cách logic, giúp việc truy cập và xử lý thông tin trong các thuật toán và chương trình trở nên dễ dàng hơn. Có bốn kỹ thuật then chốt (nền tảng) của tư duy tính toán, như minh họa trong Hình 2.4:"
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"vn\">Sự phân rã là một khái niệm nền tảng trong tư duy tính toán, chỉ quá trình phân chia một cách có hệ thống một bài toán hoặc hệ thống phức tạp thành các phần nhỏ hơn, dễ quản lý hơn hoặc thành các bài toán con. Bằng cách chia độ phức tạp thành những phần tử đơn giản hơn, sự phân rã thúc đẩy cách tiếp cận có tổ chức hơn để giải quyết bài toán.</li> <li class=\"vn\">Tư duy logic và nhận dạng mẫu là một kỹ thuật tư duy tính toán, bao gồm quá trình xác định những điểm tương đồng giữa các bài toán và bên trong từng bài toán. Kỹ thuật tư duy tính toán này nhấn mạnh khả năng nhận ra các cấu trúc, mối quan hệ hoặc chuỗi lặp lại trong nhiều tình huống giải quyết bài toán.</li> <li class=\"vn\">Sự trừu tượng hóa là một kỹ thuật tư duy tính toán tập trung vào những thông tin quan trọng, đồng thời bỏ qua các chi tiết không liên quan. Kỹ thuật này giúp hiểu rõ hơn những vấn đề cốt lõi.</li> <li class=\"vn\">Thuật toán giống như những tập hợp lệnh chi tiết để giải quyết một bài toán theo từng bước. Chúng giúp chia các nhiệm vụ phức tạp thành những thao tác dễ quản lý, bảo đảm có một lộ trình rõ ràng để giải quyết bài toán.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng\">Decomposition is a fundamental concept in computational thinking, representing the process of systematically breaking down a complex problem or system into smaller, more manageable parts or subproblems. By breaking down complexity into simpler elements, decomposition promotes a more organized approach to problem-solving.</li> <li class=\"eng\">Logical thinking and pattern recognition is a computational thinking technique that involves the process of identifying similarities among and within problems. This computational thinking technique emphasizes the ability to recognize recurring structures, relationships, or sequences in various problem-solving situations.</li> <li class=\"eng\">Abstraction is a computational thinking technique that centers on focusing on important information while ignoring irrelevant details. This technique enables a clearer understanding of the core issues.</li> <li class=\"eng\">Algorithms are like detailed sets of instructions for solving a problem step-by-step. They help break down complex tasks into manageable actions, ensuring a clear path to problem-solving.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Decomposition is a fundamental concept in computational thinking, representing the process of systematically breaking down a complex problem or system into smaller, more manageable parts or subproblems. By breaking down complexity into simpler elements, decomposition promotes a more organized approach to problem-solving.</li><li class=\"vn sub-vi\">Sự phân rã là một khái niệm nền tảng trong tư duy tính toán, chỉ quá trình phân chia một cách có hệ thống một bài toán hoặc hệ thống phức tạp thành các phần nhỏ hơn, dễ quản lý hơn hoặc thành các bài toán con. Bằng cách chia độ phức tạp thành những phần tử đơn giản hơn, sự phân rã thúc đẩy cách tiếp cận có tổ chức hơn để giải quyết bài toán.</li> <li class=\"eng sub-en\">Logical thinking and pattern recognition is a computational thinking technique that involves the process of identifying similarities among and within problems. This computational thinking technique emphasizes the ability to recognize recurring structures, relationships, or sequences in various problem-solving situations.</li><li class=\"vn sub-vi\">Tư duy logic và nhận dạng mẫu là một kỹ thuật tư duy tính toán, bao gồm quá trình xác định những điểm tương đồng giữa các bài toán và bên trong từng bài toán. Kỹ thuật tư duy tính toán này nhấn mạnh khả năng nhận ra các cấu trúc, mối quan hệ hoặc chuỗi lặp lại trong nhiều tình huống giải quyết bài toán.</li> <li class=\"eng sub-en\">Abstraction is a computational thinking technique that centers on focusing on important information while ignoring irrelevant details. This technique enables a clearer understanding of the core issues.</li><li class=\"vn sub-vi\">Sự trừu tượng hóa là một kỹ thuật tư duy tính toán tập trung vào những thông tin quan trọng, đồng thời bỏ qua các chi tiết không liên quan. Kỹ thuật này giúp hiểu rõ hơn những vấn đề cốt lõi.</li> <li class=\"eng sub-en\">Algorithms are like detailed sets of instructions for solving a problem step-by-step. They help break down complex tasks into manageable actions, ensuring a clear path to problem-solving.</li><li class=\"vn sub-vi\">Thuật toán giống như những tập hợp lệnh chi tiết để giải quyết một bài toán theo từng bước. Chúng giúp chia các nhiệm vụ phức tạp thành những thao tác dễ quản lý, bảo đảm có một lộ trình rõ ràng để giải quyết bài toán.</li> </ul>",
+      "items": [
+        {
+          "en": "Decomposition is a fundamental concept in computational thinking, representing the process of systematically breaking down a complex problem or system into smaller, more manageable parts or subproblems. By breaking down complexity into simpler elements, decomposition promotes a more organized approach to problem-solving.",
+          "vi": "Sự phân rã là một khái niệm nền tảng trong tư duy tính toán, chỉ quá trình phân chia một cách có hệ thống một bài toán hoặc hệ thống phức tạp thành các phần nhỏ hơn, dễ quản lý hơn hoặc thành các bài toán con. Bằng cách chia độ phức tạp thành những phần tử đơn giản hơn, sự phân rã thúc đẩy cách tiếp cận có tổ chức hơn để giải quyết bài toán."
+        },
+        {
+          "en": "Logical thinking and pattern recognition is a computational thinking technique that involves the process of identifying similarities among and within problems. This computational thinking technique emphasizes the ability to recognize recurring structures, relationships, or sequences in various problem-solving situations.",
+          "vi": "Tư duy logic và nhận dạng mẫu là một kỹ thuật tư duy tính toán, bao gồm quá trình xác định những điểm tương đồng giữa các bài toán và bên trong từng bài toán. Kỹ thuật tư duy tính toán này nhấn mạnh khả năng nhận ra các cấu trúc, mối quan hệ hoặc chuỗi lặp lại trong nhiều tình huống giải quyết bài toán."
+        },
+        {
+          "en": "Abstraction is a computational thinking technique that centers on focusing on important information while ignoring irrelevant details. This technique enables a clearer understanding of the core issues.",
+          "vi": "Sự trừu tượng hóa là một kỹ thuật tư duy tính toán tập trung vào những thông tin quan trọng, đồng thời bỏ qua các chi tiết không liên quan. Kỹ thuật này giúp hiểu rõ hơn những vấn đề cốt lõi."
+        },
+        {
+          "en": "Algorithms are like detailed sets of instructions for solving a problem step-by-step. They help break down complex tasks into manageable actions, ensuring a clear path to problem-solving.",
+          "vi": "Thuật toán giống như những tập hợp lệnh chi tiết để giải quyết một bài toán theo từng bước. Chúng giúp chia các nhiệm vụ phức tạp thành những thao tác dễ quản lý, bảo đảm có một lộ trình rõ ràng để giải quyết bài toán."
+        }
+      ]
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-3.vi.webp",
+      "number": "2.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Người dùng có thể khám phá bản chất của tư duy tính toán thông qua sự phân rã, tư duy logic, sự trừu tượng hóa và thuật toán. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Users can explore the essence of computational thinking through decomposition, logical thinking, abstraction, and algorithms. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "In addition to the four techniques, computational thinking involves essential steps such as testing and debugging. Testing is crucial for uncovering errors within the step-by-step instructions or algorithms employed to tackle a problem. On the other hand, <span data-type=\"term\" id=\"term-00007\" group-by=\"d\">debugging</span> entails identifying and rectifying issues within the code.",
+      "vi": "Ngoài bốn kỹ thuật này, tư duy tính toán còn bao gồm những bước thiết yếu như kiểm thử và gỡ lỗi. Kiểm thử đóng vai trò quan trọng trong việc phát hiện lỗi trong các lệnh theo từng bước hoặc thuật toán được sử dụng để giải quyết một bài toán. Mặt khác, <span data-type=\"term\" id=\"term-00007\" group-by=\"d\">gỡ lỗi</span> là quá trình xác định và khắc phục các vấn đề trong mã.",
+      "enClean": "In addition to the four techniques, computational thinking involves essential steps such as testing and debugging. Testing is crucial for uncovering errors within the step-by-step instructions or algorithms employed to tackle a problem. On the other hand, debugging entails identifying and rectifying issues within the code.",
+      "viClean": "Ngoài bốn kỹ thuật này, tư duy tính toán còn bao gồm những bước thiết yếu như kiểm thử và gỡ lỗi. Kiểm thử đóng vai trò quan trọng trong việc phát hiện lỗi trong các lệnh theo từng bước hoặc thuật toán được sử dụng để giải quyết một bài toán. Mặt khác, gỡ lỗi là quá trình xác định và khắc phục các vấn đề trong mã."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "A programmer is someone who writes instructions for a computer to follow. A typical example is that of a programmer who gives instructions to a robot and tells it to make a jam sandwich. In this case, applying computational techniques to give instructions to the robot entails the following techniques: decomposition, logical thinking and pattern recognition, abstraction, and algorithms. These techniques are explained in the following subsections as they apply to the jam sandwich example.",
+      "vi": "Lập trình viên là người viết các lệnh để máy tính thực hiện. Một ví dụ điển hình là lập trình viên lệnh cho robot làm một chiếc bánh mì kẹp mứt. Trong trường hợp này, việc áp dụng các kỹ thuật tính toán để đưa ra lệnh cho robot bao gồm các kỹ thuật sau: sự phân rã, tư duy logic và nhận dạng mẫu, sự trừu tượng hóa, và thuật toán. Các kỹ thuật này được giải thích trong những mục tiếp theo, qua ví dụ làm bánh mì kẹp mứt.",
+      "enClean": "A programmer is someone who writes instructions for a computer to follow. A typical example is that of a programmer who gives instructions to a robot and tells it to make a jam sandwich. In this case, applying computational techniques to give instructions to the robot entails the following techniques: decomposition, logical thinking and pattern recognition, abstraction, and algorithms. These techniques are explained in the following subsections as they apply to the jam sandwich example.",
+      "viClean": "Lập trình viên là người viết các lệnh để máy tính thực hiện. Một ví dụ điển hình là lập trình viên lệnh cho robot làm một chiếc bánh mì kẹp mứt. Trong trường hợp này, việc áp dụng các kỹ thuật tính toán để đưa ra lệnh cho robot bao gồm các kỹ thuật sau: sự phân rã, tư duy logic và nhận dạng mẫu, sự trừu tượng hóa, và thuật toán. Các kỹ thuật này được giải thích trong những mục tiếp theo, qua ví dụ làm bánh mì kẹp mứt."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Công nghệ trong đời sống hằng ngày",
+      "titleEn": "Technology in Everyday Life",
+      "subtitleVi": "Dữ liệu tai nạn giao thông",
+      "subtitleEn": "Traffic Accident Data",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00013-vn\" class=\"vn\">Phân tích dữ liệu bao gồm việc thu thập và làm sạch thông tin, khảo sát các mẫu thông qua phương pháp trực quan và thống kê, đồng thời hình thành các giả thuyết. Phân tích thống kê và trực quan hóa được sử dụng để rút ra kết luận; các phát hiện được diễn giải và trình bày trong báo cáo hoặc bài thuyết trình nhằm hỗ trợ quá trình ra quyết định. Hãy phân tích các mẫu và xu hướng trong dữ liệu tai nạn giao thông để hiểu mức độ phổ biến của thương tích và tử vong trên đường, đồng thời khảo sát diễn biến của các vụ tai nạn giao thông theo thời gian. Để cải thiện các biện pháp và chính sách an toàn đường bộ, bạn nên vận dụng kỹ năng tư duy tính toán nhằm xác định các mẫu lặp lại và trừu tượng hóa những thông tin quan trọng nhất từ dữ liệu. Bằng cách rút ra những hiểu biết có giá trị, bạn có thể góp phần xây dựng và hoàn thiện các chiến lược giúp cải thiện hiệu quả an toàn đường bộ.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00013\" class=\"eng\">Analyzing data involves collecting and cleaning information, exploring patterns through visual and statistical methods, and forming hypotheses. Statistical analysis and visualization are used to draw conclusions, and findings are interpreted and communicated in reports or presentations to help in the process of decision-making. Analyze the patterns and trends in traffic accident data to understand the prevalence of road injuries and fatalities, and examine the progression of traffic incidents over time. To enhance road safety measures and policies, you should apply computational thinking skills to identify recurring patterns and abstract the most crucial information from the data. By extracting valuable insights, you can contribute to the development and refinement of strategies that effectively improve road safety.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00013\" class=\"eng sub-en\">Analyzing data involves collecting and cleaning information, exploring patterns through visual and statistical methods, and forming hypotheses. Statistical analysis and visualization are used to draw conclusions, and findings are interpreted and communicated in reports or presentations to help in the process of decision-making. Analyze the patterns and trends in traffic accident data to understand the prevalence of road injuries and fatalities, and examine the progression of traffic incidents over time. To enhance road safety measures and policies, you should apply computational thinking skills to identify recurring patterns and abstract the most crucial information from the data. By extracting valuable insights, you can contribute to the development and refinement of strategies that effectively improve road safety.</p><p id=\"para-00013-vn\" class=\"vn sub-vi\">Phân tích dữ liệu bao gồm việc thu thập và làm sạch thông tin, khảo sát các mẫu thông qua phương pháp trực quan và thống kê, đồng thời hình thành các giả thuyết. Phân tích thống kê và trực quan hóa được sử dụng để rút ra kết luận; các phát hiện được diễn giải và trình bày trong báo cáo hoặc bài thuyết trình nhằm hỗ trợ quá trình ra quyết định. Hãy phân tích các mẫu và xu hướng trong dữ liệu tai nạn giao thông để hiểu mức độ phổ biến của thương tích và tử vong trên đường, đồng thời khảo sát diễn biến của các vụ tai nạn giao thông theo thời gian. Để cải thiện các biện pháp và chính sách an toàn đường bộ, bạn nên vận dụng kỹ năng tư duy tính toán nhằm xác định các mẫu lặp lại và trừu tượng hóa những thông tin quan trọng nhất từ dữ liệu. Bằng cách rút ra những hiểu biết có giá trị, bạn có thể góp phần xây dựng và hoàn thiện các chiến lược giúp cải thiện hiệu quả an toàn đường bộ.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Analyzing data involves collecting and cleaning information, exploring patterns through visual and statistical methods, and forming hypotheses. Statistical analysis and visualization are used to draw conclusions, and findings are interpreted and communicated in reports or presentations to help in the process of decision-making. Analyze the patterns and trends in traffic accident data to understand the prevalence of road injuries and fatalities, and examine the progression of traffic incidents over time. To enhance road safety measures and policies, you should apply computational thinking skills to identify recurring patterns and abstract the most crucial information from the data. By extracting valuable insights, you can contribute to the development and refinement of strategies that effectively improve road safety.",
+          "vi": "Phân tích dữ liệu bao gồm việc thu thập và làm sạch thông tin, khảo sát các mẫu thông qua phương pháp trực quan và thống kê, đồng thời hình thành các giả thuyết. Phân tích thống kê và trực quan hóa được sử dụng để rút ra kết luận; các phát hiện được diễn giải và trình bày trong báo cáo hoặc bài thuyết trình nhằm hỗ trợ quá trình ra quyết định. Hãy phân tích các mẫu và xu hướng trong dữ liệu tai nạn giao thông để hiểu mức độ phổ biến của thương tích và tử vong trên đường, đồng thời khảo sát diễn biến của các vụ tai nạn giao thông theo thời gian. Để cải thiện các biện pháp và chính sách an toàn đường bộ, bạn nên vận dụng kỹ năng tư duy tính toán nhằm xác định các mẫu lặp lại và trừu tượng hóa những thông tin quan trọng nhất từ dữ liệu. Bằng cách rút ra những hiểu biết có giá trị, bạn có thể góp phần xây dựng và hoàn thiện các chiến lược giúp cải thiện hiệu quả an toàn đường bộ.",
+          "enClean": "Analyzing data involves collecting and cleaning information, exploring patterns through visual and statistical methods, and forming hypotheses. Statistical analysis and visualization are used to draw conclusions, and findings are interpreted and communicated in reports or presentations to help in the process of decision-making. Analyze the patterns and trends in traffic accident data to understand the prevalence of road injuries and fatalities, and examine the progression of traffic incidents over time. To enhance road safety measures and policies, you should apply computational thinking skills to identify recurring patterns and abstract the most crucial information from the data. By extracting valuable insights, you can contribute to the development and refinement of strategies that effectively improve road safety.",
+          "viClean": "Phân tích dữ liệu bao gồm việc thu thập và làm sạch thông tin, khảo sát các mẫu thông qua phương pháp trực quan và thống kê, đồng thời hình thành các giả thuyết. Phân tích thống kê và trực quan hóa được sử dụng để rút ra kết luận; các phát hiện được diễn giải và trình bày trong báo cáo hoặc bài thuyết trình nhằm hỗ trợ quá trình ra quyết định. Hãy phân tích các mẫu và xu hướng trong dữ liệu tai nạn giao thông để hiểu mức độ phổ biến của thương tích và tử vong trên đường, đồng thời khảo sát diễn biến của các vụ tai nạn giao thông theo thời gian. Để cải thiện các biện pháp và chính sách an toàn đường bộ, bạn nên vận dụng kỹ năng tư duy tính toán nhằm xác định các mẫu lặp lại và trừu tượng hóa những thông tin quan trọng nhất từ dữ liệu. Bằng cách rút ra những hiểu biết có giá trị, bạn có thể góp phần xây dựng và hoàn thiện các chiến lược giúp cải thiện hiệu quả an toàn đường bộ."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Decomposition",
+      "vi": "Sự phân rã",
+      "enClean": "Decomposition",
+      "viClean": "Sự phân rã"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Decomposition involves solving a complex problem by breaking it up into smaller, more manageable tasks. Decomposition enables the consideration of various components essential for solving a seemingly complex task, allowing it to be redefined into a more manageable problem. In the case of the jam sandwich example, decomposition involves identifying all the required ingredients and the steps the robot must take to successfully create a jam sandwich.",
+      "vi": "Sự phân rã bao gồm việc giải quyết một bài toán phức tạp bằng cách chia bài toán đó thành các nhiệm vụ nhỏ hơn, dễ quản lý hơn. Sự phân rã giúp xem xét các thành phần khác nhau cần thiết để giải quyết một nhiệm vụ có vẻ phức tạp, từ đó định nghĩa lại nhiệm vụ thành một bài toán dễ quản lý hơn. Trong ví dụ về bánh mì kẹp mứt, sự phân rã bao gồm việc xác định tất cả nguyên liệu cần có và các bước mà robot phải thực hiện để làm thành công một chiếc bánh mì kẹp mứt.",
+      "enClean": "Decomposition involves solving a complex problem by breaking it up into smaller, more manageable tasks. Decomposition enables the consideration of various components essential for solving a seemingly complex task, allowing it to be redefined into a more manageable problem. In the case of the jam sandwich example, decomposition involves identifying all the required ingredients and the steps the robot must take to successfully create a jam sandwich.",
+      "viClean": "Sự phân rã bao gồm việc giải quyết một bài toán phức tạp bằng cách chia bài toán đó thành các nhiệm vụ nhỏ hơn, dễ quản lý hơn. Sự phân rã giúp xem xét các thành phần khác nhau cần thiết để giải quyết một nhiệm vụ có vẻ phức tạp, từ đó định nghĩa lại nhiệm vụ thành một bài toán dễ quản lý hơn. Trong ví dụ về bánh mì kẹp mứt, sự phân rã bao gồm việc xác định tất cả nguyên liệu cần có và các bước mà robot phải thực hiện để làm thành công một chiếc bánh mì kẹp mứt."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Logical Thinking and Pattern Recognition",
+      "vi": "Tư duy logic và nhận dạng mẫu",
+      "enClean": "Logical Thinking and Pattern Recognition",
+      "viClean": "Tư duy logic và nhận dạng mẫu"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "Pattern recognition makes it possible to group all the different features considered in decomposition into categories. In the jam sandwich example, pattern recognition leads to grouping the various things identified via decomposition into categories, in this case, ingredients, equipment, and actions. Therefore, applying decomposition and pattern recognition will lead to thinking of as many things as possible that are required to make a jam sandwich. The more things that can be thought of (i.e., ingredients, equipment, and actions), the clearer the instructions will be. A first attempt at decomposition and pattern recognition is summarized in <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 2.1\">Table 2.1</a>.",
+      "vi": "Nhận dạng mẫu giúp nhóm các tính năng khác nhau được xem xét trong quá trình phân rã thành các danh mục. Trong ví dụ về bánh mì kẹp mứt, nhận dạng mẫu dẫn đến việc nhóm những thứ được xác định thông qua sự phân rã thành các danh mục, cụ thể là nguyên liệu, dụng cụ và hành động. Vì vậy, áp dụng sự phân rã và nhận dạng mẫu sẽ giúp liệt kê càng nhiều thứ càng tốt cần thiết để làm bánh mì kẹp mứt. Càng xác định được nhiều thứ (tức là nguyên liệu, dụng cụ và hành động), hướng dẫn sẽ càng rõ ràng. Kết quả bước đầu của việc phân rã và nhận dạng mẫu được tóm tắt trong <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 2.1\">Bảng 2.1</a>.",
+      "enClean": "Pattern recognition makes it possible to group all the different features considered in decomposition into categories. In the jam sandwich example, pattern recognition leads to grouping the various things identified via decomposition into categories, in this case, ingredients, equipment, and actions. Therefore, applying decomposition and pattern recognition will lead to thinking of as many things as possible that are required to make a jam sandwich. The more things that can be thought of (i.e., ingredients, equipment, and actions), the clearer the instructions will be. A first attempt at decomposition and pattern recognition is summarized in Table 2.1.",
+      "viClean": "Nhận dạng mẫu giúp nhóm các tính năng khác nhau được xem xét trong quá trình phân rã thành các danh mục. Trong ví dụ về bánh mì kẹp mứt, nhận dạng mẫu dẫn đến việc nhóm những thứ được xác định thông qua sự phân rã thành các danh mục, cụ thể là nguyên liệu, dụng cụ và hành động. Vì vậy, áp dụng sự phân rã và nhận dạng mẫu sẽ giúp liệt kê càng nhiều thứ càng tốt cần thiết để làm bánh mì kẹp mứt. Càng xác định được nhiều thứ (tức là nguyên liệu, dụng cụ và hành động), hướng dẫn sẽ càng rõ ràng. Kết quả bước đầu của việc phân rã và nhận dạng mẫu được tóm tắt trong Bảng 2.1."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "2.1",
+      "numberVi": "Bảng 2.1",
+      "numberEn": "Table 2.1",
+      "titleVi": "Ví dụ về tư duy logic và nhận dạng mẫu",
+      "titleEn": "Logical Thinking and Pattern Recognition Example",
+      "captionVi": "Việc nhận dạng mẫu cho bánh mì kẹp mứt xác định các nguyên liệu, dụng cụ và thao tác cần thiết để hoàn thành món ăn.",
+      "captionEn": "The jam sandwich pattern recognition defines the ingredients, equipment, and actions needed for completion.",
+      "tableHtmlVi": "<table data-id=\"table-00001\" data-summary=\" \" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Nguyên liệu</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Dụng cụ</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Hành động</th> </tr> </thead><tbody> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Bánh mì</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Đĩa</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Lặp lại <em data-effect=\"italics\">x</em> lần</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Mứt</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Dao</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Tay trái (TT)</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Bơ</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Tay phải (TP)</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Nhấc lên</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">Vặn mở</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"table-00001\" data-summary=\" \" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Ingredients</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Equipment</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Actions</th> </tr> </thead><tbody> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Bread</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Plate</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Repeat <em data-effect=\"italics\">x</em> times</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Jam</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Knife</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Left hand (LH)</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Butter</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Right hand (RH)</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Pick up</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">Unscrew</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"table-00001\" data-summary=\" \" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th><div class=\"th-vi\">Nguyên liệu</div><div class=\"th-en\">Ingredients</div></th> <th><div class=\"th-vi\">Dụng cụ</div><div class=\"th-en\">Equipment</div></th> <th><div class=\"th-vi\">Hành động</div><div class=\"th-en\">Actions</div></th> </tr> </thead><tbody> <tr valign=\"top\"> <td><div class=\"cell-vi\">Bánh mì</div><div class=\"cell-en\">Bread</div></td> <td><div class=\"cell-vi\">Đĩa</div><div class=\"cell-en\">Plate</div></td> <td><div class=\"cell-vi\">Lặp lại <em data-effect=\"italics\">x</em> lần</div><div class=\"cell-en\">Repeat <em data-effect=\"italics\">x</em> times</div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Mứt</div><div class=\"cell-en\">Jam</div></td> <td><div class=\"cell-vi\">Dao</div><div class=\"cell-en\">Knife</div></td> <td><div class=\"cell-vi\">Tay trái (TT)</div><div class=\"cell-en\">Left hand (LH)</div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">Bơ</div><div class=\"cell-en\">Butter</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Tay phải (TP)</div><div class=\"cell-en\">Right hand (RH)</div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Nhấc lên</div><div class=\"cell-en\">Pick up</div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Vặn mở</div><div class=\"cell-en\">Unscrew</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Ingredients",
+          "vi": "Nguyên liệu",
+          "enHtml": "Ingredients",
+          "viHtml": "Nguyên liệu"
+        },
+        {
+          "en": "Equipment",
+          "vi": "Dụng cụ",
+          "enHtml": "Equipment",
+          "viHtml": "Dụng cụ"
+        },
+        {
+          "en": "Actions",
+          "vi": "Hành động",
+          "enHtml": "Actions",
+          "viHtml": "Hành động"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Bread",
+            "vi": "Bánh mì",
+            "enHtml": "Bread",
+            "viHtml": "Bánh mì"
+          },
+          {
+            "en": "Plate",
+            "vi": "Đĩa",
+            "enHtml": "Plate",
+            "viHtml": "Đĩa"
+          },
+          {
+            "en": "Repeat x times",
+            "vi": "Lặp lại x lần",
+            "enHtml": "Repeat <em data-effect=\"italics\">x</em> times",
+            "viHtml": "Lặp lại <em data-effect=\"italics\">x</em> lần"
+          }
+        ],
+        [
+          {
+            "en": "Jam",
+            "vi": "Mứt",
+            "enHtml": "Jam",
+            "viHtml": "Mứt"
+          },
+          {
+            "en": "Knife",
+            "vi": "Dao",
+            "enHtml": "Knife",
+            "viHtml": "Dao"
+          },
+          {
+            "en": "Left hand (LH)",
+            "vi": "Tay trái (TT)",
+            "enHtml": "Left hand (LH)",
+            "viHtml": "Tay trái (TT)"
+          }
+        ],
+        [
+          {
+            "en": "Butter",
+            "vi": "Bơ",
+            "enHtml": "Butter",
+            "viHtml": "Bơ"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "Right hand (RH)",
+            "vi": "Tay phải (TP)",
+            "enHtml": "Right hand (RH)",
+            "viHtml": "Tay phải (TP)"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "Pick up",
+            "vi": "Nhấc lên",
+            "enHtml": "Pick up",
+            "viHtml": "Nhấc lên"
+          }
+        ],
+        [
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "Unscrew",
+            "vi": "Vặn mở",
+            "enHtml": "Unscrew",
+            "viHtml": "Vặn mở"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "The process of identifying patterns typically requires logical thinking such as inductive or deductive reasoning. Inductive reasoning makes it possible to go from specific examples to general principles. For example, recognizing that dividing any number by 1 results in the original number leads to the broader conclusion that holds true for any number. Similarly, understanding that the sum of two odd numbers yields an even number leads to the generalization that adding two odd numbers always results in an even number. Inductive reasoning turns an observation into a pattern, which allows making a tentative hypothesis that can be turned into a theory. Deductive reasoning is the process of drawing valid conclusions from premises given the fact that it is not possible for the premises to be true and the conclusion to be false. A traditional example illustrates how the premises “all men are mortal” and “Socrates is a man” lead to the deductively correct conclusion that “Socrates is mortal.”",
+      "vi": "Quá trình nhận dạng mẫu thường đòi hỏi tư duy logic, chẳng hạn như suy luận quy nạp hoặc suy luận diễn dịch. Suy luận quy nạp giúp đi từ các ví dụ cụ thể đến những nguyên lý tổng quát. Chẳng hạn, nhận ra rằng chia bất kỳ số nào cho 1 cũng cho kết quả là chính số đó dẫn đến kết luận rộng hơn, đúng với mọi số. Tương tự, hiểu rằng tổng của hai số lẻ là một số chẵn dẫn đến khái quát hóa rằng cộng hai số lẻ luôn cho kết quả là một số chẵn. Suy luận quy nạp biến một quan sát thành một mẫu, từ đó có thể đưa ra giả thuyết tạm thời và phát triển giả thuyết đó thành lý thuyết. Suy luận diễn dịch là quá trình rút ra các kết luận hợp lệ từ những tiền đề, dựa trên thực tế rằng không thể có trường hợp các tiền đề đúng nhưng kết luận sai. Một ví dụ kinh điển cho thấy các tiền đề “mọi người đều phải chết” và “Socrates là người” dẫn đến kết luận đúng theo suy luận diễn dịch rằng “Socrates phải chết”.",
+      "enClean": "The process of identifying patterns typically requires logical thinking such as inductive or deductive reasoning. Inductive reasoning makes it possible to go from specific examples to general principles. For example, recognizing that dividing any number by 1 results in the original number leads to the broader conclusion that holds true for any number. Similarly, understanding that the sum of two odd numbers yields an even number leads to the generalization that adding two odd numbers always results in an even number. Inductive reasoning turns an observation into a pattern, which allows making a tentative hypothesis that can be turned into a theory. Deductive reasoning is the process of drawing valid conclusions from premises given the fact that it is not possible for the premises to be true and the conclusion to be false. A traditional example illustrates how the premises “all men are mortal” and “Socrates is a man” lead to the deductively correct conclusion that “Socrates is mortal.”",
+      "viClean": "Quá trình nhận dạng mẫu thường đòi hỏi tư duy logic, chẳng hạn như suy luận quy nạp hoặc suy luận diễn dịch. Suy luận quy nạp giúp đi từ các ví dụ cụ thể đến những nguyên lý tổng quát. Chẳng hạn, nhận ra rằng chia bất kỳ số nào cho 1 cũng cho kết quả là chính số đó dẫn đến kết luận rộng hơn, đúng với mọi số. Tương tự, hiểu rằng tổng của hai số lẻ là một số chẵn dẫn đến khái quát hóa rằng cộng hai số lẻ luôn cho kết quả là một số chẵn. Suy luận quy nạp biến một quan sát thành một mẫu, từ đó có thể đưa ra giả thuyết tạm thời và phát triển giả thuyết đó thành lý thuyết. Suy luận diễn dịch là quá trình rút ra các kết luận hợp lệ từ những tiền đề, dựa trên thực tế rằng không thể có trường hợp các tiền đề đúng nhưng kết luận sai. Một ví dụ kinh điển cho thấy các tiền đề “mọi người đều phải chết” và “Socrates là người” dẫn đến kết luận đúng theo suy luận diễn dịch rằng “Socrates phải chết”."
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Công nghệ trong đời sống hằng ngày",
+      "titleEn": "Technology in Everyday Life",
+      "subtitleVi": "Tư duy tính toán trong cuộc sống của chúng ta",
+      "subtitleEn": "Computational Thinking in Our Life",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00017-vn\" class=\"vn\">Tư duy tính toán là một phương pháp giải quyết vấn đề rất hữu ích trong đời sống hằng ngày. Phương pháp này bao gồm việc chia các vấn đề phức tạp thành những phần có thể xử lý được, nhận diện các mẫu, trích xuất thông tin thiết yếu và xây dựng các giải pháp có hệ thống. Quy trình này không chỉ áp dụng trong các lĩnh vực kỹ thuật mà còn trong những tình huống thường ngày.</p> <p id=\"para-00018-vn\" class=\"vn\">Ví dụ, hãy hình dung một người đang cố gắng quản lý các khoản chi tiêu hằng tháng với ngân sách eo hẹp. Sau đây là cách bạn có thể áp dụng tư duy tính toán vào bài toán phổ biến này: quản lý ngân sách hằng tháng.</p> <ol id=\"list-00005\"> <li class=\"vn\">Sự phân rã: Chia bài toán tài chính thành các hạng mục khác nhau như tiền thuê nhà, thực phẩm, hóa đơn tiện ích và giải trí.</li> <li class=\"vn\">Nhận dạng mẫu: Phân tích các khoản chi tiêu trước đây để nhận dạng các mẫu.</li> <li class=\"vn\">Sự trừu tượng hóa: Tập trung vào những hạng mục chính có thể giảm chi phí.</li> <li class=\"vn\">Tư duy thuật toán: Xây dựng một phương pháp có hệ thống để phân bổ thu nhập hằng tháng.</li> </ol> <p id=\"para-00019-vn\" class=\"vn\">Bằng cách sử dụng tư duy tính toán, bạn có thể quản lý tài chính hiệu quả hơn, bảo đảm đủ chi trả các khoản thiết yếu đồng thời tối đa hóa khoản tiết kiệm.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00017\" class=\"eng\">Computational thinking is a method of problem-solving that is extremely useful in everyday life. It involves breaking down complex issues into manageable parts, identifying patterns, extracting essential information, and devising systematic solutions. This process not only applies to technical fields, but also to everyday situations.</p> <p id=\"para-00018\" class=\"eng\">For example, imagine someone trying to manage their monthly expenses within a tight budget. Here's how you might apply computational thinking to this common problem of managing a monthly budget:</p> <ol id=\"list-00005\"> <li class=\"eng\">Decomposition: Break down the financial challenge into different categories such as rent, groceries, utilities, and entertainment.</li> <li class=\"eng\">Pattern recognition: Analyze past spending to identify patterns.</li> <li class=\"eng\">Abstraction: Focus on key areas where costs can be reduced.</li> <li class=\"eng\">Algorithmic thinking: Develop a systematic approach to allocate monthly income.</li> </ol> <p id=\"para-00019\" class=\"eng\">By using computational thinking, you can manage your finances more effectively, ensuring they cover essential costs while maximizing their savings.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00017\" class=\"eng sub-en\">Computational thinking is a method of problem-solving that is extremely useful in everyday life. It involves breaking down complex issues into manageable parts, identifying patterns, extracting essential information, and devising systematic solutions. This process not only applies to technical fields, but also to everyday situations.</p><p id=\"para-00017-vn\" class=\"vn sub-vi\">Tư duy tính toán là một phương pháp giải quyết vấn đề rất hữu ích trong đời sống hằng ngày. Phương pháp này bao gồm việc chia các vấn đề phức tạp thành những phần có thể xử lý được, nhận diện các mẫu, trích xuất thông tin thiết yếu và xây dựng các giải pháp có hệ thống. Quy trình này không chỉ áp dụng trong các lĩnh vực kỹ thuật mà còn trong những tình huống thường ngày.</p> <p id=\"para-00018\" class=\"eng sub-en\">For example, imagine someone trying to manage their monthly expenses within a tight budget. Here's how you might apply computational thinking to this common problem of managing a monthly budget:</p><p id=\"para-00018-vn\" class=\"vn sub-vi\">Ví dụ, hãy hình dung một người đang cố gắng quản lý các khoản chi tiêu hằng tháng với ngân sách eo hẹp. Sau đây là cách bạn có thể áp dụng tư duy tính toán vào bài toán phổ biến này: quản lý ngân sách hằng tháng.</p> <ol id=\"list-00005\"> <li class=\"eng sub-en\">Decomposition: Break down the financial challenge into different categories such as rent, groceries, utilities, and entertainment.</li><li class=\"vn sub-vi\">Sự phân rã: Chia bài toán tài chính thành các hạng mục khác nhau như tiền thuê nhà, thực phẩm, hóa đơn tiện ích và giải trí.</li> <li class=\"eng sub-en\">Pattern recognition: Analyze past spending to identify patterns.</li><li class=\"vn sub-vi\">Nhận dạng mẫu: Phân tích các khoản chi tiêu trước đây để nhận dạng các mẫu.</li> <li class=\"eng sub-en\">Abstraction: Focus on key areas where costs can be reduced.</li><li class=\"vn sub-vi\">Sự trừu tượng hóa: Tập trung vào những hạng mục chính có thể giảm chi phí.</li> <li class=\"eng sub-en\">Algorithmic thinking: Develop a systematic approach to allocate monthly income.</li><li class=\"vn sub-vi\">Tư duy thuật toán: Xây dựng một phương pháp có hệ thống để phân bổ thu nhập hằng tháng.</li> </ol> <p id=\"para-00019\" class=\"eng sub-en\">By using computational thinking, you can manage your finances more effectively, ensuring they cover essential costs while maximizing their savings.</p><p id=\"para-00019-vn\" class=\"vn sub-vi\">Bằng cách sử dụng tư duy tính toán, bạn có thể quản lý tài chính hiệu quả hơn, bảo đảm đủ chi trả các khoản thiết yếu đồng thời tối đa hóa khoản tiết kiệm.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Computational thinking is a method of problem-solving that is extremely useful in everyday life. It involves breaking down complex issues into manageable parts, identifying patterns, extracting essential information, and devising systematic solutions. This process not only applies to technical fields, but also to everyday situations.",
+          "vi": "Tư duy tính toán là một phương pháp giải quyết vấn đề rất hữu ích trong đời sống hằng ngày. Phương pháp này bao gồm việc chia các vấn đề phức tạp thành những phần có thể xử lý được, nhận diện các mẫu, trích xuất thông tin thiết yếu và xây dựng các giải pháp có hệ thống. Quy trình này không chỉ áp dụng trong các lĩnh vực kỹ thuật mà còn trong những tình huống thường ngày.",
+          "enClean": "Computational thinking is a method of problem-solving that is extremely useful in everyday life. It involves breaking down complex issues into manageable parts, identifying patterns, extracting essential information, and devising systematic solutions. This process not only applies to technical fields, but also to everyday situations.",
+          "viClean": "Tư duy tính toán là một phương pháp giải quyết vấn đề rất hữu ích trong đời sống hằng ngày. Phương pháp này bao gồm việc chia các vấn đề phức tạp thành những phần có thể xử lý được, nhận diện các mẫu, trích xuất thông tin thiết yếu và xây dựng các giải pháp có hệ thống. Quy trình này không chỉ áp dụng trong các lĩnh vực kỹ thuật mà còn trong những tình huống thường ngày."
+        },
+        {
+          "en": "For example, imagine someone trying to manage their monthly expenses within a tight budget. Here's how you might apply computational thinking to this common problem of managing a monthly budget:",
+          "vi": "Ví dụ, hãy hình dung một người đang cố gắng quản lý các khoản chi tiêu hằng tháng với ngân sách eo hẹp. Sau đây là cách bạn có thể áp dụng tư duy tính toán vào bài toán phổ biến này: quản lý ngân sách hằng tháng.",
+          "enClean": "For example, imagine someone trying to manage their monthly expenses within a tight budget. Here's how you might apply computational thinking to this common problem of managing a monthly budget:",
+          "viClean": "Ví dụ, hãy hình dung một người đang cố gắng quản lý các khoản chi tiêu hằng tháng với ngân sách eo hẹp. Sau đây là cách bạn có thể áp dụng tư duy tính toán vào bài toán phổ biến này: quản lý ngân sách hằng tháng."
+        },
+        {
+          "en": "By using computational thinking, you can manage your finances more effectively, ensuring they cover essential costs while maximizing their savings.",
+          "vi": "Bằng cách sử dụng tư duy tính toán, bạn có thể quản lý tài chính hiệu quả hơn, bảo đảm đủ chi trả các khoản thiết yếu đồng thời tối đa hóa khoản tiết kiệm.",
+          "enClean": "By using computational thinking, you can manage your finances more effectively, ensuring they cover essential costs while maximizing their savings.",
+          "viClean": "Bằng cách sử dụng tư duy tính toán, bạn có thể quản lý tài chính hiệu quả hơn, bảo đảm đủ chi trả các khoản thiết yếu đồng thời tối đa hóa khoản tiết kiệm."
+        }
+      ],
+      "items": [
+        {
+          "en": "Decomposition: Break down the financial challenge into different categories such as rent, groceries, utilities, and entertainment.",
+          "vi": "Sự phân rã: Chia bài toán tài chính thành các hạng mục khác nhau như tiền thuê nhà, thực phẩm, hóa đơn tiện ích và giải trí."
+        },
+        {
+          "en": "Pattern recognition: Analyze past spending to identify patterns.",
+          "vi": "Nhận dạng mẫu: Phân tích các khoản chi tiêu trước đây để nhận dạng các mẫu."
+        },
+        {
+          "en": "Abstraction: Focus on key areas where costs can be reduced.",
+          "vi": "Sự trừu tượng hóa: Tập trung vào những hạng mục chính có thể giảm chi phí."
+        },
+        {
+          "en": "Algorithmic thinking: Develop a systematic approach to allocate monthly income.",
+          "vi": "Tư duy thuật toán: Xây dựng một phương pháp có hệ thống để phân bổ thu nhập hằng tháng."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Abstraction",
+      "vi": "Sự trừu tượng hóa",
+      "enClean": "Abstraction",
+      "viClean": "Sự trừu tượng hóa"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Abstraction makes it possible to pull out the important details and identify principles that apply to other problems or situations. When applying abstraction, it may be useful to write down some notes or draw diagrams to help understand how to resolve the problem. In the jam sandwich example, abstraction means forming an idea of what the sandwich should look like. To apply abstraction here, you would create a model or draw a picture representing the final appearance of the jam sandwich once it is made. This simplifies the details, providing a clearer image of the desired outcome. Simple tools like the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"W\">Windows Paint program</span> can be used to do this, as shown in <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 2.5\">Figure 2.5</a>.",
+      "vi": "Sự trừu tượng hóa giúp rút ra những chi tiết quan trọng và xác định các nguyên tắc có thể áp dụng cho những bài toán hoặc tình huống khác. Khi áp dụng sự trừu tượng hóa, bạn có thể ghi chú hoặc vẽ sơ đồ để hiểu cách giải quyết bài toán. Trong ví dụ về bánh mì kẹp mứt, sự trừu tượng hóa là hình dung chiếc bánh mì kẹp sẽ trông như thế nào. Để áp dụng sự trừu tượng hóa trong trường hợp này, bạn sẽ tạo một mô hình hoặc vẽ hình minh họa diện mạo cuối cùng của chiếc bánh mì kẹp mứt sau khi hoàn thành. Việc này đơn giản hóa các chi tiết, giúp hình dung rõ hơn kết quả mong muốn. Có thể sử dụng các công cụ đơn giản như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"W\">chương trình Paint của Windows</span> để thực hiện việc này, như minh họa trong <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 2.5\">Hình 2.5</a>.",
+      "enClean": "Abstraction makes it possible to pull out the important details and identify principles that apply to other problems or situations. When applying abstraction, it may be useful to write down some notes or draw diagrams to help understand how to resolve the problem. In the jam sandwich example, abstraction means forming an idea of what the sandwich should look like. To apply abstraction here, you would create a model or draw a picture representing the final appearance of the jam sandwich once it is made. This simplifies the details, providing a clearer image of the desired outcome. Simple tools like the Windows Paint program can be used to do this, as shown in Figure 2.5.",
+      "viClean": "Sự trừu tượng hóa giúp rút ra những chi tiết quan trọng và xác định các nguyên tắc có thể áp dụng cho những bài toán hoặc tình huống khác. Khi áp dụng sự trừu tượng hóa, bạn có thể ghi chú hoặc vẽ sơ đồ để hiểu cách giải quyết bài toán. Trong ví dụ về bánh mì kẹp mứt, sự trừu tượng hóa là hình dung chiếc bánh mì kẹp sẽ trông như thế nào. Để áp dụng sự trừu tượng hóa trong trường hợp này, bạn sẽ tạo một mô hình hoặc vẽ hình minh họa diện mạo cuối cùng của chiếc bánh mì kẹp mứt sau khi hoàn thành. Việc này đơn giản hóa các chi tiết, giúp hình dung rõ hơn kết quả mong muốn. Có thể sử dụng các công cụ đơn giản như chương trình Paint của Windows để thực hiện việc này, như minh họa trong Hình 2.5."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-4.vi.webp",
+      "number": "2.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Ví dụ về sự trừu tượng hóa chiếc bánh mì kẹp mứt này minh họa sản phẩm cuối cùng cần trông như thế nào. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "This jam sandwich abstraction example illustrates what the final product should look like. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "In technology, data are represented at different levels of abstraction to simplify user interaction and manage complex operations efficiently. Users interact with a web application through a straightforward interface, like requesting help from a GenAI tool, without seeing the underlying complexity. This <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"G\">GenAI</span> prompt is then processed by the application’s logic, which validates and directs it appropriately, often invisibly to the user. Finally, at the back end, the prompt is processed and a GenAI-generated response is provided. Each layer of abstraction serves a separate role, making the entire process efficient for both the user and the system (<a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 2.6\">Figure 2.6</a>).",
+      "vi": "Trong công nghệ, dữ liệu được biểu diễn ở các mức độ trừu tượng hóa khác nhau nhằm đơn giản hóa tương tác với người dùng và quản lý hiệu quả các thao tác phức tạp. Người dùng tương tác với một ứng dụng web thông qua giao diện đơn giản, chẳng hạn như yêu cầu một công cụ GenAI trợ giúp, mà không nhìn thấy độ phức tạp bên dưới. Sau đó,<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"G\"></span> logic của ứng dụng tiếp nhận lời nhắc GenAI này, xác thực và định tuyến lời nhắc phù hợp, thường mà người dùng không nhận biết. Cuối cùng, ở phần phụ trợ, lời nhắc được xử lý và phản hồi do GenAI tạo ra được cung cấp. Mỗi tầng trừu tượng hóa đảm nhiệm một vai trò riêng, giúp toàn bộ quy trình hoạt động hiệu quả cho cả người dùng lẫn hệ thống (<a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 2.6\">Hình 2.6</a>).",
+      "enClean": "In technology, data are represented at different levels of abstraction to simplify user interaction and manage complex operations efficiently. Users interact with a web application through a straightforward interface, like requesting help from a GenAI tool, without seeing the underlying complexity. This GenAI prompt is then processed by the application’s logic, which validates and directs it appropriately, often invisibly to the user. Finally, at the back end, the prompt is processed and a GenAI-generated response is provided. Each layer of abstraction serves a separate role, making the entire process efficient for both the user and the system (Figure 2.6).",
+      "viClean": "Trong công nghệ, dữ liệu được biểu diễn ở các mức độ trừu tượng hóa khác nhau nhằm đơn giản hóa tương tác với người dùng và quản lý hiệu quả các thao tác phức tạp. Người dùng tương tác với một ứng dụng web thông qua giao diện đơn giản, chẳng hạn như yêu cầu một công cụ GenAI trợ giúp, mà không nhìn thấy độ phức tạp bên dưới. Sau đó, logic của ứng dụng tiếp nhận lời nhắc GenAI này, xác thực và định tuyến lời nhắc phù hợp, thường mà người dùng không nhận biết. Cuối cùng, ở phần phụ trợ, lời nhắc được xử lý và phản hồi do GenAI tạo ra được cung cấp. Mỗi tầng trừu tượng hóa đảm nhiệm một vai trò riêng, giúp toàn bộ quy trình hoạt động hiệu quả cho cả người dùng lẫn hệ thống (Hình 2.6)."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-5.vi.webp",
+      "number": "2.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khi sử dụng GenAI, người dùng tương tác với giao diện, trong khi ứng dụng xử lý lời nhắc qua các tầng trừu tượng hóa ở phần phụ trợ. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "When using GenAI, a user interacts with the interface while the application processes the prompt with layers of abstraction on the back end. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Algorithm",
+      "vi": "Thuật toán",
+      "enClean": "Algorithm",
+      "viClean": "Thuật toán"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "An algorithm is a sequence of steps/instructions that must be followed in a specific order to solve a problem. Algorithms make it possible to describe a solution to a problem by writing down the instructions that are required to solve the problem. Computer programs typically execute algorithms to perform certain tasks. In the jam sandwich example, the algorithm technique is about writing instructions that the robot can follow to make the jam sandwich. As you will learn in <a href=\"../chapter-3/3-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 3 Data Structures and Algorithms\" data-page-slug=\"3-introduction\" data-page-uuid=\"63481810-ce08-4652-b115-7424cb09029a\" data-page-fragment=\"\">Chapter 3 Data Structures and Algorithms</a>, algorithms are most commonly written as either pseudocode or a flowchart. An outline of the logic of algorithms using a combination of language and high-level programming concepts is called <span data-type=\"term\" id=\"term-00012\" group-by=\"p\">pseudocode</span>. Each step is shown in a clearly ordered, written structure. A <span data-type=\"term\" id=\"term-00013\" group-by=\"f\">flowchart</span> clearly shows the flow and direction of decisions in a visual way using a diagram. Either way is fine, and it is a matter of personal preference. Basic templates for the flowchart and pseudocode are in <a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 2.7\">Figure 2.7</a>.",
+      "vi": "Thuật toán là một chuỗi các bước hoặc lệnh cần được thực hiện theo một thứ tự cụ thể để giải quyết một bài toán. Thuật toán cho phép mô tả lời giải cho một bài toán bằng cách ghi lại các lệnh cần thiết để giải quyết bài toán đó. Các chương trình máy tính thường thực thi thuật toán để thực hiện những tác vụ nhất định. Trong ví dụ về bánh mì kẹp mứt, kỹ thuật thuật toán là viết các lệnh để robot có thể làm theo nhằm chuẩn bị bánh mì kẹp mứt. Như bạn sẽ tìm hiểu trong <a href=\"../chapter-3/3-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 3 Data Structures and Algorithms\" data-page-slug=\"3-introduction\" data-page-uuid=\"63481810-ce08-4652-b115-7424cb09029a\" data-page-fragment=\"\">Chương 3 Cấu trúc dữ liệu và thuật toán</a>, thuật toán thường được viết dưới dạng mã giả hoặc lưu đồ thuật toán. Bản phác thảo logic của thuật toán, sử dụng kết hợp ngôn ngữ thông thường và các khái niệm lập trình cấp cao, được gọi là <span data-type=\"term\" id=\"term-00012\" group-by=\"p\">mã giả</span>. Mỗi bước được trình bày theo một cấu trúc văn bản có thứ tự rõ ràng. <span data-type=\"term\" id=\"term-00013\" group-by=\"f\">Lưu đồ thuật toán</span> thể hiện rõ luồng và hướng của các quyết định bằng hình ảnh thông qua sơ đồ. Cách nào cũng phù hợp; lựa chọn tùy thuộc vào sở thích cá nhân. Các mẫu cơ bản cho lưu đồ thuật toán và mã giả được trình bày trong <a href=\"#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 2.7\">Hình 2.7</a>.",
+      "enClean": "An algorithm is a sequence of steps/instructions that must be followed in a specific order to solve a problem. Algorithms make it possible to describe a solution to a problem by writing down the instructions that are required to solve the problem. Computer programs typically execute algorithms to perform certain tasks. In the jam sandwich example, the algorithm technique is about writing instructions that the robot can follow to make the jam sandwich. As you will learn in Chapter 3 Data Structures and Algorithms, algorithms are most commonly written as either pseudocode or a flowchart. An outline of the logic of algorithms using a combination of language and high-level programming concepts is called pseudocode. Each step is shown in a clearly ordered, written structure. A flowchart clearly shows the flow and direction of decisions in a visual way using a diagram. Either way is fine, and it is a matter of personal preference. Basic templates for the flowchart and pseudocode are in Figure 2.7.",
+      "viClean": "Thuật toán là một chuỗi các bước hoặc lệnh cần được thực hiện theo một thứ tự cụ thể để giải quyết một bài toán. Thuật toán cho phép mô tả lời giải cho một bài toán bằng cách ghi lại các lệnh cần thiết để giải quyết bài toán đó. Các chương trình máy tính thường thực thi thuật toán để thực hiện những tác vụ nhất định. Trong ví dụ về bánh mì kẹp mứt, kỹ thuật thuật toán là viết các lệnh để robot có thể làm theo nhằm chuẩn bị bánh mì kẹp mứt. Như bạn sẽ tìm hiểu trong Chương 3 Cấu trúc dữ liệu và thuật toán, thuật toán thường được viết dưới dạng mã giả hoặc lưu đồ thuật toán. Bản phác thảo logic của thuật toán, sử dụng kết hợp ngôn ngữ thông thường và các khái niệm lập trình cấp cao, được gọi là mã giả. Mỗi bước được trình bày theo một cấu trúc văn bản có thứ tự rõ ràng. Lưu đồ thuật toán thể hiện rõ luồng và hướng của các quyết định bằng hình ảnh thông qua sơ đồ. Cách nào cũng phù hợp; lựa chọn tùy thuộc vào sở thích cá nhân. Các mẫu cơ bản cho lưu đồ thuật toán và mã giả được trình bày trong Hình 2.7."
+    },
+    {
+      "id": "fig-00006",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-6.vi.webp",
+      "number": "2.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Mã giả liệt kê từng bước, còn lưu đồ thuật toán phác họa trực quan quy trình ra quyết định. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "Pseudocode lists each step, while a flowchart visually outlines the process of decision-making. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "Writing algorithms requires practice. Not everyone likes butter in their jam sandwich. The robot needs a method of making sure it adds or does not add butter, depending on preferences. It is therefore necessary to account for the following steps in the pseudocode and flowchart:",
+      "vi": "Viết thuật toán đòi hỏi phải luyện tập. Không phải ai cũng thích phết bơ lên bánh mì kẹp mứt. Robot cần có cách xác định có nên phết bơ hay không, tùy theo sở thích. Vì vậy, cần đưa các bước sau vào mã giả và lưu đồ thuật toán:",
+      "enClean": "Writing algorithms requires practice. Not everyone likes butter in their jam sandwich. The robot needs a method of making sure it adds or does not add butter, depending on preferences. It is therefore necessary to account for the following steps in the pseudocode and flowchart:",
+      "viClean": "Viết thuật toán đòi hỏi phải luyện tập. Không phải ai cũng thích phết bơ lên bánh mì kẹp mứt. Robot cần có cách xác định có nên phết bơ hay không, tùy theo sở thích. Vì vậy, cần đưa các bước sau vào mã giả và lưu đồ thuật toán:"
+    },
+    {
+      "id": "list-00006",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00006\" class=\"reader-content-list\"> <li class=\"vn\">Hỏi xem có muốn phết bơ lên bánh mì hay không.</li> <li class=\"vn\">Nếu có, phết bơ lên bánh mì,</li> <li class=\"vn\">Nếu không, không dùng bơ.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00006\" class=\"reader-content-list\"> <li class=\"eng\">Ask whether there should be butter on the bread.</li> <li class=\"eng\">Either spread butter on the bread,</li> <li class=\"eng\">Or, do not use butter.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00006\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Ask whether there should be butter on the bread.</li><li class=\"vn sub-vi\">Hỏi xem có muốn phết bơ lên bánh mì hay không.</li> <li class=\"eng sub-en\">Either spread butter on the bread,</li><li class=\"vn sub-vi\">Nếu có, phết bơ lên bánh mì,</li> <li class=\"eng sub-en\">Or, do not use butter.</li><li class=\"vn sub-vi\">Nếu không, không dùng bơ.</li> </ol>",
+      "items": [
+        {
+          "en": "Ask whether there should be butter on the bread.",
+          "vi": "Hỏi xem có muốn phết bơ lên bánh mì hay không."
+        },
+        {
+          "en": "Either spread butter on the bread,",
+          "vi": "Nếu có, phết bơ lên bánh mì,"
+        },
+        {
+          "en": "Or, do not use butter.",
+          "vi": "Nếu không, không dùng bơ."
+        }
+      ]
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "These steps can be added as actions in the table previously shown and expressed as steps in the pseudocode using programming keywords such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"I\">INPUT</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"O\">OUTPUT</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"I\">IF</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"T\">THEN</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"E\">ELSE</span>, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"S\">START</span>. The corresponding instructions can then be converted into a flowchart using the symbols in <a href=\"#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 2.8\">Figure 2.8</a>.",
+      "vi": "Có thể thêm các bước này dưới dạng hành động vào bảng đã trình bày trước đó, đồng thời biểu diễn chúng thành các bước trong mã giả bằng những từ khóa lập trình như <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"I\">INPUT</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"O\">OUTPUT</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"I\">IF</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"T\">THEN</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"E\">ELSE</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"S\">START</span>. Sau đó, có thể chuyển các lệnh tương ứng thành lưu đồ thuật toán bằng cách sử dụng các ký hiệu trong <a href=\"#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 2.8\">Hình 2.8</a>.",
+      "enClean": "These steps can be added as actions in the table previously shown and expressed as steps in the pseudocode using programming keywords such as INPUT, OUTPUT, IF, THEN, ELSE, and START. The corresponding instructions can then be converted into a flowchart using the symbols in Figure 2.8.",
+      "viClean": "Có thể thêm các bước này dưới dạng hành động vào bảng đã trình bày trước đó, đồng thời biểu diễn chúng thành các bước trong mã giả bằng những từ khóa lập trình như INPUT, OUTPUT, IF, THEN, ELSE và START. Sau đó, có thể chuyển các lệnh tương ứng thành lưu đồ thuật toán bằng cách sử dụng các ký hiệu trong Hình 2.8."
+    },
+    {
+      "id": "fig-00007",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-7.vi.webp",
+      "number": "2.8",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Các ký hiệu được sử dụng trong lưu đồ thuật toán tương ứng với các lệnh của chúng. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The symbols used in a flowchart are associated with their instructions. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 5,
+      "en": "Algorithm Execution Model Patterns",
+      "vi": "Các mẫu mô hình thực thi thuật toán",
+      "enClean": "Algorithm Execution Model Patterns",
+      "viClean": "Các mẫu mô hình thực thi thuật toán"
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "Various patterns of execution models may be used to step through the instructions provided in an algorithm. So far, we have only considered the traditional sequential (i.e., step-by-step) execution model for algorithm instructions. However, it is also possible to leverage parallelism/concurrency and recursion as alternative models to drive the execution of algorithms’ instructions.",
+      "vi": "Có thể sử dụng nhiều mẫu mô hình thực thi khác nhau để lần lượt thực hiện các lệnh trong một thuật toán. Cho đến nay, chúng ta mới chỉ xét mô hình thực thi tuần tự truyền thống (tức là từng bước) đối với các lệnh của thuật toán. Tuy nhiên, cũng có thể tận dụng tính song song hoặc đồng thời và đệ quy làm các mô hình thay thế để điều khiển việc thực thi các lệnh của thuật toán.",
+      "enClean": "Various patterns of execution models may be used to step through the instructions provided in an algorithm. So far, we have only considered the traditional sequential (i.e., step-by-step) execution model for algorithm instructions. However, it is also possible to leverage parallelism/concurrency and recursion as alternative models to drive the execution of algorithms’ instructions.",
+      "viClean": "Có thể sử dụng nhiều mẫu mô hình thực thi khác nhau để lần lượt thực hiện các lệnh trong một thuật toán. Cho đến nay, chúng ta mới chỉ xét mô hình thực thi tuần tự truyền thống (tức là từng bước) đối với các lệnh của thuật toán. Tuy nhiên, cũng có thể tận dụng tính song song hoặc đồng thời và đệ quy làm các mô hình thay thế để điều khiển việc thực thi các lệnh của thuật toán."
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "Parallel/concurrent execution models are typically used to optimize algorithm execution efficiency. As an example, if you and a friend are buying tickets for a movie and there are three independent lines, you may opt for a parallel processing model of execution by having you and your friend join two separate lines to buy the tickets. In that case, you are guaranteed to be able to obtain the tickets quicker assuming one of the lines operating in parallel with the other ends up serving customers faster, which is most often the case. Note that executing the same algorithm simultaneously on a computer may not be possible if you only have one central processing unit (CPU) in your machine. In that case, you can simulate parallelism by having the operating system running on the machine execute the two algorithms concurrently as separate tasks while sharing the single processor resources. This approach is less efficient than true parallelism. More detail on the differences between concurrency and parallelism will be provided in <a href=\"../chapter-4/4-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages\" data-page-slug=\"4-introduction\" data-page-uuid=\"fdbf96bc-fbca-4605-b2b6-97356f00bb01\" data-page-fragment=\"\">Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages</a>.",
+      "vi": "Các mô hình thực thi song song hoặc đồng thời thường được sử dụng để tối ưu hóa hiệu quả thực thi thuật toán. Chẳng hạn, nếu bạn và một người bạn đi mua vé xem phim và có ba hàng chờ riêng biệt, hai bạn có thể chọn mô hình xử lý song song bằng cách xếp vào hai hàng khác nhau để mua vé. Trong trường hợp đó, hai bạn chắc chắn sẽ lấy được vé nhanh hơn, với giả định rằng trong hai hàng chạy song song, có một hàng phục vụ nhanh hơn hàng còn lại, điều thường xảy ra trên thực tế. Lưu ý rằng việc thực thi đồng thời cùng một thuật toán trên máy tính có thể không khả thi nếu máy chỉ có một bộ xử lý trung tâm (CPU). Khi đó, bạn có thể mô phỏng tính song song bằng cách để hệ điều hành trên máy thực thi đồng thời hai thuật toán dưới dạng các tác vụ riêng biệt, đồng thời chia sẻ tài nguyên của bộ xử lý duy nhất. Cách tiếp cận này kém hiệu quả hơn so với tính song song thực sự. Sự khác biệt giữa tính tương tranh và tính song song sẽ được trình bày chi tiết hơn trong <a href=\"../chapter-4/4-introduction.html\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages\" data-page-slug=\"4-introduction\" data-page-uuid=\"fdbf96bc-fbca-4605-b2b6-97356f00bb01\" data-page-fragment=\"\">Chương 4 Hiện thực hóa thuật toán bằng ngôn ngữ: Ngôn ngữ lập trình cấp thấp</a>.",
+      "enClean": "Parallel/concurrent execution models are typically used to optimize algorithm execution efficiency. As an example, if you and a friend are buying tickets for a movie and there are three independent lines, you may opt for a parallel processing model of execution by having you and your friend join two separate lines to buy the tickets. In that case, you are guaranteed to be able to obtain the tickets quicker assuming one of the lines operating in parallel with the other ends up serving customers faster, which is most often the case. Note that executing the same algorithm simultaneously on a computer may not be possible if you only have one central processing unit (CPU) in your machine. In that case, you can simulate parallelism by having the operating system running on the machine execute the two algorithms concurrently as separate tasks while sharing the single processor resources. This approach is less efficient than true parallelism. More detail on the differences between concurrency and parallelism will be provided in Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages.",
+      "viClean": "Các mô hình thực thi song song hoặc đồng thời thường được sử dụng để tối ưu hóa hiệu quả thực thi thuật toán. Chẳng hạn, nếu bạn và một người bạn đi mua vé xem phim và có ba hàng chờ riêng biệt, hai bạn có thể chọn mô hình xử lý song song bằng cách xếp vào hai hàng khác nhau để mua vé. Trong trường hợp đó, hai bạn chắc chắn sẽ lấy được vé nhanh hơn, với giả định rằng trong hai hàng chạy song song, có một hàng phục vụ nhanh hơn hàng còn lại, điều thường xảy ra trên thực tế. Lưu ý rằng việc thực thi đồng thời cùng một thuật toán trên máy tính có thể không khả thi nếu máy chỉ có một bộ xử lý trung tâm (CPU). Khi đó, bạn có thể mô phỏng tính song song bằng cách để hệ điều hành trên máy thực thi đồng thời hai thuật toán dưới dạng các tác vụ riêng biệt, đồng thời chia sẻ tài nguyên của bộ xử lý duy nhất. Cách tiếp cận này kém hiệu quả hơn so với tính song song thực sự. Sự khác biệt giữa tính tương tranh và tính song song sẽ được trình bày chi tiết hơn trong Chương 4 Hiện thực hóa thuật toán bằng ngôn ngữ: Ngôn ngữ lập trình cấp thấp."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Recursive models of execution provide another elegant and effective alternative to the traditional sequential model of execution. The problem-solving technique where a process calls itself in order to solve smaller instances of the same problem is called <span data-type=\"term\" id=\"term-00020\" group-by=\"r\">recursion</span>. It can be a powerful tool in programming because it allows for elegant solutions to complex problems by breaking them down into smaller, more manageable parts. By leveraging recursion, programmers can write concise and efficient code to solve a wide range of problems.",
+      "vi": "Các mô hình thực thi đệ quy là một phương án thay thế khác, vừa tinh tế vừa hiệu quả, cho mô hình thực thi tuần tự truyền thống. Kỹ thuật giải quyết bài toán trong đó một quy trình tự gọi chính nó để giải các trường hợp nhỏ hơn của cùng một bài toán được gọi là <span data-type=\"term\" id=\"term-00020\" group-by=\"r\">đệ quy</span>. Đây có thể là một công cụ mạnh mẽ trong lập trình, vì nó cho phép đưa ra các lời giải tinh tế cho những bài toán phức tạp bằng cách chia chúng thành các phần nhỏ hơn, dễ xử lý hơn. Nhờ tận dụng đệ quy, lập trình viên có thể viết mã ngắn gọn và hiệu quả để giải quyết nhiều loại bài toán.",
+      "enClean": "Recursive models of execution provide another elegant and effective alternative to the traditional sequential model of execution. The problem-solving technique where a process calls itself in order to solve smaller instances of the same problem is called recursion. It can be a powerful tool in programming because it allows for elegant solutions to complex problems by breaking them down into smaller, more manageable parts. By leveraging recursion, programmers can write concise and efficient code to solve a wide range of problems.",
+      "viClean": "Các mô hình thực thi đệ quy là một phương án thay thế khác, vừa tinh tế vừa hiệu quả, cho mô hình thực thi tuần tự truyền thống. Kỹ thuật giải quyết bài toán trong đó một quy trình tự gọi chính nó để giải các trường hợp nhỏ hơn của cùng một bài toán được gọi là đệ quy. Đây có thể là một công cụ mạnh mẽ trong lập trình, vì nó cho phép đưa ra các lời giải tinh tế cho những bài toán phức tạp bằng cách chia chúng thành các phần nhỏ hơn, dễ xử lý hơn. Nhờ tận dụng đệ quy, lập trình viên có thể viết mã ngắn gọn và hiệu quả để giải quyết nhiều loại bài toán."
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "One of the key advantages of recursion is its ability to handle complex tasks with minimal code. Instead of writing lengthy iterative loops to solve repetitive tasks, recursion allows programmers to define a process that calls itself with modified input parameters, effectively reducing the amount of code needed. However, it’s essential to be cautious when using recursion, as improper implementation can lead to stack overflow errors due to excessive process calls. Programmers should ensure that recursive processes have proper base cases to terminate the recursion and avoid infinite loops. Example:",
+      "vi": "Một trong những ưu điểm chính của đệ quy là khả năng xử lý các tác vụ phức tạp chỉ với lượng mã tối thiểu. Thay vì viết các vòng lặp dài dòng để giải quyết những tác vụ có tính lặp, đệ quy cho phép lập trình viên định nghĩa một quy trình tự gọi chính nó với các tham số đầu vào đã được điều chỉnh, qua đó giảm đáng kể lượng mã cần thiết. Tuy nhiên, cần thận trọng khi sử dụng đệ quy, vì cách triển khai không phù hợp có thể gây lỗi tràn ngăn xếp do gọi quy trình quá nhiều lần. Lập trình viên cần bảo đảm các quy trình đệ quy có trường hợp cơ sở phù hợp để kết thúc đệ quy và tránh vòng lặp vô hạn. Ví dụ:",
+      "enClean": "One of the key advantages of recursion is its ability to handle complex tasks with minimal code. Instead of writing lengthy iterative loops to solve repetitive tasks, recursion allows programmers to define a process that calls itself with modified input parameters, effectively reducing the amount of code needed. However, it’s essential to be cautious when using recursion, as improper implementation can lead to stack overflow errors due to excessive process calls. Programmers should ensure that recursive processes have proper base cases to terminate the recursion and avoid infinite loops. Example:",
+      "viClean": "Một trong những ưu điểm chính của đệ quy là khả năng xử lý các tác vụ phức tạp chỉ với lượng mã tối thiểu. Thay vì viết các vòng lặp dài dòng để giải quyết những tác vụ có tính lặp, đệ quy cho phép lập trình viên định nghĩa một quy trình tự gọi chính nó với các tham số đầu vào đã được điều chỉnh, qua đó giảm đáng kể lượng mã cần thiết. Tuy nhiên, cần thận trọng khi sử dụng đệ quy, vì cách triển khai không phù hợp có thể gây lỗi tràn ngăn xếp do gọi quy trình quá nhiều lần. Lập trình viên cần bảo đảm các quy trình đệ quy có trường hợp cơ sở phù hợp để kết thúc đệ quy và tránh vòng lặp vô hạn. Ví dụ:"
+    },
+    {
+      "id": "code-49",
+      "type": "paragraph",
+      "en": "<pre class=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;iostream&gt;</span></span>\n<span class=\"hljs-keyword\">using</span> <span class=\"hljs-keyword\">namespace</span> <span class=\"hljs-built_in\">std</span>;\n\n    \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">recursiveSum</span> <span class=\"hljs-params\">(<span class=\"hljs-keyword\">int</span> x)</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Base case</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">if</span> (x == <span class=\"hljs-number\">0</span>) {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n&nbsp;&nbsp;} <span class=\"hljs-keyword\">else</span> {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-comment\">// Recursive step</span>\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> x + recursiveSum (x - <span class=\"hljs-number\">1</span>);\n&nbsp;&nbsp;}\n}\n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-built_in\">cout</span> &lt;&lt; recursiveSum (<span class=\"hljs-number\">10</span>);\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Answer is 55</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}</pre>",
+      "vi": "<pre class=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;iostream&gt;</span></span>\n<span class=\"hljs-keyword\">using</span> <span class=\"hljs-keyword\">namespace</span> <span class=\"hljs-built_in\">std</span>;\n\n    \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">recursiveSum</span> <span class=\"hljs-params\">(<span class=\"hljs-keyword\">int</span> x)</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Base case</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">if</span> (x == <span class=\"hljs-number\">0</span>) {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n&nbsp;&nbsp;} <span class=\"hljs-keyword\">else</span> {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-comment\">// Recursive step</span>\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> x + recursiveSum (x - <span class=\"hljs-number\">1</span>);\n&nbsp;&nbsp;}\n}\n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-built_in\">cout</span> &lt;&lt; recursiveSum (<span class=\"hljs-number\">10</span>);\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Answer is 55</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}</pre>",
+      "enClean": "#include <iostream>\nusing namespace std;\n\n    \nint recursiveSum (int x) {\n  // Base case\n  if (x == 0) {\n    return 0;\n  } else {\n    // Recursive step\n    return x + recursiveSum (x - 1);\n  }\n}\nint main() {\n  cout << recursiveSum (10);\n  // Answer is 55\n  return 0;\n}",
+      "viClean": "#include <iostream>\nusing namespace std;\n\n    \nint recursiveSum (int x) {\n  // Base case\n  if (x == 0) {\n    return 0;\n  } else {\n    // Recursive step\n    return x + recursiveSum (x - 1);\n  }\n}\nint main() {\n  cout << recursiveSum (10);\n  // Answer is 55\n  return 0;\n}"
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "In this scenario, the process involves gradually adding values to the total variable as you iterate through a loop. However, a different approach involves leveraging computational thinking to deconstruct the problem, breaking it down into smaller subcomponents. This method tackles these subcomponents individually to address the overarching issue. When these smaller parts represent scaled-down versions of the original problem, recursion becomes a valuable tool.",
+      "vi": "Trong tình huống này, quy trình lần lượt cộng các giá trị vào biến tổng khi bạn duyệt qua một vòng lặp. Tuy nhiên, một cách tiếp cận khác là tận dụng tư duy tính toán để phân rã bài toán thành các thành phần nhỏ hơn. Phương pháp này xử lý riêng từng thành phần nhỏ nhằm giải quyết vấn đề tổng thể. Khi các phần nhỏ này là những phiên bản thu nhỏ của bài toán ban đầu, đệ quy trở thành một công cụ hữu ích.",
+      "enClean": "In this scenario, the process involves gradually adding values to the total variable as you iterate through a loop. However, a different approach involves leveraging computational thinking to deconstruct the problem, breaking it down into smaller subcomponents. This method tackles these subcomponents individually to address the overarching issue. When these smaller parts represent scaled-down versions of the original problem, recursion becomes a valuable tool.",
+      "viClean": "Trong tình huống này, quy trình lần lượt cộng các giá trị vào biến tổng khi bạn duyệt qua một vòng lặp. Tuy nhiên, một cách tiếp cận khác là tận dụng tư duy tính toán để phân rã bài toán thành các thành phần nhỏ hơn. Phương pháp này xử lý riêng từng thành phần nhỏ nhằm giải quyết vấn đề tổng thể. Khi các phần nhỏ này là những phiên bản thu nhỏ của bài toán ban đầu, đệ quy trở thành một công cụ hữu ích."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "In practical scenarios, recursion often manifests as a <span data-type=\"term\" id=\"term-00021\" group-by=\"f\">function</span>, which is a set of commands that can be repeatedly executed. It may accept an input and may return an output. The base case represents the function’s most straightforward operation for a given input. To effectively implement recursion, two primary steps must be followed: (a) identify the base case, and (b) outline the recursive steps. In the context of a recursive function, when <em data-effect=\"italics\">n</em> is 0, the cumulative sum from 0 to 0 is intuitively 0, representing the most fundamental subproblem of the main issue. Armed with this base case, you can commence crafting the initial part of the function.",
+      "vi": "Trong các tình huống thực tế, đệ quy thường được thể hiện dưới dạng một<span data-type=\"term\" id=\"term-00021\" group-by=\"f\"> hàm</span>, tức là một tập hợp các lệnh có thể được thực thi lặp lại. Hàm có thể nhận đầu vào và có thể trả về đầu ra. Trường hợp cơ sở biểu thị thao tác đơn giản nhất của hàm đối với một đầu vào nhất định. Để triển khai đệ quy hiệu quả, cần thực hiện hai bước chính: (a) xác định trường hợp cơ sở và (b) phác thảo các bước đệ quy. Trong ngữ cảnh của một hàm đệ quy, khi <em data-effect=\"italics\">n</em> bằng 0, tổng tích lũy từ 0 đến 0 hiển nhiên bằng 0, biểu thị bài toán con cơ bản nhất của bài toán chính. Với trường hợp cơ sở này, bạn có thể bắt đầu xây dựng phần đầu tiên của hàm.",
+      "enClean": "In practical scenarios, recursion often manifests as a function, which is a set of commands that can be repeatedly executed. It may accept an input and may return an output. The base case represents the function’s most straightforward operation for a given input. To effectively implement recursion, two primary steps must be followed: (a) identify the base case, and (b) outline the recursive steps. In the context of a recursive function, when n is 0, the cumulative sum from 0 to 0 is intuitively 0, representing the most fundamental subproblem of the main issue. Armed with this base case, you can commence crafting the initial part of the function.",
+      "viClean": "Trong các tình huống thực tế, đệ quy thường được thể hiện dưới dạng một hàm, tức là một tập hợp các lệnh có thể được thực thi lặp lại. Hàm có thể nhận đầu vào và có thể trả về đầu ra. Trường hợp cơ sở biểu thị thao tác đơn giản nhất của hàm đối với một đầu vào nhất định. Để triển khai đệ quy hiệu quả, cần thực hiện hai bước chính: (a) xác định trường hợp cơ sở và (b) phác thảo các bước đệ quy. Trong ngữ cảnh của một hàm đệ quy, khi n bằng 0, tổng tích lũy từ 0 đến 0 hiển nhiên bằng 0, biểu thị bài toán con cơ bản nhất của bài toán chính. Với trường hợp cơ sở này, bạn có thể bắt đầu xây dựng phần đầu tiên của hàm."
+    },
+    {
+      "id": "code-52",
+      "type": "paragraph",
+      "en": "<pre class=\"c\"><span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">recursiveSum</span> <span class=\"hljs-params\">(<span class=\"hljs-keyword\">int</span> x)</span>\n</span>{\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Base case</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">if</span> (x == <span class=\"hljs-number\">0</span>)\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}</pre>",
+      "vi": "<pre class=\"c\"><span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">recursiveSum</span> <span class=\"hljs-params\">(<span class=\"hljs-keyword\">int</span> x)</span>\n</span>{\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Base case</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">if</span> (x == <span class=\"hljs-number\">0</span>)\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}</pre>",
+      "enClean": "int recursiveSum (int x)\n{\n  // Base case\n  if (x == 0)\n    return 0;\n}",
+      "viClean": "int recursiveSum (int x)\n{\n  // Base case\n  if (x == 0)\n    return 0;\n}"
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "Recursion operates through a process of simplification, progressively reducing the value of <em data-effect=\"italics\">x</em> until it meets the base condition, where <em data-effect=\"italics\">x</em> equals 0. This technique presents an alternative method, offering a refined and effective algorithmic solution for the current problem:",
+      "vi": "Đệ quy hoạt động bằng cách đơn giản hóa bài toán, giảm dần giá trị của <em data-effect=\"italics\">x</em> cho đến khi đạt điều kiện cơ sở, tức là khi <em data-effect=\"italics\">x</em> bằng 0. Kỹ thuật này đưa ra một phương pháp thay thế, cung cấp lời giải dạng thuật toán tinh gọn và hiệu quả cho bài toán hiện tại:",
+      "enClean": "Recursion operates through a process of simplification, progressively reducing the value of x until it meets the base condition, where x equals 0. This technique presents an alternative method, offering a refined and effective algorithmic solution for the current problem:",
+      "viClean": "Đệ quy hoạt động bằng cách đơn giản hóa bài toán, giảm dần giá trị của x cho đến khi đạt điều kiện cơ sở, tức là khi x bằng 0. Kỹ thuật này đưa ra một phương pháp thay thế, cung cấp lời giải dạng thuật toán tinh gọn và hiệu quả cho bài toán hiện tại:"
+    },
+    {
+      "id": "code-54",
+      "type": "paragraph",
+      "en": "<pre class=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;iostream&gt;</span></span>\n<span class=\"hljs-keyword\">using</span> <span class=\"hljs-keyword\">namespace</span> <span class=\"hljs-built_in\">std</span>;\n\n    \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">recursiveSum</span> <span class=\"hljs-params\">(<span class=\"hljs-keyword\">int</span> x)</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Base case</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">if</span> (x == <span class=\"hljs-number\">0</span>) {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n&nbsp;&nbsp;}\n&nbsp;&nbsp;<span class=\"hljs-keyword\">else</span> {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-comment\">// Recursive step</span>\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> x + recursiveSum (x - <span class=\"hljs-number\">1</span>);\n&nbsp;&nbsp;}\n}\n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n<span class=\"hljs-built_in\">cout</span> &lt;&lt; recursiveSum(<span class=\"hljs-number\">10</span>); <span class=\"hljs-comment\">// Output will be the sum = 55.</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}</pre>",
+      "vi": "<pre class=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;iostream&gt;</span></span>\n<span class=\"hljs-keyword\">using</span> <span class=\"hljs-keyword\">namespace</span> <span class=\"hljs-built_in\">std</span>;\n\n    \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">recursiveSum</span> <span class=\"hljs-params\">(<span class=\"hljs-keyword\">int</span> x)</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-comment\">// Base case</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">if</span> (x == <span class=\"hljs-number\">0</span>) {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n&nbsp;&nbsp;}\n&nbsp;&nbsp;<span class=\"hljs-keyword\">else</span> {\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-comment\">// Recursive step</span>\n&nbsp;&nbsp;&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> x + recursiveSum (x - <span class=\"hljs-number\">1</span>);\n&nbsp;&nbsp;}\n}\n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n<span class=\"hljs-built_in\">cout</span> &lt;&lt; recursiveSum(<span class=\"hljs-number\">10</span>); <span class=\"hljs-comment\">// Output will be the sum = 55.</span>\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}</pre>",
+      "enClean": "#include <iostream>\nusing namespace std;\n\n    \nint recursiveSum (int x) {\n  // Base case\n  if (x == 0) {\n    return 0;\n  }\n  else {\n    // Recursive step\n    return x + recursiveSum (x - 1);\n  }\n}\nint main() {\ncout << recursiveSum(10); // Output will be the sum = 55.\n  return 0;\n}",
+      "viClean": "#include <iostream>\nusing namespace std;\n\n    \nint recursiveSum (int x) {\n  // Base case\n  if (x == 0) {\n    return 0;\n  }\n  else {\n    // Recursive step\n    return x + recursiveSum (x - 1);\n  }\n}\nint main() {\ncout << recursiveSum(10); // Output will be the sum = 55.\n  return 0;\n}"
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "While it looks like recursion amounts to calling the same function repeatedly, it is only partially true, and you should not think about it that way. What happens is much more than repeating the call of a function. It is more useful to think of it as a chain of deferred operations. These deferred operations are not visible in your code or your output—they are in memory. The program needs to hold them somehow, to be able to execute them at the end. In fact, if you had not specified the base case, the recursive process would never end. <a href=\"#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 2.9\">Figure 2.9</a> illustrates a flowchart for an iterative solution that adds <em data-effect=\"italics\">N</em> numbers.",
+      "vi": "Mặc dù có vẻ như đệ quy chỉ là việc gọi đi gọi lại cùng một hàm, điều đó chỉ đúng một phần và bạn không nên nghĩ về nó theo cách ấy. Quá trình diễn ra phức tạp hơn nhiều so với việc lặp lại lời gọi hàm. Cách hình dung hữu ích hơn là xem đây như một chuỗi thao tác được trì hoãn. Những thao tác được trì hoãn này không hiển thị trong mã hay đầu ra của bạn mà nằm trong bộ nhớ. Chương trình cần lưu giữ chúng theo một cách nào đó để có thể thực thi khi kết thúc. Trên thực tế, nếu không chỉ định trường hợp cơ sở, quy trình đệ quy sẽ không bao giờ kết thúc. <a href=\"#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 2.9\">Hình 2.9</a> minh họa lưu đồ thuật toán cho một lời giải lặp, trong đó cộng <em data-effect=\"italics\">N</em> số.",
+      "enClean": "While it looks like recursion amounts to calling the same function repeatedly, it is only partially true, and you should not think about it that way. What happens is much more than repeating the call of a function. It is more useful to think of it as a chain of deferred operations. These deferred operations are not visible in your code or your output—they are in memory. The program needs to hold them somehow, to be able to execute them at the end. In fact, if you had not specified the base case, the recursive process would never end. Figure 2.9 illustrates a flowchart for an iterative solution that adds N numbers.",
+      "viClean": "Mặc dù có vẻ như đệ quy chỉ là việc gọi đi gọi lại cùng một hàm, điều đó chỉ đúng một phần và bạn không nên nghĩ về nó theo cách ấy. Quá trình diễn ra phức tạp hơn nhiều so với việc lặp lại lời gọi hàm. Cách hình dung hữu ích hơn là xem đây như một chuỗi thao tác được trì hoãn. Những thao tác được trì hoãn này không hiển thị trong mã hay đầu ra của bạn mà nằm trong bộ nhớ. Chương trình cần lưu giữ chúng theo một cách nào đó để có thể thực thi khi kết thúc. Trên thực tế, nếu không chỉ định trường hợp cơ sở, quy trình đệ quy sẽ không bao giờ kết thúc. Hình 2.9 minh họa lưu đồ thuật toán cho một lời giải lặp, trong đó cộng N số."
+    },
+    {
+      "id": "fig-00008",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-2-1-8.vi.webp",
+      "number": "2.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Lưu đồ thuật toán biểu diễn một lời giải lặp để tính tổng N số. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "A flowchart represents an iterative solution for adding N numbers. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "note-00004",
+      "type": "callout",
+      "titleVi": "Các khái niệm trong thực tiễn",
+      "titleEn": "Concepts In Practice",
+      "subtitleVi": "Tư duy tính toán trong giải bài toán cờ vua",
+      "subtitleEn": "Computational Thinking for Chess Problem-Solving",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00033-vn\" class=\"vn\">Máy tính có thể giúp chúng ta giải quyết các bài toán. Tuy nhiên, trước khi có thể xử lý một bài toán, cần hiểu rõ bản thân bài toán và cách giải quyết nó. Tư duy tính toán vượt xa việc lập trình đơn thuần; nó không đồng nghĩa với tư duy theo lối nhị phân của máy tính, bởi về bản chất, máy tính không có khả năng tư duy. Lập trình là nghệ thuật lệnh máy tính thực hiện các hành động, còn tư duy tính toán giúp bạn xác định một cách tỉ mỉ những lệnh đó cần là gì. Chẳng hạn, hãy xét lối chơi chiến lược trong cờ vua. Để chơi cờ vua xuất sắc, người chơi cần:</p> <ul id=\"list-00007\"> <li class=\"vn\">Hiểu các nước đi đặc trưng và giá trị chiến lược của từng quân cờ, đồng thời nhận biết cách điều động mỗi quân để kiểm soát bàn cờ.</li> <li class=\"vn\">Hình dung bố cục bàn cờ, xác định các mối đe dọa và cơ hội tiềm tàng, đồng thời hoạch định các nước đi trước nhiều bước để giành được vị thế có lợi.</li> <li class=\"vn\">Nhận biết các mẫu hình từ những ván cờ trước, hiểu các chiến thuật và cách đối phó thường gặp, từ đó xây dựng một chiến lược vững chắc, linh hoạt.</li> </ul> <p id=\"para-00034-vn\" class=\"vn\">Khi xây dựng chiến lược chiến thắng, tư duy tính toán là khuôn khổ nền tảng:</p> <ul id=\"list-00008\"> <li class=\"vn\">Trò chơi phức tạp được chia thành các thành phần nhỏ hơn, dễ quản lý hơn (ví dụ: chức năng của từng quân cờ, trạng thái bàn cờ), đây là sự phân rã.</li> <li class=\"vn\">Sự chú ý tập trung vào các yếu tố then chốt ảnh hưởng đến kết quả ván cờ, chẳng hạn như vị trí của các quân cờ chủ chốt và xu hướng của đối thủ, còn các yếu tố ít quan trọng hơn được gạt sang một bên; đây là sự trừu tượng hóa.</li> <li class=\"vn\">Dựa trên kiến thức và kinh nghiệm trước đây trong những tình huống tương tự, ta xây dựng một cách tiếp cận từng bước để vượt qua trò chơi; đó là tư duy thuật toán.</li> </ul> <p id=\"para-00035-vn\" class=\"vn\">Nếu bạn muốn thử phát triển chương trình hoặc chiến lược chơi cờ vua của riêng mình, đây chính là những loại vấn đề bạn cần cân nhắc và giải quyết trước khi bắt tay vào lập trình.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00033\" class=\"eng\">Computers can be used to help us solve problems. However, before a problem can be tackled, the problem itself and how it could be solved need to be understood. Computational thinking transcends mere programming; it doesn’t equate to thinking in the binary fashion of computers, as they fundamentally lack the capacity for thought. Rather, while programming is the craft of instructing a computer on the actions to execute, computational thinking empowers you to meticulously determine what those instructions should be. Take, for instance, the strategic gameplay involved in chess. To excel in a chess match, a player must:</p> <ul id=\"list-00007\"> <li class=\"eng\">Understand the unique movements and strategic values of each piece, recognizing how each can be maneuvered to control the board.</li> <li class=\"eng\">Visualize the board’s layout, identifying potential threats and opportunities, and planning moves several steps ahead to secure an advantageous position.</li> <li class=\"eng\">Recognize patterns from previous games, understanding common tactics and counters, to formulate a robust, adaptable strategy.</li> </ul> <p id=\"para-00034\" class=\"eng\">In devising a winning strategy, computational thinking is the underpinning framework:</p> <ul id=\"list-00008\"> <li class=\"eng\">The complex game is dissected into smaller, more manageable components (e.g., the function of each chess piece, the state of the board)—this is decomposition.</li> <li class=\"eng\">Attention is concentrated on pivotal elements that influence the game’s outcome, such as the positioning of key pieces and the opponent’s tendencies, sidelining less critical factors—this is an abstraction.</li> <li class=\"eng\">Drawing from prior knowledge and experiences in similar scenarios, a step-by-step approach is developed to navigate through the game—this is algorithmic thinking.</li> </ul> <p id=\"para-00035\" class=\"eng\">Should you venture into developing your own chess program or strategy, these are precisely the types of considerations you would deliberate on and resolve before actual programming.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00033\" class=\"eng sub-en\">Computers can be used to help us solve problems. However, before a problem can be tackled, the problem itself and how it could be solved need to be understood. Computational thinking transcends mere programming; it doesn’t equate to thinking in the binary fashion of computers, as they fundamentally lack the capacity for thought. Rather, while programming is the craft of instructing a computer on the actions to execute, computational thinking empowers you to meticulously determine what those instructions should be. Take, for instance, the strategic gameplay involved in chess. To excel in a chess match, a player must:</p><p id=\"para-00033-vn\" class=\"vn sub-vi\">Máy tính có thể giúp chúng ta giải quyết các bài toán. Tuy nhiên, trước khi có thể xử lý một bài toán, cần hiểu rõ bản thân bài toán và cách giải quyết nó. Tư duy tính toán vượt xa việc lập trình đơn thuần; nó không đồng nghĩa với tư duy theo lối nhị phân của máy tính, bởi về bản chất, máy tính không có khả năng tư duy. Lập trình là nghệ thuật lệnh máy tính thực hiện các hành động, còn tư duy tính toán giúp bạn xác định một cách tỉ mỉ những lệnh đó cần là gì. Chẳng hạn, hãy xét lối chơi chiến lược trong cờ vua. Để chơi cờ vua xuất sắc, người chơi cần:</p> <ul id=\"list-00007\"> <li class=\"eng sub-en\">Understand the unique movements and strategic values of each piece, recognizing how each can be maneuvered to control the board.</li><li class=\"vn sub-vi\">Hiểu các nước đi đặc trưng và giá trị chiến lược của từng quân cờ, đồng thời nhận biết cách điều động mỗi quân để kiểm soát bàn cờ.</li> <li class=\"eng sub-en\">Visualize the board’s layout, identifying potential threats and opportunities, and planning moves several steps ahead to secure an advantageous position.</li><li class=\"vn sub-vi\">Hình dung bố cục bàn cờ, xác định các mối đe dọa và cơ hội tiềm tàng, đồng thời hoạch định các nước đi trước nhiều bước để giành được vị thế có lợi.</li> <li class=\"eng sub-en\">Recognize patterns from previous games, understanding common tactics and counters, to formulate a robust, adaptable strategy.</li><li class=\"vn sub-vi\">Nhận biết các mẫu hình từ những ván cờ trước, hiểu các chiến thuật và cách đối phó thường gặp, từ đó xây dựng một chiến lược vững chắc, linh hoạt.</li> </ul> <p id=\"para-00034\" class=\"eng sub-en\">In devising a winning strategy, computational thinking is the underpinning framework:</p><p id=\"para-00034-vn\" class=\"vn sub-vi\">Khi xây dựng chiến lược chiến thắng, tư duy tính toán là khuôn khổ nền tảng:</p> <ul id=\"list-00008\"> <li class=\"eng sub-en\">The complex game is dissected into smaller, more manageable components (e.g., the function of each chess piece, the state of the board)—this is decomposition.</li><li class=\"vn sub-vi\">Trò chơi phức tạp được chia thành các thành phần nhỏ hơn, dễ quản lý hơn (ví dụ: chức năng của từng quân cờ, trạng thái bàn cờ), đây là sự phân rã.</li> <li class=\"eng sub-en\">Attention is concentrated on pivotal elements that influence the game’s outcome, such as the positioning of key pieces and the opponent’s tendencies, sidelining less critical factors—this is an abstraction.</li><li class=\"vn sub-vi\">Sự chú ý tập trung vào các yếu tố then chốt ảnh hưởng đến kết quả ván cờ, chẳng hạn như vị trí của các quân cờ chủ chốt và xu hướng của đối thủ, còn các yếu tố ít quan trọng hơn được gạt sang một bên; đây là sự trừu tượng hóa.</li> <li class=\"eng sub-en\">Drawing from prior knowledge and experiences in similar scenarios, a step-by-step approach is developed to navigate through the game—this is algorithmic thinking.</li><li class=\"vn sub-vi\">Dựa trên kiến thức và kinh nghiệm trước đây trong những tình huống tương tự, ta xây dựng một cách tiếp cận từng bước để vượt qua trò chơi; đó là tư duy thuật toán.</li> </ul> <p id=\"para-00035\" class=\"eng sub-en\">Should you venture into developing your own chess program or strategy, these are precisely the types of considerations you would deliberate on and resolve before actual programming.</p><p id=\"para-00035-vn\" class=\"vn sub-vi\">Nếu bạn muốn thử phát triển chương trình hoặc chiến lược chơi cờ vua của riêng mình, đây chính là những loại vấn đề bạn cần cân nhắc và giải quyết trước khi bắt tay vào lập trình.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Computers can be used to help us solve problems. However, before a problem can be tackled, the problem itself and how it could be solved need to be understood. Computational thinking transcends mere programming; it doesn’t equate to thinking in the binary fashion of computers, as they fundamentally lack the capacity for thought. Rather, while programming is the craft of instructing a computer on the actions to execute, computational thinking empowers you to meticulously determine what those instructions should be. Take, for instance, the strategic gameplay involved in chess. To excel in a chess match, a player must:",
+          "vi": "Máy tính có thể giúp chúng ta giải quyết các bài toán. Tuy nhiên, trước khi có thể xử lý một bài toán, cần hiểu rõ bản thân bài toán và cách giải quyết nó. Tư duy tính toán vượt xa việc lập trình đơn thuần; nó không đồng nghĩa với tư duy theo lối nhị phân của máy tính, bởi về bản chất, máy tính không có khả năng tư duy. Lập trình là nghệ thuật lệnh máy tính thực hiện các hành động, còn tư duy tính toán giúp bạn xác định một cách tỉ mỉ những lệnh đó cần là gì. Chẳng hạn, hãy xét lối chơi chiến lược trong cờ vua. Để chơi cờ vua xuất sắc, người chơi cần:",
+          "enClean": "Computers can be used to help us solve problems. However, before a problem can be tackled, the problem itself and how it could be solved need to be understood. Computational thinking transcends mere programming; it doesn’t equate to thinking in the binary fashion of computers, as they fundamentally lack the capacity for thought. Rather, while programming is the craft of instructing a computer on the actions to execute, computational thinking empowers you to meticulously determine what those instructions should be. Take, for instance, the strategic gameplay involved in chess. To excel in a chess match, a player must:",
+          "viClean": "Máy tính có thể giúp chúng ta giải quyết các bài toán. Tuy nhiên, trước khi có thể xử lý một bài toán, cần hiểu rõ bản thân bài toán và cách giải quyết nó. Tư duy tính toán vượt xa việc lập trình đơn thuần; nó không đồng nghĩa với tư duy theo lối nhị phân của máy tính, bởi về bản chất, máy tính không có khả năng tư duy. Lập trình là nghệ thuật lệnh máy tính thực hiện các hành động, còn tư duy tính toán giúp bạn xác định một cách tỉ mỉ những lệnh đó cần là gì. Chẳng hạn, hãy xét lối chơi chiến lược trong cờ vua. Để chơi cờ vua xuất sắc, người chơi cần:"
+        },
+        {
+          "en": "In devising a winning strategy, computational thinking is the underpinning framework:",
+          "vi": "Khi xây dựng chiến lược chiến thắng, tư duy tính toán là khuôn khổ nền tảng:",
+          "enClean": "In devising a winning strategy, computational thinking is the underpinning framework:",
+          "viClean": "Khi xây dựng chiến lược chiến thắng, tư duy tính toán là khuôn khổ nền tảng:"
+        },
+        {
+          "en": "Should you venture into developing your own chess program or strategy, these are precisely the types of considerations you would deliberate on and resolve before actual programming.",
+          "vi": "Nếu bạn muốn thử phát triển chương trình hoặc chiến lược chơi cờ vua của riêng mình, đây chính là những loại vấn đề bạn cần cân nhắc và giải quyết trước khi bắt tay vào lập trình.",
+          "enClean": "Should you venture into developing your own chess program or strategy, these are precisely the types of considerations you would deliberate on and resolve before actual programming.",
+          "viClean": "Nếu bạn muốn thử phát triển chương trình hoặc chiến lược chơi cờ vua của riêng mình, đây chính là những loại vấn đề bạn cần cân nhắc và giải quyết trước khi bắt tay vào lập trình."
+        }
+      ],
+      "items": [
+        {
+          "en": "Understand the unique movements and strategic values of each piece, recognizing how each can be maneuvered to control the board.",
+          "vi": "Hiểu các nước đi đặc trưng và giá trị chiến lược của từng quân cờ, đồng thời nhận biết cách điều động mỗi quân để kiểm soát bàn cờ."
+        },
+        {
+          "en": "Visualize the board’s layout, identifying potential threats and opportunities, and planning moves several steps ahead to secure an advantageous position.",
+          "vi": "Hình dung bố cục bàn cờ, xác định các mối đe dọa và cơ hội tiềm tàng, đồng thời hoạch định các nước đi trước nhiều bước để giành được vị thế có lợi."
+        },
+        {
+          "en": "Recognize patterns from previous games, understanding common tactics and counters, to formulate a robust, adaptable strategy.",
+          "vi": "Nhận biết các mẫu hình từ những ván cờ trước, hiểu các chiến thuật và cách đối phó thường gặp, từ đó xây dựng một chiến lược vững chắc, linh hoạt."
+        },
+        {
+          "en": "The complex game is dissected into smaller, more manageable components (e.g., the function of each chess piece, the state of the board)—this is decomposition.",
+          "vi": "Trò chơi phức tạp được chia thành các thành phần nhỏ hơn, dễ quản lý hơn (ví dụ: chức năng của từng quân cờ, trạng thái bàn cờ), đây là sự phân rã."
+        },
+        {
+          "en": "Attention is concentrated on pivotal elements that influence the game’s outcome, such as the positioning of key pieces and the opponent’s tendencies, sidelining less critical factors—this is an abstraction.",
+          "vi": "Sự chú ý tập trung vào các yếu tố then chốt ảnh hưởng đến kết quả ván cờ, chẳng hạn như vị trí của các quân cờ chủ chốt và xu hướng của đối thủ, còn các yếu tố ít quan trọng hơn được gạt sang một bên; đây là sự trừu tượng hóa."
+        },
+        {
+          "en": "Drawing from prior knowledge and experiences in similar scenarios, a step-by-step approach is developed to navigate through the game—this is algorithmic thinking.",
+          "vi": "Dựa trên kiến thức và kinh nghiệm trước đây trong những tình huống tương tự, ta xây dựng một cách tiếp cận từng bước để vượt qua trò chơi; đó là tư duy thuật toán."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Testing and Debugging",
+      "vi": "Kiểm thử và gỡ lỗi",
+      "enClean": "Testing and Debugging",
+      "viClean": "Kiểm thử và gỡ lỗi"
+    },
+    {
+      "id": "para-00036",
+      "type": "paragraph",
+      "en": "Testing and debugging are techniques used to identify flaws in algorithms and defects in code to be able to correct them. Test cases rely on providing specific input data to check whether a software program functions correctly and meets its designed requirements. Test cases need to be identified to drive tests. If a test associated with a test case fails, debugging needs to be conducted to identify the source of the problem and correct it. In other words, debugging is about locating and fixing defects (i.e., bugs) in algorithms and processes to make them behave as expected. In programming, everyone makes mistakes, they are part of the learning process. The important thing is to identify the mistake and work out how to overcome it. There are those who feel that the deepest learning takes place when mistakes are made.",
+      "vi": "Kiểm thử và gỡ lỗi là những kỹ thuật được sử dụng để xác định các sai sót trong thuật toán và lỗi trong mã, từ đó có thể khắc phục chúng. Các trường hợp kiểm thử dựa trên việc cung cấp dữ liệu đầu vào cụ thể để kiểm tra xem chương trình phần mềm có hoạt động chính xác và đáp ứng các yêu cầu thiết kế hay không. Cần xác định các trường hợp kiểm thử để tiến hành kiểm thử. Nếu một phép kiểm thử gắn với một trường hợp kiểm thử thất bại, cần thực hiện gỡ lỗi để xác định nguyên nhân gây lỗi và khắc phục. Nói cách khác, gỡ lỗi là việc tìm và sửa các lỗi (tức là lỗi phần mềm) trong thuật toán và quy trình để chúng hoạt động như mong đợi. Trong lập trình, ai cũng mắc lỗi; đó là một phần của quá trình học tập. Điều quan trọng là nhận ra lỗi và tìm cách khắc phục. Một số người cho rằng việc học sâu sắc nhất diễn ra khi ta mắc lỗi.",
+      "enClean": "Testing and debugging are techniques used to identify flaws in algorithms and defects in code to be able to correct them. Test cases rely on providing specific input data to check whether a software program functions correctly and meets its designed requirements. Test cases need to be identified to drive tests. If a test associated with a test case fails, debugging needs to be conducted to identify the source of the problem and correct it. In other words, debugging is about locating and fixing defects (i.e., bugs) in algorithms and processes to make them behave as expected. In programming, everyone makes mistakes, they are part of the learning process. The important thing is to identify the mistake and work out how to overcome it. There are those who feel that the deepest learning takes place when mistakes are made.",
+      "viClean": "Kiểm thử và gỡ lỗi là những kỹ thuật được sử dụng để xác định các sai sót trong thuật toán và lỗi trong mã, từ đó có thể khắc phục chúng. Các trường hợp kiểm thử dựa trên việc cung cấp dữ liệu đầu vào cụ thể để kiểm tra xem chương trình phần mềm có hoạt động chính xác và đáp ứng các yêu cầu thiết kế hay không. Cần xác định các trường hợp kiểm thử để tiến hành kiểm thử. Nếu một phép kiểm thử gắn với một trường hợp kiểm thử thất bại, cần thực hiện gỡ lỗi để xác định nguyên nhân gây lỗi và khắc phục. Nói cách khác, gỡ lỗi là việc tìm và sửa các lỗi (tức là lỗi phần mềm) trong thuật toán và quy trình để chúng hoạt động như mong đợi. Trong lập trình, ai cũng mắc lỗi; đó là một phần của quá trình học tập. Điều quan trọng là nhận ra lỗi và tìm cách khắc phục. Một số người cho rằng việc học sâu sắc nhất diễn ra khi ta mắc lỗi."
+    },
+    {
+      "id": "para-00037",
+      "type": "paragraph",
+      "en": "In the jam sandwich algorithm, testing can be facilitated by taking turns to play the role of the programmer who gives instructions as well as the robot. If you are a programmer, your job is to read out the instructions and follow each step. You can choose to follow your pseudocode or your flowchart. Each instruction becomes a test case, and the test succeeds if the robot can follow every instruction exactly and successfully. In the alternative, you will need to debug the instruction to identify the source of the problem and correct it. <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 2.2\">Table 2.2</a> can be used to record problems encountered and improvements that need to be made.",
+      "vi": "Trong thuật toán làm bánh mì kẹp mứt, có thể hỗ trợ việc kiểm thử bằng cách luân phiên đóng vai người lập trình đưa ra lệnh và robot. Nếu là người lập trình, nhiệm vụ của bạn là đọc to các lệnh và thực hiện từng bước. Bạn có thể chọn làm theo mã giả hoặc lưu đồ thuật toán. Mỗi lệnh trở thành một trường hợp kiểm thử; phép kiểm thử thành công nếu robot có thể làm theo chính xác và hoàn tất mọi lệnh. Nếu không, bạn cần gỡ lỗi lệnh để xác định nguyên nhân gây lỗi và khắc phục. Có thể dùng <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 2.2\">Bảng 2.2</a> để ghi lại các vấn đề gặp phải và những cải tiến cần thực hiện.",
+      "enClean": "In the jam sandwich algorithm, testing can be facilitated by taking turns to play the role of the programmer who gives instructions as well as the robot. If you are a programmer, your job is to read out the instructions and follow each step. You can choose to follow your pseudocode or your flowchart. Each instruction becomes a test case, and the test succeeds if the robot can follow every instruction exactly and successfully. In the alternative, you will need to debug the instruction to identify the source of the problem and correct it. Table 2.2 can be used to record problems encountered and improvements that need to be made.",
+      "viClean": "Trong thuật toán làm bánh mì kẹp mứt, có thể hỗ trợ việc kiểm thử bằng cách luân phiên đóng vai người lập trình đưa ra lệnh và robot. Nếu là người lập trình, nhiệm vụ của bạn là đọc to các lệnh và thực hiện từng bước. Bạn có thể chọn làm theo mã giả hoặc lưu đồ thuật toán. Mỗi lệnh trở thành một trường hợp kiểm thử; phép kiểm thử thành công nếu robot có thể làm theo chính xác và hoàn tất mọi lệnh. Nếu không, bạn cần gỡ lỗi lệnh để xác định nguyên nhân gây lỗi và khắc phục. Có thể dùng Bảng 2.2 để ghi lại các vấn đề gặp phải và những cải tiến cần thực hiện."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "2.2",
+      "numberVi": "Bảng 2.2",
+      "numberEn": "Table 2.2",
+      "titleVi": "Bảng mẫu ghi lại các vấn đề trong quá trình kiểm thử và các cải tiến",
+      "titleEn": "Sample Table for Recording Test Problems and Improvements",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"table-00002\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Trường hợp kiểm thử</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Đầu vào</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Vấn đề gặp phải</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Kết quả dự kiến</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Kết quả quan sát được</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Cải tiến</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"vn\">Người phụ trách</th> </tr> </thead><tbody> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"justify\" class=\"vn\">1.</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"justify\" class=\"vn\">2.</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"vn\">&nbsp;</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"table-00002\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Test Case</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Input</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Problem</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Expected Outcomes</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Observed Outcomes</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Improvement</th> <th data-valign=\"top\" data-align=\"center\" scope=\"col\" class=\"eng\">Responsible User</th> </tr> </thead><tbody> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"justify\" class=\"eng\">1.</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> </tr> <tr valign=\"top\"> <td data-valign=\"top\" data-align=\"justify\" class=\"eng\">2.</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> <td data-valign=\"top\" data-align=\"left\" class=\"eng\">&nbsp;</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"table-00002\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr valign=\"top\" class=\"header-row\"> <th><div class=\"th-vi\">Trường hợp kiểm thử</div><div class=\"th-en\">Test Case</div></th> <th><div class=\"th-vi\">Đầu vào</div><div class=\"th-en\">Input</div></th> <th><div class=\"th-vi\">Vấn đề gặp phải</div><div class=\"th-en\">Problem</div></th> <th><div class=\"th-vi\">Kết quả dự kiến</div><div class=\"th-en\">Expected Outcomes</div></th> <th><div class=\"th-vi\">Kết quả quan sát được</div><div class=\"th-en\">Observed Outcomes</div></th> <th><div class=\"th-vi\">Cải tiến</div><div class=\"th-en\">Improvement</div></th> <th><div class=\"th-vi\">Người phụ trách</div><div class=\"th-en\">Responsible User</div></th> </tr> </thead><tbody> <tr valign=\"top\"> <td><div class=\"cell-vi\">1.</div><div class=\"cell-en\">1.</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> </tr> <tr valign=\"top\"> <td><div class=\"cell-vi\">2.</div><div class=\"cell-en\">2.</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Test Case",
+          "vi": "Trường hợp kiểm thử",
+          "enHtml": "Test Case",
+          "viHtml": "Trường hợp kiểm thử"
+        },
+        {
+          "en": "Input",
+          "vi": "Đầu vào",
+          "enHtml": "Input",
+          "viHtml": "Đầu vào"
+        },
+        {
+          "en": "Problem",
+          "vi": "Vấn đề gặp phải",
+          "enHtml": "Problem",
+          "viHtml": "Vấn đề gặp phải"
+        },
+        {
+          "en": "Expected Outcomes",
+          "vi": "Kết quả dự kiến",
+          "enHtml": "Expected Outcomes",
+          "viHtml": "Kết quả dự kiến"
+        },
+        {
+          "en": "Observed Outcomes",
+          "vi": "Kết quả quan sát được",
+          "enHtml": "Observed Outcomes",
+          "viHtml": "Kết quả quan sát được"
+        },
+        {
+          "en": "Improvement",
+          "vi": "Cải tiến",
+          "enHtml": "Improvement",
+          "viHtml": "Cải tiến"
+        },
+        {
+          "en": "Responsible User",
+          "vi": "Người phụ trách",
+          "enHtml": "Responsible User",
+          "viHtml": "Người phụ trách"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1.",
+            "vi": "1.",
+            "enHtml": "1.",
+            "viHtml": "1."
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          }
+        ],
+        [
+          {
+            "en": "2.",
+            "vi": "2.",
+            "enHtml": "2.",
+            "viHtml": "2."
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "note-00005",
+      "type": "callout",
+      "titleVi": "Điểm nhấn trong ngành",
+      "titleEn": "Industry Spotlight",
+      "subtitleVi": "Giải trình tự DNA",
+      "subtitleEn": "DNA Sequencing",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00038-vn\" class=\"vn\">Tư duy tính toán có vai trò quan trọng trong mọi ngành công nghiệp hiện nay. Trong giải trình tự DNA, tư duy tính toán giúp quản lý lượng dữ liệu khổng lồ và phức tạp. Quá trình này bắt đầu bằng việc chia chuỗi DNA dài thành các đoạn nhỏ hơn. Tiếp đó, người ta xác định các mẫu hình hoặc trình tự trong những đoạn này, vốn có thể cho biết thông tin di truyền, chẳng hạn như sự hiện diện của một số gen nhất định. Trọng tâm là những phần liên quan nhất của trình tự; dữ liệu không cần thiết được loại bỏ để tập trung vào các vùng di truyền có khả năng quan trọng. Cuối cùng, các thuật toán được tinh chỉnh xử lý và tái tạo trình tự ban đầu nhằm xác định các biến thể di truyền. Cách tiếp cận này được sử dụng để xử lý hiệu quả các tập dữ liệu khổng lồ trong giải trình tự DNA và rút ra những hiểu biết có ý nghĩa. Các thành phần của tư duy tính toán (CT) có thể được nhận diện và làm nổi bật trong quá trình giải trình tự DNA, một nhiệm vụ phức tạp trong lĩnh vực hệ gen học:</p> <ul id=\"list-00009\"> <li class=\"vn\">Sự phân rã: Chia quy trình giải trình tự DNA thành các bước cụ thể, chẳng hạn như thu thập mẫu và tách chiết DNA.</li> <li class=\"vn\">Nhận dạng mẫu: Xác định những điểm tương đồng trong các trình tự DNA có thể cho biết đặc điểm di truyền hoặc bất thường.</li> <li class=\"vn\">Sự trừu tượng hóa: Tập trung vào những phần thiết yếu của thông tin di truyền có liên quan đến nghiên cứu đang thực hiện.</li> <li class=\"vn\">Thuật toán: Tạo các quy trình từng bước cho từng phần của quy trình giải trình tự.</li> <li class=\"vn\">Tư duy logic: Xác định các phương pháp giải trình tự chính xác nhất dựa trên loại mẫu và độ sâu phân tích trình tự cần thiết.</li> <li class=\"vn\">Đánh giá: Đánh giá chất lượng và độ chính xác của dữ liệu giải trình tự thu được.</li> <li class=\"vn\">Gỡ lỗi: Xác định các vấn đề có thể phát sinh trong quá trình giải trình tự.</li> </ul> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00038\" class=\"eng\">Computational thinking is important in every industry today. In DNA sequencing, computational thinking helps manage the massive and complex data involved. It starts by breaking the large DNA sequence into smaller pieces. Then, it involves identifying patterns or sequences within these pieces, which might indicate genetic information like the presence of certain genes. The focus is on the most relevant parts of the sequence, discarding unnecessary data to concentrate on potentially significant genetic regions. Finally, refined algorithms process and reconstruct the original sequence to identify genetic variations. This approach is used for efficiently handling massive datasets in DNA sequencing and extracting meaningful insights. The parts of computational thinking (CT) can be identified and highlighted in the process of DNA sequencing, a complex task within the field of genomics:</p> <ul id=\"list-00009\"> <li class=\"eng\">Decomposition: Break down the DNA sequencing process into specific steps such as sample collection and DNA extraction.</li> <li class=\"eng\">Pattern recognition: Identify similarities in DNA sequences that could indicate genetic traits or anomalies.</li> <li class=\"eng\">Abstraction: Focus on the essential parts of the genetic information that are relevant for the study at hand.</li> <li class=\"eng\">Algorithms: Create step-by-step protocols for each part of the sequencing process.</li> <li class=\"eng\">Logical thinking: Determine the most accurate methods for sequencing based on the type of sample and the required depth of sequence analysis.</li> <li class=\"eng\">Evaluation: Assess the quality and accuracy of the sequencing data obtained.</li> <li class=\"eng\">Debugging: Identify issues that may arise during the sequencing process.</li> </ul> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00038\" class=\"eng sub-en\">Computational thinking is important in every industry today. In DNA sequencing, computational thinking helps manage the massive and complex data involved. It starts by breaking the large DNA sequence into smaller pieces. Then, it involves identifying patterns or sequences within these pieces, which might indicate genetic information like the presence of certain genes. The focus is on the most relevant parts of the sequence, discarding unnecessary data to concentrate on potentially significant genetic regions. Finally, refined algorithms process and reconstruct the original sequence to identify genetic variations. This approach is used for efficiently handling massive datasets in DNA sequencing and extracting meaningful insights. The parts of computational thinking (CT) can be identified and highlighted in the process of DNA sequencing, a complex task within the field of genomics:</p><p id=\"para-00038-vn\" class=\"vn sub-vi\">Tư duy tính toán có vai trò quan trọng trong mọi ngành công nghiệp hiện nay. Trong giải trình tự DNA, tư duy tính toán giúp quản lý lượng dữ liệu khổng lồ và phức tạp. Quá trình này bắt đầu bằng việc chia chuỗi DNA dài thành các đoạn nhỏ hơn. Tiếp đó, người ta xác định các mẫu hình hoặc trình tự trong những đoạn này, vốn có thể cho biết thông tin di truyền, chẳng hạn như sự hiện diện của một số gen nhất định. Trọng tâm là những phần liên quan nhất của trình tự; dữ liệu không cần thiết được loại bỏ để tập trung vào các vùng di truyền có khả năng quan trọng. Cuối cùng, các thuật toán được tinh chỉnh xử lý và tái tạo trình tự ban đầu nhằm xác định các biến thể di truyền. Cách tiếp cận này được sử dụng để xử lý hiệu quả các tập dữ liệu khổng lồ trong giải trình tự DNA và rút ra những hiểu biết có ý nghĩa. Các thành phần của tư duy tính toán (CT) có thể được nhận diện và làm nổi bật trong quá trình giải trình tự DNA, một nhiệm vụ phức tạp trong lĩnh vực hệ gen học:</p> <ul id=\"list-00009\"> <li class=\"eng sub-en\">Decomposition: Break down the DNA sequencing process into specific steps such as sample collection and DNA extraction.</li><li class=\"vn sub-vi\">Sự phân rã: Chia quy trình giải trình tự DNA thành các bước cụ thể, chẳng hạn như thu thập mẫu và tách chiết DNA.</li> <li class=\"eng sub-en\">Pattern recognition: Identify similarities in DNA sequences that could indicate genetic traits or anomalies.</li><li class=\"vn sub-vi\">Nhận dạng mẫu: Xác định những điểm tương đồng trong các trình tự DNA có thể cho biết đặc điểm di truyền hoặc bất thường.</li> <li class=\"eng sub-en\">Abstraction: Focus on the essential parts of the genetic information that are relevant for the study at hand.</li><li class=\"vn sub-vi\">Sự trừu tượng hóa: Tập trung vào những phần thiết yếu của thông tin di truyền có liên quan đến nghiên cứu đang thực hiện.</li> <li class=\"eng sub-en\">Algorithms: Create step-by-step protocols for each part of the sequencing process.</li><li class=\"vn sub-vi\">Thuật toán: Tạo các quy trình từng bước cho từng phần của quy trình giải trình tự.</li> <li class=\"eng sub-en\">Logical thinking: Determine the most accurate methods for sequencing based on the type of sample and the required depth of sequence analysis.</li><li class=\"vn sub-vi\">Tư duy logic: Xác định các phương pháp giải trình tự chính xác nhất dựa trên loại mẫu và độ sâu phân tích trình tự cần thiết.</li> <li class=\"eng sub-en\">Evaluation: Assess the quality and accuracy of the sequencing data obtained.</li><li class=\"vn sub-vi\">Đánh giá: Đánh giá chất lượng và độ chính xác của dữ liệu giải trình tự thu được.</li> <li class=\"eng sub-en\">Debugging: Identify issues that may arise during the sequencing process.</li><li class=\"vn sub-vi\">Gỡ lỗi: Xác định các vấn đề có thể phát sinh trong quá trình giải trình tự.</li> </ul> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Computational thinking is important in every industry today. In DNA sequencing, computational thinking helps manage the massive and complex data involved. It starts by breaking the large DNA sequence into smaller pieces. Then, it involves identifying patterns or sequences within these pieces, which might indicate genetic information like the presence of certain genes. The focus is on the most relevant parts of the sequence, discarding unnecessary data to concentrate on potentially significant genetic regions. Finally, refined algorithms process and reconstruct the original sequence to identify genetic variations. This approach is used for efficiently handling massive datasets in DNA sequencing and extracting meaningful insights. The parts of computational thinking (CT) can be identified and highlighted in the process of DNA sequencing, a complex task within the field of genomics:",
+          "vi": "Tư duy tính toán có vai trò quan trọng trong mọi ngành công nghiệp hiện nay. Trong giải trình tự DNA, tư duy tính toán giúp quản lý lượng dữ liệu khổng lồ và phức tạp. Quá trình này bắt đầu bằng việc chia chuỗi DNA dài thành các đoạn nhỏ hơn. Tiếp đó, người ta xác định các mẫu hình hoặc trình tự trong những đoạn này, vốn có thể cho biết thông tin di truyền, chẳng hạn như sự hiện diện của một số gen nhất định. Trọng tâm là những phần liên quan nhất của trình tự; dữ liệu không cần thiết được loại bỏ để tập trung vào các vùng di truyền có khả năng quan trọng. Cuối cùng, các thuật toán được tinh chỉnh xử lý và tái tạo trình tự ban đầu nhằm xác định các biến thể di truyền. Cách tiếp cận này được sử dụng để xử lý hiệu quả các tập dữ liệu khổng lồ trong giải trình tự DNA và rút ra những hiểu biết có ý nghĩa. Các thành phần của tư duy tính toán (CT) có thể được nhận diện và làm nổi bật trong quá trình giải trình tự DNA, một nhiệm vụ phức tạp trong lĩnh vực hệ gen học:",
+          "enClean": "Computational thinking is important in every industry today. In DNA sequencing, computational thinking helps manage the massive and complex data involved. It starts by breaking the large DNA sequence into smaller pieces. Then, it involves identifying patterns or sequences within these pieces, which might indicate genetic information like the presence of certain genes. The focus is on the most relevant parts of the sequence, discarding unnecessary data to concentrate on potentially significant genetic regions. Finally, refined algorithms process and reconstruct the original sequence to identify genetic variations. This approach is used for efficiently handling massive datasets in DNA sequencing and extracting meaningful insights. The parts of computational thinking (CT) can be identified and highlighted in the process of DNA sequencing, a complex task within the field of genomics:",
+          "viClean": "Tư duy tính toán có vai trò quan trọng trong mọi ngành công nghiệp hiện nay. Trong giải trình tự DNA, tư duy tính toán giúp quản lý lượng dữ liệu khổng lồ và phức tạp. Quá trình này bắt đầu bằng việc chia chuỗi DNA dài thành các đoạn nhỏ hơn. Tiếp đó, người ta xác định các mẫu hình hoặc trình tự trong những đoạn này, vốn có thể cho biết thông tin di truyền, chẳng hạn như sự hiện diện của một số gen nhất định. Trọng tâm là những phần liên quan nhất của trình tự; dữ liệu không cần thiết được loại bỏ để tập trung vào các vùng di truyền có khả năng quan trọng. Cuối cùng, các thuật toán được tinh chỉnh xử lý và tái tạo trình tự ban đầu nhằm xác định các biến thể di truyền. Cách tiếp cận này được sử dụng để xử lý hiệu quả các tập dữ liệu khổng lồ trong giải trình tự DNA và rút ra những hiểu biết có ý nghĩa. Các thành phần của tư duy tính toán (CT) có thể được nhận diện và làm nổi bật trong quá trình giải trình tự DNA, một nhiệm vụ phức tạp trong lĩnh vực hệ gen học:"
+        }
+      ],
+      "items": [
+        {
+          "en": "Decomposition: Break down the DNA sequencing process into specific steps such as sample collection and DNA extraction.",
+          "vi": "Sự phân rã: Chia quy trình giải trình tự DNA thành các bước cụ thể, chẳng hạn như thu thập mẫu và tách chiết DNA."
+        },
+        {
+          "en": "Pattern recognition: Identify similarities in DNA sequences that could indicate genetic traits or anomalies.",
+          "vi": "Nhận dạng mẫu: Xác định những điểm tương đồng trong các trình tự DNA có thể cho biết đặc điểm di truyền hoặc bất thường."
+        },
+        {
+          "en": "Abstraction: Focus on the essential parts of the genetic information that are relevant for the study at hand.",
+          "vi": "Sự trừu tượng hóa: Tập trung vào những phần thiết yếu của thông tin di truyền có liên quan đến nghiên cứu đang thực hiện."
+        },
+        {
+          "en": "Algorithms: Create step-by-step protocols for each part of the sequencing process.",
+          "vi": "Thuật toán: Tạo các quy trình từng bước cho từng phần của quy trình giải trình tự."
+        },
+        {
+          "en": "Logical thinking: Determine the most accurate methods for sequencing based on the type of sample and the required depth of sequence analysis.",
+          "vi": "Tư duy logic: Xác định các phương pháp giải trình tự chính xác nhất dựa trên loại mẫu và độ sâu phân tích trình tự cần thiết."
+        },
+        {
+          "en": "Evaluation: Assess the quality and accuracy of the sequencing data obtained.",
+          "vi": "Đánh giá: Đánh giá chất lượng và độ chính xác của dữ liệu giải trình tự thu được."
+        },
+        {
+          "en": "Debugging: Identify issues that may arise during the sequencing process.",
+          "vi": "Gỡ lỗi: Xác định các vấn đề có thể phát sinh trong quá trình giải trình tự."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Practical Computational Thinking Examples",
+      "vi": "Các ví dụ thực tiễn về tư duy tính toán",
+      "enClean": "Practical Computational Thinking Examples",
+      "viClean": "Các ví dụ thực tiễn về tư duy tính toán"
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "Here are different real-life scenarios of practical applications of computational thinking with suggested solution approaches to provide problem-solving and decision-making:",
+      "vi": "Dưới đây là một số tình huống thực tế về ứng dụng tư duy tính toán, kèm theo các phương pháp giải quyết được đề xuất nhằm hỗ trợ giải quyết bài toán và ra quyết định:",
+      "enClean": "Here are different real-life scenarios of practical applications of computational thinking with suggested solution approaches to provide problem-solving and decision-making:",
+      "viClean": "Dưới đây là một số tình huống thực tế về ứng dụng tư duy tính toán, kèm theo các phương pháp giải quyết được đề xuất nhằm hỗ trợ giải quyết bài toán và ra quyết định:"
+    },
+    {
+      "id": "list-00010",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00010\" class=\"reader-content-list\"> <li class=\"vn\">Tổ chức chương trình tái chế của thành phố để tối đa hóa hiệu quả. Làm thế nào để bảo đảm các tuyến đường và thời gian thu gom hiệu quả nhất?</li> <li class=\"vn\">Giải pháp: Sử dụng thuật toán tối ưu hóa tuyến đường để phân tích và lập kế hoạch các lộ trình hiệu quả nhất cho xe tải thu gom, có xét đến những yếu tố như khoảng cách và tình hình giao thông.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00010\" class=\"reader-content-list\"> <li class=\"eng\">Organizing a city’s recycling program to maximize efficiency. How can you ensure the most effective collection routes and times?</li> <li class=\"eng\">Solution: Use a route optimization algorithm to analyze and plan the most efficient paths for collection trucks, considering factors like distance and traffic patterns.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00010\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Organizing a city’s recycling program to maximize efficiency. How can you ensure the most effective collection routes and times?</li><li class=\"vn sub-vi\">Tổ chức chương trình tái chế của thành phố để tối đa hóa hiệu quả. Làm thế nào để bảo đảm các tuyến đường và thời gian thu gom hiệu quả nhất?</li> <li class=\"eng sub-en\">Solution: Use a route optimization algorithm to analyze and plan the most efficient paths for collection trucks, considering factors like distance and traffic patterns.</li><li class=\"vn sub-vi\">Giải pháp: Sử dụng thuật toán tối ưu hóa tuyến đường để phân tích và lập kế hoạch các lộ trình hiệu quả nhất cho xe tải thu gom, có xét đến những yếu tố như khoảng cách và tình hình giao thông.</li> </ul>",
+      "items": [
+        {
+          "en": "Organizing a city’s recycling program to maximize efficiency. How can you ensure the most effective collection routes and times?",
+          "vi": "Tổ chức chương trình tái chế của thành phố để tối đa hóa hiệu quả. Làm thế nào để bảo đảm các tuyến đường và thời gian thu gom hiệu quả nhất?"
+        },
+        {
+          "en": "Solution: Use a route optimization algorithm to analyze and plan the most efficient paths for collection trucks, considering factors like distance and traffic patterns.",
+          "vi": "Giải pháp: Sử dụng thuật toán tối ưu hóa tuyến đường để phân tích và lập kế hoạch các lộ trình hiệu quả nhất cho xe tải thu gom, có xét đến những yếu tố như khoảng cách và tình hình giao thông."
+        }
+      ]
+    },
+    {
+      "id": "list-00013",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00013\" class=\"reader-content-list\"> <li class=\"vn\">Lập kế hoạch bố trí vườn cộng đồng nhằm tối ưu hóa không gian và mức độ tiếp xúc với ánh sáng mặt trời cho các loại cây khác nhau. Bạn quyết định trồng từng loại rau hoặc hoa ở đâu bằng cách nào?</li> <li class=\"vn\">Giải pháp: Sử dụng thuật toán mô phỏng để mô hình hóa quy luật chiếu sáng mặt trời, tốc độ sinh trưởng của cây và nhu cầu không gian để thiết kế bố cục khu vườn, tối đa hóa không gian và sức khỏe của cây.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00013\" class=\"reader-content-list\"> <li class=\"eng\">Planning the layout of a community garden to optimize space and sunlight exposure for different plant types. How do you decide where to plant each type of vegetable or flower?</li> <li class=\"eng\">Solution: Employ a simulation algorithm that models sunlight patterns, plant growth rates, and space requirements to design a garden layout that maximizes space and plant health.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00013\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Planning the layout of a community garden to optimize space and sunlight exposure for different plant types. How do you decide where to plant each type of vegetable or flower?</li><li class=\"vn sub-vi\">Lập kế hoạch bố trí vườn cộng đồng nhằm tối ưu hóa không gian và mức độ tiếp xúc với ánh sáng mặt trời cho các loại cây khác nhau. Bạn quyết định trồng từng loại rau hoặc hoa ở đâu bằng cách nào?</li> <li class=\"eng sub-en\">Solution: Employ a simulation algorithm that models sunlight patterns, plant growth rates, and space requirements to design a garden layout that maximizes space and plant health.</li><li class=\"vn sub-vi\">Giải pháp: Sử dụng thuật toán mô phỏng để mô hình hóa quy luật chiếu sáng mặt trời, tốc độ sinh trưởng của cây và nhu cầu không gian để thiết kế bố cục khu vườn, tối đa hóa không gian và sức khỏe của cây.</li> </ul>",
+      "items": [
+        {
+          "en": "Planning the layout of a community garden to optimize space and sunlight exposure for different plant types. How do you decide where to plant each type of vegetable or flower?",
+          "vi": "Lập kế hoạch bố trí vườn cộng đồng nhằm tối ưu hóa không gian và mức độ tiếp xúc với ánh sáng mặt trời cho các loại cây khác nhau. Bạn quyết định trồng từng loại rau hoặc hoa ở đâu bằng cách nào?"
+        },
+        {
+          "en": "Solution: Employ a simulation algorithm that models sunlight patterns, plant growth rates, and space requirements to design a garden layout that maximizes space and plant health.",
+          "vi": "Giải pháp: Sử dụng thuật toán mô phỏng để mô hình hóa quy luật chiếu sáng mặt trời, tốc độ sinh trưởng của cây và nhu cầu không gian để thiết kế bố cục khu vườn, tối đa hóa không gian và sức khỏe của cây."
+        }
+      ]
+    },
+    {
+      "id": "list-00014",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00014\" class=\"reader-content-list\"> <li class=\"vn\">Lập lịch cho một lễ hội âm nhạc nhiều sân khấu nhằm giảm thiểu sự trùng lặp và bảo đảm khán giả di chuyển thuận lợi. Bạn sắp xếp các buổi biểu diễn trên những sân khấu khác nhau như thế nào?</li> <li class=\"vn\">Giải pháp: Triển khai thuật toán lập lịch có xét đến sở thích của khán giả, lịch trình của nghệ sĩ và điều kiện tổ chức tại các sân khấu để tạo thời gian biểu giúp tối đa hóa mức độ hài lòng của người tham dự và giảm thiểu xung đột.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00014\" class=\"reader-content-list\"> <li class=\"eng\">Creating a schedule for a multistage music festival to minimize overlaps and ensure a smooth flow of audiences. How do you schedule the performances across different stages?</li> <li class=\"eng\">Solution: Implement a scheduling algorithm that considers audience preferences, artist availability, and stage logistics to create a timetable that maximizes attendee satisfaction and minimizes conflicts.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00014\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Creating a schedule for a multistage music festival to minimize overlaps and ensure a smooth flow of audiences. How do you schedule the performances across different stages?</li><li class=\"vn sub-vi\">Lập lịch cho một lễ hội âm nhạc nhiều sân khấu nhằm giảm thiểu sự trùng lặp và bảo đảm khán giả di chuyển thuận lợi. Bạn sắp xếp các buổi biểu diễn trên những sân khấu khác nhau như thế nào?</li> <li class=\"eng sub-en\">Solution: Implement a scheduling algorithm that considers audience preferences, artist availability, and stage logistics to create a timetable that maximizes attendee satisfaction and minimizes conflicts.</li><li class=\"vn sub-vi\">Giải pháp: Triển khai thuật toán lập lịch có xét đến sở thích của khán giả, lịch trình của nghệ sĩ và điều kiện tổ chức tại các sân khấu để tạo thời gian biểu giúp tối đa hóa mức độ hài lòng của người tham dự và giảm thiểu xung đột.</li> </ul>",
+      "items": [
+        {
+          "en": "Creating a schedule for a multistage music festival to minimize overlaps and ensure a smooth flow of audiences. How do you schedule the performances across different stages?",
+          "vi": "Lập lịch cho một lễ hội âm nhạc nhiều sân khấu nhằm giảm thiểu sự trùng lặp và bảo đảm khán giả di chuyển thuận lợi. Bạn sắp xếp các buổi biểu diễn trên những sân khấu khác nhau như thế nào?"
+        },
+        {
+          "en": "Solution: Implement a scheduling algorithm that considers audience preferences, artist availability, and stage logistics to create a timetable that maximizes attendee satisfaction and minimizes conflicts.",
+          "vi": "Giải pháp: Triển khai thuật toán lập lịch có xét đến sở thích của khán giả, lịch trình của nghệ sĩ và điều kiện tổ chức tại các sân khấu để tạo thời gian biểu giúp tối đa hóa mức độ hài lòng của người tham dự và giảm thiểu xung đột."
+        }
+      ]
+    },
+    {
+      "id": "list-00015",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00015\" class=\"reader-content-list\"> <li class=\"vn\">Xác định cách hiệu quả nhất để phân bổ tài nguyên máy tính trong môi trường điện toán đám mây nhằm đáp ứng nhu cầu thay đổi của người dùng. Bạn quản lý tải tính toán như thế nào?</li> <li class=\"vn\">Giải pháp: Sử dụng các thuật toán cân bằng tải để phân phối tác vụ linh hoạt giữa các máy chủ, bảo đảm sử dụng tài nguyên tối ưu và duy trì hiệu năng hệ thống.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00015\" class=\"reader-content-list\"> <li class=\"eng\">Determining the most efficient way to allocate computer resources in a cloud computing environment to handle varying user demands. How do you manage the computational load?</li> <li class=\"eng\">Solution: Use load balancing algorithms to distribute tasks across servers dynamically, ensuring optimal resource utilization and maintaining system performance.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00015\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Determining the most efficient way to allocate computer resources in a cloud computing environment to handle varying user demands. How do you manage the computational load?</li><li class=\"vn sub-vi\">Xác định cách hiệu quả nhất để phân bổ tài nguyên máy tính trong môi trường điện toán đám mây nhằm đáp ứng nhu cầu thay đổi của người dùng. Bạn quản lý tải tính toán như thế nào?</li> <li class=\"eng sub-en\">Solution: Use load balancing algorithms to distribute tasks across servers dynamically, ensuring optimal resource utilization and maintaining system performance.</li><li class=\"vn sub-vi\">Giải pháp: Sử dụng các thuật toán cân bằng tải để phân phối tác vụ linh hoạt giữa các máy chủ, bảo đảm sử dụng tài nguyên tối ưu và duy trì hiệu năng hệ thống.</li> </ul>",
+      "items": [
+        {
+          "en": "Determining the most efficient way to allocate computer resources in a cloud computing environment to handle varying user demands. How do you manage the computational load?",
+          "vi": "Xác định cách hiệu quả nhất để phân bổ tài nguyên máy tính trong môi trường điện toán đám mây nhằm đáp ứng nhu cầu thay đổi của người dùng. Bạn quản lý tải tính toán như thế nào?"
+        },
+        {
+          "en": "Solution: Use load balancing algorithms to distribute tasks across servers dynamically, ensuring optimal resource utilization and maintaining system performance.",
+          "vi": "Giải pháp: Sử dụng các thuật toán cân bằng tải để phân phối tác vụ linh hoạt giữa các máy chủ, bảo đảm sử dụng tài nguyên tối ưu và duy trì hiệu năng hệ thống."
+        }
+      ]
+    }
+  ]
+}

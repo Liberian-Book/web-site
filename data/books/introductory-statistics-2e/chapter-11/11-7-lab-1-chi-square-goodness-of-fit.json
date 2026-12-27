@@ -1,0 +1,304 @@
+{
+  "slug": "11-7-lab-1-chi-square-goodness-of-fit",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-11",
+  "titleVi": "11.7 Thực hành thống kê: Kiểm định mức độ phù hợp chi bình phương",
+  "totalBlocks": 19,
+  "blocks": [
+    {
+      "id": "page_c0a340ad-4816-43f1-bddf-cf2b281deb43_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">11.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Lab 1: Chi-Square Goodness-of-Fit</span>",
+      "vi": "11.7 Thực hành thống kê 1: Kiểm định mức độ phù hợp khi bình phương",
+      "enClean": "11.7 Lab 1: Chi-Square Goodness-of-Fit",
+      "viClean": "11.7 Thực hành thống kê 1: Kiểm định mức độ phù hợp khi bình phương"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Lab 1: Chi-Square Goodness-of-Fit</span>",
+      "vi": "<span class=\"os-subtitle-label\">Thực hành thống kê 1: Kiểm định mức độ phù hợp khi bình phương</span>",
+      "enClean": "Lab 1: Chi-Square Goodness-of-Fit",
+      "viClean": "Thực hành thống kê 1: Kiểm định mức độ phù hợp khi bình phương"
+    },
+    {
+      "id": "id5380446",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id5380454",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcome",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcome",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"><li class=\"vn\">Sinh viên sẽ đánh giá dữ liệu thu thập được để xác định xem dữ liệu có phù hợp với phân phối đều hoặc phân phối mũ hay không.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"><li class=\"eng\">The student will evaluate data collected to determine if they fit either the uniform or exponential distributions. </li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"><li class=\"eng sub-en\">The student will evaluate data collected to determine if they fit either the uniform or exponential distributions. </li><li class=\"vn sub-vi\">Sinh viên sẽ đánh giá dữ liệu thu thập được để xác định xem dữ liệu có phù hợp với phân phối đều hoặc phân phối mũ hay không.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will evaluate data collected to determine if they fit either the uniform or exponential distributions.",
+          "vi": "Sinh viên sẽ đánh giá dữ liệu thu thập được để xác định xem dữ liệu có phù hợp với phân phối đều hoặc phân phối mũ hay không."
+        }
+      ]
+    },
+    {
+      "id": "element-875862734",
+      "type": "paragraph",
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "element-875862734-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\n    Go to your local supermarket. Ask 30 people as they leave for the total amount on their grocery receipts. (Or, ask three cashiers for the last ten amounts. Be sure to include the express lane, if it is open.)</span>",
+      "vi": "Hãy đến siêu thị ở địa phương bạn. Hỏi 30 người khi họ rời đi về tổng số tiền trên hóa đơn mua hàng của họ. (Hoặc hỏi ba nhân viên thu ngân về mười số tiền hóa đơn gần nhất. Hãy chắc chắn bao gồm cả quầy thanh toán nhanh, nếu quầy đang mở.)",
+      "enClean": "Go to your local supermarket. Ask 30 people as they leave for the total amount on their grocery receipts. (Or, ask three cashiers for the last ten amounts. Be sure to include the express lane, if it is open.)",
+      "viClean": "Hãy đến siêu thị ở địa phương bạn. Hỏi 30 người khi họ rời đi về tổng số tiền trên hóa đơn mua hàng của họ. (Hoặc hỏi ba nhân viên thu ngân về mười số tiền hóa đơn gần nhất. Hãy chắc chắn bao gồm cả quầy thanh toán nhanh, nếu quầy đang mở.)"
+    },
+    {
+      "id": "eip-665",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\">You may need to combine two categories so that each cell has an expected value of at least five. </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\">You may need to combine two categories so that each cell has an expected value of at least five. </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\">You may need to combine two categories so that each cell has an expected value of at least five. </div></section>",
+      "paragraphs": []
+    },
+    {
+      "id": "list-87585",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-87585\" data-mark-suffix=\".\" class=\"reader-content-list\"> <li data-mark-suffix=\".\"><span class=\"vn\">Ghi lại các giá trị.</span><div class=\"os-table\" id=\"table023865\"><table data-id=\"table023865\" data-summary=\"Blank table with 30 empty cells.\" role=\"presentation\"><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.23</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li data-mark-suffix=\".\"><span class=\"vn\">Lập biểu đồ tần số cho dữ liệu. Chia thành năm đến sáu khoảng. Phác họa biểu đồ bằng thước và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"id42008923\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id42008923\"><span data-type=\"media\" id=\"id42008927\" data-alt=\"Blank graph with relative frequency on vertical\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with relative frequency on vertical\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-7-1.webp\" src=\"assets/introductory-statistics-2e/img-11-7-1.vi.webp\" data-media-type=\"image/png\" alt=\"Blank graph with relative frequency on vertical\" width=\"1316\" height=\"700\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.9</span></figcaption></figure></div></li> <li data-mark-suffix=\".\"><span class=\"vn\">Tính các giá trị sau:</span><ol id=\"list3242\" type=\"a\"> <li class=\"vn\"><math display=\"inline\"><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mrow></mrow></mrow></mrow></math>________</li> <li class=\"vn\"><em data-effect=\"italics\">S</em> = ________</li> <li class=\"vn\"><em data-effect=\"italics\">S</em><sup>2</sup> = ________</li> </ol> </li> </ol>",
+      "listHtmlEn": "<ol id=\"list-87585\" data-mark-suffix=\".\" class=\"reader-content-list\"> <li data-mark-suffix=\".\"><span class=\"eng\">Record the values. </span><div class=\"os-table\" id=\"table023865\"><table data-id=\"table023865\" data-summary=\"Blank table with 30 empty cells.\" role=\"presentation\"><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.23</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </li> <li data-mark-suffix=\".\"><span class=\"eng\">Construct a histogram of the data. Make five to six intervals. Sketch the graph using a ruler and pencil. Scale the axes. </span><div class=\"os-figure\" id=\"id42008923\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id42008923\"><span data-type=\"media\" id=\"id42008927\" data-alt=\"Blank graph with relative frequency on vertical\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with relative frequency on vertical\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-7-1.webp\" src=\"assets/introductory-statistics-2e/img-11-7-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with relative frequency on vertical\" width=\"1316\" height=\"700\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.9</span> </figcaption></figure></div></li> <li data-mark-suffix=\".\"><span class=\"eng\"> Calculate the following: </span><ol id=\"list3242\" type=\"a\"> <li class=\"eng\"><math display=\"inline\"><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mrow></mrow></mrow></mrow></math>________</li> <li class=\"eng\"><em data-effect=\"italics\">s</em> = ________</li> <li class=\"eng\"><em data-effect=\"italics\">s</em><sup>2</sup> = ________</li> </ol> </li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-87585\" data-mark-suffix=\".\" class=\"reader-content-list\"> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Record the values. </span><span class=\"vn sub-vi\">Ghi lại các giá trị.</span><div class=\"os-table\" id=\"table023865\"><table data-id=\"table023865\" data-summary=\"Blank table with 30 empty cells.\" role=\"presentation\"><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.23</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.23</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Construct a histogram of the data. Make five to six intervals. Sketch the graph using a ruler and pencil. Scale the axes. </span><span class=\"vn sub-vi\">Lập biểu đồ tần số cho dữ liệu. Chia thành năm đến sáu khoảng. Phác họa biểu đồ bằng thước và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"id42008923\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id42008923\"><span data-type=\"media\" id=\"id42008927\" data-alt=\"Blank graph with relative frequency on vertical\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with relative frequency on vertical\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-11-7-1.webp\" src=\"assets/introductory-statistics-2e/img-11-7-1.vi.webp\" data-media-type=\"image/png\" alt=\"Blank graph with relative frequency on vertical\" width=\"1316\" height=\"700\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.9</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.9</span></figcaption></figure></div></li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\"> Calculate the following: </span><span class=\"vn sub-vi\">Tính các giá trị sau:</span><ol id=\"list3242\" type=\"a\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mrow></mrow></mrow></mrow></math>________</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mrow></mrow></mrow></mrow></math>________</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">s</em> = ________</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">S</em> = ________</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">s</em><sup>2</sup> = ________</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">S</em><sup>2</sup> = ________</li> </ol> </li> </ol>",
+      "items": [
+        {
+          "en": "Record the values. Table 11.23",
+          "vi": "Ghi lại các giá trị. Bảng 11.23"
+        },
+        {
+          "en": "Construct a histogram of the data. Make five to six intervals. Sketch the graph using a ruler and pencil. Scale the axes. Figure 11.9",
+          "vi": "Lập biểu đồ tần số cho dữ liệu. Chia thành năm đến sáu khoảng. Phác họa biểu đồ bằng thước và bút chì. Chia thang đo các trục.Hình 11.9"
+        },
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các giá trị sau:"
+        }
+      ]
+    },
+    {
+      "id": "element-755",
+      "type": "paragraph",
+      "en": "Uniform Distribution",
+      "vi": "Phân phối đều",
+      "enClean": "Uniform Distribution",
+      "viClean": "Phân phối đều"
+    },
+    {
+      "id": "element-755-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\n    Test to see if grocery receipts follow the uniform distribution.</span>",
+      "vi": "Kiểm định xem các hóa đơn mua hàng có tuân theo phân phối đều hay không.",
+      "enClean": "Test to see if grocery receipts follow the uniform distribution.",
+      "viClean": "Kiểm định xem các hóa đơn mua hàng có tuân theo phân phối đều hay không."
+    },
+    {
+      "id": "list-897576324",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-897576324\" data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"vn\">Dựa vào giá trị nhỏ nhất và lớn nhất của bạn, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">U</em> (_______, _______)</li> <li data-mark-suffix=\".\" class=\"vn\">Chia phân phối thành năm phần bằng nhau.</li> <li data-mark-suffix=\".\"><span class=\"vn\">Tính các giá trị sau:</span><ol id=\"list45865\" type=\"a\"><li class=\"vn\">Giá trị nhỏ nhất = _________</li> <li class=\"vn\">Bách phân vị thứ 20<sup></sup> = _________</li> <li class=\"vn\">Bách phân vị thứ 40<sup></sup> = _________</li> <li class=\"vn\">Bách phân vị thứ 60<sup></sup> = _________</li> <li class=\"vn\">Bách phân vị thứ 80<sup></sup> = _________</li> <li class=\"vn\">Giá trị lớn nhất = _________</li> </ol></li> <li data-mark-suffix=\".\"><span class=\"vn\">Với mỗi nhóm một phần năm, hãy đếm số hóa đơn quan sát được và ghi lại. Sau đó, xác định số hóa đơn kỳ vọng và ghi lại.</span><div class=\"os-table\" id=\"id58758asdfa533062\"><table data-id=\"id58758asdfa533062\" data-summary=\"The partially filled table presents each fifth in the first column, observed in the blank second column, and expected in the blank third column. There are 5 rows.\"><thead> <tr> <th scope=\"col\" class=\"vn\">Nhóm một phần năm</th> <th scope=\"col\" class=\"vn\">Quan sát được</th> <th scope=\"col\" class=\"vn\">Kỳ vọng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Thứ 1</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 2</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 3</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 4</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 5</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.24</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li data-mark-suffix=\".\" class=\"vn\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"vn\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"vn\">Bạn nên sử dụng phân phối nào cho kiểm định giả thuyết?</li> <li data-mark-suffix=\".\" class=\"vn\">Vì sao bạn chọn phân phối này?</li> <li data-mark-suffix=\".\" class=\"vn\">Hãy tính thống kê kiểm định.</li> <li data-mark-suffix=\".\" class=\"vn\">Tìm <em data-effect=\"italics\"></em>giá trị p.</li> <li data-mark-suffix=\".\"><span class=\"vn\">Phác họa đồ thị của tình huống. Ghi nhãn và chia thang đo cho trục </span><em data-effect=\"italics\">x</em><span class=\"vn\">. Tô vùng tương ứng với giá trị </span><em data-effect=\"italics\">p</em><span class=\"vn\">.</span><div class=\"os-figure\" id=\"id40469669\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id40469669\"><span data-type=\"media\" id=\"id40469674\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-7-2.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.10</span></figcaption></figure></div></li> <li data-mark-suffix=\".\" class=\"vn\">Nêu quyết định của bạn.</li> <li data-mark-suffix=\".\" class=\"vn\">Nêu kết luận của bạn bằng một câu hoàn chỉnh.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-897576324\" data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng\">Using your lowest and highest values, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">U</em> (_______, _______)</li> <li data-mark-suffix=\".\" class=\"eng\">Divide the distribution into fifths.</li> <li data-mark-suffix=\".\"><span class=\"eng\">Calculate the following: </span><ol id=\"list45865\" type=\"a\"><li class=\"eng\">lowest value = _________</li> <li class=\"eng\">20<sup>th</sup> percentile = _________</li> <li class=\"eng\">40<sup>th</sup> percentile = _________</li> <li class=\"eng\">60<sup>th</sup> percentile = _________</li> <li class=\"eng\">80<sup>th</sup> percentile = _________</li> <li class=\"eng\">highest value = _________</li> </ol></li> <li data-mark-suffix=\".\"><span class=\"eng\">For each fifth, count the observed number of receipts and record it. Then determine the expected number of receipts and record that. </span><div class=\"os-table\" id=\"id58758asdfa533062\"><table data-id=\"id58758asdfa533062\" data-summary=\"The partially filled table presents each fifth in the first column, observed in the blank second column, and expected in the blank third column. There are 5 rows.\"><thead> <tr> <th scope=\"col\" class=\"eng\">Fifth </th> <th scope=\"col\" class=\"eng\">Observed</th> <th scope=\"col\" class=\"eng\">Expected</th> </tr> </thead><tbody> <tr> <td class=\"eng\">1<sup>st</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">2<sup>nd</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">3<sup>rd</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">4<sup>th</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">5<sup>th</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.24</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> <li data-mark-suffix=\".\" class=\"eng\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng\">What distribution should you use for a hypothesis test?</li> <li data-mark-suffix=\".\" class=\"eng\">Why did you choose this distribution?</li> <li data-mark-suffix=\".\" class=\"eng\">Calculate the test statistic.</li> <li data-mark-suffix=\".\" class=\"eng\">Find the <em data-effect=\"italics\">p</em>-value.</li> <li data-mark-suffix=\".\"><span class=\"eng\">Sketch a graph of the situation. Label and scale the </span><em data-effect=\"italics\">x</em><span class=\"eng\">-axis. Shade the area corresponding to the </span><em data-effect=\"italics\">p</em><span class=\"eng\">-value. </span><div class=\"os-figure\" id=\"id40469669\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id40469669\"><span data-type=\"media\" id=\"id40469674\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-7-2.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.10</span> </figcaption></figure></div></li> <li data-mark-suffix=\".\" class=\"eng\">State your decision.</li> <li data-mark-suffix=\".\" class=\"eng\">State your conclusion in a complete sentence.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-897576324\" data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng sub-en\">Using your lowest and highest values, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">U</em> (_______, _______)</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Dựa vào giá trị nhỏ nhất và lớn nhất của bạn, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">U</em> (_______, _______)</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Divide the distribution into fifths.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Chia phân phối thành năm phần bằng nhau.</li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Calculate the following: </span><span class=\"vn sub-vi\">Tính các giá trị sau:</span><ol id=\"list45865\" type=\"a\"><li class=\"eng sub-en\">lowest value = _________</li><li class=\"vn sub-vi\">Giá trị nhỏ nhất = _________</li> <li class=\"eng sub-en\">20<sup>th</sup> percentile = _________</li><li class=\"vn sub-vi\">Bách phân vị thứ 20<sup></sup> = _________</li> <li class=\"eng sub-en\">40<sup>th</sup> percentile = _________</li><li class=\"vn sub-vi\">Bách phân vị thứ 40<sup></sup> = _________</li> <li class=\"eng sub-en\">60<sup>th</sup> percentile = _________</li><li class=\"vn sub-vi\">Bách phân vị thứ 60<sup></sup> = _________</li> <li class=\"eng sub-en\">80<sup>th</sup> percentile = _________</li><li class=\"vn sub-vi\">Bách phân vị thứ 80<sup></sup> = _________</li> <li class=\"eng sub-en\">highest value = _________</li><li class=\"vn sub-vi\">Giá trị lớn nhất = _________</li> </ol></li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">For each fifth, count the observed number of receipts and record it. Then determine the expected number of receipts and record that. </span><span class=\"vn sub-vi\">Với mỗi nhóm một phần năm, hãy đếm số hóa đơn quan sát được và ghi lại. Sau đó, xác định số hóa đơn kỳ vọng và ghi lại.</span><div class=\"os-table\" id=\"id58758asdfa533062\"><table data-id=\"id58758asdfa533062\" data-summary=\"The partially filled table presents each fifth in the first column, observed in the blank second column, and expected in the blank third column. There are 5 rows.\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Fifth </th><th scope=\"col\" class=\"vn visible\">Nhóm một phần năm</th> <th scope=\"col\" class=\"eng hidden\">Observed</th><th scope=\"col\" class=\"vn visible\">Quan sát được</th> <th scope=\"col\" class=\"eng hidden\">Expected</th><th scope=\"col\" class=\"vn visible\">Kỳ vọng</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">1<sup>st</sup></td><td class=\"vn visible\">Thứ 1</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">2<sup>nd</sup></td><td class=\"vn visible\">Thứ 2</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">3<sup>rd</sup></td><td class=\"vn visible\">Thứ 3</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">4<sup>th</sup></td><td class=\"vn visible\">Thứ 4</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">5<sup>th</sup></td><td class=\"vn visible\">Thứ 5</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.24</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.24</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li data-mark-suffix=\".\" class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li><li data-mark-suffix=\".\" class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li><li data-mark-suffix=\".\" class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">What distribution should you use for a hypothesis test?</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Bạn nên sử dụng phân phối nào cho kiểm định giả thuyết?</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Why did you choose this distribution?</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Vì sao bạn chọn phân phối này?</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Calculate the test statistic.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Hãy tính thống kê kiểm định.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Find the <em data-effect=\"italics\">p</em>-value.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Tìm <em data-effect=\"italics\"></em>giá trị p.</li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Sketch a graph of the situation. Label and scale the <em data-effect=\"italics\">x</em>-axis. Shade the area corresponding to the <em data-effect=\"italics\">p</em>-value. </span><span class=\"vn sub-vi\">Phác họa đồ thị của tình huống. Ghi nhãn và chia thang đo cho trục <em data-effect=\"italics\">x</em>. Tô vùng tương ứng với giá trị <em data-effect=\"italics\">p</em>.</span><div class=\"os-figure\" id=\"id40469669\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id40469669\"><span data-type=\"media\" id=\"id40469674\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-7-2.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.10</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.10</span></figcaption></figure></div></li> <li data-mark-suffix=\".\" class=\"eng sub-en\">State your decision.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Nêu quyết định của bạn.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">State your conclusion in a complete sentence.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Nêu kết luận của bạn bằng một câu hoàn chỉnh.</li> </ol>",
+      "items": [
+        {
+          "en": "Using your lowest and highest values, X ~ U (_______, _______)",
+          "vi": "Dựa vào giá trị nhỏ nhất và lớn nhất của bạn, X ~ U (_______, _______)"
+        },
+        {
+          "en": "Divide the distribution into fifths.",
+          "vi": "Chia phân phối thành năm phần bằng nhau."
+        },
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các giá trị sau:"
+        },
+        {
+          "en": "For each fifth, count the observed number of receipts and record it. Then determine the expected number of receipts and record that.",
+          "vi": "Với mỗi nhóm một phần năm, hãy đếm số hóa đơn quan sát được và ghi lại. Sau đó, xác định số hóa đơn kỳ vọng và ghi lại."
+        },
+        {
+          "en": "H0: ________",
+          "vi": "H0: ________"
+        },
+        {
+          "en": "Ha: ________",
+          "vi": "Ha: ________"
+        },
+        {
+          "en": "What distribution should you use for a hypothesis test?",
+          "vi": "Bạn nên sử dụng phân phối nào cho kiểm định giả thuyết?"
+        },
+        {
+          "en": "Why did you choose this distribution?",
+          "vi": "Vì sao bạn chọn phân phối này?"
+        },
+        {
+          "en": "Calculate the test statistic.",
+          "vi": "Hãy tính thống kê kiểm định."
+        },
+        {
+          "en": "Find the p-value.",
+          "vi": "Tìm giá trị p."
+        },
+        {
+          "en": "Sketch a graph of the situation. Label and scale the -axis. Shade the area corresponding to the -value.",
+          "vi": "Phác họa đồ thị của tình huống. Ghi nhãn và chia thang đo cho trục x. Tô vùng tương ứng với giá trị p."
+        },
+        {
+          "en": "State your decision.",
+          "vi": "Nêu quyết định của bạn."
+        },
+        {
+          "en": "State your conclusion in a complete sentence.",
+          "vi": "Nêu kết luận của bạn bằng một câu hoàn chỉnh."
+        }
+      ]
+    },
+    {
+      "id": "element-875",
+      "type": "paragraph",
+      "en": "Exponential Distribution",
+      "vi": "Phân phối mũ",
+      "enClean": "Exponential Distribution",
+      "viClean": "Phân phối mũ"
+    },
+    {
+      "id": "element-875-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\n    Test to see if grocery receipts follow the exponential distribution with decay parameter </span><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></mfrac></mrow></math></span><span class=\"\">.</span>",
+      "vi": "Kiểm định xem các hóa đơn mua hàng có tuân theo phân phối mũ với tham số suy giảm <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></mfrac></mrow></math></span> hay không.",
+      "enClean": "Test to see if grocery receipts follow the exponential distribution with decay parameter (1)/(x¯).",
+      "viClean": "Kiểm định xem các hóa đơn mua hàng có tuân theo phân phối mũ với tham số suy giảm (1)/(x¯) hay không."
+    },
+    {
+      "id": "list-86872534",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-86872534\" data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"vn\">Với <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mfrac></mrow></mrow></math> là tham số suy giảm, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">Exp</em>(_________).</li> <li data-mark-suffix=\".\"><span class=\"vn\">Tính các giá trị sau:</span><ol id=\"list3248\" type=\"a\"> <li class=\"vn\">Giá trị nhỏ nhất = ________</li> <li class=\"vn\">Tứ phân vị thứ nhất = ________</li> <li class=\"vn\">Bách phân vị thứ 37 = ________</li> <li class=\"vn\">Trung vị = ________</li> <li class=\"vn\">Bách phân vị thứ 63 = ________</li> <li class=\"vn\">Tứ phân vị thứ 3 = ________</li> <li class=\"vn\">Giá trị lớn nhất = ________</li> </ol> </li> <li data-mark-suffix=\".\"><span class=\"vn\">Với mỗi ô, hãy đếm và ghi lại số hóa đơn quan sát được. Sau đó, xác định và ghi lại số hóa đơn kỳ vọng.</span><div class=\"os-table\" id=\"id5asd875fasssff533783\"><table data-id=\"id5asd875fasssff533783\" data-summary=\"The partially filled table presents the cell in the first column, observed in the blank second column, and the expected in the blank third column. There are 6 rows.\"><thead> <tr> <th scope=\"col\" class=\"vn\">Ô</th> <th scope=\"col\" class=\"vn\">Quan sát</th> <th scope=\"col\" class=\"vn\">Kỳ vọng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Thứ 1</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 2</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 3</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 4</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 5</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Thứ 6</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.25</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li data-mark-suffix=\".\" class=\"vn\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"vn\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"vn\">Bạn nên sử dụng phân phối nào cho kiểm định giả thuyết?</li> <li data-mark-suffix=\".\" class=\"vn\">Vì sao bạn chọn phân phối này?</li> <li data-mark-suffix=\".\" class=\"vn\">Tính thống kê kiểm định.</li> <li data-mark-suffix=\".\" class=\"vn\">Tìm <em data-effect=\"italics\"></em>giá trị p.</li> <li data-mark-suffix=\".\"><span class=\"vn\">Phác họa đồ thị mô tả tình huống. Ghi nhãn và chia thang đo cho trục </span><em data-effect=\"italics\">x</em><span class=\"vn\">. Tô vùng tương ứng với giá trị </span><em data-effect=\"italics\">p</em><span class=\"vn\">.</span><div class=\"os-figure\" id=\"id42004364\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id42004364\"><span data-type=\"media\" id=\"id42004370\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-7-3.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.11</span></figcaption></figure></div></li> <li data-mark-suffix=\".\" class=\"vn\">Nêu quyết định của bạn.</li> <li data-mark-suffix=\".\" class=\"vn\">Nêu kết luận của bạn bằng một câu hoàn chỉnh.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-86872534\" data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng\">Using <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mfrac></mrow></mrow></math> as the decay parameter, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">Exp</em>(_________).</li> <li data-mark-suffix=\".\"><span class=\"eng\">Calculate the following: </span><ol id=\"list3248\" type=\"a\"> <li class=\"eng\">lowest value = ________</li> <li class=\"eng\">first quartile = ________</li> <li class=\"eng\">37<sup>th</sup> percentile = ________</li> <li class=\"eng\">median = ________</li> <li class=\"eng\">63<sup>rd</sup> percentile = ________</li> <li class=\"eng\">3<sup>rd</sup> quartile = ________</li> <li class=\"eng\">highest value = ________</li> </ol> </li> <li data-mark-suffix=\".\"><span class=\"eng\">For each cell, count the observed number of receipts and record it. Then determine the expected number of receipts and record that.</span><div class=\"os-table\" id=\"id5asd875fasssff533783\"><table data-id=\"id5asd875fasssff533783\" data-summary=\"The partially filled table presents the cell in the first column, observed in the blank second column, and the expected in the blank third column. There are 6 rows.\"><thead> <tr> <th scope=\"col\" class=\"eng\">Cell</th> <th scope=\"col\" class=\"eng\">Observed</th> <th scope=\"col\" class=\"eng\">Expected</th> </tr> </thead><tbody> <tr> <td class=\"eng\">1<sup>st</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">2<sup>nd</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">3<sup>rd</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">4<sup>th</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">5<sup>th</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">6<sup>th</sup></td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.25</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </li> <li data-mark-suffix=\".\" class=\"eng\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng\">What distribution should you use for a hypothesis test? </li> <li data-mark-suffix=\".\" class=\"eng\">Why did you choose this distribution? </li> <li data-mark-suffix=\".\" class=\"eng\">Calculate the test statistic.</li> <li data-mark-suffix=\".\" class=\"eng\">Find the <em data-effect=\"italics\">p</em>-value.</li> <li data-mark-suffix=\".\"><span class=\"eng\">Sketch a graph of the situation. Label and scale the </span><em data-effect=\"italics\">x</em><span class=\"eng\">-axis. Shade the area corresponding to the </span><em data-effect=\"italics\">p</em><span class=\"eng\">-value. </span><div class=\"os-figure\" id=\"id42004364\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id42004364\"><span data-type=\"media\" id=\"id42004370\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-7-3.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.11</span> </figcaption></figure></div></li> <li data-mark-suffix=\".\" class=\"eng\">State your decision.</li> <li data-mark-suffix=\".\" class=\"eng\">State your conclusion in a complete sentence.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-86872534\" data-mark-suffix=\".\" class=\"reader-content-list\"><li data-mark-suffix=\".\" class=\"eng sub-en\">Using <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mfrac></mrow></mrow></math> as the decay parameter, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">Exp</em>(_________).</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Với <math display=\"inline\"><mrow><mrow><mfrac><mn>1</mn><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mfrac></mrow></mrow></math> là tham số suy giảm, <em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">Exp</em>(_________).</li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Calculate the following: </span><span class=\"vn sub-vi\">Tính các giá trị sau:</span><ol id=\"list3248\" type=\"a\"> <li class=\"eng sub-en\">lowest value = ________</li><li class=\"vn sub-vi\">Giá trị nhỏ nhất = ________</li> <li class=\"eng sub-en\">first quartile = ________</li><li class=\"vn sub-vi\">Tứ phân vị thứ nhất = ________</li> <li class=\"eng sub-en\">37<sup>th</sup> percentile = ________</li><li class=\"vn sub-vi\">Bách phân vị thứ 37 = ________</li> <li class=\"eng sub-en\">median = ________</li><li class=\"vn sub-vi\">Trung vị = ________</li> <li class=\"eng sub-en\">63<sup>rd</sup> percentile = ________</li><li class=\"vn sub-vi\">Bách phân vị thứ 63 = ________</li> <li class=\"eng sub-en\">3<sup>rd</sup> quartile = ________</li><li class=\"vn sub-vi\">Tứ phân vị thứ 3 = ________</li> <li class=\"eng sub-en\">highest value = ________</li><li class=\"vn sub-vi\">Giá trị lớn nhất = ________</li> </ol> </li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">For each cell, count the observed number of receipts and record it. Then determine the expected number of receipts and record that.</span><span class=\"vn sub-vi\">Với mỗi ô, hãy đếm và ghi lại số hóa đơn quan sát được. Sau đó, xác định và ghi lại số hóa đơn kỳ vọng.</span><div class=\"os-table\" id=\"id5asd875fasssff533783\"><table data-id=\"id5asd875fasssff533783\" data-summary=\"The partially filled table presents the cell in the first column, observed in the blank second column, and the expected in the blank third column. There are 6 rows.\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Cell</th><th scope=\"col\" class=\"vn visible\">Ô</th> <th scope=\"col\" class=\"eng hidden\">Observed</th><th scope=\"col\" class=\"vn visible\">Quan sát</th> <th scope=\"col\" class=\"eng hidden\">Expected</th><th scope=\"col\" class=\"vn visible\">Kỳ vọng</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">1<sup>st</sup></td><td class=\"vn visible\">Thứ 1</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">2<sup>nd</sup></td><td class=\"vn visible\">Thứ 2</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">3<sup>rd</sup></td><td class=\"vn visible\">Thứ 3</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">4<sup>th</sup></td><td class=\"vn visible\">Thứ 4</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">5<sup>th</sup></td><td class=\"vn visible\">Thứ 5</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">6<sup>th</sup></td><td class=\"vn visible\">Thứ 6</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.25</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.25</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li data-mark-suffix=\".\" class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li><li data-mark-suffix=\".\" class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li><li data-mark-suffix=\".\" class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">What distribution should you use for a hypothesis test? </li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Bạn nên sử dụng phân phối nào cho kiểm định giả thuyết?</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Why did you choose this distribution? </li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Vì sao bạn chọn phân phối này?</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Calculate the test statistic.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Tính thống kê kiểm định.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">Find the <em data-effect=\"italics\">p</em>-value.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Tìm <em data-effect=\"italics\"></em>giá trị p.</li> <li data-mark-suffix=\".\"><span class=\"eng sub-en\">Sketch a graph of the situation. Label and scale the <em data-effect=\"italics\">x</em>-axis. Shade the area corresponding to the <em data-effect=\"italics\">p</em>-value. </span><span class=\"vn sub-vi\">Phác họa đồ thị mô tả tình huống. Ghi nhãn và chia thang đo cho trục <em data-effect=\"italics\">x</em>. Tô vùng tương ứng với giá trị <em data-effect=\"italics\">p</em>.</span><div class=\"os-figure\" id=\"id42004364\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id42004364\"><span data-type=\"media\" id=\"id42004370\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-7-3.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.11</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.11</span></figcaption></figure></div></li> <li data-mark-suffix=\".\" class=\"eng sub-en\">State your decision.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Nêu quyết định của bạn.</li> <li data-mark-suffix=\".\" class=\"eng sub-en\">State your conclusion in a complete sentence.</li><li data-mark-suffix=\".\" class=\"vn sub-vi\">Nêu kết luận của bạn bằng một câu hoàn chỉnh.</li> </ol>",
+      "items": [
+        {
+          "en": "Using (1)/(x¯) as the decay parameter, X ~ Exp(_________).",
+          "vi": "Với (1)/(x¯) là tham số suy giảm, X ~ Exp(_________)."
+        },
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các giá trị sau:"
+        },
+        {
+          "en": "For each cell, count the observed number of receipts and record it. Then determine the expected number of receipts and record that. Cell Observed Expected 1st 2nd 3rd 4th 5th 6th Table 11.25",
+          "vi": "Với mỗi ô, hãy đếm và ghi lại số hóa đơn quan sát được. Sau đó, xác định và ghi lại số hóa đơn kỳ vọng. Ô Quan sát Kỳ vọng Thứ 1 Thứ 2 Thứ 3 Thứ 4 Thứ 5 Thứ 6 Bảng 11.25"
+        },
+        {
+          "en": "H0: ________",
+          "vi": "H0: ________"
+        },
+        {
+          "en": "Ha: ________",
+          "vi": "Ha: ________"
+        },
+        {
+          "en": "What distribution should you use for a hypothesis test?",
+          "vi": "Bạn nên sử dụng phân phối nào cho kiểm định giả thuyết?"
+        },
+        {
+          "en": "Why did you choose this distribution?",
+          "vi": "Vì sao bạn chọn phân phối này?"
+        },
+        {
+          "en": "Calculate the test statistic.",
+          "vi": "Tính thống kê kiểm định."
+        },
+        {
+          "en": "Find the p-value.",
+          "vi": "Tìm giá trị p."
+        },
+        {
+          "en": "Sketch a graph of the situation. Label and scale the x-axis. Shade the area corresponding to the p-value. Figure 11.11",
+          "vi": "Phác họa đồ thị mô tả tình huống. Ghi nhãn và chia thang đo cho trục x. Tô vùng tương ứng với giá trị p.Hình 11.11"
+        },
+        {
+          "en": "State your decision.",
+          "vi": "Nêu quyết định của bạn."
+        },
+        {
+          "en": "State your conclusion in a complete sentence.",
+          "vi": "Nêu kết luận của bạn bằng một câu hoàn chỉnh."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"> <li class=\"vn\">Dữ liệu của bạn có phù hợp với một trong hai phân phối không? Nếu có, đó là phân phối nào?</li> <li class=\"vn\">Nhìn chung, bạn có nghĩ rằng dữ liệu có thể phù hợp với nhiều hơn một phân phối không? Hãy giải thích lý do bằng các câu hoàn chỉnh.</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"> <li class=\"eng\">Did your data fit either distribution? If so, which?</li> <li class=\"eng\">In general, do you think it’s likely that data could fit more than one distribution? In complete sentences, explain why or why not.</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"> <li class=\"eng sub-en\">Did your data fit either distribution? If so, which?</li><li class=\"vn sub-vi\">Dữ liệu của bạn có phù hợp với một trong hai phân phối không? Nếu có, đó là phân phối nào?</li> <li class=\"eng sub-en\">In general, do you think it’s likely that data could fit more than one distribution? In complete sentences, explain why or why not.</li><li class=\"vn sub-vi\">Nhìn chung, bạn có nghĩ rằng dữ liệu có thể phù hợp với nhiều hơn một phân phối không? Hãy giải thích lý do bằng các câu hoàn chỉnh.</li> </ol>",
+      "items": [
+        {
+          "en": "Did your data fit either distribution? If so, which?",
+          "vi": "Dữ liệu của bạn có phù hợp với một trong hai phân phối không? Nếu có, đó là phân phối nào?"
+        },
+        {
+          "en": "In general, do you think it’s likely that data could fit more than one distribution? In complete sentences, explain why or why not.",
+          "vi": "Nhìn chung, bạn có nghĩ rằng dữ liệu có thể phù hợp với nhiều hơn một phân phối không? Hãy giải thích lý do bằng các câu hoàn chỉnh."
+        }
+      ]
+    }
+  ]
+}

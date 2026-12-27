@@ -1,0 +1,1622 @@
+{
+  "slug": "14-1-correlation-analysis",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-14",
+  "titleVi": "14.1 Phân tích tương quan",
+  "totalBlocks": 60,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.1</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Correlation Analysis</span>",
+      "vi": "<span class=\"os-number\">14.1</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân tích tương quan</span>",
+      "enClean": "14.1 Correlation Analysis",
+      "viClean": "14.1 Phân tích tương quan"
+    },
+    {
+      "id": "page_b01b0ae3-9515-45e6-a5d9-23594abe1042_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Correlation Analysis</span>",
+      "vi": "<span class=\"os-number\">14.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân tích tương quan</span>",
+      "enClean": "14.1 Correlation Analysis",
+      "viClean": "14.1 Phân tích tương quan"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate a correlation coefficient.",
+          "vi": "Tính hệ số tương quan."
+        },
+        {
+          "en": "Interpret a correlation coefficient.",
+          "vi": "Diễn giải hệ số tương quan."
+        },
+        {
+          "en": "Test for the significance of a correlation coefficient.",
+          "vi": "Kiểm định ý nghĩa thống kê của hệ số tương quan."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculate a Correlation Coefficient",
+      "vi": "Tính hệ số tương quan",
+      "enClean": "Calculate a Correlation Coefficient",
+      "viClean": "Tính hệ số tương quan"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "In correlation analysis, we study the relationship between bivariate data, which is data collected on two variables where the data values are paired with one another.",
+      "vi": "Trong phân tích tương quan, chúng ta nghiên cứu mối quan hệ giữa dữ liệu hai biến, tức dữ liệu được thu thập từ hai biến, trong đó các giá trị dữ liệu được ghép cặp với nhau.",
+      "enClean": "In correlation analysis, we study the relationship between bivariate data, which is data collected on two variables where the data values are paired with one another.",
+      "viClean": "Trong phân tích tương quan, chúng ta nghiên cứu mối quan hệ giữa dữ liệu hai biến, tức dữ liệu được thu thập từ hai biến, trong đó các giá trị dữ liệu được ghép cặp với nhau."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00001\" group-by=\"C\">Correlation</span> is the measure of association between two numeric variables. For example, we may be interested to know if there is a correlation between bond prices and interest rates or between the age of a car and the value of the car. To investigate the correlation between two numeric quantities, the first step is to create a scatter plot that will graph the (<em data-effect=\"italics\">x, y</em>) ordered pairs. The independent, or explanatory, quantity is labeled as the <em data-effect=\"italics\">x</em>-variable, and the dependent, or response, quantity is labeled as the <em data-effect=\"italics\">y</em>-variable.",
+      "vi": "<span data-type=\"term\" id=\"term-00001\" group-by=\"C\">Tương quan</span> là thước đo mức độ liên hệ giữa hai biến số. Chẳng hạn, chúng ta có thể muốn biết liệu có tương quan giữa giá trái phiếu và lãi suất hay giữa tuổi của một chiếc ô tô và giá trị của chiếc xe đó hay không. Để khảo sát tương quan giữa hai đại lượng số, bước đầu tiên là lập biểu đồ phân tán để biểu diễn các cặp có thứ tự (<em data-effect=\"italics\">x, y</em>). Đại lượng độc lập, hay đại lượng giải thích, được ký hiệu là biến <em data-effect=\"italics\">x</em>, còn đại lượng phụ thuộc, hay đại lượng phản hồi, được ký hiệu là biến <em data-effect=\"italics\">y</em>.",
+      "enClean": "Correlation is the measure of association between two numeric variables. For example, we may be interested to know if there is a correlation between bond prices and interest rates or between the age of a car and the value of the car. To investigate the correlation between two numeric quantities, the first step is to create a scatter plot that will graph the (x, y) ordered pairs. The independent, or explanatory, quantity is labeled as the x-variable, and the dependent, or response, quantity is labeled as the y-variable.",
+      "viClean": "Tương quan là thước đo mức độ liên hệ giữa hai biến số. Chẳng hạn, chúng ta có thể muốn biết liệu có tương quan giữa giá trái phiếu và lãi suất hay giữa tuổi của một chiếc ô tô và giá trị của chiếc xe đó hay không. Để khảo sát tương quan giữa hai đại lượng số, bước đầu tiên là lập biểu đồ phân tán để biểu diễn các cặp có thứ tự (x, y). Đại lượng độc lập, hay đại lượng giải thích, được ký hiệu là biến x, còn đại lượng phụ thuộc, hay đại lượng phản hồi, được ký hiệu là biến y."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "For example, we may be interested to know if the price of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"N\">Nike</span> stock is correlated with the value of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"S\">S&amp;P 500</span> (<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"S\">Standard &amp; Poor’s 500 stock market index</span>). To investigate this, monthly data can be collected for Nike stock prices and value of the S&amp;P 500 for a period of time, and a scatter plot can be created and examined. A <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">scatter plot</span>, or <span data-type=\"term\" id=\"term-00006\" group-by=\"s\">scatter diagram</span>, is a graphical display intended to show the relationship between two variables. The setup of the scatter plot is that one variable is plotted on the horizontal axis and the other variable is plotted on the vertical axis. Each pair of data values is considered as an (<em data-effect=\"italics\">x, y</em>) point, and the various points are plotted on the diagram. A visual inspection of the plot is then made to detect any patterns or trends on the scatter diagram. <a href=\"../chapter-14/14-1-correlation-analysis.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 14.1\">Table 14.1</a> shows the relationship between the Nike stock price and its S&amp;P value over a one-year time period.",
+      "vi": "Chẳng hạn, chúng ta có thể muốn biết liệu giá cổ phiếu <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"N\">Nike</span> có tương quan với giá trị của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"S\">S&amp;P 500</span> (<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"S\">chỉ số thị trường chứng khoán Standard &amp; Poor’s 500</span>) hay không. Để khảo sát vấn đề này, có thể thu thập dữ liệu hằng tháng về giá cổ phiếu Nike và giá trị của S&amp;P 500 trong một khoảng thời gian, sau đó lập và xem xét biểu đồ phân tán. <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">Biểu đồ phân tán</span>, hay <span data-type=\"term\" id=\"term-00006\" group-by=\"s\">đồ thị phân tán</span>, là cách biểu diễn bằng đồ thị nhằm thể hiện mối quan hệ giữa hai biến. Trong biểu đồ phân tán, một biến được biểu diễn trên trục ngang, còn biến kia được biểu diễn trên trục dọc. Mỗi cặp giá trị dữ liệu được xem là một điểm (<em data-effect=\"italics\">x, y</em>), và các điểm này được vẽ lên đồ thị. Sau đó, quan sát trực quan đồ thị để nhận biết các quy luật hoặc xu hướng. <a href=\"../chapter-14/14-1-correlation-analysis.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.1\">Bảng 14.1</a> cho thấy mối quan hệ giữa giá cổ phiếu Nike và giá trị S&amp;P 500 trong khoảng thời gian một năm.",
+      "enClean": "For example, we may be interested to know if the price of Nike stock is correlated with the value of the S&P 500 (Standard & Poor’s 500 stock market index). To investigate this, monthly data can be collected for Nike stock prices and value of the S&P 500 for a period of time, and a scatter plot can be created and examined. A scatter plot, or scatter diagram, is a graphical display intended to show the relationship between two variables. The setup of the scatter plot is that one variable is plotted on the horizontal axis and the other variable is plotted on the vertical axis. Each pair of data values is considered as an (x, y) point, and the various points are plotted on the diagram. A visual inspection of the plot is then made to detect any patterns or trends on the scatter diagram. Table 14.1 shows the relationship between the Nike stock price and its S&P value over a one-year time period.",
+      "viClean": "Chẳng hạn, chúng ta có thể muốn biết liệu giá cổ phiếu Nike có tương quan với giá trị của S&P 500 (chỉ số thị trường chứng khoán Standard & Poor’s 500) hay không. Để khảo sát vấn đề này, có thể thu thập dữ liệu hằng tháng về giá cổ phiếu Nike và giá trị của S&P 500 trong một khoảng thời gian, sau đó lập và xem xét biểu đồ phân tán. Biểu đồ phân tán, hay đồ thị phân tán, là cách biểu diễn bằng đồ thị nhằm thể hiện mối quan hệ giữa hai biến. Trong biểu đồ phân tán, một biến được biểu diễn trên trục ngang, còn biến kia được biểu diễn trên trục dọc. Mỗi cặp giá trị dữ liệu được xem là một điểm (x, y), và các điểm này được vẽ lên đồ thị. Sau đó, quan sát trực quan đồ thị để nhận biết các quy luật hoặc xu hướng. Bảng 14.1 cho thấy mối quan hệ giữa giá cổ phiếu Nike và giá trị S&P 500 trong khoảng thời gian một năm."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "To assess linear correlation, the graphical trend of the data points is examined on the scatter plot to determine if a straight-line pattern exists. If a linear pattern exists, the correlation may indicate either a positive or a negative correlation. A positive correlation indicates that as the independent variable increases, the dependent variable tends to increase as well, or, as the independent variable decreases, the dependent variable tends to decrease (the two quantities move in the same direction). A negative correlation indicates that as the independent variable increases, the dependent variable decreases, or, as the independent variable decreases, the dependent variable increases (the two quantities move in opposite directions). If there is no relationship or association between the two quantities, where one quantity changing does not affect the other quantity, we conclude that there is no correlation between the two variables.",
+      "vi": "Để đánh giá tương quan tuyến tính, cần xem xét xu hướng thể hiện qua đồ thị của các điểm dữ liệu trên biểu đồ phân tán nhằm xác định liệu có quy luật dạng đường thẳng hay không. Nếu có quy luật tuyến tính, tương quan có thể là tương quan dương hoặc tương quan âm. Tương quan dương cho thấy khi biến độc lập tăng thì biến phụ thuộc có xu hướng tăng theo; hoặc khi biến độc lập giảm thì biến phụ thuộc có xu hướng giảm (hai đại lượng biến động cùng chiều). Tương quan âm cho thấy khi biến độc lập tăng thì biến phụ thuộc giảm; hoặc khi biến độc lập giảm thì biến phụ thuộc tăng (hai đại lượng biến động ngược chiều). Nếu hai đại lượng không có mối quan hệ hay liên hệ, nghĩa là sự thay đổi của đại lượng này không ảnh hưởng đến đại lượng kia, chúng ta kết luận rằng hai biến không có tương quan.",
+      "enClean": "To assess linear correlation, the graphical trend of the data points is examined on the scatter plot to determine if a straight-line pattern exists. If a linear pattern exists, the correlation may indicate either a positive or a negative correlation. A positive correlation indicates that as the independent variable increases, the dependent variable tends to increase as well, or, as the independent variable decreases, the dependent variable tends to decrease (the two quantities move in the same direction). A negative correlation indicates that as the independent variable increases, the dependent variable decreases, or, as the independent variable decreases, the dependent variable increases (the two quantities move in opposite directions). If there is no relationship or association between the two quantities, where one quantity changing does not affect the other quantity, we conclude that there is no correlation between the two variables.",
+      "viClean": "Để đánh giá tương quan tuyến tính, cần xem xét xu hướng thể hiện qua đồ thị của các điểm dữ liệu trên biểu đồ phân tán nhằm xác định liệu có quy luật dạng đường thẳng hay không. Nếu có quy luật tuyến tính, tương quan có thể là tương quan dương hoặc tương quan âm. Tương quan dương cho thấy khi biến độc lập tăng thì biến phụ thuộc có xu hướng tăng theo; hoặc khi biến độc lập giảm thì biến phụ thuộc có xu hướng giảm (hai đại lượng biến động cùng chiều). Tương quan âm cho thấy khi biến độc lập tăng thì biến phụ thuộc giảm; hoặc khi biến độc lập giảm thì biến phụ thuộc tăng (hai đại lượng biến động ngược chiều). Nếu hai đại lượng không có mối quan hệ hay liên hệ, nghĩa là sự thay đổi của đại lượng này không ảnh hưởng đến đại lượng kia, chúng ta kết luận rằng hai biến không có tương quan."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "14.1",
+      "numberVi": "Bảng 14.1",
+      "numberEn": "Table 14.1",
+      "titleVi": "Giá cổ phiếu Nike (USD) và giá trị S&P 500 trong khoảng thời gian một năm",
+      "titleEn": "Nike Stock Price ($) and Value of S&P 500 over a One-Year Time Period",
+      "captionVi": "(Nguồn: Yahoo! Finance)",
+      "captionEn": "(source: Yahoo! Finance)",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><colgroup><col><col data-align=\"char\"><col data-align=\"char\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Ngày</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">S&amp;P 500</th> <th data-align=\"center\" scope=\"col\">Giá cổ phiếu Nike</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"right\">1/4/2020</td> <td class=\"vn\" data-align=\"right\">2.912,43</td> <td class=\"vn\" data-align=\"right\">87,18</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/5/2020</td> <td class=\"vn\" data-align=\"right\">3.044,31</td> <td class=\"vn\" data-align=\"right\">98,58</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/6/2020</td> <td class=\"vn\" data-align=\"right\">3.100,29</td> <td class=\"vn\" data-align=\"right\">98,05</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/7/2020</td> <td class=\"vn\" data-align=\"right\">3.271,12</td> <td class=\"vn\" data-align=\"right\">97,61</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/8/2020</td> <td class=\"vn\" data-align=\"right\">3.500,31</td> <td class=\"vn\" data-align=\"right\">111,89</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/9/2020</td> <td class=\"vn\" data-align=\"right\">3.363,00</td> <td class=\"vn\" data-align=\"right\">125,54</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/10/2020</td> <td class=\"vn\" data-align=\"right\">3.269,96</td> <td class=\"vn\" data-align=\"right\">120,08</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/11/2020</td> <td class=\"vn\" data-align=\"right\">3.621,63</td> <td class=\"vn\" data-align=\"right\">134,70</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/12/2020</td> <td class=\"vn\" data-align=\"right\">3.756,07</td> <td class=\"vn\" data-align=\"right\">141,47</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/1/2021</td> <td class=\"vn\" data-align=\"right\">3.714,24</td> <td class=\"vn\" data-align=\"right\">133,59</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/2/2021</td> <td class=\"vn\" data-align=\"right\">3.811,15</td> <td class=\"vn\" data-align=\"right\">134,78</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/3/2021</td> <td class=\"vn\" data-align=\"right\">3.943,34</td> <td class=\"vn\" data-align=\"right\">140,45</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">12/3/2021</td> <td class=\"vn\" data-align=\"right\">3.943,34</td> <td class=\"vn\" data-align=\"right\">140,45</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><colgroup><col><col data-align=\"char\"><col data-align=\"char\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Date</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">S&amp;P 500 </th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00042\">Nike</p> <p class=\"eng\" id=\"para-00043\">Stock Price</p></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"right\">4/1/2020</td> <td class=\"eng\" data-align=\"right\">2,912.43</td> <td class=\"eng\" data-align=\"right\">87.18</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">5/1/2020</td> <td class=\"eng\" data-align=\"right\">3,044.31</td> <td class=\"eng\" data-align=\"right\">98.58</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">6/1/2020</td> <td class=\"eng\" data-align=\"right\">3,100.29</td> <td class=\"eng\" data-align=\"right\">98.05</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">7/1/2020</td> <td class=\"eng\" data-align=\"right\">3,271.12</td> <td class=\"eng\" data-align=\"right\">97.61</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">8/1/2020</td> <td class=\"eng\" data-align=\"right\">3,500.31</td> <td class=\"eng\" data-align=\"right\">111.89</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">9/1/2020</td> <td class=\"eng\" data-align=\"right\">3,363.00</td> <td class=\"eng\" data-align=\"right\">125.54</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">10/1/2020</td> <td class=\"eng\" data-align=\"right\">3,269.96</td> <td class=\"eng\" data-align=\"right\">120.08</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">11/1/2020</td> <td class=\"eng\" data-align=\"right\">3,621.63</td> <td class=\"eng\" data-align=\"right\">134.70</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">12/1/2020</td> <td class=\"eng\" data-align=\"right\">3,756.07</td> <td class=\"eng\" data-align=\"right\">141.47</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">1/1/2021</td> <td class=\"eng\" data-align=\"right\">3,714.24</td> <td class=\"eng\" data-align=\"right\">133.59</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">2/1/2021</td> <td class=\"eng\" data-align=\"right\">3,811.15</td> <td class=\"eng\" data-align=\"right\">134.78</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">3/1/2021</td> <td class=\"eng\" data-align=\"right\">3,943.34</td> <td class=\"eng\" data-align=\"right\">140.45</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">3/12/2021</td> <td class=\"eng\" data-align=\"right\">3,943.34</td> <td class=\"eng\" data-align=\"right\">140.45</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><colgroup><col><col data-align=\"char\"><col data-align=\"char\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Ngày</div><div class=\"th-en\">Date</div></th> <th><div class=\"th-vi\">S&amp;P 500</div><div class=\"th-en\">S&amp;P 500 </div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Giá cổ phiếu Nike</div><div class=\"th-en\">Nike Stock Price</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1/4/2020</div><div class=\"cell-en\">4/1/2020</div></td> <td><div class=\"cell-vi\">2.912,43</div><div class=\"cell-en\">2,912.43</div></td> <td><div class=\"cell-vi\">87,18</div><div class=\"cell-en\">87.18</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/5/2020</div><div class=\"cell-en\">5/1/2020</div></td> <td><div class=\"cell-vi\">3.044,31</div><div class=\"cell-en\">3,044.31</div></td> <td><div class=\"cell-vi\">98,58</div><div class=\"cell-en\">98.58</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/6/2020</div><div class=\"cell-en\">6/1/2020</div></td> <td><div class=\"cell-vi\">3.100,29</div><div class=\"cell-en\">3,100.29</div></td> <td><div class=\"cell-vi\">98,05</div><div class=\"cell-en\">98.05</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/7/2020</div><div class=\"cell-en\">7/1/2020</div></td> <td><div class=\"cell-vi\">3.271,12</div><div class=\"cell-en\">3,271.12</div></td> <td><div class=\"cell-vi\">97,61</div><div class=\"cell-en\">97.61</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/8/2020</div><div class=\"cell-en\">8/1/2020</div></td> <td><div class=\"cell-vi\">3.500,31</div><div class=\"cell-en\">3,500.31</div></td> <td><div class=\"cell-vi\">111,89</div><div class=\"cell-en\">111.89</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/9/2020</div><div class=\"cell-en\">9/1/2020</div></td> <td><div class=\"cell-vi\">3.363,00</div><div class=\"cell-en\">3,363.00</div></td> <td><div class=\"cell-vi\">125,54</div><div class=\"cell-en\">125.54</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/10/2020</div><div class=\"cell-en\">10/1/2020</div></td> <td><div class=\"cell-vi\">3.269,96</div><div class=\"cell-en\">3,269.96</div></td> <td><div class=\"cell-vi\">120,08</div><div class=\"cell-en\">120.08</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/11/2020</div><div class=\"cell-en\">11/1/2020</div></td> <td><div class=\"cell-vi\">3.621,63</div><div class=\"cell-en\">3,621.63</div></td> <td><div class=\"cell-vi\">134,70</div><div class=\"cell-en\">134.70</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/12/2020</div><div class=\"cell-en\">12/1/2020</div></td> <td><div class=\"cell-vi\">3.756,07</div><div class=\"cell-en\">3,756.07</div></td> <td><div class=\"cell-vi\">141,47</div><div class=\"cell-en\">141.47</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/1/2021</div><div class=\"cell-en\">1/1/2021</div></td> <td><div class=\"cell-vi\">3.714,24</div><div class=\"cell-en\">3,714.24</div></td> <td><div class=\"cell-vi\">133,59</div><div class=\"cell-en\">133.59</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/2/2021</div><div class=\"cell-en\">2/1/2021</div></td> <td><div class=\"cell-vi\">3.811,15</div><div class=\"cell-en\">3,811.15</div></td> <td><div class=\"cell-vi\">134,78</div><div class=\"cell-en\">134.78</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/3/2021</div><div class=\"cell-en\">3/1/2021</div></td> <td><div class=\"cell-vi\">3.943,34</div><div class=\"cell-en\">3,943.34</div></td> <td><div class=\"cell-vi\">140,45</div><div class=\"cell-en\">140.45</div></td> </tr> <tr> <td><div class=\"cell-vi\">12/3/2021</div><div class=\"cell-en\">3/12/2021</div></td> <td><div class=\"cell-vi\">3.943,34</div><div class=\"cell-en\">3,943.34</div></td> <td><div class=\"cell-vi\">140,45</div><div class=\"cell-en\">140.45</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Date",
+          "vi": "Ngày",
+          "enHtml": "Date",
+          "viHtml": "Ngày"
+        },
+        {
+          "en": "S&P 500",
+          "vi": "S&P 500",
+          "enHtml": "S&amp;P 500",
+          "viHtml": "S&amp;P 500"
+        },
+        {
+          "en": "Nike Stock Price",
+          "vi": "Giá cổ phiếu Nike",
+          "enHtml": "<p class=\"eng\" id=\"para-00042\">Nike</p> <p class=\"eng\" id=\"para-00043\">Stock Price</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00042\">Nike</p> <p class=\"vn\" id=\"para-00043\">Giá cổ phiếu</p>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "4/1/2020",
+            "vi": "1/4/2020",
+            "enHtml": "4/1/2020",
+            "viHtml": "1/4/2020"
+          },
+          {
+            "en": "2,912.43",
+            "vi": "2.912,43",
+            "enHtml": "2,912.43",
+            "viHtml": "2.912,43"
+          },
+          {
+            "en": "87.18",
+            "vi": "87,18",
+            "enHtml": "87.18",
+            "viHtml": "87,18"
+          }
+        ],
+        [
+          {
+            "en": "5/1/2020",
+            "vi": "1/5/2020",
+            "enHtml": "5/1/2020",
+            "viHtml": "1/5/2020"
+          },
+          {
+            "en": "3,044.31",
+            "vi": "3.044,31",
+            "enHtml": "3,044.31",
+            "viHtml": "3.044,31"
+          },
+          {
+            "en": "98.58",
+            "vi": "98,58",
+            "enHtml": "98.58",
+            "viHtml": "98,58"
+          }
+        ],
+        [
+          {
+            "en": "6/1/2020",
+            "vi": "1/6/2020",
+            "enHtml": "6/1/2020",
+            "viHtml": "1/6/2020"
+          },
+          {
+            "en": "3,100.29",
+            "vi": "3.100,29",
+            "enHtml": "3,100.29",
+            "viHtml": "3.100,29"
+          },
+          {
+            "en": "98.05",
+            "vi": "98,05",
+            "enHtml": "98.05",
+            "viHtml": "98,05"
+          }
+        ],
+        [
+          {
+            "en": "7/1/2020",
+            "vi": "1/7/2020",
+            "enHtml": "7/1/2020",
+            "viHtml": "1/7/2020"
+          },
+          {
+            "en": "3,271.12",
+            "vi": "3.271,12",
+            "enHtml": "3,271.12",
+            "viHtml": "3.271,12"
+          },
+          {
+            "en": "97.61",
+            "vi": "97,61",
+            "enHtml": "97.61",
+            "viHtml": "97,61"
+          }
+        ],
+        [
+          {
+            "en": "8/1/2020",
+            "vi": "1/8/2020",
+            "enHtml": "8/1/2020",
+            "viHtml": "1/8/2020"
+          },
+          {
+            "en": "3,500.31",
+            "vi": "3.500,31",
+            "enHtml": "3,500.31",
+            "viHtml": "3.500,31"
+          },
+          {
+            "en": "111.89",
+            "vi": "111,89",
+            "enHtml": "111.89",
+            "viHtml": "111,89"
+          }
+        ],
+        [
+          {
+            "en": "9/1/2020",
+            "vi": "1/9/2020",
+            "enHtml": "9/1/2020",
+            "viHtml": "1/9/2020"
+          },
+          {
+            "en": "3,363.00",
+            "vi": "3.363,00",
+            "enHtml": "3,363.00",
+            "viHtml": "3.363,00"
+          },
+          {
+            "en": "125.54",
+            "vi": "125,54",
+            "enHtml": "125.54",
+            "viHtml": "125,54"
+          }
+        ],
+        [
+          {
+            "en": "10/1/2020",
+            "vi": "1/10/2020",
+            "enHtml": "10/1/2020",
+            "viHtml": "1/10/2020"
+          },
+          {
+            "en": "3,269.96",
+            "vi": "3.269,96",
+            "enHtml": "3,269.96",
+            "viHtml": "3.269,96"
+          },
+          {
+            "en": "120.08",
+            "vi": "120,08",
+            "enHtml": "120.08",
+            "viHtml": "120,08"
+          }
+        ],
+        [
+          {
+            "en": "11/1/2020",
+            "vi": "1/11/2020",
+            "enHtml": "11/1/2020",
+            "viHtml": "1/11/2020"
+          },
+          {
+            "en": "3,621.63",
+            "vi": "3.621,63",
+            "enHtml": "3,621.63",
+            "viHtml": "3.621,63"
+          },
+          {
+            "en": "134.70",
+            "vi": "134,70",
+            "enHtml": "134.70",
+            "viHtml": "134,70"
+          }
+        ],
+        [
+          {
+            "en": "12/1/2020",
+            "vi": "1/12/2020",
+            "enHtml": "12/1/2020",
+            "viHtml": "1/12/2020"
+          },
+          {
+            "en": "3,756.07",
+            "vi": "3.756,07",
+            "enHtml": "3,756.07",
+            "viHtml": "3.756,07"
+          },
+          {
+            "en": "141.47",
+            "vi": "141,47",
+            "enHtml": "141.47",
+            "viHtml": "141,47"
+          }
+        ],
+        [
+          {
+            "en": "1/1/2021",
+            "vi": "1/1/2021",
+            "enHtml": "1/1/2021",
+            "viHtml": "1/1/2021"
+          },
+          {
+            "en": "3,714.24",
+            "vi": "3.714,24",
+            "enHtml": "3,714.24",
+            "viHtml": "3.714,24"
+          },
+          {
+            "en": "133.59",
+            "vi": "133,59",
+            "enHtml": "133.59",
+            "viHtml": "133,59"
+          }
+        ],
+        [
+          {
+            "en": "2/1/2021",
+            "vi": "1/2/2021",
+            "enHtml": "2/1/2021",
+            "viHtml": "1/2/2021"
+          },
+          {
+            "en": "3,811.15",
+            "vi": "3.811,15",
+            "enHtml": "3,811.15",
+            "viHtml": "3.811,15"
+          },
+          {
+            "en": "134.78",
+            "vi": "134,78",
+            "enHtml": "134.78",
+            "viHtml": "134,78"
+          }
+        ],
+        [
+          {
+            "en": "3/1/2021",
+            "vi": "1/3/2021",
+            "enHtml": "3/1/2021",
+            "viHtml": "1/3/2021"
+          },
+          {
+            "en": "3,943.34",
+            "vi": "3.943,34",
+            "enHtml": "3,943.34",
+            "viHtml": "3.943,34"
+          },
+          {
+            "en": "140.45",
+            "vi": "140,45",
+            "enHtml": "140.45",
+            "viHtml": "140,45"
+          }
+        ],
+        [
+          {
+            "en": "3/12/2021",
+            "vi": "12/3/2021",
+            "enHtml": "3/12/2021",
+            "viHtml": "12/3/2021"
+          },
+          {
+            "en": "3,943.34",
+            "vi": "3.943,34",
+            "enHtml": "3,943.34",
+            "viHtml": "3.943,34"
+          },
+          {
+            "en": "140.45",
+            "vi": "140,45",
+            "enHtml": "140.45",
+            "viHtml": "140,45"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "From the scatter plot in the Nike stock versus S&amp;P 500 example (see <a href=\"../chapter-14/14-1-correlation-analysis.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.2\">Figure 14.2</a>), we note that the trend reflects a positive correlation in that as the value of the S&amp;P 500 increases, the price of Nike stock tends to increase as well.",
+      "vi": "Từ biểu đồ phân tán trong ví dụ về cổ phiếu Nike so với S&amp;P 500 (xem <a href=\"../chapter-14/14-1-correlation-analysis.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.2\">Hình 14.2</a>), ta thấy xu hướng thể hiện tương quan dương: khi giá trị của S&amp;P 500 tăng, giá cổ phiếu Nike cũng có xu hướng tăng.",
+      "enClean": "From the scatter plot in the Nike stock versus S&P 500 example (see Figure 14.2), we note that the trend reflects a positive correlation in that as the value of the S&P 500 increases, the price of Nike stock tends to increase as well.",
+      "viClean": "Từ biểu đồ phân tán trong ví dụ về cổ phiếu Nike so với S&P 500 (xem Hình 14.2), ta thấy xu hướng thể hiện tương quan dương: khi giá trị của S&P 500 tăng, giá cổ phiếu Nike cũng có xu hướng tăng."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/076f473dc359c16af066bc1d6786003ef62604d7.vi.webp",
+      "number": "14.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán về giá cổ phiếu Nike (USD) và giá trị S&P 500. (Nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Scatter Plot of Nike Stock Price ($) and Value of S&P 500. (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "When inspecting a scatter plot, it may be difficult to assess a correlation based on a visual inspection of the graph alone. A more precise assessment of the correlation between the two quantities can be obtained by calculating the numeric correlation coefficient (referred to using the symbol <em data-effect=\"italics\">r</em>).",
+      "vi": "Khi xem xét biểu đồ phân tán, chỉ dựa vào quan sát trực quan biểu đồ có thể khó đánh giá mức độ tương quan. Có thể đánh giá chính xác hơn mối tương quan giữa hai đại lượng bằng cách tính hệ số tương quan (ký hiệu là <em data-effect=\"italics\">r</em>).",
+      "enClean": "When inspecting a scatter plot, it may be difficult to assess a correlation based on a visual inspection of the graph alone. A more precise assessment of the correlation between the two quantities can be obtained by calculating the numeric correlation coefficient (referred to using the symbol r).",
+      "viClean": "Khi xem xét biểu đồ phân tán, chỉ dựa vào quan sát trực quan biểu đồ có thể khó đánh giá mức độ tương quan. Có thể đánh giá chính xác hơn mối tương quan giữa hai đại lượng bằng cách tính hệ số tương quan (ký hiệu là r)."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The <span data-type=\"term\" id=\"term-00007\" group-by=\"c\">correlation coefficient</span>, which was developed by statistician Karl Pearson in the early 1900s, is a measure of the strength and direction of the correlation between the independent variable <em data-effect=\"italics\">x</em> and the dependent variable <em data-effect=\"italics\">y</em>.",
+      "vi": "<span data-type=\"term\" id=\"term-00007\" group-by=\"c\">Hệ số tương quan</span>, được nhà thống kê Karl Pearson phát triển vào đầu những năm 1900, là thước đo mức độ mạnh yếu và chiều tương quan giữa biến độc lập <em data-effect=\"italics\">x</em> và biến phụ thuộc <em data-effect=\"italics\">y</em>.",
+      "enClean": "The correlation coefficient, which was developed by statistician Karl Pearson in the early 1900s, is a measure of the strength and direction of the correlation between the independent variable x and the dependent variable y.",
+      "viClean": "Hệ số tương quan, được nhà thống kê Karl Pearson phát triển vào đầu những năm 1900, là thước đo mức độ mạnh yếu và chiều tương quan giữa biến độc lập x và biến phụ thuộc y."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "The formula for <em data-effect=\"italics\">r</em> is shown below; however, technology, such as Excel or the statistical analysis program R, is typically used to calculate the correlation coefficient.",
+      "vi": "Công thức tính <em data-effect=\"italics\">r</em> được trình bày dưới đây; tuy nhiên, người ta thường sử dụng công nghệ, chẳng hạn như Excel hoặc chương trình phân tích thống kê R, để tính hệ số tương quan.",
+      "enClean": "The formula for r is shown below; however, technology, such as Excel or the statistical analysis program R, is typically used to calculate the correlation coefficient.",
+      "viClean": "Công thức tính r được trình bày dưới đây; tuy nhiên, người ta thường sử dụng công nghệ, chẳng hạn như Excel hoặc chương trình phân tích thống kê R, để tính hệ số tương quan."
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.1)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.1)</div></div>",
+      "enClean": "r = (n∑xy - (∑x)(∑y))/(√(n∑x^2 - ((∑x))^2)√(n∑y^2 - ((∑y))^2))",
+      "viClean": "r = (n∑xy - (∑x)(∑y))/(√(n∑x^2 - ((∑x))^2)√(n∑y^2 - ((∑y))^2))"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">n</em> refers to the number of data pairs and the symbol <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></span> indicates to sum the <em data-effect=\"italics\">x</em>-values.",
+      "vi": "trong đó <em data-effect=\"italics\">n</em> là số cặp dữ liệu và ký hiệu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></span> biểu thị phép tính tổng các giá trị <em data-effect=\"italics\">x</em>.",
+      "enClean": "where n refers to the number of data pairs and the symbol ∑x indicates to sum the x-values.",
+      "viClean": "trong đó n là số cặp dữ liệu và ký hiệu ∑x biểu thị phép tính tổng các giá trị x."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-14/14-1-correlation-analysis.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 14.2\">Table 14.2</a> provides a step-by-step procedure on how to calculate the correlation coefficient <em data-effect=\"italics\">r</em>.",
+      "vi": "<a href=\"../chapter-14/14-1-correlation-analysis.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.2\">Bảng 14.2</a> trình bày quy trình từng bước để tính hệ số tương quan <em data-effect=\"italics\">r</em>.",
+      "enClean": "Table 14.2 provides a step-by-step procedure on how to calculate the correlation coefficient r.",
+      "viClean": "Bảng 14.2 trình bày quy trình từng bước để tính hệ số tương quan r."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "14.2",
+      "numberVi": "Bảng 14.2",
+      "numberEn": "Table 14.2",
+      "titleVi": "Các bước tính hệ số tương quan",
+      "titleEn": "Steps for Calculating the Correlation Coefficient",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Biểu diễn bằng ký hiệu</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"left\">1. Tính tổng các giá trị <em data-effect=\"italics\">x</em>.</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">2. Tính tổng các giá trị <em data-effect=\"italics\">y</em>.</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><mi>y</mi></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">3. Nhân từng giá trị <em data-effect=\"italics\">x</em> với giá trị <em data-effect=\"italics\">y</em> tương ứng, rồi tính tổng các tích <em data-effect=\"italics\">xy</em> này.</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi><mi>y</mi></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">4. Bình phương từng giá trị <em data-effect=\"italics\">x</em>, sau đó tính tổng các giá trị bình phương này.</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">5. Bình phương từng giá trị <em data-effect=\"italics\">y</em>, sau đó tính tổng các giá trị bình phương này.</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">6. Xác định giá trị <em data-effect=\"italics\">n, </em>là số cặp dữ liệu.</td> <td class=\"vn\" data-align=\"left\"><em data-effect=\"italics\">n</em></td> </tr> <tr> <td class=\"vn\" data-align=\"left\">7. Sau đó, dùng các kết quả này thay vào công thức tính hệ số tương quan.</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Representation in Symbols</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"left\">1. Calculate the sum of the <em data-effect=\"italics\">x</em>-values.</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">2. Calculate the sum of the <em data-effect=\"italics\">y</em>-values.</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><mi>y</mi></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">3. Multiply each <em data-effect=\"italics\">x</em>-value by the corresponding <em data-effect=\"italics\">y</em>-value and calculate the sum of these<em data-effect=\"italics\"> xy</em> products.</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi><mi>y</mi></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">4. Square each <em data-effect=\"italics\">x</em>-value and then calculate the sum of these squared values.</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">5. Square each <em data-effect=\"italics\">y</em>-value and then calculate the sum of these squared values.</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">6. Determine the value of <em data-effect=\"italics\">n, </em>which is the number of data pairs.</td> <td class=\"eng\" data-align=\"left\"><em data-effect=\"italics\">n</em></td> </tr> <tr> <td class=\"eng\" data-align=\"left\">7. Use these results to then substitute into the formula for the correlation coefficient.</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Bước</div><div class=\"th-en\">Step</div></th> <th><div class=\"th-vi\">Biểu diễn bằng ký hiệu</div><div class=\"th-en\">Representation in Symbols</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1. Tính tổng các giá trị <em data-effect=\"italics\">x</em>.</div><div class=\"cell-en\">1. Calculate the sum of the <em data-effect=\"italics\">x</em>-values.</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">2. Tính tổng các giá trị <em data-effect=\"italics\">y</em>.</div><div class=\"cell-en\">2. Calculate the sum of the <em data-effect=\"italics\">y</em>-values.</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>∑</mo><mi>y</mi></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>∑</mo><mi>y</mi></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">3. Nhân từng giá trị <em data-effect=\"italics\">x</em> với giá trị <em data-effect=\"italics\">y</em> tương ứng, rồi tính tổng các tích <em data-effect=\"italics\">xy</em> này.</div><div class=\"cell-en\">3. Multiply each <em data-effect=\"italics\">x</em>-value by the corresponding <em data-effect=\"italics\">y</em>-value and calculate the sum of these<em data-effect=\"italics\"> xy</em> products.</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi><mi>y</mi></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi><mi>y</mi></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">4. Bình phương từng giá trị <em data-effect=\"italics\">x</em>, sau đó tính tổng các giá trị bình phương này.</div><div class=\"cell-en\">4. Square each <em data-effect=\"italics\">x</em>-value and then calculate the sum of these squared values.</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">5. Bình phương từng giá trị <em data-effect=\"italics\">y</em>, sau đó tính tổng các giá trị bình phương này.</div><div class=\"cell-en\">5. Square each <em data-effect=\"italics\">y</em>-value and then calculate the sum of these squared values.</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">6. Xác định giá trị <em data-effect=\"italics\">n, </em>là số cặp dữ liệu.</div><div class=\"cell-en\">6. Determine the value of <em data-effect=\"italics\">n, </em>which is the number of data pairs.</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">n</em></div><div class=\"cell-en\"><em data-effect=\"italics\">n</em></div></td> </tr> <tr> <td><div class=\"cell-vi\">7. Sau đó, dùng các kết quả này thay vào công thức tính hệ số tương quan.</div><div class=\"cell-en\">7. Use these results to then substitute into the formula for the correlation coefficient.</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math></div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Step",
+          "vi": "Bước",
+          "enHtml": "Step",
+          "viHtml": "Bước"
+        },
+        {
+          "en": "Representation in Symbols",
+          "vi": "Biểu diễn bằng ký hiệu",
+          "enHtml": "Representation in Symbols",
+          "viHtml": "Biểu diễn bằng ký hiệu"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1. Calculate the sum of the x-values.",
+            "vi": "1. Tính tổng các giá trị x.",
+            "enHtml": "1. Calculate the sum of the <em data-effect=\"italics\">x</em>-values.",
+            "viHtml": "1. Tính tổng các giá trị <em data-effect=\"italics\">x</em>."
+          },
+          {
+            "en": "∑x",
+            "vi": "∑x",
+            "enHtml": "<math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "2. Calculate the sum of the y-values.",
+            "vi": "2. Tính tổng các giá trị y.",
+            "enHtml": "2. Calculate the sum of the <em data-effect=\"italics\">y</em>-values.",
+            "viHtml": "2. Tính tổng các giá trị <em data-effect=\"italics\">y</em>."
+          },
+          {
+            "en": "∑y",
+            "vi": "∑y",
+            "enHtml": "<math display=\"inline\"><mrow><mo>∑</mo><mi>y</mi></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>∑</mo><mi>y</mi></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "3. Multiply each x-value by the corresponding y-value and calculate the sum of these xy products.",
+            "vi": "3. Nhân từng giá trị x với giá trị y tương ứng, rồi tính tổng các tích xy này.",
+            "enHtml": "3. Multiply each <em data-effect=\"italics\">x</em>-value by the corresponding <em data-effect=\"italics\">y</em>-value and calculate the sum of these<em data-effect=\"italics\"> xy</em> products.",
+            "viHtml": "3. Nhân từng giá trị <em data-effect=\"italics\">x</em> với giá trị <em data-effect=\"italics\">y</em> tương ứng, rồi tính tổng các tích <em data-effect=\"italics\">xy</em> này."
+          },
+          {
+            "en": "∑xy",
+            "vi": "∑xy",
+            "enHtml": "<math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi><mi>y</mi></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>∑</mo><mi>x</mi><mi>y</mi></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "4. Square each x-value and then calculate the sum of these squared values.",
+            "vi": "4. Bình phương từng giá trị x, sau đó tính tổng các giá trị bình phương này.",
+            "enHtml": "4. Square each <em data-effect=\"italics\">x</em>-value and then calculate the sum of these squared values.",
+            "viHtml": "4. Bình phương từng giá trị <em data-effect=\"italics\">x</em>, sau đó tính tổng các giá trị bình phương này."
+          },
+          {
+            "en": "∑x2",
+            "vi": "∑x2",
+            "enHtml": "<math display=\"inline\"><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "5. Square each y-value and then calculate the sum of these squared values.",
+            "vi": "5. Bình phương từng giá trị y, sau đó tính tổng các giá trị bình phương này.",
+            "enHtml": "5. Square each <em data-effect=\"italics\">y</em>-value and then calculate the sum of these squared values.",
+            "viHtml": "5. Bình phương từng giá trị <em data-effect=\"italics\">y</em>, sau đó tính tổng các giá trị bình phương này."
+          },
+          {
+            "en": "∑y2",
+            "vi": "∑y2",
+            "enHtml": "<math display=\"inline\"><mrow><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "6. Determine the value of n, which is the number of data pairs.",
+            "vi": "6. Xác định giá trị n, là số cặp dữ liệu.",
+            "enHtml": "6. Determine the value of <em data-effect=\"italics\">n, </em>which is the number of data pairs.",
+            "viHtml": "6. Xác định giá trị <em data-effect=\"italics\">n, </em>là số cặp dữ liệu."
+          },
+          {
+            "en": "n",
+            "vi": "n",
+            "enHtml": "<em data-effect=\"italics\">n</em>",
+            "viHtml": "<em data-effect=\"italics\">n</em>"
+          }
+        ],
+        [
+          {
+            "en": "7. Use these results to then substitute into the formula for the correlation coefficient.",
+            "vi": "7. Sau đó, dùng các kết quả này thay vào công thức tính hệ số tương quan.",
+            "enHtml": "7. Use these results to then substitute into the formula for the correlation coefficient.",
+            "viHtml": "7. Sau đó, dùng các kết quả này thay vào công thức tính hệ số tương quan."
+          },
+          {
+            "en": "r=n∑xy-∑x∑yn∑x2-∑x2n∑y2-∑y2r=n∑xy-∑x∑yn∑x2-∑x2n∑y2-∑y2",
+            "vi": "r=n∑xy-∑x∑yn∑x2-∑x2n∑y2-∑y2r=n∑xy-∑x∑yn∑x2-∑x2n∑y2-∑y2",
+            "enHtml": "<math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mrow><mn>xy</mn><mo>-</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></mrow><mrow><msqrt><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt><msqrt><mi>n</mi><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></msqrt></mrow></mfrac></mrow></math>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Note that since <em data-effect=\"italics\">r</em> is calculated using sample data, <em data-effect=\"italics\">r</em> is considered a sample statistic used to measure the strength of the correlation for the two population variables. Sample data indicates data based on a subset of the entire population.",
+      "vi": "Lưu ý rằng vì <em data-effect=\"italics\">r</em> được tính từ dữ liệu mẫu nên <em data-effect=\"italics\">r</em> được xem là một thống kê mẫu dùng để đo lường mức độ tương quan giữa hai biến tổng thể. Dữ liệu mẫu là dữ liệu dựa trên một tập hợp con của toàn bộ tổng thể.",
+      "enClean": "Note that since r is calculated using sample data, r is considered a sample statistic used to measure the strength of the correlation for the two population variables. Sample data indicates data based on a subset of the entire population.",
+      "viClean": "Lưu ý rằng vì r được tính từ dữ liệu mẫu nên r được xem là một thống kê mẫu dùng để đo lường mức độ tương quan giữa hai biến tổng thể. Dữ liệu mẫu là dữ liệu dựa trên một tập hợp con của toàn bộ tổng thể."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Given the complexity of this calculation, Excel or other software is typically used to calculate the correlation coefficient.",
+      "vi": "Do phép tính này phức tạp, thông thường người ta sử dụng Excel hoặc phần mềm khác để tính hệ số tương quan.",
+      "enClean": "Given the complexity of this calculation, Excel or other software is typically used to calculate the correlation coefficient.",
+      "viClean": "Do phép tính này phức tạp, thông thường người ta sử dụng Excel hoặc phần mềm khác để tính hệ số tương quan."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The Excel command to calculate the correlation coefficient uses the following format:",
+      "vi": "Lệnh Excel dùng để tính hệ số tương quan có định dạng như sau:",
+      "enClean": "The Excel command to calculate the correlation coefficient uses the following format:",
+      "viClean": "Lệnh Excel dùng để tính hệ số tương quan có định dạng như sau:"
+    },
+    {
+      "id": "code-21",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=CORREL(A1:A10, B1:B10)</pre>",
+      "vi": "<pre class=\"centered-code\">=CORREL(A1:A10, B1:B10)</pre>",
+      "enClean": "=CORREL(A1:A10, B1:B10)",
+      "viClean": "=CORREL(A1:A10, B1:B10)"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "where A1:A10 are the cells containing the <em data-effect=\"italics\">x</em>-values and B1:B10 are the cells containing the <em data-effect=\"italics\">y</em>-values.",
+      "vi": "trong đó A1:A10 là các ô chứa giá trị <em data-effect=\"italics\">x</em>, còn B1:B10 là các ô chứa giá trị <em data-effect=\"italics\">y</em>.",
+      "enClean": "where A1:A10 are the cells containing the x-values and B1:B10 are the cells containing the y-values.",
+      "viClean": "trong đó A1:A10 là các ô chứa giá trị x, còn B1:B10 là các ô chứa giá trị y."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "",
+      "titleEn": "",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00016\">Tải xuống <a href=\"https://openstax.org/r/excel_exhibits\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> chứa các hình minh họa Excel quan trọng của chương 14.</p> </div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00016\">Download the <a href=\"https://openstax.org/r/excel_exhibits\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 14 Excel exhibits.</p> </div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00016\">Download the <a href=\"https://openstax.org/r/excel_exhibits\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 14 Excel exhibits.</p><p class=\"vn sub-vi\" id=\"para-00016\">Tải xuống <a href=\"https://openstax.org/r/excel_exhibits\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> chứa các hình minh họa Excel quan trọng của chương 14.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Download the <a href=\"https://openstax.org/r/excel_exhibits\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 14 Excel exhibits.",
+          "vi": "Tải xuống <a href=\"https://openstax.org/r/excel_exhibits\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> chứa các hình minh họa Excel quan trọng của chương 14.",
+          "enClean": "Download the spreadsheet file containing key Chapter 14 Excel exhibits.",
+          "viClean": "Tải xuống tệp bảng tính chứa các hình minh họa Excel quan trọng của Chương 14."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Interpret a Correlation Coefficient",
+      "vi": "Diễn giải hệ số tương quan",
+      "enClean": "Interpret a Correlation Coefficient",
+      "viClean": "Diễn giải hệ số tương quan"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Once the value of <em data-effect=\"italics\">r</em> is calculated, this measurement provides two indicators for the correlation:",
+      "vi": "Sau khi tính được giá trị <em data-effect=\"italics\">r</em>, đại lượng này cung cấp hai chỉ báo về tương quan:",
+      "enClean": "Once the value of r is calculated, this measurement provides two indicators for the correlation:",
+      "viClean": "Sau khi tính được giá trị r, đại lượng này cung cấp hai chỉ báo về tương quan:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00002\" type=\"a\" class=\"reader-content-list\"> <li class=\"vn\">mức độ tương quan dựa trên <em data-effect=\"italics\">giá trị</em> của <em data-effect=\"italics\">r</em></li> <li class=\"vn\">hướng của mối tương quan dựa trên <em data-effect=\"italics\">dấu</em> của <em data-effect=\"italics\">r</em></li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00002\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng\">the strength of the correlation based on the <em data-effect=\"italics\">value</em> of <em data-effect=\"italics\">r</em></li> <li class=\"eng\">the direction of the correlation based on the <em data-effect=\"italics\">sign</em> of <em data-effect=\"italics\">r</em></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00002\" type=\"a\" class=\"reader-content-list\"> <li class=\"eng sub-en\">the strength of the correlation based on the <em data-effect=\"italics\">value</em> of <em data-effect=\"italics\">r</em></li><li class=\"vn sub-vi\">mức độ tương quan dựa trên <em data-effect=\"italics\">giá trị</em> của <em data-effect=\"italics\">r</em></li> <li class=\"eng sub-en\">the direction of the correlation based on the <em data-effect=\"italics\">sign</em> of <em data-effect=\"italics\">r</em></li><li class=\"vn sub-vi\">hướng của mối tương quan dựa trên <em data-effect=\"italics\">dấu</em> của <em data-effect=\"italics\">r</em></li> </ol>",
+      "items": [
+        {
+          "en": "the strength of the correlation based on the value of r",
+          "vi": "mức độ tương quan dựa trên giá trị của r"
+        },
+        {
+          "en": "the direction of the correlation based on the sign of r",
+          "vi": "hướng của mối tương quan dựa trên dấu của r"
+        }
+      ]
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">value</em> of <em data-effect=\"italics\">r</em> gives us this information:",
+      "vi": "<em data-effect=\"italics\">Giá trị</em> của <em data-effect=\"italics\">r</em> cung cấp cho chúng ta thông tin sau:",
+      "enClean": "The value of r gives us this information:",
+      "viClean": "Giá trị của r cung cấp cho chúng ta thông tin sau:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Giá trị của <em data-effect=\"italics\">r</em> luôn nằm trong khoảng từ <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math>: <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math>.</li> <li class=\"vn\">Độ lớn của hệ số tương quan <em data-effect=\"italics\">r</em> cho biết mức độ chặt chẽ của mối quan hệ tuyến tính giữa hai biến. Các giá trị của <em data-effect=\"italics\">r</em> gần <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> hoặc <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> cho thấy mối quan hệ tuyến tính chặt chẽ hơn.</li> <li class=\"vn\">Nếu <math display=\"inline\"><mrow><mi>r</mi><mo>&nbsp;</mo><mo>=</mo><mn>0</mn></mrow></math>, giữa hai biến không có mối quan hệ tuyến tính (không có <span data-type=\"term\" id=\"term-00013\" group-by=\"l\">tương quan tuyến tính</span>).</li> <li class=\"vn\">Nếu <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>, có tương quan dương hoàn hảo.</li> <li class=\"vn\">Nếu <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mo>-</mo><mn>1</mn><mo>,</mo></mrow></math>, có tương quan âm hoàn hảo. Trong cả hai trường hợp này, tất cả các điểm dữ liệu ban đầu đều nằm trên một đường thẳng.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">The value of <em data-effect=\"italics\">r</em> is always between <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math>: <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math>.</li> <li class=\"eng\">The size of the correlation <em data-effect=\"italics\">r</em> indicates the strength of the linear relationship between the two variables. Values of <em data-effect=\"italics\">r</em> close to <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> or to <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> indicate a stronger linear relationship.</li> <li class=\"eng\">If <math display=\"inline\"><mrow><mi>r</mi><mo>&nbsp;</mo><mo>=</mo><mn>0</mn></mrow></math>, there is no linear relationship between the two variables (no <span data-type=\"term\" id=\"term-00013\" group-by=\"l\">linear correlation</span>).</li> <li class=\"eng\">If <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>, there is perfect positive correlation.</li> <li class=\"eng\">If <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mo>-</mo><mn>1</mn><mo>,</mo></mrow></math> there is perfect negative correlation. In both of these cases, all the original data points lie on a straight line.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The value of <em data-effect=\"italics\">r</em> is always between <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> and <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math>: <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math>.</li><li class=\"vn sub-vi\">Giá trị của <em data-effect=\"italics\">r</em> luôn nằm trong khoảng từ <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> đến <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math>: <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo><mo>≤</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math>.</li> <li class=\"eng sub-en\">The size of the correlation <em data-effect=\"italics\">r</em> indicates the strength of the linear relationship between the two variables. Values of <em data-effect=\"italics\">r</em> close to <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> or to <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> indicate a stronger linear relationship.</li><li class=\"vn sub-vi\">Độ lớn của hệ số tương quan <em data-effect=\"italics\">r</em> cho biết mức độ chặt chẽ của mối quan hệ tuyến tính giữa hai biến. Các giá trị của <em data-effect=\"italics\">r</em> gần <math display=\"inline\"><mrow><mo>-</mo><mn>1</mn></mrow></math> hoặc <math display=\"inline\"><mrow><mo>+</mo><mn>1</mn></mrow></math> cho thấy mối quan hệ tuyến tính chặt chẽ hơn.</li> <li class=\"eng sub-en\">If <math display=\"inline\"><mrow><mi>r</mi><mo>&nbsp;</mo><mo>=</mo><mn>0</mn></mrow></math>, there is no linear relationship between the two variables (no <span data-type=\"term\" id=\"term-00013\" group-by=\"l\">linear correlation</span>).</li><li class=\"vn sub-vi\">Nếu <math display=\"inline\"><mrow><mi>r</mi><mo>&nbsp;</mo><mo>=</mo><mn>0</mn></mrow></math>, giữa hai biến không có mối quan hệ tuyến tính (không có <span data-type=\"term\" id=\"term-00013\" group-by=\"l\">tương quan tuyến tính</span>).</li> <li class=\"eng sub-en\">If <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>, there is perfect positive correlation.</li><li class=\"vn sub-vi\">Nếu <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>, có tương quan dương hoàn hảo.</li> <li class=\"eng sub-en\">If <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mo>-</mo><mn>1</mn><mo>,</mo></mrow></math> there is perfect negative correlation. In both of these cases, all the original data points lie on a straight line.</li><li class=\"vn sub-vi\">Nếu <math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mo>-</mo><mn>1</mn><mo>,</mo></mrow></math>, có tương quan âm hoàn hảo. Trong cả hai trường hợp này, tất cả các điểm dữ liệu ban đầu đều nằm trên một đường thẳng.</li> </ul>",
+      "items": [
+        {
+          "en": "The value of r is always between -1 and +1: -1 ≤ r ≤ 1.",
+          "vi": "Giá trị của r luôn nằm trong khoảng từ -1 đến +1: -1 ≤ r ≤ 1."
+        },
+        {
+          "en": "The size of the correlation r indicates the strength of the linear relationship between the two variables. Values of r close to -1 or to +1 indicate a stronger linear relationship.",
+          "vi": "Độ lớn của hệ số tương quan r cho biết mức độ chặt chẽ của mối quan hệ tuyến tính giữa hai biến. Các giá trị của r gần -1 hoặc +1 cho thấy mối quan hệ tuyến tính chặt chẽ hơn."
+        },
+        {
+          "en": "If r =0, there is no linear relationship between the two variables (no linear correlation).",
+          "vi": "Nếu r =0, giữa hai biến không có mối quan hệ tuyến tính (không có tương quan tuyến tính)."
+        },
+        {
+          "en": "If r=1, there is perfect positive correlation.",
+          "vi": "Nếu r=1, có tương quan dương hoàn hảo."
+        },
+        {
+          "en": "If r=-1, there is perfect negative correlation. In both of these cases, all the original data points lie on a straight line.",
+          "vi": "Nếu r=-1,, có tương quan âm hoàn hảo. Trong cả hai trường hợp này, tất cả các điểm dữ liệu ban đầu đều nằm trên một đường thẳng."
+        }
+      ]
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "The <em data-effect=\"italics\">sign</em> of <em data-effect=\"italics\">r</em> gives us this information:",
+      "vi": "<em data-effect=\"italics\">Dấu</em> của <em data-effect=\"italics\">r</em> cung cấp cho chúng ta thông tin sau:",
+      "enClean": "The sign of r gives us this information:",
+      "viClean": "Dấu của r cung cấp cho chúng ta thông tin sau:"
+    },
+    {
+      "id": "list-00004",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"vn\">Giá trị dương của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng tăng; và khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y</em> có xu hướng giảm (<em data-effect=\"italics\">tương quan dương</em>).</li> <li class=\"vn\">Giá trị âm của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng giảm; và khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y </em>có xu hướng tăng (<em data-effect=\"italics\">tương quan âm</em>).</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng\">A positive value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to increase, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to decrease (<em data-effect=\"italics\">positive correlation</em>).</li> <li class=\"eng\">A negative value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to decrease, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y </em>tends to increase (<em data-effect=\"italics\">negative correlation</em>).</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00004\" class=\"reader-content-list\"> <li class=\"eng sub-en\">A positive value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to increase, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y</em> tends to decrease (<em data-effect=\"italics\">positive correlation</em>).</li><li class=\"vn sub-vi\">Giá trị dương của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng tăng; và khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y</em> có xu hướng giảm (<em data-effect=\"italics\">tương quan dương</em>).</li> <li class=\"eng sub-en\">A negative value of <em data-effect=\"italics\">r</em> means that when <em data-effect=\"italics\">x</em> increases, <em data-effect=\"italics\">y</em> tends to decrease, and when <em data-effect=\"italics\">x</em> decreases, <em data-effect=\"italics\">y </em>tends to increase (<em data-effect=\"italics\">negative correlation</em>).</li><li class=\"vn sub-vi\">Giá trị âm của <em data-effect=\"italics\">r</em> có nghĩa là khi <em data-effect=\"italics\">x</em> tăng, <em data-effect=\"italics\">y</em> có xu hướng giảm; và khi <em data-effect=\"italics\">x</em> giảm, <em data-effect=\"italics\">y </em>có xu hướng tăng (<em data-effect=\"italics\">tương quan âm</em>).</li> </ul>",
+      "items": [
+        {
+          "en": "A positive value of r means that when x increases, y tends to increase, and when x decreases, y tends to decrease (positive correlation).",
+          "vi": "Giá trị dương của r có nghĩa là khi x tăng, y có xu hướng tăng; và khi x giảm, y có xu hướng giảm (tương quan dương)."
+        },
+        {
+          "en": "A negative value of r means that when x increases, y tends to decrease, and when x decreases, y tends to increase (negative correlation).",
+          "vi": "Giá trị âm của r có nghĩa là khi x tăng, y có xu hướng giảm; và khi x giảm, y có xu hướng tăng (tương quan âm)."
+        }
+      ]
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "Tương quan trong các ứng dụng tài chính",
+      "subtitleEn": "Correlation in Finance Applications",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00020\"><a href=\"https://openstax.org/r/video_correlation\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to This video on correlation concepts\">Video này trình bày các khái niệm về tương quan</a>, tập trung cụ thể vào ứng dụng trong tài chính.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00020\"><a href=\"https://openstax.org/r/video_correlation\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to This video on correlation concepts\">This video on correlation concepts</a> discusses them with a specific focus on finance applications.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00020\"><a href=\"https://openstax.org/r/video_correlation\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to This video on correlation concepts\">This video on correlation concepts</a> discusses them with a specific focus on finance applications.</p><p class=\"vn sub-vi\" id=\"para-00020\"><a href=\"https://openstax.org/r/video_correlation\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to This video on correlation concepts\">Video này trình bày các khái niệm về tương quan</a>, tập trung cụ thể vào ứng dụng trong tài chính.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "<a href=\"https://openstax.org/r/video_correlation\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to This video on correlation concepts\">This video on correlation concepts</a> discusses them with a specific focus on finance applications.",
+          "vi": "<a href=\"https://openstax.org/r/video_correlation\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to This video on correlation concepts\">Video này trình bày các khái niệm về tương quan</a>, tập trung cụ thể vào ứng dụng trong tài chính.",
+          "enClean": "This video on correlation concepts discusses them with a specific focus on finance applications.",
+          "viClean": "Video này về các khái niệm tương quan thảo luận các khái niệm đó, tập trung cụ thể vào ứng dụng trong tài chính."
+        }
+      ]
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "The Excel command used to find the value of the correlation coefficient for the Nike stock versus S&amp;P 500 example (refer back to <a href=\"../chapter-14/14-1-correlation-analysis.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 14.1\">Table 14.1</a>) is",
+      "vi": "Lệnh Excel dùng để xác định giá trị hệ số tương quan trong ví dụ về cổ phiếu Nike so với S&amp;P 500 (xem lại <a href=\"../chapter-14/14-1-correlation-analysis.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.1\">Bảng 14.1</a>) là",
+      "enClean": "The Excel command used to find the value of the correlation coefficient for the Nike stock versus S&P 500 example (refer back to Table 14.1) is",
+      "viClean": "Lệnh Excel dùng để xác định giá trị hệ số tương quan trong ví dụ về cổ phiếu Nike so với S&P 500 (xem lại Bảng 14.1) là"
+    },
+    {
+      "id": "code-33",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=CORREL(B2:B14,C2:C14)</pre>",
+      "vi": "<pre class=\"centered-code\">=CORREL(B2:B14,C2:C14)</pre>",
+      "enClean": "=CORREL(B2:B14,C2:C14)",
+      "viClean": "=CORREL(B2:B14,C2:C14)"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "In this example, the value of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>r</mi></mrow></math></span> is calculated by Excel to be <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mn>0.928</mn></mrow></math></span>.",
+      "vi": "Trong ví dụ này, Excel tính giá trị <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>r</mi></mrow></math></span> bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo><mn>0,928</mn></mrow></math></span>.",
+      "enClean": "In this example, the value of r is calculated by Excel to be r=0.928.",
+      "viClean": "Trong ví dụ này, Excel tính giá trị r bằng r=0,928."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "Since this is a positive value close to 1, we conclude that the relationship between Nike stock and the value of the S&amp;P 500 over this time period represents a strong, positive correlation.",
+      "vi": "Vì đây là giá trị dương gần bằng 1, chúng ta kết luận rằng mối quan hệ giữa cổ phiếu Nike và giá trị của S&amp;P 500 trong giai đoạn này thể hiện tương quan dương mạnh.",
+      "enClean": "Since this is a positive value close to 1, we conclude that the relationship between Nike stock and the value of the S&P 500 over this time period represents a strong, positive correlation.",
+      "viClean": "Vì đây là giá trị dương gần bằng 1, chúng ta kết luận rằng mối quan hệ giữa cổ phiếu Nike và giá trị của S&P 500 trong giai đoạn này thể hiện tương quan dương mạnh."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "The correlation coefficient <em data-effect=\"italics\">r</em> can also be determined using the statistical capability on the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"f\">financial calculator</span>:",
+      "vi": "Hệ số tương quan <em data-effect=\"italics\">r</em> cũng có thể được xác định bằng chức năng thống kê trên <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"f\">máy tính tài chính</span>:",
+      "enClean": "The correlation coefficient r can also be determined using the statistical capability on the financial calculator:",
+      "viClean": "Hệ số tương quan r cũng có thể được xác định bằng chức năng thống kê trên máy tính tài chính:"
+    },
+    {
+      "id": "list-00005",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00005\" class=\"reader-content-list\"> <li class=\"vn\">Bước 1 là nhập dữ liệu vào máy tính (sử dụng chức năng <span class=\"secondary-function\">[DATA]</span> nằm phía trên phím <span class=\"primary-function\">7</span>).</li> <li class=\"vn\">Bước 2 là truy cập các kết quả thống kê do máy tính cung cấp (sử dụng chức năng <span class=\"secondary-function\">[STAT]</span> nằm phía trên phím <span class=\"primary-function\">8</span>) rồi cuộn đến kết quả hệ số tương quan.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00005\" class=\"reader-content-list\"> <li class=\"eng\">Step 1 is to enter the data in the calculator (using the <span class=\"secondary-function\">[DATA]</span> function that is located above the <span class=\"primary-function\">7</span> key).</li> <li class=\"eng\">Step 2 is to access the statistical results provided by the calculator (using the <span class=\"secondary-function\">[STAT]</span> function that is located above the <span class=\"primary-function\">8</span> key) and scroll to the correlation coefficient results.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00005\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Step 1 is to enter the data in the calculator (using the <span class=\"secondary-function\">[DATA]</span> function that is located above the <span class=\"primary-function\">7</span> key).</li><li class=\"vn sub-vi\">Bước 1 là nhập dữ liệu vào máy tính (sử dụng chức năng <span class=\"secondary-function\">[DATA]</span> nằm phía trên phím <span class=\"primary-function\">7</span>).</li> <li class=\"eng sub-en\">Step 2 is to access the statistical results provided by the calculator (using the <span class=\"secondary-function\">[STAT]</span> function that is located above the <span class=\"primary-function\">8</span> key) and scroll to the correlation coefficient results.</li><li class=\"vn sub-vi\">Bước 2 là truy cập các kết quả thống kê do máy tính cung cấp (sử dụng chức năng <span class=\"secondary-function\">[STAT]</span> nằm phía trên phím <span class=\"primary-function\">8</span>) rồi cuộn đến kết quả hệ số tương quan.</li> </ul>",
+      "items": [
+        {
+          "en": "Step 1 is to enter the data in the calculator (using the [DATA] function that is located above the 7 key).",
+          "vi": "Bước 1 là nhập dữ liệu vào máy tính (sử dụng chức năng [DATA] nằm phía trên phím 7)."
+        },
+        {
+          "en": "Step 2 is to access the statistical results provided by the calculator (using the [STAT] function that is located above the 8 key) and scroll to the correlation coefficient results.",
+          "vi": "Bước 2 là truy cập các kết quả thống kê do máy tính cung cấp (sử dụng chức năng [STAT] nằm phía trên phím 8) rồi cuộn đến kết quả hệ số tương quan."
+        }
+      ]
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "Follow the steps in <a href=\"../chapter-14/14-1-correlation-analysis.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 14.3\">Table 14.3</a> for calculating the correlation data for the data set of Nike stock price and value of the S&amp;P 500 shown previously.",
+      "vi": "Thực hiện các bước trong <a href=\"../chapter-14/14-1-correlation-analysis.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.3\">Bảng 14.3</a> để tính các chỉ số tương quan cho bộ dữ liệu về giá cổ phiếu Nike và giá trị của S&amp;P 500 đã trình bày trước đó.",
+      "enClean": "Follow the steps in Table 14.3 for calculating the correlation data for the data set of Nike stock price and value of the S&P 500 shown previously.",
+      "viClean": "Thực hiện các bước trong Bảng 14.3 để tính các chỉ số tương quan cho bộ dữ liệu về giá cổ phiếu Nike và giá trị của S&P 500 đã trình bày trước đó."
+    },
+    {
+      "id": "table-00003",
+      "type": "table",
+      "number": "14.3",
+      "numberVi": "Bảng 14.3",
+      "numberEn": "Table 14.3",
+      "titleVi": "Các bước sử dụng máy tính để tìm mối quan hệ giữa giá cổ phiếu Nike và giá trị của S&P 500<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup>",
+      "titleEn": "Calculator Steps for Finding the Relationship between Nike Stock Price and Value of S&P 500<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup>",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Chuyển sang chế độ nhập <span class=\"secondary-function\">[DATA]</span></td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></td> <td class=\"vn\" data-align=\"left\">X01</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Xóa dữ liệu trước đó</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"vn\" data-align=\"left\">X01</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">x</em> đầu tiên là 2.912,43</td> <td class=\"vn\" data-align=\"left\">2912.43 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">X01 =</td> <td class=\"vn\" data-align=\"right\">2,912.43</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">y</em> đầu tiên là 87,18</td> <td class=\"vn\" data-align=\"left\">87.18 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"vn\" data-align=\"right\">87.18</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">6</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">X02</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">7</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">x</em> thứ hai là 3.044,31</td> <td class=\"vn\" data-align=\"left\">3044.31 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">X02 =</td> <td class=\"vn\" data-align=\"right\">3,044.31</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">8</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">9</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">y</em> thứ hai là 98,58</td> <td class=\"vn\" data-align=\"left\">98.58 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"vn\" data-align=\"right\">98.58</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">10</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">X03</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">11</td> <td class=\"vn\" data-align=\"left\">Tiếp tục nhập các giá trị dữ liệu còn lại</td> <td data-align=\"left\"> </td><td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"vn\" data-align=\"center\">12</td> <td class=\"vn\" data-align=\"left\">Vào chế độ <span class=\"secondary-function\">[STAT]</span></td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></td> <td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"vn\" data-align=\"center\">13</td> <td class=\"vn\" data-align=\"left\">Nhấn <span class=\"secondary-function\">[SET]</span> cho đến khi LIN xuất hiện</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></td> <td class=\"vn\" data-align=\"left\">LIN</td> <td data-align=\"right\"> </td></tr> <tr> <td class=\"vn\" data-align=\"center\">14</td> <td class=\"vn\" data-align=\"left\">Chuyển đến kết quả thống kê thứ nhất</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">13.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">15</td> <td class=\"vn\" data-align=\"left\">Chuyển đến kết quả thống kê tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">3,480.86</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">16</td> <td class=\"vn\" data-align=\"left\">Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">r</em> được hiển thị</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">0.93</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Enter <span class=\"secondary-function\">[DATA]</span> entry mode</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></td> <td class=\"eng\" data-align=\"left\">X01</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Clear any previous data</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"eng\" data-align=\"left\">X01</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter first <em data-effect=\"italics\">x-</em>value of 2912.43</td> <td class=\"eng\" data-align=\"left\">2912.43 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">X01 =</td> <td class=\"eng\" data-align=\"right\">2,912.43</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Enter first <em data-effect=\"italics\">y-</em>value of 87.18</td> <td class=\"eng\" data-align=\"left\">87.18 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"eng\" data-align=\"right\">87.18</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">6</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">X02</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">7</td> <td class=\"eng\" data-align=\"left\">Enter second <em data-effect=\"italics\">x-</em>value of 3044.31</td> <td class=\"eng\" data-align=\"left\">3044.31 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">X02 =</td> <td class=\"eng\" data-align=\"right\">3,044.31</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">8</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">9</td> <td class=\"eng\" data-align=\"left\">Enter second <em data-effect=\"italics\">y</em>-value of 98.58</td> <td class=\"eng\" data-align=\"left\">98.58 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"eng\" data-align=\"right\">98.58</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">10</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">X03</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">11</td> <td class=\"eng\" data-align=\"left\">Continue to enter remaining data values</td> <td data-align=\"left\"> </td><td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"eng\" data-align=\"center\">12</td> <td class=\"eng\" data-align=\"left\">Enter <span class=\"secondary-function\">[STAT]</span> mode</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></td> <td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"eng\" data-align=\"center\">13</td> <td class=\"eng\" data-align=\"left\">Press <span class=\"secondary-function\">[SET]</span> until LIN appears</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></td> <td class=\"eng\" data-align=\"left\">LIN</td> <td data-align=\"right\"> </td></tr> <tr> <td class=\"eng\" data-align=\"center\">14</td> <td class=\"eng\" data-align=\"left\">Move to 1<sup>st</sup> statistical result</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">13.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">15</td> <td class=\"eng\" data-align=\"left\">Move to next statistical result</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">3,480.86</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">16</td> <td class=\"eng\" data-align=\"left\">Continue to scroll down until the value of <em data-effect=\"italics\">r</em> is displayed</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">0.93</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00003\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Bước</div><div class=\"th-en\">Step</div></th> <th><div class=\"th-vi\">Mô tả</div><div class=\"th-en\">Description</div></th> <th><div class=\"th-vi\">Nhập</div><div class=\"th-en\">Enter</div></th> <th><div class=\"th-vi\">Hiển thị</div><div class=\"th-en\">Display</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">Chuyển sang chế độ nhập <span class=\"secondary-function\">[DATA]</span></div><div class=\"cell-en\">Enter <span class=\"secondary-function\">[DATA]</span> entry mode</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></div></td> <td><div class=\"cell-vi\">X01</div><div class=\"cell-en\">X01</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">Xóa dữ liệu trước đó</div><div class=\"cell-en\">Clear any previous data</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div></td> <td><div class=\"cell-vi\">X01</div><div class=\"cell-en\">X01</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">x</em> đầu tiên là 2.912,43</div><div class=\"cell-en\">Enter first <em data-effect=\"italics\">x-</em>value of 2912.43</div></td> <td><div class=\"cell-vi\">2912.43 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">2912.43 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X01 =</div><div class=\"cell-en\">X01 =</div></td> <td><div class=\"cell-vi\">2,912.43</div><div class=\"cell-en\">2,912.43</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y01&nbsp;=</div><div class=\"cell-en\">Y01&nbsp;=</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">y</em> đầu tiên là 87,18</div><div class=\"cell-en\">Enter first <em data-effect=\"italics\">y-</em>value of 87.18</div></td> <td><div class=\"cell-vi\">87.18 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">87.18 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">Y01&nbsp;=</div><div class=\"cell-en\">Y01&nbsp;=</div></td> <td><div class=\"cell-vi\">87.18</div><div class=\"cell-en\">87.18</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">X02</div><div class=\"cell-en\">X02</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">x</em> thứ hai là 3.044,31</div><div class=\"cell-en\">Enter second <em data-effect=\"italics\">x-</em>value of 3044.31</div></td> <td><div class=\"cell-vi\">3044.31 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">3044.31 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X02 =</div><div class=\"cell-en\">X02 =</div></td> <td><div class=\"cell-vi\">3,044.31</div><div class=\"cell-en\">3,044.31</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y02&nbsp;=</div><div class=\"cell-en\">Y02&nbsp;=</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">y</em> thứ hai là 98,58</div><div class=\"cell-en\">Enter second <em data-effect=\"italics\">y</em>-value of 98.58</div></td> <td><div class=\"cell-vi\">98.58 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">98.58 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">Y02&nbsp;=</div><div class=\"cell-en\">Y02&nbsp;=</div></td> <td><div class=\"cell-vi\">98.58</div><div class=\"cell-en\">98.58</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">X03</div><div class=\"cell-en\">X03</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">Tiếp tục nhập các giá trị dữ liệu còn lại</div><div class=\"cell-en\">Continue to enter remaining data values</div></td> <td data-align=\"left\"> </td><td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">Vào chế độ <span class=\"secondary-function\">[STAT]</span></div><div class=\"cell-en\">Enter <span class=\"secondary-function\">[STAT]</span> mode</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></div></td> <td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td><div class=\"cell-vi\">13</div><div class=\"cell-en\">13</div></td> <td><div class=\"cell-vi\">Nhấn <span class=\"secondary-function\">[SET]</span> cho đến khi LIN xuất hiện</div><div class=\"cell-en\">Press <span class=\"secondary-function\">[SET]</span> until LIN appears</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></div></td> <td><div class=\"cell-vi\">LIN</div><div class=\"cell-en\">LIN</div></td> <td data-align=\"right\"> </td></tr> <tr> <td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê thứ nhất</div><div class=\"cell-en\">Move to 1<sup>st</sup> statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">13.00</div><div class=\"cell-en\">13.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê tiếp theo</div><div class=\"cell-en\">Move to next statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">3,480.86</div><div class=\"cell-en\">3,480.86</div></td> </tr> <tr> <td><div class=\"cell-vi\">16</div><div class=\"cell-en\">16</div></td> <td><div class=\"cell-vi\">Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">r</em> được hiển thị</div><div class=\"cell-en\">Continue to scroll down until the value of <em data-effect=\"italics\">r</em> is displayed</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>r</mi><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">0.93</div><div class=\"cell-en\">0.93</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Step",
+          "vi": "Bước",
+          "enHtml": "Step",
+          "viHtml": "Bước"
+        },
+        {
+          "en": "Description",
+          "vi": "Mô tả",
+          "enHtml": "Description",
+          "viHtml": "Mô tả"
+        },
+        {
+          "en": "Enter",
+          "vi": "Nhập",
+          "enHtml": "Enter",
+          "viHtml": "Nhập"
+        },
+        {
+          "en": "Display",
+          "vi": "Hiển thị",
+          "enHtml": "Display",
+          "viHtml": "Hiển thị"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "Enter [DATA] entry mode",
+            "vi": "Chuyển sang chế độ nhập [DATA]",
+            "enHtml": "Enter <span class=\"secondary-function\">[DATA]</span> entry mode",
+            "viHtml": "Chuyển sang chế độ nhập <span class=\"secondary-function\">[DATA]</span>"
+          },
+          {
+            "en": "2ND [DATA]",
+            "vi": "2ND [DATA]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DỮ LIỆU]</span>"
+          },
+          {
+            "en": "X01",
+            "vi": "X01",
+            "enHtml": "X01",
+            "viHtml": "X01"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "Clear any previous data",
+            "vi": "Xóa dữ liệu trước đó",
+            "enHtml": "Clear any previous data",
+            "viHtml": "Xóa dữ liệu trước đó"
+          },
+          {
+            "en": "2ND [CLR WORK]",
+            "vi": "2ND [CLR WORK]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[XÓA WORK]</span>"
+          },
+          {
+            "en": "X01",
+            "vi": "X01",
+            "enHtml": "X01",
+            "viHtml": "X01"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "Enter first x-value of 2912.43",
+            "vi": "Nhập giá trị x đầu tiên là 2.912,43",
+            "enHtml": "Enter first <em data-effect=\"italics\">x-</em>value of 2912.43",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">x-</em> đầu tiên là 2912.43"
+          },
+          {
+            "en": "2912.43 ENTER",
+            "vi": "2912.43 ENTER",
+            "enHtml": "2912.43 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "2912.43 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X01 =",
+            "vi": "X01 =",
+            "enHtml": "X01 =",
+            "viHtml": "X01 ="
+          },
+          {
+            "en": "2,912.43",
+            "vi": "2,912.43",
+            "enHtml": "2,912.43",
+            "viHtml": "2,912.43"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y01 =",
+            "vi": "Y01 =",
+            "enHtml": "Y01&nbsp;=",
+            "viHtml": "Y01&nbsp;="
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "Enter first y-value of 87.18",
+            "vi": "Nhập giá trị y đầu tiên là 87,18",
+            "enHtml": "Enter first <em data-effect=\"italics\">y-</em>value of 87.18",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">y-</em> đầu tiên là 87.18"
+          },
+          {
+            "en": "87.18 ENTER",
+            "vi": "87.18 ENTER",
+            "enHtml": "87.18 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "87.18 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "Y01 =",
+            "vi": "Y01 =",
+            "enHtml": "Y01&nbsp;=",
+            "viHtml": "Y01&nbsp;="
+          },
+          {
+            "en": "87.18",
+            "vi": "87.18",
+            "enHtml": "87.18",
+            "viHtml": "87.18"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "X02",
+            "vi": "X02",
+            "enHtml": "X02",
+            "viHtml": "X02"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "Enter second x-value of 3044.31",
+            "vi": "Nhập giá trị x thứ hai là 3.044,31",
+            "enHtml": "Enter second <em data-effect=\"italics\">x-</em>value of 3044.31",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">x</em> thứ hai là 3044.31"
+          },
+          {
+            "en": "3044.31 ENTER",
+            "vi": "3044.31 ENTER",
+            "enHtml": "3044.31 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "3044.31 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X02 =",
+            "vi": "X02 =",
+            "enHtml": "X02 =",
+            "viHtml": "X02 ="
+          },
+          {
+            "en": "3,044.31",
+            "vi": "3,044.31",
+            "enHtml": "3,044.31",
+            "viHtml": "3,044.31"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y02 =",
+            "vi": "Y02 =",
+            "enHtml": "Y02&nbsp;=",
+            "viHtml": "Y02&nbsp;="
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "Enter second y-value of 98.58",
+            "vi": "Nhập giá trị y thứ hai là 98,58",
+            "enHtml": "Enter second <em data-effect=\"italics\">y</em>-value of 98.58",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">y</em> thứ hai là 98.58"
+          },
+          {
+            "en": "98.58 ENTER",
+            "vi": "98.58 ENTER",
+            "enHtml": "98.58 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "98.58 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "Y02 =",
+            "vi": "Y02 =",
+            "enHtml": "Y02&nbsp;=",
+            "viHtml": "Y02&nbsp;="
+          },
+          {
+            "en": "98.58",
+            "vi": "98.58",
+            "enHtml": "98.58",
+            "viHtml": "98.58"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "X03",
+            "vi": "X03",
+            "enHtml": "X03",
+            "viHtml": "X03"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "Continue to enter remaining data values",
+            "vi": "Tiếp tục nhập các giá trị dữ liệu còn lại",
+            "enHtml": "Continue to enter remaining data values",
+            "viHtml": "Tiếp tục nhập các giá trị dữ liệu còn lại"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "Enter [STAT] mode",
+            "vi": "Vào chế độ [STAT]",
+            "enHtml": "Enter <span class=\"secondary-function\">[STAT]</span> mode",
+            "viHtml": "Vào chế độ <span class=\"secondary-function\">[STAT]</span>"
+          },
+          {
+            "en": "2ND [STAT]",
+            "vi": "2ND [STAT]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[THỐNG KÊ]</span>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "13",
+            "vi": "13",
+            "enHtml": "13",
+            "viHtml": "13"
+          },
+          {
+            "en": "Press [SET] until LIN appears",
+            "vi": "Nhấn [SET] cho đến khi LIN xuất hiện",
+            "enHtml": "Press <span class=\"secondary-function\">[SET]</span> until LIN appears",
+            "viHtml": "Nhấn <span class=\"secondary-function\">[SET]</span> cho đến khi LIN xuất hiện"
+          },
+          {
+            "en": "2ND [SET]",
+            "vi": "2ND [SET]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CÀI ĐẶT]</span>"
+          },
+          {
+            "en": "LIN",
+            "vi": "LIN",
+            "enHtml": "LIN",
+            "viHtml": "LIN"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          },
+          {
+            "en": "Move to 1st statistical result",
+            "vi": "Chuyển đến kết quả thống kê thứ nhất",
+            "enHtml": "Move to 1<sup>st</sup> statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê thứ 1<sup>st</sup>"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "n=",
+            "vi": "n=",
+            "enHtml": "<math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "13.00",
+            "vi": "13.00",
+            "enHtml": "13.00",
+            "viHtml": "13.00"
+          }
+        ],
+        [
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "Move to next statistical result",
+            "vi": "Chuyển đến kết quả thống kê tiếp theo",
+            "enHtml": "Move to next statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "x¯=",
+            "vi": "x¯=",
+            "enHtml": "<math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "3,480.86",
+            "vi": "3,480.86",
+            "enHtml": "3,480.86",
+            "viHtml": "3,480.86"
+          }
+        ],
+        [
+          {
+            "en": "16",
+            "vi": "16",
+            "enHtml": "16",
+            "viHtml": "16"
+          },
+          {
+            "en": "Continue to scroll down until the value of r is displayed",
+            "vi": "Tiếp tục cuộn xuống cho đến khi giá trị r được hiển thị",
+            "enHtml": "Continue to scroll down until the value of <em data-effect=\"italics\">r</em> is displayed",
+            "viHtml": "Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">r</em> được hiển thị"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "r=",
+            "vi": "r=",
+            "enHtml": "<math display=\"inline\"><mrow><mi>r</mi><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>r</mi><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "0.93",
+            "vi": "0.93",
+            "enHtml": "0.93",
+            "viHtml": "0.93"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "From the statistical results shown on the calculator display, the correlation coefficient <em data-effect=\"italics\">r</em> is 0.93, which indicates that the relationship between Nike stock and the value of the S&amp;P 500 over this time period represents a strong, positive correlation.",
+      "vi": "Từ các kết quả thống kê hiển thị trên màn hình máy tính, hệ số tương quan <em data-effect=\"italics\">r</em> là 0,93, cho thấy mối quan hệ giữa cổ phiếu Nike và giá trị của S&amp;P 500 trong giai đoạn này có tương quan dương mạnh.",
+      "enClean": "From the statistical results shown on the calculator display, the correlation coefficient r is 0.93, which indicates that the relationship between Nike stock and the value of the S&P 500 over this time period represents a strong, positive correlation.",
+      "viClean": "Từ các kết quả thống kê hiển thị trên màn hình máy tính, hệ số tương quan r là 0,93, cho thấy mối quan hệ giữa cổ phiếu Nike và giá trị của S&P 500 trong giai đoạn này có tương quan dương mạnh."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "Note: A strong correlation does not suggest that <em data-effect=\"italics\">x</em> causes <em data-effect=\"italics\">y</em> or <em data-effect=\"italics\">y</em> causes <em data-effect=\"italics\">x</em>. We must remember that <em data-effect=\"italics\">correlation does not imply causation.</em>",
+      "vi": "Lưu ý: Tương quan mạnh không cho thấy <em data-effect=\"italics\">x</em> gây ra <em data-effect=\"italics\">y</em> hoặc <em data-effect=\"italics\">y</em> gây ra <em data-effect=\"italics\">x</em>. Cần nhớ rằng <em data-effect=\"italics\">tương quan không hàm ý quan hệ nhân quả.</em>",
+      "enClean": "Note: A strong correlation does not suggest that x causes y or y causes x. We must remember that correlation does not imply causation.",
+      "viClean": "Lưu ý: Tương quan mạnh không cho thấy x gây ra y hoặc y gây ra x. Cần nhớ rằng tương quan không hàm ý quan hệ nhân quả."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Test a Correlation Coefficient for Significance",
+      "vi": "Kiểm định ý nghĩa thống kê của hệ số tương quan",
+      "enClean": "Test a Correlation Coefficient for Significance",
+      "viClean": "Kiểm định ý nghĩa thống kê của hệ số tương quan"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "The correlation coefficient, <em data-effect=\"italics\">r</em>, tells us about the strength and direction of the linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em>. The sample data are used to compute <em data-effect=\"italics\">r</em>, the correlation coefficient for the sample. If we had data for the entire population (that is, all measurements of interest), we could find the population correlation coefficient, which is labeled as the Greek letter <em data-effect=\"italics\">ρ</em> (pronounced “rho”). But because we have only sample data, we cannot calculate the population correlation coefficient. The sample correlation coefficient, <em data-effect=\"italics\">r</em>, is our estimate of the unknown population correlation coefficient.",
+      "vi": "Hệ số tương quan <em data-effect=\"italics\">r</em> cho biết mức độ mạnh yếu và chiều hướng của mối quan hệ tuyến tính giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>. Dữ liệu mẫu được sử dụng để tính <em data-effect=\"italics\">r</em>, tức hệ số tương quan của mẫu. Nếu có dữ liệu của toàn bộ tổng thể (nghĩa là tất cả các phép đo cần quan tâm), ta có thể xác định hệ số tương quan tổng thể, được ký hiệu bằng chữ cái Hy Lạp <em data-effect=\"italics\">ρ</em> (đọc là “rho”). Tuy nhiên, vì chỉ có dữ liệu mẫu nên ta không thể tính hệ số tương quan tổng thể. Hệ số tương quan mẫu <em data-effect=\"italics\">r</em> là ước lượng của ta về hệ số tương quan tổng thể chưa biết.",
+      "enClean": "The correlation coefficient, r, tells us about the strength and direction of the linear relationship between x and y. The sample data are used to compute r, the correlation coefficient for the sample. If we had data for the entire population (that is, all measurements of interest), we could find the population correlation coefficient, which is labeled as the Greek letter ρ (pronounced “rho”). But because we have only sample data, we cannot calculate the population correlation coefficient. The sample correlation coefficient, r, is our estimate of the unknown population correlation coefficient.",
+      "viClean": "Hệ số tương quan r cho biết mức độ mạnh yếu và chiều hướng của mối quan hệ tuyến tính giữa x và y. Dữ liệu mẫu được sử dụng để tính r, tức hệ số tương quan của mẫu. Nếu có dữ liệu của toàn bộ tổng thể (nghĩa là tất cả các phép đo cần quan tâm), ta có thể xác định hệ số tương quan tổng thể, được ký hiệu bằng chữ cái Hy Lạp ρ (đọc là “rho”). Tuy nhiên, vì chỉ có dữ liệu mẫu nên ta không thể tính hệ số tương quan tổng thể. Hệ số tương quan mẫu r là ước lượng của ta về hệ số tương quan tổng thể chưa biết."
+    },
+    {
+      "id": "list-00006",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00006\" class=\"reader-content-list\"> <li class=\"vn\"><em data-effect=\"italics\">ρ</em> = hệ số tương quan tổng thể (chưa biết)</li> <li class=\"vn\"><em data-effect=\"italics\">r</em> = hệ số tương quan mẫu (đã biết; được tính từ dữ liệu mẫu)</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00006\" class=\"reader-content-list\"> <li class=\"eng\"><em data-effect=\"italics\">ρ</em> = population correlation coefficient (unknown)</li> <li class=\"eng\"><em data-effect=\"italics\">r</em> = sample correlation coefficient (known; calculated from sample data)</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00006\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">ρ</em> = population correlation coefficient (unknown)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">ρ</em> = hệ số tương quan tổng thể (chưa biết)</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">r</em> = sample correlation coefficient (known; calculated from sample data)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">r</em> = hệ số tương quan mẫu (đã biết; được tính từ dữ liệu mẫu)</li> </ul>",
+      "items": [
+        {
+          "en": "ρ = population correlation coefficient (unknown)",
+          "vi": "ρ = hệ số tương quan tổng thể (chưa biết)"
+        },
+        {
+          "en": "r = sample correlation coefficient (known; calculated from sample data)",
+          "vi": "r = hệ số tương quan mẫu (đã biết; được tính từ dữ liệu mẫu)"
+        }
+      ]
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "An important step in the correlation analysis is to determine if the correlation is significant. By this, we are asking if the correlation is strong enough to allow meaningful predictions for <em data-effect=\"italics\">y </em>based on values of <em data-effect=\"italics\">x</em>. One method to test the significance of the correlation is to employ a hypothesis test. The hypothesis test lets us decide whether the value of the population correlation coefficient <em data-effect=\"italics\">ρ</em> is close to zero or significantly different from zero. We decide this based on the sample correlation coefficient <em data-effect=\"italics\">r</em> and the sample size <em data-effect=\"italics\">n</em>.",
+      "vi": "Một bước quan trọng trong phân tích tương quan là xác định xem tương quan có ý nghĩa thống kê hay không. Điều này có nghĩa là ta cần xem tương quan có đủ mạnh để đưa ra các giá trị dự báo có ý nghĩa cho <em data-effect=\"italics\">y </em>dựa trên các giá trị của <em data-effect=\"italics\">x</em> hay không. Một phương pháp kiểm định ý nghĩa thống kê của tương quan là sử dụng kiểm định giả thuyết. Kiểm định giả thuyết giúp ta quyết định xem giá trị của hệ số tương quan tổng thể <em data-effect=\"italics\">ρ</em> có gần bằng không hay khác không một cách có ý nghĩa thống kê. Ta đưa ra quyết định này dựa trên hệ số tương quan mẫu <em data-effect=\"italics\">r</em> và cỡ mẫu <em data-effect=\"italics\">n</em>.",
+      "enClean": "An important step in the correlation analysis is to determine if the correlation is significant. By this, we are asking if the correlation is strong enough to allow meaningful predictions for y based on values of x. One method to test the significance of the correlation is to employ a hypothesis test. The hypothesis test lets us decide whether the value of the population correlation coefficient ρ is close to zero or significantly different from zero. We decide this based on the sample correlation coefficient r and the sample size n.",
+      "viClean": "Một bước quan trọng trong phân tích tương quan là xác định xem tương quan có ý nghĩa thống kê hay không. Điều này có nghĩa là ta cần xem tương quan có đủ mạnh để đưa ra các giá trị dự báo có ý nghĩa cho y dựa trên các giá trị của x hay không. Một phương pháp kiểm định ý nghĩa thống kê của tương quan là sử dụng kiểm định giả thuyết. Kiểm định giả thuyết giúp ta quyết định xem giá trị của hệ số tương quan tổng thể ρ có gần bằng không hay khác không một cách có ý nghĩa thống kê. Ta đưa ra quyết định này dựa trên hệ số tương quan mẫu r và cỡ mẫu n."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "If the test concludes that the correlation coefficient is significantly different from zero, we say that the correlation coefficient is significant.",
+      "vi": "Nếu kiểm định kết luận rằng hệ số tương quan khác không một cách có ý nghĩa thống kê, ta nói hệ số tương quan có ý nghĩa thống kê.",
+      "enClean": "If the test concludes that the correlation coefficient is significantly different from zero, we say that the correlation coefficient is significant.",
+      "viClean": "Nếu kiểm định kết luận rằng hệ số tương quan khác không một cách có ý nghĩa thống kê, ta nói hệ số tương quan có ý nghĩa thống kê."
+    },
+    {
+      "id": "list-00007",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00007\" class=\"reader-content-list\"> <li class=\"vn\">Kết luận: Có đủ bằng chứng để kết luận rằng tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê giữa các biến <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>, vì hệ số tương quan khác không một cách có ý nghĩa thống kê.</li> <li class=\"vn\">Ý nghĩa của kết luận: Tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê giữa các biến <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>. Nếu kiểm định kết luận rằng hệ số tương quan không khác không một cách có ý nghĩa thống kê (tức là gần bằng không), ta nói hệ số tương quan không có ý nghĩa thống kê.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00007\" class=\"reader-content-list\"> <li class=\"eng\">Conclusion: There is sufficient evidence to conclude that there is a significant linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> variables because the correlation coefficient is significantly different from zero.</li> <li class=\"eng\">What the conclusion means: There is a significant linear relationship between the <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> variables. If the test concludes that the correlation coefficient is not significantly different from zero (it is close to zero), we say that the correlation coefficient is not significant.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00007\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Conclusion: There is sufficient evidence to conclude that there is a significant linear relationship between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> variables because the correlation coefficient is significantly different from zero.</li><li class=\"vn sub-vi\">Kết luận: Có đủ bằng chứng để kết luận rằng tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê giữa các biến <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>, vì hệ số tương quan khác không một cách có ý nghĩa thống kê.</li> <li class=\"eng sub-en\">What the conclusion means: There is a significant linear relationship between the <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> variables. If the test concludes that the correlation coefficient is not significantly different from zero (it is close to zero), we say that the correlation coefficient is not significant.</li><li class=\"vn sub-vi\">Ý nghĩa của kết luận: Tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê giữa các biến <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em>. Nếu kiểm định kết luận rằng hệ số tương quan không khác không một cách có ý nghĩa thống kê (tức là gần bằng không), ta nói hệ số tương quan không có ý nghĩa thống kê.</li> </ul>",
+      "items": [
+        {
+          "en": "Conclusion: There is sufficient evidence to conclude that there is a significant linear relationship between x and y variables because the correlation coefficient is significantly different from zero.",
+          "vi": "Kết luận: Có đủ bằng chứng để kết luận rằng tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê giữa các biến x và y, vì hệ số tương quan khác không một cách có ý nghĩa thống kê."
+        },
+        {
+          "en": "What the conclusion means: There is a significant linear relationship between the x and y variables. If the test concludes that the correlation coefficient is not significantly different from zero (it is close to zero), we say that the correlation coefficient is not significant.",
+          "vi": "Ý nghĩa của kết luận: Tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê giữa các biến x và y. Nếu kiểm định kết luận rằng hệ số tương quan không khác không một cách có ý nghĩa thống kê (tức là gần bằng không), ta nói hệ số tương quan không có ý nghĩa thống kê."
+        }
+      ]
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "A hypothesis test can be performed to test if the correlation is significant. A hypothesis test is a statistical method that uses sample data to test a claim regarding the value of a population parameter. In this case, the hypothesis test will be used to test the claim that the population correlation coefficient <em data-effect=\"italics\">ρ</em> is equal to zero.",
+      "vi": "Có thể thực hiện kiểm định giả thuyết để kiểm tra xem tương quan có ý nghĩa thống kê hay không. Kiểm định giả thuyết là một phương pháp thống kê sử dụng dữ liệu mẫu để kiểm tra một nhận định về giá trị của tham số tổng thể. Trong trường hợp này, kiểm định giả thuyết được sử dụng để kiểm tra nhận định rằng hệ số tương quan tổng thể <em data-effect=\"italics\">ρ</em> bằng không.",
+      "enClean": "A hypothesis test can be performed to test if the correlation is significant. A hypothesis test is a statistical method that uses sample data to test a claim regarding the value of a population parameter. In this case, the hypothesis test will be used to test the claim that the population correlation coefficient ρ is equal to zero.",
+      "viClean": "Có thể thực hiện kiểm định giả thuyết để kiểm tra xem tương quan có ý nghĩa thống kê hay không. Kiểm định giả thuyết là một phương pháp thống kê sử dụng dữ liệu mẫu để kiểm tra một nhận định về giá trị của tham số tổng thể. Trong trường hợp này, kiểm định giả thuyết được sử dụng để kiểm tra nhận định rằng hệ số tương quan tổng thể ρ bằng không."
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "Use these hypotheses when performing the hypothesis test:",
+      "vi": "Sử dụng các giả thuyết sau khi thực hiện kiểm định giả thuyết:",
+      "enClean": "Use these hypotheses when performing the hypothesis test:",
+      "viClean": "Sử dụng các giả thuyết sau khi thực hiện kiểm định giả thuyết:"
+    },
+    {
+      "id": "list-00008",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00008\" class=\"reader-content-list\"> <li class=\"vn\">Giả thuyết không: <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow></math></li> <li class=\"vn\">Giả thuyết đối: <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>≠</mo><mn>0</mn></mrow></math></li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00008\" class=\"reader-content-list\"> <li class=\"eng\">Null hypothesis: <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow></math></li> <li class=\"eng\">Alternate hypothesis: <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>≠</mo><mn>0</mn></mrow></math></li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00008\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Null hypothesis: <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow></math></li><li class=\"vn sub-vi\">Giả thuyết không: <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow></math></li> <li class=\"eng sub-en\">Alternate hypothesis: <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>≠</mo><mn>0</mn></mrow></math></li><li class=\"vn sub-vi\">Giả thuyết đối: <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub><mtext>:</mtext><mo>&nbsp;</mo><mi>ρ</mi><mo>≠</mo><mn>0</mn></mrow></math></li> </ul>",
+      "items": [
+        {
+          "en": "Null hypothesis: H0: ρ=0",
+          "vi": "Giả thuyết không: H0: ρ=0"
+        },
+        {
+          "en": "Alternate hypothesis: Ha: ρ≠0",
+          "vi": "Giả thuyết đối: Ha: ρ≠0"
+        }
+      ]
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "The hypotheses can be stated in words as follows:",
+      "vi": "Có thể diễn đạt các giả thuyết bằng lời như sau:",
+      "enClean": "The hypotheses can be stated in words as follows:",
+      "viClean": "Có thể diễn đạt các giả thuyết bằng lời như sau:"
+    },
+    {
+      "id": "list-00009",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00009\" class=\"reader-content-list\"> <li class=\"vn\">Giả thuyết không <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow></math>: Hệ số tương quan tổng thể <em data-effect=\"italics\">không</em> khác không một cách có ý nghĩa thống kê. <em data-effect=\"italics\">Không tồn tại</em> mối quan hệ tuyến tính (tương quan) có ý nghĩa thống kê giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> trong tổng thể.</li> <li class=\"vn\">Giả thuyết đối <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow></math>: Hệ số tương quan tổng thể khác không một cách có ý nghĩa thống kê. <em data-effect=\"italics\">Tồn tại</em> mối quan hệ tuyến tính (tương quan) có ý nghĩa thống kê giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> trong tổng thể.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00009\" class=\"reader-content-list\"> <li class=\"eng\">Null hypothesis <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow></math>: The population correlation coefficient <em data-effect=\"italics\">is not</em> significantly different from zero. There <em data-effect=\"italics\">is not</em> a significant linear relationship (correlation) between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> in the population.</li> <li class=\"eng\">Alternate hypothesis <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow></math>: The population correlation coefficient is significantly different from zero. There <em data-effect=\"italics\">is</em> a significant linear relationship (correlation) between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> in the population.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00009\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Null hypothesis <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow></math>: The population correlation coefficient <em data-effect=\"italics\">is not</em> significantly different from zero. There <em data-effect=\"italics\">is not</em> a significant linear relationship (correlation) between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> in the population.</li><li class=\"vn sub-vi\">Giả thuyết không <math display=\"inline\"><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow></math>: Hệ số tương quan tổng thể <em data-effect=\"italics\">không</em> khác không một cách có ý nghĩa thống kê. <em data-effect=\"italics\">Không tồn tại</em> mối quan hệ tuyến tính (tương quan) có ý nghĩa thống kê giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> trong tổng thể.</li> <li class=\"eng sub-en\">Alternate hypothesis <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow></math>: The population correlation coefficient is significantly different from zero. There <em data-effect=\"italics\">is</em> a significant linear relationship (correlation) between <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> in the population.</li><li class=\"vn sub-vi\">Giả thuyết đối <math display=\"inline\"><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow></math>: Hệ số tương quan tổng thể khác không một cách có ý nghĩa thống kê. <em data-effect=\"italics\">Tồn tại</em> mối quan hệ tuyến tính (tương quan) có ý nghĩa thống kê giữa <em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">y</em> trong tổng thể.</li> </ul>",
+      "items": [
+        {
+          "en": "Null hypothesis H0: The population correlation coefficient is not significantly different from zero. There is not a significant linear relationship (correlation) between x and y in the population.",
+          "vi": "Giả thuyết không H0: Hệ số tương quan tổng thể không khác không một cách có ý nghĩa thống kê. Không tồn tại mối quan hệ tuyến tính (tương quan) có ý nghĩa thống kê giữa x và y trong tổng thể."
+        },
+        {
+          "en": "Alternate hypothesis Ha: The population correlation coefficient is significantly different from zero. There is a significant linear relationship (correlation) between x and y in the population.",
+          "vi": "Giả thuyết đối Ha: Hệ số tương quan tổng thể khác không một cách có ý nghĩa thống kê. Tồn tại mối quan hệ tuyến tính (tương quan) có ý nghĩa thống kê giữa x và y trong tổng thể."
+        }
+      ]
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "A quick shorthand way to test correlations is the relationship between the sample size and the correlation. If <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> then this implies that the correlation between the two variables demonstrates that a linear relationship exists and is statistically significant at approximately the 0.05 level of significance. As the formula indicates, there is an inverse relationship between the sample size and the required correlation for significance of a linear relationship. With only 10 observations, the required correlation for significance is 0.6325; for 30 observations, the required correlation for significance decreases to 0.3651; and at 100 observations, the required level is only 0.2000.",
+      "vi": "Một cách nhanh gọn để kiểm định tương quan là xem xét mối quan hệ giữa cỡ mẫu và hệ số tương quan. Nếu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> thì điều này hàm ý rằng tương quan giữa hai biến cho thấy tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê ở mức ý nghĩa xấp xỉ 0,05. Như công thức cho thấy, cỡ mẫu và hệ số tương quan cần thiết để mối quan hệ tuyến tính có ý nghĩa có mối quan hệ nghịch biến. Với chỉ 10 quan sát, hệ số tương quan cần thiết để đạt ý nghĩa là 0,6325; với 30 quan sát, hệ số này giảm xuống còn 0,3651; và với 100 quan sát, mức cần thiết chỉ là 0,2000.",
+      "enClean": "A quick shorthand way to test correlations is the relationship between the sample size and the correlation. If r ≥ 2n, r ≥ 2n, then this implies that the correlation between the two variables demonstrates that a linear relationship exists and is statistically significant at approximately the 0.05 level of significance. As the formula indicates, there is an inverse relationship between the sample size and the required correlation for significance of a linear relationship. With only 10 observations, the required correlation for significance is 0.6325; for 30 observations, the required correlation for significance decreases to 0.3651; and at 100 observations, the required level is only 0.2000.",
+      "viClean": "Một cách nhanh gọn để kiểm định tương quan là xem xét mối quan hệ giữa cỡ mẫu và hệ số tương quan. Nếu r ≥ 2n, r ≥ 2n, thì điều này hàm ý rằng tương quan giữa hai biến cho thấy tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê ở mức ý nghĩa xấp xỉ 0,05. Như công thức cho thấy, cỡ mẫu và hệ số tương quan cần thiết để mối quan hệ tuyến tính có ý nghĩa có mối quan hệ nghịch biến. Với chỉ 10 quan sát, hệ số tương quan cần thiết để đạt ý nghĩa là 0,6325; với 30 quan sát, hệ số này giảm xuống còn 0,3651; và với 100 quan sát, mức cần thiết chỉ là 0,2000."
+    },
+    {
+      "id": "para-00035",
+      "type": "paragraph",
+      "en": "NOTE:",
+      "vi": "Lưu ý:",
+      "enClean": "NOTE:",
+      "viClean": "Lưu ý:"
+    },
+    {
+      "id": "list-00010",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00010\" class=\"reader-content-list\"> <li class=\"vn\">Nếu <em data-effect=\"italics\">r</em> có ý nghĩa thống kê và biểu đồ phân tán cho thấy xu hướng tuyến tính, có thể sử dụng đường thẳng này để dự báo giá trị của <em data-effect=\"italics\">y </em>ứng với các giá trị <em data-effect=\"italics\">x</em> nằm trong miền giá trị <em data-effect=\"italics\">x</em> đã quan sát.</li> <li class=\"vn\">Nếu <em data-effect=\"italics\">r</em> không có ý nghĩa thống kê HOẶC biểu đồ phân tán không cho thấy xu hướng tuyến tính, không nên sử dụng đường thẳng này để dự báo.</li> <li class=\"vn\">Nếu <em data-effect=\"italics\">r</em> có ý nghĩa thống kê và biểu đồ phân tán cho thấy xu hướng tuyến tính, đường thẳng này có thể <em data-effect=\"italics\">không</em> phù hợp hoặc đáng tin cậy để dự báo <em data-effect=\"italics\">ngoài</em> miền giá trị <em data-effect=\"italics\">x</em> đã quan sát trong dữ liệu.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00010\" class=\"reader-content-list\"> <li class=\"eng\">If <em data-effect=\"italics\">r</em> is significant and the scatter plot shows a linear trend, the line can be used to predict the value of <em data-effect=\"italics\">y </em>for values of <em data-effect=\"italics\">x</em> that are within the domain of observed <em data-effect=\"italics\">x</em>-values.</li> <li class=\"eng\">If <em data-effect=\"italics\">r</em> is not significant OR if the scatter plot does not show a linear trend, the line should not be used for prediction.</li> <li class=\"eng\">If <em data-effect=\"italics\">r</em> is significant and the scatter plot shows a linear trend, the line may <em data-effect=\"italics\">not</em> be appropriate or reliable for prediction <em data-effect=\"italics\">outside</em> the domain of observed <em data-effect=\"italics\">x</em>-values in the data.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00010\" class=\"reader-content-list\"> <li class=\"eng sub-en\">If <em data-effect=\"italics\">r</em> is significant and the scatter plot shows a linear trend, the line can be used to predict the value of <em data-effect=\"italics\">y </em>for values of <em data-effect=\"italics\">x</em> that are within the domain of observed <em data-effect=\"italics\">x</em>-values.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">r</em> có ý nghĩa thống kê và biểu đồ phân tán cho thấy xu hướng tuyến tính, có thể sử dụng đường thẳng này để dự báo giá trị của <em data-effect=\"italics\">y </em>ứng với các giá trị <em data-effect=\"italics\">x</em> nằm trong miền giá trị <em data-effect=\"italics\">x</em> đã quan sát.</li> <li class=\"eng sub-en\">If <em data-effect=\"italics\">r</em> is not significant OR if the scatter plot does not show a linear trend, the line should not be used for prediction.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">r</em> không có ý nghĩa thống kê HOẶC biểu đồ phân tán không cho thấy xu hướng tuyến tính, không nên sử dụng đường thẳng này để dự báo.</li> <li class=\"eng sub-en\">If <em data-effect=\"italics\">r</em> is significant and the scatter plot shows a linear trend, the line may <em data-effect=\"italics\">not</em> be appropriate or reliable for prediction <em data-effect=\"italics\">outside</em> the domain of observed <em data-effect=\"italics\">x</em>-values in the data.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">r</em> có ý nghĩa thống kê và biểu đồ phân tán cho thấy xu hướng tuyến tính, đường thẳng này có thể <em data-effect=\"italics\">không</em> phù hợp hoặc đáng tin cậy để dự báo <em data-effect=\"italics\">ngoài</em> miền giá trị <em data-effect=\"italics\">x</em> đã quan sát trong dữ liệu.</li> </ul>",
+      "items": [
+        {
+          "en": "If r is significant and the scatter plot shows a linear trend, the line can be used to predict the value of y for values of x that are within the domain of observed x-values.",
+          "vi": "Nếu r có ý nghĩa thống kê và biểu đồ phân tán cho thấy xu hướng tuyến tính, có thể sử dụng đường thẳng này để dự báo giá trị của y ứng với các giá trị x nằm trong miền giá trị x đã quan sát."
+        },
+        {
+          "en": "If r is not significant OR if the scatter plot does not show a linear trend, the line should not be used for prediction.",
+          "vi": "Nếu r không có ý nghĩa thống kê HOẶC biểu đồ phân tán không cho thấy xu hướng tuyến tính, không nên sử dụng đường thẳng này để dự báo."
+        },
+        {
+          "en": "If r is significant and the scatter plot shows a linear trend, the line may not be appropriate or reliable for prediction outside the domain of observed x-values in the data.",
+          "vi": "Nếu r có ý nghĩa thống kê và biểu đồ phân tán cho thấy xu hướng tuyến tính, đường thẳng này có thể không phù hợp hoặc đáng tin cậy để dự báo ngoài miền giá trị x đã quan sát trong dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Xác định tương quan có ý nghĩa thống kê hay không",
+      "subtitleEn": "Determining If a Correlation Is Significant",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><p class=\"vn\" id=\"para-00036\">Giả sử giám đốc tài chính (CFO) của một công ty cổ phần đang nghiên cứu tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp trong khoảng thời gian 10 năm, và nhận thấy hệ số tương quan bằng -0,68. Bộ dữ liệu có 10 điểm dữ liệu (<em data-effect=\"italics\">x, y</em>). Dựa trên mức ý nghĩa 0,05, giám đốc tài chính có nên kết luận rằng tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp có ý nghĩa thống kê hay không?</p></div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"vn\" id=\"para-00037\"><strong>Lời giải:</strong></p> <p class=\"vn\" id=\"para-00038\">Khi sử dụng mức ý nghĩa 0,05, nếu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&#xA0;</mo><mi>r</mi><mo>&#xA0;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&#xA0;</mo><mo>≥</mo><mo>&#xA0;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> thì điều này hàm ý rằng tương quan giữa hai biến cho thấy tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê ở mức ý nghĩa xấp xỉ 0,05. Trong ví dụ này, ta kiểm tra xem <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>|</mo><mo>-</mo><mn>0,68</mn><mo>|</mo></mrow></math></span> có lớn hơn hoặc bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&#xA0;</mo></mrow></mfrac></mrow></math></span> hay không, trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow></math></span>. Vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mn>10</mn></msqrt><mo>&#xA0;</mo></mrow></mfrac></mrow></math></span> xấp xỉ 0,632, điều này cho thấy giá trị tuyệt đối của <em data-effect=\"italics\">r</em> với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0,68</mn></mrow></math></span> lớn hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&#xA0;</mo></mrow></mfrac></mrow></math></span>; do đó, tương quan được xem là có ý nghĩa thống kê.</p></section> </details> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><p class=\"eng\" id=\"para-00036\">Suppose that the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"c\">chief financial officer (CFO)</span> of a corporation is investigating the correlation between stock prices and unemployment rate over a period of 10 years and finds the correlation coefficient to be -0.68. There are 10 (<em data-effect=\"italics\">x, y</em>) data points in the data set. Should the CFO conclude that the correlation is significant for the relationship between stock prices and unemployment rate based on a level of significance of 0.05?</p></div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng\" id=\"para-00037\"><strong>Solution:</strong></p> <p class=\"eng\" id=\"para-00038\">When using a level of significance of 0.05, if <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> then this implies that the correlation between the two variables demonstrates a linear relationship that is statistically significant at approximately the 0.05 level of significance. In this example, we check if <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>|</mo><mo>-</mo><mn>0.68</mn><mo>|</mo></mrow></math></span> is greater than or equal to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> where <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow></math></span>. Since <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mn>10</mn></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> is approximately 0.632, this indicates that the absolute value of <em data-effect=\"italics\">r</em> of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0.68</mn></mrow></math></span> is greater than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span>, and thus the correlation is deemed as significant.</p></section> </details> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><p class=\"eng sub-en\" id=\"para-00036\">Suppose that the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"c\">chief financial officer (CFO)</span> of a corporation is investigating the correlation between stock prices and unemployment rate over a period of 10 years and finds the correlation coefficient to be -0.68. There are 10 (<em data-effect=\"italics\">x, y</em>) data points in the data set. Should the CFO conclude that the correlation is significant for the relationship between stock prices and unemployment rate based on a level of significance of 0.05?</p><p class=\"vn sub-vi\" id=\"para-00036\">Giả sử giám đốc tài chính (CFO) của một công ty cổ phần đang nghiên cứu tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp trong khoảng thời gian 10 năm, và nhận thấy hệ số tương quan bằng -0,68. Bộ dữ liệu có 10 điểm dữ liệu (<em data-effect=\"italics\">x, y</em>). Dựa trên mức ý nghĩa 0,05, giám đốc tài chính có nên kết luận rằng tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp có ý nghĩa thống kê hay không?</p></div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng sub-en\" id=\"para-00037\"><strong>Solution:</strong></p><p class=\"vn sub-vi\" id=\"para-00037\"><strong>Lời giải:</strong></p> <p class=\"eng sub-en\" id=\"para-00038\">When using a level of significance of 0.05, if <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> then this implies that the correlation between the two variables demonstrates a linear relationship that is statistically significant at approximately the 0.05 level of significance. In this example, we check if <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>|</mo><mo>-</mo><mn>0.68</mn><mo>|</mo></mrow></math></span> is greater than or equal to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> where <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow></math></span>. Since <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mn>10</mn></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> is approximately 0.632, this indicates that the absolute value of <em data-effect=\"italics\">r</em> of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0.68</mn></mrow></math></span> is greater than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span>, and thus the correlation is deemed as significant.</p><p class=\"vn sub-vi\" id=\"para-00038\">Khi sử dụng mức ý nghĩa 0,05, nếu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> thì điều này hàm ý rằng tương quan giữa hai biến cho thấy tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê ở mức ý nghĩa xấp xỉ 0,05. Trong ví dụ này, ta kiểm tra xem <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>|</mo><mo>-</mo><mn>0,68</mn><mo>|</mo></mrow></math></span> có lớn hơn hoặc bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> hay không, trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow></math></span>. Vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mn>10</mn></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> xấp xỉ 0,632, điều này cho thấy giá trị tuyệt đối của <em data-effect=\"italics\">r</em> với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0,68</mn></mrow></math></span> lớn hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span>; do đó, tương quan được xem là có ý nghĩa thống kê.</p></section> </details> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Suppose that the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"c\">chief financial officer (CFO)</span> of a corporation is investigating the correlation between stock prices and unemployment rate over a period of 10 years and finds the correlation coefficient to be -0.68. There are 10 (<em data-effect=\"italics\">x, y</em>) data points in the data set. Should the CFO conclude that the correlation is significant for the relationship between stock prices and unemployment rate based on a level of significance of 0.05?",
+          "vi": "Giả sử giám đốc tài chính (CFO) của một công ty cổ phần đang nghiên cứu tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp trong khoảng thời gian 10 năm, và nhận thấy hệ số tương quan bằng -0,68. Bộ dữ liệu có 10 điểm dữ liệu (<em data-effect=\"italics\">x, y</em>). Dựa trên mức ý nghĩa 0,05, giám đốc tài chính có nên kết luận rằng tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp có ý nghĩa thống kê hay không?",
+          "enClean": "Suppose that the chief financial officer (CFO) of a corporation is investigating the correlation between stock prices and unemployment rate over a period of 10 years and finds the correlation coefficient to be -0.68. There are 10 (x, y) data points in the data set. Should the CFO conclude that the correlation is significant for the relationship between stock prices and unemployment rate based on a level of significance of 0.05?",
+          "viClean": "Giả sử giám đốc tài chính (CFO) của một công ty cổ phần đang nghiên cứu tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp trong khoảng thời gian 10 năm, và nhận thấy hệ số tương quan bằng -0,68. Bộ dữ liệu có 10 điểm dữ liệu (x, y). Dựa trên mức ý nghĩa 0,05, giám đốc tài chính có nên kết luận rằng tương quan giữa giá cổ phiếu và tỷ lệ thất nghiệp có ý nghĩa thống kê hay không?"
+        },
+        {
+          "en": "<strong>Solution:</strong>",
+          "vi": "<strong>Lời giải:</strong>",
+          "enClean": "Solution:",
+          "viClean": "Lời giải:"
+        },
+        {
+          "en": "When using a level of significance of 0.05, if <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> then this implies that the correlation between the two variables demonstrates a linear relationship that is statistically significant at approximately the 0.05 level of significance. In this example, we check if <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>|</mo><mo>-</mo><mn>0.68</mn><mo>|</mo></mrow></math></span> is greater than or equal to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> where <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow></math></span>. Since <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mn>10</mn></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> is approximately 0.632, this indicates that the absolute value of <em data-effect=\"italics\">r</em> of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0.68</mn></mrow></math></span> is greater than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span>, and thus the correlation is deemed as significant.",
+          "vi": "Khi sử dụng mức ý nghĩa 0,05, nếu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">|</mo><mrow><mo>&nbsp;</mo><mi>r</mi><mo>&nbsp;</mo></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">|</mo></mrow><mo>&nbsp;</mo><mo>≥</mo><mo>&nbsp;</mo><mfrac><mn>2</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo></mrow></math></span> thì điều này hàm ý rằng tương quan giữa hai biến cho thấy tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê ở mức ý nghĩa xấp xỉ 0,05. Trong ví dụ này, ta kiểm tra xem <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>|</mo><mo>-</mo><mn>0,68</mn><mo>|</mo></mrow></math></span> có lớn hơn hoặc bằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> hay không, trong đó <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow></math></span>. Vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mn>10</mn></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span> xấp xỉ 0,632, điều này cho thấy giá trị tuyệt đối của <em data-effect=\"italics\">r</em> với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>-</mo><mn>0,68</mn></mrow></math></span> lớn hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>2</mn><mrow><msqrt><mi>n</mi></msqrt><mo>&nbsp;</mo></mrow></mfrac></mrow></math></span>; do đó, tương quan được xem là có ý nghĩa thống kê.",
+          "enClean": "When using a level of significance of 0.05, if r ≥ 2n, r ≥ 2n, then this implies that the correlation between the two variables demonstrates a linear relationship that is statistically significant at approximately the 0.05 level of significance. In this example, we check if |-0.68| is greater than or equal to 2n where n=10. Since 210 is approximately 0.632, this indicates that the absolute value of r of -0.68 is greater than 2n , and thus the correlation is deemed as significant.",
+          "viClean": "Khi sử dụng mức ý nghĩa 0,05, nếu | r | ≥ 2n, thì điều này hàm ý rằng tương quan giữa hai biến cho thấy tồn tại mối quan hệ tuyến tính có ý nghĩa thống kê ở mức ý nghĩa xấp xỉ 0,05. Trong ví dụ này, ta kiểm tra xem |-0,68| có lớn hơn hoặc bằng 2n hay không, trong đó n=10. Vì 210 xấp xỉ 0,632, điều này cho thấy giá trị tuyệt đối của r với -0,68 lớn hơn 2n ; do đó, tương quan được xem là có ý nghĩa thống kê."
+        }
+      ]
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "Correlations may be helpful in visualizing the data, but they are not appropriately used to explain a relationship between two variables. Perhaps no single statistic is more misused than the correlation coefficient. Citing correlations between health conditions and everything from place of residence to eye color have the effect of implying a cause-and-effect relationship. This simply cannot be accomplished with a correlation coefficient. The correlation coefficient is, of course, innocent of this misinterpretation. It is the duty of analysts to use a statistic that is designed to test for cause-and-effect relationships and to report only those results, if they are intending to make such a claim. The problem is that passing this more rigorous test is difficult, therefore lazy and/or unscrupulous researchers fall back on correlations when they cannot make their case legitimately.",
+      "vi": "Tương quan có thể hữu ích trong việc trực quan hóa dữ liệu, nhưng không thích hợp để dùng nhằm giải thích mối quan hệ giữa hai biến. Có lẽ không có thống kê đơn lẻ nào bị sử dụng sai nhiều hơn hệ số tương quan. Việc viện dẫn tương quan giữa các tình trạng sức khỏe với mọi yếu tố, từ nơi cư trú đến màu mắt, có thể khiến người ta ngụ ý rằng tồn tại mối quan hệ nhân quả. Hệ số tương quan đơn thuần không thể xác lập điều đó. Dĩ nhiên, hệ số tương quan không có lỗi trong việc bị diễn giải sai như vậy. Các nhà phân tích có trách nhiệm sử dụng một phương pháp thống kê được thiết kế để kiểm định quan hệ nhân quả và chỉ báo cáo những kết quả đó nếu họ định đưa ra tuyên bố như vậy. Vấn đề là vượt qua phép kiểm định nghiêm ngặt hơn này rất khó; vì thế, những nhà nghiên cứu lười biếng và/hoặc thiếu liêm chính thường dựa vào tương quan khi không thể chứng minh luận điểm của mình một cách chính đáng.",
+      "enClean": "Correlations may be helpful in visualizing the data, but they are not appropriately used to explain a relationship between two variables. Perhaps no single statistic is more misused than the correlation coefficient. Citing correlations between health conditions and everything from place of residence to eye color have the effect of implying a cause-and-effect relationship. This simply cannot be accomplished with a correlation coefficient. The correlation coefficient is, of course, innocent of this misinterpretation. It is the duty of analysts to use a statistic that is designed to test for cause-and-effect relationships and to report only those results, if they are intending to make such a claim. The problem is that passing this more rigorous test is difficult, therefore lazy and/or unscrupulous researchers fall back on correlations when they cannot make their case legitimately.",
+      "viClean": "Tương quan có thể hữu ích trong việc trực quan hóa dữ liệu, nhưng không thích hợp để dùng nhằm giải thích mối quan hệ giữa hai biến. Có lẽ không có thống kê đơn lẻ nào bị sử dụng sai nhiều hơn hệ số tương quan. Việc viện dẫn tương quan giữa các tình trạng sức khỏe với mọi yếu tố, từ nơi cư trú đến màu mắt, có thể khiến người ta ngụ ý rằng tồn tại mối quan hệ nhân quả. Hệ số tương quan đơn thuần không thể xác lập điều đó. Dĩ nhiên, hệ số tương quan không có lỗi trong việc bị diễn giải sai như vậy. Các nhà phân tích có trách nhiệm sử dụng một phương pháp thống kê được thiết kế để kiểm định quan hệ nhân quả và chỉ báo cáo những kết quả đó nếu họ định đưa ra tuyên bố như vậy. Vấn đề là vượt qua phép kiểm định nghiêm ngặt hơn này rất khó; vì thế, những nhà nghiên cứu lười biếng và/hoặc thiếu liêm chính thường dựa vào tương quan khi không thể chứng minh luận điểm của mình một cách chính đáng."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích cuối trang",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích cuối trang"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"vn\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus <sup>TM</sup> Professional, nhưng bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus <sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng sub-en\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus <sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li><li class=\"vn sub-vi\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus <sup>TM</sup> Professional, nhưng bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "items": [
+        {
+          "en": "1The specific financial calculator in these examples is the Texas Instruments BA II Plus TM Professional model, but you can use other financial calculators for these types of calculations.",
+          "vi": "1Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus TM Professional, nhưng bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này."
+        }
+      ]
+    }
+  ]
+}

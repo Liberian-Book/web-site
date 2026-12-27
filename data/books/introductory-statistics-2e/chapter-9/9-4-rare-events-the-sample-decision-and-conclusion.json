@@ -1,0 +1,380 @@
+{
+  "slug": "9-4-rare-events-the-sample-decision-and-conclusion",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-9",
+  "titleVi": "9.4 Biến cố hiếm, mẫu, quyết định và kết luận",
+  "totalBlocks": 35,
+  "blocks": [
+    {
+      "id": "page_d8133eb3-69f8-41af-a26a-37b59a4ba156_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">9.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Rare Events, the Sample, Decision and Conclusion</span>",
+      "vi": "<span class=\"os-number\">9.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Biến cố hiếm, mẫu, quyết định và kết luận</span>",
+      "enClean": "9.4 Rare Events, the Sample, Decision and Conclusion",
+      "viClean": "9.4 Biến cố hiếm, mẫu, quyết định và kết luận"
+    },
+    {
+      "id": "fs-idm39235328",
+      "type": "paragraph",
+      "en": "Establishing the type of distribution, sample size, and known or unknown standard deviation can help you figure out how to go about a hypothesis test. However, there are several other factors you should consider when working out a hypothesis test.",
+      "vi": "Việc xác định loại phân phối, cỡ mẫu và độ lệch chuẩn đã biết hay chưa biết có thể giúp bạn xác định cách tiến hành kiểm định giả thuyết. Tuy nhiên, còn một số yếu tố khác bạn cần cân nhắc khi thực hiện kiểm định giả thuyết.",
+      "enClean": "Establishing the type of distribution, sample size, and known or unknown standard deviation can help you figure out how to go about a hypothesis test. However, there are several other factors you should consider when working out a hypothesis test.",
+      "viClean": "Việc xác định loại phân phối, cỡ mẫu và độ lệch chuẩn đã biết hay chưa biết có thể giúp bạn xác định cách tiến hành kiểm định giả thuyết. Tuy nhiên, còn một số yếu tố khác bạn cần cân nhắc khi thực hiện kiểm định giả thuyết."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Rare Events",
+      "vi": "Biến cố hiếm",
+      "enClean": "Rare Events",
+      "viClean": "Biến cố hiếm"
+    },
+    {
+      "id": "fs-idp23331840",
+      "type": "paragraph",
+      "en": "Suppose you make an assumption about a property of the population (this assumption is the <span data-type=\"term\" id=\"term-00001\" group-by=\"n\">null hypothesis</span>). Then you gather sample data randomly. If the sample has properties that would be very <strong>unlikely</strong> to occur if the assumption is true, then you would conclude that your assumption about the population is probably incorrect. (Remember that your assumption is just an <span data-type=\"term\" id=\"term-00002\" group-by=\"a\">assumption</span>—it is not a fact and it may or may not be true. But your sample data are real and the data are showing you a fact that seems to contradict your assumption.)",
+      "vi": "Giả sử bạn đưa ra một giả định về một đặc tính của tổng thể (giả định này là <span data-type=\"term\" id=\"term-00001\" group-by=\"n\">giả thuyết không</span>). Sau đó, bạn thu thập dữ liệu mẫu một cách ngẫu nhiên. Nếu mẫu có những đặc tính rất <strong>khó có khả năng</strong> xuất hiện khi giả định là đúng, thì bạn sẽ kết luận rằng giả định của mình về tổng thể có lẽ không chính xác. (Hãy nhớ rằng giả định của bạn chỉ là một <span data-type=\"term\" id=\"term-00002\" group-by=\"a\">giả định</span>: đó không phải là sự thật và có thể đúng hoặc không đúng. Nhưng dữ liệu mẫu là có thật, và dữ liệu cho thấy một sự thật dường như mâu thuẫn với giả định của bạn.)",
+      "enClean": "Suppose you make an assumption about a property of the population (this assumption is the null hypothesis). Then you gather sample data randomly. If the sample has properties that would be very unlikely to occur if the assumption is true, then you would conclude that your assumption about the population is probably incorrect. (Remember that your assumption is just an assumption—it is not a fact and it may or may not be true. But your sample data are real and the data are showing you a fact that seems to contradict your assumption.)",
+      "viClean": "Giả sử bạn đưa ra một giả định về một đặc tính của tổng thể (giả định này là giả thuyết không). Sau đó, bạn thu thập dữ liệu mẫu một cách ngẫu nhiên. Nếu mẫu có những đặc tính rất khó có khả năng xuất hiện khi giả định là đúng, thì bạn sẽ kết luận rằng giả định của mình về tổng thể có lẽ không chính xác. (Hãy nhớ rằng giả định của bạn chỉ là một giả định: đó không phải là sự thật và có thể đúng hoặc không đúng. Nhưng dữ liệu mẫu là có thật, và dữ liệu cho thấy một sự thật dường như mâu thuẫn với giả định của bạn.)"
+    },
+    {
+      "id": "element-969",
+      "type": "paragraph",
+      "en": "For example, Didi and Ali are at a birthday party of a very wealthy friend. They hurry to be first in line to grab a prize from a tall basket that they cannot see inside because they will be blindfolded. There are 200 plastic bubbles in the basket and Didi and Ali have been told that there is only one with a $100 bill. Didi is the first person to reach into the basket and pull out a bubble. Her bubble contains a $100 bill. The probability of this happening is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>200</mn></mfrac></mrow></math></span> = 0.005. Because this is so unlikely, Ali is hoping that what the two of them were told is wrong and there are more $100 bills in the basket. A \"rare event\" has occurred (Didi getting the $100 bill) so Ali doubts the assumption about only one $100 bill being in the basket.",
+      "vi": "Ví dụ, Didi và Ali dự một bữa tiệc sinh nhật của một người bạn rất giàu có. Họ vội xếp hàng đầu tiên để lấy một phần thưởng từ chiếc giỏ cao mà họ không thể nhìn vào bên trong, vì họ sẽ bị bịt mắt. Trong giỏ có 200 quả cầu nhựa, và Didi cùng Ali được cho biết chỉ có một quả chứa tờ 100 đô la. Didi là người đầu tiên thò tay vào giỏ và lấy ra một quả cầu. Quả cầu của cô chứa tờ 100 đô la. Xác suất để điều này xảy ra là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>200</mn></mfrac></mrow></math></span> = 0,005. Vì điều này rất khó xảy ra, Ali hy vọng rằng điều họ được kể là không đúng và trong giỏ có nhiều tờ 100 đô la hơn. Một “biến cố hiếm” đã xảy ra (Didi lấy được tờ 100 đô la), nên Ali nghi ngờ giả định rằng trong giỏ chỉ có một tờ 100 đô la.",
+      "enClean": "For example, Didi and Ali are at a birthday party of a very wealthy friend. They hurry to be first in line to grab a prize from a tall basket that they cannot see inside because they will be blindfolded. There are 200 plastic bubbles in the basket and Didi and Ali have been told that there is only one with a $100 bill. Didi is the first person to reach into the basket and pull out a bubble. Her bubble contains a $100 bill. The probability of this happening is (1)/(200) = 0.005. Because this is so unlikely, Ali is hoping that what the two of them were told is wrong and there are more $100 bills in the basket. A \"rare event\" has occurred (Didi getting the $100 bill) so Ali doubts the assumption about only one $100 bill being in the basket.",
+      "viClean": "Ví dụ, Didi và Ali dự một bữa tiệc sinh nhật của một người bạn rất giàu có. Họ vội xếp hàng đầu tiên để lấy một phần thưởng từ chiếc giỏ cao mà họ không thể nhìn vào bên trong, vì họ sẽ bị bịt mắt. Trong giỏ có 200 quả cầu nhựa, và Didi cùng Ali được cho biết chỉ có một quả chứa tờ 100 đô la. Didi là người đầu tiên thò tay vào giỏ và lấy ra một quả cầu. Quả cầu của cô chứa tờ 100 đô la. Xác suất để điều này xảy ra là (1)/(200) = 0,005. Vì điều này rất khó xảy ra, Ali hy vọng rằng điều họ được kể là không đúng và trong giỏ có nhiều tờ 100 đô la hơn. Một “biến cố hiếm” đã xảy ra (Didi lấy được tờ 100 đô la), nên Ali nghi ngờ giả định rằng trong giỏ chỉ có một tờ 100 đô la."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Using the Sample to Test the Null Hypothesis",
+      "vi": "Dùng mẫu để kiểm định giả thuyết không",
+      "enClean": "Using the Sample to Test the Null Hypothesis",
+      "viClean": "Dùng mẫu để kiểm định giả thuyết không"
+    },
+    {
+      "id": "fs-idp165373232",
+      "type": "paragraph",
+      "en": "Use the sample data to calculate the actual probability of getting the test result, called the <span data-type=\"term\" id=\"term-00003\" group-by=\"p\"><em data-effect=\"italics\">p</em>-value</span>. The <em data-effect=\"italics\">p</em>-value is the <strong>probability that, if the null hypothesis is true, the results from another randomly selected sample will be as extreme or more extreme as the results obtained from the given sample.</strong>",
+      "vi": "Dùng dữ liệu mẫu để tính xác suất thực tế thu được kết quả kiểm định, gọi là <span data-type=\"term\" id=\"term-00003\" group-by=\"p\"><em data-effect=\"italics\">giá trị p</em></span>. <em data-effect=\"italics\">Giá trị p</em> là <strong>xác suất để, nếu giả thuyết không (H0) đúng, kết quả từ một mẫu khác được chọn ngẫu nhiên sẽ lệch xa ít nhất bằng kết quả thu được từ mẫu đã cho.</strong>",
+      "enClean": "Use the sample data to calculate the actual probability of getting the test result, called the p-value. The p-value is the probability that, if the null hypothesis is true, the results from another randomly selected sample will be as extreme or more extreme as the results obtained from the given sample.",
+      "viClean": "Dùng dữ liệu mẫu để tính xác suất thực tế thu được kết quả kiểm định, gọi là giá trị p. Giá trị p là xác suất để, nếu giả thuyết không (H0) đúng, kết quả từ một mẫu khác được chọn ngẫu nhiên sẽ lệch xa ít nhất bằng kết quả thu được từ mẫu đã cho."
+    },
+    {
+      "id": "element-188",
+      "type": "paragraph",
+      "en": "A large <em data-effect=\"italics\">p</em>-value calculated from the data indicates that we should not reject the <span data-type=\"term\" id=\"term-00004\" group-by=\"n\">null hypothesis</span>. The smaller the <em data-effect=\"italics\">p</em>-value, the more unlikely the outcome, and the stronger the evidence is against the null hypothesis. We would reject the null hypothesis if the evidence is strongly against it.",
+      "vi": "<em data-effect=\"italics\">Giá trị p</em> lớn tính từ dữ liệu cho thấy chúng ta không nên bác bỏ <span data-type=\"term\" id=\"term-00004\" group-by=\"n\">giả thuyết không</span>. <em data-effect=\"italics\">Giá trị p</em> càng nhỏ thì kết quả càng khó xảy ra, và bằng chứng chống lại giả thuyết không càng mạnh. Chúng ta sẽ bác bỏ giả thuyết không nếu có bằng chứng mạnh chống lại giả thuyết đó.",
+      "enClean": "A large p-value calculated from the data indicates that we should not reject the null hypothesis. The smaller the p-value, the more unlikely the outcome, and the stronger the evidence is against the null hypothesis. We would reject the null hypothesis if the evidence is strongly against it.",
+      "viClean": "Giá trị p lớn tính từ dữ liệu cho thấy chúng ta không nên bác bỏ giả thuyết không. Giá trị p càng nhỏ thì kết quả càng khó xảy ra, và bằng chứng chống lại giả thuyết không càng mạnh. Chúng ta sẽ bác bỏ giả thuyết không nếu có bằng chứng mạnh chống lại giả thuyết đó."
+    },
+    {
+      "id": "fs-idm72636976",
+      "type": "paragraph",
+      "en": "<strong>Draw a graph that shows the <em data-effect=\"italics\">p</em>-value. The hypothesis test is easier to perform if you use a graph because you see the problem more clearly.</strong>",
+      "vi": "<strong>Vẽ đồ thị biểu diễn <em data-effect=\"italics\">giá trị p</em>. Việc thực hiện kiểm định giả thuyết sẽ dễ dàng hơn nếu bạn dùng đồ thị, vì khi đó bạn có thể nhìn nhận vấn đề rõ ràng hơn.</strong>",
+      "enClean": "Draw a graph that shows the p-value. The hypothesis test is easier to perform if you use a graph because you see the problem more clearly.",
+      "viClean": "Vẽ đồ thị biểu diễn giá trị p. Việc thực hiện kiểm định giả thuyết sẽ dễ dàng hơn nếu bạn dùng đồ thị, vì khi đó bạn có thể nhìn nhận vấn đề rõ ràng hơn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">9.9</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">9.9</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 9.9",
+      "viClean": "Ví dụ 9.9"
+    },
+    {
+      "id": "element-842",
+      "type": "paragraph",
+      "en": "Suppose a baker claims that his bread height is more than 15 cm, on average. Several of his customers do not believe him. To persuade his customers that he is right, the baker decides to do a hypothesis test. He bakes 10 loaves of bread. The mean height of the sample loaves is 17 cm. The baker knows from baking hundreds of loaves of bread that the <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">standard deviation</span> for the height is 0.5 cm. and the distribution of heights is normal.",
+      "vi": "Giả sử một người thợ làm bánh tuyên bố rằng chiều cao bánh mì của mình trung bình lớn hơn 15 cm. Một số khách hàng không tin ông. Để thuyết phục khách hàng rằng mình nói đúng, người thợ làm bánh quyết định thực hiện kiểm định giả thuyết. Ông nướng 10 ổ bánh mì. Chiều cao trung bình của các ổ bánh trong mẫu là 17 cm. Từ kinh nghiệm nướng hàng trăm ổ bánh mì, người thợ làm bánh biết rằng <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">độ lệch chuẩn</span> về chiều cao là 0,5 cm và phân phối chiều cao là phân phối chuẩn.",
+      "enClean": "Suppose a baker claims that his bread height is more than 15 cm, on average. Several of his customers do not believe him. To persuade his customers that he is right, the baker decides to do a hypothesis test. He bakes 10 loaves of bread. The mean height of the sample loaves is 17 cm. The baker knows from baking hundreds of loaves of bread that the standard deviation for the height is 0.5 cm. and the distribution of heights is normal.",
+      "viClean": "Giả sử một người thợ làm bánh tuyên bố rằng chiều cao bánh mì của mình trung bình lớn hơn 15 cm. Một số khách hàng không tin ông. Để thuyết phục khách hàng rằng mình nói đúng, người thợ làm bánh quyết định thực hiện kiểm định giả thuyết. Ông nướng 10 ổ bánh mì. Chiều cao trung bình của các ổ bánh trong mẫu là 17 cm. Từ kinh nghiệm nướng hàng trăm ổ bánh mì, người thợ làm bánh biết rằng độ lệch chuẩn về chiều cao là 0,5 cm và phân phối chiều cao là phân phối chuẩn."
+    },
+    {
+      "id": "element-369",
+      "type": "paragraph",
+      "en": "The null hypothesis could be <em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 15 The alternate hypothesis is <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 15",
+      "vi": "Giả thuyết không có thể là <em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 15. Giả thuyết đối là <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 15.",
+      "enClean": "The null hypothesis could be H0: μ ≤ 15 The alternate hypothesis is Ha: μ > 15",
+      "viClean": "Giả thuyết không có thể là H0: μ ≤ 15. Giả thuyết đối là Ha: μ > 15."
+    },
+    {
+      "id": "element-850",
+      "type": "paragraph",
+      "en": "The words <strong>\"is more than\"</strong> translates as a \"&gt;\" so \"<em data-effect=\"italics\">μ</em> &gt; 15\" goes into the alternate hypothesis. The null hypothesis must contradict the alternate hypothesis.",
+      "vi": "Cụm từ <strong>“lớn hơn”</strong> tương ứng với dấu “&gt;”, vì vậy “<em data-effect=\"italics\">μ</em> &gt; 15” được đưa vào giả thuyết đối. Giả thuyết không (H0) phải mâu thuẫn với giả thuyết đối.",
+      "enClean": "The words \"is more than\" translates as a \">\" so \"μ > 15\" goes into the alternate hypothesis. The null hypothesis must contradict the alternate hypothesis.",
+      "viClean": "Cụm từ “lớn hơn” tương ứng với dấu “>”, vì vậy “μ > 15” được đưa vào giả thuyết đối. Giả thuyết không (H0) phải mâu thuẫn với giả thuyết đối."
+    },
+    {
+      "id": "element-863",
+      "type": "paragraph",
+      "en": "By the <span data-type=\"term\" id=\"term-00009\" group-by=\"C\">Central Limit Theorem</span>, the distribution of sample means, for samples of 10 loaves, will be normal with mean <em data-effect=\"italics\">μ</em> = 15 and standard deviation <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mi>σ</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.5</mn></mrow><mrow><msqrt><mrow><mn>10</mn></mrow></msqrt></mrow></mfrac><mo>=</mo><mn>0.16</mn></mrow></mrow></math></span>.",
+      "vi": "Theo <span data-type=\"term\" id=\"term-00009\" group-by=\"C\">định lý giới hạn trung tâm</span>, phân phối của các trung bình mẫu, với các mẫu gồm 10 ổ bánh mì, sẽ là phân phối chuẩn có trung bình <em data-effect=\"italics\">μ</em> = 15 và độ lệch chuẩn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mi>σ</mi><mrow><msqrt><mi>n</mi></msqrt></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0,5</mn></mrow><mrow><msqrt><mrow><mn>10</mn></mrow></msqrt></mrow></mfrac><mo>=</mo><mn>0,16</mn></mrow></mrow></math></span>.",
+      "enClean": "By the Central Limit Theorem, the distribution of sample means, for samples of 10 loaves, will be normal with mean μ = 15 and standard deviation (σ)/(n)=(0.5)/(10)=0.16.",
+      "viClean": "Theo định lý giới hạn trung tâm, phân phối của các trung bình mẫu, với các mẫu gồm 10 ổ bánh mì, sẽ là phân phối chuẩn có trung bình μ = 15 và độ lệch chuẩn (σ)/(n)=(0,5)/(10)=0,16."
+    },
+    {
+      "id": "element-910",
+      "type": "paragraph",
+      "en": "Suppose the null hypothesis is true (the mean height of the loaves is no more than 15 cm). Then is the mean height (17 cm) calculated from the sample unexpectedly large? The hypothesis test works by asking the question how <strong>unlikely</strong> the sample mean would be if the null hypothesis were true. The graph shows how far out the sample mean is on the normal curve. The <em data-effect=\"italics\">p</em>-value is the probability that, if we were to take other samples, any other sample mean would fall at least as far out as 17 cm.",
+      "vi": "Giả sử giả thuyết không (H0) đúng (chiều cao trung bình của các ổ bánh mì không quá 15 cm). Khi đó, liệu chiều cao trung bình 17 cm tính từ mẫu có lớn bất thường không? Kiểm định giả thuyết đặt câu hỏi: trung bình mẫu sẽ <strong>khó xảy ra đến mức nào</strong> nếu giả thuyết không (H0) đúng? Đồ thị cho thấy trung bình mẫu nằm xa đến đâu trên đường cong chuẩn. <em data-effect=\"italics\">G</em>iá trị p là xác suất để, nếu lấy các mẫu khác, một trung bình mẫu bất kỳ khác sẽ cách trung tâm ít nhất xa bằng 17 cm.",
+      "enClean": "Suppose the null hypothesis is true (the mean height of the loaves is no more than 15 cm). Then is the mean height (17 cm) calculated from the sample unexpectedly large? The hypothesis test works by asking the question how unlikely the sample mean would be if the null hypothesis were true. The graph shows how far out the sample mean is on the normal curve. The p-value is the probability that, if we were to take other samples, any other sample mean would fall at least as far out as 17 cm.",
+      "viClean": "Giả sử giả thuyết không (H0) đúng (chiều cao trung bình của các ổ bánh mì không quá 15 cm). Khi đó, liệu chiều cao trung bình 17 cm tính từ mẫu có lớn bất thường không? Kiểm định giả thuyết đặt câu hỏi: trung bình mẫu sẽ khó xảy ra đến mức nào nếu giả thuyết không (H0) đúng? Đồ thị cho thấy trung bình mẫu nằm xa đến đâu trên đường cong chuẩn. Giá trị p là xác suất để, nếu lấy các mẫu khác, một trung bình mẫu bất kỳ khác sẽ cách trung tâm ít nhất xa bằng 17 cm."
+    },
+    {
+      "id": "element-537",
+      "type": "paragraph",
+      "en": "<strong>The <em data-effect=\"italics\">p</em>-value, then, is the probability that a sample mean is the same or greater than 17 cm. when the population mean is, in fact, 15 cm.</strong> We can calculate this probability using the normal distribution for means.",
+      "vi": "<strong>Vậy <em data-effect=\"italics\"></em>giá trị p là xác suất để trung bình mẫu bằng hoặc lớn hơn 17 cm, trong khi trung bình tổng thể thực sự là 15 cm.</strong> Ta có thể tính xác suất này bằng cách sử dụng phân phối chuẩn của các trung bình.",
+      "enClean": "The p-value, then, is the probability that a sample mean is the same or greater than 17 cm. when the population mean is, in fact, 15 cm. We can calculate this probability using the normal distribution for means.",
+      "viClean": "Vậy giá trị p là xác suất để trung bình mẫu bằng hoặc lớn hơn 17 cm, trong khi trung bình tổng thể thực sự là 15 cm. Ta có thể tính xác suất này bằng cách sử dụng phân phối chuẩn của các trung bình."
+    },
+    {
+      "id": "fs-idm112264608",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-9-4-1.vi.webp",
+      "number": "9.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "fs-idp85594448",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">p</em>-value= <em data-effect=\"italics\">P</em>(<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> &gt; 17) which is approximately zero.",
+      "vi": "<em data-effect=\"italics\">G</em>iá trị p = <em data-effect=\"italics\">P</em>(<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math></span> &gt; 17), xấp xỉ bằng không.",
+      "enClean": "p-value= P(x¯ > 17) which is approximately zero.",
+      "viClean": "Giá trị p = P(x¯ > 17), xấp xỉ bằng không."
+    },
+    {
+      "id": "element-710",
+      "type": "paragraph",
+      "en": "A <em data-effect=\"italics\">p</em>-value of approximately zero tells us that it is highly unlikely that a loaf of bread rises no more than 15 cm, on average. That is, almost 0% of all loaves of bread would be at least as high as 17 cm. <strong>purely by CHANCE</strong> had the population mean height really been 15 cm.  Because the outcome of 17 cm. is so <strong>unlikely (meaning it is happening NOT by chance alone)</strong>, we conclude that the evidence is strongly against the null hypothesis (the mean height is at most 15 cm.). There is sufficient evidence that the true mean height for the population of the baker's loaves of bread is greater than 15 cm.",
+      "vi": "<em data-effect=\"italics\">G</em>iá trị p xấp xỉ bằng không cho biết rằng khả năng một ổ bánh mì cao trung bình không quá 15 cm là cực kỳ thấp. Nói cách khác, gần 0% số ổ bánh mì sẽ cao ít nhất 17 cm <strong>chỉ do NGẪU NHIÊN</strong> nếu trung bình chiều cao của tổng thể thực sự là 15 cm. Vì kết quả 17 cm là <strong>khó xảy ra (nghĩa là không chỉ xảy ra do ngẫu nhiên)</strong>, ta kết luận rằng bằng chứng phản đối mạnh mẽ giả thuyết không (chiều cao trung bình nhiều nhất là 15 cm). Có đủ bằng chứng cho thấy chiều cao trung bình thực sự của tổng thể các ổ bánh mì do người thợ làm bánh nướng lớn hơn 15 cm.",
+      "enClean": "A p-value of approximately zero tells us that it is highly unlikely that a loaf of bread rises no more than 15 cm, on average. That is, almost 0% of all loaves of bread would be at least as high as 17 cm. purely by CHANCE had the population mean height really been 15 cm. Because the outcome of 17 cm. is so unlikely (meaning it is happening NOT by chance alone), we conclude that the evidence is strongly against the null hypothesis (the mean height is at most 15 cm.). There is sufficient evidence that the true mean height for the population of the baker's loaves of bread is greater than 15 cm.",
+      "viClean": "Giá trị p xấp xỉ bằng không cho biết rằng khả năng một ổ bánh mì cao trung bình không quá 15 cm là cực kỳ thấp. Nói cách khác, gần 0% số ổ bánh mì sẽ cao ít nhất 17 cm chỉ do NGẪU NHIÊN nếu trung bình chiều cao của tổng thể thực sự là 15 cm. Vì kết quả 17 cm là khó xảy ra (nghĩa là không chỉ xảy ra do ngẫu nhiên), ta kết luận rằng bằng chứng phản đối mạnh mẽ giả thuyết không (chiều cao trung bình nhiều nhất là 15 cm). Có đủ bằng chứng cho thấy chiều cao trung bình thực sự của tổng thể các ổ bánh mì do người thợ làm bánh nướng lớn hơn 15 cm."
+    },
+    {
+      "id": "fs-idm19107408",
+      "type": "callout",
+      "titleVi": "Thử làm 9.9",
+      "titleEn": "Try It 9.9",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-440\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-747\"><div class=\"os-problem-container\"> <p id=\"eip-293-vn\" class=\"vn\">Một phân phối chuẩn có độ lệch chuẩn bằng 1. Ta muốn kiểm chứng khẳng định rằng trung bình lớn hơn 12. Lấy một mẫu gồm 36 quan sát, có trung bình mẫu là 12,5.</p> <p id=\"eip-idp83058144-vn\" class=\"vn\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 12 <span data-type=\"newline\"><br></span><em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 12<span data-type=\"newline\"><br></span> Giá trị p là 0,0013 <span data-type=\"newline\"><br></span>Vẽ đồ thị biểu diễn <em data-effect=\"italics\"></em>giá trị p.</p></div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-440\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-747\"><div class=\"os-problem-container\"> <p id=\"eip-293\" class=\"eng\">A normal distribution has a standard deviation of 1. We want to verify a claim that the mean is greater than 12. A sample of 36 is taken with a sample mean of 12.5.</p> <p id=\"eip-idp83058144\" class=\"eng\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 12 <span data-type=\"newline\"><br></span><em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 12 <span data-type=\"newline\"><br></span>The <em data-effect=\"italics\">p</em>-value is 0.0013 <span data-type=\"newline\"><br></span>Draw a graph that shows the <em data-effect=\"italics\">p</em>-value.</p></div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-440\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-747\"><div class=\"os-problem-container\"> <p id=\"eip-293\" class=\"eng sub-en\">A normal distribution has a standard deviation of 1. We want to verify a claim that the mean is greater than 12. A sample of 36 is taken with a sample mean of 12.5.</p><p id=\"eip-293-vn\" class=\"vn sub-vi\">Một phân phối chuẩn có độ lệch chuẩn bằng 1. Ta muốn kiểm chứng khẳng định rằng trung bình lớn hơn 12. Lấy một mẫu gồm 36 quan sát, có trung bình mẫu là 12,5.</p> <p id=\"eip-idp83058144\" class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 12 <span data-type=\"newline\"><br></span><em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 12 <span data-type=\"newline\"><br></span>The <em data-effect=\"italics\">p</em>-value is 0.0013 <span data-type=\"newline\"><br></span>Draw a graph that shows the <em data-effect=\"italics\">p</em>-value.</p><p id=\"eip-idp83058144-vn\" class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 12 <span data-type=\"newline\"><br></span><em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 12<span data-type=\"newline\"><br></span> Giá trị p là 0,0013 <span data-type=\"newline\"><br></span>Vẽ đồ thị biểu diễn <em data-effect=\"italics\"></em>giá trị p.</p></div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "A normal distribution has a standard deviation of 1. We want to verify a claim that the mean is greater than 12. A sample of 36 is taken with a sample mean of 12.5.",
+          "vi": "Một phân phối chuẩn có độ lệch chuẩn bằng 1. Ta muốn kiểm chứng khẳng định rằng trung bình lớn hơn 12. Lấy một mẫu gồm 36 quan sát, có trung bình mẫu là 12,5.",
+          "enClean": "A normal distribution has a standard deviation of 1. We want to verify a claim that the mean is greater than 12. A sample of 36 is taken with a sample mean of 12.5.",
+          "viClean": "Một phân phối chuẩn có độ lệch chuẩn bằng 1. Ta muốn kiểm chứng khẳng định rằng trung bình lớn hơn 12. Lấy một mẫu gồm 36 quan sát, có trung bình mẫu là 12,5."
+        },
+        {
+          "en": "<em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 12\n<span data-type=\"newline\"><br></span><em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 12\n<span data-type=\"newline\"><br></span>The <em data-effect=\"italics\">p</em>-value is 0.0013\n<span data-type=\"newline\"><br></span>Draw a graph that shows the <em data-effect=\"italics\">p</em>-value.",
+          "vi": "<em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">μ</em> ≤ 12\n<span data-type=\"newline\"><br></span><em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">μ</em> &gt; 12<span data-type=\"newline\"><br></span> Giá trị p là 0,0013\n<span data-type=\"newline\"><br></span>Vẽ đồ thị biểu diễn <em data-effect=\"italics\"></em>giá trị p.",
+          "enClean": "H0: μ ≤ 12 Ha: μ > 12 The p-value is 0.0013 Draw a graph that shows the p-value.",
+          "viClean": "H0: μ ≤ 12 Ha: μ > 12 Giá trị p là 0,0013 Vẽ đồ thị biểu diễn giá trị p."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Decision and Conclusion",
+      "vi": "Quyết định và kết luận",
+      "enClean": "Decision and Conclusion",
+      "viClean": "Quyết định và kết luận"
+    },
+    {
+      "id": "fs-idp169707568",
+      "type": "paragraph",
+      "en": "A systematic way to make a decision of whether to reject or not reject the <span data-type=\"term\" id=\"term-00006\" group-by=\"n\">null hypothesis</span>\nis to compare the <em data-effect=\"italics\">p</em>-value and a <strong>preset or preconceived <span data-type=\"term\" id=\"term-00007\" group-by=\"Symbols\">α</span> (also called a \"significance level\")</strong>. A preset <em data-effect=\"italics\">α</em> is the probability of a <span data-type=\"term\" id=\"term-00008\" group-by=\"T\">Type I error</span> (rejecting the null hypothesis when the null hypothesis is true). It may or may not be given to you at the beginning of the problem.",
+      "vi": "Một cách có hệ thống để quyết định có bác bỏ hay không bác bỏ <span data-type=\"term\" id=\"term-00006\" group-by=\"n\">giả thuyết không</span>\nlà so sánh <em data-effect=\"italics\"></em>giá trị p với <strong>mức <span data-type=\"term\" id=\"term-00007\" group-by=\"Symbols\">α</span> được xác định trước hoặc ấn định trước (còn gọi là “mức ý nghĩa”)</strong>. Mức <em data-effect=\"italics\">α</em> được xác định trước là xác suất mắc <span data-type=\"term\" id=\"term-00008\" group-by=\"T\">sai lầm loại I</span> (bác bỏ giả thuyết không khi giả thuyết không (H0) đúng). Mức này có thể được nêu hoặc không được nêu ngay từ đầu bài toán.",
+      "enClean": "A systematic way to make a decision of whether to reject or not reject the null hypothesis is to compare the p-value and a preset or preconceived α (also called a \"significance level\"). A preset α is the probability of a Type I error (rejecting the null hypothesis when the null hypothesis is true). It may or may not be given to you at the beginning of the problem.",
+      "viClean": "Một cách có hệ thống để quyết định có bác bỏ hay không bác bỏ giả thuyết không là so sánh giá trị p với mức α được xác định trước hoặc ấn định trước (còn gọi là “mức ý nghĩa”). Mức α được xác định trước là xác suất mắc sai lầm loại I (bác bỏ giả thuyết không khi giả thuyết không (H0) đúng). Mức này có thể được nêu hoặc không được nêu ngay từ đầu bài toán."
+    },
+    {
+      "id": "element-259",
+      "type": "paragraph",
+      "en": "When you make a <strong>decision</strong> to reject or not reject <em data-effect=\"italics\">H<sub>0</sub></em>, do as follows:",
+      "vi": "Khi đưa ra <strong>quyết định</strong> bác bỏ hay không bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>, hãy làm như sau:",
+      "enClean": "When you make a decision to reject or not reject H0, do as follows:",
+      "viClean": "Khi đưa ra quyết định bác bỏ hay không bác bỏ H0, hãy làm như sau:"
+    },
+    {
+      "id": "list-1",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-1\" class=\"reader-content-list\"><li class=\"vn\">Nếu <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\"></em>giá trị p, bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Kết quả từ dữ liệu mẫu có ý nghĩa thống kê. Có đủ bằng chứng để kết luận rằng <em data-effect=\"italics\">H<sub>0</sub></em> là một nhận định không chính xác và <strong>giả thuyết đối</strong>, <em data-effect=\"italics\">H<sub>a</sub></em>, có thể đúng.</li> <li class=\"vn\">Nếu <em data-effect=\"italics\">α</em> ≤ <em data-effect=\"italics\"></em>giá trị p, không bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Kết quả từ dữ liệu mẫu không có ý nghĩa thống kê. Không có đủ bằng chứng để kết luận rằng giả thuyết đối, <em data-effect=\"italics\">H<sub>a</sub></em>, có thể đúng.</li> <li class=\"vn\">Khi bạn “không bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>”, điều đó không có nghĩa là bạn nên tin rằng <em data-effect=\"italics\">H<sub>0</sub></em> đúng. Điều đó chỉ có nghĩa là dữ liệu mẫu đã <strong>không</strong> cung cấp đủ bằng chứng để nghi ngờ nghiêm túc tính đúng đắn của <em data-effect=\"italics\">H<sub>o</sub></em>.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-1\" class=\"reader-content-list\"><li class=\"eng\">If <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value, reject <em data-effect=\"italics\">H<sub>0</sub></em>. The results of the sample data are significant. There is sufficient evidence to conclude that <em data-effect=\"italics\">H<sub>0</sub></em> is an incorrect belief and that the <strong>alternative hypothesis</strong>, <em data-effect=\"italics\">H<sub>a</sub></em>, may be correct.</li> <li class=\"eng\">If <em data-effect=\"italics\">α</em> ≤ <em data-effect=\"italics\">p</em>-value, do not reject <em data-effect=\"italics\">H<sub>0</sub></em>. The results of the sample data are not significant.There is not sufficient evidence to conclude that the alternative hypothesis,<em data-effect=\"italics\">H<sub>a</sub></em>, may be correct.</li> <li class=\"eng\">When you \"do not reject <em data-effect=\"italics\">H<sub>0</sub></em>\", it does not mean that you should believe that <em data-effect=\"italics\">H<sub>0</sub></em> is true. It simply means that the sample data have <strong>failed</strong> to provide sufficient evidence to cast serious doubt about the truthfulness of <em data-effect=\"italics\">H<sub>o</sub></em>.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-1\" class=\"reader-content-list\"><li class=\"eng sub-en\">If <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\">p</em>-value, reject <em data-effect=\"italics\">H<sub>0</sub></em>. The results of the sample data are significant. There is sufficient evidence to conclude that <em data-effect=\"italics\">H<sub>0</sub></em> is an incorrect belief and that the <strong>alternative hypothesis</strong>, <em data-effect=\"italics\">H<sub>a</sub></em>, may be correct.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">α</em> &gt; <em data-effect=\"italics\"></em>giá trị p, bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Kết quả từ dữ liệu mẫu có ý nghĩa thống kê. Có đủ bằng chứng để kết luận rằng <em data-effect=\"italics\">H<sub>0</sub></em> là một nhận định không chính xác và <strong>giả thuyết đối</strong>, <em data-effect=\"italics\">H<sub>a</sub></em>, có thể đúng.</li> <li class=\"eng sub-en\">If <em data-effect=\"italics\">α</em> ≤ <em data-effect=\"italics\">p</em>-value, do not reject <em data-effect=\"italics\">H<sub>0</sub></em>. The results of the sample data are not significant.There is not sufficient evidence to conclude that the alternative hypothesis,<em data-effect=\"italics\">H<sub>a</sub></em>, may be correct.</li><li class=\"vn sub-vi\">Nếu <em data-effect=\"italics\">α</em> ≤ <em data-effect=\"italics\"></em>giá trị p, không bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>. Kết quả từ dữ liệu mẫu không có ý nghĩa thống kê. Không có đủ bằng chứng để kết luận rằng giả thuyết đối, <em data-effect=\"italics\">H<sub>a</sub></em>, có thể đúng.</li> <li class=\"eng sub-en\">When you \"do not reject <em data-effect=\"italics\">H<sub>0</sub></em>\", it does not mean that you should believe that <em data-effect=\"italics\">H<sub>0</sub></em> is true. It simply means that the sample data have <strong>failed</strong> to provide sufficient evidence to cast serious doubt about the truthfulness of <em data-effect=\"italics\">H<sub>o</sub></em>.</li><li class=\"vn sub-vi\">Khi bạn “không bác bỏ <em data-effect=\"italics\">H<sub>0</sub></em>”, điều đó không có nghĩa là bạn nên tin rằng <em data-effect=\"italics\">H<sub>0</sub></em> đúng. Điều đó chỉ có nghĩa là dữ liệu mẫu đã <strong>không</strong> cung cấp đủ bằng chứng để nghi ngờ nghiêm túc tính đúng đắn của <em data-effect=\"italics\">H<sub>o</sub></em>.</li> </ul>",
+      "items": [
+        {
+          "en": "If α > p-value, reject H0. The results of the sample data are significant. There is sufficient evidence to conclude that H0 is an incorrect belief and that the alternative hypothesis, Ha, may be correct.",
+          "vi": "Nếu α > giá trị p, bác bỏ H0. Kết quả từ dữ liệu mẫu có ý nghĩa thống kê. Có đủ bằng chứng để kết luận rằng H0 là một nhận định không chính xác và giả thuyết đối, Ha, có thể đúng."
+        },
+        {
+          "en": "If α ≤ p-value, do not reject H0. The results of the sample data are not significant.There is not sufficient evidence to conclude that the alternative hypothesis,Ha, may be correct.",
+          "vi": "Nếu α ≤ giá trị p, không bác bỏ H0. Kết quả từ dữ liệu mẫu không có ý nghĩa thống kê. Không có đủ bằng chứng để kết luận rằng giả thuyết đối, Ha, có thể đúng."
+        },
+        {
+          "en": "When you \"do not reject H0\", it does not mean that you should believe that H0 is true. It simply means that the sample data have failed to provide sufficient evidence to cast serious doubt about the truthfulness of Ho.",
+          "vi": "Khi bạn “không bác bỏ H0”, điều đó không có nghĩa là bạn nên tin rằng H0 đúng. Điều đó chỉ có nghĩa là dữ liệu mẫu đã không cung cấp đủ bằng chứng để nghi ngờ nghiêm túc tính đúng đắn của Ho."
+        }
+      ]
+    },
+    {
+      "id": "element-734",
+      "type": "paragraph",
+      "en": "<strong>Conclusion:</strong> After you make your decision, write a thoughtful <strong>conclusion</strong> about the hypotheses in terms of the given problem.",
+      "vi": "<strong>Kết luận:</strong> Sau khi đưa ra quyết định, hãy viết một <strong>kết luận</strong> có cân nhắc về các giả thuyết trong bối cảnh bài toán đã cho.",
+      "enClean": "Conclusion: After you make your decision, write a thoughtful conclusion about the hypotheses in terms of the given problem.",
+      "viClean": "Kết luận: Sau khi đưa ra quyết định, hãy viết một kết luận có cân nhắc về các giả thuyết trong bối cảnh bài toán đã cho."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">9.10</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">9.10</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 9.10",
+      "viClean": "Ví dụ 9.10"
+    },
+    {
+      "id": "eip-701",
+      "type": "paragraph",
+      "en": "When using the <em data-effect=\"italics\">p</em>-value to evaluate a hypothesis test, it is sometimes useful to use the following memory device",
+      "vi": "Khi sử dụng <em data-effect=\"italics\"></em>giá trị p để đánh giá một kiểm định giả thuyết, đôi khi ta có thể ghi nhớ bằng câu sau:",
+      "enClean": "When using the p-value to evaluate a hypothesis test, it is sometimes useful to use the following memory device",
+      "viClean": "Khi sử dụng giá trị p để đánh giá một kiểm định giả thuyết, đôi khi ta có thể ghi nhớ bằng câu sau:"
+    },
+    {
+      "id": "eip-494",
+      "type": "paragraph",
+      "en": "If the <em data-effect=\"italics\">p</em>-value is low, the null must go.",
+      "vi": "Nếu <em data-effect=\"italics\"></em>giá trị p thấp, phải bác bỏ giả thuyết không.",
+      "enClean": "If the p-value is low, the null must go.",
+      "viClean": "Nếu giá trị p thấp, phải bác bỏ giả thuyết không."
+    },
+    {
+      "id": "eip-295",
+      "type": "paragraph",
+      "en": "If the <em data-effect=\"italics\">p</em>-value is high, the null must fly.",
+      "vi": "Nếu <em data-effect=\"italics\"></em>giá trị p cao, không bác bỏ giả thuyết không.",
+      "enClean": "If the p-value is high, the null must fly.",
+      "viClean": "Nếu giá trị p cao, không bác bỏ giả thuyết không."
+    },
+    {
+      "id": "eip-244",
+      "type": "paragraph",
+      "en": "This memory aid relates a <em data-effect=\"italics\">p</em>-value less than the established alpha (the <em data-effect=\"italics\">p</em> is low) as rejecting the null hypothesis and, likewise, relates a <em data-effect=\"italics\">p</em>-value higher than the established alpha (the <em data-effect=\"italics\">p</em> is high) as not rejecting the null hypothesis.",
+      "vi": "Mẹo ghi nhớ này liên hệ <em data-effect=\"italics\"></em>giá trị p nhỏ hơn mức ý nghĩa alpha đã xác định (<em data-effect=\"italics\"></em>giá trị p thấp) với việc bác bỏ giả thuyết không; tương tự, <em data-effect=\"italics\"></em>giá trị p lớn hơn mức ý nghĩa alpha đã xác định (<em data-effect=\"italics\"></em>giá trị p cao) tương ứng với việc không bác bỏ giả thuyết không.",
+      "enClean": "This memory aid relates a p-value less than the established alpha (the p is low) as rejecting the null hypothesis and, likewise, relates a p-value higher than the established alpha (the p is high) as not rejecting the null hypothesis.",
+      "viClean": "Mẹo ghi nhớ này liên hệ giá trị p nhỏ hơn mức ý nghĩa alpha đã xác định (giá trị p thấp) với việc bác bỏ giả thuyết không; tương tự, giá trị p lớn hơn mức ý nghĩa alpha đã xác định (giá trị p cao) tương ứng với việc không bác bỏ giả thuyết không."
+    },
+    {
+      "id": "eip-890",
+      "type": "paragraph",
+      "en": "Fill in the blanks.",
+      "vi": "Điền vào chỗ trống.",
+      "enClean": "Fill in the blanks.",
+      "viClean": "Điền vào chỗ trống."
+    },
+    {
+      "id": "eip-idp109073024",
+      "type": "paragraph",
+      "en": "Reject the null hypothesis when ______________________________________.",
+      "vi": "Bác bỏ giả thuyết không khi ______________________________________.",
+      "enClean": "Reject the null hypothesis when ______________________________________.",
+      "viClean": "Bác bỏ giả thuyết không khi ______________________________________."
+    },
+    {
+      "id": "eip-idp11219984",
+      "type": "paragraph",
+      "en": "Do not reject the null when hypothesis when __________________________________________.",
+      "vi": "Không bác bỏ giả thuyết không khi __________________________________________.",
+      "enClean": "Do not reject the null when hypothesis when __________________________________________.",
+      "viClean": "Không bác bỏ giả thuyết không khi __________________________________________."
+    },
+    {
+      "id": "eip-418",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">Bác bỏ giả thuyết không khi <strong>giá trị <em data-effect=\"italics\">p</em> nhỏ hơn giá trị alpha đã xác định</strong>. Kết quả từ dữ liệu mẫu <strong>ủng hộ giả thuyết đối</strong>.</p>\n<p class=\"vn\">Không bác bỏ giả thuyết không khi <strong>giá trị <em data-effect=\"italics\">p</em> lớn hơn giá trị alpha đã xác định</strong>. Kết quả từ dữ liệu mẫu <strong>không ủng hộ giả thuyết đối</strong>.</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>Reject the null hypothesis when <strong>the <em data-effect=\"italics\">p</em>-value is less than the established alpha value</strong>. The results of the sample data <strong>support the alternative hypothesis</strong>.</p>\n<p>Do not reject the null hypothesis when <strong>the <em data-effect=\"italics\">p</em>-value is greater than the established alpha value</strong>. The results of the sample data <strong>do not support the alternative hypothesis</strong>.</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">Reject the null hypothesis when <strong>the <em data-effect=\"italics\">p</em>-value is less than the established alpha value</strong>. The results of the sample data <strong>support the alternative hypothesis</strong>.</p><p class=\"vn sub-vi\">Bác bỏ giả thuyết không khi <strong>giá trị <em data-effect=\"italics\">p</em> nhỏ hơn giá trị alpha đã xác định</strong>. Kết quả từ dữ liệu mẫu <strong>ủng hộ giả thuyết đối</strong>.</p>\n<p class=\"eng sub-en\">Do not reject the null hypothesis when <strong>the <em data-effect=\"italics\">p</em>-value is greater than the established alpha value</strong>. The results of the sample data <strong>do not support the alternative hypothesis</strong>.</p><p class=\"vn sub-vi\">Không bác bỏ giả thuyết không khi <strong>giá trị <em data-effect=\"italics\">p</em> lớn hơn giá trị alpha đã xác định</strong>. Kết quả từ dữ liệu mẫu <strong>không ủng hộ giả thuyết đối</strong>.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "Reject the null hypothesis when <strong>the <em data-effect=\"italics\">p</em>-value is less than the established alpha value</strong>. The results of the sample data <strong>support the alternative hypothesis</strong>.",
+          "vi": "Bác bỏ giả thuyết không khi <strong>giá trị <em data-effect=\"italics\">p</em> nhỏ hơn giá trị alpha đã xác định</strong>. Kết quả từ dữ liệu mẫu <strong>ủng hộ giả thuyết đối</strong>.",
+          "enClean": "Reject the null hypothesis when the p-value is less than the established alpha value. The results of the sample data support the alternative hypothesis.",
+          "viClean": "Bác bỏ giả thuyết không khi giá trị p nhỏ hơn giá trị alpha đã xác định. Kết quả từ dữ liệu mẫu ủng hộ giả thuyết đối."
+        },
+        {
+          "en": "Do not reject the null hypothesis when <strong>the <em data-effect=\"italics\">p</em>-value is greater than the established alpha value</strong>. The results of the sample data <strong>do not support the alternative hypothesis</strong>.",
+          "vi": "Không bác bỏ giả thuyết không khi <strong>giá trị <em data-effect=\"italics\">p</em> lớn hơn giá trị alpha đã xác định</strong>. Kết quả từ dữ liệu mẫu <strong>không ủng hộ giả thuyết đối</strong>.",
+          "enClean": "Do not reject the null hypothesis when the p-value is greater than the established alpha value. The results of the sample data do not support the alternative hypothesis.",
+          "viClean": "Không bác bỏ giả thuyết không khi giá trị p lớn hơn giá trị alpha đã xác định. Kết quả từ dữ liệu mẫu không ủng hộ giả thuyết đối."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm142970080",
+      "type": "callout",
+      "titleVi": "Thử làm 9.10",
+      "titleEn": "Try It 9.10",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-437\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-594\"><div class=\"os-problem-container\"> <p id=\"eip-860-vn\" class=\"vn\">It’s a Boy Genetics Labs tuyên bố rằng các quy trình của họ làm tăng khả năng sinh con trai. Kết quả kiểm định tỷ lệ của một tổng thể như sau:</p> <p id=\"eip-idm34336112-vn\" class=\"vn\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">p</em> = 0,50, <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">p</em> &gt; 0,50</p><p id=\"eip-idp6354960-vn\" class=\"vn\"><em data-effect=\"italics\">α</em> = 0,01</p><p id=\"eip-idp119018688-vn\" class=\"vn\"><em data-effect=\"italics\">G</em>iá trị p = 0,025</p> <p id=\"eip-idm52481600-vn\" class=\"vn\">Hãy diễn giải kết quả và nêu kết luận bằng những từ ngữ đơn giản, không mang tính chuyên môn.</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-437\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-594\"><div class=\"os-problem-container\"> <p id=\"eip-860\" class=\"eng\">It’s a Boy Genetics Labs claim their procedures improve the chances of a boy being born. The results for a test of a single population proportion are as follows:</p> <p id=\"eip-idm34336112\" class=\"eng\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">p</em> = 0.50, <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">p</em> &gt; 0.50</p><p id=\"eip-idp6354960\" class=\"eng\"><em data-effect=\"italics\">α</em> = 0.01</p><p id=\"eip-idp119018688\" class=\"eng\"><em data-effect=\"italics\">p</em>-value = 0.025</p> <p id=\"eip-idm52481600\" class=\"eng\">Interpret the results and state a conclusion in simple, non-technical terms.</p> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-437\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-594\"><div class=\"os-problem-container\"> <p id=\"eip-860\" class=\"eng sub-en\">It’s a Boy Genetics Labs claim their procedures improve the chances of a boy being born. The results for a test of a single population proportion are as follows:</p><p id=\"eip-860-vn\" class=\"vn sub-vi\">It’s a Boy Genetics Labs tuyên bố rằng các quy trình của họ làm tăng khả năng sinh con trai. Kết quả kiểm định tỷ lệ của một tổng thể như sau:</p> <p id=\"eip-idm34336112\" class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">p</em> = 0.50, <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">p</em> &gt; 0.50</p><p id=\"eip-idm34336112-vn\" class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">p</em> = 0,50, <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">p</em> &gt; 0,50</p><p id=\"eip-idp6354960\" class=\"eng sub-en\"><em data-effect=\"italics\">α</em> = 0.01</p><p id=\"eip-idp6354960-vn\" class=\"vn sub-vi\"><em data-effect=\"italics\">α</em> = 0,01</p><p id=\"eip-idp119018688\" class=\"eng sub-en\"><em data-effect=\"italics\">p</em>-value = 0.025</p><p id=\"eip-idp119018688-vn\" class=\"vn sub-vi\"><em data-effect=\"italics\">G</em>iá trị p = 0,025</p> <p id=\"eip-idm52481600\" class=\"eng sub-en\">Interpret the results and state a conclusion in simple, non-technical terms.</p><p id=\"eip-idm52481600-vn\" class=\"vn sub-vi\">Hãy diễn giải kết quả và nêu kết luận bằng những từ ngữ đơn giản, không mang tính chuyên môn.</p> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "It’s a Boy Genetics Labs claim their procedures improve the chances of a boy being born. The results for a test of a single population proportion are as follows:",
+          "vi": "It’s a Boy Genetics Labs tuyên bố rằng các quy trình của họ làm tăng khả năng sinh con trai. Kết quả kiểm định tỷ lệ của một tổng thể như sau:",
+          "enClean": "It’s a Boy Genetics Labs claim their procedures improve the chances of a boy being born. The results for a test of a single population proportion are as follows:",
+          "viClean": "It’s a Boy Genetics Labs tuyên bố rằng các quy trình của họ làm tăng khả năng sinh con trai. Kết quả kiểm định tỷ lệ mẫu của một tổng thể như sau:"
+        },
+        {
+          "en": "<em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">p</em> = 0.50, <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">p</em> &gt; 0.50",
+          "vi": "<em data-effect=\"italics\">H<sub>0</sub></em>: <em data-effect=\"italics\">p</em> = 0,50, <em data-effect=\"italics\">H<sub>a</sub></em>: <em data-effect=\"italics\">p</em> &gt; 0,50",
+          "enClean": "H0: p = 0.50, Ha: p > 0.50",
+          "viClean": "H0: p = 0,50, Ha: p > 0,50"
+        },
+        {
+          "en": "<em data-effect=\"italics\">α</em> = 0.01",
+          "vi": "<em data-effect=\"italics\">α</em> = 0,01",
+          "enClean": "α = 0.01",
+          "viClean": "α = 0,01"
+        },
+        {
+          "en": "<em data-effect=\"italics\">p</em>-value = 0.025",
+          "vi": "<em data-effect=\"italics\">G</em>iá trị p = 0,025",
+          "enClean": "p-value = 0.025",
+          "viClean": "Giá trị p = 0,025"
+        },
+        {
+          "en": "Interpret the results and state a conclusion in simple, non-technical terms.",
+          "vi": "Hãy diễn giải kết quả và nêu kết luận bằng những từ ngữ đơn giản, không mang tính chuyên môn.",
+          "enClean": "Interpret the results and state a conclusion in simple, non-technical terms.",
+          "viClean": "Hãy diễn giải kết quả và nêu kết luận bằng những từ ngữ đơn giản, không mang tính chuyên môn."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "14-5-predictions-and-prediction-intervals",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-14",
+  "titleVi": "14.5 Giá trị dự báo và khoảng dự báo",
+  "totalBlocks": 33,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Predictions and Prediction Intervals</span>",
+      "vi": "<span class=\"os-number\">14.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Giá trị dự báo và khoảng dự báo</span>",
+      "enClean": "14.5 Predictions and Prediction Intervals",
+      "viClean": "14.5 Giá trị dự báo và khoảng dự báo"
+    },
+    {
+      "id": "page_fa2de103-236f-4a54-92f3-79d2d6a3e54f_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Predictions and Prediction Intervals</span>",
+      "vi": "<span class=\"os-number\">14.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Giá trị dự báo và khoảng dự báo</span>",
+      "enClean": "14.5 Predictions and Prediction Intervals",
+      "viClean": "14.5 Giá trị dự báo và khoảng dự báo"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate predictions for the dependent variable using the regression model.",
+          "vi": "Tính giá trị dự báo của biến phụ thuộc bằng mô hình hồi quy."
+        },
+        {
+          "en": "Generate prediction intervals based on a prediction for the dependent variable.",
+          "vi": "Lập khoảng dự báo dựa trên giá trị dự báo của biến phụ thuộc."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Predicting the Dependent Variable Using the Regression Model",
+      "vi": "Dự báo biến phụ thuộc bằng mô hình hồi quy",
+      "enClean": "Predicting the Dependent Variable Using the Regression Model",
+      "viClean": "Dự báo biến phụ thuộc bằng mô hình hồi quy"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "A key aspect of generating the linear regression model is to use the model for predictions, provided the correlation is significant. To generate predictions or forecasts using the linear regression model, substitute the value of the independent variable (<em data-effect=\"italics\">x</em>) in the regression equation and solve the equation for the dependent variable (<em data-effect=\"italics\">y</em>).",
+      "vi": "Một khía cạnh quan trọng của việc xây dựng mô hình hồi quy tuyến tính là sử dụng mô hình để dự báo, với điều kiện tương quan có ý nghĩa thống kê. Để tạo giá trị dự báo bằng mô hình hồi quy tuyến tính, thay giá trị của biến độc lập (<em data-effect=\"italics\">x</em>) vào phương trình hồi quy rồi giải phương trình để tìm biến phụ thuộc (<em data-effect=\"italics\">y</em>).",
+      "enClean": "A key aspect of generating the linear regression model is to use the model for predictions, provided the correlation is significant. To generate predictions or forecasts using the linear regression model, substitute the value of the independent variable (x) in the regression equation and solve the equation for the dependent variable (y).",
+      "viClean": "Một khía cạnh quan trọng của việc xây dựng mô hình hồi quy tuyến tính là sử dụng mô hình để dự báo, với điều kiện tương quan có ý nghĩa thống kê. Để tạo giá trị dự báo bằng mô hình hồi quy tuyến tính, thay giá trị của biến độc lập (x) vào phương trình hồi quy rồi giải phương trình để tìm biến phụ thuộc (y)."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "In a previous example, the linear regression equation was generated to relate the amount of monthly revenue for a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"F\">Fortune 500</span> company to the amount of monthly advertising spend. From the previous example, it was determined that the regression equation can be written as",
+      "vi": "Trong một ví dụ trước, phương trình hồi quy tuyến tính được xây dựng để xác định mối quan hệ giữa doanh thu hằng tháng của một công ty thuộc nhóm <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"F\">Fortune 500</span> với chi phí quảng cáo hằng tháng. Từ ví dụ trước, ta xác định được phương trình hồi quy có thể viết như sau",
+      "enClean": "In a previous example, the linear regression equation was generated to relate the amount of monthly revenue for a Fortune 500 company to the amount of monthly advertising spend. From the previous example, it was determined that the regression equation can be written as",
+      "viClean": "Trong một ví dụ trước, phương trình hồi quy tuyến tính được xây dựng để xác định mối quan hệ giữa doanh thu hằng tháng của một công ty thuộc nhóm Fortune 500 với chi phí quảng cáo hằng tháng. Từ ví dụ trước, ta xác định được phương trình hồi quy có thể viết như sau"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.18)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.18)</div></div>",
+      "enClean": "y^(^) = a + bx ; y^(^) = 9,376.7 + 61.8x",
+      "viClean": "y^(^) = a + bx ; y^(^) = 9.376,7 + 61,8x"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">x</em> represents the amount spent on advertising (in thousands of dollars) and <em data-effect=\"italics\">y</em> represents the amount of revenue (in thousands of dollars).",
+      "vi": "trong đó <em data-effect=\"italics\">x</em> biểu thị chi phí quảng cáo (tính bằng nghìn USD) và <em data-effect=\"italics\">y</em> biểu thị doanh thu (tính bằng nghìn USD).",
+      "enClean": "where x represents the amount spent on advertising (in thousands of dollars) and y represents the amount of revenue (in thousands of dollars).",
+      "viClean": "trong đó x biểu thị chi phí quảng cáo (tính bằng nghìn USD) và y biểu thị doanh thu (tính bằng nghìn USD)."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Let’s assume the Fortune 500 company would like to predict the monthly revenue for a month where it plans to spend $80,000 for advertising. To determine the estimate of monthly revenue, let <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>80</mn></mrow></math></span> in the regression equation and calculate a corresponding value for ŷ<em data-effect=\"italics\">:</em>",
+      "vi": "Giả sử công ty thuộc nhóm Fortune 500 muốn dự báo doanh thu hằng tháng trong một tháng mà công ty dự định chi 80.000 USD cho quảng cáo. Để ước tính doanh thu hằng tháng, thay <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>80</mn></mrow></math></span> vào phương trình hồi quy và tính giá trị tương ứng của ŷ<em data-effect=\"italics\">:</em>",
+      "enClean": "Let’s assume the Fortune 500 company would like to predict the monthly revenue for a month where it plans to spend $80,000 for advertising. To determine the estimate of monthly revenue, let x=80 in the regression equation and calculate a corresponding value for ŷ:",
+      "viClean": "Giả sử công ty thuộc nhóm Fortune 500 muốn dự báo doanh thu hằng tháng trong một tháng mà công ty dự định chi 80.000 USD cho quảng cáo. Để ước tính doanh thu hằng tháng, thay x=80 vào phương trình hồi quy và tính giá trị tương ứng của ŷ:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>80</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mn>14,320.70</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.19)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mn>80</mn><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mn>14.320,70</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.19)</div></div>",
+      "enClean": "y^(^) = 9,376.7 + 61.8x ; y^(^) = 9,376.7 + 61.8(80) ; y^(^) = 14,320.70",
+      "viClean": "y^(^) = 9.376,7 + 61,8x ; y^(^) = 9.376,7 + 61,8(80) ; y^(^) = 14.320,70"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "This predicted value of <em data-effect=\"italics\">y</em> indicates that the forecasted revenue would be $14,320,700, assuming an advertising spend of $80,000.",
+      "vi": "Giá trị dự báo này của <em data-effect=\"italics\">y</em> cho thấy doanh thu dự báo sẽ là 14.320.700 USD, với giả định chi phí quảng cáo là 80.000 USD.",
+      "enClean": "This predicted value of y indicates that the forecasted revenue would be $14,320,700, assuming an advertising spend of $80,000.",
+      "viClean": "Giá trị dự báo này của y cho thấy doanh thu dự báo sẽ là 14.320.700 USD, với giả định chi phí quảng cáo là 80.000 USD."
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Excel có thể trực tiếp đưa ra giá trị dự báo này bằng lệnh =FORECAST.</li> <li><p class=\"vn\" id=\"para-00007\">Để sử dụng lệnh này, hãy nhập giá trị của biến độc lập <em data-effect=\"italics\">x</em>, tiếp theo là phạm vi ô chứa dữ liệu <em data-effect=\"italics\">y</em> và phạm vi ô chứa dữ liệu <em data-effect=\"italics\">x</em>, như sau: <code data-type=\"code\">=FORECAST(X_VALUE, Range of Y-DATA, Range of X-DATA)</code></p></li> <li class=\"vn\">Sử dụng lệnh Excel này, giá trị doanh thu dự báo là 14.320,52 nghìn USD khi chi phí quảng cáo là 80 nghìn USD (xem <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.9\">Hình 14.9</a>). (Lưu ý: Sự chênh lệch giữa kết quả Excel có độ chính xác cao hơn và kết quả tính theo công thức là do làm tròn trong các phép tính trung gian.)</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">Excel can provide this forecasted value directly using the =FORECAST command.</li> <li><p class=\"eng\" id=\"para-00007\">To use this command, enter the value of the independent variable <em data-effect=\"italics\">x</em>, followed by the cell range for the <em data-effect=\"italics\">y</em>-data and the cell range for the <em data-effect=\"italics\">x</em>-data, as follows: <code data-type=\"code\">=FORECAST(X_VALUE, Range of Y-DATA, Range of X-DATA)</code></p></li> <li class=\"eng\">Using this Excel command, the forecasted value for the revenue is $14,320.52 when the advertising spend is $80 (in thousands of dollars) (see <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.9\">Figure 14.9</a>). (Note: The discrepancy in the more precise Excel result and the formula result is due to rounding in interim calculations.)</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Excel can provide this forecasted value directly using the =FORECAST command.</li><li class=\"vn sub-vi\">Excel có thể trực tiếp đưa ra giá trị dự báo này bằng lệnh =FORECAST.</li> <li><p class=\"eng sub-en\" id=\"para-00007\">To use this command, enter the value of the independent variable <em data-effect=\"italics\">x</em>, followed by the cell range for the <em data-effect=\"italics\">y</em>-data and the cell range for the <em data-effect=\"italics\">x</em>-data, as follows: <code data-type=\"code\">=FORECAST(X_VALUE, Range of Y-DATA, Range of X-DATA)</code></p><p class=\"vn sub-vi\" id=\"para-00007\">Để sử dụng lệnh này, hãy nhập giá trị của biến độc lập <em data-effect=\"italics\">x</em>, tiếp theo là phạm vi ô chứa dữ liệu <em data-effect=\"italics\">y</em> và phạm vi ô chứa dữ liệu <em data-effect=\"italics\">x</em>, như sau: <code data-type=\"code\">=FORECAST(X_VALUE, Range of Y-DATA, Range of X-DATA)</code></p></li> <li class=\"eng sub-en\">Using this Excel command, the forecasted value for the revenue is $14,320.52 when the advertising spend is $80 (in thousands of dollars) (see <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.9\">Figure 14.9</a>). (Note: The discrepancy in the more precise Excel result and the formula result is due to rounding in interim calculations.)</li><li class=\"vn sub-vi\">Sử dụng lệnh Excel này, giá trị doanh thu dự báo là 14.320,52 nghìn USD khi chi phí quảng cáo là 80 nghìn USD (xem <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.9\">Hình 14.9</a>). (Lưu ý: Sự chênh lệch giữa kết quả Excel có độ chính xác cao hơn và kết quả tính theo công thức là do làm tròn trong các phép tính trung gian.)</li> </ul>",
+      "items": [
+        {
+          "en": "Excel can provide this forecasted value directly using the =FORECAST command.",
+          "vi": "Excel có thể trực tiếp đưa ra giá trị dự báo này bằng lệnh =FORECAST."
+        },
+        {
+          "en": "To use this command, enter the value of the independent variable x, followed by the cell range for the y-data and the cell range for the x-data, as follows: =FORECAST(X_VALUE, Range of Y-DATA, Range of X-DATA)",
+          "vi": "Để sử dụng lệnh này, hãy nhập giá trị của biến độc lập x, tiếp theo là phạm vi ô chứa dữ liệu y và phạm vi ô chứa dữ liệu x, như sau: =FORECAST(X_VALUE, Range of Y-DATA, Range of X-DATA)"
+        },
+        {
+          "en": "Using this Excel command, the forecasted value for the revenue is $14,320.52 when the advertising spend is $80 (in thousands of dollars) (see Figure 14.9). (Note: The discrepancy in the more precise Excel result and the formula result is due to rounding in interim calculations.)",
+          "vi": "Sử dụng lệnh Excel này, giá trị doanh thu dự báo là 14.320,52 nghìn USD khi chi phí quảng cáo là 80 nghìn USD (xem Hình 14.9). (Lưu ý: Sự chênh lệch giữa kết quả Excel có độ chính xác cao hơn và kết quả tính theo công thức là do làm tròn trong các phép tính trung gian.)"
+        }
+      ]
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/40afbec9f9650b529e047b733dbbb5ce1deb3f50.vi.webp",
+      "number": "14.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Doanh thu theo chi phí quảng cáo của một công ty thuộc Fortune 500 (nghìn USD), minh họa lệnh FORECAST trong Excel",
+      "captionEn": "Revenue versus Advertising for Fortune 500 Company ($000s) Showing FORECAST Command in Excel"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "A word of caution when predicting values for <em data-effect=\"italics\">y</em>: it is generally recommended to only predict values for <em data-effect=\"italics\">y</em> using values of <em data-effect=\"italics\">x</em> that are in the original range of the data collection.",
+      "vi": "Cần lưu ý khi dự báo giá trị của <em data-effect=\"italics\">y</em>: thông thường, chỉ nên dự báo giá trị của <em data-effect=\"italics\">y</em> bằng các giá trị <em data-effect=\"italics\">x</em> nằm trong phạm vi dữ liệu ban đầu.",
+      "enClean": "A word of caution when predicting values for y: it is generally recommended to only predict values for y using values of x that are in the original range of the data collection.",
+      "viClean": "Cần lưu ý khi dự báo giá trị của y: thông thường, chỉ nên dự báo giá trị của y bằng các giá trị x nằm trong phạm vi dữ liệu ban đầu."
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "As an example, assume we have developed a linear model to predict the height of male children based on their age. We have collected data for the age range from <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math></span> years old to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math></span> years old, and we have confirmed that the scatter plot shows a linear trend and that the correlation is significant.",
+      "vi": "Ví dụ, giả sử chúng ta đã xây dựng một mô hình tuyến tính để dự báo chiều cao của trẻ em trai dựa trên độ tuổi. Chúng ta đã thu thập dữ liệu trong độ tuổi từ <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math></span> đến <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math></span>, đồng thời xác nhận rằng biểu đồ phân tán cho thấy xu hướng tuyến tính và tương quan có ý nghĩa thống kê.",
+      "enClean": "As an example, assume we have developed a linear model to predict the height of male children based on their age. We have collected data for the age range from x=3 years old to x=10 years old, and we have confirmed that the scatter plot shows a linear trend and that the correlation is significant.",
+      "viClean": "Ví dụ, giả sử chúng ta đã xây dựng một mô hình tuyến tính để dự báo chiều cao của trẻ em trai dựa trên độ tuổi. Chúng ta đã thu thập dữ liệu trong độ tuổi từ x=3 đến x=10, đồng thời xác nhận rằng biểu đồ phân tán cho thấy xu hướng tuyến tính và tương quan có ý nghĩa thống kê."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "It would be erroneous to use this model to predict the height of a 25-year-old male since <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>25</mn></mrow></math></span> is outside the range of the <em data-effect=\"italics\">x</em>-data, which was from 3 to 10 years old. The reason this is not recommended is that a linear pattern cannot be assumed to continue beyond the <em data-effect=\"italics\">x</em>-value of 10 years old unless some data collection has occurred at ages greater than 10 to confirm that the linear pattern is consistent for <em data-effect=\"italics\">x</em>-values beyond 10 years old.",
+      "vi": "Sử dụng mô hình này để dự báo chiều cao của một nam giới 25 tuổi là không phù hợp, vì <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>25</mn></mrow></math></span> nằm ngoài phạm vi dữ liệu <em data-effect=\"italics\">x</em>, vốn chỉ bao gồm độ tuổi từ 3 đến 10. Không nên làm như vậy vì không thể giả định rằng xu hướng tuyến tính sẽ tiếp tục ngoài giá trị <em data-effect=\"italics\">x</em> tương ứng với 10 tuổi, trừ khi đã thu thập dữ liệu ở độ tuổi trên 10 để xác nhận xu hướng tuyến tính vẫn nhất quán với các giá trị <em data-effect=\"italics\">x</em> lớn hơn 10.",
+      "enClean": "It would be erroneous to use this model to predict the height of a 25-year-old male since x=25 is outside the range of the x-data, which was from 3 to 10 years old. The reason this is not recommended is that a linear pattern cannot be assumed to continue beyond the x-value of 10 years old unless some data collection has occurred at ages greater than 10 to confirm that the linear pattern is consistent for x-values beyond 10 years old.",
+      "viClean": "Sử dụng mô hình này để dự báo chiều cao của một nam giới 25 tuổi là không phù hợp, vì x=25 nằm ngoài phạm vi dữ liệu x, vốn chỉ bao gồm độ tuổi từ 3 đến 10. Không nên làm như vậy vì không thể giả định rằng xu hướng tuyến tính sẽ tiếp tục ngoài giá trị x tương ứng với 10 tuổi, trừ khi đã thu thập dữ liệu ở độ tuổi trên 10 để xác nhận xu hướng tuyến tính vẫn nhất quán với các giá trị x lớn hơn 10."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Generating Prediction Intervals",
+      "vi": "Xây dựng khoảng dự báo",
+      "enClean": "Generating Prediction Intervals",
+      "viClean": "Xây dựng khoảng dự báo"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "One important value of an estimated regression equation is its ability to predict the effects on <em data-effect=\"italics\">y</em> of a change in one or more values of the independent variables. The value of this is obvious. Careful policy cannot be made without estimates of the effects that may result. Indeed, it is the desire for particular results that drive the formation of most policy. Regression models can be, and have been, invaluable aids in forming such policies.",
+      "vi": "Một giá trị quan trọng của phương trình hồi quy ước lượng là khả năng dự báo tác động lên <em data-effect=\"italics\">y</em> khi một hoặc nhiều giá trị của các biến độc lập thay đổi. Tầm quan trọng của khả năng này là hiển nhiên. Không thể hoạch định chính sách một cách thận trọng nếu thiếu các ước lượng về những tác động có thể phát sinh. Trên thực tế, mong muốn đạt được những kết quả nhất định là động lực hình thành phần lớn các chính sách. Mô hình hồi quy có thể và đã trở thành công cụ hỗ trợ vô giá trong việc xây dựng các chính sách đó.",
+      "enClean": "One important value of an estimated regression equation is its ability to predict the effects on y of a change in one or more values of the independent variables. The value of this is obvious. Careful policy cannot be made without estimates of the effects that may result. Indeed, it is the desire for particular results that drive the formation of most policy. Regression models can be, and have been, invaluable aids in forming such policies.",
+      "viClean": "Một giá trị quan trọng của phương trình hồi quy ước lượng là khả năng dự báo tác động lên y khi một hoặc nhiều giá trị của các biến độc lập thay đổi. Tầm quan trọng của khả năng này là hiển nhiên. Không thể hoạch định chính sách một cách thận trọng nếu thiếu các ước lượng về những tác động có thể phát sinh. Trên thực tế, mong muốn đạt được những kết quả nhất định là động lực hình thành phần lớn các chính sách. Mô hình hồi quy có thể và đã trở thành công cụ hỗ trợ vô giá trong việc xây dựng các chính sách đó."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Remember that point estimates do not carry a particular level of probability, or level of confidence, because points have no “width” above which there is an area to measure. There are actually two different approaches to the issue of developing estimates of changes in the independent variable (or variables) on the dependent variable. The first approach wishes to measure the expected mean value of <em data-effect=\"italics\">y</em> from a specific change in the value of <em data-effect=\"italics\">x</em>.",
+      "vi": "Hãy nhớ rằng các ước lượng điểm không đi kèm với một mức xác suất hay mức độ tin cậy cụ thể, vì các điểm không có “độ rộng” để tạo thành một diện tích có thể đo lường. Trên thực tế, có hai cách tiếp cận khác nhau để ước lượng tác động của sự thay đổi trong một hoặc nhiều biến độc lập lên biến phụ thuộc. Cách tiếp cận thứ nhất nhằm đo lường giá trị trung bình kỳ vọng của <em data-effect=\"italics\">y</em> khi giá trị <em data-effect=\"italics\">x</em> thay đổi một lượng xác định.",
+      "enClean": "Remember that point estimates do not carry a particular level of probability, or level of confidence, because points have no “width” above which there is an area to measure. There are actually two different approaches to the issue of developing estimates of changes in the independent variable (or variables) on the dependent variable. The first approach wishes to measure the expected mean value of y from a specific change in the value of x.",
+      "viClean": "Hãy nhớ rằng các ước lượng điểm không đi kèm với một mức xác suất hay mức độ tin cậy cụ thể, vì các điểm không có “độ rộng” để tạo thành một diện tích có thể đo lường. Trên thực tế, có hai cách tiếp cận khác nhau để ước lượng tác động của sự thay đổi trong một hoặc nhiều biến độc lập lên biến phụ thuộc. Cách tiếp cận thứ nhất nhằm đo lường giá trị trung bình kỳ vọng của y khi giá trị x thay đổi một lượng xác định."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The second approach to estimate the effect of a specific value of <em data-effect=\"italics\">x</em> on <em data-effect=\"italics\">y</em> treats the event as a single experiment: you choose <em data-effect=\"italics\">x</em> and multiply it times the coefficient, and that provides a single estimate of <em data-effect=\"italics\">y</em>. Because this approach acts as if there were a single experiment, the variance that exists in the parameter estimate is larger than the variance associated with the expected value approach.",
+      "vi": "Cách tiếp cận thứ hai để ước tính ảnh hưởng của một giá trị cụ thể của <em data-effect=\"italics\">x</em> lên <em data-effect=\"italics\">y</em> xem sự kiện này như một thí nghiệm đơn lẻ: bạn chọn <em data-effect=\"italics\">x</em> rồi nhân giá trị đó với hệ số, từ đó thu được một giá trị ước tính duy nhất của <em data-effect=\"italics\">y</em>. Vì cách tiếp cận này xem như chỉ có một thí nghiệm, phương sai trong ước lượng tham số lớn hơn phương sai gắn với cách tiếp cận giá trị kỳ vọng.",
+      "enClean": "The second approach to estimate the effect of a specific value of x on y treats the event as a single experiment: you choose x and multiply it times the coefficient, and that provides a single estimate of y. Because this approach acts as if there were a single experiment, the variance that exists in the parameter estimate is larger than the variance associated with the expected value approach.",
+      "viClean": "Cách tiếp cận thứ hai để ước tính ảnh hưởng của một giá trị cụ thể của x lên y xem sự kiện này như một thí nghiệm đơn lẻ: bạn chọn x rồi nhân giá trị đó với hệ số, từ đó thu được một giá trị ước tính duy nhất của y. Vì cách tiếp cận này xem như chỉ có một thí nghiệm, phương sai trong ước lượng tham số lớn hơn phương sai gắn với cách tiếp cận giá trị kỳ vọng."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The conclusion is that we have two different ways to predict the effect of values of the independent variable(s) on the dependent variable, and thus we have two different intervals. Both are correct answers to the question being asked, but there are two different questions. To avoid confusion, the first case where we are asking for the expected value of the mean of the estimated <em data-effect=\"italics\">y</em> is called a <em data-effect=\"italics\">confidence interval</em>. The second case, where we are asking for the estimate of the impact on the dependent variable <em data-effect=\"italics\">y</em> of a single experiment using a value of <em data-effect=\"italics\">x,</em> is called the <em data-effect=\"italics\">prediction interval</em>.",
+      "vi": "Kết luận là có hai cách khác nhau để dự báo ảnh hưởng của các giá trị của (các) biến độc lập lên biến phụ thuộc, do đó có hai khoảng khác nhau. Cả hai đều là câu trả lời đúng cho câu hỏi được đặt ra, nhưng chúng trả lời hai câu hỏi khác nhau. Để tránh nhầm lẫn, trường hợp thứ nhất, khi ta tìm giá trị kỳ vọng của trung bình của <em data-effect=\"italics\">y</em> được ước lượng, được gọi là <em data-effect=\"italics\">khoảng tin cậy</em>. Trường hợp thứ hai, khi ta tìm ước lượng về tác động lên biến phụ thuộc <em data-effect=\"italics\">y</em> của một thí nghiệm đơn lẻ sử dụng một giá trị của <em data-effect=\"italics\">x,</em> được gọi là <em data-effect=\"italics\">khoảng dự báo</em>.",
+      "enClean": "The conclusion is that we have two different ways to predict the effect of values of the independent variable(s) on the dependent variable, and thus we have two different intervals. Both are correct answers to the question being asked, but there are two different questions. To avoid confusion, the first case where we are asking for the expected value of the mean of the estimated y is called a confidence interval. The second case, where we are asking for the estimate of the impact on the dependent variable y of a single experiment using a value of x, is called the prediction interval.",
+      "viClean": "Kết luận là có hai cách khác nhau để dự báo ảnh hưởng của các giá trị của (các) biến độc lập lên biến phụ thuộc, do đó có hai khoảng khác nhau. Cả hai đều là câu trả lời đúng cho câu hỏi được đặt ra, nhưng chúng trả lời hai câu hỏi khác nhau. Để tránh nhầm lẫn, trường hợp thứ nhất, khi ta tìm giá trị kỳ vọng của trung bình của y được ước lượng, được gọi là khoảng tin cậy. Trường hợp thứ hai, khi ta tìm ước lượng về tác động lên biến phụ thuộc y của một thí nghiệm đơn lẻ sử dụng một giá trị của x, được gọi là khoảng dự báo."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "The prediction interval for an individual <em data-effect=\"italics\">y</em> for <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mi>p</mi></msub></mrow></math></span> can be calculated as",
+      "vi": "Khoảng dự báo cho một giá trị riêng lẻ của <em data-effect=\"italics\">y</em> với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mi>p</mi></msub></mrow></math></span> có thể được tính như sau:",
+      "enClean": "The prediction interval for an individual y for x=xp can be calculated as",
+      "viClean": "Khoảng dự báo cho một giá trị riêng lẻ của y với x=xp có thể được tính như sau:"
+    },
+    {
+      "id": "eq-00004",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mo>±</mo><mo>&nbsp;</mo><msub><mi>t</mi><mfrac bevelled=\"true\"><mi>α</mi><mn>2</mn></mfrac></msub><msub><mi>s</mi><mi>e</mi></msub><mo>&nbsp;</mo><msqrt><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>+</mo><mfrac><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>x</mi><mi>p</mi></msub><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup><msub><mi>s</mi><mi>x</mi></msub></mfrac></msqrt></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.20)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mo>±</mo><mo>&#xA0;</mo><msub><mi>t</mi><mfrac bevelled=\"true\"><mi>α</mi><mn>2</mn></mfrac></msub><msub><mi>s</mi><mi>e</mi></msub><mo>&#xA0;</mo><msqrt><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>+</mo><mfrac><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><msub><mi>x</mi><mi>p</mi></msub><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup><msub><mi>s</mi><mi>x</mi></msub></mfrac></msqrt></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.20)</div></div>",
+      "enClean": "y^(^) = ± t_(α/2)s_e √(1 + 1/n + (((x_p - x^(¯)))^2)/s_x)",
+      "viClean": "y^(^) = ± t_(α/2)s_e √(1 + 1/n + (((x_p - x^(¯)))^2)/s_x)"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">s<sub>e</sub></em> is the standard deviation of the error term, <em data-effect=\"italics\">s<sub>x</sub></em> is the standard deviation of the <em data-effect=\"italics\">x</em>-variable, and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msub><mi>t</mi><mfrac bevelled=\"true\"><mi>α</mi><mn>2</mn></mfrac></msub></mrow></math></span> is the critical value of the t-distribution at the <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>α</mi></mrow></math></span> confidence level.",
+      "vi": "Trong đó, <em data-effect=\"italics\">s<sub>e</sub></em> là độ lệch chuẩn của sai số, <em data-effect=\"italics\">s<sub>x</sub></em> là độ lệch chuẩn của biến <em data-effect=\"italics\">x</em>, và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msub><mi>t</mi><mfrac bevelled=\"true\"><mi>α</mi><mn>2</mn></mfrac></msub></mrow></math></span> là giá trị tới hạn của phân phối t tại mức tin cậy <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1</mn><mo>&nbsp;</mo><mo>–</mo><mo>&nbsp;</mo><mi>α</mi></mrow></math></span>.",
+      "enClean": "where se is the standard deviation of the error term, sx is the standard deviation of the x-variable, and tα2 is the critical value of the t-distribution at the 1 – α confidence level.",
+      "viClean": "Trong đó, se là độ lệch chuẩn của sai số, sx là độ lệch chuẩn của biến x, và tα2 là giá trị tới hạn của phân phối t tại mức tin cậy 1 – α."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Tabulated values of the t-distribution are available in online references such as the <a href=\"https://openstax.org/r/engineering_handbook\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Engineering Statistics Handbook\">Engineering Statistics Handbook</a>. The mathematical computations for prediction intervals are complex, and usually the calculations are performed using software. The formula above can be implemented in Excel to create a 95% prediction interval for the forecast for monthly revenue when <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mo>$</mo><mn>80,000</mn></mrow></math></span> is spent on monthly advertising. <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 14.10\">Figure 14.10</a> shows the detailed calculations in Excel to arrive at a 95% prediction interval of (13,270.95, 15,370.09) for the monthly revenue. (The commands refer to the Excel data table shown in <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.9\">Figure 14.9</a>.)",
+      "vi": "Các giá trị tra bảng của phân phối t có sẵn trong những tài liệu trực tuyến như <a href=\"https://openstax.org/r/engineering_handbook\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Engineering Statistics Handbook\">Sổ tay thống kê kỹ thuật</a>. Các phép tính toán học để xác định khoảng dự báo khá phức tạp và thường được thực hiện bằng phần mềm. Có thể áp dụng công thức trên trong Excel để lập khoảng dự báo 95% cho dự báo doanh thu hằng tháng khi chi  <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>80.000</mn><mtext>&#xA0;USD</mtext></mrow></math></span> cho quảng cáo hằng tháng. <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 14.10\">Hình 14.10</a> trình bày chi tiết các phép tính trong Excel để xác định khoảng dự báo 95% cho doanh thu hằng tháng là (13.270,95; 15.370,09). (Các lệnh tham chiếu đến bảng dữ liệu Excel trong <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.9\">Hình 14.9</a>.)",
+      "enClean": "Tabulated values of the t-distribution are available in online references such as the Engineering Statistics Handbook. The mathematical computations for prediction intervals are complex, and usually the calculations are performed using software. The formula above can be implemented in Excel to create a 95% prediction interval for the forecast for monthly revenue when x=$80,000 is spent on monthly advertising. Figure 14.10 shows the detailed calculations in Excel to arrive at a 95% prediction interval of (13,270.95, 15,370.09) for the monthly revenue. (The commands refer to the Excel data table shown in Figure 14.9.)",
+      "viClean": "Các giá trị tra bảng của phân phối t có sẵn trong những tài liệu trực tuyến như Sổ tay thống kê kỹ thuật. Các phép tính toán học để xác định khoảng dự báo khá phức tạp và thường được thực hiện bằng phần mềm. Có thể áp dụng công thức trên trong Excel để lập khoảng dự báo 95% cho dự báo doanh thu hằng tháng khi chi x=80.000 USD cho quảng cáo hằng tháng. Hình 14.10 trình bày chi tiết các phép tính trong Excel để xác định khoảng dự báo 95% cho doanh thu hằng tháng là (13.270,95; 15.370,09). (Các lệnh tham chiếu đến bảng dữ liệu Excel trong Hình 14.9.)"
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/cfc377b59b12c4116c86415b05a05f17322be128.vi.webp",
+      "number": "14.10",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Các phép tính xác định khoảng dự báo 95% cho doanh thu hằng tháng",
+      "captionEn": "Calculations for 95% Prediction Interval for Monthly Revenue"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "This prediction interval can be interpreted as follows: there is 95% confidence that when the amount spent on monthly advertising is $80,000, the corresponding monthly revenue will be between $13,270.95 and $15,370.09.",
+      "vi": "Có thể diễn giải khoảng dự báo này như sau: với mức tin cậy 95%, khi số tiền chi cho quảng cáo hằng tháng là 80.000 USD, doanh thu hằng tháng tương ứng sẽ nằm trong khoảng từ 13.270,95 nghìn USD đến 15.370,09 nghìn USD.",
+      "enClean": "This prediction interval can be interpreted as follows: there is 95% confidence that when the amount spent on monthly advertising is $80,000, the corresponding monthly revenue will be between $13,270.95 and $15,370.09.",
+      "viClean": "Có thể diễn giải khoảng dự báo này như sau: với mức tin cậy 95%, khi số tiền chi cho quảng cáo hằng tháng là 80.000 USD, doanh thu hằng tháng tương ứng sẽ nằm trong khoảng từ 13.270,95 nghìn USD đến 15.370,09 nghìn USD."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "Various computer regression software packages provide programs within the regression functions to provide answers to inquiries of estimated predicted values of <em data-effect=\"italics\">y</em> given various values chosen for the <em data-effect=\"italics\">x</em>-variable(s). For example, the statistical program R provides these prediction intervals directly. It is important to know just which interval is being tested in the computer package because the difference in the size of the standard deviations will change the size of the interval estimated. This is shown in <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 14.11\">Figure 14.11</a>.",
+      "vi": "Nhiều gói phần mềm hồi quy trên máy tính có các chương trình tích hợp trong chức năng hồi quy để trả lời các yêu cầu về giá trị dự báo ước tính của <em data-effect=\"italics\">y</em> ứng với những giá trị khác nhau được chọn cho (các) biến <em data-effect=\"italics\">x</em>. Ví dụ, chương trình thống kê R trực tiếp đưa ra các khoảng dự báo này. Cần xác định rõ phần mềm đang kiểm định khoảng nào, vì sự khác biệt về độ lệch chuẩn sẽ làm thay đổi độ rộng của khoảng ước tính. Điều này được minh họa trong <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 14.11\">Hình 14.11</a>.",
+      "enClean": "Various computer regression software packages provide programs within the regression functions to provide answers to inquiries of estimated predicted values of y given various values chosen for the x-variable(s). For example, the statistical program R provides these prediction intervals directly. It is important to know just which interval is being tested in the computer package because the difference in the size of the standard deviations will change the size of the interval estimated. This is shown in Figure 14.11.",
+      "viClean": "Nhiều gói phần mềm hồi quy trên máy tính có các chương trình tích hợp trong chức năng hồi quy để trả lời các yêu cầu về giá trị dự báo ước tính của y ứng với những giá trị khác nhau được chọn cho (các) biến x. Ví dụ, chương trình thống kê R trực tiếp đưa ra các khoảng dự báo này. Cần xác định rõ phần mềm đang kiểm định khoảng nào, vì sự khác biệt về độ lệch chuẩn sẽ làm thay đổi độ rộng của khoảng ước tính. Điều này được minh họa trong Hình 14.11."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/2cd4a90ece1702742adb0ee6e90bc730a2376002.vi.webp",
+      "number": "14.11",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khoảng dự báo và khoảng tin cậy cho phương trình hồi quy ở mức tin cậy 95%",
+      "captionEn": "Prediction and Confidence Intervals for Regression Equation at 95% Confidence Level"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 14.11\">Figure 14.11</a> shows visually the difference the standard deviation makes in the size of the estimated intervals. The confidence interval, measuring the expected value of the dependent variable, is smaller than the prediction interval for the same level of confidence. The expected value method assumes that the experiment is conducted multiple times rather than just once, as in the other method. The logic here is similar, although not identical, to that discussed when developing the relationship between the sample size and the confidence interval using the central limit theorem. There, as the number of experiments increased, the distribution narrowed, and the confidence interval became tighter around the expected value of the mean.",
+      "vi": "<a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 14.11\">Hình 14.11</a> minh họa sự khác biệt mà độ lệch chuẩn tạo ra đối với độ rộng của các khoảng ước lượng. Khoảng tin cậy, dùng để đo giá trị kỳ vọng của biến phụ thuộc, hẹp hơn khoảng dự báo ở cùng một mức độ tin cậy. Phương pháp giá trị kỳ vọng giả định rằng thí nghiệm được tiến hành nhiều lần, thay vì chỉ một lần như phương pháp còn lại. Lập luận ở đây tương tự, dù không hoàn toàn giống, với lập luận đã trình bày khi xây dựng mối quan hệ giữa cỡ mẫu và khoảng tin cậy bằng định lý giới hạn trung tâm. Khi số lần thí nghiệm tăng, phân phối thu hẹp lại và khoảng tin cậy quanh giá trị kỳ vọng của trung bình trở nên chặt hơn.",
+      "enClean": "Figure 14.11 shows visually the difference the standard deviation makes in the size of the estimated intervals. The confidence interval, measuring the expected value of the dependent variable, is smaller than the prediction interval for the same level of confidence. The expected value method assumes that the experiment is conducted multiple times rather than just once, as in the other method. The logic here is similar, although not identical, to that discussed when developing the relationship between the sample size and the confidence interval using the central limit theorem. There, as the number of experiments increased, the distribution narrowed, and the confidence interval became tighter around the expected value of the mean.",
+      "viClean": "Hình 14.11 minh họa sự khác biệt mà độ lệch chuẩn tạo ra đối với độ rộng của các khoảng ước lượng. Khoảng tin cậy, dùng để đo giá trị kỳ vọng của biến phụ thuộc, hẹp hơn khoảng dự báo ở cùng một mức độ tin cậy. Phương pháp giá trị kỳ vọng giả định rằng thí nghiệm được tiến hành nhiều lần, thay vì chỉ một lần như phương pháp còn lại. Lập luận ở đây tương tự, dù không hoàn toàn giống, với lập luận đã trình bày khi xây dựng mối quan hệ giữa cỡ mẫu và khoảng tin cậy bằng định lý giới hạn trung tâm. Khi số lần thí nghiệm tăng, phân phối thu hẹp lại và khoảng tin cậy quanh giá trị kỳ vọng của trung bình trở nên chặt hơn."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "It is also important to note that the intervals around a point estimate are highly dependent upon the range of data used to estimate the equation, regardless of which approach is being used for prediction. Remember that all regression equations go through the point of means—that is, the mean value of <em data-effect=\"italics\">y</em> and the mean values of all independent variables in the equation. As the value of <em data-effect=\"italics\">x</em> gets further and further from the (<em data-effect=\"italics\">x, y</em>) point corresponding to the mean value of <em data-effect=\"italics\">x</em> and the mean value of <em data-effect=\"italics\">y</em>, the width of the estimated interval around the point estimate increases. Choosing values of <em data-effect=\"italics\">x</em> beyond the range of the data used to estimate the equation poses an even greater danger of creating estimates with little use, very large intervals, and risk of error. <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 14.12\">Figure 14.12</a> shows this relationship.",
+      "vi": "Cũng cần lưu ý rằng các khoảng quanh một ước lượng điểm phụ thuộc rất nhiều vào phạm vi dữ liệu được dùng để ước lượng phương trình, bất kể sử dụng cách tiếp cận nào để dự báo. Hãy nhớ rằng mọi phương trình hồi quy đều đi qua điểm trung bình, tức là giá trị trung bình của <em data-effect=\"italics\">y</em> và giá trị trung bình của tất cả các biến độc lập trong phương trình. Khi giá trị <em data-effect=\"italics\">x</em> càng cách xa điểm (<em data-effect=\"italics\">x, y</em>) tương ứng với giá trị trung bình của <em data-effect=\"italics\">x</em> và giá trị trung bình của <em data-effect=\"italics\">y</em>, khoảng ước lượng quanh ước lượng điểm càng rộng. Việc chọn các giá trị <em data-effect=\"italics\">x</em> nằm ngoài phạm vi dữ liệu dùng để ước lượng phương trình còn tiềm ẩn nguy cơ lớn hơn: tạo ra các ước lượng ít có giá trị sử dụng, với khoảng rất rộng và rủi ro sai số cao. <a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 14.12\">Hình 14.12</a> minh họa mối quan hệ này.",
+      "enClean": "It is also important to note that the intervals around a point estimate are highly dependent upon the range of data used to estimate the equation, regardless of which approach is being used for prediction. Remember that all regression equations go through the point of means—that is, the mean value of y and the mean values of all independent variables in the equation. As the value of x gets further and further from the (x, y) point corresponding to the mean value of x and the mean value of y, the width of the estimated interval around the point estimate increases. Choosing values of x beyond the range of the data used to estimate the equation poses an even greater danger of creating estimates with little use, very large intervals, and risk of error. Figure 14.12 shows this relationship.",
+      "viClean": "Cũng cần lưu ý rằng các khoảng quanh một ước lượng điểm phụ thuộc rất nhiều vào phạm vi dữ liệu được dùng để ước lượng phương trình, bất kể sử dụng cách tiếp cận nào để dự báo. Hãy nhớ rằng mọi phương trình hồi quy đều đi qua điểm trung bình, tức là giá trị trung bình của y và giá trị trung bình của tất cả các biến độc lập trong phương trình. Khi giá trị x càng cách xa điểm (x, y) tương ứng với giá trị trung bình của x và giá trị trung bình của y, khoảng ước lượng quanh ước lượng điểm càng rộng. Việc chọn các giá trị x nằm ngoài phạm vi dữ liệu dùng để ước lượng phương trình còn tiềm ẩn nguy cơ lớn hơn: tạo ra các ước lượng ít có giá trị sử dụng, với khoảng rất rộng và rủi ro sai số cao. Hình 14.12 minh họa mối quan hệ này."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/241ea4d92d5dd6edb470a2ac76d59c38a3f76e22.vi.webp",
+      "number": "14.12",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khoảng tin cậy cho một giá trị riêng lẻ của x, X p X p , ở mức tin cậy 95%",
+      "captionEn": "Confidence Interval for an Individual Value of x, X p X p , at 95% Confidence Level"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 14.12\">Figure 14.12</a> demonstrates the concern for the quality of the estimated interval, whether it is a prediction interval or a confidence interval. As the value chosen to predict <em data-effect=\"italics\">y</em>, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msub><mi>X</mi><mi>p</mi></msub></mrow></math></span> in the graph, is further from the central weight of the data, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>X</mi><mo>¯</mo></mover></mrow></math></span>, we see the interval expand in width even while holding constant the level of confidence. This shows that the precision of any estimate will diminish as one tries to predict beyond the largest weight of the data and most certainly will degrade rapidly for predictions beyond the range of the data. Unfortunately, this is just where most predictions are desired. They can be made, but the width of the confidence interval may be so large as to render the prediction useless.",
+      "vi": "<a href=\"../chapter-14/14-5-predictions-and-prediction-intervals.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 14.12\">Hình 14.12</a> cho thấy mối lo ngại về độ tin cậy của khoảng ước lượng, dù đó là khoảng dự báo hay khoảng tin cậy. Khi giá trị được chọn để dự báo <em data-effect=\"italics\">y</em> (<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msub><mi>X</mi><mi>p</mi></msub></mrow></math></span> trên đồ thị) càng cách xa vùng tập trung ở giữa của dữ liệu, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mover><mi>X</mi><mo>¯</mo></mover></mrow></math></span>, ta thấy khoảng này rộng thêm dù mức độ tin cậy được giữ nguyên. Điều này cho thấy độ chính xác của mọi ước lượng sẽ giảm khi cố gắng dự báo vượt ra ngoài vùng tập trung phần lớn dữ liệu và chắc chắn suy giảm nhanh chóng khi dự báo ngoài phạm vi dữ liệu. Đáng tiếc, đây lại chính là những trường hợp mà người ta thường muốn đưa ra dự báo nhất. Ta vẫn có thể đưa ra dự báo, nhưng khoảng tin cậy có thể rộng đến mức khiến dự báo trở nên vô ích.",
+      "enClean": "Figure 14.12 demonstrates the concern for the quality of the estimated interval, whether it is a prediction interval or a confidence interval. As the value chosen to predict y, Xp in the graph, is further from the central weight of the data, X¯, we see the interval expand in width even while holding constant the level of confidence. This shows that the precision of any estimate will diminish as one tries to predict beyond the largest weight of the data and most certainly will degrade rapidly for predictions beyond the range of the data. Unfortunately, this is just where most predictions are desired. They can be made, but the width of the confidence interval may be so large as to render the prediction useless.",
+      "viClean": "Hình 14.12 cho thấy mối lo ngại về độ tin cậy của khoảng ước lượng, dù đó là khoảng dự báo hay khoảng tin cậy. Khi giá trị được chọn để dự báo y (Xp trên đồ thị) càng cách xa vùng tập trung ở giữa của dữ liệu, X¯, ta thấy khoảng này rộng thêm dù mức độ tin cậy được giữ nguyên. Điều này cho thấy độ chính xác của mọi ước lượng sẽ giảm khi cố gắng dự báo vượt ra ngoài vùng tập trung phần lớn dữ liệu và chắc chắn suy giảm nhanh chóng khi dự báo ngoài phạm vi dữ liệu. Đáng tiếc, đây lại chính là những trường hợp mà người ta thường muốn đưa ra dự báo nhất. Ta vẫn có thể đưa ra dự báo, nhưng khoảng tin cậy có thể rộng đến mức khiến dự báo trở nên vô ích."
+    }
+  ]
+}

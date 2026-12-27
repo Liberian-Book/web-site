@@ -1,0 +1,1234 @@
+{
+  "slug": "14-3-best-fit-linear-model",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-14",
+  "titleVi": "14.3 Mô hình hồi quy tuyến tính phù hợp nhất",
+  "totalBlocks": 45,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Best-Fit Linear Model</span>",
+      "vi": "<span class=\"os-number\">14.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Mô hình hồi quy tuyến tính phù hợp nhất</span>",
+      "enClean": "14.3 Best-Fit Linear Model",
+      "viClean": "14.3 Mô hình hồi quy tuyến tính phù hợp nhất"
+    },
+    {
+      "id": "page_90199356-2f30-46cc-afb7-518370a50735_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Best-Fit Linear Model</span>",
+      "vi": "<span class=\"os-number\">14.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Mô hình hồi quy tuyến tính phù hợp nhất</span>",
+      "enClean": "14.3 Best-Fit Linear Model",
+      "viClean": "14.3 Mô hình hồi quy tuyến tính phù hợp nhất"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate the slope and y-intercept for a linear regression model using technology.",
+          "vi": "Tính độ dốc và tung độ gốc y của mô hình hồi quy tuyến tính bằng công nghệ."
+        },
+        {
+          "en": "Interpret and apply the slope and y-intercepts.",
+          "vi": "Diễn giải và áp dụng độ dốc và tung độ gốc y."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculate the Slope and <em data-effect=\"italics\">y</em>-Intercept for a Linear Regression Model Using Technology",
+      "vi": "Tính độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> của mô hình hồi quy tuyến tính bằng công nghệ",
+      "enClean": "Calculate the Slope and y-Intercept for a Linear Regression Model Using Technology",
+      "viClean": "Tính độ dốc và tung độ gốc y của mô hình hồi quy tuyến tính bằng công nghệ"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Once a correlation has been deemed as significant, a <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">best-fit linear regression model</span> is developed. The goal in the regression analysis is to determine the coefficients <em data-effect=\"italics\">a</em> and <em data-effect=\"italics\">b</em> in the following regression equation:",
+      "vi": "Sau khi xác định tương quan có ý nghĩa thống kê, ta xây dựng <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">mô hình hồi quy tuyến tính phù hợp nhất</span>. Mục tiêu của phân tích hồi quy là xác định các hệ số <em data-effect=\"italics\">a</em> và <em data-effect=\"italics\">b</em> trong phương trình hồi quy sau:",
+      "enClean": "Once a correlation has been deemed as significant, a best-fit linear regression model is developed. The goal in the regression analysis is to determine the coefficients a and b in the following regression equation:",
+      "viClean": "Sau khi xác định tương quan có ý nghĩa thống kê, ta xây dựng mô hình hồi quy tuyến tính phù hợp nhất. Mục tiêu của phân tích hồi quy là xác định các hệ số a và b trong phương trình hồi quy sau:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.10)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mover><mi>y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.10)</div></div>",
+      "enClean": "y^(^) = a + bx",
+      "viClean": "y^(^) = a + bx"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The slope (<em data-effect=\"italics\">b</em>) and <em data-effect=\"italics\">y</em>-intercept (<em data-effect=\"italics\">a</em>) can be calculated using the following formulas:",
+      "vi": "Độ dốc (<em data-effect=\"italics\">b</em>) và tung độ gốc <em data-effect=\"italics\">y</em> (<em data-effect=\"italics\">a</em>) có thể được tính bằng các công thức sau:",
+      "enClean": "The slope (b) and y-intercept (a) can be calculated using the following formulas:",
+      "viClean": "Độ dốc (b) và tung độ gốc y (a) có thể được tính bằng các công thức sau:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mi>b</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mi>x</mi><mi>y</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow><mrow><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mtd></mtr><mtr><mtd><mi>a</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mfrac><mrow><mo>∑</mo><mi>y</mi></mrow><mi>n</mi></mfrac><mo>&nbsp;</mo><mn>-</mn><mo>&nbsp;</mo><mi>b</mi><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.11)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mi>b</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mfrac><mrow><mi>n</mi><mo>∑</mo><mi>x</mi><mi>y</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>y</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow><mrow><mi>n</mi><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mo>∑</mo><mi>x</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mtd></mtr><mtr><mtd><mi>a</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mfrac><mrow><mo>∑</mo><mi>y</mi></mrow><mi>n</mi></mfrac><mo>&#xA0;</mo><mn>-</mn><mo>&#xA0;</mo><mi>b</mi><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.11)</div></div>",
+      "enClean": "b = (n∑xy - (∑x)(∑y))/(n∑x^2 - ((∑x))^2) ; a = (∑y)/n - b(∑x)/n",
+      "viClean": "b = (n∑xy - (∑x)(∑y))/(n∑x^2 - ((∑x))^2) ; a = (∑y)/n - b(∑x)/n"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "These formulas can be quite cumbersome, especially for a significant number of data pairs, and thus technology is often used (such as Excel, a calculator, R statistical software, etc.).",
+      "vi": "Các công thức này có thể khá phức tạp, đặc biệt khi có nhiều cặp dữ liệu; vì vậy, người ta thường sử dụng công nghệ (chẳng hạn như Excel, máy tính, phần mềm thống kê R, v.v.).",
+      "enClean": "These formulas can be quite cumbersome, especially for a significant number of data pairs, and thus technology is often used (such as Excel, a calculator, R statistical software, etc.).",
+      "viClean": "Các công thức này có thể khá phức tạp, đặc biệt khi có nhiều cặp dữ liệu; vì vậy, người ta thường sử dụng công nghệ (chẳng hạn như Excel, máy tính, phần mềm thống kê R, v.v.)."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "<strong>Using Excel:</strong> To calculate the slope and <em data-effect=\"italics\">y</em>-intercept of the linear model, start by entering the (<em data-effect=\"italics\">x, y</em>) data in two columns in Excel. Then the Excel commands =SLOPE and =INTERCEPT can be used to calculate the slope and intercept, respectively.",
+      "vi": "<strong>Sử dụng Excel:</strong> Để tính độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> của mô hình tuyến tính, trước tiên hãy nhập dữ liệu (<em data-effect=\"italics\">x, y</em>) vào hai cột trong Excel. Sau đó, có thể sử dụng các lệnh Excel =SLOPE và =INTERCEPT để lần lượt tính độ dốc và tung độ gốc.",
+      "enClean": "Using Excel: To calculate the slope and y-intercept of the linear model, start by entering the (x, y) data in two columns in Excel. Then the Excel commands =SLOPE and =INTERCEPT can be used to calculate the slope and intercept, respectively.",
+      "viClean": "Sử dụng Excel: Để tính độ dốc và tung độ gốc y của mô hình tuyến tính, trước tiên hãy nhập dữ liệu (x, y) vào hai cột trong Excel. Sau đó, có thể sử dụng các lệnh Excel =SLOPE và =INTERCEPT để lần lượt tính độ dốc và tung độ gốc."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "The following data set will be used as an example: the monthly amount spent on advertising and the monthly revenue for a Fortune 500 company for 12 months (data is shown in <a href=\"../chapter-14/14-3-best-fit-linear-model.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 14.4\">Table 14.4</a>).",
+      "vi": "Bộ dữ liệu sau sẽ được dùng làm ví dụ: số tiền chi cho quảng cáo hằng tháng và doanh thu hằng tháng của một công ty thuộc Fortune 500 trong 12 tháng (dữ liệu được trình bày trong <a href=\"../chapter-14/14-3-best-fit-linear-model.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.4\">Bảng 14.4</a>).",
+      "enClean": "The following data set will be used as an example: the monthly amount spent on advertising and the monthly revenue for a Fortune 500 company for 12 months (data is shown in Table 14.4).",
+      "viClean": "Bộ dữ liệu sau sẽ được dùng làm ví dụ: số tiền chi cho quảng cáo hằng tháng và doanh thu hằng tháng của một công ty thuộc Fortune 500 trong 12 tháng (dữ liệu được trình bày trong Bảng 14.4)."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "14.4",
+      "numberVi": "Bảng 14.4",
+      "numberEn": "Table 14.4",
+      "titleVi": "Doanh thu so với chi phí quảng cáo của một công ty thuộc Fortune 500 (nghìn USD)",
+      "titleEn": "Revenue versus Advertising for Fortune 500 Company ($000s)",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Tháng</th> <th data-align=\"center\" scope=\"col\">Chi phí quảng cáo</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Doanh thu</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">Tháng 1</td> <td class=\"vn\" data-align=\"right\">49</td> <td class=\"vn\" data-align=\"right\">12.210</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 2</td> <td class=\"vn\" data-align=\"right\">145</td> <td class=\"vn\" data-align=\"right\">17.590</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 3</td> <td class=\"vn\" data-align=\"right\">57</td> <td class=\"vn\" data-align=\"right\">13.215</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 4</td> <td class=\"vn\" data-align=\"right\">153</td> <td class=\"vn\" data-align=\"right\">19.200</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 5</td> <td class=\"vn\" data-align=\"right\">92</td> <td class=\"vn\" data-align=\"right\">14.600</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 6</td> <td class=\"vn\" data-align=\"right\">83</td> <td class=\"vn\" data-align=\"right\">14.100</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 7</td> <td class=\"vn\" data-align=\"right\">117</td> <td class=\"vn\" data-align=\"right\">17.100</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 8</td> <td class=\"vn\" data-align=\"right\">142</td> <td class=\"vn\" data-align=\"right\">18.400</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 9</td> <td class=\"vn\" data-align=\"right\">69</td> <td class=\"vn\" data-align=\"right\">14.100</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 10</td> <td class=\"vn\" data-align=\"right\">106</td> <td class=\"vn\" data-align=\"right\">15.500</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 11</td> <td class=\"vn\" data-align=\"right\">109</td> <td class=\"vn\" data-align=\"right\">16.300</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">Tháng 12</td> <td class=\"vn\" data-align=\"right\">121</td> <td class=\"vn\" data-align=\"right\">17.020</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Month</th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00010\">Advertising</p> <p class=\"eng\" id=\"para-00028\">Expenditure</p></th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Revenue</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">Jan</td> <td class=\"eng\" data-align=\"right\">49</td> <td class=\"eng\" data-align=\"right\">12,210</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Feb</td> <td class=\"eng\" data-align=\"right\">145</td> <td class=\"eng\" data-align=\"right\">17,590</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Mar</td> <td class=\"eng\" data-align=\"right\">57</td> <td class=\"eng\" data-align=\"right\">13,215</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Apr</td> <td class=\"eng\" data-align=\"right\">153</td> <td class=\"eng\" data-align=\"right\">19,200</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">May</td> <td class=\"eng\" data-align=\"right\">92</td> <td class=\"eng\" data-align=\"right\">14,600</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Jun</td> <td class=\"eng\" data-align=\"right\">83</td> <td class=\"eng\" data-align=\"right\">14,100</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Jul</td> <td class=\"eng\" data-align=\"right\">117</td> <td class=\"eng\" data-align=\"right\">17,100</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Aug</td> <td class=\"eng\" data-align=\"right\">142</td> <td class=\"eng\" data-align=\"right\">18,400</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Sep</td> <td class=\"eng\" data-align=\"right\">69</td> <td class=\"eng\" data-align=\"right\">14,100</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Oct</td> <td class=\"eng\" data-align=\"right\">106</td> <td class=\"eng\" data-align=\"right\">15,500</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Nov</td> <td class=\"eng\" data-align=\"right\">109</td> <td class=\"eng\" data-align=\"right\">16,300</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">Dec</td> <td class=\"eng\" data-align=\"right\">121</td> <td class=\"eng\" data-align=\"right\">17,020</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Tháng</div><div class=\"th-en\">Month</div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Chi phí quảng cáo</div><div class=\"th-en\">Advertising Expenditure</div></th> <th><div class=\"th-vi\">Doanh thu</div><div class=\"th-en\">Revenue</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Tháng 1</div><div class=\"cell-en\">Jan</div></td> <td><div class=\"cell-vi\">49</div><div class=\"cell-en\">49</div></td> <td><div class=\"cell-vi\">12.210</div><div class=\"cell-en\">12,210</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 2</div><div class=\"cell-en\">Feb</div></td> <td><div class=\"cell-vi\">145</div><div class=\"cell-en\">145</div></td> <td><div class=\"cell-vi\">17.590</div><div class=\"cell-en\">17,590</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 3</div><div class=\"cell-en\">Mar</div></td> <td><div class=\"cell-vi\">57</div><div class=\"cell-en\">57</div></td> <td><div class=\"cell-vi\">13.215</div><div class=\"cell-en\">13,215</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 4</div><div class=\"cell-en\">Apr</div></td> <td><div class=\"cell-vi\">153</div><div class=\"cell-en\">153</div></td> <td><div class=\"cell-vi\">19.200</div><div class=\"cell-en\">19,200</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 5</div><div class=\"cell-en\">May</div></td> <td><div class=\"cell-vi\">92</div><div class=\"cell-en\">92</div></td> <td><div class=\"cell-vi\">14.600</div><div class=\"cell-en\">14,600</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 6</div><div class=\"cell-en\">Jun</div></td> <td><div class=\"cell-vi\">83</div><div class=\"cell-en\">83</div></td> <td><div class=\"cell-vi\">14.100</div><div class=\"cell-en\">14,100</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 7</div><div class=\"cell-en\">Jul</div></td> <td><div class=\"cell-vi\">117</div><div class=\"cell-en\">117</div></td> <td><div class=\"cell-vi\">17.100</div><div class=\"cell-en\">17,100</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 8</div><div class=\"cell-en\">Aug</div></td> <td><div class=\"cell-vi\">142</div><div class=\"cell-en\">142</div></td> <td><div class=\"cell-vi\">18.400</div><div class=\"cell-en\">18,400</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 9</div><div class=\"cell-en\">Sep</div></td> <td><div class=\"cell-vi\">69</div><div class=\"cell-en\">69</div></td> <td><div class=\"cell-vi\">14.100</div><div class=\"cell-en\">14,100</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 10</div><div class=\"cell-en\">Oct</div></td> <td><div class=\"cell-vi\">106</div><div class=\"cell-en\">106</div></td> <td><div class=\"cell-vi\">15.500</div><div class=\"cell-en\">15,500</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 11</div><div class=\"cell-en\">Nov</div></td> <td><div class=\"cell-vi\">109</div><div class=\"cell-en\">109</div></td> <td><div class=\"cell-vi\">16.300</div><div class=\"cell-en\">16,300</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tháng 12</div><div class=\"cell-en\">Dec</div></td> <td><div class=\"cell-vi\">121</div><div class=\"cell-en\">121</div></td> <td><div class=\"cell-vi\">17.020</div><div class=\"cell-en\">17,020</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Month",
+          "vi": "Tháng",
+          "enHtml": "Month",
+          "viHtml": "Tháng"
+        },
+        {
+          "en": "Advertising Expenditure",
+          "vi": "Chi phí quảng cáo",
+          "enHtml": "<p class=\"eng\" id=\"para-00010\">Advertising</p> <p class=\"eng\" id=\"para-00028\">Expenditure</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00010\">Quảng cáo</p> <p class=\"vn\" id=\"para-00028\">Chi phí</p>"
+        },
+        {
+          "en": "Revenue",
+          "vi": "Doanh thu",
+          "enHtml": "Revenue",
+          "viHtml": "Doanh thu"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Jan",
+            "vi": "Tháng 1",
+            "enHtml": "Jan",
+            "viHtml": "Tháng 1"
+          },
+          {
+            "en": "49",
+            "vi": "49",
+            "enHtml": "49",
+            "viHtml": "49"
+          },
+          {
+            "en": "12,210",
+            "vi": "12.210",
+            "enHtml": "12,210",
+            "viHtml": "12.210"
+          }
+        ],
+        [
+          {
+            "en": "Feb",
+            "vi": "Tháng 2",
+            "enHtml": "Feb",
+            "viHtml": "Tháng 2"
+          },
+          {
+            "en": "145",
+            "vi": "145",
+            "enHtml": "145",
+            "viHtml": "145"
+          },
+          {
+            "en": "17,590",
+            "vi": "17.590",
+            "enHtml": "17,590",
+            "viHtml": "17.590"
+          }
+        ],
+        [
+          {
+            "en": "Mar",
+            "vi": "Tháng 3",
+            "enHtml": "Mar",
+            "viHtml": "Tháng 3"
+          },
+          {
+            "en": "57",
+            "vi": "57",
+            "enHtml": "57",
+            "viHtml": "57"
+          },
+          {
+            "en": "13,215",
+            "vi": "13.215",
+            "enHtml": "13,215",
+            "viHtml": "13.215"
+          }
+        ],
+        [
+          {
+            "en": "Apr",
+            "vi": "Tháng 4",
+            "enHtml": "Apr",
+            "viHtml": "Tháng 4"
+          },
+          {
+            "en": "153",
+            "vi": "153",
+            "enHtml": "153",
+            "viHtml": "153"
+          },
+          {
+            "en": "19,200",
+            "vi": "19.200",
+            "enHtml": "19,200",
+            "viHtml": "19.200"
+          }
+        ],
+        [
+          {
+            "en": "May",
+            "vi": "Tháng 5",
+            "enHtml": "May",
+            "viHtml": "Tháng 5"
+          },
+          {
+            "en": "92",
+            "vi": "92",
+            "enHtml": "92",
+            "viHtml": "92"
+          },
+          {
+            "en": "14,600",
+            "vi": "14.600",
+            "enHtml": "14,600",
+            "viHtml": "14.600"
+          }
+        ],
+        [
+          {
+            "en": "Jun",
+            "vi": "Tháng 6",
+            "enHtml": "Jun",
+            "viHtml": "Tháng 6"
+          },
+          {
+            "en": "83",
+            "vi": "83",
+            "enHtml": "83",
+            "viHtml": "83"
+          },
+          {
+            "en": "14,100",
+            "vi": "14.100",
+            "enHtml": "14,100",
+            "viHtml": "14.100"
+          }
+        ],
+        [
+          {
+            "en": "Jul",
+            "vi": "Tháng 7",
+            "enHtml": "Jul",
+            "viHtml": "Tháng 7"
+          },
+          {
+            "en": "117",
+            "vi": "117",
+            "enHtml": "117",
+            "viHtml": "117"
+          },
+          {
+            "en": "17,100",
+            "vi": "17.100",
+            "enHtml": "17,100",
+            "viHtml": "17.100"
+          }
+        ],
+        [
+          {
+            "en": "Aug",
+            "vi": "Tháng 8",
+            "enHtml": "Aug",
+            "viHtml": "Tháng 8"
+          },
+          {
+            "en": "142",
+            "vi": "142",
+            "enHtml": "142",
+            "viHtml": "142"
+          },
+          {
+            "en": "18,400",
+            "vi": "18.400",
+            "enHtml": "18,400",
+            "viHtml": "18.400"
+          }
+        ],
+        [
+          {
+            "en": "Sep",
+            "vi": "Tháng 9",
+            "enHtml": "Sep",
+            "viHtml": "Tháng 9"
+          },
+          {
+            "en": "69",
+            "vi": "69",
+            "enHtml": "69",
+            "viHtml": "69"
+          },
+          {
+            "en": "14,100",
+            "vi": "14.100",
+            "enHtml": "14,100",
+            "viHtml": "14.100"
+          }
+        ],
+        [
+          {
+            "en": "Oct",
+            "vi": "Tháng 10",
+            "enHtml": "Oct",
+            "viHtml": "Tháng 10"
+          },
+          {
+            "en": "106",
+            "vi": "106",
+            "enHtml": "106",
+            "viHtml": "106"
+          },
+          {
+            "en": "15,500",
+            "vi": "15.500",
+            "enHtml": "15,500",
+            "viHtml": "15.500"
+          }
+        ],
+        [
+          {
+            "en": "Nov",
+            "vi": "Tháng 11",
+            "enHtml": "Nov",
+            "viHtml": "Tháng 11"
+          },
+          {
+            "en": "109",
+            "vi": "109",
+            "enHtml": "109",
+            "viHtml": "109"
+          },
+          {
+            "en": "16,300",
+            "vi": "16.300",
+            "enHtml": "16,300",
+            "viHtml": "16.300"
+          }
+        ],
+        [
+          {
+            "en": "Dec",
+            "vi": "Tháng 12",
+            "enHtml": "Dec",
+            "viHtml": "Tháng 12"
+          },
+          {
+            "en": "121",
+            "vi": "121",
+            "enHtml": "121",
+            "viHtml": "121"
+          },
+          {
+            "en": "17,020",
+            "vi": "17.020",
+            "enHtml": "17,020",
+            "viHtml": "17.020"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "To calculate the slope of the regression model, use the Excel command",
+      "vi": "Để tính độ dốc của mô hình hồi quy, hãy sử dụng lệnh Excel",
+      "enClean": "To calculate the slope of the regression model, use the Excel command",
+      "viClean": "Để tính độ dốc của mô hình hồi quy, hãy sử dụng lệnh Excel"
+    },
+    {
+      "id": "code-12",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=SLOPE(<em data-effect=\"italics\">y</em>-data range, <em data-effect=\"italics\">x</em>-data range)</pre>",
+      "vi": "<pre class=\"centered-code\">=SLOPE(<em data-effect=\"italics\">y</em>-data range, <em data-effect=\"italics\">x</em>-data range)</pre>",
+      "enClean": "=SLOPE(y-data range, x-data range)",
+      "viClean": "=SLOPE(y-data range, x-data range)"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "It’s important to note that this Excel command expects that the <em data-effect=\"italics\">y</em>-data range is entered first and the <em data-effect=\"italics\">x</em>-data range is entered second. Since revenue depends on amount spent on advertising, revenue is considered the <em data-effect=\"italics\">y</em>-variable and amount spent on advertising is considered the <em data-effect=\"italics\">x</em>-variable. Notice the <em data-effect=\"italics\">y</em>-data is contained in cells C2 through C13 and the <em data-effect=\"italics\">x</em>-data is contained in cells B2 through B13. Thus the Excel command for slope would be entered as",
+      "vi": "Cần lưu ý rằng lệnh Excel này yêu cầu nhập phạm vi dữ liệu <em data-effect=\"italics\">y</em> trước, sau đó mới nhập phạm vi dữ liệu <em data-effect=\"italics\">x</em>. Vì doanh thu phụ thuộc vào số tiền chi cho quảng cáo, doanh thu được xem là biến <em data-effect=\"italics\">y</em>, còn số tiền chi cho quảng cáo được xem là biến <em data-effect=\"italics\">x</em>. Lưu ý rằng dữ liệu <em data-effect=\"italics\">y</em> nằm trong các ô từ C2 đến C13, còn dữ liệu <em data-effect=\"italics\">x</em> nằm trong các ô từ B2 đến B13. Do đó, lệnh Excel tính độ dốc được nhập như sau:",
+      "enClean": "It’s important to note that this Excel command expects that the y-data range is entered first and the x-data range is entered second. Since revenue depends on amount spent on advertising, revenue is considered the y-variable and amount spent on advertising is considered the x-variable. Notice the y-data is contained in cells C2 through C13 and the x-data is contained in cells B2 through B13. Thus the Excel command for slope would be entered as",
+      "viClean": "Cần lưu ý rằng lệnh Excel này yêu cầu nhập phạm vi dữ liệu y trước, sau đó mới nhập phạm vi dữ liệu x. Vì doanh thu phụ thuộc vào số tiền chi cho quảng cáo, doanh thu được xem là biến y, còn số tiền chi cho quảng cáo được xem là biến x. Lưu ý rằng dữ liệu y nằm trong các ô từ C2 đến C13, còn dữ liệu x nằm trong các ô từ B2 đến B13. Do đó, lệnh Excel tính độ dốc được nhập như sau:"
+    },
+    {
+      "id": "code-14",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=SLOPE(C2:C13, B2:B13)</pre>",
+      "vi": "<pre class=\"centered-code\">=SLOPE(C2:C13, B2:B13)</pre>",
+      "enClean": "=SLOPE(C2:C13, B2:B13)",
+      "viClean": "=SLOPE(C2:C13, B2:B13)"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "In the same way, the Excel command to calculate the <em data-effect=\"italics\">y</em>-intercept of the regression model is",
+      "vi": "Tương tự, lệnh Excel để tính tung độ gốc <em data-effect=\"italics\">y</em> của mô hình hồi quy là",
+      "enClean": "In the same way, the Excel command to calculate the y-intercept of the regression model is",
+      "viClean": "Tương tự, lệnh Excel để tính tung độ gốc y của mô hình hồi quy là"
+    },
+    {
+      "id": "code-16",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=INTERCEPT(<em data-effect=\"italics\">y</em>-data range, <em data-effect=\"italics\">x</em>-data range)</pre>",
+      "vi": "<pre class=\"centered-code\">=INTERCEPT(<em data-effect=\"italics\">y</em>-data range, <em data-effect=\"italics\">x</em>-data range)</pre>",
+      "enClean": "=INTERCEPT(y-data range, x-data range)",
+      "viClean": "=INTERCEPT(y-data range, x-data range)"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "For the data set shown in the above table, the Excel command would be",
+      "vi": "Đối với bộ dữ liệu trong bảng trên, lệnh Excel được nhập như sau:",
+      "enClean": "For the data set shown in the above table, the Excel command would be",
+      "viClean": "Đối với bộ dữ liệu trong bảng trên, lệnh Excel được nhập như sau:"
+    },
+    {
+      "id": "code-18",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=INTERCEPT(C2:C13, B2:B13)</pre>",
+      "vi": "<pre class=\"centered-code\">=INTERCEPT(C2:C13, B2:B13)</pre>",
+      "enClean": "=INTERCEPT(C2:C13, B2:B13)",
+      "viClean": "=INTERCEPT(C2:C13, B2:B13)"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "The results are shown in <a href=\"../chapter-14/14-3-best-fit-linear-model.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.6\">Figure 14.6</a>, where",
+      "vi": "Kết quả được trình bày trong <a href=\"../chapter-14/14-3-best-fit-linear-model.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.6\">Hình 14.6</a>, trong đó",
+      "enClean": "The results are shown in Figure 14.6, where",
+      "viClean": "Kết quả được trình bày trong Hình 14.6, trong đó"
+    },
+    {
+      "id": "eq-00005",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mpadded lspace=\"-1px\"><mi>slope</mi><mo>&nbsp;</mo><mi>b</mi><mo>&nbsp;</mo></mpadded></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mn>61.8</mn></mtd></mtr><mtr><mtd><mi>intercept</mi><mo>&nbsp;</mo><mi>a</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mn>9,376.7</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.12)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mpadded lspace=\"-1px\"><mtext>hệ số góc</mtext><mo>&#xA0;</mo><mi>b</mi><mo>&#xA0;</mo></mpadded></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mn>61,8</mn></mtd></mtr><mtr><mtd><mtext>hệ số chặn</mtext><mo>&#xA0;</mo><mi>a</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mn>9.376,7</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.12)</div></div>",
+      "enClean": "slope b = 61.8 ; intercept a = 9,376.7",
+      "viClean": "hệ số góc b = 61,8 ; hệ số chặn a = 9.376,7"
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/1146cdf80724a953917b92d9a6b38e527fe4655f.vi.webp",
+      "number": "14.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Doanh thu so với chi phí quảng cáo của một công ty thuộc Fortune 500 (nghìn USD), minh họa cách tính độ dốc và tung độ gốc y trong Excel",
+      "captionEn": "Revenue versus Advertising for Fortune 500 Company ($000s) Showing Slope and y-Intercept Calculation in Excel"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Based on this, the regression equation can be written as",
+      "vi": "Dựa trên kết quả này, phương trình hồi quy có thể được viết như sau",
+      "enClean": "Based on this, the regression equation can be written as",
+      "viClean": "Dựa trên kết quả này, phương trình hồi quy có thể được viết như sau"
+    },
+    {
+      "id": "eq-00006",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.13)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.13)</div></div>",
+      "enClean": "y^(^) = a + bx ; y^(^) = 9,376.7 + 61.8x",
+      "viClean": "y^(^) = a + bx ; y^(^) = 9.376,7 + 61,8x"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">x</em> represents the amount spent on advertising (in thousands of dollars) and <em data-effect=\"italics\">y</em> represents the amount of revenue (in thousands of dollars).",
+      "vi": "trong đó <em data-effect=\"italics\">x</em> biểu thị số tiền chi cho quảng cáo (nghìn USD) và <em data-effect=\"italics\">y</em> biểu thị doanh thu (nghìn USD).",
+      "enClean": "where x represents the amount spent on advertising (in thousands of dollars) and y represents the amount of revenue (in thousands of dollars).",
+      "viClean": "trong đó x biểu thị số tiền chi cho quảng cáo (nghìn USD) và y biểu thị doanh thu (nghìn USD)."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Using a Financial Calculator",
+      "vi": "Sử dụng máy tính tài chính",
+      "enClean": "Using a Financial Calculator",
+      "viClean": "Sử dụng máy tính tài chính"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "The financial calculator provides the slope and <em data-effect=\"italics\">y</em>-intercept for the linear regression model once the (<em data-effect=\"italics\">x, y</em>) data is inputted into the calculator.",
+      "vi": "Máy tính tài chính cho biết độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> của mô hình hồi quy tuyến tính sau khi dữ liệu (<em data-effect=\"italics\">x, y</em>) được nhập vào máy tính.",
+      "enClean": "The financial calculator provides the slope and y-intercept for the linear regression model once the (x, y) data is inputted into the calculator.",
+      "viClean": "Máy tính tài chính cho biết độ dốc và tung độ gốc y của mô hình hồi quy tuyến tính sau khi dữ liệu (x, y) được nhập vào máy tính."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Follow the steps in <a href=\"../chapter-14/14-3-best-fit-linear-model.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 14.5\">Table 14.5</a> for calculating the slope and <em data-effect=\"italics\">y</em>-intercept for the data set of amounts spent on advertising and revenue shown previously.",
+      "vi": "Thực hiện theo các bước trong <a href=\"../chapter-14/14-3-best-fit-linear-model.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.5\">Bảng 14.5</a> để tính độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> cho tập dữ liệu về số tiền chi cho quảng cáo và doanh thu đã trình bày ở trên.",
+      "enClean": "Follow the steps in Table 14.5 for calculating the slope and y-intercept for the data set of amounts spent on advertising and revenue shown previously.",
+      "viClean": "Thực hiện theo các bước trong Bảng 14.5 để tính độ dốc và tung độ gốc y cho tập dữ liệu về số tiền chi cho quảng cáo và doanh thu đã trình bày ở trên."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "14.5",
+      "numberVi": "Bảng 14.5",
+      "numberEn": "Table 14.5",
+      "titleVi": "Các bước trên máy tính để tính độ dốc và tung độ gốc",
+      "titleEn": "Calculator Steps for the Slope and y-Intercept",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\" data-align=\"left\">Chuyển sang chế độ nhập <span class=\"secondary-function\">[DATA]</span></td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></td> <td class=\"vn\" data-align=\"left\">X01</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\" data-align=\"left\">Xóa toàn bộ dữ liệu trước đó</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"vn\" data-align=\"left\">X01</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">x</em> đầu tiên là 49</td> <td class=\"vn\" data-align=\"left\">49 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">X01 =</td> <td class=\"vn\" data-align=\"right\">49.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">y</em> đầu tiên là 12210</td> <td class=\"vn\" data-align=\"left\">12210 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"vn\" data-align=\"right\">12,210.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">6</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">X02</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">7</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">x</em> thứ hai là 145</td> <td class=\"vn\" data-align=\"left\">145 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">X02 =</td> <td class=\"vn\" data-align=\"right\">145.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">8</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">9</td> <td class=\"vn\" data-align=\"left\">Nhập giá trị <em data-effect=\"italics\">y</em> thứ hai là 17590</td> <td class=\"vn\" data-align=\"left\">17590<span class=\"primary-function\">ENTER</span></td> <td class=\"vn\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"vn\" data-align=\"right\">17,590.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">10</td> <td class=\"vn\" data-align=\"left\">Chuyển đến mục dữ liệu tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\">X03</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">11</td> <td class=\"vn\" data-align=\"left\">Tiếp tục nhập các giá trị dữ liệu còn lại</td> <td data-align=\"left\"> </td><td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"vn\" data-align=\"center\">12</td> <td class=\"vn\" data-align=\"left\">Vào chế độ <span class=\"secondary-function\">[STAT]</span></td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></td> <td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"vn\" data-align=\"center\">13</td> <td class=\"vn\" data-align=\"left\">Nhấn <span class=\"secondary-function\">[SET]</span> cho đến khi LIN xuất hiện</td> <td class=\"vn\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></td> <td class=\"vn\" data-align=\"left\">LIN</td> <td data-align=\"right\"> </td></tr> <tr> <td class=\"vn\" data-align=\"center\">14</td> <td class=\"vn\" data-align=\"left\">Chuyển đến kết quả thống kê thứ 1</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">12.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">15</td> <td class=\"vn\" data-align=\"left\">Chuyển đến kết quả thống kê tiếp theo</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">103.58</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">16</td> <td class=\"vn\" data-align=\"left\">Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">a</em> được hiển thị</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mi>a</mi><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">9,376.70</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">17</td> <td class=\"vn\" data-align=\"left\">Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">b</em> được hiển thị</td> <td class=\"vn\" data-align=\"left\">↓</td> <td class=\"vn\" data-align=\"left\"><math display=\"inline\"><mrow><mi>b</mi><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">61.80</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\" data-align=\"left\">Enter <span class=\"secondary-function\">[DATA]</span> entry mode</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></td> <td class=\"eng\" data-align=\"left\">X01</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\" data-align=\"left\">Clear any previous data</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"eng\" data-align=\"left\">X01</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\" data-align=\"left\">Enter first <em data-effect=\"italics\">x</em>-value of 49</td> <td class=\"eng\" data-align=\"left\">49 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">X01 =</td> <td class=\"eng\" data-align=\"right\">49.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\" data-align=\"left\">Enter first <em data-effect=\"italics\">y</em>-value of 12210</td> <td class=\"eng\" data-align=\"left\">12210 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">Y01&nbsp;=</td> <td class=\"eng\" data-align=\"right\">12,210.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">6</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">X02</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">7</td> <td class=\"eng\" data-align=\"left\">Enter second <em data-effect=\"italics\">x</em>-value of 145</td> <td class=\"eng\" data-align=\"left\">145 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">X02 =</td> <td class=\"eng\" data-align=\"right\">145.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">8</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">9</td> <td class=\"eng\" data-align=\"left\">Enter second <em data-effect=\"italics\">y</em>-value of 17590</td> <td class=\"eng\" data-align=\"left\">17590<span class=\"primary-function\">ENTER</span></td> <td class=\"eng\" data-align=\"left\">Y02&nbsp;=</td> <td class=\"eng\" data-align=\"right\">17,590.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">10</td> <td class=\"eng\" data-align=\"left\">Move to next data entry</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\">X03</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">11</td> <td class=\"eng\" data-align=\"left\">Continue to enter remaining data values</td> <td data-align=\"left\"> </td><td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"eng\" data-align=\"center\">12</td> <td class=\"eng\" data-align=\"left\">Enter <span class=\"secondary-function\">[STAT]</span> mode</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></td> <td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td class=\"eng\" data-align=\"center\">13</td> <td class=\"eng\" data-align=\"left\">Press <span class=\"secondary-function\">[SET]</span> until LIN appears</td> <td class=\"eng\" data-align=\"left\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></td> <td class=\"eng\" data-align=\"left\">LIN</td> <td data-align=\"right\"> </td></tr> <tr> <td class=\"eng\" data-align=\"center\">14</td> <td class=\"eng\" data-align=\"left\">Move to 1<sup>st</sup> statistical result</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">12.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">15</td> <td class=\"eng\" data-align=\"left\">Move to next statistical result</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">103.58</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">16</td> <td class=\"eng\" data-align=\"left\">Continue to scroll down until the value of <em data-effect=\"italics\">a</em> is displayed</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mi>a</mi><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">9,376.70</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">17</td> <td class=\"eng\" data-align=\"left\">Continue to scroll down until the value of <em data-effect=\"italics\">b</em> is displayed</td> <td class=\"eng\" data-align=\"left\">↓</td> <td class=\"eng\" data-align=\"left\"><math display=\"inline\"><mrow><mi>b</mi><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">61.80</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Bước</div><div class=\"th-en\">Step</div></th> <th><div class=\"th-vi\">Mô tả</div><div class=\"th-en\">Description</div></th> <th><div class=\"th-vi\">Nhập</div><div class=\"th-en\">Enter</div></th> <th><div class=\"th-vi\">Hiển thị</div><div class=\"th-en\">Display</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">Chuyển sang chế độ nhập <span class=\"secondary-function\">[DATA]</span></div><div class=\"cell-en\">Enter <span class=\"secondary-function\">[DATA]</span> entry mode</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></div></td> <td><div class=\"cell-vi\">X01</div><div class=\"cell-en\">X01</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">Xóa toàn bộ dữ liệu trước đó</div><div class=\"cell-en\">Clear any previous data</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div></td> <td><div class=\"cell-vi\">X01</div><div class=\"cell-en\">X01</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">x</em> đầu tiên là 49</div><div class=\"cell-en\">Enter first <em data-effect=\"italics\">x</em>-value of 49</div></td> <td><div class=\"cell-vi\">49 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">49 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X01 =</div><div class=\"cell-en\">X01 =</div></td> <td><div class=\"cell-vi\">49.00</div><div class=\"cell-en\">49.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y01&nbsp;=</div><div class=\"cell-en\">Y01&nbsp;=</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">y</em> đầu tiên là 12210</div><div class=\"cell-en\">Enter first <em data-effect=\"italics\">y</em>-value of 12210</div></td> <td><div class=\"cell-vi\">12210 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">12210 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">Y01&nbsp;=</div><div class=\"cell-en\">Y01&nbsp;=</div></td> <td><div class=\"cell-vi\">12,210.00</div><div class=\"cell-en\">12,210.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">X02</div><div class=\"cell-en\">X02</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">x</em> thứ hai là 145</div><div class=\"cell-en\">Enter second <em data-effect=\"italics\">x</em>-value of 145</div></td> <td><div class=\"cell-vi\">145 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">145 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X02 =</div><div class=\"cell-en\">X02 =</div></td> <td><div class=\"cell-vi\">145.00</div><div class=\"cell-en\">145.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">Chuyển đến mục dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y02&nbsp;=</div><div class=\"cell-en\">Y02&nbsp;=</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">Nhập giá trị <em data-effect=\"italics\">y</em> thứ hai là 17590</div><div class=\"cell-en\">Enter second <em data-effect=\"italics\">y</em>-value of 17590</div></td> <td><div class=\"cell-vi\">17590<span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">17590<span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">Y02&nbsp;=</div><div class=\"cell-en\">Y02&nbsp;=</div></td> <td><div class=\"cell-vi\">17,590.00</div><div class=\"cell-en\">17,590.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">Chuyển đến mục dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">X03</div><div class=\"cell-en\">X03</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">Tiếp tục nhập các giá trị dữ liệu còn lại</div><div class=\"cell-en\">Continue to enter remaining data values</div></td> <td data-align=\"left\"> </td><td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">Vào chế độ <span class=\"secondary-function\">[STAT]</span></div><div class=\"cell-en\">Enter <span class=\"secondary-function\">[STAT]</span> mode</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span></div></td> <td data-align=\"left\"> </td><td data-align=\"right\"> </td></tr> <tr> <td><div class=\"cell-vi\">13</div><div class=\"cell-en\">13</div></td> <td><div class=\"cell-vi\">Nhấn <span class=\"secondary-function\">[SET]</span> cho đến khi LIN xuất hiện</div><div class=\"cell-en\">Press <span class=\"secondary-function\">[SET]</span> until LIN appears</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span></div></td> <td><div class=\"cell-vi\">LIN</div><div class=\"cell-en\">LIN</div></td> <td data-align=\"right\"> </td></tr> <tr> <td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê thứ 1</div><div class=\"cell-en\">Move to 1<sup>st</sup> statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">12.00</div><div class=\"cell-en\">12.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê tiếp theo</div><div class=\"cell-en\">Move to next statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">103.58</div><div class=\"cell-en\">103.58</div></td> </tr> <tr> <td><div class=\"cell-vi\">16</div><div class=\"cell-en\">16</div></td> <td><div class=\"cell-vi\">Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">a</em> được hiển thị</div><div class=\"cell-en\">Continue to scroll down until the value of <em data-effect=\"italics\">a</em> is displayed</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>a</mi><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>a</mi><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">9,376.70</div><div class=\"cell-en\">9,376.70</div></td> </tr> <tr> <td><div class=\"cell-vi\">17</div><div class=\"cell-en\">17</div></td> <td><div class=\"cell-vi\">Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">b</em> được hiển thị</div><div class=\"cell-en\">Continue to scroll down until the value of <em data-effect=\"italics\">b</em> is displayed</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mi>b</mi><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mi>b</mi><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">61.80</div><div class=\"cell-en\">61.80</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Step",
+          "vi": "Bước",
+          "enHtml": "Step",
+          "viHtml": "Bước"
+        },
+        {
+          "en": "Description",
+          "vi": "Mô tả",
+          "enHtml": "Description",
+          "viHtml": "Mô tả"
+        },
+        {
+          "en": "Enter",
+          "vi": "Nhập",
+          "enHtml": "Enter",
+          "viHtml": "Nhập"
+        },
+        {
+          "en": "Display",
+          "vi": "Hiển thị",
+          "enHtml": "Display",
+          "viHtml": "Hiển thị"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "Enter [DATA] entry mode",
+            "vi": "Chuyển sang chế độ nhập [DATA]",
+            "enHtml": "Enter <span class=\"secondary-function\">[DATA]</span> entry mode",
+            "viHtml": "Chuyển sang chế độ nhập <span class=\"secondary-function\">[DATA]</span>"
+          },
+          {
+            "en": "2ND [DATA]",
+            "vi": "2ND [DATA]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span>"
+          },
+          {
+            "en": "X01",
+            "vi": "X01",
+            "enHtml": "X01",
+            "viHtml": "X01"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "Clear any previous data",
+            "vi": "Xóa toàn bộ dữ liệu trước đó",
+            "enHtml": "Clear any previous data",
+            "viHtml": "Xóa toàn bộ dữ liệu trước đó"
+          },
+          {
+            "en": "2ND [CLR WORK]",
+            "vi": "2ND [CLR WORK]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[XÓA BẢNG TÍNH]</span>"
+          },
+          {
+            "en": "X01",
+            "vi": "X01",
+            "enHtml": "X01",
+            "viHtml": "X01"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "Enter first x-value of 49",
+            "vi": "Nhập giá trị x đầu tiên là 49",
+            "enHtml": "Enter first <em data-effect=\"italics\">x</em>-value of 49",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">x</em> đầu tiên là 49"
+          },
+          {
+            "en": "49 ENTER",
+            "vi": "49 ENTER",
+            "enHtml": "49 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "49 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X01 =",
+            "vi": "X01 =",
+            "enHtml": "X01 =",
+            "viHtml": "X01 ="
+          },
+          {
+            "en": "49.00",
+            "vi": "49.00",
+            "enHtml": "49.00",
+            "viHtml": "49.00"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y01 =",
+            "vi": "Y01 =",
+            "enHtml": "Y01&nbsp;=",
+            "viHtml": "Y01&nbsp;="
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "Enter first y-value of 12210",
+            "vi": "Nhập giá trị y đầu tiên là 12210",
+            "enHtml": "Enter first <em data-effect=\"italics\">y</em>-value of 12210",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">y</em> đầu tiên là 12210"
+          },
+          {
+            "en": "12210 ENTER",
+            "vi": "12210 ENTER",
+            "enHtml": "12210 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "12210 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "Y01 =",
+            "vi": "Y01 =",
+            "enHtml": "Y01&nbsp;=",
+            "viHtml": "Y01&nbsp;="
+          },
+          {
+            "en": "12,210.00",
+            "vi": "12,210.00",
+            "enHtml": "12,210.00",
+            "viHtml": "12,210.00"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "X02",
+            "vi": "X02",
+            "enHtml": "X02",
+            "viHtml": "X02"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "Enter second x-value of 145",
+            "vi": "Nhập giá trị x thứ hai là 145",
+            "enHtml": "Enter second <em data-effect=\"italics\">x</em>-value of 145",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">x</em> thứ hai là 145"
+          },
+          {
+            "en": "145 ENTER",
+            "vi": "145 ENTER",
+            "enHtml": "145 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "145 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X02 =",
+            "vi": "X02 =",
+            "enHtml": "X02 =",
+            "viHtml": "X02 ="
+          },
+          {
+            "en": "145.00",
+            "vi": "145.00",
+            "enHtml": "145.00",
+            "viHtml": "145.00"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y02 =",
+            "vi": "Y02 =",
+            "enHtml": "Y02&nbsp;=",
+            "viHtml": "Y02&nbsp;="
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "Enter second y-value of 17590",
+            "vi": "Nhập giá trị y thứ hai là 17590",
+            "enHtml": "Enter second <em data-effect=\"italics\">y</em>-value of 17590",
+            "viHtml": "Nhập giá trị <em data-effect=\"italics\">y</em> thứ hai là 17590"
+          },
+          {
+            "en": "17590ENTER",
+            "vi": "17590ENTER",
+            "enHtml": "17590<span class=\"primary-function\">ENTER</span>",
+            "viHtml": "17590<span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "Y02 =",
+            "vi": "Y02 =",
+            "enHtml": "Y02&nbsp;=",
+            "viHtml": "Y02&nbsp;="
+          },
+          {
+            "en": "17,590.00",
+            "vi": "17,590.00",
+            "enHtml": "17,590.00",
+            "viHtml": "17,590.00"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "X03",
+            "vi": "X03",
+            "enHtml": "X03",
+            "viHtml": "X03"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "Continue to enter remaining data values",
+            "vi": "Tiếp tục nhập các giá trị dữ liệu còn lại",
+            "enHtml": "Continue to enter remaining data values",
+            "viHtml": "Tiếp tục nhập các giá trị dữ liệu còn lại"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "Enter [STAT] mode",
+            "vi": "Vào chế độ [STAT]",
+            "enHtml": "Enter <span class=\"secondary-function\">[STAT]</span> mode",
+            "viHtml": "Vào chế độ <span class=\"secondary-function\">[STAT]</span>"
+          },
+          {
+            "en": "2ND [STAT]",
+            "vi": "2ND [STAT]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[STAT]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[THỐNG KÊ]</span>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "13",
+            "vi": "13",
+            "enHtml": "13",
+            "viHtml": "13"
+          },
+          {
+            "en": "Press [SET] until LIN appears",
+            "vi": "Nhấn [SET] cho đến khi LIN xuất hiện",
+            "enHtml": "Press <span class=\"secondary-function\">[SET]</span> until LIN appears",
+            "viHtml": "Nhấn <span class=\"secondary-function\">[SET]</span> cho đến khi LIN xuất hiện"
+          },
+          {
+            "en": "2ND [SET]",
+            "vi": "2ND [SET]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[SET]</span>"
+          },
+          {
+            "en": "LIN",
+            "vi": "LIN",
+            "enHtml": "LIN",
+            "viHtml": "LIN"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          },
+          {
+            "en": "Move to 1st statistical result",
+            "vi": "Chuyển đến kết quả thống kê thứ 1",
+            "enHtml": "Move to 1<sup>st</sup> statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê thứ 1"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "n=",
+            "vi": "n=",
+            "enHtml": "<math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>n</mi><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "12.00",
+            "vi": "12.00",
+            "enHtml": "12.00",
+            "viHtml": "12.00"
+          }
+        ],
+        [
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "Move to next statistical result",
+            "vi": "Chuyển đến kết quả thống kê tiếp theo",
+            "enHtml": "Move to next statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "x¯=",
+            "vi": "x¯=",
+            "enHtml": "<math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "103.58",
+            "vi": "103.58",
+            "enHtml": "103.58",
+            "viHtml": "103.58"
+          }
+        ],
+        [
+          {
+            "en": "16",
+            "vi": "16",
+            "enHtml": "16",
+            "viHtml": "16"
+          },
+          {
+            "en": "Continue to scroll down until the value of a is displayed",
+            "vi": "Tiếp tục cuộn xuống cho đến khi giá trị a được hiển thị",
+            "enHtml": "Continue to scroll down until the value of <em data-effect=\"italics\">a</em> is displayed",
+            "viHtml": "Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">a</em> được hiển thị"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "a=",
+            "vi": "a=",
+            "enHtml": "<math display=\"inline\"><mrow><mi>a</mi><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>a</mi><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "9,376.70",
+            "vi": "9,376.70",
+            "enHtml": "9,376.70",
+            "viHtml": "9,376.70"
+          }
+        ],
+        [
+          {
+            "en": "17",
+            "vi": "17",
+            "enHtml": "17",
+            "viHtml": "17"
+          },
+          {
+            "en": "Continue to scroll down until the value of b is displayed",
+            "vi": "Tiếp tục cuộn xuống cho đến khi giá trị b được hiển thị",
+            "enHtml": "Continue to scroll down until the value of <em data-effect=\"italics\">b</em> is displayed",
+            "viHtml": "Tiếp tục cuộn xuống cho đến khi giá trị <em data-effect=\"italics\">b</em> được hiển thị"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "b=",
+            "vi": "b=",
+            "enHtml": "<math display=\"inline\"><mrow><mi>b</mi><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mi>b</mi><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "61.80",
+            "vi": "61.80",
+            "enHtml": "61.80",
+            "viHtml": "61.80"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "From the statistical results shown on the calculator display, the slope <em data-effect=\"italics\">b</em> is 61.8 and the <em data-effect=\"italics\">y</em>-intercept <em data-effect=\"italics\">a</em> is 9,367.7.",
+      "vi": "Từ các kết quả thống kê hiển thị trên màn hình máy tính, độ dốc <em data-effect=\"italics\">b</em> là 61,8 và tung độ gốc <em data-effect=\"italics\">y</em> <em data-effect=\"italics\">a</em> là 9.376,7.",
+      "enClean": "From the statistical results shown on the calculator display, the slope b is 61.8 and the y-intercept a is 9,367.7.",
+      "viClean": "Từ các kết quả thống kê hiển thị trên màn hình máy tính, độ dốc b là 61,8 và tung độ gốc y a là 9.376,7."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Based on this, the regression equation can be written as",
+      "vi": "Dựa trên kết quả này, phương trình hồi quy có thể được viết như sau",
+      "enClean": "Based on this, the regression equation can be written as",
+      "viClean": "Dựa trên kết quả này, phương trình hồi quy có thể được viết như sau"
+    },
+    {
+      "id": "eq-00007",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.14)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.14)</div></div>",
+      "enClean": "y^(^) = a + bx ; y^(^) = 9,376.7 + 61.8x",
+      "viClean": "y^(^) = a + bx ; y^(^) = 9.376,7 + 61,8x"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Interpret and Apply the Slope and <em data-effect=\"italics\">y</em>-Intercept",
+      "vi": "Diễn giải và áp dụng độ dốc cùng tung độ gốc <em data-effect=\"italics\">y</em>",
+      "enClean": "Interpret and Apply the Slope and y-Intercept",
+      "viClean": "Diễn giải và áp dụng độ dốc cùng tung độ gốc y"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "The slope of the line, <em data-effect=\"italics\">b</em>, describes how changes in the variables are related. It is important to interpret the slope of the line in the context of the situation represented by the data. You should be able to write a sentence interpreting the slope in plain English.",
+      "vi": "Độ dốc của đường thẳng, <em data-effect=\"italics\">b</em>, mô tả mối liên hệ giữa những thay đổi của các biến. Điều quan trọng là phải diễn giải độ dốc của đường thẳng trong bối cảnh tình huống được biểu thị bằng dữ liệu. Bạn cần có khả năng viết một câu bằng ngôn ngữ thông thường để diễn giải độ dốc.",
+      "enClean": "The slope of the line, b, describes how changes in the variables are related. It is important to interpret the slope of the line in the context of the situation represented by the data. You should be able to write a sentence interpreting the slope in plain English.",
+      "viClean": "Độ dốc của đường thẳng, b, mô tả mối liên hệ giữa những thay đổi của các biến. Điều quan trọng là phải diễn giải độ dốc của đường thẳng trong bối cảnh tình huống được biểu thị bằng dữ liệu. Bạn cần có khả năng viết một câu bằng ngôn ngữ thông thường để diễn giải độ dốc."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Interpretation of the Slope",
+      "vi": "Diễn giải độ dốc",
+      "enClean": "Interpretation of the Slope",
+      "viClean": "Diễn giải độ dốc"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "The slope of the best-fit line tells us how the dependent variable (<em data-effect=\"italics\">y</em>) changes for every one unit increase in the independent (<em data-effect=\"italics\">x</em>) variable, on average.",
+      "vi": "Độ dốc của đường thẳng phù hợp nhất cho biết trung bình biến phụ thuộc (<em data-effect=\"italics\">y</em>) thay đổi như thế nào khi biến độc lập (<em data-effect=\"italics\">x</em>) tăng một đơn vị.",
+      "enClean": "The slope of the best-fit line tells us how the dependent variable (y) changes for every one unit increase in the independent (x) variable, on average.",
+      "viClean": "Độ dốc của đường thẳng phù hợp nhất cho biết trung bình biến phụ thuộc (y) thay đổi như thế nào khi biến độc lập (x) tăng một đơn vị."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "In the previous example, the linear regression model for the monthly amount spent on advertising and the monthly revenue for a Fortune 500 company for 12 months was generated as follows:",
+      "vi": "Trong ví dụ trước, mô hình hồi quy tuyến tính biểu thị mối quan hệ giữa chi phí quảng cáo hằng tháng và doanh thu hằng tháng của một công ty thuộc Fortune 500 trong 12 tháng được xây dựng như sau:",
+      "enClean": "In the previous example, the linear regression model for the monthly amount spent on advertising and the monthly revenue for a Fortune 500 company for 12 months was generated as follows:",
+      "viClean": "Trong ví dụ trước, mô hình hồi quy tuyến tính biểu thị mối quan hệ giữa chi phí quảng cáo hằng tháng và doanh thu hằng tháng của một công ty thuộc Fortune 500 trong 12 tháng được xây dựng như sau:"
+    },
+    {
+      "id": "eq-00008",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>9,376.7</mn><mo>+</mo><mn>61.8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.15)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>9.376,7</mn><mo>+</mo><mn>61,8</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.15)</div></div>",
+      "enClean": "y^(^) = a + bx ; y^(^) = 9,376.7 + 61.8x",
+      "viClean": "y^(^) = a + bx ; y^(^) = 9.376,7 + 61,8x"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "Since the slope was determined to be 61.8, the company can interpret this to mean that for every $1,000 dollars spent on advertising, on average, this will result in an increase in revenues of $61,800.",
+      "vi": "Vì độ dốc được xác định là 61,8, công ty có thể hiểu rằng cứ chi 1.000 USD cho quảng cáo thì trung bình doanh thu sẽ tăng 61.800 USD.",
+      "enClean": "Since the slope was determined to be 61.8, the company can interpret this to mean that for every $1,000 dollars spent on advertising, on average, this will result in an increase in revenues of $61,800.",
+      "viClean": "Vì độ dốc được xác định là 61,8, công ty có thể hiểu rằng cứ chi 1.000 USD cho quảng cáo thì trung bình doanh thu sẽ tăng 61.800 USD."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "The intercept of the regression equation is the corresponding <em data-effect=\"italics\">y</em>-value when.",
+      "vi": "Hệ số chặn của phương trình hồi quy là giá trị <em data-effect=\"italics\">y</em> tương ứng khi.",
+      "enClean": "The intercept of the regression equation is the corresponding y-value when.",
+      "viClean": "Hệ số chặn của phương trình hồi quy là giá trị y tương ứng khi."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Interpretation of the Intercept",
+      "vi": "Diễn giải hệ số chặn",
+      "enClean": "Interpretation of the Intercept",
+      "viClean": "Diễn giải hệ số chặn"
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "The intercept of the best-fit line tells us the expected mean value of <em data-effect=\"italics\">y</em> in the case where the <em data-effect=\"italics\">x</em>-variable is equal to zero.",
+      "vi": "Hệ số chặn của đường thẳng phù hợp nhất cho biết giá trị trung bình kỳ vọng của <em data-effect=\"italics\">y</em> trong trường hợp biến <em data-effect=\"italics\">x</em> bằng không.",
+      "enClean": "The intercept of the best-fit line tells us the expected mean value of y in the case where the x-variable is equal to zero.",
+      "viClean": "Hệ số chặn của đường thẳng phù hợp nhất cho biết giá trị trung bình kỳ vọng của y trong trường hợp biến x bằng không."
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "However, in many scenarios it may not make sense to have the <em data-effect=\"italics\">x</em>-variable equal zero, and in these cases, the intercept does not have any meaning in the context of the problem. In other examples, the <em data-effect=\"italics\">x</em>-value of zero is outside the range of the <em data-effect=\"italics\">x</em>-data that was collected. In this case, we should not assign any interpretation to the <em data-effect=\"italics\">y</em>-intercept.",
+      "vi": "Tuy nhiên, trong nhiều tình huống, biến <em data-effect=\"italics\">x</em> bằng không có thể không hợp lý; trong những trường hợp này, hệ số chặn không có ý nghĩa trong bối cảnh của bài toán. Ở một số ví dụ khác, giá trị <em data-effect=\"italics\">x</em> bằng không nằm ngoài phạm vi dữ liệu <em data-effect=\"italics\">x</em> đã thu thập. Khi đó, chúng ta không nên diễn giải tung độ gốc <em data-effect=\"italics\">y</em>.",
+      "enClean": "However, in many scenarios it may not make sense to have the x-variable equal zero, and in these cases, the intercept does not have any meaning in the context of the problem. In other examples, the x-value of zero is outside the range of the x-data that was collected. In this case, we should not assign any interpretation to the y-intercept.",
+      "viClean": "Tuy nhiên, trong nhiều tình huống, biến x bằng không có thể không hợp lý; trong những trường hợp này, hệ số chặn không có ý nghĩa trong bối cảnh của bài toán. Ở một số ví dụ khác, giá trị x bằng không nằm ngoài phạm vi dữ liệu x đã thu thập. Khi đó, chúng ta không nên diễn giải tung độ gốc y."
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "In the previous example, the range of data collected for the <em data-effect=\"italics\">x</em>-variable was from $49 to $153 spent per month on advertising. Since this interval does not include an <em data-effect=\"italics\">x</em>-value of zero, we would not provide any interpretation for the intercept.",
+      "vi": "Trong ví dụ trước, phạm vi dữ liệu thu thập được của biến <em data-effect=\"italics\">x</em> là từ 49 USD đến 153 USD chi cho quảng cáo mỗi tháng. Vì khoảng này không bao gồm giá trị <em data-effect=\"italics\">x</em> bằng không, chúng ta không nên diễn giải hệ số chặn.",
+      "enClean": "In the previous example, the range of data collected for the x-variable was from $49 to $153 spent per month on advertising. Since this interval does not include an x-value of zero, we would not provide any interpretation for the intercept.",
+      "viClean": "Trong ví dụ trước, phạm vi dữ liệu thu thập được của biến x là từ 49 USD đến 153 USD chi cho quảng cáo mỗi tháng. Vì khoảng này không bao gồm giá trị x bằng không, chúng ta không nên diễn giải hệ số chặn."
+    }
+  ]
+}

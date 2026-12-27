@@ -1,0 +1,187 @@
+{
+  "slug": "9-3-probability-distribution-needed-for-hypothesis-testing",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-9",
+  "titleVi": "9.3 Phân phối xác suất cần dùng trong kiểm định giả thuyết",
+  "totalBlocks": 8,
+  "blocks": [
+    {
+      "id": "page_08dc1814-e8d7-4693-9356-a8f0dad01312_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">9.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Probability Distribution Needed for Hypothesis Testing</span>",
+      "vi": "<span class=\"os-number\">9.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối xác suất cần dùng trong kiểm định giả thuyết</span>",
+      "enClean": "9.3 Probability Distribution Needed for Hypothesis Testing",
+      "viClean": "9.3 Phân phối xác suất cần dùng trong kiểm định giả thuyết"
+    },
+    {
+      "id": "para-00001",
+      "type": "paragraph",
+      "en": "Earlier in the course, we discussed sampling distributions. Particular distributions are associated with various types of hypothesis testing.",
+      "vi": "Ở phần trước của khóa học, chúng ta đã thảo luận về các phân phối mẫu. Các loại kiểm định giả thuyết khác nhau gắn với những phân phối cụ thể.",
+      "enClean": "Earlier in the course, we discussed sampling distributions. Particular distributions are associated with various types of hypothesis testing.",
+      "viClean": "Ở phần trước của khóa học, chúng ta đã thảo luận về các phân phối mẫu. Các loại kiểm định giả thuyết khác nhau gắn với những phân phối cụ thể."
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "The following table summarizes various hypothesis tests and corresponding probability distributions that will be used to conduct the test (based on the assumptions shown below):",
+      "vi": "Bảng sau đây tóm tắt các kiểm định giả thuyết khác nhau và các phân phối xác suất tương ứng được dùng để thực hiện kiểm định (dựa trên các giả định nêu dưới đây):",
+      "enClean": "The following table summarizes various hypothesis tests and corresponding probability distributions that will be used to conduct the test (based on the assumptions shown below):",
+      "viClean": "Bảng sau đây tóm tắt các kiểm định giả thuyết khác nhau và các phân phối xác suất tương ứng được dùng để thực hiện kiểm định (dựa trên các giả định nêu dưới đây):"
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "9.3",
+      "numberVi": "Bảng 9.3",
+      "numberEn": "Table 9.3",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"vn\">Loại kiểm định giả thuyết</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Tham số tổng thể</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Giá trị ước lượng (ước lượng điểm)</th> <th data-align=\"center\" scope=\"col\" class=\"vn\">Phân phối xác suất được sử dụng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Kiểm định giả thuyết về trung bình khi biết độ lệch chuẩn của tổng thể</td> <td class=\"vn\">Trung bình tổng thể <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></td> <td class=\"vn\">Trung bình mẫu <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></td> <td class=\"vn\">Phân phối chuẩn, <math display=\"inline\"><mrow><mover accent=\"true\"><mi>X</mi><mo>¯</mo></mover><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><msub><mi>μ</mi><mi>X</mi></msub><mo>,</mo><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msqrt><mi>n</mi></msqrt></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math></td> </tr> <tr> <td class=\"vn\">Kiểm định giả thuyết về trung bình khi độ lệch chuẩn của tổng thể chưa biết và phân phối của trung bình mẫu xấp xỉ chuẩn</td> <td class=\"vn\">Trung bình tổng thể <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></td> <td class=\"vn\">Trung bình mẫu <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></td> <td class=\"vn\">Phân phối t Student (phân phối t), <math display=\"inline\"><mrow><msub><msub><mi>t</mi><mi>d</mi></msub><mi>f</mi></msub></mrow></math></td> </tr> <tr> <td class=\"vn\">Kiểm định giả thuyết về tỷ lệ</td> <td class=\"vn\">Tỷ lệ tổng thể <math display=\"inline\"><mrow><mi>p</mi></mrow></math></td> <td class=\"vn\">Tỷ lệ mẫu <math display=\"inline\"><mrow><mi>p</mi><mo>'</mo></mrow></math></td> <td class=\"vn\">Phân phối chuẩn, <math display=\"inline\"><mrow><mi>P</mi><mo>'</mo><mrow><mrow></mrow><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>,</mo><msqrt><mfrac><mrow><mi>p</mi><mo>·</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"eng\">Type of Hypothesis Test</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Population Parameter</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Estimated value (point estimate)</th> <th data-align=\"center\" scope=\"col\" class=\"eng\">Probability Distribution Used</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Hypothesis test for the mean, when the population standard deviation is known</td> <td class=\"eng\">Population mean <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></td> <td class=\"eng\">Sample mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></td> <td class=\"eng\">Normal distribution, <math display=\"inline\"><mrow><mover accent=\"true\"><mi>X</mi><mo>¯</mo></mover><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><msub><mi>μ</mi><mi>X</mi></msub><mo>,</mo><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msqrt><mi>n</mi></msqrt></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math></td> </tr> <tr> <td class=\"eng\">Hypothesis test for the mean, when the population standard deviation is unknown and the distribution of the sample mean is approximately normal</td> <td class=\"eng\">Population mean <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></td> <td class=\"eng\">Sample mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></td> <td class=\"eng\">Student’s t-distribution, <math display=\"inline\"><mrow><msub><msub><mi>t</mi><mi>d</mi></msub><mi>f</mi></msub></mrow></math></td> </tr> <tr> <td class=\"eng\">Hypothesis test for proportions</td> <td class=\"eng\">Population proportion <math display=\"inline\"><mrow><mi>p</mi></mrow></math></td> <td class=\"eng\">Sample proportion <math display=\"inline\"><mrow><mi>p</mi><mo>'</mo></mrow></math></td> <td class=\"eng\">Normal distribution, <math display=\"inline\"><mrow><mi>P</mi><mo>'</mo><mrow><mrow></mrow><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>,</mo><msqrt><mfrac><mrow><mi>p</mi><mo>·</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Loại kiểm định giả thuyết</div><div class=\"th-en\">Type of Hypothesis Test</div></th> <th><div class=\"th-vi\">Tham số tổng thể</div><div class=\"th-en\">Population Parameter</div></th> <th><div class=\"th-vi\">Giá trị ước lượng (ước lượng điểm)</div><div class=\"th-en\">Estimated value (point estimate)</div></th> <th><div class=\"th-vi\">Phân phối xác suất được sử dụng</div><div class=\"th-en\">Probability Distribution Used</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Kiểm định giả thuyết về trung bình khi biết độ lệch chuẩn của tổng thể</div><div class=\"cell-en\">Hypothesis test for the mean, when the population standard deviation is known</div></td> <td><div class=\"cell-vi\">Trung bình tổng thể <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></div><div class=\"cell-en\">Population mean <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></div></td> <td><div class=\"cell-vi\">Trung bình mẫu <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></div><div class=\"cell-en\">Sample mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></div></td> <td><div class=\"cell-vi\">Phân phối chuẩn, <math display=\"inline\"><mrow><mover accent=\"true\"><mi>X</mi><mo>¯</mo></mover><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><msub><mi>μ</mi><mi>X</mi></msub><mo>,</mo><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msqrt><mi>n</mi></msqrt></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math></div><div class=\"cell-en\">Normal distribution, <math display=\"inline\"><mrow><mover accent=\"true\"><mi>X</mi><mo>¯</mo></mover><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><msub><mi>μ</mi><mi>X</mi></msub><mo>,</mo><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msqrt><mi>n</mi></msqrt></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Kiểm định giả thuyết về trung bình khi độ lệch chuẩn của tổng thể chưa biết và phân phối của trung bình mẫu xấp xỉ chuẩn</div><div class=\"cell-en\">Hypothesis test for the mean, when the population standard deviation is unknown and the distribution of the sample mean is approximately normal</div></td> <td><div class=\"cell-vi\">Trung bình tổng thể <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></div><div class=\"cell-en\">Population mean <math display=\"inline\"><mrow><mi>μ</mi></mrow></math></div></td> <td><div class=\"cell-vi\">Trung bình mẫu <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></div><div class=\"cell-en\">Sample mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math></div></td> <td><div class=\"cell-vi\">Phân phối t Student (phân phối t), <math display=\"inline\"><mrow><msub><msub><mi>t</mi><mi>d</mi></msub><mi>f</mi></msub></mrow></math></div><div class=\"cell-en\">Student’s t-distribution, <math display=\"inline\"><mrow><msub><msub><mi>t</mi><mi>d</mi></msub><mi>f</mi></msub></mrow></math></div></td> </tr> <tr> <td><div class=\"cell-vi\">Kiểm định giả thuyết về tỷ lệ</div><div class=\"cell-en\">Hypothesis test for proportions</div></td> <td><div class=\"cell-vi\">Tỷ lệ tổng thể <math display=\"inline\"><mrow><mi>p</mi></mrow></math></div><div class=\"cell-en\">Population proportion <math display=\"inline\"><mrow><mi>p</mi></mrow></math></div></td> <td><div class=\"cell-vi\">Tỷ lệ mẫu <math display=\"inline\"><mrow><mi>p</mi><mo>'</mo></mrow></math></div><div class=\"cell-en\">Sample proportion <math display=\"inline\"><mrow><mi>p</mi><mo>'</mo></mrow></math></div></td> <td><div class=\"cell-vi\">Phân phối chuẩn, <math display=\"inline\"><mrow><mi>P</mi><mo>'</mo><mrow><mrow></mrow><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>,</mo><msqrt><mfrac><mrow><mi>p</mi><mo>·</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></div><div class=\"cell-en\">Normal distribution, <math display=\"inline\"><mrow><mi>P</mi><mo>'</mo><mrow><mrow></mrow><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>,</mo><msqrt><mfrac><mrow><mi>p</mi><mo>·</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math></div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Type of Hypothesis Test",
+          "vi": "Loại kiểm định giả thuyết",
+          "enHtml": "Type of Hypothesis Test",
+          "viHtml": "Loại kiểm định giả thuyết"
+        },
+        {
+          "en": "Population Parameter",
+          "vi": "Tham số tổng thể",
+          "enHtml": "Population Parameter",
+          "viHtml": "Tham số tổng thể"
+        },
+        {
+          "en": "Estimated value (point estimate)",
+          "vi": "Giá trị ước lượng (ước lượng điểm)",
+          "enHtml": "Estimated value (point estimate)",
+          "viHtml": "Giá trị ước lượng (ước lượng điểm)"
+        },
+        {
+          "en": "Probability Distribution Used",
+          "vi": "Phân phối xác suất được sử dụng",
+          "enHtml": "Probability Distribution Used",
+          "viHtml": "Phân phối xác suất được sử dụng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Hypothesis test for the mean, when the population standard deviation is known",
+            "vi": "Kiểm định giả thuyết về trung bình khi biết độ lệch chuẩn của tổng thể",
+            "enHtml": "Hypothesis test for the mean, when the population standard deviation is known",
+            "viHtml": "Kiểm định giả thuyết về trung bình khi biết độ lệch chuẩn của tổng thể"
+          },
+          {
+            "en": "Population mean μ",
+            "vi": "Trung bình tổng thể μ",
+            "enHtml": "Population mean <math display=\"inline\"><mrow><mi>μ</mi></mrow></math>",
+            "viHtml": "Trung bình tổng thể <math display=\"inline\"><mrow><mi>μ</mi></mrow></math>"
+          },
+          {
+            "en": "Sample mean x¯",
+            "vi": "Trung bình mẫu x¯",
+            "enHtml": "Sample mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math>",
+            "viHtml": "Trung bình mẫu <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math>"
+          },
+          {
+            "en": "Normal distribution, X¯~N(μX,(σX)/(n))",
+            "vi": "Phân phối chuẩn, X¯~N(μX,(σX)/(n))",
+            "enHtml": "Normal distribution, <math display=\"inline\"><mrow><mover accent=\"true\"><mi>X</mi><mo>¯</mo></mover><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><msub><mi>μ</mi><mi>X</mi></msub><mo>,</mo><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msqrt><mi>n</mi></msqrt></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math>",
+            "viHtml": "Phân phối chuẩn, <math display=\"inline\"><mrow><mover accent=\"true\"><mi>X</mi><mo>¯</mo></mover><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><msub><mi>μ</mi><mi>X</mi></msub><mo>,</mo><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msqrt><mi>n</mi></msqrt></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Hypothesis test for the mean, when the population standard deviation is unknown and the distribution of the sample mean is approximately normal",
+            "vi": "Kiểm định giả thuyết về trung bình khi độ lệch chuẩn của tổng thể chưa biết và phân phối của trung bình mẫu xấp xỉ chuẩn",
+            "enHtml": "Hypothesis test for the mean, when the population standard deviation is unknown and the distribution of the sample mean is approximately normal",
+            "viHtml": "Kiểm định giả thuyết về trung bình khi độ lệch chuẩn của tổng thể chưa biết và phân phối của trung bình mẫu xấp xỉ chuẩn"
+          },
+          {
+            "en": "Population mean μ",
+            "vi": "Trung bình tổng thể μ",
+            "enHtml": "Population mean <math display=\"inline\"><mrow><mi>μ</mi></mrow></math>",
+            "viHtml": "Trung bình tổng thể <math display=\"inline\"><mrow><mi>μ</mi></mrow></math>"
+          },
+          {
+            "en": "Sample mean x¯",
+            "vi": "Trung bình mẫu x¯",
+            "enHtml": "Sample mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math>",
+            "viHtml": "Trung bình mẫu <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math>"
+          },
+          {
+            "en": "Student’s t-distribution, tdf",
+            "vi": "Phân phối t Student (phân phối t), tdf",
+            "enHtml": "Student’s t-distribution, <math display=\"inline\"><mrow><msub><msub><mi>t</mi><mi>d</mi></msub><mi>f</mi></msub></mrow></math>",
+            "viHtml": "Phân phối t Student (phân phối t), <math display=\"inline\"><mrow><msub><msub><mi>t</mi><mi>d</mi></msub><mi>f</mi></msub></mrow></math>"
+          }
+        ],
+        [
+          {
+            "en": "Hypothesis test for proportions",
+            "vi": "Kiểm định giả thuyết về tỷ lệ",
+            "enHtml": "Hypothesis test for proportions",
+            "viHtml": "Kiểm định giả thuyết về tỷ lệ"
+          },
+          {
+            "en": "Population proportion p",
+            "vi": "Tỷ lệ tổng thể p",
+            "enHtml": "Population proportion <math display=\"inline\"><mrow><mi>p</mi></mrow></math>",
+            "viHtml": "Tỷ lệ tổng thể <math display=\"inline\"><mrow><mi>p</mi></mrow></math>"
+          },
+          {
+            "en": "Sample proportion p'",
+            "vi": "Tỷ lệ mẫu p'",
+            "enHtml": "Sample proportion <math display=\"inline\"><mrow><mi>p</mi><mo>'</mo></mrow></math>",
+            "viHtml": "Tỷ lệ mẫu <math display=\"inline\"><mrow><mi>p</mi><mo>'</mo></mrow></math>"
+          },
+          {
+            "en": "Normal distribution, P'~N(p,(p·q)/(n))",
+            "vi": "Phân phối chuẩn, P'~N(p,(p·q)/(n))",
+            "enHtml": "Normal distribution, <math display=\"inline\"><mrow><mi>P</mi><mo>'</mo><mrow><mrow></mrow><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>,</mo><msqrt><mfrac><mrow><mi>p</mi><mo>·</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math>",
+            "viHtml": "Phân phối chuẩn, <math display=\"inline\"><mrow><mi>P</mi><mo>'</mo><mrow><mrow></mrow><mo>~</mo><mrow><mi>N</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>,</mo><msqrt><mfrac><mrow><mi>p</mi><mo>·</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow><mo>)</mo></mrow></mrow></mrow></mrow></math>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Assumptions",
+      "vi": "Các giả định",
+      "enClean": "Assumptions",
+      "viClean": "Các giả định"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "When you perform a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"h\">hypothesis test</span> of a single population mean <em data-effect=\"italics\">μ</em> using a normal distribution (often called a z-test), you take a <span data-type=\"term\" id=\"term-00002\" group-by=\"s\">simple random sample</span> from the population. The population you are testing is <span data-type=\"term\" id=\"term-00003\" group-by=\"n\">normally distributed</span>, or your sample size is sufficiently large. You know the value of the population <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">standard deviation</span>, which, in reality, is rarely known.",
+      "vi": "Khi thực hiện <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"h\">kiểm định giả thuyết</span> về trung bình tổng thể <em data-effect=\"italics\">μ</em> bằng phân phối chuẩn (thường gọi là kiểm định z), bạn lấy một <span data-type=\"term\" id=\"term-00002\" group-by=\"s\">mẫu ngẫu nhiên đơn giản </span>từ tổng thể. Tổng thể đang được kiểm định <span data-type=\"term\" id=\"term-00003\" group-by=\"n\">có phân phối chuẩn</span>, hoặc cỡ mẫu đủ lớn. Bạn biết giá trị <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">độ lệch chuẩn</span> của tổng thể, mặc dù trên thực tế giá trị này hiếm khi được biết.",
+      "enClean": "When you perform a hypothesis test of a single population mean μ using a normal distribution (often called a z-test), you take a simple random sample from the population. The population you are testing is normally distributed, or your sample size is sufficiently large. You know the value of the population standard deviation, which, in reality, is rarely known.",
+      "viClean": "Khi thực hiện kiểm định giả thuyết về trung bình tổng thể μ bằng phân phối chuẩn (thường gọi là kiểm định z), bạn lấy một mẫu ngẫu nhiên đơn giản từ tổng thể. Tổng thể đang được kiểm định có phân phối chuẩn, hoặc cỡ mẫu đủ lớn. Bạn biết giá trị độ lệch chuẩn của tổng thể, mặc dù trên thực tế giá trị này hiếm khi được biết."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "When you perform a hypothesis test of a single population mean <em data-effect=\"italics\">μ</em> using a <span data-type=\"term\" id=\"term-00005\" group-by=\"S\">Student's t-distribution</span> (often called a <em data-effect=\"italics\">t</em>-test), there are fundamental assumptions that need to be met in order for the test to work properly. Your data should be a simple random sample that comes from a population that is approximately normally distributed. You use the sample standard deviation to approximate the population standard deviation. (Note that if the sample size is sufficiently large, a <em data-effect=\"italics\">t</em>-test will work even if the population is not approximately normally distributed).",
+      "vi": "Khi thực hiện kiểm định giả thuyết về trung bình tổng thể đơn <em data-effect=\"italics\">μ</em> bằng <span data-type=\"term\" id=\"term-00005\" group-by=\"S\">phân phối t Student (phân phối t)</span> (thường gọi là kiểm định <em data-effect=\"italics\">t</em>), cần đáp ứng một số giả định cơ bản để phép kiểm định hoạt động đúng. Dữ liệu của bạn nên là mẫu ngẫu nhiên đơn giản lấy từ một tổng thể có phân phối xấp xỉ chuẩn. Bạn dùng độ lệch chuẩn mẫu để ước lượng độ lệch chuẩn tổng thể. (Lưu ý rằng nếu cỡ mẫu đủ lớn, kiểm định <em data-effect=\"italics\">t</em> vẫn có hiệu lực ngay cả khi tổng thể không có phân phối xấp xỉ chuẩn.)",
+      "enClean": "When you perform a hypothesis test of a single population mean μ using a Student's t-distribution (often called a t-test), there are fundamental assumptions that need to be met in order for the test to work properly. Your data should be a simple random sample that comes from a population that is approximately normally distributed. You use the sample standard deviation to approximate the population standard deviation. (Note that if the sample size is sufficiently large, a t-test will work even if the population is not approximately normally distributed).",
+      "viClean": "Khi thực hiện kiểm định giả thuyết về trung bình tổng thể đơn μ bằng phân phối t Student (phân phối t) (thường gọi là kiểm định t), cần đáp ứng một số giả định cơ bản để phép kiểm định hoạt động đúng. Dữ liệu của bạn nên là mẫu ngẫu nhiên đơn giản lấy từ một tổng thể có phân phối xấp xỉ chuẩn. Bạn dùng độ lệch chuẩn mẫu để ước lượng độ lệch chuẩn tổng thể. (Lưu ý rằng nếu cỡ mẫu đủ lớn, kiểm định t vẫn có hiệu lực ngay cả khi tổng thể không có phân phối xấp xỉ chuẩn.)"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "When you perform a hypothesis test of a single population proportion <em data-effect=\"italics\">p</em>, you take a simple random sample from the population. You must meet the conditions for a <span data-type=\"term\" id=\"term-00006\" group-by=\"b\">binomial distribution</span>: there are a certain number <em data-effect=\"italics\">n</em> of independent trials, the outcomes of any trial are success or failure, and each trial has the same probability of a success <em data-effect=\"italics\">p</em>. The shape of the binomial distribution needs to be similar to the shape of the normal distribution. To ensure this, the quantities <em data-effect=\"italics\">np</em> and <em data-effect=\"italics\">nq</em> must both be greater than five (<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>&gt;</mo><mn>5</mn></mrow><mo>&nbsp;</mo></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>n</mi><mo>⁢</mo><mi>q</mi></mrow><mo>&gt;</mo><mn>5</mn></mrow><mo>&nbsp;</mo></mrow></math></span>). Then the binomial distribution of a sample (estimated) proportion can be approximated by the normal distribution with <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mi>p</mi></mrow><mo>&nbsp;</mo></mrow></math></span>  and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>σ</mi><mo>=</mo><msqrt><mfrac><mrow><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow></math></span>. Remember that <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>q</mi><mo>=</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow></mrow></math></span>.",
+      "vi": "Khi thực hiện kiểm định giả thuyết về một tỷ lệ <em data-effect=\"italics\">p</em>, bạn lấy một mẫu ngẫu nhiên đơn giản từ tổng thể. Bạn phải đáp ứng các điều kiện của <span data-type=\"term\" id=\"term-00006\" group-by=\"b\">phân phối nhị thức</span>: có một số lượng <em data-effect=\"italics\">n</em> phép thử độc lập nhất định, kết quả của mỗi phép thử là thành công hoặc thất bại, và mỗi phép thử có cùng xác suất thành công <em data-effect=\"italics\">p</em>. Hình dạng của phân phối nhị thức cần tương tự hình dạng của phân phối chuẩn. Để bảo đảm điều này, cả hai đại lượng <em data-effect=\"italics\">np</em> và <em data-effect=\"italics\">nq</em> phải lớn hơn năm (<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>n</mi><mo>⁢</mo><mi>p</mi></mrow><mo>&gt;</mo><mn>5</mn></mrow><mo>&nbsp;</mo></mrow></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>n</mi><mo>⁢</mo><mi>q</mi></mrow><mo>&gt;</mo><mn>5</mn></mrow><mo>&nbsp;</mo></mrow></math></span>). Khi đó, phân phối nhị thức của tỷ lệ (ước lượng) có thể được xấp xỉ bằng phân phối chuẩn với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mi>p</mi></mrow><mo>&nbsp;</mo></mrow></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>σ</mi><mo>=</mo><msqrt><mfrac><mrow><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow><mi>n</mi></mfrac></msqrt></mrow></math></span>. Hãy nhớ rằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>q</mi><mo>=</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow></mrow></math></span>.",
+      "enClean": "When you perform a hypothesis test of a single population proportion p, you take a simple random sample from the population. You must meet the conditions for a binomial distribution: there are a certain number n of independent trials, the outcomes of any trial are success or failure, and each trial has the same probability of a success p. The shape of the binomial distribution needs to be similar to the shape of the normal distribution. To ensure this, the quantities np and nq must both be greater than five (np>5 and nq>5 ). Then the binomial distribution of a sample (estimated) proportion can be approximated by the normal distribution with μ=p and σ=(pq)/(n). Remember that q=1-p.",
+      "viClean": "Khi thực hiện kiểm định giả thuyết về một tỷ lệ p, bạn lấy một mẫu ngẫu nhiên đơn giản từ tổng thể. Bạn phải đáp ứng các điều kiện của phân phối nhị thức: có một số lượng n phép thử độc lập nhất định, kết quả của mỗi phép thử là thành công hoặc thất bại, và mỗi phép thử có cùng xác suất thành công p. Hình dạng của phân phối nhị thức cần tương tự hình dạng của phân phối chuẩn. Để bảo đảm điều này, cả hai đại lượng np và nq phải lớn hơn năm (np>5 và nq>5 ). Khi đó, phân phối nhị thức của tỷ lệ (ước lượng) có thể được xấp xỉ bằng phân phối chuẩn với μ=p và σ=(pq)/(n). Hãy nhớ rằng q=1-p."
+    }
+  ]
+}

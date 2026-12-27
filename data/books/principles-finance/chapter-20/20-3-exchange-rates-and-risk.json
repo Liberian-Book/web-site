@@ -1,0 +1,1035 @@
+{
+  "slug": "20-3-exchange-rates-and-risk",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-20",
+  "titleVi": "20.3 Tỷ giá hối đoái và rủi ro",
+  "totalBlocks": 91,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">20.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Exchange Rates and Risk</span>",
+      "vi": "<span class=\"os-number\">20.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Tỷ giá hối đoái và rủi ro</span>",
+      "enClean": "20.3 Exchange Rates and Risk",
+      "viClean": "20.3 Tỷ giá hối đoái và rủi ro"
+    },
+    {
+      "id": "page_dd6341c6-861d-40fc-aa04-b42c6483ccd2_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">20.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Exchange Rates and Risk</span>",
+      "vi": "<span class=\"os-number\">20.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Tỷ giá hối đoái và rủi ro</span>",
+      "enClean": "20.3 Exchange Rates and Risk",
+      "viClean": "20.3 Tỷ giá hối đoái và rủi ro"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Describe exchange rate risk.",
+          "vi": "Mô tả rủi ro tỷ giá hối đoái."
+        },
+        {
+          "en": "Identify transaction, translation, and economic risks.",
+          "vi": "Nhận diện rủi ro giao dịch, rủi ro chuyển đổi và rủi ro kinh tế."
+        },
+        {
+          "en": "Describe a natural hedge.",
+          "vi": "Mô tả phòng ngừa rủi ro tự nhiên."
+        },
+        {
+          "en": "Explain the use of forward contracts as a hedge.",
+          "vi": "Giải thích cách sử dụng hợp đồng kỳ hạn để phòng ngừa rủi ro."
+        },
+        {
+          "en": "List the characteristics of an option contract.",
+          "vi": "Liệt kê các đặc điểm của hợp đồng quyền chọn."
+        },
+        {
+          "en": "Describe the payoff to the holder and writer of a call option.",
+          "vi": "Mô tả khoản thanh toán cho người nắm giữ và người phát hành quyền chọn mua."
+        },
+        {
+          "en": "Describe the payoff to the holder and writer of a put option.",
+          "vi": "Mô tả khoản thanh toán cho người nắm giữ và người phát hành quyền chọn bán."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "The managers of companies that operate in the global marketplace face additional complications when managing the riskiness of their cash flows compared to domestic companies. Managers must be aware of differing business climates and customs and operate under multiple legal systems. Often, business must be conducted in multiple languages. Geopolitical events can impact business relationships. In addition, the company may receive cash flows and make payments in multiple currencies.",
+      "vi": "Các nhà quản lý doanh nghiệp hoạt động trên thị trường toàn cầu phải đối mặt với những khó khăn bổ sung khi quản lý mức độ rủi ro của dòng tiền so với các doanh nghiệp chỉ hoạt động trong nước. Họ phải nắm rõ sự khác biệt về môi trường kinh doanh và tập quán, đồng thời hoạt động trong nhiều hệ thống pháp luật. Hoạt động kinh doanh thường phải được tiến hành bằng nhiều ngôn ngữ. Các sự kiện địa chính trị có thể ảnh hưởng đến quan hệ kinh doanh. Ngoài ra, doanh nghiệp có thể nhận dòng tiền và thực hiện thanh toán bằng nhiều loại tiền tệ.",
+      "enClean": "The managers of companies that operate in the global marketplace face additional complications when managing the riskiness of their cash flows compared to domestic companies. Managers must be aware of differing business climates and customs and operate under multiple legal systems. Often, business must be conducted in multiple languages. Geopolitical events can impact business relationships. In addition, the company may receive cash flows and make payments in multiple currencies.",
+      "viClean": "Các nhà quản lý doanh nghiệp hoạt động trên thị trường toàn cầu phải đối mặt với những khó khăn bổ sung khi quản lý mức độ rủi ro của dòng tiền so với các doanh nghiệp chỉ hoạt động trong nước. Họ phải nắm rõ sự khác biệt về môi trường kinh doanh và tập quán, đồng thời hoạt động trong nhiều hệ thống pháp luật. Hoạt động kinh doanh thường phải được tiến hành bằng nhiều ngôn ngữ. Các sự kiện địa chính trị có thể ảnh hưởng đến quan hệ kinh doanh. Ngoài ra, doanh nghiệp có thể nhận dòng tiền và thực hiện thanh toán bằng nhiều loại tiền tệ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Exchange Rates",
+      "vi": "Tỷ giá hối đoái",
+      "enClean": "Exchange Rates",
+      "viClean": "Tỷ giá hối đoái"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The costs to companies are impacted when the prices of the raw materials they use change. Very little coffee is grown in the United States. This means that all of those coffee beans that Starbucks uses in its espresso machines in <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"S\">Seattle</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"N\">New York</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"M\">Miami</span>, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"H\">Houston</span> were bought from suppliers outside of the United States. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"B\">Brazil</span> is the largest coffee-producing country, exporting about one-third of the world’s coffee.<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 6\" data-type=\"footnote-link\">6</a></sup> When a company purchases raw materials from a supplier in another country, the company needs not just money but the money that is used in that country to make the purchase. Thus, the company is concerned about the <span data-type=\"term\" id=\"term-00006\" group-by=\"e\">exchange rate</span>, or the price of the foreign currency.",
+      "vi": "Chi phí của doanh nghiệp chịu ảnh hưởng khi giá nguyên liệu thô mà doanh nghiệp sử dụng thay đổi. Hoa Kỳ chỉ trồng được rất ít cà phê. Điều này có nghĩa là toàn bộ số hạt cà phê Starbucks sử dụng trong các máy pha espresso tại <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"S\">Seattle</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"N\">New York</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"M\">Miami</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"H\">Houston</span> đều được mua từ các nhà cung cấp bên ngoài Hoa Kỳ. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"B\">Brazil</span> là quốc gia sản xuất cà phê lớn nhất, xuất khẩu khoảng một phần ba lượng cà phê trên thế giới.<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 6\" data-type=\"footnote-link\">6</a></sup> Khi mua nguyên liệu thô từ nhà cung cấp ở một quốc gia khác, doanh nghiệp không chỉ cần tiền mà còn cần đồng tiền được sử dụng tại quốc gia đó để thực hiện giao dịch mua hàng. Vì vậy, doanh nghiệp quan tâm đến <span data-type=\"term\" id=\"term-00006\" group-by=\"e\">tỷ giá hối đoái</span>, tức giá của đồng ngoại tệ.",
+      "enClean": "The costs to companies are impacted when the prices of the raw materials they use change. Very little coffee is grown in the United States. This means that all of those coffee beans that Starbucks uses in its espresso machines in Seattle, New York, Miami, and Houston were bought from suppliers outside of the United States. Brazil is the largest coffee-producing country, exporting about one-third of the world’s coffee.6 When a company purchases raw materials from a supplier in another country, the company needs not just money but the money that is used in that country to make the purchase. Thus, the company is concerned about the exchange rate, or the price of the foreign currency.",
+      "viClean": "Chi phí của doanh nghiệp chịu ảnh hưởng khi giá nguyên liệu thô mà doanh nghiệp sử dụng thay đổi. Hoa Kỳ chỉ trồng được rất ít cà phê. Điều này có nghĩa là toàn bộ số hạt cà phê Starbucks sử dụng trong các máy pha espresso tại Seattle, New York, Miami và Houston đều được mua từ các nhà cung cấp bên ngoài Hoa Kỳ. Brazil là quốc gia sản xuất cà phê lớn nhất, xuất khẩu khoảng một phần ba lượng cà phê trên thế giới.6 Khi mua nguyên liệu thô từ nhà cung cấp ở một quốc gia khác, doanh nghiệp không chỉ cần tiền mà còn cần đồng tiền được sử dụng tại quốc gia đó để thực hiện giao dịch mua hàng. Vì vậy, doanh nghiệp quan tâm đến tỷ giá hối đoái, tức giá của đồng ngoại tệ."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/61c8294a19131d035c67330188dd0f85fd088163.vi.webp",
+      "number": "20.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Số real Brazil đổi được một đô la Mỹ<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"#foot-00002\" role=\"doc-noteref\" aria-label=\"Go to 7\" data-type=\"footnote-link\">7</a></sup>",
+      "captionEn": "Brazilian Reals to One US Dollar<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"#foot-00002\" role=\"doc-noteref\" aria-label=\"Go to 7\" data-type=\"footnote-link\">7</a></sup>"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "The currency used in Brazil is called the Brazilian real. <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 20.2\">Figure 20.2</a> shows how many Brazilian reals could be purchased for $1.00 from 2010 through the first quarter of 2021. In March 2021, 5.4377 Brazilian reals could be purchased for $1.00. This will often be written in the form of",
+      "vi": "Đồng tiền được sử dụng ở Brazil gọi là real Brazil. <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 20.2\">Hình 20.2</a> cho biết từ năm 2010 đến hết quý I năm 2021, có thể mua được bao nhiêu real Brazil với 1,00 USD. Vào tháng 3 năm 2021, có thể mua được 5,4377 real Brazil với 1,00 USD. Tỷ giá này thường được viết dưới dạng",
+      "enClean": "The currency used in Brazil is called the Brazilian real. Figure 20.2 shows how many Brazilian reals could be purchased for $1.00 from 2010 through the first quarter of 2021. In March 2021, 5.4377 Brazilian reals could be purchased for $1.00. This will often be written in the form of",
+      "viClean": "Đồng tiền được sử dụng ở Brazil gọi là real Brazil. Hình 20.2 cho biết từ năm 2010 đến hết quý I năm 2021, có thể mua được bao nhiêu real Brazil với 1,00 USD. Vào tháng 3 năm 2021, có thể mua được 5,4377 real Brazil với 1,00 USD. Tỷ giá này thường được viết dưới dạng"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>BRL</mi><mo>&nbsp;</mo><mn>5.4377</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(20.1)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>USD</mtext><mo>&#xA0;</mo><mn>1</mn><mo>=</mo><mtext>BRL</mtext><mo>&#xA0;</mo><mn>5,4377</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(20.1)</div></div>",
+      "enClean": "USD 1 = BRL 5.4377",
+      "viClean": "USD 1 = BRL 5,4377"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "BRL is an abbreviation for Brazilian real, and USD is an abbreviation for the US dollar. This price is known as a currency exchange rate, or the rate at which you can exchange one currency for another currency.",
+      "vi": "BRL là chữ viết tắt của đồng real Brazil, còn USD là chữ viết tắt của đô la Mỹ. Mức giá này được gọi là tỷ giá hối đoái, tức tỷ giá cho biết bạn có thể đổi một đồng tiền này sang một đồng tiền khác với mức nào.",
+      "enClean": "BRL is an abbreviation for Brazilian real, and USD is an abbreviation for the US dollar. This price is known as a currency exchange rate, or the rate at which you can exchange one currency for another currency.",
+      "viClean": "BRL là chữ viết tắt của đồng real Brazil, còn USD là chữ viết tắt của đô la Mỹ. Mức giá này được gọi là tỷ giá hối đoái, tức tỷ giá cho biết bạn có thể đổi một đồng tiền này sang một đồng tiền khác với mức nào."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "If you know the price of $1.00 is 5.4377 Brazilian reals, you can easily find the price of Brazilian reals in US dollars. Simply divide both sides of the equation by 5.4377, or the price of the US dollar:",
+      "vi": "Nếu biết 1,00 USD đổi được 5,4377 real Brazil, bạn có thể dễ dàng tính giá trị của real Brazil tính theo đô la Mỹ. Chỉ cần chia cả hai vế của phương trình cho 5,4377, tức giá trị của đô la Mỹ:",
+      "enClean": "If you know the price of $1.00 is 5.4377 Brazilian reals, you can easily find the price of Brazilian reals in US dollars. Simply divide both sides of the equation by 5.4377, or the price of the US dollar:",
+      "viClean": "Nếu biết 1,00 USD đổi được 5,4377 real Brazil, bạn có thể dễ dàng tính giá trị của real Brazil tính theo đô la Mỹ. Chỉ cần chia cả hai vế của phương trình cho 5,4377, tức giá trị của đô la Mỹ:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>BRL</mi><mo>&nbsp;</mo><mn>5.4377</mn></mtd></mtr><mtr><mtd><mfrac><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow><mrow><mn>5.4377</mn></mrow></mfrac></mtd><mtd><mo>=</mo></mtd><mtd><mfrac><mrow><mi>BRL</mi><mo>&nbsp;</mo><mn>5.4377</mn></mrow><mrow><mn>5.4377</mn></mrow></mfrac></mtd></mtr><mtr><mtd><mi>USD</mi><mo>&nbsp;</mo><mn>0.1839</mn></mtd><mtd><mo>=</mo></mtd><mtd><mi>BRL</mi><mo>&nbsp;</mo><mn>1</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(20.2)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mtext>USD</mtext><mo>&#xA0;</mo><mn>1</mn></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mtext>BRL</mtext><mo>&#xA0;</mo><mn>5,4377</mn></mtd></mtr><mtr><mtd><mfrac><mrow><mtext>USD</mtext><mo>&#xA0;</mo><mn>1</mn></mrow><mrow><mn>5,4377</mn></mrow></mfrac></mtd><mtd><mo>=</mo></mtd><mtd><mfrac><mrow><mtext>BRL</mtext><mo>&#xA0;</mo><mn>5,4377</mn></mrow><mrow><mn>5,4377</mn></mrow></mfrac></mtd></mtr><mtr><mtd><mtext>USD</mtext><mo>&#xA0;</mo><mn>0,1839</mn></mtd><mtd><mo>=</mo></mtd><mtd><mtext>BRL</mtext><mo>&#xA0;</mo><mn>1</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(20.2)</div></div>",
+      "enClean": "USD 1 = BRL 5.4377 ; (USD 1)/5.4377 = (BRL 5.4377)/5.4377 ; USD 0.1839 = BRL 1",
+      "viClean": "USD 1 = BRL 5,4377 ; (USD 1)/5,4377 = (BRL 5,4377)/5,4377 ; USD 0,1839 = BRL 1"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "If you have US dollars and want to purchase Brazilian reals, it will cost you $0.1839 for each Brazilian real you want to buy.",
+      "vi": "Nếu có đô la Mỹ và muốn mua real Brazil, bạn sẽ phải trả 0,1839 USD cho mỗi real Brazil muốn mua.",
+      "enClean": "If you have US dollars and want to purchase Brazilian reals, it will cost you $0.1839 for each Brazilian real you want to buy.",
+      "viClean": "Nếu có đô la Mỹ và muốn mua real Brazil, bạn sẽ phải trả 0,1839 USD cho mỗi real Brazil muốn mua."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The foreign exchange rate changes in response to demand for and supply of the currency. In early 2020, the exchange rate was <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>BRL</mi><mo>&nbsp;</mo><mn>4</mn></mrow></math></span>. In other words, $1 purchased fewer reals in early 2020 than in it did a year later. Because you receive more reals for each dollar in 2021 than you would have a year earlier, the dollar is said to have <span data-type=\"term\" id=\"term-00007\" group-by=\"a\">appreciated</span> relative to the Brazilian real. Likewise, because it takes more Brazilian reals to purchase $1.00, the real is said to have <span data-type=\"term\" id=\"term-00008\" group-by=\"d\">depreciated</span> relative to the US dollar.",
+      "vi": "Tỷ giá hối đoái thay đổi để đáp ứng cầu và cung của đồng tiền. Vào đầu năm 2020, tỷ giá hối đoái là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>BRL</mi><mo>&nbsp;</mo><mn>4</mn></mrow></math></span>. Nói cách khác, vào đầu năm 2020, 1 USD đổi được ít real Brazil hơn so với một năm sau đó. Vì năm 2021, mỗi đô la Mỹ đổi được nhiều real Brazil hơn so với một năm trước, nên đồng đô la được cho là đã <span data-type=\"term\" id=\"term-00007\" group-by=\"a\">tăng giá</span> so với đồng real Brazil. Tương tự, vì cần nhiều real Brazil hơn để đổi lấy 1,00 USD, nên đồng real được cho là đã <span data-type=\"term\" id=\"term-00008\" group-by=\"d\">mất giá</span> so với đô la Mỹ.",
+      "enClean": "The foreign exchange rate changes in response to demand for and supply of the currency. In early 2020, the exchange rate was USD 1=BRL 4. In other words, $1 purchased fewer reals in early 2020 than in it did a year later. Because you receive more reals for each dollar in 2021 than you would have a year earlier, the dollar is said to have appreciated relative to the Brazilian real. Likewise, because it takes more Brazilian reals to purchase $1.00, the real is said to have depreciated relative to the US dollar.",
+      "viClean": "Tỷ giá hối đoái thay đổi để đáp ứng cầu và cung của đồng tiền. Vào đầu năm 2020, tỷ giá hối đoái là USD 1=BRL 4. Nói cách khác, vào đầu năm 2020, 1 USD đổi được ít real Brazil hơn so với một năm sau đó. Vì năm 2021, mỗi đô la Mỹ đổi được nhiều real Brazil hơn so với một năm trước, nên đồng đô la được cho là đã tăng giá so với đồng real Brazil. Tương tự, vì cần nhiều real Brazil hơn để đổi lấy 1,00 USD, nên đồng real được cho là đã mất giá so với đô la Mỹ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Exchange Rate Risks",
+      "vi": "Rủi ro tỷ giá hối đoái",
+      "enClean": "Exchange Rate Risks",
+      "viClean": "Rủi ro tỷ giá hối đoái"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Starbucks, like other firms that are engaged in international business, faces currency exchange rate risk. Changes in exchange rates can impact a business in several ways. These risks are often classified as transaction, translation, or economic risk.",
+      "vi": "Starbucks, cũng như các doanh nghiệp khác tham gia kinh doanh quốc tế, phải đối mặt với rủi ro tỷ giá hối đoái. Những thay đổi về tỷ giá hối đoái có thể ảnh hưởng đến doanh nghiệp theo một số cách. Các rủi ro này thường được phân loại thành rủi ro giao dịch, rủi ro chuyển đổi hoặc rủi ro kinh tế.",
+      "enClean": "Starbucks, like other firms that are engaged in international business, faces currency exchange rate risk. Changes in exchange rates can impact a business in several ways. These risks are often classified as transaction, translation, or economic risk.",
+      "viClean": "Starbucks, cũng như các doanh nghiệp khác tham gia kinh doanh quốc tế, phải đối mặt với rủi ro tỷ giá hối đoái. Những thay đổi về tỷ giá hối đoái có thể ảnh hưởng đến doanh nghiệp theo một số cách. Các rủi ro này thường được phân loại thành rủi ro giao dịch, rủi ro chuyển đổi hoặc rủi ro kinh tế."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Transaction Risk",
+      "vi": "Rủi ro giao dịch",
+      "enClean": "Transaction Risk",
+      "viClean": "Rủi ro giao dịch"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00009\" group-by=\"T\">Transaction risk</span> is the risk that the value of a business’s expected receipts or expenses will change as a result of a change in currency exchange rates. If Starbucks agrees to pay a Brazilian coffee grower seven million Brazilian reals for an order of one million pounds of coffee beans, Starbucks will need to purchase Brazilian reals to pay the bill. How much it will cost Starbucks to purchase these Brazilian reals depends on the exchange rate at the time Starbucks makes the purchase.",
+      "vi": "<span data-type=\"term\" id=\"term-00009\" group-by=\"T\">Rủi ro giao dịch</span> là rủi ro giá trị các khoản thu hoặc chi phí dự kiến của doanh nghiệp sẽ thay đổi do tỷ giá hối đoái biến động. Nếu Starbucks đồng ý trả cho một người trồng cà phê Brazil bảy triệu real Brazil để mua một triệu pao hạt cà phê, Starbucks sẽ cần mua real Brazil để thanh toán hóa đơn. Chi phí để Starbucks mua số real này phụ thuộc vào tỷ giá hối đoái tại thời điểm Starbucks thực hiện giao dịch.",
+      "enClean": "Transaction risk is the risk that the value of a business’s expected receipts or expenses will change as a result of a change in currency exchange rates. If Starbucks agrees to pay a Brazilian coffee grower seven million Brazilian reals for an order of one million pounds of coffee beans, Starbucks will need to purchase Brazilian reals to pay the bill. How much it will cost Starbucks to purchase these Brazilian reals depends on the exchange rate at the time Starbucks makes the purchase.",
+      "viClean": "Rủi ro giao dịch là rủi ro giá trị các khoản thu hoặc chi phí dự kiến của doanh nghiệp sẽ thay đổi do tỷ giá hối đoái biến động. Nếu Starbucks đồng ý trả cho một người trồng cà phê Brazil bảy triệu real Brazil để mua một triệu pao hạt cà phê, Starbucks sẽ cần mua real Brazil để thanh toán hóa đơn. Chi phí để Starbucks mua số real này phụ thuộc vào tỷ giá hối đoái tại thời điểm Starbucks thực hiện giao dịch."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "In March 2021, with an exchange rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>0.1839</mn><mo>=</mo><mi>BRL</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, it would have cost Starbucks <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>0.1839</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>7,000,000</mn><mo>=</mo><mo>$</mo><mn>1,287,300</mn></mrow></math></span> to purchase the reals needed to receive the one million pounds of coffee beans. If, however, Starbucks agreed in March to purchase the coffee beans several months later, in July, Starbucks would not have known then what the exchange rate would be when it came time to complete the transaction. Although Starbucks would have locked in a price of BRL 7,000,000 for one million pounds of coffee beans, it would not have known what the coffee beans would cost the company in terms of US dollars.",
+      "vi": "Vào tháng 3 năm 2021, với tỷ giá hối đoái <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&#xA0;</mo><mn>0,1839</mn><mo>=</mo><mi>BRL</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, Starbucks sẽ phải trả <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>0,1839</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>7.000.000</mn><mo>=</mo><mn>1.287.300</mn><mtext>&#xA0;USD</mtext></mrow></math></span> để mua số real cần thiết cho một triệu pao hạt cà phê. Tuy nhiên, nếu vào tháng 3 Starbucks đồng ý mua hạt cà phê vài tháng sau, vào tháng 7, thì khi đó Starbucks sẽ không biết tỷ giá hối đoái tại thời điểm hoàn tất giao dịch là bao nhiêu. Dù đã chốt mức giá 7.000.000 BRL cho một triệu pao hạt cà phê, Starbucks vẫn không biết số hạt cà phê này sẽ có giá bao nhiêu đô la Mỹ.",
+      "enClean": "In March 2021, with an exchange rate of USD 0.1839=BRL 1, it would have cost Starbucks $0.1839 × 7,000,000=$1,287,300 to purchase the reals needed to receive the one million pounds of coffee beans. If, however, Starbucks agreed in March to purchase the coffee beans several months later, in July, Starbucks would not have known then what the exchange rate would be when it came time to complete the transaction. Although Starbucks would have locked in a price of BRL 7,000,000 for one million pounds of coffee beans, it would not have known what the coffee beans would cost the company in terms of US dollars.",
+      "viClean": "Vào tháng 3 năm 2021, với tỷ giá hối đoái USD 0,1839=BRL 1, Starbucks sẽ phải trả 0,1839 USD × 7.000.000=1.287.300 USD để mua số real cần thiết cho một triệu pao hạt cà phê. Tuy nhiên, nếu vào tháng 3 Starbucks đồng ý mua hạt cà phê vài tháng sau, vào tháng 7, thì khi đó Starbucks sẽ không biết tỷ giá hối đoái tại thời điểm hoàn tất giao dịch là bao nhiêu. Dù đã chốt mức giá 7.000.000 BRL cho một triệu pao hạt cà phê, Starbucks vẫn không biết số hạt cà phê này sẽ có giá bao nhiêu đô la Mỹ."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "If the US dollar appreciated so that it cost less to purchase each Brazilian real in July, Starbucks would find that it was paying less than $1,287,300 for the coffee beans. For example, suppose the dollar appreciated so that the exchange rate was <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>0.1800</mn><mo>=</mo><mi>BRL</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> in July 2021. Then the coffee beans would only cost Starbucks <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>0.1800</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>7,000,000</mn><mo>=</mo><mo>$</mo><mn>1,260,000</mn></mrow></math></span>.",
+      "vi": "Nếu đô la Mỹ lên giá, khiến chi phí mua mỗi real Brazil vào tháng 7 giảm xuống, Starbucks sẽ thấy rằng họ phải trả ít hơn 1.287.300 USD cho số hạt cà phê. Chẳng hạn, giả sử đô la lên giá và tỷ giá hối đoái vào tháng 7 năm 2021 là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&#xA0;</mo><mn>0,1800</mn><mo>=</mo><mi>BRL</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>. Khi đó, số hạt cà phê chỉ có giá <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>0,1800</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>7.000.000</mn><mo>=</mo><mn>1.260.000</mn><mtext>&#xA0;USD</mtext></mrow></math></span> đối với Starbucks.",
+      "enClean": "If the US dollar appreciated so that it cost less to purchase each Brazilian real in July, Starbucks would find that it was paying less than $1,287,300 for the coffee beans. For example, suppose the dollar appreciated so that the exchange rate was USD 0.1800=BRL 1 in July 2021. Then the coffee beans would only cost Starbucks $0.1800 × 7,000,000=$1,260,000.",
+      "viClean": "Nếu đô la Mỹ lên giá, khiến chi phí mua mỗi real Brazil vào tháng 7 giảm xuống, Starbucks sẽ thấy rằng họ phải trả ít hơn 1.287.300 USD cho số hạt cà phê. Chẳng hạn, giả sử đô la lên giá và tỷ giá hối đoái vào tháng 7 năm 2021 là USD 0,1800=BRL 1. Khi đó, số hạt cà phê chỉ có giá 0,1800 USD × 7.000.000=1.260.000 USD đối với Starbucks."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "On the other hand, if the US dollar depreciated and it cost more to purchase each Brazilian real, then Starbucks would find that its dollar cost for the coffee beans was higher than it expected. If the US dollar depreciated (and the Brazilian real appreciated) so that the exchange rate was <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>0.2000</mn><mo>=</mo><mi>BRL</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> in July 2021, then the coffee beans would cost Starbucks <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>0.2000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>7,000,000</mn><mo>=</mo><mo>$</mo><mn>1,400,000</mn></mrow></math></span>. This uncertainty regarding the dollar cost of the coffee beans Starbucks would purchase to make its lattes is an example of transaction risk.",
+      "vi": "Ngược lại, nếu đô la Mỹ mất giá và chi phí mua mỗi real Brazil tăng lên, Starbucks sẽ thấy chi phí tính bằng đô la cho số hạt cà phê cao hơn dự kiến. Nếu đô la Mỹ mất giá (và real Brazil lên giá), khiến tỷ giá hối đoái vào tháng 7 năm 2021 là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&#xA0;</mo><mn>0,2000</mn><mo>=</mo><mi>BRL</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, thì số hạt cà phê sẽ có giá <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>0,2000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>7.000.000</mn><mo>=</mo><mn>1.400.000</mn><mtext>&#xA0;USD</mtext></mrow></math></span> đối với Starbucks. Sự không chắc chắn về chi phí tính bằng đô la của số hạt cà phê Starbucks sẽ mua để pha cà phê latte là một ví dụ về rủi ro giao dịch.",
+      "enClean": "On the other hand, if the US dollar depreciated and it cost more to purchase each Brazilian real, then Starbucks would find that its dollar cost for the coffee beans was higher than it expected. If the US dollar depreciated (and the Brazilian real appreciated) so that the exchange rate was USD 0.2000=BRL 1 in July 2021, then the coffee beans would cost Starbucks $0.2000 × 7,000,000=$1,400,000. This uncertainty regarding the dollar cost of the coffee beans Starbucks would purchase to make its lattes is an example of transaction risk.",
+      "viClean": "Ngược lại, nếu đô la Mỹ mất giá và chi phí mua mỗi real Brazil tăng lên, Starbucks sẽ thấy chi phí tính bằng đô la cho số hạt cà phê cao hơn dự kiến. Nếu đô la Mỹ mất giá (và real Brazil lên giá), khiến tỷ giá hối đoái vào tháng 7 năm 2021 là USD 0,2000=BRL 1, thì số hạt cà phê sẽ có giá 0,2000 USD × 7.000.000=1.400.000 USD đối với Starbucks. Sự không chắc chắn về chi phí tính bằng đô la của số hạt cà phê Starbucks sẽ mua để pha cà phê latte là một ví dụ về rủi ro giao dịch."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "A global company such as Starbucks has transaction risk not only because it is purchasing raw materials in foreign countries but also because it is selling its product—and thus collecting revenue—in foreign countries. Customers in Japan, for example, spend Japanese yen when they purchase a Starbucks cappuccino, coffee mug, or bag of coffee beans. Starbucks must then convert these Japanese yen to US dollars to pay the expenses that it incurs in the United States to produce and distribute these products.",
+      "vi": "Một công ty toàn cầu như Starbucks đối mặt với rủi ro giao dịch không chỉ vì mua nguyên liệu thô ở nước ngoài mà còn vì bán sản phẩm và do đó thu doanh thu ở nước ngoài. Chẳng hạn, khách hàng tại Nhật Bản chi tiêu bằng yên Nhật khi mua cà phê cappuccino, cốc cà phê hoặc túi hạt cà phê của Starbucks. Sau đó, Starbucks phải đổi số yên Nhật này sang đô la Mỹ để thanh toán các chi phí phát sinh tại Hoa Kỳ nhằm sản xuất và phân phối những sản phẩm đó.",
+      "enClean": "A global company such as Starbucks has transaction risk not only because it is purchasing raw materials in foreign countries but also because it is selling its product—and thus collecting revenue—in foreign countries. Customers in Japan, for example, spend Japanese yen when they purchase a Starbucks cappuccino, coffee mug, or bag of coffee beans. Starbucks must then convert these Japanese yen to US dollars to pay the expenses that it incurs in the United States to produce and distribute these products.",
+      "viClean": "Một công ty toàn cầu như Starbucks đối mặt với rủi ro giao dịch không chỉ vì mua nguyên liệu thô ở nước ngoài mà còn vì bán sản phẩm và do đó thu doanh thu ở nước ngoài. Chẳng hạn, khách hàng tại Nhật Bản chi tiêu bằng yên Nhật khi mua cà phê cappuccino, cốc cà phê hoặc túi hạt cà phê của Starbucks. Sau đó, Starbucks phải đổi số yên Nhật này sang đô la Mỹ để thanh toán các chi phí phát sinh tại Hoa Kỳ nhằm sản xuất và phân phối những sản phẩm đó."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "The Japanese yen–US dollar foreign exchange rates from 2011 through the first quarter of 2021 are shown in <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 20.3\">Figure 20.3</a>. In 2012, $1.00 could be purchased with fewer than 80 Japanese yen. In 2015, it took over 120 yen to purchase $1.00.",
+      "vi": "Tỷ giá hối đoái giữa yên Nhật và đô la Mỹ từ năm 2011 đến hết quý I năm 2021 được thể hiện trong <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 20.3\">Hình 20.3</a>. Năm 2012, có thể mua 1,00 USD với chưa đến 80 yên Nhật. Đến năm 2015, cần hơn 120 yên để mua 1,00 USD.",
+      "enClean": "The Japanese yen–US dollar foreign exchange rates from 2011 through the first quarter of 2021 are shown in Figure 20.3. In 2012, $1.00 could be purchased with fewer than 80 Japanese yen. In 2015, it took over 120 yen to purchase $1.00.",
+      "viClean": "Tỷ giá hối đoái giữa yên Nhật và đô la Mỹ từ năm 2011 đến hết quý I năm 2021 được thể hiện trong Hình 20.3. Năm 2012, có thể mua 1,00 USD với chưa đến 80 yên Nhật. Đến năm 2015, cần hơn 120 yên để mua 1,00 USD."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/9d7324440951dd95963869c40a2d39802ab688e1.vi.webp",
+      "number": "20.3",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Yên Nhật đổi được một đô la Mỹ<sup id=\"footnote-ref3\" data-type=\"footnote-number\"><a href=\"#foot-00003\" role=\"doc-noteref\" aria-label=\"Go to 8\" data-type=\"footnote-link\">8</a></sup>",
+      "captionEn": "Japanese Yen to One US Dollar<sup id=\"footnote-ref3\" data-type=\"footnote-number\"><a href=\"#foot-00003\" role=\"doc-noteref\" aria-label=\"Go to 8\" data-type=\"footnote-link\">8</a></sup>"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "If a company is receiving yen from customers and paying expenses in dollars, the company is harmed when the yen depreciates relative to the dollar, meaning that the yen the company receives from its customers can be exchanged for fewer dollars. Conversely, when the yen appreciates, it takes fewer yen to purchase each dollar; this appreciation of the yen benefits companies with revenues in yen and expenses in dollars.",
+      "vi": "Nếu một công ty thu yên từ khách hàng nhưng thanh toán chi phí bằng đô la, công ty sẽ chịu thiệt khi yên mất giá so với đô la, nghĩa là số yên công ty nhận từ khách hàng đổi được ít đô la hơn. Ngược lại, khi yên lên giá, cần ít yên hơn để mua mỗi đô la; yên lên giá có lợi cho các công ty có doanh thu bằng yên và chi phí bằng đô la.",
+      "enClean": "If a company is receiving yen from customers and paying expenses in dollars, the company is harmed when the yen depreciates relative to the dollar, meaning that the yen the company receives from its customers can be exchanged for fewer dollars. Conversely, when the yen appreciates, it takes fewer yen to purchase each dollar; this appreciation of the yen benefits companies with revenues in yen and expenses in dollars.",
+      "viClean": "Nếu một công ty thu yên từ khách hàng nhưng thanh toán chi phí bằng đô la, công ty sẽ chịu thiệt khi yên mất giá so với đô la, nghĩa là số yên công ty nhận từ khách hàng đổi được ít đô la hơn. Ngược lại, khi yên lên giá, cần ít yên hơn để mua mỗi đô la; yên lên giá có lợi cho các công ty có doanh thu bằng yên và chi phí bằng đô la."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Dự báo doanh số bằng đô la Mỹ",
+      "subtitleEn": "Projecting Sales in US Dollars",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section><div data-type=\"problem\" id=\"prob-00001\"><p class=\"vn\" id=\"para-00017\">Các nhà quản lý của một công ty dự đoán rằng tỷ giá hối đoái giữa yên Nhật và đô la Mỹ vào năm tới sẽ là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&#xA0;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>. Nếu công ty cho rằng doanh số năm tới sẽ đạt 50 triệu yên, họ sẽ dự báo doanh số này có giá trị bao nhiêu đô la? Điều gì xảy ra nếu tỷ giá hối đoái thực tế trong năm tới là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&#xA0;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>?</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"vn\" id=\"para-00018\"><strong>Lời giải:</strong></p> <p class=\"vn\" id=\"para-00019\">Tỷ giá hối đoái <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&#xA0;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span> hàm ý rằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>JPY</mi><mo>&#xA0;</mo><mn>1</mn></mpadded><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>0,0100</mn></mrow></math></span>. Nếu công ty dự kiến doanh thu đạt 50.000.000 JPY, thì doanh thu đó được kỳ vọng có giá trị 500.000 USD. Nếu tỷ giá hối đoái thực tế là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&#xA0;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, thì tương đương với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&#xA0;</mo><mn>1</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>0,0083</mn></mrow></math></span>. Với tỷ giá hối đoái này, doanh thu 50.000.000 JPY sẽ tương đương 415.000 USD. Công ty sẽ thu về ít hơn 85.000 USD từ doanh thu tại Nhật Bản so với dự kiến, ngay cả khi công ty đạt mục tiêu về số lượng sản phẩm bán ra.</p> </section> </details> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section><div data-type=\"problem\" id=\"prob-00001\"><p class=\"eng\" id=\"para-00017\">The managers of a firm think that the exchange rate of Japanese yen to US dollars will be <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> next year. If the company thinks that it will have sales of 50 million yen next year, how much will it project these sales will be worth in dollars? What happens if the actual exchange rate over the next year is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>?</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng\" id=\"para-00018\"><strong>Solution:</strong></p> <p class=\"eng\" id=\"para-00019\">An exchange rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> implies that <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn></mpadded><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0.0100</mn></mrow></math></span>. If the company expects to have sales of JPY 50,000,000, it is expecting sales to be worth USD 500,000. If the exchange rate is really <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, this is the same as <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0.0083</mn></mrow></math></span>. With this exchange rate, JPY 50,000,000 in sales would be equivalent to USD 415,000. The company would receive $85,000 less from these sales in Japan than it was expecting, even if it met its goals as far as the number of units of items sold.</p> </section> </details> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section><div data-type=\"problem\" id=\"prob-00001\"><p class=\"eng sub-en\" id=\"para-00017\">The managers of a firm think that the exchange rate of Japanese yen to US dollars will be <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> next year. If the company thinks that it will have sales of 50 million yen next year, how much will it project these sales will be worth in dollars? What happens if the actual exchange rate over the next year is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>?</p><p class=\"vn sub-vi\" id=\"para-00017\">Các nhà quản lý của một công ty dự đoán rằng tỷ giá hối đoái giữa yên Nhật và đô la Mỹ vào năm tới sẽ là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>. Nếu công ty cho rằng doanh số năm tới sẽ đạt 50 triệu yên, họ sẽ dự báo doanh số này có giá trị bao nhiêu đô la? Điều gì xảy ra nếu tỷ giá hối đoái thực tế trong năm tới là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>?</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"><p class=\"eng sub-en\" id=\"para-00018\"><strong>Solution:</strong></p><p class=\"vn sub-vi\" id=\"para-00018\"><strong>Lời giải:</strong></p> <p class=\"eng sub-en\" id=\"para-00019\">An exchange rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> implies that <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn></mpadded><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0.0100</mn></mrow></math></span>. If the company expects to have sales of JPY 50,000,000, it is expecting sales to be worth USD 500,000. If the exchange rate is really <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, this is the same as <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0.0083</mn></mrow></math></span>. With this exchange rate, JPY 50,000,000 in sales would be equivalent to USD 415,000. The company would receive $85,000 less from these sales in Japan than it was expecting, even if it met its goals as far as the number of units of items sold.</p><p class=\"vn sub-vi\" id=\"para-00019\">Tỷ giá hối đoái <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> hàm ý rằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn></mpadded><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0,0100</mn></mrow></math></span>. Nếu công ty dự kiến doanh thu đạt 50.000.000 JPY, thì doanh thu đó được kỳ vọng có giá trị 500.000 USD. Nếu tỷ giá hối đoái thực tế là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, thì tương đương với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0,0083</mn></mrow></math></span>. Với tỷ giá hối đoái này, doanh thu 50.000.000 JPY sẽ tương đương 415.000 USD. Công ty sẽ thu về ít hơn 85.000 USD từ doanh thu tại Nhật Bản so với dự kiến, ngay cả khi công ty đạt mục tiêu về số lượng sản phẩm bán ra.</p> </section> </details> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The managers of a firm think that the exchange rate of Japanese yen to US dollars will be <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> next year. If the company thinks that it will have sales of 50 million yen next year, how much will it project these sales will be worth in dollars? What happens if the actual exchange rate over the next year is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>?",
+          "vi": "Các nhà quản lý của một công ty dự đoán rằng tỷ giá hối đoái giữa yên Nhật và đô la Mỹ vào năm tới sẽ là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>. Nếu công ty cho rằng doanh số năm tới sẽ đạt 50 triệu yên, họ sẽ dự báo doanh số này có giá trị bao nhiêu đô la? Điều gì xảy ra nếu tỷ giá hối đoái thực tế trong năm tới là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>?",
+          "enClean": "The managers of a firm think that the exchange rate of Japanese yen to US dollars will be JPY 100=USD 1 next year. If the company thinks that it will have sales of 50 million yen next year, how much will it project these sales will be worth in dollars? What happens if the actual exchange rate over the next year is JPY 120=USD 1?",
+          "viClean": "Các nhà quản lý của một công ty dự đoán rằng tỷ giá hối đoái giữa yên Nhật và đô la Mỹ vào năm tới sẽ là JPY 100=USD 1. Nếu công ty cho rằng doanh số năm tới sẽ đạt 50 triệu yên, họ sẽ dự báo doanh số này có giá trị bao nhiêu đô la? Điều gì xảy ra nếu tỷ giá hối đoái thực tế trong năm tới là JPY 120=USD 1?"
+        },
+        {
+          "en": "<strong>Solution:</strong>",
+          "vi": "<strong>Lời giải:</strong>",
+          "enClean": "Solution:",
+          "viClean": "Lời giải:"
+        },
+        {
+          "en": "An exchange rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> implies that <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn></mpadded><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0.0100</mn></mrow></math></span>. If the company expects to have sales of JPY 50,000,000, it is expecting sales to be worth USD 500,000. If the exchange rate is really <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, this is the same as <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0.0083</mn></mrow></math></span>. With this exchange rate, JPY 50,000,000 in sales would be equivalent to USD 415,000. The company would receive $85,000 less from these sales in Japan than it was expecting, even if it met its goals as far as the number of units of items sold.",
+          "vi": "Tỷ giá hối đoái <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>100</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> hàm ý rằng <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn></mpadded><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0,0100</mn></mrow></math></span>. Nếu công ty dự kiến doanh thu đạt 50.000.000 JPY, thì doanh thu đó được kỳ vọng có giá trị 500.000 USD. Nếu tỷ giá hối đoái thực tế là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>120</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, thì tương đương với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>JPY</mi><mo>&nbsp;</mo><mn>1</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>0,0083</mn></mrow></math></span>. Với tỷ giá hối đoái này, doanh thu 50.000.000 JPY sẽ tương đương 415.000 USD. Công ty sẽ thu về ít hơn 85.000 USD từ doanh thu tại Nhật Bản so với dự kiến, ngay cả khi công ty đạt mục tiêu về số lượng sản phẩm bán ra.",
+          "enClean": "An exchange rate of JPY 100=USD 1 implies that JPY 1=USD 0.0100. If the company expects to have sales of JPY 50,000,000, it is expecting sales to be worth USD 500,000. If the exchange rate is really JPY 120=USD 1, this is the same as JPY 1=USD 0.0083. With this exchange rate, JPY 50,000,000 in sales would be equivalent to USD 415,000. The company would receive $85,000 less from these sales in Japan than it was expecting, even if it met its goals as far as the number of units of items sold.",
+          "viClean": "Tỷ giá hối đoái JPY 100=USD 1 hàm ý rằng JPY 1=USD 0,0100. Nếu công ty dự kiến doanh thu đạt 50.000.000 JPY, thì doanh thu đó được kỳ vọng có giá trị 500.000 USD. Nếu tỷ giá hối đoái thực tế là JPY 120=USD 1, thì tương đương với JPY 1=USD 0,0083. Với tỷ giá hối đoái này, doanh thu 50.000.000 JPY sẽ tương đương 415.000 USD. Công ty sẽ thu về ít hơn 85.000 USD từ doanh thu tại Nhật Bản so với dự kiến, ngay cả khi công ty đạt mục tiêu về số lượng sản phẩm bán ra."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Translation Risk",
+      "vi": "Rủi ro chuyển đổi báo cáo tài chính",
+      "enClean": "Translation Risk",
+      "viClean": "Rủi ro chuyển đổi báo cáo tài chính"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "In addition to the transaction risk, if Starbucks holds assets in a foreign country, it faces <span data-type=\"term\" id=\"term-00010\" group-by=\"t\">translation risk</span>. Translation risk is an accounting risk. Starbucks might purchase a coffee plantation in <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"C\">Costa Rica</span> for 120 million Costa Rican colones. This land is an asset for Starbucks, and as such, the value of it should appear on the company’s balance sheet.",
+      "vi": "Ngoài rủi ro giao dịch, nếu Starbucks nắm giữ tài sản ở nước ngoài, công ty còn đối mặt với <span data-type=\"term\" id=\"term-00010\" group-by=\"t\">rủi ro chuyển đổi báo cáo tài chính</span>. Đây là rủi ro kế toán. Starbucks có thể mua một đồn điền cà phê ở <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"C\">Costa Rica</span> với giá 120 triệu colón Costa Rica. Khu đất này là tài sản của Starbucks, do đó giá trị của nó cần được ghi nhận trên bảng cân đối kế toán của công ty.",
+      "enClean": "In addition to the transaction risk, if Starbucks holds assets in a foreign country, it faces translation risk. Translation risk is an accounting risk. Starbucks might purchase a coffee plantation in Costa Rica for 120 million Costa Rican colones. This land is an asset for Starbucks, and as such, the value of it should appear on the company’s balance sheet.",
+      "viClean": "Ngoài rủi ro giao dịch, nếu Starbucks nắm giữ tài sản ở nước ngoài, công ty còn đối mặt với rủi ro chuyển đổi báo cáo tài chính. Đây là rủi ro kế toán. Starbucks có thể mua một đồn điền cà phê ở Costa Rica với giá 120 triệu colón Costa Rica. Khu đất này là tài sản của Starbucks, do đó giá trị của nó cần được ghi nhận trên bảng cân đối kế toán của công ty."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "The balance sheet for Starbucks is created using US dollar values. Thus, the value of the coffee plantation has to be translated to dollars. Because exchange rates are volatile, the dollar value of the asset will vary depending on the day on which the translation takes place. If the exchange rate is 500 colones to the dollar, then this coffee plantation is an asset with a value of $240,000. If the Costa Rican colón depreciates to 600 colones to the dollar, then the asset has a value of only $200,000 when translated using this exchange rate.",
+      "vi": "Bảng cân đối kế toán của Starbucks được lập bằng các giá trị tính theo đô la Mỹ. Vì vậy, giá trị của đồn điền cà phê phải được quy đổi sang đô la. Do tỷ giá hối đoái biến động, giá trị tài sản tính bằng đô la sẽ thay đổi tùy theo ngày thực hiện việc quy đổi. Nếu tỷ giá hối đoái là 500 colón đổi được một đô la, thì đồn điền cà phê này là tài sản có giá trị 240.000 USD. Nếu đồng colón Costa Rica mất giá xuống mức 600 colón đổi được một đô la, thì khi quy đổi theo tỷ giá này, tài sản chỉ còn giá trị 200.000 USD.",
+      "enClean": "The balance sheet for Starbucks is created using US dollar values. Thus, the value of the coffee plantation has to be translated to dollars. Because exchange rates are volatile, the dollar value of the asset will vary depending on the day on which the translation takes place. If the exchange rate is 500 colones to the dollar, then this coffee plantation is an asset with a value of $240,000. If the Costa Rican colón depreciates to 600 colones to the dollar, then the asset has a value of only $200,000 when translated using this exchange rate.",
+      "viClean": "Bảng cân đối kế toán của Starbucks được lập bằng các giá trị tính theo đô la Mỹ. Vì vậy, giá trị của đồn điền cà phê phải được quy đổi sang đô la. Do tỷ giá hối đoái biến động, giá trị tài sản tính bằng đô la sẽ thay đổi tùy theo ngày thực hiện việc quy đổi. Nếu tỷ giá hối đoái là 500 colón đổi được một đô la, thì đồn điền cà phê này là tài sản có giá trị 240.000 USD. Nếu đồng colón Costa Rica mất giá xuống mức 600 colón đổi được một đô la, thì khi quy đổi theo tỷ giá này, tài sản chỉ còn giá trị 200.000 USD."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "Although it is the same piece of land with the same productive capacity, the value of the asset, as reported on the balance sheet, falls as the Costa Rican colón depreciates. This decrease in the value of the company’s assets must be offset by a decrease in the stockholders’ equity for the balance sheet to balance. The loss is due simply to changes in exchange rates and not the underlying profitability of the company.",
+      "vi": "Dù đây vẫn là cùng một mảnh đất với năng lực sản xuất không đổi, giá trị tài sản được báo cáo trên bảng cân đối kế toán giảm khi đồng colón Costa Rica mất giá. Để bảng cân đối kế toán cân bằng, mức giảm giá trị tài sản của công ty phải được bù trừ bằng mức giảm vốn chủ sở hữu của cổ đông. Khoản lỗ này chỉ đơn thuần phát sinh do thay đổi tỷ giá hối đoái, chứ không phải do khả năng sinh lời cơ bản của công ty.",
+      "enClean": "Although it is the same piece of land with the same productive capacity, the value of the asset, as reported on the balance sheet, falls as the Costa Rican colón depreciates. This decrease in the value of the company’s assets must be offset by a decrease in the stockholders’ equity for the balance sheet to balance. The loss is due simply to changes in exchange rates and not the underlying profitability of the company.",
+      "viClean": "Dù đây vẫn là cùng một mảnh đất với năng lực sản xuất không đổi, giá trị tài sản được báo cáo trên bảng cân đối kế toán giảm khi đồng colón Costa Rica mất giá. Để bảng cân đối kế toán cân bằng, mức giảm giá trị tài sản của công ty phải được bù trừ bằng mức giảm vốn chủ sở hữu của cổ đông. Khoản lỗ này chỉ đơn thuần phát sinh do thay đổi tỷ giá hối đoái, chứ không phải do khả năng sinh lời cơ bản của công ty."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Economic Risk",
+      "vi": "Rủi ro kinh tế",
+      "enClean": "Economic Risk",
+      "viClean": "Rủi ro kinh tế"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00012\" group-by=\"E\">Economic risk</span> is the risk that a change in exchange rates will impact a business’s number of customers or its sales. Even a company that is not involved in international transactions can face this type of risk. Consider a company located in Mississippi that makes shirts using 100% US-grown cotton. All of the shirts are made in the United States and sold to retail outlets in the United States. Thus, all of the company’s expenses and revenues are in US dollars, and the company holds no assets outside of the United States.",
+      "vi": "<span data-type=\"term\" id=\"term-00012\" group-by=\"E\">Rủi ro kinh tế</span> là rủi ro mà những thay đổi về tỷ giá hối đoái sẽ ảnh hưởng đến số lượng khách hàng hoặc doanh thu của doanh nghiệp. Ngay cả một công ty không tham gia các giao dịch quốc tế cũng có thể đối mặt với loại rủi ro này. Hãy xem xét một công ty ở Mississippi sản xuất áo sơ mi bằng 100% bông trồng tại Hoa Kỳ. Tất cả áo sơ mi đều được sản xuất tại Hoa Kỳ và bán cho các cửa hàng bán lẻ ở Hoa Kỳ. Do đó, toàn bộ chi phí và doanh thu của công ty đều tính bằng đô la Mỹ, và công ty không nắm giữ tài sản nào bên ngoài Hoa Kỳ.",
+      "enClean": "Economic risk is the risk that a change in exchange rates will impact a business’s number of customers or its sales. Even a company that is not involved in international transactions can face this type of risk. Consider a company located in Mississippi that makes shirts using 100% US-grown cotton. All of the shirts are made in the United States and sold to retail outlets in the United States. Thus, all of the company’s expenses and revenues are in US dollars, and the company holds no assets outside of the United States.",
+      "viClean": "Rủi ro kinh tế là rủi ro mà những thay đổi về tỷ giá hối đoái sẽ ảnh hưởng đến số lượng khách hàng hoặc doanh thu của doanh nghiệp. Ngay cả một công ty không tham gia các giao dịch quốc tế cũng có thể đối mặt với loại rủi ro này. Hãy xem xét một công ty ở Mississippi sản xuất áo sơ mi bằng 100% bông trồng tại Hoa Kỳ. Tất cả áo sơ mi đều được sản xuất tại Hoa Kỳ và bán cho các cửa hàng bán lẻ ở Hoa Kỳ. Do đó, toàn bộ chi phí và doanh thu của công ty đều tính bằng đô la Mỹ, và công ty không nắm giữ tài sản nào bên ngoài Hoa Kỳ."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Although this firm has no financial transactions involving international currency, it can be impacted by changes in exchange rates. Suppose the US dollar strengthens relative to the Vietnamese dong. This will allow US retail outlets to purchase more Vietnamese dong, and thus more shirts from Vietnamese suppliers, for the same amount of US dollars. Because of this, the retail outlets experience a drop in the cost of procuring the Vietnamese shirts relative to the shirts produced by the firm in Mississippi. The Mississippi company will lose some of its customers to these <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"V\">Vietnamese producers</span> simply because of a change in the exchange rate.",
+      "vi": "Mặc dù doanh nghiệp này không có giao dịch tài chính bằng ngoại tệ, những thay đổi về tỷ giá hối đoái vẫn có thể ảnh hưởng đến doanh nghiệp. Giả sử đồng đô la Mỹ tăng giá so với đồng Việt Nam. Khi đó, các cửa hàng bán lẻ ở Hoa Kỳ có thể mua được nhiều đồng Việt Nam hơn, và do đó mua được nhiều áo sơ mi hơn từ các nhà cung cấp Việt Nam với cùng một lượng đô la Mỹ. Vì vậy, chi phí mua áo sơ mi Việt Nam của các cửa hàng bán lẻ giảm so với chi phí mua áo sơ mi do doanh nghiệp ở Mississippi sản xuất. Công ty ở Mississippi sẽ mất một số khách hàng vào tay các <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"V\">nhà sản xuất Việt Nam</span> chỉ vì tỷ giá hối đoái thay đổi.",
+      "enClean": "Although this firm has no financial transactions involving international currency, it can be impacted by changes in exchange rates. Suppose the US dollar strengthens relative to the Vietnamese dong. This will allow US retail outlets to purchase more Vietnamese dong, and thus more shirts from Vietnamese suppliers, for the same amount of US dollars. Because of this, the retail outlets experience a drop in the cost of procuring the Vietnamese shirts relative to the shirts produced by the firm in Mississippi. The Mississippi company will lose some of its customers to these Vietnamese producers simply because of a change in the exchange rate.",
+      "viClean": "Mặc dù doanh nghiệp này không có giao dịch tài chính bằng ngoại tệ, những thay đổi về tỷ giá hối đoái vẫn có thể ảnh hưởng đến doanh nghiệp. Giả sử đồng đô la Mỹ tăng giá so với đồng Việt Nam. Khi đó, các cửa hàng bán lẻ ở Hoa Kỳ có thể mua được nhiều đồng Việt Nam hơn, và do đó mua được nhiều áo sơ mi hơn từ các nhà cung cấp Việt Nam với cùng một lượng đô la Mỹ. Vì vậy, chi phí mua áo sơ mi Việt Nam của các cửa hàng bán lẻ giảm so với chi phí mua áo sơ mi do doanh nghiệp ở Mississippi sản xuất. Công ty ở Mississippi sẽ mất một số khách hàng vào tay các nhà sản xuất Việt Nam chỉ vì tỷ giá hối đoái thay đổi."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Hedging",
+      "vi": "Phòng ngừa rủi ro",
+      "enClean": "Hedging",
+      "viClean": "Phòng ngừa rủi ro"
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "Just as companies may practice hedging techniques to reduce their commodity risk exposure, they may choose to hedge to reduce their currency risk exposure. The types of futures contracts that we discussed earlier in this chapter exist for currencies as well as for commodities. A company that knows that it will need <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"K\">Korean</span> won later this year to purchase raw materials from a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"S\">South Korean</span> supplier, for example, can purchase a futures contract for Korean won.",
+      "vi": "Cũng như doanh nghiệp có thể áp dụng các kỹ thuật phòng ngừa rủi ro để giảm mức độ chịu rủi ro hàng hóa, doanh nghiệp có thể lựa chọn phòng ngừa rủi ro để giảm mức độ chịu rủi ro tiền tệ. Các loại hợp đồng tương lai được thảo luận trước đó trong chương này cũng tồn tại đối với tiền tệ, tương tự như đối với hàng hóa. Chẳng hạn, một công ty biết rằng cuối năm nay mình sẽ cần đồng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"K\">won Hàn Quốc</span> để mua nguyên vật liệu từ một nhà cung cấp ở <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"S\">Hàn Quốc</span> có thể mua hợp đồng tương lai đồng won Hàn Quốc.",
+      "enClean": "Just as companies may practice hedging techniques to reduce their commodity risk exposure, they may choose to hedge to reduce their currency risk exposure. The types of futures contracts that we discussed earlier in this chapter exist for currencies as well as for commodities. A company that knows that it will need Korean won later this year to purchase raw materials from a South Korean supplier, for example, can purchase a futures contract for Korean won.",
+      "viClean": "Cũng như doanh nghiệp có thể áp dụng các kỹ thuật phòng ngừa rủi ro để giảm mức độ chịu rủi ro hàng hóa, doanh nghiệp có thể lựa chọn phòng ngừa rủi ro để giảm mức độ chịu rủi ro tiền tệ. Các loại hợp đồng tương lai được thảo luận trước đó trong chương này cũng tồn tại đối với tiền tệ, tương tự như đối với hàng hóa. Chẳng hạn, một công ty biết rằng cuối năm nay mình sẽ cần đồng won Hàn Quốc để mua nguyên vật liệu từ một nhà cung cấp ở Hàn Quốc có thể mua hợp đồng tương lai đồng won Hàn Quốc."
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "While futures contracts allow companies to lock in prices today for a future commitment, these contracts are not flexible enough to meet the risk management needs of all companies. Futures contracts are standardized contracts. This means that the contracts have set sizes and maturity dates. Futures contracts for Korean won, for example, have a contract size of 125 million won. A company that needs 200 million won later this year would need to either purchase one futures contract, hedging only a portion of its needs, or purchase two futures contracts, hedging more than it needs. Either way, the company has remaining currency risk.",
+      "vi": "Mặc dù hợp đồng tương lai cho phép doanh nghiệp chốt giá hôm nay cho một nghĩa vụ trong tương lai, các hợp đồng này không đủ linh hoạt để đáp ứng nhu cầu quản trị rủi ro của mọi doanh nghiệp. Hợp đồng tương lai là các hợp đồng được tiêu chuẩn hóa. Điều này có nghĩa là hợp đồng có quy mô và ngày đáo hạn cố định. Chẳng hạn, hợp đồng tương lai đồng won Hàn Quốc có quy mô 125 triệu won. Một công ty cần 200 triệu won vào cuối năm nay sẽ phải mua một hợp đồng tương lai, qua đó chỉ phòng ngừa một phần nhu cầu, hoặc mua hai hợp đồng tương lai, qua đó phòng ngừa nhiều hơn mức cần thiết. Dù chọn cách nào, công ty vẫn còn rủi ro tiền tệ.",
+      "enClean": "While futures contracts allow companies to lock in prices today for a future commitment, these contracts are not flexible enough to meet the risk management needs of all companies. Futures contracts are standardized contracts. This means that the contracts have set sizes and maturity dates. Futures contracts for Korean won, for example, have a contract size of 125 million won. A company that needs 200 million won later this year would need to either purchase one futures contract, hedging only a portion of its needs, or purchase two futures contracts, hedging more than it needs. Either way, the company has remaining currency risk.",
+      "viClean": "Mặc dù hợp đồng tương lai cho phép doanh nghiệp chốt giá hôm nay cho một nghĩa vụ trong tương lai, các hợp đồng này không đủ linh hoạt để đáp ứng nhu cầu quản trị rủi ro của mọi doanh nghiệp. Hợp đồng tương lai là các hợp đồng được tiêu chuẩn hóa. Điều này có nghĩa là hợp đồng có quy mô và ngày đáo hạn cố định. Chẳng hạn, hợp đồng tương lai đồng won Hàn Quốc có quy mô 125 triệu won. Một công ty cần 200 triệu won vào cuối năm nay sẽ phải mua một hợp đồng tương lai, qua đó chỉ phòng ngừa một phần nhu cầu, hoặc mua hai hợp đồng tương lai, qua đó phòng ngừa nhiều hơn mức cần thiết. Dù chọn cách nào, công ty vẫn còn rủi ro tiền tệ."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "In this next section, we will explore some additional hedging techniques.",
+      "vi": "Trong mục tiếp theo, chúng ta sẽ tìm hiểu thêm một số kỹ thuật phòng ngừa rủi ro.",
+      "enClean": "In this next section, we will explore some additional hedging techniques.",
+      "viClean": "Trong mục tiếp theo, chúng ta sẽ tìm hiểu thêm một số kỹ thuật phòng ngừa rủi ro."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Forward Contracts",
+      "vi": "Hợp đồng kỳ hạn",
+      "enClean": "Forward Contracts",
+      "viClean": "Hợp đồng kỳ hạn"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "Suppose a company needs access to 200 million Korean won on March 1. In addition to a specified contract size, currency futures contracts have specified days on which the contracts are settled. For most currency futures contracts, this occurs on the third Wednesday of the month. If the company needed 125 million Korean won (the basic contract size) on the third Wednesday of March (the standard settlement date), the futures contract could be useful. Because the company needs a different number of Korean won on a different date from those specified in the standard contract, the futures contract is not going to meet the specific risk management needs of the company.",
+      "vi": "Giả sử một công ty cần có 200 triệu won Hàn Quốc vào ngày 1 tháng 3. Ngoài quy mô hợp đồng được quy định, hợp đồng tương lai tiền tệ còn quy định những ngày thanh toán hợp đồng. Với hầu hết các hợp đồng tương lai tiền tệ, ngày thanh toán là thứ Tư thứ ba của tháng. Nếu công ty cần 125 triệu won Hàn Quốc (quy mô hợp đồng cơ bản) vào thứ Tư thứ ba của tháng 3 (ngày thanh toán tiêu chuẩn), hợp đồng tương lai có thể hữu ích. Tuy nhiên, vì công ty cần một lượng won Hàn Quốc khác vào một ngày khác với những gì hợp đồng tiêu chuẩn quy định, hợp đồng tương lai sẽ không đáp ứng được nhu cầu quản trị rủi ro cụ thể của công ty.",
+      "enClean": "Suppose a company needs access to 200 million Korean won on March 1. In addition to a specified contract size, currency futures contracts have specified days on which the contracts are settled. For most currency futures contracts, this occurs on the third Wednesday of the month. If the company needed 125 million Korean won (the basic contract size) on the third Wednesday of March (the standard settlement date), the futures contract could be useful. Because the company needs a different number of Korean won on a different date from those specified in the standard contract, the futures contract is not going to meet the specific risk management needs of the company.",
+      "viClean": "Giả sử một công ty cần có 200 triệu won Hàn Quốc vào ngày 1 tháng 3. Ngoài quy mô hợp đồng được quy định, hợp đồng tương lai tiền tệ còn quy định những ngày thanh toán hợp đồng. Với hầu hết các hợp đồng tương lai tiền tệ, ngày thanh toán là thứ Tư thứ ba của tháng. Nếu công ty cần 125 triệu won Hàn Quốc (quy mô hợp đồng cơ bản) vào thứ Tư thứ ba của tháng 3 (ngày thanh toán tiêu chuẩn), hợp đồng tương lai có thể hữu ích. Tuy nhiên, vì công ty cần một lượng won Hàn Quốc khác vào một ngày khác với những gì hợp đồng tiêu chuẩn quy định, hợp đồng tương lai sẽ không đáp ứng được nhu cầu quản trị rủi ro cụ thể của công ty."
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "Another type of contract, the <span data-type=\"term\" id=\"term-00016\" group-by=\"f\">forward contract</span>, can be used by this company to meet its specific needs. A forward contract is simply a contractual agreement between two parties to exchange a specified amount of currencies at a future date. A company can approach its bank, for example, saying that it will need to purchase 200 million Korean won on March 1. The bank will quote a forward rate, which is a rate specified today for the sale of currency on a future date, and the company and the bank can enter into a forward contract to exchange dollars for 200 million Korean won at the quoted rate on March 1.",
+      "vi": "Một loại hợp đồng khác, <span data-type=\"term\" id=\"term-00016\" group-by=\"f\">hợp đồng kỳ hạn</span>, có thể được công ty này sử dụng để đáp ứng nhu cầu cụ thể. Hợp đồng kỳ hạn đơn giản là thỏa thuận giữa hai bên về việc trao đổi một lượng tiền tệ xác định vào một ngày trong tương lai. Chẳng hạn, công ty có thể liên hệ với ngân hàng và cho biết mình cần mua 200 triệu won Hàn Quốc vào ngày 1 tháng 3. Ngân hàng sẽ báo tỷ giá kỳ hạn, tức tỷ giá được xác định hôm nay cho giao dịch mua bán tiền tệ vào một ngày trong tương lai; sau đó, công ty và ngân hàng có thể ký hợp đồng kỳ hạn để đổi đô la lấy 200 triệu won Hàn Quốc theo tỷ giá đã báo vào ngày 1 tháng 3.",
+      "enClean": "Another type of contract, the forward contract, can be used by this company to meet its specific needs. A forward contract is simply a contractual agreement between two parties to exchange a specified amount of currencies at a future date. A company can approach its bank, for example, saying that it will need to purchase 200 million Korean won on March 1. The bank will quote a forward rate, which is a rate specified today for the sale of currency on a future date, and the company and the bank can enter into a forward contract to exchange dollars for 200 million Korean won at the quoted rate on March 1.",
+      "viClean": "Một loại hợp đồng khác, hợp đồng kỳ hạn, có thể được công ty này sử dụng để đáp ứng nhu cầu cụ thể. Hợp đồng kỳ hạn đơn giản là thỏa thuận giữa hai bên về việc trao đổi một lượng tiền tệ xác định vào một ngày trong tương lai. Chẳng hạn, công ty có thể liên hệ với ngân hàng và cho biết mình cần mua 200 triệu won Hàn Quốc vào ngày 1 tháng 3. Ngân hàng sẽ báo tỷ giá kỳ hạn, tức tỷ giá được xác định hôm nay cho giao dịch mua bán tiền tệ vào một ngày trong tương lai; sau đó, công ty và ngân hàng có thể ký hợp đồng kỳ hạn để đổi đô la lấy 200 triệu won Hàn Quốc theo tỷ giá đã báo vào ngày 1 tháng 3."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "Because a forward contract is a contract between two parties, those two parties can specify the amount that will be traded and the date the trade will occur. This contract is similar to your agreeing with a hotel that you will arrive on March 1 and rent a room for three nights at $200 per night. You are agreeing today to show up at the hotel on a future (specified) date and pay the quoted price when you arrive. The hotel agrees to provide you the room on March 1 and cannot change the price of the room when you arrive. With a forward contract, you are also agreeing that you will indeed make the purchase and you cannot change your mind; so, using the hotel room analogy, this would mean that the hotel will definitely charge your credit card for the agreed-upon $200 per night on March 1.",
+      "vi": "Vì hợp đồng kỳ hạn là hợp đồng giữa hai bên nên hai bên có thể quy định số lượng được giao dịch và ngày giao dịch diễn ra. Hợp đồng này tương tự như việc bạn thỏa thuận với khách sạn rằng bạn sẽ đến vào ngày 1 tháng 3 và thuê phòng trong ba đêm với giá 200 USD mỗi đêm. Hôm nay, bạn đồng ý sẽ đến khách sạn vào một ngày xác định trong tương lai và thanh toán mức giá đã báo khi đến nơi. Khách sạn đồng ý cung cấp phòng cho bạn vào ngày 1 tháng 3 và không thể thay đổi giá phòng khi bạn đến. Với hợp đồng kỳ hạn, bạn cũng đồng ý chắc chắn sẽ mua và không thể đổi ý; theo ví dụ về phòng khách sạn, điều đó có nghĩa là khách sạn chắc chắn sẽ trừ vào thẻ tín dụng của bạn khoản tiền đã thỏa thuận là 200 USD mỗi đêm vào ngày 1 tháng 3.",
+      "enClean": "Because a forward contract is a contract between two parties, those two parties can specify the amount that will be traded and the date the trade will occur. This contract is similar to your agreeing with a hotel that you will arrive on March 1 and rent a room for three nights at $200 per night. You are agreeing today to show up at the hotel on a future (specified) date and pay the quoted price when you arrive. The hotel agrees to provide you the room on March 1 and cannot change the price of the room when you arrive. With a forward contract, you are also agreeing that you will indeed make the purchase and you cannot change your mind; so, using the hotel room analogy, this would mean that the hotel will definitely charge your credit card for the agreed-upon $200 per night on March 1.",
+      "viClean": "Vì hợp đồng kỳ hạn là hợp đồng giữa hai bên nên hai bên có thể quy định số lượng được giao dịch và ngày giao dịch diễn ra. Hợp đồng này tương tự như việc bạn thỏa thuận với khách sạn rằng bạn sẽ đến vào ngày 1 tháng 3 và thuê phòng trong ba đêm với giá 200 USD mỗi đêm. Hôm nay, bạn đồng ý sẽ đến khách sạn vào một ngày xác định trong tương lai và thanh toán mức giá đã báo khi đến nơi. Khách sạn đồng ý cung cấp phòng cho bạn vào ngày 1 tháng 3 và không thể thay đổi giá phòng khi bạn đến. Với hợp đồng kỳ hạn, bạn cũng đồng ý chắc chắn sẽ mua và không thể đổi ý; theo ví dụ về phòng khách sạn, điều đó có nghĩa là khách sạn chắc chắn sẽ trừ vào thẻ tín dụng của bạn khoản tiền đã thỏa thuận là 200 USD mỗi đêm vào ngày 1 tháng 3."
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "The forward contract is an individualized contract between the buyer and the seller; they are both under a contractual obligation to honor the contract. Because this contract is not standardized like the futures contract (so that it can be traded on an exchange), it can be tailored to the needs of the two parties. While the forward contract has the advantage of being fine-tuned to meet the company’s needs, it has a risk, known as <em data-effect=\"italics\">counterparty risk</em>, that the futures contract does not have. The forward contract is only as good as the promise of the counterparty. If the company enters into a forward contract to purchase 200 million Korean won on March 1 from its bank and the bank goes out of business before March 1, the company will not be able to make the exchange with a nonexistent bank. The exchanges on which futures contracts are traded guard the purchaser of a futures contract from this type of risk by guaranteeing the contract.",
+      "vi": "Hợp đồng kỳ hạn là hợp đồng được thiết kế riêng giữa người mua và người bán; cả hai bên đều có nghĩa vụ theo hợp đồng phải thực hiện cam kết. Vì hợp đồng này không được tiêu chuẩn hóa như hợp đồng tương lai (để có thể giao dịch trên sở giao dịch), nên nó có thể được điều chỉnh cho phù hợp với nhu cầu của hai bên. Tuy hợp đồng kỳ hạn có ưu điểm là được thiết kế sát với nhu cầu của công ty, nhưng nó có một rủi ro mà hợp đồng tương lai không có, gọi là <em data-effect=\"italics\">rủi ro đối tác</em>. Giá trị của hợp đồng kỳ hạn phụ thuộc hoàn toàn vào cam kết của đối tác. Nếu công ty ký hợp đồng kỳ hạn với ngân hàng để mua 200 triệu won Hàn Quốc vào ngày 1 tháng 3, nhưng ngân hàng ngừng hoạt động trước ngày đó, công ty sẽ không thể thực hiện giao dịch với một ngân hàng không còn tồn tại. Các sở giao dịch nơi hợp đồng tương lai được giao dịch bảo vệ người mua hợp đồng tương lai khỏi loại rủi ro này bằng cách bảo đảm thực hiện hợp đồng.",
+      "enClean": "The forward contract is an individualized contract between the buyer and the seller; they are both under a contractual obligation to honor the contract. Because this contract is not standardized like the futures contract (so that it can be traded on an exchange), it can be tailored to the needs of the two parties. While the forward contract has the advantage of being fine-tuned to meet the company’s needs, it has a risk, known as counterparty risk, that the futures contract does not have. The forward contract is only as good as the promise of the counterparty. If the company enters into a forward contract to purchase 200 million Korean won on March 1 from its bank and the bank goes out of business before March 1, the company will not be able to make the exchange with a nonexistent bank. The exchanges on which futures contracts are traded guard the purchaser of a futures contract from this type of risk by guaranteeing the contract.",
+      "viClean": "Hợp đồng kỳ hạn là hợp đồng được thiết kế riêng giữa người mua và người bán; cả hai bên đều có nghĩa vụ theo hợp đồng phải thực hiện cam kết. Vì hợp đồng này không được tiêu chuẩn hóa như hợp đồng tương lai (để có thể giao dịch trên sở giao dịch), nên nó có thể được điều chỉnh cho phù hợp với nhu cầu của hai bên. Tuy hợp đồng kỳ hạn có ưu điểm là được thiết kế sát với nhu cầu của công ty, nhưng nó có một rủi ro mà hợp đồng tương lai không có, gọi là rủi ro đối tác. Giá trị của hợp đồng kỳ hạn phụ thuộc hoàn toàn vào cam kết của đối tác. Nếu công ty ký hợp đồng kỳ hạn với ngân hàng để mua 200 triệu won Hàn Quốc vào ngày 1 tháng 3, nhưng ngân hàng ngừng hoạt động trước ngày đó, công ty sẽ không thể thực hiện giao dịch với một ngân hàng không còn tồn tại. Các sở giao dịch nơi hợp đồng tương lai được giao dịch bảo vệ người mua hợp đồng tương lai khỏi loại rủi ro này bằng cách bảo đảm thực hiện hợp đồng."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Natural Hedges",
+      "vi": "Phòng ngừa rủi ro tự nhiên",
+      "enClean": "Natural Hedges",
+      "viClean": "Phòng ngừa rủi ro tự nhiên"
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "A hedge simply refers to a reduction in the risk or exposure that a company has to volatility and uncertainty. We have been focusing on how a company might use financial market instruments to hedge, but sometimes a company can use a <span data-type=\"term\" id=\"term-00017\" group-by=\"n\">natural hedge</span> to mitigate risk. A natural hedge occurs when a business can offset its risk simply through its own operations. With a natural hedge, when a risk occurs that would decrease the value of a company, an offsetting event occurs within the firm that increases the value of the company.",
+      "vi": "Phòng ngừa rủi ro đơn giản là việc giảm thiểu rủi ro hoặc mức độ chịu ảnh hưởng của công ty trước sự biến động và bất định. Chúng ta đã tập trung tìm hiểu cách công ty có thể sử dụng các công cụ trên thị trường tài chính để phòng ngừa rủi ro, nhưng đôi khi công ty có thể sử dụng <span data-type=\"term\" id=\"term-00017\" group-by=\"n\">phòng ngừa rủi ro tự nhiên</span> để giảm thiểu rủi ro. Phòng ngừa rủi ro tự nhiên xảy ra khi doanh nghiệp có thể bù đắp rủi ro thông qua chính hoạt động của mình. Khi xảy ra một rủi ro làm giảm giá trị của công ty, một sự kiện bù đắp diễn ra bên trong doanh nghiệp và làm tăng giá trị công ty.",
+      "enClean": "A hedge simply refers to a reduction in the risk or exposure that a company has to volatility and uncertainty. We have been focusing on how a company might use financial market instruments to hedge, but sometimes a company can use a natural hedge to mitigate risk. A natural hedge occurs when a business can offset its risk simply through its own operations. With a natural hedge, when a risk occurs that would decrease the value of a company, an offsetting event occurs within the firm that increases the value of the company.",
+      "viClean": "Phòng ngừa rủi ro đơn giản là việc giảm thiểu rủi ro hoặc mức độ chịu ảnh hưởng của công ty trước sự biến động và bất định. Chúng ta đã tập trung tìm hiểu cách công ty có thể sử dụng các công cụ trên thị trường tài chính để phòng ngừa rủi ro, nhưng đôi khi công ty có thể sử dụng phòng ngừa rủi ro tự nhiên để giảm thiểu rủi ro. Phòng ngừa rủi ro tự nhiên xảy ra khi doanh nghiệp có thể bù đắp rủi ro thông qua chính hoạt động của mình. Khi xảy ra một rủi ro làm giảm giá trị của công ty, một sự kiện bù đắp diễn ra bên trong doanh nghiệp và làm tăng giá trị công ty."
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "As an example, consider a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"B\">British</span>-based travel agency. One of the major tours the company offers is a tour of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"I\">Italy</span>. The company arranges for transportation, lodging, meals, and sightseeing for Brits to visit the highlights of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"R\">Rome</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"F\">Florence</span>, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"V\">Venice</span>. Because the company charges customers in British pounds but must pay the bus companies, hotels, and other service providers in Italy in euros, the travel agency faces significant transaction exposure. If the value of the British pound depreciates after the company sets the price it will charge for the tour but before it pays the Italian suppliers, the company will be harmed. In fact, if the British pound depreciates by a great deal, the company could end up in a situation in which the British pounds it collects are not enough to purchase the euros it needs to pay its suppliers.",
+      "vi": "Hãy xem xét ví dụ về một công ty lữ hành có trụ sở tại <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"B\">Anh</span>. Một trong những tour lớn mà công ty cung cấp là tour <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"I\">Ý</span>. Công ty sắp xếp phương tiện đi lại, chỗ ở, bữa ăn và các chuyến tham quan để du khách Anh khám phá những điểm nổi bật tại <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"R\">Rome</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"F\">Florence</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"V\">Venice</span>. Vì công ty thu phí khách hàng bằng bảng Anh nhưng phải thanh toán cho các công ty xe buýt, khách sạn và nhà cung cấp dịch vụ khác tại Ý bằng euro, công ty lữ hành phải đối mặt với rủi ro giao dịch do biến động tỷ giá đáng kể. Nếu bảng Anh mất giá sau khi công ty ấn định giá tour nhưng trước khi thanh toán cho các nhà cung cấp tại Ý, công ty sẽ chịu thiệt hại. Trên thực tế, nếu bảng Anh mất giá mạnh, số bảng Anh công ty thu được có thể không đủ để mua số euro cần thiết để thanh toán cho các nhà cung cấp.",
+      "enClean": "As an example, consider a British-based travel agency. One of the major tours the company offers is a tour of Italy. The company arranges for transportation, lodging, meals, and sightseeing for Brits to visit the highlights of Rome, Florence, and Venice. Because the company charges customers in British pounds but must pay the bus companies, hotels, and other service providers in Italy in euros, the travel agency faces significant transaction exposure. If the value of the British pound depreciates after the company sets the price it will charge for the tour but before it pays the Italian suppliers, the company will be harmed. In fact, if the British pound depreciates by a great deal, the company could end up in a situation in which the British pounds it collects are not enough to purchase the euros it needs to pay its suppliers.",
+      "viClean": "Hãy xem xét ví dụ về một công ty lữ hành có trụ sở tại Anh. Một trong những tour lớn mà công ty cung cấp là tour Ý. Công ty sắp xếp phương tiện đi lại, chỗ ở, bữa ăn và các chuyến tham quan để du khách Anh khám phá những điểm nổi bật tại Rome, Florence và Venice. Vì công ty thu phí khách hàng bằng bảng Anh nhưng phải thanh toán cho các công ty xe buýt, khách sạn và nhà cung cấp dịch vụ khác tại Ý bằng euro, công ty lữ hành phải đối mặt với rủi ro giao dịch do biến động tỷ giá đáng kể. Nếu bảng Anh mất giá sau khi công ty ấn định giá tour nhưng trước khi thanh toán cho các nhà cung cấp tại Ý, công ty sẽ chịu thiệt hại. Trên thực tế, nếu bảng Anh mất giá mạnh, số bảng Anh công ty thu được có thể không đủ để mua số euro cần thiết để thanh toán cho các nhà cung cấp."
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "The company could create a natural hedge by offering tours of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"L\">London</span> to individuals living in the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"E\">European Union</span>. The travel agency could charge people who live in <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"G\">Germany</span>, Italy, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"S\">Spain</span>, or any other country that has the euro as its currency for a travel package to London. Then the agency would pay British restaurants, tour guides, hotels, and bus companies in British pounds. This segment of the business also has currency risk. If the British pound depreciates, the company gains because the euros it collects from its EU customers will purchase more British pounds than before.",
+      "vi": "Công ty có thể tạo ra một biện pháp phòng ngừa rủi ro tự nhiên bằng cách cung cấp tour <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"L\">London</span> cho những người sống tại <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"E\">Liên minh châu Âu</span>. Công ty lữ hành có thể bán gói du lịch đến London cho người sống tại <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"G\">Đức</span>, Ý, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"S\">Tây Ban Nha</span> hoặc bất kỳ quốc gia nào khác sử dụng euro làm đồng tiền. Sau đó, công ty sẽ thanh toán cho các nhà hàng, hướng dẫn viên du lịch, khách sạn và công ty xe buýt tại Anh bằng bảng Anh. Mảng kinh doanh này cũng chịu rủi ro tỷ giá. Nếu bảng Anh mất giá, công ty sẽ có khoản lãi vì số euro thu từ khách hàng EU sẽ đổi được nhiều bảng Anh hơn trước.",
+      "enClean": "The company could create a natural hedge by offering tours of London to individuals living in the European Union. The travel agency could charge people who live in Germany, Italy, Spain, or any other country that has the euro as its currency for a travel package to London. Then the agency would pay British restaurants, tour guides, hotels, and bus companies in British pounds. This segment of the business also has currency risk. If the British pound depreciates, the company gains because the euros it collects from its EU customers will purchase more British pounds than before.",
+      "viClean": "Công ty có thể tạo ra một biện pháp phòng ngừa rủi ro tự nhiên bằng cách cung cấp tour London cho những người sống tại Liên minh châu Âu. Công ty lữ hành có thể bán gói du lịch đến London cho người sống tại Đức, Ý, Tây Ban Nha hoặc bất kỳ quốc gia nào khác sử dụng euro làm đồng tiền. Sau đó, công ty sẽ thanh toán cho các nhà hàng, hướng dẫn viên du lịch, khách sạn và công ty xe buýt tại Anh bằng bảng Anh. Mảng kinh doanh này cũng chịu rủi ro tỷ giá. Nếu bảng Anh mất giá, công ty sẽ có khoản lãi vì số euro thu từ khách hàng EU sẽ đổi được nhiều bảng Anh hơn trước."
+    },
+    {
+      "id": "para-00035",
+      "type": "paragraph",
+      "en": "Thus, the company has created a situation in which if the British <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"p\">pound</span> depreciates, the decrease in value of its tours of Italy is exactly offset by the increase in value of its tours of London. If the British pound appreciates, the opposite occurs: the company experiences a gain in its division that charges British pounds for tourists traveling to Italy and an offsetting loss in its division that charges euros for tourists traveling to London.",
+      "vi": "Như vậy, công ty đã tạo ra tình huống mà khi bảng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"p\">Anh</span> mất giá, phần giá trị giảm sút của các tour đến Ý được bù đắp chính xác bằng phần giá trị tăng lên của các tour đến London. Nếu bảng Anh lên giá thì điều ngược lại xảy ra: công ty ghi nhận khoản lãi ở bộ phận thu phí bằng bảng Anh đối với khách du lịch đến Ý, đồng thời ghi nhận khoản lỗ tương ứng ở bộ phận thu phí bằng euro đối với khách du lịch đến London.",
+      "enClean": "Thus, the company has created a situation in which if the British pound depreciates, the decrease in value of its tours of Italy is exactly offset by the increase in value of its tours of London. If the British pound appreciates, the opposite occurs: the company experiences a gain in its division that charges British pounds for tourists traveling to Italy and an offsetting loss in its division that charges euros for tourists traveling to London.",
+      "viClean": "Như vậy, công ty đã tạo ra tình huống mà khi bảng Anh mất giá, phần giá trị giảm sút của các tour đến Ý được bù đắp chính xác bằng phần giá trị tăng lên của các tour đến London. Nếu bảng Anh lên giá thì điều ngược lại xảy ra: công ty ghi nhận khoản lãi ở bộ phận thu phí bằng bảng Anh đối với khách du lịch đến Ý, đồng thời ghi nhận khoản lỗ tương ứng ở bộ phận thu phí bằng euro đối với khách du lịch đến London."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Options",
+      "vi": "Quyền chọn",
+      "enClean": "Options",
+      "viClean": "Quyền chọn"
+    },
+    {
+      "id": "para-00036",
+      "type": "paragraph",
+      "en": "A financial <span data-type=\"term\" id=\"term-00028\" group-by=\"o\">option</span> gives the owner the right, but not the obligation, to purchase or sell an asset for a specified price at some future date. Options are considered <span data-type=\"term\" id=\"term-00029\" group-by=\"d\">derivative</span> securities because the value of a derivative is derived from, or comes from, the value of another asset.",
+      "vi": "<span data-type=\"term\" id=\"term-00028\" group-by=\"o\">Quyền chọn</span> tài chính trao cho người sở hữu quyền, nhưng không có nghĩa vụ, mua hoặc bán một tài sản với mức giá xác định vào một thời điểm trong tương lai. Quyền chọn được xem là chứng khoán <span data-type=\"term\" id=\"term-00029\" group-by=\"d\">phái sinh</span> vì giá trị của công cụ phái sinh được xác định từ, hay bắt nguồn từ, giá trị của một tài sản khác.",
+      "enClean": "A financial option gives the owner the right, but not the obligation, to purchase or sell an asset for a specified price at some future date. Options are considered derivative securities because the value of a derivative is derived from, or comes from, the value of another asset.",
+      "viClean": "Quyền chọn tài chính trao cho người sở hữu quyền, nhưng không có nghĩa vụ, mua hoặc bán một tài sản với mức giá xác định vào một thời điểm trong tương lai. Quyền chọn được xem là chứng khoán phái sinh vì giá trị của công cụ phái sinh được xác định từ, hay bắt nguồn từ, giá trị của một tài sản khác."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Options Terminology",
+      "vi": "Thuật ngữ về quyền chọn",
+      "enClean": "Options Terminology",
+      "viClean": "Thuật ngữ về quyền chọn"
+    },
+    {
+      "id": "para-00037",
+      "type": "paragraph",
+      "en": "Specific terminology is used in the finance industry to describe the details of an options contract. If the owner of an option decides to purchase or sell the asset according to the terms of the options contract, the owner is said to be <span data-type=\"term\" id=\"term-00030\" group-by=\"e\">exercising</span> the option. The price the option holder pays if purchasing the asset or receives if selling the asset is known as the <em data-effect=\"italics\">strike price</em> or <em data-effect=\"italics\">exercise price</em>. The price the owner of the option paid for the option is known as the <em data-effect=\"italics\">premium</em>.",
+      "vi": "Ngành tài chính sử dụng các thuật ngữ cụ thể để mô tả những chi tiết của hợp đồng quyền chọn. Nếu người sở hữu quyền chọn quyết định mua hoặc bán tài sản theo các điều khoản của hợp đồng, người đó được xem là đang <span data-type=\"term\" id=\"term-00030\" group-by=\"e\">thực hiện quyền chọn</span>. Mức giá mà người nắm giữ quyền chọn phải trả khi mua tài sản hoặc nhận được khi bán tài sản được gọi là <em data-effect=\"italics\">giá thực hiện (giá thực hiện quyền chọn)</em>. Khoản tiền người sở hữu quyền chọn đã trả để mua quyền chọn được gọi là <em data-effect=\"italics\">phí quyền chọn</em>.",
+      "enClean": "Specific terminology is used in the finance industry to describe the details of an options contract. If the owner of an option decides to purchase or sell the asset according to the terms of the options contract, the owner is said to be exercising the option. The price the option holder pays if purchasing the asset or receives if selling the asset is known as the strike price or exercise price. The price the owner of the option paid for the option is known as the premium.",
+      "viClean": "Ngành tài chính sử dụng các thuật ngữ cụ thể để mô tả những chi tiết của hợp đồng quyền chọn. Nếu người sở hữu quyền chọn quyết định mua hoặc bán tài sản theo các điều khoản của hợp đồng, người đó được xem là đang thực hiện quyền chọn. Mức giá mà người nắm giữ quyền chọn phải trả khi mua tài sản hoặc nhận được khi bán tài sản được gọi là giá thực hiện (giá thực hiện quyền chọn). Khoản tiền người sở hữu quyền chọn đã trả để mua quyền chọn được gọi là phí quyền chọn."
+    },
+    {
+      "id": "para-00038",
+      "type": "paragraph",
+      "en": "An option contract will have an <span data-type=\"term\" id=\"term-00031\" group-by=\"e\">expiration date</span>. The most common kinds of options are <span data-type=\"term\" id=\"term-00032\" group-by=\"A\">American options</span>, which allow the holder to exercise the option at any time up to and including the expiration date. Holders of <span data-type=\"term\" id=\"term-00033\" group-by=\"E\">European options</span> may exercise their options only on the expiration date. The labels <em data-effect=\"italics\">American option</em> and <em data-effect=\"italics\">European option</em> can be confusing as they have nothing to do with the location where the options are traded. Both American and European options are traded worldwide.",
+      "vi": "Hợp đồng quyền chọn có <span data-type=\"term\" id=\"term-00031\" group-by=\"e\">ngày hết hạn</span>. Các loại quyền chọn phổ biến nhất là <span data-type=\"term\" id=\"term-00032\" group-by=\"A\">quyền chọn kiểu Mỹ</span>, cho phép người nắm giữ thực hiện quyền chọn vào bất kỳ thời điểm nào cho đến hết ngày hết hạn. Người nắm giữ <span data-type=\"term\" id=\"term-00033\" group-by=\"E\">quyền chọn kiểu châu Âu</span> chỉ được thực hiện quyền chọn vào ngày hết hạn. Các tên gọi <em data-effect=\"italics\">quyền chọn kiểu Mỹ</em> và <em data-effect=\"italics\">quyền chọn kiểu châu Âu</em> có thể gây nhầm lẫn vì chúng không liên quan đến địa điểm giao dịch quyền chọn. Cả quyền chọn kiểu Mỹ lẫn quyền chọn kiểu châu Âu đều được giao dịch trên toàn thế giới.",
+      "enClean": "An option contract will have an expiration date. The most common kinds of options are American options, which allow the holder to exercise the option at any time up to and including the expiration date. Holders of European options may exercise their options only on the expiration date. The labels American option and European option can be confusing as they have nothing to do with the location where the options are traded. Both American and European options are traded worldwide.",
+      "viClean": "Hợp đồng quyền chọn có ngày hết hạn. Các loại quyền chọn phổ biến nhất là quyền chọn kiểu Mỹ, cho phép người nắm giữ thực hiện quyền chọn vào bất kỳ thời điểm nào cho đến hết ngày hết hạn. Người nắm giữ quyền chọn kiểu châu Âu chỉ được thực hiện quyền chọn vào ngày hết hạn. Các tên gọi quyền chọn kiểu Mỹ và quyền chọn kiểu châu Âu có thể gây nhầm lẫn vì chúng không liên quan đến địa điểm giao dịch quyền chọn. Cả quyền chọn kiểu Mỹ lẫn quyền chọn kiểu châu Âu đều được giao dịch trên toàn thế giới."
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "Option contracts are written for a variety of assets. The most common option contracts are options on shares of stock. Options are traded for US Treasury securities, currencies, gold, and oil. There are also options on agricultural products such as wheat, soybeans, cotton, and orange juice. Thus, options can be used by financial managers to hedge many types of risk, including currency risk, interest rate risk, and the risk that arises from fluctuations in the prices of raw materials.",
+      "vi": "Hợp đồng quyền chọn được lập cho nhiều loại tài sản. Phổ biến nhất là quyền chọn đối với cổ phiếu. Quyền chọn cũng được giao dịch đối với chứng khoán kho bạc Hoa Kỳ, tiền tệ, vàng và dầu mỏ. Ngoài ra còn có quyền chọn đối với các sản phẩm nông nghiệp như lúa mì, đậu tương, bông và nước cam. Vì vậy, các nhà quản lý tài chính có thể sử dụng quyền chọn để phòng ngừa nhiều loại rủi ro, bao gồm rủi ro tiền tệ, rủi ro lãi suất và rủi ro phát sinh từ biến động giá nguyên vật liệu.",
+      "enClean": "Option contracts are written for a variety of assets. The most common option contracts are options on shares of stock. Options are traded for US Treasury securities, currencies, gold, and oil. There are also options on agricultural products such as wheat, soybeans, cotton, and orange juice. Thus, options can be used by financial managers to hedge many types of risk, including currency risk, interest rate risk, and the risk that arises from fluctuations in the prices of raw materials.",
+      "viClean": "Hợp đồng quyền chọn được lập cho nhiều loại tài sản. Phổ biến nhất là quyền chọn đối với cổ phiếu. Quyền chọn cũng được giao dịch đối với chứng khoán kho bạc Hoa Kỳ, tiền tệ, vàng và dầu mỏ. Ngoài ra còn có quyền chọn đối với các sản phẩm nông nghiệp như lúa mì, đậu tương, bông và nước cam. Vì vậy, các nhà quản lý tài chính có thể sử dụng quyền chọn để phòng ngừa nhiều loại rủi ro, bao gồm rủi ro tiền tệ, rủi ro lãi suất và rủi ro phát sinh từ biến động giá nguyên vật liệu."
+    },
+    {
+      "id": "para-00040",
+      "type": "paragraph",
+      "en": "Options are divided into two main categories, call options and put options. A <span data-type=\"term\" id=\"term-00034\" group-by=\"c\">call option</span> gives the owner of the option the right, but not the obligation, to buy the underlying asset. A <span data-type=\"term\" id=\"term-00035\" group-by=\"p\">put option</span> gives the owner the right, but not the obligation, to sell the underlying asset.",
+      "vi": "Quyền chọn được chia thành hai loại chính: quyền chọn mua và quyền chọn bán. <span data-type=\"term\" id=\"term-00034\" group-by=\"c\">Quyền chọn mua</span> trao cho người sở hữu quyền, nhưng không có nghĩa vụ, mua tài sản cơ sở. <span data-type=\"term\" id=\"term-00035\" group-by=\"p\">Quyền chọn bán</span> trao cho người sở hữu quyền, nhưng không có nghĩa vụ, bán tài sản cơ sở.",
+      "enClean": "Options are divided into two main categories, call options and put options. A call option gives the owner of the option the right, but not the obligation, to buy the underlying asset. A put option gives the owner the right, but not the obligation, to sell the underlying asset.",
+      "viClean": "Quyền chọn được chia thành hai loại chính: quyền chọn mua và quyền chọn bán. Quyền chọn mua trao cho người sở hữu quyền, nhưng không có nghĩa vụ, mua tài sản cơ sở. Quyền chọn bán trao cho người sở hữu quyền, nhưng không có nghĩa vụ, bán tài sản cơ sở."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Call Options",
+      "vi": "Quyền chọn mua",
+      "enClean": "Call Options",
+      "viClean": "Quyền chọn mua"
+    },
+    {
+      "id": "para-00041",
+      "type": "paragraph",
+      "en": "If a Korean company knows that it will need pay a $100,000 bill to a US supplier in six months, it knows how many US dollars it will need to pay the bill. As a Korean company, however, its bank account is denominated in Korean won. In six months, it will need to use its Korean won to purchase 100,000 US dollars.",
+      "vi": "Nếu một công ty Hàn Quốc biết rằng sáu tháng nữa mình cần thanh toán hóa đơn 100.000 USD cho một nhà cung cấp Hoa Kỳ, công ty sẽ biết cần bao nhiêu đô la Mỹ để thanh toán hóa đơn. Tuy nhiên, tài khoản ngân hàng của công ty Hàn Quốc được tính bằng đồng won Hàn Quốc. Sáu tháng nữa, công ty sẽ cần dùng đồng won để mua 100.000 USD.",
+      "enClean": "If a Korean company knows that it will need pay a $100,000 bill to a US supplier in six months, it knows how many US dollars it will need to pay the bill. As a Korean company, however, its bank account is denominated in Korean won. In six months, it will need to use its Korean won to purchase 100,000 US dollars.",
+      "viClean": "Nếu một công ty Hàn Quốc biết rằng sáu tháng nữa mình cần thanh toán hóa đơn 100.000 USD cho một nhà cung cấp Hoa Kỳ, công ty sẽ biết cần bao nhiêu đô la Mỹ để thanh toán hóa đơn. Tuy nhiên, tài khoản ngân hàng của công ty Hàn Quốc được tính bằng đồng won Hàn Quốc. Sáu tháng nữa, công ty sẽ cần dùng đồng won để mua 100.000 USD."
+    },
+    {
+      "id": "para-00042",
+      "type": "paragraph",
+      "en": "The company can determine how many Korean won it would take to purchase $100,000 today. If the current exchange rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,100</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, then it will need KWN 110,000,000 to pay the bill. The current exchange rate is known as the <span data-type=\"term\" id=\"term-00036\" group-by=\"s\">spot rate</span>.",
+      "vi": "Công ty có thể xác định số won Hàn Quốc cần dùng để mua 100.000 USD vào thời điểm hiện tại. Nếu tỷ giá hối đoái hiện tại là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.100</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, công ty sẽ cần 110.000.000 KWN để thanh toán hóa đơn. Tỷ giá hối đoái hiện tại được gọi là <span data-type=\"term\" id=\"term-00036\" group-by=\"s\">tỷ giá giao ngay</span>.",
+      "enClean": "The company can determine how many Korean won it would take to purchase $100,000 today. If the current exchange rate is KWN 1,100 = USD 1, then it will need KWN 110,000,000 to pay the bill. The current exchange rate is known as the spot rate.",
+      "viClean": "Công ty có thể xác định số won Hàn Quốc cần dùng để mua 100.000 USD vào thời điểm hiện tại. Nếu tỷ giá hối đoái hiện tại là KWN 1.100 = USD 1, công ty sẽ cần 110.000.000 KWN để thanh toán hóa đơn. Tỷ giá hối đoái hiện tại được gọi là tỷ giá giao ngay."
+    },
+    {
+      "id": "para-00043",
+      "type": "paragraph",
+      "en": "The company, however, does not need the US dollars for another six months. The company can purchase a call option, which is a contract that will allow it to purchase the needed US dollars in six months at a price stated in the contract. This allows the company to guarantee a price for dollars in six months, but it does not obligate the company to purchase the dollars at that price if it can find a better price when it needs the dollars in six months.",
+      "vi": "Tuy nhiên, công ty chưa cần đến đô la Mỹ trong sáu tháng nữa. Công ty có thể mua một quyền chọn mua, tức là một hợp đồng cho phép công ty mua số đô la Mỹ cần thiết sau sáu tháng với mức giá được quy định trong hợp đồng. Điều này giúp công ty đảm bảo mức giá mua đô la sau sáu tháng, nhưng không buộc công ty phải mua đô la theo mức giá đó nếu khi cần tiền, công ty tìm được mức giá tốt hơn.",
+      "enClean": "The company, however, does not need the US dollars for another six months. The company can purchase a call option, which is a contract that will allow it to purchase the needed US dollars in six months at a price stated in the contract. This allows the company to guarantee a price for dollars in six months, but it does not obligate the company to purchase the dollars at that price if it can find a better price when it needs the dollars in six months.",
+      "viClean": "Tuy nhiên, công ty chưa cần đến đô la Mỹ trong sáu tháng nữa. Công ty có thể mua một quyền chọn mua, tức là một hợp đồng cho phép công ty mua số đô la Mỹ cần thiết sau sáu tháng với mức giá được quy định trong hợp đồng. Điều này giúp công ty đảm bảo mức giá mua đô la sau sáu tháng, nhưng không buộc công ty phải mua đô la theo mức giá đó nếu khi cần tiền, công ty tìm được mức giá tốt hơn."
+    },
+    {
+      "id": "para-00044",
+      "type": "paragraph",
+      "en": "The price that is in the contract is called the <span data-type=\"term\" id=\"term-00037\" group-by=\"s\">strike price (exercise price)</span>. Suppose the company purchases a call contract for US dollars with a strike price of KWN 1,200/USD. While this contract would be for a set size, or a certain number of US dollars, we will talk about this transaction as if it were per one US dollar to highlight how options contracts work.",
+      "vi": "Mức giá được quy định trong hợp đồng được gọi là <span data-type=\"term\" id=\"term-00037\" group-by=\"s\">giá thực hiện (giá thực hiện quyền chọn)</span>. Giả sử công ty mua một hợp đồng quyền chọn mua đô la Mỹ với giá thực hiện là 1.200 KWN/USD. Mặc dù hợp đồng này có quy mô cố định, tức là áp dụng cho một số lượng đô la Mỹ nhất định, để làm rõ cách thức hoạt động của hợp đồng quyền chọn, chúng ta sẽ xem xét giao dịch này trên cơ sở mỗi đô la Mỹ.",
+      "enClean": "The price that is in the contract is called the strike price (exercise price). Suppose the company purchases a call contract for US dollars with a strike price of KWN 1,200/USD. While this contract would be for a set size, or a certain number of US dollars, we will talk about this transaction as if it were per one US dollar to highlight how options contracts work.",
+      "viClean": "Mức giá được quy định trong hợp đồng được gọi là giá thực hiện (giá thực hiện quyền chọn). Giả sử công ty mua một hợp đồng quyền chọn mua đô la Mỹ với giá thực hiện là 1.200 KWN/USD. Mặc dù hợp đồng này có quy mô cố định, tức là áp dụng cho một số lượng đô la Mỹ nhất định, để làm rõ cách thức hoạt động của hợp đồng quyền chọn, chúng ta sẽ xem xét giao dịch này trên cơ sở mỗi đô la Mỹ."
+    },
+    {
+      "id": "para-00045",
+      "type": "paragraph",
+      "en": "The company must pay a price, known as the <span data-type=\"term\" id=\"term-00038\" group-by=\"p\">premium</span>, to purchase this call option contract. For our example, let’s assume the premium for the call option contract is KWN 50. In other words, the company has paid KWN 50 for the right to buy US dollars in six months for a price of KWN 1,200/USD.",
+      "vi": "Công ty phải trả một khoản tiền, gọi là <span data-type=\"term\" id=\"term-00038\" group-by=\"p\">phí quyền chọn</span>, để mua hợp đồng quyền chọn mua này. Trong ví dụ của chúng ta, giả sử phí quyền chọn của hợp đồng quyền chọn mua là 50 KWN. Nói cách khác, công ty đã trả 50 KWN để có quyền mua đô la Mỹ sau sáu tháng với mức giá 1.200 KWN/USD.",
+      "enClean": "The company must pay a price, known as the premium, to purchase this call option contract. For our example, let’s assume the premium for the call option contract is KWN 50. In other words, the company has paid KWN 50 for the right to buy US dollars in six months for a price of KWN 1,200/USD.",
+      "viClean": "Công ty phải trả một khoản tiền, gọi là phí quyền chọn, để mua hợp đồng quyền chọn mua này. Trong ví dụ của chúng ta, giả sử phí quyền chọn của hợp đồng quyền chọn mua là 50 KWN. Nói cách khác, công ty đã trả 50 KWN để có quyền mua đô la Mỹ sau sáu tháng với mức giá 1.200 KWN/USD."
+    },
+    {
+      "id": "para-00046",
+      "type": "paragraph",
+      "en": "In six months, the company makes a choice to either (1) pay the strike price of KWN 1,200/USD or (2) let the option expire. If the company chooses to pay the strike price and purchase the US dollars, it is exercising the option. How does the company choose which to do? It simply compares the strike price of KWN 1,200/USD to the market, or spot, exchange rate at the time the option is expiring.",
+      "vi": "Sau sáu tháng, công ty lựa chọn một trong hai phương án: (1) trả giá thực hiện là 1.200 KWN/USD hoặc (2) để quyền chọn hết hạn. Nếu công ty chọn trả giá thực hiện để mua đô la Mỹ, tức là công ty đang thực hiện quyền chọn. Công ty quyết định như thế nào? Công ty chỉ cần so sánh giá thực hiện 1.200 KWN/USD với tỷ giá hối đoái trên thị trường, hay tỷ giá giao ngay, tại thời điểm quyền chọn hết hạn.",
+      "enClean": "In six months, the company makes a choice to either (1) pay the strike price of KWN 1,200/USD or (2) let the option expire. If the company chooses to pay the strike price and purchase the US dollars, it is exercising the option. How does the company choose which to do? It simply compares the strike price of KWN 1,200/USD to the market, or spot, exchange rate at the time the option is expiring.",
+      "viClean": "Sau sáu tháng, công ty lựa chọn một trong hai phương án: (1) trả giá thực hiện là 1.200 KWN/USD hoặc (2) để quyền chọn hết hạn. Nếu công ty chọn trả giá thực hiện để mua đô la Mỹ, tức là công ty đang thực hiện quyền chọn. Công ty quyết định như thế nào? Công ty chỉ cần so sánh giá thực hiện 1.200 KWN/USD với tỷ giá hối đoái trên thị trường, hay tỷ giá giao ngay, tại thời điểm quyền chọn hết hạn."
+    },
+    {
+      "id": "para-00047",
+      "type": "paragraph",
+      "en": "If, six months from now, the spot exchange rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,150</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, it will be cheaper for the company to buy the US dollars it needs at the spot price than it would be to buy the dollars with the option. In fact, if the spot rate is anything below <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,200</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the company will not choose to exercise the option. If, however, the spot exchange rate in six months is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>KWN</mi><mo>&nbsp;</mo></mpadded><mn>1,300</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the company will exercise the option and purchase each US dollar for only KWN 1,200.",
+      "vi": "Nếu sau sáu tháng, tỷ giá giao ngay là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.150</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, công ty sẽ mua số đô la Mỹ cần thiết trên thị trường với giá giao ngay rẻ hơn so với mua đô la theo quyền chọn. Trên thực tế, nếu tỷ giá giao ngay thấp hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.200</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, công ty sẽ không thực hiện quyền chọn. Tuy nhiên, nếu tỷ giá giao ngay sau sáu tháng là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi>KWN</mi><mo>&#xA0;</mo></mpadded><mn>1.300</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, công ty sẽ thực hiện quyền chọn và mua mỗi đô la Mỹ với giá chỉ 1.200 KWN.",
+      "enClean": "If, six months from now, the spot exchange rate is KWN 1,150=USD 1, it will be cheaper for the company to buy the US dollars it needs at the spot price than it would be to buy the dollars with the option. In fact, if the spot rate is anything below KWN 1,200=USD 1, the company will not choose to exercise the option. If, however, the spot exchange rate in six months is KWN 1,300=USD 1, the company will exercise the option and purchase each US dollar for only KWN 1,200.",
+      "viClean": "Nếu sau sáu tháng, tỷ giá giao ngay là KWN 1.150=USD 1, công ty sẽ mua số đô la Mỹ cần thiết trên thị trường với giá giao ngay rẻ hơn so với mua đô la theo quyền chọn. Trên thực tế, nếu tỷ giá giao ngay thấp hơn KWN 1.200=USD 1, công ty sẽ không thực hiện quyền chọn. Tuy nhiên, nếu tỷ giá giao ngay sau sáu tháng là KWN 1.300=USD 1, công ty sẽ thực hiện quyền chọn và mua mỗi đô la Mỹ với giá chỉ 1.200 KWN."
+    },
+    {
+      "id": "para-00048",
+      "type": "paragraph",
+      "en": "The profitability, or the payoff, to the owner of a call option is represented by the chart in <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 20.4\">Figure 20.4</a> below. Possible spot prices are measured from left to right, and the financial gain or loss to the company of the option contract is measured vertically. If the spot price is anything less than KWN 1,200/USD, the option expires without being exercised. The company paid KWN 50 for something that ended up being worthless.",
+      "vi": "Khả năng sinh lời, hay khoản thu từ quyền chọn mua của người nắm giữ, được thể hiện trong biểu đồ ở <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 20.4\">Hình 20.4</a> dưới đây. Các mức giá giao ngay có thể có được biểu diễn từ trái sang phải; lãi hoặc lỗ tài chính của công ty từ hợp đồng quyền chọn được biểu diễn theo chiều dọc. Nếu giá giao ngay thấp hơn 1.200 KWN/USD, quyền chọn hết hạn mà không được thực hiện. Công ty đã trả 50 KWN cho một quyền chọn cuối cùng trở nên vô giá trị.",
+      "enClean": "The profitability, or the payoff, to the owner of a call option is represented by the chart in Figure 20.4 below. Possible spot prices are measured from left to right, and the financial gain or loss to the company of the option contract is measured vertically. If the spot price is anything less than KWN 1,200/USD, the option expires without being exercised. The company paid KWN 50 for something that ended up being worthless.",
+      "viClean": "Khả năng sinh lời, hay khoản thu từ quyền chọn mua của người nắm giữ, được thể hiện trong biểu đồ ở Hình 20.4 dưới đây. Các mức giá giao ngay có thể có được biểu diễn từ trái sang phải; lãi hoặc lỗ tài chính của công ty từ hợp đồng quyền chọn được biểu diễn theo chiều dọc. Nếu giá giao ngay thấp hơn 1.200 KWN/USD, quyền chọn hết hạn mà không được thực hiện. Công ty đã trả 50 KWN cho một quyền chọn cuối cùng trở nên vô giá trị."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/5c70377e9ac880d69de86bf44ddbeb7e62579d76.vi.webp",
+      "number": "20.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khoản thu từ quyền chọn mua của người nắm giữ",
+      "captionEn": "The Payoff to the Holder of a Call Option"
+    },
+    {
+      "id": "para-00049",
+      "type": "paragraph",
+      "en": "If, in six months, the spot exchange rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,225</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, then the company will choose to exercise the option. The company will be saving KWN 25 for each dollar purchased, but the company originally paid 50 KWN for the contract. So, the company will be 25 KWN worse off than if it had never purchased the call option.",
+      "vi": "Nếu sau sáu tháng, tỷ giá giao ngay là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.225</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, công ty sẽ chọn thực hiện quyền chọn. Công ty tiết kiệm được 25 KWN cho mỗi đô la mua vào, nhưng ban đầu đã trả 50 KWN cho hợp đồng. Vì vậy, công ty sẽ ở vị thế kém hơn 25 KWN so với trường hợp không mua quyền chọn mua.",
+      "enClean": "If, in six months, the spot exchange rate is KWN 1,225=USD 1, then the company will choose to exercise the option. The company will be saving KWN 25 for each dollar purchased, but the company originally paid 50 KWN for the contract. So, the company will be 25 KWN worse off than if it had never purchased the call option.",
+      "viClean": "Nếu sau sáu tháng, tỷ giá giao ngay là KWN 1.225=USD 1, công ty sẽ chọn thực hiện quyền chọn. Công ty tiết kiệm được 25 KWN cho mỗi đô la mua vào, nhưng ban đầu đã trả 50 KWN cho hợp đồng. Vì vậy, công ty sẽ ở vị thế kém hơn 25 KWN so với trường hợp không mua quyền chọn mua."
+    },
+    {
+      "id": "para-00050",
+      "type": "paragraph",
+      "en": "If the spot exchange rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,250</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the company will be in exactly the same position having purchased and exercised the call option as it would have been if it had not purchased the option. At any spot price higher than KWN 1,250/USD, the firm will be in a better financial position, or will have a positive payoff, because it purchased the call option. The more the Korean won depreciates over the next six months, the higher the payoff to the firm of owning the call contract. Purchasing the call contract is a way that the company can protect itself from the currency exposure it faces.",
+      "vi": "Nếu tỷ giá giao ngay là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.250</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, vị thế của công ty sau khi mua và thực hiện quyền chọn mua sẽ hoàn toàn giống với vị thế nếu công ty không mua quyền chọn. Với mọi mức giá giao ngay cao hơn 1.250 KWN/USD, công ty sẽ có vị thế tài chính tốt hơn, tức là khoản thu dương, nhờ đã mua quyền chọn mua. Đồng won Hàn Quốc càng mất giá trong sáu tháng tới, khoản thu từ việc nắm giữ hợp đồng quyền chọn mua của công ty càng lớn. Mua hợp đồng quyền chọn mua là một cách để công ty tự bảo vệ trước rủi ro tỷ giá mà mình phải đối mặt.",
+      "enClean": "If the spot exchange rate is KWN 1,250=USD 1, the company will be in exactly the same position having purchased and exercised the call option as it would have been if it had not purchased the option. At any spot price higher than KWN 1,250/USD, the firm will be in a better financial position, or will have a positive payoff, because it purchased the call option. The more the Korean won depreciates over the next six months, the higher the payoff to the firm of owning the call contract. Purchasing the call contract is a way that the company can protect itself from the currency exposure it faces.",
+      "viClean": "Nếu tỷ giá giao ngay là KWN 1.250=USD 1, vị thế của công ty sau khi mua và thực hiện quyền chọn mua sẽ hoàn toàn giống với vị thế nếu công ty không mua quyền chọn. Với mọi mức giá giao ngay cao hơn 1.250 KWN/USD, công ty sẽ có vị thế tài chính tốt hơn, tức là khoản thu dương, nhờ đã mua quyền chọn mua. Đồng won Hàn Quốc càng mất giá trong sáu tháng tới, khoản thu từ việc nắm giữ hợp đồng quyền chọn mua của công ty càng lớn. Mua hợp đồng quyền chọn mua là một cách để công ty tự bảo vệ trước rủi ro tỷ giá mà mình phải đối mặt."
+    },
+    {
+      "id": "para-00051",
+      "type": "paragraph",
+      "en": "For any transaction, there must be two parties—a buyer and a seller. For the company to have purchased the call option, another party must have sold the call option. The seller of a call option is called the <span data-type=\"term\" id=\"term-00039\" group-by=\"o\">option writer</span>. Let’s consider the potential benefits and risks to the writer of the call option.",
+      "vi": "Mọi giao dịch đều phải có hai bên: người mua và người bán. Để công ty mua quyền chọn mua, phải có một bên khác bán quyền chọn mua đó. Người bán quyền chọn mua được gọi là <span data-type=\"term\" id=\"term-00039\" group-by=\"o\">người phát hành quyền chọn (option writer)</span>. Hãy cùng xem xét những lợi ích và rủi ro tiềm ẩn đối với người bán quyền chọn mua.",
+      "enClean": "For any transaction, there must be two parties—a buyer and a seller. For the company to have purchased the call option, another party must have sold the call option. The seller of a call option is called the option writer. Let’s consider the potential benefits and risks to the writer of the call option.",
+      "viClean": "Mọi giao dịch đều phải có hai bên: người mua và người bán. Để công ty mua quyền chọn mua, phải có một bên khác bán quyền chọn mua đó. Người bán quyền chọn mua được gọi là người phát hành quyền chọn (option writer). Hãy cùng xem xét những lợi ích và rủi ro tiềm ẩn đối với người bán quyền chọn mua."
+    },
+    {
+      "id": "para-00052",
+      "type": "paragraph",
+      "en": "When the company purchases the call option, it pays the premium to the writer. The writer of the option does not have a choice regarding whether the option will be exercised. The purchaser of the option has the right to make the choice; in essence, the writer of the option sold the right to make that decision to the purchasers of the call option.",
+      "vi": "Khi công ty mua quyền chọn mua, công ty trả phí quyền chọn cho người bán quyền chọn. Người bán quyền chọn không có quyền quyết định liệu quyền chọn có được thực hiện hay không. Người mua quyền chọn có quyền đưa ra quyết định; về bản chất, người bán đã bán quyền quyết định đó cho người mua quyền chọn mua.",
+      "enClean": "When the company purchases the call option, it pays the premium to the writer. The writer of the option does not have a choice regarding whether the option will be exercised. The purchaser of the option has the right to make the choice; in essence, the writer of the option sold the right to make that decision to the purchasers of the call option.",
+      "viClean": "Khi công ty mua quyền chọn mua, công ty trả phí quyền chọn cho người bán quyền chọn. Người bán quyền chọn không có quyền quyết định liệu quyền chọn có được thực hiện hay không. Người mua quyền chọn có quyền đưa ra quyết định; về bản chất, người bán đã bán quyền quyết định đó cho người mua quyền chọn mua."
+    },
+    {
+      "id": "para-00053",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 20.5\">Figure 20.5</a> shows the payoff to the writer of the call option. Recall that the buyer of the call option will let the option expire if the spot rate is less than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,200</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> when the call option matures in six months. If this occurs, the writer of the option collected the KWN 50 option premium when the contract was sold and then never hears from the purchaser again. This is what the writer of the option is hoping for; the writer of the call option profits when the options contract is not exercised",
+      "vi": "<a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 20.5\">Hình 20.5</a> minh họa khoản thu từ quyền chọn mua của người bán quyền chọn. Hãy nhớ rằng người mua quyền chọn mua sẽ để quyền chọn hết hạn nếu tỷ giá giao ngay thấp hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.200</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span> khi quyền chọn mua đáo hạn sau sáu tháng. Nếu điều này xảy ra, người bán quyền chọn đã thu được phí quyền chọn 50 KWN khi bán hợp đồng và sau đó không còn nhận được liên hệ nào từ người mua. Đây là điều người bán quyền chọn mong muốn; người bán quyền chọn mua có lãi khi hợp đồng quyền chọn không được thực hiện.",
+      "enClean": "Figure 20.5 shows the payoff to the writer of the call option. Recall that the buyer of the call option will let the option expire if the spot rate is less than KWN 1,200=USD 1 when the call option matures in six months. If this occurs, the writer of the option collected the KWN 50 option premium when the contract was sold and then never hears from the purchaser again. This is what the writer of the option is hoping for; the writer of the call option profits when the options contract is not exercised",
+      "viClean": "Hình 20.5 minh họa khoản thu từ quyền chọn mua của người bán quyền chọn. Hãy nhớ rằng người mua quyền chọn mua sẽ để quyền chọn hết hạn nếu tỷ giá giao ngay thấp hơn KWN 1.200=USD 1 khi quyền chọn mua đáo hạn sau sáu tháng. Nếu điều này xảy ra, người bán quyền chọn đã thu được phí quyền chọn 50 KWN khi bán hợp đồng và sau đó không còn nhận được liên hệ nào từ người mua. Đây là điều người bán quyền chọn mong muốn; người bán quyền chọn mua có lãi khi hợp đồng quyền chọn không được thực hiện."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/595d5eb52c205a04c08c9886d2312d120d0a81b7.vi.webp",
+      "number": "20.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khoản thu từ quyền chọn mua của người bán quyền chọn",
+      "captionEn": "The Payoff to the Writer of a Call Option"
+    },
+    {
+      "id": "para-00054",
+      "type": "paragraph",
+      "en": "If the spot rate is above <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,200</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, then the holder of the option will choose to exercise the right to purchase the won at the option strike price. Then the writer of the option will be obligated to sell the Korean won at a price of KWN 1,200/USD. If the spot rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,250</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the option writer will be obligated to sell the dollars for KWN 50 less than what they are worth; because the option writer was initially paid a KWN 50 premium for taking on that obligation, the option writer will just break even. For any exchange rate higher than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&nbsp;</mo><mn>1,250</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the writer of the call option will have a loss.",
+      "vi": "Nếu tỷ giá giao ngay cao hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.200</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, người nắm giữ quyền chọn sẽ chọn thực hiện quyền mua won theo giá thực hiện của quyền chọn. Khi đó, người bán quyền chọn có nghĩa vụ bán won Hàn Quốc với tỷ giá 1.200 KWN/USD. Nếu tỷ giá giao ngay là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.250</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, người bán quyền chọn có nghĩa vụ bán đô la với giá thấp hơn giá trị của chúng 50 KWN; vì ban đầu người bán quyền chọn đã nhận phí quyền chọn 50 KWN để gánh chịu nghĩa vụ này nên họ sẽ hòa vốn. Với mọi tỷ giá hối đoái cao hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>KWN</mi><mo>&#xA0;</mo><mn>1.250</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, người bán quyền chọn mua sẽ chịu khoản lỗ.",
+      "enClean": "If the spot rate is above KWN 1,200=USD 1, then the holder of the option will choose to exercise the right to purchase the won at the option strike price. Then the writer of the option will be obligated to sell the Korean won at a price of KWN 1,200/USD. If the spot rate is KWN 1,250=USD 1, the option writer will be obligated to sell the dollars for KWN 50 less than what they are worth; because the option writer was initially paid a KWN 50 premium for taking on that obligation, the option writer will just break even. For any exchange rate higher than KWN 1,250=USD 1, the writer of the call option will have a loss.",
+      "viClean": "Nếu tỷ giá giao ngay cao hơn KWN 1.200=USD 1, người nắm giữ quyền chọn sẽ chọn thực hiện quyền mua won theo giá thực hiện của quyền chọn. Khi đó, người bán quyền chọn có nghĩa vụ bán won Hàn Quốc với tỷ giá 1.200 KWN/USD. Nếu tỷ giá giao ngay là KWN 1.250=USD 1, người bán quyền chọn có nghĩa vụ bán đô la với giá thấp hơn giá trị của chúng 50 KWN; vì ban đầu người bán quyền chọn đã nhận phí quyền chọn 50 KWN để gánh chịu nghĩa vụ này nên họ sẽ hòa vốn. Với mọi tỷ giá hối đoái cao hơn KWN 1.250=USD 1, người bán quyền chọn mua sẽ chịu khoản lỗ."
+    },
+    {
+      "id": "para-00055",
+      "type": "paragraph",
+      "en": "The option contract is a zero-sum game. Any payoff the owner of the option receives is exactly equal to the loss the writer of the option has. Any loss the owner of the option has is exactly equal to the payoff the writer of the option receives.",
+      "vi": "Hợp đồng quyền chọn là một trò chơi có tổng bằng không. Khoản thu của người nắm giữ quyền chọn luôn bằng chính xác khoản lỗ của người bán quyền chọn. Khoản lỗ của người nắm giữ quyền chọn luôn bằng chính xác khoản thu của người bán quyền chọn.",
+      "enClean": "The option contract is a zero-sum game. Any payoff the owner of the option receives is exactly equal to the loss the writer of the option has. Any loss the owner of the option has is exactly equal to the payoff the writer of the option receives.",
+      "viClean": "Hợp đồng quyền chọn là một trò chơi có tổng bằng không. Khoản thu của người nắm giữ quyền chọn luôn bằng chính xác khoản lỗ của người bán quyền chọn. Khoản lỗ của người nắm giữ quyền chọn luôn bằng chính xác khoản thu của người bán quyền chọn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Put Options",
+      "vi": "Quyền chọn bán",
+      "enClean": "Put Options",
+      "viClean": "Quyền chọn bán"
+    },
+    {
+      "id": "para-00056",
+      "type": "paragraph",
+      "en": "While the call option you just considered gives the owner the right to buy an underlying asset, the put option gives the owner to right to sell an underlying asset. Take, for example, an Indian company that has a contract to provide graphic artwork for a US company. The US company will pay the Indian company 200,000 US dollars in three months.",
+      "vi": "Quyền chọn mua vừa xét cho người nắm giữ quyền được mua tài sản cơ sở, còn quyền chọn bán cho người nắm giữ quyền được bán tài sản cơ sở. Chẳng hạn, một công ty Ấn Độ ký hợp đồng cung cấp tác phẩm đồ họa cho một công ty Mỹ. Sau ba tháng, công ty Mỹ sẽ thanh toán cho công ty Ấn Độ 200.000 USD.",
+      "enClean": "While the call option you just considered gives the owner the right to buy an underlying asset, the put option gives the owner to right to sell an underlying asset. Take, for example, an Indian company that has a contract to provide graphic artwork for a US company. The US company will pay the Indian company 200,000 US dollars in three months.",
+      "viClean": "Quyền chọn mua vừa xét cho người nắm giữ quyền được mua tài sản cơ sở, còn quyền chọn bán cho người nắm giữ quyền được bán tài sản cơ sở. Chẳng hạn, một công ty Ấn Độ ký hợp đồng cung cấp tác phẩm đồ họa cho một công ty Mỹ. Sau ba tháng, công ty Mỹ sẽ thanh toán cho công ty Ấn Độ 200.000 USD."
+    },
+    {
+      "id": "para-00057",
+      "type": "paragraph",
+      "en": "While the Indian company receives US dollars, it must pay its workers in Indian rupees. Because the company does not know what the spot exchange rate will be in three months, it faces transaction risk and may be interested in hedging this exposure using a put option.",
+      "vi": "Mặc dù nhận đô la Mỹ, công ty Ấn Độ phải trả lương cho nhân viên bằng rupee Ấn Độ. Do không biết tỷ giá giao ngay sẽ là bao nhiêu sau ba tháng, công ty phải đối mặt với rủi ro giao dịch và có thể muốn phòng ngừa rủi ro này bằng quyền chọn bán.",
+      "enClean": "While the Indian company receives US dollars, it must pay its workers in Indian rupees. Because the company does not know what the spot exchange rate will be in three months, it faces transaction risk and may be interested in hedging this exposure using a put option.",
+      "viClean": "Mặc dù nhận đô la Mỹ, công ty Ấn Độ phải trả lương cho nhân viên bằng rupee Ấn Độ. Do không biết tỷ giá giao ngay sẽ là bao nhiêu sau ba tháng, công ty phải đối mặt với rủi ro giao dịch và có thể muốn phòng ngừa rủi ro này bằng quyền chọn bán."
+    },
+    {
+      "id": "para-00058",
+      "type": "paragraph",
+      "en": "The company knows that the current spot rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, meaning that the company would be able to use $200,000 to purchase <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&nbsp;</mo><mn>200,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mfrac><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn></mrow><mi>USD</mi></mfrac><mo>=</mo><mi>INR</mi><mo>&nbsp;</mo><mn>15,000,000</mn></mrow></math></span> if it possessed the $200,000 today. If the Indian rupee appreciates relative to the US dollar over the next three months, however, the company will receive fewer rupees when it makes the exchange; perhaps the company will not be able to purchase enough rupees to cover the wages of its employees.",
+      "vi": "Công ty biết tỷ giá giao ngay hiện tại là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&#xA0;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&#xA0;</mo><mn>1</mn></mrow></math></span>, nghĩa là nếu hiện có 200.000 USD, công ty có thể dùng số tiền đó để mua <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>USD</mi><mo>&#xA0;</mo><mn>200.000</mn><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mfrac><mrow><mi>INR</mi><mo>&#xA0;</mo><mn>75</mn></mrow><mi>USD</mi></mfrac><mo>=</mo><mi>INR</mi><mo>&#xA0;</mo><mn>15.000.000</mn></mrow></math></span>. Tuy nhiên, nếu rupee Ấn Độ lên giá so với đô la Mỹ trong ba tháng tới, công ty sẽ nhận được ít rupee hơn khi đổi tiền; có thể công ty sẽ không mua đủ rupee để trả lương cho nhân viên.",
+      "enClean": "The company knows that the current spot rate is INR 75=USD 1, meaning that the company would be able to use $200,000 to purchase USD 200,000 × INR 75USD=INR 15,000,000 if it possessed the $200,000 today. If the Indian rupee appreciates relative to the US dollar over the next three months, however, the company will receive fewer rupees when it makes the exchange; perhaps the company will not be able to purchase enough rupees to cover the wages of its employees.",
+      "viClean": "Công ty biết tỷ giá giao ngay hiện tại là INR 75=USD 1, nghĩa là nếu hiện có 200.000 USD, công ty có thể dùng số tiền đó để mua USD 200.000 × INR 75USD=INR 15.000.000. Tuy nhiên, nếu rupee Ấn Độ lên giá so với đô la Mỹ trong ba tháng tới, công ty sẽ nhận được ít rupee hơn khi đổi tiền; có thể công ty sẽ không mua đủ rupee để trả lương cho nhân viên."
+    },
+    {
+      "id": "para-00059",
+      "type": "paragraph",
+      "en": "Assume the company can purchase a put option that gives it the right to sell US dollars in three months at a strike price of INR 75/USD; the premium for this put option is INR 5. By purchasing this put option, the company is spending INR 5 to guarantee that it can sell its US dollars for rupees in three months at a price of INR 75/USD.",
+      "vi": "Giả sử công ty có thể mua một quyền chọn bán cho phép công ty bán đô la Mỹ sau ba tháng với giá thực hiện 75 INR/USD; phí quyền chọn của quyền chọn bán này là 5 INR. Khi mua quyền chọn bán, công ty chi 5 INR để bảo đảm có thể bán đô la Mỹ lấy rupee sau ba tháng với tỷ giá 75 INR/USD.",
+      "enClean": "Assume the company can purchase a put option that gives it the right to sell US dollars in three months at a strike price of INR 75/USD; the premium for this put option is INR 5. By purchasing this put option, the company is spending INR 5 to guarantee that it can sell its US dollars for rupees in three months at a price of INR 75/USD.",
+      "viClean": "Giả sử công ty có thể mua một quyền chọn bán cho phép công ty bán đô la Mỹ sau ba tháng với giá thực hiện 75 INR/USD; phí quyền chọn của quyền chọn bán này là 5 INR. Khi mua quyền chọn bán, công ty chi 5 INR để bảo đảm có thể bán đô la Mỹ lấy rupee sau ba tháng với tỷ giá 75 INR/USD."
+    },
+    {
+      "id": "para-00060",
+      "type": "paragraph",
+      "en": "If, in three months, when the company receives payment in US dollars, the spot exchange rate is higher than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the company will simply exchange the US dollars for rupees at that exchange rate, allowing the put option to expire without exercising it. The payoff to the company for the option is INR -5, the premium that was paid for the option that was never used (see <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 20.6\">Figure 20.6</a>).",
+      "vi": "Nếu sau ba tháng, khi nhận được khoản thanh toán bằng đô la Mỹ, tỷ giá giao ngay cao hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, công ty sẽ đổi đô la Mỹ sang rupee theo tỷ giá đó và để quyền chọn bán hết hạn mà không thực hiện quyền chọn. Khoản thu từ quyền chọn của công ty là -5 INR, tương ứng với phí quyền chọn đã trả cho quyền chọn nhưng không sử dụng (xem <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Hình 20.6\">Hình 20.6</a>).",
+      "enClean": "If, in three months, when the company receives payment in US dollars, the spot exchange rate is higher than INR 75=USD 1, the company will simply exchange the US dollars for rupees at that exchange rate, allowing the put option to expire without exercising it. The payoff to the company for the option is INR -5, the premium that was paid for the option that was never used (see Figure 20.6).",
+      "viClean": "Nếu sau ba tháng, khi nhận được khoản thanh toán bằng đô la Mỹ, tỷ giá giao ngay cao hơn INR 75=USD 1, công ty sẽ đổi đô la Mỹ sang rupee theo tỷ giá đó và để quyền chọn bán hết hạn mà không thực hiện quyền chọn. Khoản thu từ quyền chọn của công ty là -5 INR, tương ứng với phí quyền chọn đã trả cho quyền chọn nhưng không sử dụng (xem Hình 20.6)."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/630ef7ac392505daaa171b172b40cac7494df76b.vi.webp",
+      "number": "20.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khoản thu của người nắm giữ quyền chọn bán",
+      "captionEn": "The Payoff to the Holder of a Put Option"
+    },
+    {
+      "id": "para-00061",
+      "type": "paragraph",
+      "en": "If, however, in three months, the spot exchange rate is anything less than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, then the company will choose to exercise the option. If the spot rate is between <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the payoff for the option is negative. For example, if the spot exchange rate is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>72</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the company will exercise the option and receive three more Indian rupees per dollar than it would in the spot market. However, the company had to spend INR 5 for the option, so the payoff is INR -2. At a spot exchange rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the company has a zero payoff; the benefit of exercising the option, INR 5, is exactly equal to the price of purchasing the option, the premium of INR 5.",
+      "vi": "Tuy nhiên, nếu sau ba tháng, tỷ giá giao ngay thấp hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, công ty sẽ chọn thực hiện quyền chọn. Nếu tỷ giá giao ngay nằm trong khoảng từ <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> đến <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, khoản thu từ quyền chọn là âm. Chẳng hạn, nếu tỷ giá giao ngay là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>72</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, công ty sẽ thực hiện quyền chọn và nhận được nhiều hơn ba rupee Ấn Độ cho mỗi đô la so với khi giao dịch trên thị trường giao ngay. Tuy nhiên, công ty đã phải trả 5 INR để mua quyền chọn, nên khoản thu là -2 INR. Với tỷ giá giao ngay <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, khoản thu của công ty bằng không; lợi ích từ việc thực hiện quyền chọn, 5 INR, đúng bằng chi phí mua quyền chọn, tức phí quyền chọn 5 INR.",
+      "enClean": "If, however, in three months, the spot exchange rate is anything less than INR 75=USD 1, then the company will choose to exercise the option. If the spot rate is between INR 70=USD 1 and INR 75=USD 1, the payoff for the option is negative. For example, if the spot exchange rate is INR 72=USD 1, the company will exercise the option and receive three more Indian rupees per dollar than it would in the spot market. However, the company had to spend INR 5 for the option, so the payoff is INR -2. At a spot exchange rate of INR 70=USD 1, the company has a zero payoff; the benefit of exercising the option, INR 5, is exactly equal to the price of purchasing the option, the premium of INR 5.",
+      "viClean": "Tuy nhiên, nếu sau ba tháng, tỷ giá giao ngay thấp hơn INR 75=USD 1, công ty sẽ chọn thực hiện quyền chọn. Nếu tỷ giá giao ngay nằm trong khoảng từ INR 70=USD 1 đến INR 75=USD 1, khoản thu từ quyền chọn là âm. Chẳng hạn, nếu tỷ giá giao ngay là INR 72=USD 1, công ty sẽ thực hiện quyền chọn và nhận được nhiều hơn ba rupee Ấn Độ cho mỗi đô la so với khi giao dịch trên thị trường giao ngay. Tuy nhiên, công ty đã phải trả 5 INR để mua quyền chọn, nên khoản thu là -2 INR. Với tỷ giá giao ngay INR 70=USD 1, khoản thu của công ty bằng không; lợi ích từ việc thực hiện quyền chọn, 5 INR, đúng bằng chi phí mua quyền chọn, tức phí quyền chọn 5 INR."
+    },
+    {
+      "id": "para-00062",
+      "type": "paragraph",
+      "en": "If, in three months, the spot exchange rate is anything below <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the payoff of the put option is positive. At the theoretical extreme, if the USD became worthless and would purchase no rupees in the spot market when the company received the dollars, the company could exercise its option and receive INR 75/USD, and its payoff would be INR 70.",
+      "vi": "Nếu sau ba tháng, tỷ giá giao ngay thấp hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, khoản thu từ quyền chọn bán sẽ dương. Trong trường hợp cực đoan về mặt lý thuyết, nếu đô la Mỹ mất hết giá trị và không thể mua được rupee nào trên thị trường giao ngay khi công ty nhận đô la, công ty có thể thực hiện quyền chọn và nhận 75 INR/USD; khoản thu khi đó là 70 INR.",
+      "enClean": "If, in three months, the spot exchange rate is anything below INR 70=USD 1, the payoff of the put option is positive. At the theoretical extreme, if the USD became worthless and would purchase no rupees in the spot market when the company received the dollars, the company could exercise its option and receive INR 75/USD, and its payoff would be INR 70.",
+      "viClean": "Nếu sau ba tháng, tỷ giá giao ngay thấp hơn INR 70=USD 1, khoản thu từ quyền chọn bán sẽ dương. Trong trường hợp cực đoan về mặt lý thuyết, nếu đô la Mỹ mất hết giá trị và không thể mua được rupee nào trên thị trường giao ngay khi công ty nhận đô la, công ty có thể thực hiện quyền chọn và nhận 75 INR/USD; khoản thu khi đó là 70 INR."
+    },
+    {
+      "id": "para-00063",
+      "type": "paragraph",
+      "en": "Now that we have considered the payoff to a purchaser of a put contract, let’s consider the opposite side of the contract: the seller, or writer, of the put option. The writer of a put option is selling the right to sell dollars to the purchaser of the put option. The writer of the put option collects a premium for this. The writer of the put has no choice as to whether the put option will be exercised; the writer only has an obligation to honor the contract if the owner of the put option chooses to exercise it.",
+      "vi": "Sau khi đã xem xét khoản thu của người mua hợp đồng quyền chọn bán, hãy cùng xem xét phía đối ứng của hợp đồng: người bán, hay người phát hành quyền chọn bán. Người phát hành quyền chọn bán bán cho người mua quyền được bán đô la. Người phát hành quyền chọn bán nhận phí quyền chọn cho việc này. Người phát hành quyền chọn bán không thể quyết định liệu quyền chọn có được thực hiện hay không; họ chỉ có nghĩa vụ thực hiện hợp đồng nếu người nắm giữ quyền chọn bán chọn thực hiện quyền đó.",
+      "enClean": "Now that we have considered the payoff to a purchaser of a put contract, let’s consider the opposite side of the contract: the seller, or writer, of the put option. The writer of a put option is selling the right to sell dollars to the purchaser of the put option. The writer of the put option collects a premium for this. The writer of the put has no choice as to whether the put option will be exercised; the writer only has an obligation to honor the contract if the owner of the put option chooses to exercise it.",
+      "viClean": "Sau khi đã xem xét khoản thu của người mua hợp đồng quyền chọn bán, hãy cùng xem xét phía đối ứng của hợp đồng: người bán, hay người phát hành quyền chọn bán. Người phát hành quyền chọn bán bán cho người mua quyền được bán đô la. Người phát hành quyền chọn bán nhận phí quyền chọn cho việc này. Người phát hành quyền chọn bán không thể quyết định liệu quyền chọn có được thực hiện hay không; họ chỉ có nghĩa vụ thực hiện hợp đồng nếu người nắm giữ quyền chọn bán chọn thực hiện quyền đó."
+    },
+    {
+      "id": "para-00064",
+      "type": "paragraph",
+      "en": "The owner of the option will choose to let the option expire if the spot exchange rate is anything above <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>. If that is the case, the writer of the put option collects the INR 5 premium for writing the put, as shown by the horizontal line in <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 20.7\">Figure 20.7</a>. This is what the writer of the put is hoping will occur.",
+      "vi": "Người nắm giữ quyền chọn sẽ để quyền chọn hết hạn nếu tỷ giá giao ngay cao hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>. Trong trường hợp đó, người phát hành quyền chọn bán thu được khoản phí quyền chọn 5 INR khi phát hành quyền chọn bán, như đường nằm ngang trong <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Hình 20.7\">Hình 20.7</a>. Đây là điều mà người phát hành quyền chọn bán hy vọng sẽ xảy ra.",
+      "enClean": "The owner of the option will choose to let the option expire if the spot exchange rate is anything above INR 75=USD 1. If that is the case, the writer of the put option collects the INR 5 premium for writing the put, as shown by the horizontal line in Figure 20.7. This is what the writer of the put is hoping will occur.",
+      "viClean": "Người nắm giữ quyền chọn sẽ để quyền chọn hết hạn nếu tỷ giá giao ngay cao hơn INR 75=USD 1. Trong trường hợp đó, người phát hành quyền chọn bán thu được khoản phí quyền chọn 5 INR khi phát hành quyền chọn bán, như đường nằm ngang trong Hình 20.7. Đây là điều mà người phát hành quyền chọn bán hy vọng sẽ xảy ra."
+    },
+    {
+      "id": "fig-00006",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/ba6c476e683285e16f2962ea12ecae0861a85abe.vi.webp",
+      "number": "20.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Khoản thu của người phát hành quyền chọn bán",
+      "captionEn": "The Payoff to the Writer of a Put Option"
+    },
+    {
+      "id": "para-00065",
+      "type": "paragraph",
+      "en": "The owner of the option will choose to exercise the option if the exchange rate is less than <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>. If the spot exchange rate is between <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, the writer of the put option has a positive payoff. Although the writer must now purchase US dollars for a price higher than what the dollars are worth, the INR 5 premium that the writer received when entering into the position is more than enough to offset that loss.",
+      "vi": "Người nắm giữ quyền chọn sẽ chọn thực hiện quyền nếu tỷ giá hối đoái thấp hơn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>. Nếu tỷ giá giao ngay nằm trong khoảng từ <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span> đến <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>75</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, người phát hành quyền chọn bán có khoản thu dương. Mặc dù lúc này người phát hành phải mua đô la Mỹ với giá cao hơn giá trị thực của số đô la đó, khoản phí quyền chọn 5 INR nhận được khi tham gia vị thế là đủ để bù đắp khoản lỗ này.",
+      "enClean": "The owner of the option will choose to exercise the option if the exchange rate is less than INR 75=USD 1. If the spot exchange rate is between INR 70=USD 1 and INR 75=USD 1, the writer of the put option has a positive payoff. Although the writer must now purchase US dollars for a price higher than what the dollars are worth, the INR 5 premium that the writer received when entering into the position is more than enough to offset that loss.",
+      "viClean": "Người nắm giữ quyền chọn sẽ chọn thực hiện quyền nếu tỷ giá hối đoái thấp hơn INR 75=USD 1. Nếu tỷ giá giao ngay nằm trong khoảng từ INR 70=USD 1 đến INR 75=USD 1, người phát hành quyền chọn bán có khoản thu dương. Mặc dù lúc này người phát hành phải mua đô la Mỹ với giá cao hơn giá trị thực của số đô la đó, khoản phí quyền chọn 5 INR nhận được khi tham gia vị thế là đủ để bù đắp khoản lỗ này."
+    },
+    {
+      "id": "para-00066",
+      "type": "paragraph",
+      "en": "If the spot exchange rate drops below <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, however, the writer of the put option is losing more than INR 5 when the option is exercised, leaving the writer with a negative payoff. In the extreme, the writer of the put will have to purchase worthless US dollars for INR 75/USD, resulting in a loss of INR 70.",
+      "vi": "Tuy nhiên, nếu tỷ giá giao ngay giảm xuống dưới <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>INR</mi><mo>&nbsp;</mo><mn>70</mn><mo>=</mo><mi>USD</mi><mo>&nbsp;</mo><mn>1</mn></mrow></math></span>, người phát hành quyền chọn bán sẽ lỗ nhiều hơn 5 INR khi quyền chọn được thực hiện, khiến khoản thu của họ âm. Trong trường hợp cực đoan, người phát hành quyền chọn bán sẽ phải mua đô la Mỹ vô giá trị với giá 75 INR/USD, dẫn đến khoản lỗ 70 INR.",
+      "enClean": "If the spot exchange rate drops below INR 70=USD 1, however, the writer of the put option is losing more than INR 5 when the option is exercised, leaving the writer with a negative payoff. In the extreme, the writer of the put will have to purchase worthless US dollars for INR 75/USD, resulting in a loss of INR 70.",
+      "viClean": "Tuy nhiên, nếu tỷ giá giao ngay giảm xuống dưới INR 70=USD 1, người phát hành quyền chọn bán sẽ lỗ nhiều hơn 5 INR khi quyền chọn được thực hiện, khiến khoản thu của họ âm. Trong trường hợp cực đoan, người phát hành quyền chọn bán sẽ phải mua đô la Mỹ vô giá trị với giá 75 INR/USD, dẫn đến khoản lỗ 70 INR."
+    },
+    {
+      "id": "para-00067",
+      "type": "paragraph",
+      "en": "Notice that the payoff to the writer of the put is the negative of the payoff to the holder of the put at every spot price. The highest payoff occurs to the writer of the put when the option is never exercised. In that instance, the payoff to the writer is the premium that the holder of the put paid when purchasing the option (see <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 20.7\">Figure 20.7</a>).",
+      "vi": "Lưu ý rằng tại mọi mức tỷ giá giao ngay, khoản thu của người phát hành quyền chọn bán là số đối của khoản thu của người nắm giữ quyền chọn bán. Người phát hành quyền chọn bán đạt khoản thu cao nhất khi quyền chọn không bao giờ được thực hiện. Trong trường hợp đó, khoản thu của người phát hành là phí quyền chọn mà người nắm giữ quyền chọn bán đã trả khi mua quyền chọn (xem <a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Hình 20.7\">Hình 20.7</a>).",
+      "enClean": "Notice that the payoff to the writer of the put is the negative of the payoff to the holder of the put at every spot price. The highest payoff occurs to the writer of the put when the option is never exercised. In that instance, the payoff to the writer is the premium that the holder of the put paid when purchasing the option (see Figure 20.7).",
+      "viClean": "Lưu ý rằng tại mọi mức tỷ giá giao ngay, khoản thu của người phát hành quyền chọn bán là số đối của khoản thu của người nắm giữ quyền chọn bán. Người phát hành quyền chọn bán đạt khoản thu cao nhất khi quyền chọn không bao giờ được thực hiện. Trong trường hợp đó, khoản thu của người phát hành là phí quyền chọn mà người nắm giữ quyền chọn bán đã trả khi mua quyền chọn (xem Hình 20.7)."
+    },
+    {
+      "id": "para-00068",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 20.2\">Table 20.2</a> provides a summary of the positions that the parties who enter into options contract are in. Remember that the buyer of an option is always the one purchasing the right to do something. The seller or writer of an option is selling the right to make a decision; the seller has the obligation to fulfill the contract should the buyer of the option choose to exercise the option. The most the seller of an option can ever profit is by the premium that was paid for the option; this occurs when the option is not exercised.",
+      "vi": "<a href=\"../chapter-20/20-3-exchange-rates-and-risk.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 20.2\">Bảng 20.2</a> tóm tắt vị thế của các bên tham gia hợp đồng quyền chọn. Hãy nhớ rằng người mua quyền chọn luôn là bên mua quyền thực hiện một hành động nào đó. Người bán, hay người phát hành quyền chọn, bán quyền đưa ra quyết định; người bán có nghĩa vụ thực hiện hợp đồng nếu người mua quyền chọn chọn thực hiện quyền. Mức lợi nhuận tối đa mà người bán quyền chọn có thể thu được là khoản phí quyền chọn đã nhận khi bán quyền chọn; điều này xảy ra khi quyền chọn không được thực hiện.",
+      "enClean": "Table 20.2 provides a summary of the positions that the parties who enter into options contract are in. Remember that the buyer of an option is always the one purchasing the right to do something. The seller or writer of an option is selling the right to make a decision; the seller has the obligation to fulfill the contract should the buyer of the option choose to exercise the option. The most the seller of an option can ever profit is by the premium that was paid for the option; this occurs when the option is not exercised.",
+      "viClean": "Bảng 20.2 tóm tắt vị thế của các bên tham gia hợp đồng quyền chọn. Hãy nhớ rằng người mua quyền chọn luôn là bên mua quyền thực hiện một hành động nào đó. Người bán, hay người phát hành quyền chọn, bán quyền đưa ra quyết định; người bán có nghĩa vụ thực hiện hợp đồng nếu người mua quyền chọn chọn thực hiện quyền. Mức lợi nhuận tối đa mà người bán quyền chọn có thể thu được là khoản phí quyền chọn đã nhận khi bán quyền chọn; điều này xảy ra khi quyền chọn không được thực hiện."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "20.2",
+      "numberVi": "Bảng 20.2",
+      "numberEn": "Table 20.2",
+      "titleVi": "Tóm tắt các hợp đồng quyền chọn",
+      "titleEn": "Summary of Option Contracts",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th colspan=\"3\" data-align=\"center\" scope=\"colgroup\"> </th><th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Lợi ích</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Tác hại</th> </tr> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bên tham gia hợp đồng quyền chọn</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Quyền của bên tham gia</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nghĩa vụ của bên</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Khi nào</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Lợi nhuận tối đa</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Khi nào</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Khoản lỗ tối đa</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"left\">Người mua quyền chọn mua</td> <td class=\"vn\" data-align=\"left\">Mua</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở tăng</td> <td class=\"vn\" data-align=\"left\">Không giới hạn</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở giảm</td> <td class=\"vn\" data-align=\"left\">Phí quyền chọn đã trả</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Người bán quyền chọn mua</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">Bán</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở giảm</td> <td class=\"vn\" data-align=\"left\">Phí quyền chọn nhận được</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở tăng</td> <td class=\"vn\" data-align=\"left\">Không giới hạn</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Người mua quyền chọn bán</td> <td class=\"vn\" data-align=\"left\">Bán</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở giảm</td> <td class=\"vn\" data-align=\"left\">Giá thực hiện trừ phí quyền chọn</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở tăng</td> <td class=\"vn\" data-align=\"left\">Phí quyền chọn đã trả</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Người bán quyền chọn bán</td> <td class=\"vn\" data-align=\"left\">&nbsp;</td> <td class=\"vn\" data-align=\"left\">Mua</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở tăng</td> <td class=\"vn\" data-align=\"left\">Phí quyền chọn nhận được</td> <td class=\"vn\" data-align=\"left\">Giá tài sản cơ sở giảm</td> <td class=\"vn\" data-align=\"left\">Giá thực hiện trừ phí quyền chọn</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th colspan=\"3\" data-align=\"center\" scope=\"colgroup\"> </th><th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Benefits</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Harm</th> </tr> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Party to an Option Contract</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Right of the Party</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Obligation of the Party</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">When</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Maximum Profit</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">When</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Maximum Loss</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"left\">Buyer of a call</td> <td class=\"eng\" data-align=\"left\">To buy</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">Price of underlying rises</td> <td class=\"eng\" data-align=\"left\">Unlimited</td> <td class=\"eng\" data-align=\"left\">Price of underlying falls</td> <td class=\"eng\" data-align=\"left\">Premium paid</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Seller of a call</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">To sell</td> <td class=\"eng\" data-align=\"left\">Price of underlying falls</td> <td class=\"eng\" data-align=\"left\">Premium received</td> <td class=\"eng\" data-align=\"left\">Price of underlying rises</td> <td class=\"eng\" data-align=\"left\">Unlimited</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Buyer of a put</td> <td class=\"eng\" data-align=\"left\">To sell</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">Price of underlying falls</td> <td class=\"eng\" data-align=\"left\">Strike price minus premium</td> <td class=\"eng\" data-align=\"left\">Price of underlying rises</td> <td class=\"eng\" data-align=\"left\">Premium paid</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">Seller of a put</td> <td class=\"eng\" data-align=\"left\">&nbsp;</td> <td class=\"eng\" data-align=\"left\">To buy</td> <td class=\"eng\" data-align=\"left\">Price of underlying rises</td> <td class=\"eng\" data-align=\"left\">Premium received</td> <td class=\"eng\" data-align=\"left\">Price of underlying falls</td> <td class=\"eng\" data-align=\"left\">Strike price minus premium</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th colspan=\"3\" data-align=\"center\" scope=\"colgroup\"> </th><th><div class=\"th-vi\">Lợi ích</div><div class=\"th-en\">Benefits</div></th> <th><div class=\"th-vi\">Tác hại</div><div class=\"th-en\">Harm</div></th> </tr> <tr> <th><div class=\"th-vi\">Bên tham gia hợp đồng quyền chọn</div><div class=\"th-en\">Party to an Option Contract</div></th> <th><div class=\"th-vi\">Quyền của bên tham gia</div><div class=\"th-en\">Right of the Party</div></th> <th><div class=\"th-vi\">Nghĩa vụ của bên</div><div class=\"th-en\">Obligation of the Party</div></th> <th><div class=\"th-vi\">Khi nào</div><div class=\"th-en\">When</div></th> <th><div class=\"th-vi\">Lợi nhuận tối đa</div><div class=\"th-en\">Maximum Profit</div></th> <th><div class=\"th-vi\">Khi nào</div><div class=\"th-en\">When</div></th> <th><div class=\"th-vi\">Khoản lỗ tối đa</div><div class=\"th-en\">Maximum Loss</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Người mua quyền chọn mua</div><div class=\"cell-en\">Buyer of a call</div></td> <td><div class=\"cell-vi\">Mua</div><div class=\"cell-en\">To buy</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở tăng</div><div class=\"cell-en\">Price of underlying rises</div></td> <td><div class=\"cell-vi\">Không giới hạn</div><div class=\"cell-en\">Unlimited</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở giảm</div><div class=\"cell-en\">Price of underlying falls</div></td> <td><div class=\"cell-vi\">Phí quyền chọn đã trả</div><div class=\"cell-en\">Premium paid</div></td> </tr> <tr> <td><div class=\"cell-vi\">Người bán quyền chọn mua</div><div class=\"cell-en\">Seller of a call</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Bán</div><div class=\"cell-en\">To sell</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở giảm</div><div class=\"cell-en\">Price of underlying falls</div></td> <td><div class=\"cell-vi\">Phí quyền chọn nhận được</div><div class=\"cell-en\">Premium received</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở tăng</div><div class=\"cell-en\">Price of underlying rises</div></td> <td><div class=\"cell-vi\">Không giới hạn</div><div class=\"cell-en\">Unlimited</div></td> </tr> <tr> <td><div class=\"cell-vi\">Người mua quyền chọn bán</div><div class=\"cell-en\">Buyer of a put</div></td> <td><div class=\"cell-vi\">Bán</div><div class=\"cell-en\">To sell</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở giảm</div><div class=\"cell-en\">Price of underlying falls</div></td> <td><div class=\"cell-vi\">Giá thực hiện trừ phí quyền chọn</div><div class=\"cell-en\">Strike price minus premium</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở tăng</div><div class=\"cell-en\">Price of underlying rises</div></td> <td><div class=\"cell-vi\">Phí quyền chọn đã trả</div><div class=\"cell-en\">Premium paid</div></td> </tr> <tr> <td><div class=\"cell-vi\">Người bán quyền chọn bán</div><div class=\"cell-en\">Seller of a put</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">Mua</div><div class=\"cell-en\">To buy</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở tăng</div><div class=\"cell-en\">Price of underlying rises</div></td> <td><div class=\"cell-vi\">Phí quyền chọn nhận được</div><div class=\"cell-en\">Premium received</div></td> <td><div class=\"cell-vi\">Giá tài sản cơ sở giảm</div><div class=\"cell-en\">Price of underlying falls</div></td> <td><div class=\"cell-vi\">Giá thực hiện trừ phí quyền chọn</div><div class=\"cell-en\">Strike price minus premium</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "",
+          "vi": "",
+          "enHtml": "",
+          "viHtml": ""
+        },
+        {
+          "en": "Benefits",
+          "vi": "Lợi ích",
+          "enHtml": "Benefits",
+          "viHtml": "Lợi ích"
+        },
+        {
+          "en": "Harm",
+          "vi": "Tác hại",
+          "enHtml": "Harm",
+          "viHtml": "Tác hại"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Buyer of a call",
+            "vi": "Người mua quyền chọn mua",
+            "enHtml": "Buyer of a call",
+            "viHtml": "Người mua quyền chọn mua"
+          },
+          {
+            "en": "To buy",
+            "vi": "Mua",
+            "enHtml": "To buy",
+            "viHtml": "Mua"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "Price of underlying rises",
+            "vi": "Giá tài sản cơ sở tăng",
+            "enHtml": "Price of underlying rises",
+            "viHtml": "Giá tài sản cơ sở tăng"
+          },
+          {
+            "en": "Unlimited",
+            "vi": "Không giới hạn",
+            "enHtml": "Unlimited",
+            "viHtml": "Không giới hạn"
+          },
+          {
+            "en": "Price of underlying falls",
+            "vi": "Giá tài sản cơ sở giảm",
+            "enHtml": "Price of underlying falls",
+            "viHtml": "Giá tài sản cơ sở giảm"
+          },
+          {
+            "en": "Premium paid",
+            "vi": "Phí quyền chọn đã trả",
+            "enHtml": "Premium paid",
+            "viHtml": "Phí bảo hiểm đã trả"
+          }
+        ],
+        [
+          {
+            "en": "Seller of a call",
+            "vi": "Người bán quyền chọn mua",
+            "enHtml": "Seller of a call",
+            "viHtml": "Bên bán quyền chọn mua"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "To sell",
+            "vi": "Bán",
+            "enHtml": "To sell",
+            "viHtml": "Bán"
+          },
+          {
+            "en": "Price of underlying falls",
+            "vi": "Giá tài sản cơ sở giảm",
+            "enHtml": "Price of underlying falls",
+            "viHtml": "Giá tài sản cơ sở giảm"
+          },
+          {
+            "en": "Premium received",
+            "vi": "Phí quyền chọn nhận được",
+            "enHtml": "Premium received",
+            "viHtml": "Phí bảo hiểm nhận được"
+          },
+          {
+            "en": "Price of underlying rises",
+            "vi": "Giá tài sản cơ sở tăng",
+            "enHtml": "Price of underlying rises",
+            "viHtml": "Giá tài sản cơ sở tăng"
+          },
+          {
+            "en": "Unlimited",
+            "vi": "Không giới hạn",
+            "enHtml": "Unlimited",
+            "viHtml": "Không giới hạn"
+          }
+        ],
+        [
+          {
+            "en": "Buyer of a put",
+            "vi": "Người mua quyền chọn bán",
+            "enHtml": "Buyer of a put",
+            "viHtml": "Bên mua quyền chọn bán"
+          },
+          {
+            "en": "To sell",
+            "vi": "Bán",
+            "enHtml": "To sell",
+            "viHtml": "Bán"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "Price of underlying falls",
+            "vi": "Giá tài sản cơ sở giảm",
+            "enHtml": "Price of underlying falls",
+            "viHtml": "Giá tài sản cơ sở giảm"
+          },
+          {
+            "en": "Strike price minus premium",
+            "vi": "Giá thực hiện trừ phí quyền chọn",
+            "enHtml": "Strike price minus premium",
+            "viHtml": "Giá thực hiện trừ phí bảo hiểm"
+          },
+          {
+            "en": "Price of underlying rises",
+            "vi": "Giá tài sản cơ sở tăng",
+            "enHtml": "Price of underlying rises",
+            "viHtml": "Giá tài sản cơ sở tăng"
+          },
+          {
+            "en": "Premium paid",
+            "vi": "Phí quyền chọn đã trả",
+            "enHtml": "Premium paid",
+            "viHtml": "Phí quyền chọn đã trả"
+          }
+        ],
+        [
+          {
+            "en": "Seller of a put",
+            "vi": "Người bán quyền chọn bán",
+            "enHtml": "Seller of a put",
+            "viHtml": "Người bán quyền chọn bán"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "To buy",
+            "vi": "Mua",
+            "enHtml": "To buy",
+            "viHtml": "Mua"
+          },
+          {
+            "en": "Price of underlying rises",
+            "vi": "Giá tài sản cơ sở tăng",
+            "enHtml": "Price of underlying rises",
+            "viHtml": "Giá tài sản cơ sở tăng"
+          },
+          {
+            "en": "Premium received",
+            "vi": "Phí quyền chọn nhận được",
+            "enHtml": "Premium received",
+            "viHtml": "Phí quyền chọn nhận được"
+          },
+          {
+            "en": "Price of underlying falls",
+            "vi": "Giá tài sản cơ sở giảm",
+            "enHtml": "Price of underlying falls",
+            "viHtml": "Giá tài sản cơ sở giảm"
+          },
+          {
+            "en": "Strike price minus premium",
+            "vi": "Giá thực hiện trừ phí quyền chọn",
+            "enHtml": "Strike price minus premium",
+            "viHtml": "Giá thực hiện trừ phí quyền chọn"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích cuối trang",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích cuối trang"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"vn\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">6</a><span data-type=\"footnote-ref-content\">Mạng lưới Thông tin Nông nghiệp Toàn cầu. <em data-effect=\"italics\">Brazil: Báo cáo thường niên về cà phê năm 2019</em>. Báo cáo GAIN số BR19006. Washington, DC: Cơ quan Dịch vụ Nông nghiệp Nước ngoài thuộc Bộ Nông nghiệp Hoa Kỳ, tháng 5 năm 2019. <a href=\"https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" aria-label=\"Go to https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" data-bare-link=\"true\">https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf</a></span></li><li class=\"vn\" id=\"foot-00002\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">7</a><span data-type=\"footnote-ref-content\">Dữ liệu từ Hội đồng Thống đốc Cục Dự trữ Liên bang (Hoa Kỳ). “Tỷ giá hối đoái Brazil/US (DEXBZUS).” FRED. Ngân hàng Dự trữ Liên bang St. Louis, truy cập ngày 6 tháng 8 năm 2021. <a href=\"https://fred.stlouisfed.org/series/DEXBZUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXBZUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXBZUS</a></span></li><li class=\"vn\" id=\"foot-00003\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref3\">8</a><span data-type=\"footnote-ref-content\">Dữ liệu từ Hội đồng Thống đốc Cục Dự trữ Liên bang (Hoa Kỳ). “Tỷ giá hối đoái Nhật Bản/US (DEXJPUS).” FRED. Ngân hàng Dự trữ Liên bang St. Louis, truy cập ngày 6 tháng 8 năm 2021. <a href=\"https://fred.stlouisfed.org/series/DEXJPUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXJPUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXJPUS</a></span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">6</a><span data-type=\"footnote-ref-content\">Global Agricultural Information Network. <em data-effect=\"italics\">Brazil: Coffee Annual 2019</em>. GAIN Report No. BR19006. Washington, DC: USDA Foreign Agricultural Service, May 2019. <a href=\"https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" aria-label=\"Go to https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" data-bare-link=\"true\">https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf</a></span></li><li class=\"eng\" id=\"foot-00002\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">7</a><span data-type=\"footnote-ref-content\">Data from Board of Governors of the Federal Reserve System (US). “Brazil / US Foreign Exchange Rate (DEXBZUS).” FRED. Federal Reserve Bank of St. Louis, accessed August 6, 2021. <a href=\"https://fred.stlouisfed.org/series/DEXBZUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXBZUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXBZUS</a></span></li><li class=\"eng\" id=\"foot-00003\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref3\">8</a><span data-type=\"footnote-ref-content\">Data from Board of Governors of the Federal Reserve System (US). “Japan / US Foreign Exchange Rate (DEXJPUS).” FRED. Federal Reserve Bank of St. Louis, accessed August 6, 2021. <a href=\"https://fred.stlouisfed.org/series/DEXJPUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXJPUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXJPUS</a></span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng sub-en\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">6</a><span data-type=\"footnote-ref-content\">Global Agricultural Information Network. <em data-effect=\"italics\">Brazil: Coffee Annual 2019</em>. GAIN Report No. BR19006. Washington, DC: USDA Foreign Agricultural Service, May 2019. <a href=\"https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" aria-label=\"Go to https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" data-bare-link=\"true\">https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf</a></span></li><li class=\"vn sub-vi\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">6</a><span data-type=\"footnote-ref-content\">Mạng lưới Thông tin Nông nghiệp Toàn cầu. <em data-effect=\"italics\">Brazil: Báo cáo thường niên về cà phê năm 2019</em>. Báo cáo GAIN số BR19006. Washington, DC: Cơ quan Dịch vụ Nông nghiệp Nước ngoài thuộc Bộ Nông nghiệp Hoa Kỳ, tháng 5 năm 2019. <a href=\"https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" aria-label=\"Go to https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf\" data-bare-link=\"true\">https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf</a></span></li><li class=\"eng sub-en\" id=\"foot-00002\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">7</a><span data-type=\"footnote-ref-content\">Data from Board of Governors of the Federal Reserve System (US). “Brazil / US Foreign Exchange Rate (DEXBZUS).” FRED. Federal Reserve Bank of St. Louis, accessed August 6, 2021. <a href=\"https://fred.stlouisfed.org/series/DEXBZUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXBZUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXBZUS</a></span></li><li class=\"vn sub-vi\" id=\"foot-00002\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">7</a><span data-type=\"footnote-ref-content\">Dữ liệu từ Hội đồng Thống đốc Cục Dự trữ Liên bang (Hoa Kỳ). “Tỷ giá hối đoái Brazil/US (DEXBZUS).” FRED. Ngân hàng Dự trữ Liên bang St. Louis, truy cập ngày 6 tháng 8 năm 2021. <a href=\"https://fred.stlouisfed.org/series/DEXBZUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXBZUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXBZUS</a></span></li><li class=\"eng sub-en\" id=\"foot-00003\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref3\">8</a><span data-type=\"footnote-ref-content\">Data from Board of Governors of the Federal Reserve System (US). “Japan / US Foreign Exchange Rate (DEXJPUS).” FRED. Federal Reserve Bank of St. Louis, accessed August 6, 2021. <a href=\"https://fred.stlouisfed.org/series/DEXJPUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXJPUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXJPUS</a></span></li><li class=\"vn sub-vi\" id=\"foot-00003\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref3\">8</a><span data-type=\"footnote-ref-content\">Dữ liệu từ Hội đồng Thống đốc Cục Dự trữ Liên bang (Hoa Kỳ). “Tỷ giá hối đoái Nhật Bản/US (DEXJPUS).” FRED. Ngân hàng Dự trữ Liên bang St. Louis, truy cập ngày 6 tháng 8 năm 2021. <a href=\"https://fred.stlouisfed.org/series/DEXJPUS\" aria-label=\"Go to https://fred.stlouisfed.org/series/DEXJPUS\" data-bare-link=\"true\">https://fred.stlouisfed.org/series/DEXJPUS</a></span></li></ul>",
+      "items": [
+        {
+          "en": "6Global Agricultural Information Network. Brazil: Coffee Annual 2019. GAIN Report No. BR19006. Washington, DC: USDA Foreign Agricultural Service, May 2019. https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf",
+          "vi": "6Mạng lưới Thông tin Nông nghiệp Toàn cầu. Brazil: Báo cáo thường niên về cà phê năm 2019. Báo cáo GAIN số BR19006. Washington, DC: Cơ quan Dịch vụ Nông nghiệp Nước ngoài thuộc Bộ Nông nghiệp Hoa Kỳ, tháng 5 năm 2019. https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=Coffee%20Annual_Sao%20Paulo%20ATO_Brazil_5-16-2019.pdf"
+        },
+        {
+          "en": "7Data from Board of Governors of the Federal Reserve System (US). “Brazil / US Foreign Exchange Rate (DEXBZUS).” FRED. Federal Reserve Bank of St. Louis, accessed August 6, 2021. https://fred.stlouisfed.org/series/DEXBZUS",
+          "vi": "7Dữ liệu từ Hội đồng Thống đốc Cục Dự trữ Liên bang (Hoa Kỳ). “Tỷ giá hối đoái Brazil/US (DEXBZUS).” FRED. Ngân hàng Dự trữ Liên bang St. Louis, truy cập ngày 6 tháng 8 năm 2021. https://fred.stlouisfed.org/series/DEXBZUS"
+        },
+        {
+          "en": "8Data from Board of Governors of the Federal Reserve System (US). “Japan / US Foreign Exchange Rate (DEXJPUS).” FRED. Federal Reserve Bank of St. Louis, accessed August 6, 2021. https://fred.stlouisfed.org/series/DEXJPUS",
+          "vi": "8Dữ liệu từ Hội đồng Thống đốc Cục Dự trữ Liên bang (Hoa Kỳ). “Tỷ giá hối đoái Nhật Bản/US (DEXJPUS).” FRED. Ngân hàng Dự trữ Liên bang St. Louis, truy cập ngày 6 tháng 8 năm 2021. https://fred.stlouisfed.org/series/DEXJPUS"
+        }
+      ]
+    }
+  ]
+}

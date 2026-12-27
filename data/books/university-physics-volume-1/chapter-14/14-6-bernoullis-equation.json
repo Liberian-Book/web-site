@@ -1,0 +1,801 @@
+{
+  "slug": "14-6-bernoullis-equation",
+  "bookSlug": "university-physics-volume-1",
+  "chapter": "chapter-14",
+  "titleVi": "14.6 Phương trình Bernoulli",
+  "totalBlocks": 91,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Bernoulli’s Equation</span>",
+      "vi": "<span class=\"os-number\">14.6</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương trình Bernoulli</span>",
+      "enClean": "14.6 Bernoulli’s Equation",
+      "viClean": "14.6 Phương trình Bernoulli"
+    },
+    {
+      "id": "page_fd910e17-c880-43b0-846c-bab06146b2b8_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Bernoulli’s Equation</span>",
+      "vi": "<span class=\"os-number\">14.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phương trình Bernoulli</span>",
+      "enClean": "14.6 Bernoulli’s Equation",
+      "viClean": "14.6 Phương trình Bernoulli"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Learning Objectives",
+      "vi": "Mục tiêu học tập",
+      "enClean": "Learning Objectives",
+      "viClean": "Mục tiêu học tập"
+    },
+    {
+      "id": "para-00001",
+      "type": "paragraph",
+      "en": "By the end of this section, you will be able to:",
+      "vi": "Đến cuối phần này, bạn sẽ có thể:",
+      "enClean": "By the end of this section, you will be able to:",
+      "viClean": "Đến cuối phần này, bạn sẽ có thể:"
+    },
+    {
+      "id": "list-00001",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00001\" class=\"reader-content-list\"> <li class=\"vn\">Giải thích các số hạng trong phương trình Bernoulli</li> <li class=\"vn\">Giải thích mối liên hệ giữa phương trình Bernoulli và định luật bảo toàn năng lượng</li> <li class=\"vn\">Mô tả cách suy ra nguyên lý Bernoulli từ phương trình Bernoulli</li> <li class=\"vn\">Thực hiện các phép tính bằng nguyên lý Bernoulli</li> <li class=\"vn\">Mô tả một số ứng dụng của nguyên lý Bernoulli</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00001\" class=\"reader-content-list\"> <li class=\"eng\">Explain the terms in Bernoulli’s equation</li> <li class=\"eng\">Explain how Bernoulli’s equation is related to the conservation of energy</li> <li class=\"eng\">Describe how to derive Bernoulli’s principle from Bernoulli’s equation</li> <li class=\"eng\">Perform calculations using Bernoulli’s principle</li> <li class=\"eng\">Describe some applications of Bernoulli’s principle</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00001\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Explain the terms in Bernoulli’s equation</li><li class=\"vn sub-vi\">Giải thích các số hạng trong phương trình Bernoulli</li> <li class=\"eng sub-en\">Explain how Bernoulli’s equation is related to the conservation of energy</li><li class=\"vn sub-vi\">Giải thích mối liên hệ giữa phương trình Bernoulli và định luật bảo toàn năng lượng</li> <li class=\"eng sub-en\">Describe how to derive Bernoulli’s principle from Bernoulli’s equation</li><li class=\"vn sub-vi\">Mô tả cách suy ra nguyên lý Bernoulli từ phương trình Bernoulli</li> <li class=\"eng sub-en\">Perform calculations using Bernoulli’s principle</li><li class=\"vn sub-vi\">Thực hiện các phép tính bằng nguyên lý Bernoulli</li> <li class=\"eng sub-en\">Describe some applications of Bernoulli’s principle</li><li class=\"vn sub-vi\">Mô tả một số ứng dụng của nguyên lý Bernoulli</li> </ul>",
+      "items": [
+        {
+          "en": "Explain the terms in Bernoulli’s equation",
+          "vi": "Giải thích các số hạng trong phương trình Bernoulli"
+        },
+        {
+          "en": "Explain how Bernoulli’s equation is related to the conservation of energy",
+          "vi": "Giải thích mối liên hệ giữa phương trình Bernoulli và định luật bảo toàn năng lượng"
+        },
+        {
+          "en": "Describe how to derive Bernoulli’s principle from Bernoulli’s equation",
+          "vi": "Mô tả cách suy ra nguyên lý Bernoulli từ phương trình Bernoulli"
+        },
+        {
+          "en": "Perform calculations using Bernoulli’s principle",
+          "vi": "Thực hiện các phép tính bằng nguyên lý Bernoulli"
+        },
+        {
+          "en": "Describe some applications of Bernoulli’s principle",
+          "vi": "Mô tả một số ứng dụng của nguyên lý Bernoulli"
+        }
+      ]
+    },
+    {
+      "id": "fs-id1170960194117",
+      "type": "paragraph",
+      "en": "As we showed in <a href=\"../chapter-14/14-5-fluid-dynamics.html#CNX_UPhysics_Figure_14_05_TubeNarrow\" class=\"autogenerated-content\" aria-label=\"View Figure 14.27\" data-page-slug=\"14-5-fluid-dynamics\" data-page-uuid=\"01ce8cac-51a5-4a8d-ba95-7f7e386f191c\" data-page-fragment=\"CNX_UPhysics_Figure_14_05_TubeNarrow\">Figure 14.27</a>, when a fluid flows into a narrower channel, its speed increases. That means its kinetic energy also increases. The increased kinetic energy comes from the net work done on the fluid to push it into the channel. Also, if the fluid changes vertical position, work is done on the fluid by the gravitational force.",
+      "vi": "Như đã trình bày trong <a href=\"../chapter-14/14-5-fluid-dynamics.html#CNX_UPhysics_Figure_14_05_TubeNarrow\" class=\"autogenerated-content\" aria-label=\"Xem Hình 14.27\" data-page-slug=\"14-5-fluid-dynamics\" data-page-uuid=\"01ce8cac-51a5-4a8d-ba95-7f7e386f191c\" data-page-fragment=\"CNX_UPhysics_Figure_14_05_TubeNarrow\">Hình 14.27</a>, khi chất lưu chảy vào một kênh hẹp hơn, tốc độ của nó tăng lên. Điều đó có nghĩa là động năng của nó cũng tăng lên. Động năng tăng thêm là do công toàn phần thực hiện lên chất lưu để đẩy nó vào trong kênh. Ngoài ra, nếu chất lưu thay đổi vị trí theo phương thẳng đứng, lực hấp dẫn sẽ thực hiện công lên chất lưu.",
+      "enClean": "As we showed in Figure 14.27, when a fluid flows into a narrower channel, its speed increases. That means its kinetic energy also increases. The increased kinetic energy comes from the net work done on the fluid to push it into the channel. Also, if the fluid changes vertical position, work is done on the fluid by the gravitational force.",
+      "viClean": "Như đã trình bày trong Hình 14.27, khi chất lưu chảy vào một kênh hẹp hơn, tốc độ của nó tăng lên. Điều đó có nghĩa là động năng của nó cũng tăng lên. Động năng tăng thêm là do công toàn phần thực hiện lên chất lưu để đẩy nó vào trong kênh. Ngoài ra, nếu chất lưu thay đổi vị trí theo phương thẳng đứng, lực hấp dẫn sẽ thực hiện công lên chất lưu."
+    },
+    {
+      "id": "fs-id1170959731449",
+      "type": "paragraph",
+      "en": "A pressure difference occurs when the channel narrows. This pressure difference results in a net force on the fluid because the pressure times the area equals the force, and this net force does work. Recall the work-energy theorem,",
+      "vi": "Sự chênh lệch áp suất xuất hiện khi kênh bị thu hẹp. Sự chênh lệch áp suất này tạo ra một lực tổng cộng tác dụng lên chất lưu, vì tích của áp suất và diện tích bằng lực, và lực tổng cộng này thực hiện công. Hãy nhớ lại định lý công – động năng,",
+      "enClean": "A pressure difference occurs when the channel narrows. This pressure difference results in a net force on the fluid because the pressure times the area equals the force, and this net force does work. Recall the work-energy theorem,",
+      "viClean": "Sự chênh lệch áp suất xuất hiện khi kênh bị thu hẹp. Sự chênh lệch áp suất này tạo ra một lực tổng cộng tác dụng lên chất lưu, vì tích của áp suất và diện tích bằng lực, và lực tổng cộng này thực hiện công. Hãy nhớ lại định lý công – động năng,"
+    },
+    {
+      "id": "fs-id1170959784297",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>W</mi><mrow><mtext>net</mtext></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msubsup><mi>v</mi><mn>0</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>W</mi><mrow><mtext>net</mtext></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msubsup><mi>v</mi><mn>0</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>W</mi><mrow><mtext>tổng</mtext></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msubsup><mi>v</mi><mn>0</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>W</mi><mrow><mtext>tổng</mtext></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>m</mi><msubsup><mi>v</mi><mn>0</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "Wnet=12mv2−12mv02.Wnet=12mv2−12mv02.",
+      "viClean": "Wtổng=12mv2−12mv02.Wtổng=12mv2−12mv02."
+    },
+    {
+      "id": "fs-id1170957564091",
+      "type": "paragraph",
+      "en": "The net work done increases the fluid’s kinetic energy. As a result, the pressure drops in a rapidly moving fluid whether or not the fluid is confined to a tube.",
+      "vi": "Công tổng cộng thực hiện làm tăng động năng của chất lưu. Do đó, áp suất giảm trong chất lưu chuyển động nhanh, bất kể chất lưu có bị giới hạn trong một ống hay không.",
+      "enClean": "The net work done increases the fluid’s kinetic energy. As a result, the pressure drops in a rapidly moving fluid whether or not the fluid is confined to a tube.",
+      "viClean": "Công tổng cộng thực hiện làm tăng động năng của chất lưu. Do đó, áp suất giảm trong chất lưu chuyển động nhanh, bất kể chất lưu có bị giới hạn trong một ống hay không."
+    },
+    {
+      "id": "fs-id1170959698096",
+      "type": "paragraph",
+      "en": "There are many common examples of pressure dropping in rapidly moving fluids. For instance, shower curtains have a disagreeable habit of bulging into the shower stall when the shower is on. The reason is that the high-velocity stream of water and air creates a region of lower pressure inside the shower, whereas the pressure on the other side remains at the standard atmospheric pressure. This pressure difference results in a net force, pushing the curtain inward. Similarly, when a car passes a truck on the highway, the two vehicles seem to pull toward each other. The reason is the same: The high velocity of the air between the car and the truck creates a region of lower pressure between the vehicles, and they are pushed together by greater pressure on the outside (<a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_TruckCar\" class=\"autogenerated-content\" aria-label=\"View Figure 14.29\">Figure 14.29</a>). This effect was observed as far back as the mid-1800s, when it was found that trains passing in opposite directions tipped precariously toward one another.",
+      "vi": "Có nhiều ví dụ phổ biến về hiện tượng áp suất giảm trong các chất lưu chuyển động nhanh. Chẳng hạn, rèm phòng tắm thường phồng vào phía trong buồng tắm khi vòi sen đang hoạt động. Nguyên nhân là dòng nước và không khí có vận tốc cao tạo ra một vùng áp suất thấp hơn bên trong buồng tắm, trong khi áp suất ở phía bên kia vẫn bằng áp suất khí quyển tiêu chuẩn. Sự chênh lệch áp suất này tạo ra một lực tổng hợp đẩy rèm vào phía trong. Tương tự, khi một ô tô vượt qua một xe tải trên đường cao tốc, hai phương tiện dường như hút về phía nhau. Nguyên nhân cũng tương tự: Không khí có vận tốc cao giữa ô tô và xe tải tạo ra một vùng áp suất thấp hơn giữa hai phương tiện, và chúng bị đẩy lại gần nhau bởi áp suất lớn hơn ở phía ngoài (<a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_TruckCar\" class=\"autogenerated-content\" aria-label=\"Xem Hình 14.29\">Hình 14.29</a>). Hiện tượng này đã được quan sát từ giữa những năm 1800, khi người ta phát hiện rằng các đoàn tàu chạy ngược chiều nhau bị nghiêng một cách nguy hiểm về phía nhau.",
+      "enClean": "There are many common examples of pressure dropping in rapidly moving fluids. For instance, shower curtains have a disagreeable habit of bulging into the shower stall when the shower is on. The reason is that the high-velocity stream of water and air creates a region of lower pressure inside the shower, whereas the pressure on the other side remains at the standard atmospheric pressure. This pressure difference results in a net force, pushing the curtain inward. Similarly, when a car passes a truck on the highway, the two vehicles seem to pull toward each other. The reason is the same: The high velocity of the air between the car and the truck creates a region of lower pressure between the vehicles, and they are pushed together by greater pressure on the outside (Figure 14.29). This effect was observed as far back as the mid-1800s, when it was found that trains passing in opposite directions tipped precariously toward one another.",
+      "viClean": "Có nhiều ví dụ phổ biến về hiện tượng áp suất giảm trong các chất lưu chuyển động nhanh. Chẳng hạn, rèm phòng tắm thường phồng vào phía trong buồng tắm khi vòi sen đang hoạt động. Nguyên nhân là dòng nước và không khí có vận tốc cao tạo ra một vùng áp suất thấp hơn bên trong buồng tắm, trong khi áp suất ở phía bên kia vẫn bằng áp suất khí quyển tiêu chuẩn. Sự chênh lệch áp suất này tạo ra một lực tổng hợp đẩy rèm vào phía trong. Tương tự, khi một ô tô vượt qua một xe tải trên đường cao tốc, hai phương tiện dường như hút về phía nhau. Nguyên nhân cũng tương tự: Không khí có vận tốc cao giữa ô tô và xe tải tạo ra một vùng áp suất thấp hơn giữa hai phương tiện, và chúng bị đẩy lại gần nhau bởi áp suất lớn hơn ở phía ngoài (Hình 14.29). Hiện tượng này đã được quan sát từ giữa những năm 1800, khi người ta phát hiện rằng các đoàn tàu chạy ngược chiều nhau bị nghiêng một cách nguy hiểm về phía nhau."
+    },
+    {
+      "id": "CNX_UPhysics_Figure_14_06_TruckCar",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/ad862df1564ff87b4890b35ebdfbad23925b7260.jpg",
+      "number": "14.29",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hình nhìn từ trên xuống của một ô tô đang vượt qua một xe tải trên đường cao tốc. Không khí đi qua giữa hai phương tiện chảy trong một kênh hẹp hơn và phải tăng tốc độ (<math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math> lớn hơn <math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math>), làm cho áp suất giữa chúng giảm xuống (<math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mtext>i</mtext></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mtext>i</mtext></msub></mrow></annotation-xml></semantics></math> nhỏ hơn <math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mtext>o</mtext></msub><mo stretchy=\"false\">)</mo><mtext>.</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mtext>o</mtext></msub><mo stretchy=\"false\">)</mo><mtext>.</mtext></mrow></annotation-xml></semantics></math>). Áp suất lớn hơn ở phía ngoài đẩy ô tô và xe tải lại gần nhau.",
+      "captionEn": "An overhead view of a car passing a truck on a highway. Air passing between the vehicles flows in a narrower channel and must increase its speed (<math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math> is greater than <math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math>), causing the pressure between them to drop (<math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mtext>i</mtext></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mtext>i</mtext></msub></mrow></annotation-xml></semantics></math> is less than <math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mtext>o</mtext></msub><mo stretchy=\"false\">)</mo><mtext>.</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mtext>o</mtext></msub><mo stretchy=\"false\">)</mo><mtext>.</mtext></mrow></annotation-xml></semantics></math> Greater pressure on the outside pushes the car and truck together."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Energy Conservation and Bernoulli’s Equation",
+      "vi": "Định luật bảo toàn năng lượng và phương trình Bernoulli",
+      "enClean": "Energy Conservation and Bernoulli’s Equation",
+      "viClean": "Định luật bảo toàn năng lượng và phương trình Bernoulli"
+    },
+    {
+      "id": "fs-id1170959699159",
+      "type": "paragraph",
+      "en": "The application of the principle of conservation of energy to frictionless laminar flow leads to a very useful relation between pressure and flow speed in a fluid. This relation is called <span data-type=\"term\" id=\"term-00001\" group-by=\"B\">Bernoulli’s equation</span>, named after Daniel <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"B\">Bernoulli</span> (1700–1782), who published his studies on fluid motion in his book <em data-effect=\"italics\">Hydrodynamica</em> (1738).",
+      "vi": "Việc áp dụng định luật bảo toàn năng lượng cho dòng chảy tầng không có lực ma sát dẫn đến một mối quan hệ rất hữu ích giữa áp suất và tốc độ dòng chảy trong chất lưu. Mối quan hệ này được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"B\">phương trình Bernoulli</span>, được đặt theo tên của Daniel <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"B\">Bernoulli</span> (1700–1782), người đã công bố các nghiên cứu về chuyển động của chất lưu trong cuốn sách <em data-effect=\"italics\">Hydrodynamica</em> (1738).",
+      "enClean": "The application of the principle of conservation of energy to frictionless laminar flow leads to a very useful relation between pressure and flow speed in a fluid. This relation is called Bernoulli’s equation, named after Daniel Bernoulli (1700–1782), who published his studies on fluid motion in his book Hydrodynamica (1738).",
+      "viClean": "Việc áp dụng định luật bảo toàn năng lượng cho dòng chảy tầng không có lực ma sát dẫn đến một mối quan hệ rất hữu ích giữa áp suất và tốc độ dòng chảy trong chất lưu. Mối quan hệ này được gọi là phương trình Bernoulli, được đặt theo tên của Daniel Bernoulli (1700–1782), người đã công bố các nghiên cứu về chuyển động của chất lưu trong cuốn sách Hydrodynamica (1738)."
+    },
+    {
+      "id": "fs-id1170960164239",
+      "type": "paragraph",
+      "en": "Consider an incompressible fluid flowing through a pipe that has a varying diameter and height, as shown in <a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_Bernoullis\" class=\"autogenerated-content\" aria-label=\"View Figure 14.30\">Figure 14.30</a>. Subscripts 1 and 2 in the figure denote two locations along the pipe and illustrate the relationships between the areas of the cross sections <em data-effect=\"italics\">A</em>, the speed of flow <em data-effect=\"italics\">v</em>, the height from ground <em data-effect=\"italics\">h</em>, and the pressure <em data-effect=\"italics\">p</em> at each point. We assume here that the density at the two points is the same—therefore, density is denoted by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>ρ</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>ρ</mi></annotation-xml></semantics></math></span> without any subscripts—and since the fluid is incompressible, the shaded volumes must be equal.",
+      "vi": "Xét một chất lưu không nén được chảy qua một ống có đường kính và độ cao thay đổi, như minh họa trong <a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_Bernoullis\" class=\"autogenerated-content\" aria-label=\"Xem Hình 14.30\">Hình 14.30</a>. Các chỉ số dưới 1 và 2 trong hình biểu thị hai vị trí dọc theo ống, đồng thời minh họa mối quan hệ giữa diện tích các tiết diện <em data-effect=\"italics\">A</em>, tốc độ dòng chảy <em data-effect=\"italics\">v</em>, độ cao so với mặt đất <em data-effect=\"italics\">h</em> và áp suất <em data-effect=\"italics\">p</em> tại mỗi điểm. Ở đây, chúng ta giả sử khối lượng riêng tại hai điểm là như nhau (do đó, khối lượng riêng được ký hiệu là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>ρ</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>ρ</mi></annotation-xml></semantics></math></span> mà không có chỉ số dưới), và vì chất lưu không nén được nên các thể tích được tô bóng phải bằng nhau.",
+      "enClean": "Consider an incompressible fluid flowing through a pipe that has a varying diameter and height, as shown in Figure 14.30. Subscripts 1 and 2 in the figure denote two locations along the pipe and illustrate the relationships between the areas of the cross sections A, the speed of flow v, the height from ground h, and the pressure p at each point. We assume here that the density at the two points is the same—therefore, density is denoted by ρρ without any subscripts—and since the fluid is incompressible, the shaded volumes must be equal.",
+      "viClean": "Xét một chất lưu không nén được chảy qua một ống có đường kính và độ cao thay đổi, như minh họa trong Hình 14.30. Các chỉ số dưới 1 và 2 trong hình biểu thị hai vị trí dọc theo ống, đồng thời minh họa mối quan hệ giữa diện tích các tiết diện A, tốc độ dòng chảy v, độ cao so với mặt đất h và áp suất p tại mỗi điểm. Ở đây, chúng ta giả sử khối lượng riêng tại hai điểm là như nhau (do đó, khối lượng riêng được ký hiệu là ρρ mà không có chỉ số dưới), và vì chất lưu không nén được nên các thể tích được tô bóng phải bằng nhau."
+    },
+    {
+      "id": "CNX_UPhysics_Figure_14_06_Bernoullis",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/e4a1886aca2939f9e64cfaa7c39e57fe28e5cc9a.vi.webp",
+      "number": "14.30",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hình học được sử dụng để suy ra phương trình Bernoulli.",
+      "captionEn": "The geometry used for the derivation of Bernoulli’s equation."
+    },
+    {
+      "id": "fs-id1170959709015",
+      "type": "paragraph",
+      "en": "We also assume that there are no viscous forces in the fluid, so the energy of any part of the fluid will be conserved. To derive Bernoulli’s equation, we first calculate the work that was done on the fluid:",
+      "vi": "Chúng ta cũng giả sử rằng trong chất lưu không có lực nhớt, vì vậy năng lượng của bất kỳ phần nào của chất lưu đều được bảo toàn. Để suy ra phương trình Bernoulli, trước hết chúng ta tính công đã thực hiện lên chất lưu:",
+      "enClean": "We also assume that there are no viscous forces in the fluid, so the energy of any part of the fluid will be conserved. To derive Bernoulli’s equation, we first calculate the work that was done on the fluid:",
+      "viClean": "Chúng ta cũng giả sử rằng trong chất lưu không có lực nhớt, vì vậy năng lượng của bất kỳ phần nào của chất lưu đều được bảo toàn. Để suy ra phương trình Bernoulli, trước hết chúng ta tính công đã thực hiện lên chất lưu:"
+    },
+    {
+      "id": "fs-id1170959658621",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "dW=F1dx1−F2dx2dW=F1dx1−F2dx2",
+      "viClean": "dW=F1dx1−F2dx2dW=F1dx1−F2dx2"
+    },
+    {
+      "id": "fs-id1170959641396",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mi>d</mi><mi>V</mi><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><mi>d</mi><mi>V</mi><mo>=</mo><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mi>d</mi><mi>V</mi><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><mi>d</mi><mi>V</mi><mo>=</mo><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mi>d</mi><mi>V</mi><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><mi>d</mi><mi>V</mi><mo>=</mo><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>W</mi><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub><mi>d</mi><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub><mi>d</mi><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mi>d</mi><mi>V</mi><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><mi>d</mi><mi>V</mi><mo>=</mo><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "dW=p1A1dx1−p2A2dx2=p1dV−p2dV=(p1−p2)dV.dW=p1A1dx1−p2A2dx2=p1dV−p2dV=(p1−p2)dV.",
+      "viClean": "dW=p1A1dx1−p2A2dx2=p1dV−p2dV=(p1−p2)dV.dW=p1A1dx1−p2A2dx2=p1dV−p2dV=(p1−p2)dV."
+    },
+    {
+      "id": "fs-id1170959709086",
+      "type": "paragraph",
+      "en": "The work done was due to the conservative force of gravity and the change in the kinetic energy of the fluid. The change in the kinetic energy of the fluid is equal to",
+      "vi": "Công được thực hiện là do lực thế hấp dẫn và sự thay đổi động năng của chất lưu. Độ biến thiên động năng của chất lưu bằng",
+      "enClean": "The work done was due to the conservative force of gravity and the change in the kinetic energy of the fluid. The change in the kinetic energy of the fluid is equal to",
+      "viClean": "Công được thực hiện là do lực thế hấp dẫn và sự thay đổi động năng của chất lưu. Độ biến thiên động năng của chất lưu bằng"
+    },
+    {
+      "id": "fs-id1170959675282",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>2</mn></msub><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>1</mn></msub><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>2</mn></msub><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>1</mn></msub><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>2</mn></msub><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>1</mn></msub><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>2</mn></msub><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>m</mi><mn>1</mn></msub><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "dK=12m2v22−12m1v12=12ρdV(v22−v12).dK=12m2v22−12m1v12=12ρdV(v22−v12).",
+      "viClean": "dK=12m2v22−12m1v12=12ρdV(v22−v12).dK=12m2v22−12m1v12=12ρdV(v22−v12)."
+    },
+    {
+      "id": "fs-id1170959756251",
+      "type": "paragraph",
+      "en": "The change in potential energy is",
+      "vi": "Độ biến thiên thế năng là",
+      "enClean": "The change in potential energy is",
+      "viClean": "Độ biến thiên thế năng là"
+    },
+    {
+      "id": "fs-id1170960174956",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>U</mi><mo>=</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>U</mi><mo>=</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>d</mi><mi>U</mi><mo>=</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>d</mi><mi>U</mi><mo>=</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><mi>m</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "dU=mgh2−mgh1=ρdVg(h2−h1).dU=mgh2−mgh1=ρdVg(h2−h1).",
+      "viClean": "dU=mgh2−mgh1=ρdVg(h2−h1).dU=mgh2−mgh1=ρdVg(h2−h1)."
+    },
+    {
+      "id": "fs-id1170959696947",
+      "type": "paragraph",
+      "en": "The energy equation then becomes",
+      "vi": "Khi đó, phương trình năng lượng trở thành",
+      "enClean": "The energy equation then becomes",
+      "viClean": "Khi đó, phương trình năng lượng trở thành"
+    },
+    {
+      "id": "fs-id1170959693064",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mtable><mtr><mtd columnalign=\"right\"><mi>d</mi><mi>W</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mi>d</mi><mi>K</mi><mo>+</mo><mi>d</mi><mi>U</mi></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mtd></mtr></mtable></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtable><mtr><mtd columnalign=\"right\"><mi>d</mi><mi>W</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mi>d</mi><mi>K</mi><mo>+</mo><mi>d</mi><mi>U</mi></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mtd></mtr></mtable></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mtable><mtr><mtd columnalign=\"right\"><mi>d</mi><mi>W</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mi>d</mi><mi>K</mi><mo>+</mo><mi>d</mi><mi>U</mi></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mtd></mtr></mtable></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtable><mtr><mtd columnalign=\"right\"><mi>d</mi><mi>W</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mi>d</mi><mi>K</mi><mo>+</mo><mi>d</mi><mi>U</mi></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow><mi>d</mi><mi>V</mi></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mi>d</mi><mi>V</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>d</mi><mi>V</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow></mtd></mtr>\n<mtr><mtd columnalign=\"right\"><mrow><mo>(</mo><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub></mrow><mo>)</mo></mrow></mtd><mtd columnalign=\"left\"><mo>=</mo></mtd><mtd columnalign=\"left\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mrow><mo>(</mo><mrow><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mo>)</mo></mrow><mo>+</mo><mi>ρ</mi><mi>g</mi><mrow><mo>(</mo><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mo>)</mo></mrow><mo>.</mo></mtd></mtr></mtable></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "dW=dK+dU (p1−p2)dV=12ρdV(v22−v12)+ρdVg(h2−h1) (p1−p2)=12ρ(v22−v12)+ρg(h2−h1).dW=dK+dU (p1−p2)dV=12ρdV(v22−v12)+ρdVg(h2−h1) (p1−p2)=12ρ(v22−v12)+ρg(h2−h1).",
+      "viClean": "dW=dK+dU (p1−p2)dV=12ρdV(v22−v12)+ρdVg(h2−h1) (p1−p2)=12ρ(v22−v12)+ρg(h2−h1).dW=dK+dU (p1−p2)dV=12ρdV(v22−v12)+ρdVg(h2−h1) (p1−p2)=12ρ(v22−v12)+ρg(h2−h1)."
+    },
+    {
+      "id": "fs-id1170957416473",
+      "type": "paragraph",
+      "en": "Rearranging the equation gives Bernoulli’s equation:",
+      "vi": "Sắp xếp lại phương trình, ta thu được phương trình Bernoulli:",
+      "enClean": "Rearranging the equation gives Bernoulli’s equation:",
+      "viClean": "Sắp xếp lại phương trình, ta thu được phương trình Bernoulli:"
+    },
+    {
+      "id": "fs-id1170957441861",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1+12ρv12+ρgh1=p2+12ρv22+ρgh2.p1+12ρv12+ρgh1=p2+12ρv22+ρgh2.",
+      "viClean": "p1+12ρv12+ρgh1=p2+12ρv22+ρgh2.p1+12ρv12+ρgh1=p2+12ρv22+ρgh2."
+    },
+    {
+      "id": "fs-id1170959649515",
+      "type": "paragraph",
+      "en": "This relation states that the mechanical energy of any part of the fluid changes as a result of the work done by the fluid external to that part, due to varying pressure along the way. Since the two points were chosen arbitrarily, we can write Bernoulli’s equation more generally as a conservation principle along the flow.",
+      "vi": "Mối quan hệ này cho biết cơ năng của bất kỳ phần nào của chất lưu thay đổi do công do chất lưu thực hiện lên phần đó từ bên ngoài, bởi áp suất thay đổi dọc theo dòng chảy. Vì hai điểm được chọn tùy ý, ta có thể viết phương trình Bernoulli một cách tổng quát hơn dưới dạng một nguyên lý bảo toàn dọc theo dòng chảy.",
+      "enClean": "This relation states that the mechanical energy of any part of the fluid changes as a result of the work done by the fluid external to that part, due to varying pressure along the way. Since the two points were chosen arbitrarily, we can write Bernoulli’s equation more generally as a conservation principle along the flow.",
+      "viClean": "Mối quan hệ này cho biết cơ năng của bất kỳ phần nào của chất lưu thay đổi do công do chất lưu thực hiện lên phần đó từ bên ngoài, bởi áp suất thay đổi dọc theo dòng chảy. Vì hai điểm được chọn tùy ý, ta có thể viết phương trình Bernoulli một cách tổng quát hơn dưới dạng một nguyên lý bảo toàn dọc theo dòng chảy."
+    },
+    {
+      "id": "fs-id1170960172355",
+      "type": "callout",
+      "titleVi": "Phương trình Bernoulli",
+      "titleEn": "Bernoulli’s Equation",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"fs-id1170959713476\">Đối với chất lưu không nén được và không có ma sát, tổng của áp suất với tổng mật độ động năng và mật độ thế năng không chỉ không đổi theo thời gian mà còn không đổi dọc theo một đường dòng:</p> <div data-type=\"equation\" id=\"fs-id1170959793113\"><math display=\"block\"><semantics><mrow><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mtext>hằng số</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mtext>hằng số</mtext></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">14.16</span> </div> </div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"fs-id1170959713476\">For an incompressible, frictionless fluid, the combination of pressure and the sum of kinetic and potential energy densities is constant not only over time, but also along a streamline:</p> <div data-type=\"equation\" id=\"fs-id1170959793113\"><math display=\"block\"><semantics><mrow><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mtext>constant</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mtext>constant</mtext></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">14.16</span> </div> </div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"fs-id1170959713476\">For an incompressible, frictionless fluid, the combination of pressure and the sum of kinetic and potential energy densities is constant not only over time, but also along a streamline:</p><p class=\"vn sub-vi\" id=\"fs-id1170959713476\">Đối với chất lưu không nén được và không có ma sát, tổng của áp suất với tổng mật độ động năng và mật độ thế năng không chỉ không đổi theo thời gian mà còn không đổi dọc theo một đường dòng:</p> <div data-type=\"equation\" id=\"fs-id1170959793113\"><math display=\"block\"><semantics><mrow><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mtext>hằng số</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>ρ</mi><mi>g</mi><mi>h</mi><mo>=</mo><mtext>hằng số</mtext></mrow></annotation-xml></semantics></math><div class=\"os-equation-number\"> <span class=\"os-number\">14.16</span> </div> </div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "For an incompressible, frictionless fluid, the combination of pressure and the sum of kinetic and potential energy densities is constant not only over time, but also along a streamline:",
+          "vi": "Đối với chất lưu không nén được và không có ma sát, tổng của áp suất với tổng mật độ động năng và mật độ thế năng không chỉ không đổi theo thời gian mà còn không đổi dọc theo một đường dòng:",
+          "enClean": "For an incompressible, frictionless fluid, the combination of pressure and the sum of kinetic and potential energy densities is constant not only over time, but also along a streamline:",
+          "viClean": "Đối với chất lưu không nén được và không có ma sát, tổng của áp suất với tổng mật độ động năng và mật độ thế năng không chỉ không đổi theo thời gian mà còn không đổi dọc theo một đường dòng:"
+        }
+      ]
+    },
+    {
+      "id": "fs-id1170959719704",
+      "type": "paragraph",
+      "en": "A special note must be made here of the fact that in a dynamic situation, the pressures at the same height in different parts of the fluid may be different if they have different speeds of flow.",
+      "vi": "Ở đây cần đặc biệt lưu ý rằng trong một tình huống động, áp suất tại cùng một độ cao ở các phần khác nhau của chất lưu có thể khác nhau nếu tốc độ dòng chảy của chúng khác nhau.",
+      "enClean": "A special note must be made here of the fact that in a dynamic situation, the pressures at the same height in different parts of the fluid may be different if they have different speeds of flow.",
+      "viClean": "Ở đây cần đặc biệt lưu ý rằng trong một tình huống động, áp suất tại cùng một độ cao ở các phần khác nhau của chất lưu có thể khác nhau nếu tốc độ dòng chảy của chúng khác nhau."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Analyzing Bernoulli’s Equation",
+      "vi": "Phân tích phương trình Bernoulli",
+      "enClean": "Analyzing Bernoulli’s Equation",
+      "viClean": "Phân tích phương trình Bernoulli"
+    },
+    {
+      "id": "fs-id1170959791726",
+      "type": "paragraph",
+      "en": "According to Bernoulli’s equation, if we follow a small volume of fluid along its path, various quantities in the sum may change, but the total remains constant. Bernoulli’s equation is, in fact, just a convenient statement of conservation of energy for an incompressible fluid in the absence of friction.",
+      "vi": "Theo phương trình Bernoulli, nếu ta theo dõi một thể tích nhỏ của chất lưu dọc theo quỹ đạo của nó, các đại lượng khác nhau trong tổng có thể thay đổi, nhưng tổng vẫn không đổi. Trên thực tế, phương trình Bernoulli chỉ là một cách phát biểu thuận tiện về sự bảo toàn năng lượng đối với chất lưu không nén được trong điều kiện không có ma sát.",
+      "enClean": "According to Bernoulli’s equation, if we follow a small volume of fluid along its path, various quantities in the sum may change, but the total remains constant. Bernoulli’s equation is, in fact, just a convenient statement of conservation of energy for an incompressible fluid in the absence of friction.",
+      "viClean": "Theo phương trình Bernoulli, nếu ta theo dõi một thể tích nhỏ của chất lưu dọc theo quỹ đạo của nó, các đại lượng khác nhau trong tổng có thể thay đổi, nhưng tổng vẫn không đổi. Trên thực tế, phương trình Bernoulli chỉ là một cách phát biểu thuận tiện về sự bảo toàn năng lượng đối với chất lưu không nén được trong điều kiện không có ma sát."
+    },
+    {
+      "id": "fs-id1170960162009",
+      "type": "paragraph",
+      "en": "The general form of Bernoulli’s equation has three terms in it, and it is broadly applicable. To understand it better, let us consider some specific situations that simplify and illustrate its use and meaning.",
+      "vi": "Dạng tổng quát của phương trình Bernoulli gồm ba số hạng và có phạm vi áp dụng rộng. Để hiểu rõ hơn, hãy xét một số tình huống cụ thể nhằm đơn giản hóa và minh họa cách sử dụng cũng như ý nghĩa của phương trình.",
+      "enClean": "The general form of Bernoulli’s equation has three terms in it, and it is broadly applicable. To understand it better, let us consider some specific situations that simplify and illustrate its use and meaning.",
+      "viClean": "Dạng tổng quát của phương trình Bernoulli gồm ba số hạng và có phạm vi áp dụng rộng. Để hiểu rõ hơn, hãy xét một số tình huống cụ thể nhằm đơn giản hóa và minh họa cách sử dụng cũng như ý nghĩa của phương trình."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Bernoulli’s equation for static fluids",
+      "vi": "Phương trình Bernoulli đối với chất lưu tĩnh",
+      "enClean": "Bernoulli’s equation for static fluids",
+      "viClean": "Phương trình Bernoulli đối với chất lưu tĩnh"
+    },
+    {
+      "id": "fs-id1170959945021",
+      "type": "paragraph",
+      "en": "First consider the very simple situation where the fluid is static—that is, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></annotation-xml></semantics></math></span> Bernoulli’s equation in that case is",
+      "vi": "Trước hết, hãy xét tình huống rất đơn giản trong đó chất lưu ở trạng thái tĩnh, nghĩa là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></annotation-xml></semantics></math></span> Khi đó, phương trình Bernoulli là",
+      "enClean": "First consider the very simple situation where the fluid is static—that is, v1=v2=0.v1=v2=0. Bernoulli’s equation in that case is",
+      "viClean": "Trước hết, hãy xét tình huống rất đơn giản trong đó chất lưu ở trạng thái tĩnh, nghĩa là v1=v2=0.v1=v2=0. Khi đó, phương trình Bernoulli là"
+    },
+    {
+      "id": "fs-id1170959872309",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1+ρgh1=p2+ρgh2.p1+ρgh1=p2+ρgh2.",
+      "viClean": "p1+ρgh1=p2+ρgh2.p1+ρgh1=p2+ρgh2."
+    },
+    {
+      "id": "fs-id1170959790780",
+      "type": "paragraph",
+      "en": "We can further simplify the equation by setting <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></annotation-xml></semantics></math></span> (Any height can be chosen for a reference height of zero, as is often done for other situations involving gravitational force, making all other heights relative.) In this case, we get",
+      "vi": "Ta có thể tiếp tục đơn giản hóa phương trình bằng cách đặt <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn><mo>.</mo></mrow></annotation-xml></semantics></math></span> (Có thể chọn bất kỳ độ cao nào làm độ cao mốc bằng không, như thường được thực hiện trong các tình huống khác liên quan đến lực hấp dẫn, để mọi độ cao khác đều được tính tương đối.) Khi đó, ta được",
+      "enClean": "We can further simplify the equation by setting h2=0.h2=0. (Any height can be chosen for a reference height of zero, as is often done for other situations involving gravitational force, making all other heights relative.) In this case, we get",
+      "viClean": "Ta có thể tiếp tục đơn giản hóa phương trình bằng cách đặt h2=0.h2=0. (Có thể chọn bất kỳ độ cao nào làm độ cao mốc bằng không, như thường được thực hiện trong các tình huống khác liên quan đến lực hấp dẫn, để mọi độ cao khác đều được tính tương đối.) Khi đó, ta được"
+    },
+    {
+      "id": "fs-id1170959731666",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p2=p1+ρgh1.p2=p1+ρgh1.",
+      "viClean": "p2=p1+ρgh1.p2=p1+ρgh1."
+    },
+    {
+      "id": "fs-id1170959688671",
+      "type": "paragraph",
+      "en": "This equation tells us that, in static fluids, pressure increases with depth. As we go from point 1 to point 2 in the fluid, the depth increases by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mi>h</mi>\n<mn>1</mn>\n</msub>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mi>h</mi>\n<mn>1</mn>\n</msub>\n</mrow></annotation-xml></semantics></math></span>, and consequently, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> is greater than <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> by an amount <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>. In the very simplest case, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> is zero at the top of the fluid, and we get the familiar relationship <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></annotation-xml></semantics></math></span>. <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo stretchy=\"false\">(</mo><mtext>Recall that</mtext><mspace width=\"0.2em\"></mspace><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo stretchy=\"false\">(</mo><mtext>Recall that</mtext><mspace width=\"0.2em\"></mspace><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><msub><mi>U</mi><mtext>g</mtext></msub><mo>=</mo><mtext>−</mtext><mi>m</mi><mi>g</mi><mi>h</mi><mo>.</mo><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><msub><mi>U</mi><mtext>g</mtext></msub><mo>=</mo><mtext>−</mtext><mi>m</mi><mi>g</mi><mi>h</mi><mo>.</mo><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span> Thus, Bernoulli’s equation confirms the fact that the pressure change due to the weight of a fluid is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></annotation-xml></semantics></math></span>. Although we introduce Bernoulli’s equation for fluid motion, it includes much of what we studied for static fluids earlier.",
+      "vi": "Phương trình này cho biết rằng trong chất lưu tĩnh, áp suất tăng theo độ sâu. Khi đi từ điểm 1 đến điểm 2 trong chất lưu, độ sâu tăng thêm <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mi>h</mi>\n<mn>1</mn>\n</msub>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mi>h</mi>\n<mn>1</mn>\n</msub>\n</mrow></annotation-xml></semantics></math></span>, và do đó, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> lớn hơn <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> một lượng <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>. Trong trường hợp đơn giản nhất, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> bằng không tại mặt trên của chất lưu, và ta thu được mối quan hệ quen thuộc <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></annotation-xml></semantics></math></span>. <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo stretchy=\"false\">(</mo><mtext>Nhớ rằng </mtext><mspace width=\"0.2em\"></mspace><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo stretchy=\"false\">(</mo><mtext>Nhớ rằng </mtext><mspace width=\"0.2em\"></mspace><mi>p</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow></annotation-xml></semantics></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>Δ</mtext><msub><mi>U</mi><mtext>g</mtext></msub><mo>=</mo><mtext>−</mtext><mi>m</mi><mi>g</mi><mi>h</mi><mo>.</mo><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Δ</mtext><msub><mi>U</mi><mtext>g</mtext></msub><mo>=</mo><mtext>−</mtext><mi>m</mi><mi>g</mi><mi>h</mi><mo>.</mo><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span> Như vậy, phương trình Bernoulli xác nhận rằng độ biến thiên áp suất do trọng lực của chất lưu là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ρ</mi><mi>g</mi><mi>h</mi></mrow></annotation-xml></semantics></math></span>. Mặc dù giới thiệu phương trình Bernoulli để mô tả chuyển động của chất lưu, phương trình này bao hàm phần lớn những nội dung mà chúng ta đã nghiên cứu trước đó về chất lưu tĩnh.",
+      "enClean": "This equation tells us that, in static fluids, pressure increases with depth. As we go from point 1 to point 2 in the fluid, the depth increases by h 1 h 1 , and consequently, p2p2 is greater than p1p1 by an amount ρgh1ρgh1. In the very simplest case, p1p1 is zero at the top of the fluid, and we get the familiar relationship p=ρghp=ρgh. (Recall thatp=ρgh(Recall thatp=ρgh and ΔUg=−mgh.)ΔUg=−mgh.) Thus, Bernoulli’s equation confirms the fact that the pressure change due to the weight of a fluid is ρghρgh. Although we introduce Bernoulli’s equation for fluid motion, it includes much of what we studied for static fluids earlier.",
+      "viClean": "Phương trình này cho biết rằng trong chất lưu tĩnh, áp suất tăng theo độ sâu. Khi đi từ điểm 1 đến điểm 2 trong chất lưu, độ sâu tăng thêm h 1 h 1 , và do đó, p2p2 lớn hơn p1p1 một lượng ρgh1ρgh1. Trong trường hợp đơn giản nhất, p1p1 bằng không tại mặt trên của chất lưu, và ta thu được mối quan hệ quen thuộc p=ρghp=ρgh. (Nhớ rằng p=ρgh(Nhớ rằng p=ρgh và ΔUg=−mgh.)ΔUg=−mgh.) Như vậy, phương trình Bernoulli xác nhận rằng độ biến thiên áp suất do trọng lực của chất lưu là ρghρgh. Mặc dù giới thiệu phương trình Bernoulli để mô tả chuyển động của chất lưu, phương trình này bao hàm phần lớn những nội dung mà chúng ta đã nghiên cứu trước đó về chất lưu tĩnh."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Bernoulli’s principle",
+      "vi": "Nguyên lý Bernoulli",
+      "enClean": "Bernoulli’s principle",
+      "viClean": "Nguyên lý Bernoulli"
+    },
+    {
+      "id": "fs-id1170959783296",
+      "type": "paragraph",
+      "en": "Suppose a fluid is moving but its depth is constant—that is, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>. Under this condition, Bernoulli’s equation becomes",
+      "vi": "Giả sử chất lưu đang chuyển động nhưng độ sâu không đổi, tức là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>. Trong điều kiện này, phương trình Bernoulli trở thành",
+      "enClean": "Suppose a fluid is moving but its depth is constant—that is, h1=h2h1=h2. Under this condition, Bernoulli’s equation becomes",
+      "viClean": "Giả sử chất lưu đang chuyển động nhưng độ sâu không đổi, tức là h1=h2h1=h2. Trong điều kiện này, phương trình Bernoulli trở thành"
+    },
+    {
+      "id": "fs-id1170959648401",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1+12ρv12=p2+12ρv22.p1+12ρv12=p2+12ρv22.",
+      "viClean": "p1+12ρv12=p2+12ρv22.p1+12ρv12=p2+12ρv22."
+    },
+    {
+      "id": "fs-id1170959658543",
+      "type": "paragraph",
+      "en": "Situations in which fluid flows at a constant depth are so common that this equation is often also called <span data-type=\"term\" id=\"term-00003\" group-by=\"B\">Bernoulli’s principle</span>, which is simply Bernoulli’s equation for fluids at constant depth. (Note again that this applies to a small volume of fluid as we follow it along its path.) Bernoulli’s principle reinforces the fact that pressure drops as speed increases in a moving fluid: If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> is greater than <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> in the equation, then <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> must be less than <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> for the equality to hold.",
+      "vi": "Các tình huống trong đó chất lưu chảy ở độ sâu không đổi rất phổ biến, đến mức phương trình này thường còn được gọi là <span data-type=\"term\" id=\"term-00003\" group-by=\"B\">nguyên lý Bernoulli</span>, tức đơn giản là phương trình Bernoulli áp dụng cho chất lưu ở độ sâu không đổi. (Một lần nữa, lưu ý rằng điều này áp dụng cho một thể tích nhỏ của chất lưu khi ta theo dõi nó dọc theo quỹ đạo.) Nguyên lý Bernoulli củng cố thực tế rằng áp suất giảm khi tốc độ tăng trong một chất lưu đang chuyển động: Nếu <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> lớn hơn <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> trong phương trình, thì <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> phải nhỏ hơn <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> để đẳng thức được thỏa mãn.",
+      "enClean": "Situations in which fluid flows at a constant depth are so common that this equation is often also called Bernoulli’s principle, which is simply Bernoulli’s equation for fluids at constant depth. (Note again that this applies to a small volume of fluid as we follow it along its path.) Bernoulli’s principle reinforces the fact that pressure drops as speed increases in a moving fluid: If v2v2 is greater than v1v1 in the equation, then p2p2 must be less than p1p1 for the equality to hold.",
+      "viClean": "Các tình huống trong đó chất lưu chảy ở độ sâu không đổi rất phổ biến, đến mức phương trình này thường còn được gọi là nguyên lý Bernoulli, tức đơn giản là phương trình Bernoulli áp dụng cho chất lưu ở độ sâu không đổi. (Một lần nữa, lưu ý rằng điều này áp dụng cho một thể tích nhỏ của chất lưu khi ta theo dõi nó dọc theo quỹ đạo.) Nguyên lý Bernoulli củng cố thực tế rằng áp suất giảm khi tốc độ tăng trong một chất lưu đang chuyển động: Nếu v2v2 lớn hơn v1v1 trong phương trình, thì p2p2 phải nhỏ hơn p1p1 để đẳng thức được thỏa mãn."
+    },
+    {
+      "id": "fs-id1170960046824",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">14.6</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span> <span class=\"os-number\">14.6</span> <span class=\"os-divider\"> </span>",
+      "enClean": "Example 14.6",
+      "viClean": "Ví dụ 14.6"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Calculating Pressure",
+      "vi": "Tính áp suất",
+      "enClean": "Calculating Pressure",
+      "viClean": "Tính áp suất"
+    },
+    {
+      "id": "span-p-45",
+      "type": "paragraph",
+      "en": "In <a href=\"../chapter-14/14-5-fluid-dynamics.html#fs-id1170959644656\" class=\"autogenerated-content\" aria-label=\"Go to Example 14.5\" data-page-slug=\"14-5-fluid-dynamics\" data-page-uuid=\"01ce8cac-51a5-4a8d-ba95-7f7e386f191c\" data-page-fragment=\"fs-id1170959644656\">Example 14.5</a>, we found that the speed of water in a hose increased from 1.96 m/s to 25.5 m/s going from the hose to the nozzle. Calculate the pressure in the hose, given that the absolute pressure in the nozzle is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1.01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1.01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></span> (atmospheric, as it must be) and assuming level, frictionless flow.",
+      "vi": "Trong <a href=\"../chapter-14/14-5-fluid-dynamics.html#fs-id1170959644656\" class=\"autogenerated-content\" aria-label=\"Đến Ví dụ 14.5\" data-page-slug=\"14-5-fluid-dynamics\" data-page-uuid=\"01ce8cac-51a5-4a8d-ba95-7f7e386f191c\" data-page-fragment=\"fs-id1170959644656\">Ví dụ 14.5</a>, chúng ta đã xác định rằng tốc độ của nước trong vòi tăng từ 1,96 m/s lên 25,5 m/s khi chảy từ vòi đến đầu phun. Hãy tính áp suất trong vòi, biết rằng áp suất tuyệt đối trong đầu phun là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1,01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1,01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></span> (bằng áp suất khí quyển, như bắt buộc phải vậy) và giả sử dòng chảy nằm ngang, không có lực ma sát.",
+      "enClean": "In Example 14.5, we found that the speed of water in a hose increased from 1.96 m/s to 25.5 m/s going from the hose to the nozzle. Calculate the pressure in the hose, given that the absolute pressure in the nozzle is 1.01×105N/m21.01×105N/m2 (atmospheric, as it must be) and assuming level, frictionless flow.",
+      "viClean": "Trong Ví dụ 14.5, chúng ta đã xác định rằng tốc độ của nước trong vòi tăng từ 1,96 m/s lên 25,5 m/s khi chảy từ vòi đến đầu phun. Hãy tính áp suất trong vòi, biết rằng áp suất tuyệt đối trong đầu phun là 1,01×105N/m21,01×105N/m2 (bằng áp suất khí quyển, như bắt buộc phải vậy) và giả sử dòng chảy nằm ngang, không có lực ma sát."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Strategy",
+      "vi": "Chiến lược",
+      "enClean": "Strategy",
+      "viClean": "Chiến lược"
+    },
+    {
+      "id": "span-p-47",
+      "type": "paragraph",
+      "en": "Level flow means constant depth, so Bernoulli’s principle applies. We use the subscript 1 for values in the hose and 2 for those in the nozzle. We are thus asked to find <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>.",
+      "vi": "Dòng chảy nằm ngang có nghĩa là độ sâu không đổi, do đó có thể áp dụng nguyên lý Bernoulli. Ta dùng chỉ số dưới 1 cho các giá trị trong vòi và chỉ số dưới 2 cho các giá trị trong đầu phun. Vì vậy, đại lượng cần tìm là <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>.",
+      "enClean": "Level flow means constant depth, so Bernoulli’s principle applies. We use the subscript 1 for values in the hose and 2 for those in the nozzle. We are thus asked to find p1p1.",
+      "viClean": "Dòng chảy nằm ngang có nghĩa là độ sâu không đổi, do đó có thể áp dụng nguyên lý Bernoulli. Ta dùng chỉ số dưới 1 cho các giá trị trong vòi và chỉ số dưới 2 cho các giá trị trong đầu phun. Vì vậy, đại lượng cần tìm là p1p1."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Solution",
+      "vi": "Lời giải",
+      "enClean": "Solution",
+      "viClean": "Lời giải"
+    },
+    {
+      "id": "span-p-49",
+      "type": "paragraph",
+      "en": "Solving Bernoulli’s principle for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> yields",
+      "vi": "Giải nguyên lý Bernoulli theo <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>, ta được",
+      "enClean": "Solving Bernoulli’s principle for p1p1 yields",
+      "viClean": "Giải nguyên lý Bernoulli theo p1p1, ta được"
+    },
+    {
+      "id": "fs-id1170959753176",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1=p2+12ρv22−12ρv12=p2+12ρ(v22−v12).p1=p2+12ρv22−12ρv12=p2+12ρ(v22−v12).",
+      "viClean": "p1=p2+12ρv22−12ρv12=p2+12ρ(v22−v12).p1=p2+12ρv22−12ρv12=p2+12ρ(v22−v12)."
+    },
+    {
+      "id": "fs-id1170959699262",
+      "type": "paragraph",
+      "en": "Substituting known values,",
+      "vi": "Thay các giá trị đã biết vào,",
+      "enClean": "Substituting known values,",
+      "viClean": "Thay các giá trị đã biết vào,"
+    },
+    {
+      "id": "fs-id1170959763545",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>1</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1.01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mtext>+</mtext><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><msup><mn>10</mn><mn>3</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(25.5 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(1.96 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>4.24</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>.</mo></mtd></mtr></mtable></mrow><annotation-xml encoding=\"MathML-Content\"><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>1</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1.01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mtext>+</mtext><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><msup><mn>10</mn><mn>3</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(25.5 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(1.96 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>4.24</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>.</mo></mtd></mtr></mtable></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>1</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1,01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mtext>+</mtext><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><msup><mn>10</mn><mn>3</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(25,5 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(1,96 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>4,24</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>.</mo></mtd></mtr></mtable></mrow><annotation-xml encoding=\"MathML-Content\"><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>1</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1,01</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mtext>+</mtext><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><msup><mn>10</mn><mn>3</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(25,5 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(1,96 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>4,24</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>5</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>.</mo></mtd></mtr></mtable></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1=1.01×105N/m2+12(103kg/m3)[(25.5 m/s)2−(1.96 m/s)2]=4.24×105N/m2.p1=1.01×105N/m2+12(103kg/m3)[(25.5 m/s)2−(1.96 m/s)2]=4.24×105N/m2.",
+      "viClean": "p1=1,01×105N/m2+12(103kg/m3)[(25,5 m/s)2−(1,96 m/s)2]=4,24×105N/m2.p1=1,01×105N/m2+12(103kg/m3)[(25,5 m/s)2−(1,96 m/s)2]=4,24×105N/m2."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Significance",
+      "vi": "Ý nghĩa",
+      "enClean": "Significance",
+      "viClean": "Ý nghĩa"
+    },
+    {
+      "id": "span-p-54",
+      "type": "paragraph",
+      "en": "This absolute pressure in the hose is greater than in the nozzle, as expected, since <em data-effect=\"italics\">v</em> is greater in the nozzle. The pressure <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> in the nozzle must be atmospheric, because the water emerges into the atmosphere without other changes in conditions.",
+      "vi": "Áp suất tuyệt đối này trong vòi lớn hơn áp suất tại đầu phun, như dự kiến, vì <em data-effect=\"italics\">v</em> lớn hơn tại đầu phun. Áp suất <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> tại đầu phun phải bằng áp suất khí quyển, vì nước phun ra khí quyển mà không có thay đổi nào khác về điều kiện.",
+      "enClean": "This absolute pressure in the hose is greater than in the nozzle, as expected, since v is greater in the nozzle. The pressure p2p2 in the nozzle must be atmospheric, because the water emerges into the atmosphere without other changes in conditions.",
+      "viClean": "Áp suất tuyệt đối này trong vòi lớn hơn áp suất tại đầu phun, như dự kiến, vì v lớn hơn tại đầu phun. Áp suất p2p2 tại đầu phun phải bằng áp suất khí quyển, vì nước phun ra khí quyển mà không có thay đổi nào khác về điều kiện."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Applications of Bernoulli’s Principle",
+      "vi": "Các ứng dụng của nguyên lý Bernoulli",
+      "enClean": "Applications of Bernoulli’s Principle",
+      "viClean": "Các ứng dụng của nguyên lý Bernoulli"
+    },
+    {
+      "id": "fs-id1170959822621",
+      "type": "paragraph",
+      "en": "Many devices and situations occur in which fluid flows at a constant height and thus can be analyzed with Bernoulli’s principle.",
+      "vi": "Có nhiều thiết bị và tình huống trong đó chất lưu chảy ở cùng một độ cao và do đó có thể được phân tích bằng nguyên lý Bernoulli.",
+      "enClean": "Many devices and situations occur in which fluid flows at a constant height and thus can be analyzed with Bernoulli’s principle.",
+      "viClean": "Có nhiều thiết bị và tình huống trong đó chất lưu chảy ở cùng một độ cao và do đó có thể được phân tích bằng nguyên lý Bernoulli."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Entrainment",
+      "vi": "Sự cuốn theo",
+      "enClean": "Entrainment",
+      "viClean": "Sự cuốn theo"
+    },
+    {
+      "id": "fs-id1170957415151",
+      "type": "paragraph",
+      "en": "People have long put the Bernoulli principle to work by using reduced pressure in high-velocity fluids to move things about. With a higher pressure on the outside, the high-velocity fluid forces other fluids into the stream. This process is called <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"e\"><em data-effect=\"italics\">entrainment</em></span>. Entrainment devices have been in use since ancient times as pumps to raise water to small heights, as is necessary for draining swamps, fields, or other low-lying areas. Some other devices that use the concept of entrainment are shown in <a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_Entrainmnt\" class=\"autogenerated-content\" aria-label=\"View Figure 14.31\">Figure 14.31</a>.",
+      "vi": "Từ lâu, con người đã vận dụng nguyên lý Bernoulli bằng cách sử dụng áp suất giảm trong các chất lưu có vận tốc lớn để di chuyển các vật. Khi áp suất ở bên ngoài lớn hơn, chất lưu có vận tốc lớn sẽ cuốn các chất lưu khác vào dòng chảy. Quá trình này được gọi là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"e\"><em data-effect=\"italics\">sự cuốn theo</em></span>. Các thiết bị dựa trên sự cuốn theo đã được sử dụng từ thời cổ đại làm máy bơm để đưa nước lên những độ cao nhỏ, cần thiết cho việc tháo nước khỏi đầm lầy, cánh đồng hoặc các khu vực trũng khác. Một số thiết bị khác sử dụng khái niệm sự cuốn theo được trình bày trong <a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_Entrainmnt\" class=\"autogenerated-content\" aria-label=\"Xem Hình 14.31\">Hình 14.31</a>.",
+      "enClean": "People have long put the Bernoulli principle to work by using reduced pressure in high-velocity fluids to move things about. With a higher pressure on the outside, the high-velocity fluid forces other fluids into the stream. This process is called entrainment. Entrainment devices have been in use since ancient times as pumps to raise water to small heights, as is necessary for draining swamps, fields, or other low-lying areas. Some other devices that use the concept of entrainment are shown in Figure 14.31.",
+      "viClean": "Từ lâu, con người đã vận dụng nguyên lý Bernoulli bằng cách sử dụng áp suất giảm trong các chất lưu có vận tốc lớn để di chuyển các vật. Khi áp suất ở bên ngoài lớn hơn, chất lưu có vận tốc lớn sẽ cuốn các chất lưu khác vào dòng chảy. Quá trình này được gọi là sự cuốn theo. Các thiết bị dựa trên sự cuốn theo đã được sử dụng từ thời cổ đại làm máy bơm để đưa nước lên những độ cao nhỏ, cần thiết cho việc tháo nước khỏi đầm lầy, cánh đồng hoặc các khu vực trũng khác. Một số thiết bị khác sử dụng khái niệm sự cuốn theo được trình bày trong Hình 14.31."
+    },
+    {
+      "id": "CNX_UPhysics_Figure_14_06_Entrainmnt",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/1ba2a97926142e00d774c630bf57526073d2f634.vi.webp",
+      "number": "14.31",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Các thiết bị dựa trên sự cuốn theo sử dụng vận tốc chất lưu tăng lên để tạo ra áp suất thấp, từ đó cuốn một chất lưu vào chất lưu khác. (a) Đèn đốt Bunsen sử dụng một vòi phun khí có thể điều chỉnh, cuốn không khí vào để đạt được sự cháy thích hợp. (b) Bình phun sử dụng một bóng bóp để tạo ra tia không khí cuốn theo các giọt nước hoa. Máy phun sơn và bộ chế hòa khí sử dụng các kỹ thuật rất tương tự để di chuyển các chất lỏng tương ứng của chúng. (c) Một thiết bị hút thông thường sử dụng dòng nước có vận tốc lớn để tạo ra một vùng áp suất thấp hơn. Thiết bị hút có thể được sử dụng làm máy bơm hút trong nha khoa và phẫu thuật, để tháo nước khỏi tầng hầm bị ngập hoặc tạo ra áp suất giảm trong một bình chứa. (d) Ống khói của máy đun nước được thiết kế để cuốn không khí vào đường ống dẫn qua trần nhà.",
+      "captionEn": "Entrainment devices use increased fluid speed to create low pressures, which then entrain one fluid into another. (a) A Bunsen burner uses an adjustable gas nozzle, entraining air for proper combustion. (b) An atomizer uses a squeeze bulb to create a jet of air that entrains drops of perfume. Paint sprayers and carburetors use very similar techniques to move their respective liquids. (c) A common aspirator uses a high-speed stream of water to create a region of lower pressure. Aspirators may be used as suction pumps in dental and surgical situations or for draining a flooded basement or producing a reduced pressure in a vessel. (d) The chimney of a water heater is designed to entrain air into the pipe leading through the ceiling."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Velocity measurement",
+      "vi": "Đo vận tốc",
+      "enClean": "Velocity measurement",
+      "viClean": "Đo vận tốc"
+    },
+    {
+      "id": "fs-id1170959787786",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_FluidVelci\" class=\"autogenerated-content\" aria-label=\"View Figure 14.32\">Figure 14.32</a> shows two devices that apply Bernoulli’s principle to measure fluid velocity. The manometer in part (a) is connected to two tubes that are small enough not to appreciably disturb the flow. The tube facing the oncoming fluid creates a dead spot having zero velocity (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow></annotation-xml></semantics></math></span>) in front of it, while fluid passing the other tube has velocity <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>. This means that Bernoulli’s principle as stated in",
+      "vi": "<a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_FluidVelci\" class=\"autogenerated-content\" aria-label=\"Xem Hình 14.32\">Hình 14.32</a> trình bày hai thiết bị áp dụng nguyên lý Bernoulli để đo vận tốc chất lưu. Áp kế chất lỏng trong phần (a) được nối với hai ống đủ nhỏ để không gây ảnh hưởng đáng kể đến dòng chảy. Ống hướng về phía chất lưu đang chuyển động tới tạo ra một điểm chết có vận tốc bằng không (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow></annotation-xml></semantics></math></span>) ở phía trước nó, trong khi chất lưu đi qua ống kia có vận tốc <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>. Điều này có nghĩa là nguyên lý Bernoulli như được phát biểu trong",
+      "enClean": "Figure 14.32 shows two devices that apply Bernoulli’s principle to measure fluid velocity. The manometer in part (a) is connected to two tubes that are small enough not to appreciably disturb the flow. The tube facing the oncoming fluid creates a dead spot having zero velocity (v1=0v1=0) in front of it, while fluid passing the other tube has velocity v2v2. This means that Bernoulli’s principle as stated in",
+      "viClean": "Hình 14.32 trình bày hai thiết bị áp dụng nguyên lý Bernoulli để đo vận tốc chất lưu. Áp kế chất lỏng trong phần (a) được nối với hai ống đủ nhỏ để không gây ảnh hưởng đáng kể đến dòng chảy. Ống hướng về phía chất lưu đang chuyển động tới tạo ra một điểm chết có vận tốc bằng không (v1=0v1=0) ở phía trước nó, trong khi chất lưu đi qua ống kia có vận tốc v2v2. Điều này có nghĩa là nguyên lý Bernoulli như được phát biểu trong"
+    },
+    {
+      "id": "fs-id1170959799857",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1+12ρv12=p2+12ρv22p1+12ρv12=p2+12ρv22",
+      "viClean": "p1+12ρv12=p2+12ρv22p1+12ρv12=p2+12ρv22"
+    },
+    {
+      "id": "fs-id1170959868739",
+      "type": "paragraph",
+      "en": "becomes",
+      "vi": "trở thành",
+      "enClean": "becomes",
+      "viClean": "trở thành"
+    },
+    {
+      "id": "fs-id1170959692930",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1=p2+12ρv22.p1=p2+12ρv22.",
+      "viClean": "p1=p2+12ρv22.p1=p2+12ρv22."
+    },
+    {
+      "id": "fs-id1170959799997",
+      "type": "paragraph",
+      "en": "Thus pressure <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> over the second opening is reduced by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></annotation-xml></semantics></math></span>, so the fluid in the manometer rises by <em data-effect=\"italics\">h</em> on the side connected to the second opening, where",
+      "vi": "Do đó, áp suất <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> phía trên lỗ thứ hai giảm đi <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></annotation-xml></semantics></math></span>, vì vậy chất lỏng trong áp kế chất lỏng dâng lên một đoạn <em data-effect=\"italics\">h</em> ở phía nối với lỗ thứ hai, trong đó",
+      "enClean": "Thus pressure p2p2 over the second opening is reduced by 12ρv2212ρv22, so the fluid in the manometer rises by h on the side connected to the second opening, where",
+      "viClean": "Do đó, áp suất p2p2 phía trên lỗ thứ hai giảm đi 12ρv2212ρv22, vì vậy chất lỏng trong áp kế chất lỏng dâng lên một đoạn h ở phía nối với lỗ thứ hai, trong đó"
+    },
+    {
+      "id": "fs-id1170960142378",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>h</mi><mo>∝</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>h</mi><mo>∝</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><mi>h</mi><mo>∝</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>h</mi><mo>∝</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "h∝12ρv22.h∝12ρv22.",
+      "viClean": "h∝12ρv22.h∝12ρv22."
+    },
+    {
+      "id": "fs-id1170959791171",
+      "type": "paragraph",
+      "en": "(Recall that the symbol <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>∝</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>∝</mo></annotation-xml></semantics></math></span> means “proportional to.”) Solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mi>v</mi>\n<mn>2</mn>\n</msub>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mi>v</mi>\n<mn>2</mn>\n</msub>\n</mrow></annotation-xml></semantics></math></span>, we see that",
+      "vi": "(Nhắc lại rằng ký hiệu <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>∝</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>∝</mo></annotation-xml></semantics></math></span> có nghĩa là “tỉ lệ với”.) Giải <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mi>v</mi>\n<mn>2</mn>\n</msub>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mi>v</mi>\n<mn>2</mn>\n</msub>\n</mrow></annotation-xml></semantics></math></span>, ta thấy rằng",
+      "enClean": "(Recall that the symbol ∝∝ means “proportional to.”) Solving for v 2 v 2 , we see that",
+      "viClean": "(Nhắc lại rằng ký hiệu ∝∝ có nghĩa là “tỉ lệ với”.) Giải v 2 v 2 , ta thấy rằng"
+    },
+    {
+      "id": "fs-id1170959872184",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>∝</mo><msqrt><mi>h</mi></msqrt><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>∝</mo><msqrt><mi>h</mi></msqrt><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>∝</mo><msqrt><mi>h</mi></msqrt><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>∝</mo><msqrt><mi>h</mi></msqrt><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "v2∝h.v2∝h.",
+      "viClean": "v2∝h.v2∝h."
+    },
+    {
+      "id": "fs-id1170960026134",
+      "type": "paragraph",
+      "en": "Part (b) shows a version of this device that is in common use for measuring various fluid velocities; such devices are frequently used as air-speed indicators in aircraft.",
+      "vi": "Phần (b) cho thấy một phiên bản của thiết bị này được sử dụng phổ biến để đo các vận tốc chất lưu khác nhau; những thiết bị như vậy thường được dùng làm đồng hồ tốc độ bay trên máy bay.",
+      "enClean": "Part (b) shows a version of this device that is in common use for measuring various fluid velocities; such devices are frequently used as air-speed indicators in aircraft.",
+      "viClean": "Phần (b) cho thấy một phiên bản của thiết bị này được sử dụng phổ biến để đo các vận tốc chất lưu khác nhau; những thiết bị như vậy thường được dùng làm đồng hồ tốc độ bay trên máy bay."
+    },
+    {
+      "id": "CNX_UPhysics_Figure_14_06_FluidVelci",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/0df6619a653545e1cf95ea4b5db9735ff9ca174e.jpg",
+      "number": "14.32",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Đo tốc độ chất lưu dựa trên nguyên lý Bernoulli. (a) Một áp kế chất lỏng được nối với hai ống đặt gần nhau và đủ nhỏ để không làm ảnh hưởng đến dòng chảy. Ống 1 hở ở đầu hướng về phía dòng chảy. Tại đó hình thành một điểm chết có tốc độ bằng không. Ống 2 có một lỗ ở bên cạnh, vì vậy chất lưu có tốc độ <em data-effect=\"italics\">v</em> đi qua lỗ; do đó, áp suất tại đó giảm. Độ chênh lệch áp suất ở áp kế là <math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></annotation-xml></semantics></math>, vì vậy <em data-effect=\"italics\">h</em> tỉ lệ với <math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math> (b) Loại thiết bị đo vận tốc này là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"P\">ống Prandtl</span>, còn được gọi là ống Pitot.",
+      "captionEn": "Measurement of fluid speed based on Bernoulli’s principle. (a) A manometer is connected to two tubes that are close together and small enough not to disturb the flow. Tube 1 is open at the end facing the flow. A dead spot having zero speed is created there. Tube 2 has an opening on the side, so the fluid has a speed <em data-effect=\"italics\">v</em> across the opening; thus, pressure there drops. The difference in pressure at the manometer is <math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup></mrow></annotation-xml></semantics></math>, so <em data-effect=\"italics\">h</em> is proportional to <math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>.</mo></mrow></annotation-xml></semantics></math> (b) This type of velocity measuring device is a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"P\">Prandtl tube</span>, also known as a pitot tube."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "A fire hose",
+      "vi": "Một vòi chữa cháy",
+      "enClean": "A fire hose",
+      "viClean": "Một vòi chữa cháy"
+    },
+    {
+      "id": "fs-id1170960194650",
+      "type": "paragraph",
+      "en": "All preceding applications of Bernoulli’s equation involved simplifying conditions, such as constant height or constant pressure. The next example is a more general application of Bernoulli’s equation in which pressure, velocity, and height all change.",
+      "vi": "Tất cả các ứng dụng trước đây của phương trình Bernoulli đều liên quan đến những điều kiện đơn giản hóa, chẳng hạn như độ cao không đổi hoặc áp suất không đổi. Ví dụ tiếp theo là một ứng dụng tổng quát hơn của phương trình Bernoulli, trong đó áp suất, vận tốc và độ cao đều thay đổi.",
+      "enClean": "All preceding applications of Bernoulli’s equation involved simplifying conditions, such as constant height or constant pressure. The next example is a more general application of Bernoulli’s equation in which pressure, velocity, and height all change.",
+      "viClean": "Tất cả các ứng dụng trước đây của phương trình Bernoulli đều liên quan đến những điều kiện đơn giản hóa, chẳng hạn như độ cao không đổi hoặc áp suất không đổi. Ví dụ tiếp theo là một ứng dụng tổng quát hơn của phương trình Bernoulli, trong đó áp suất, vận tốc và độ cao đều thay đổi."
+    },
+    {
+      "id": "fs-id1170957513743",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">14.7</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span> <span class=\"os-number\">14.7</span> <span class=\"os-divider\"> </span>",
+      "enClean": "Example 14.7",
+      "viClean": "Ví dụ 14.7"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Calculating Pressure: A Fire Hose Nozzle",
+      "vi": "Tính áp suất: Đầu phun của vòi chữa cháy",
+      "enClean": "Calculating Pressure: A Fire Hose Nozzle",
+      "viClean": "Tính áp suất: Đầu phun của vòi chữa cháy"
+    },
+    {
+      "id": "span-p-75",
+      "type": "paragraph",
+      "en": "Fire hoses used in major structural fires have an inside diameter of 6.40 cm (<a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_FireHoseTr\" class=\"autogenerated-content\" aria-label=\"View Figure 14.33\">Figure 14.33</a>). Suppose such a hose carries a flow of 40.0 L/s, starting at a gauge pressure of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1.62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>6</mn></msup><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1.62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>6</mn></msup><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></span>. The hose rises up 10.0 m along a ladder to a nozzle having an inside diameter of 3.00 cm. What is the pressure in the nozzle?",
+      "vi": "Các vòi chữa cháy được sử dụng trong những đám cháy lớn tại các công trình có đường kính trong là 6,40 cm (<a href=\"../chapter-14/14-6-bernoullis-equation.html#CNX_UPhysics_Figure_14_06_FireHoseTr\" class=\"autogenerated-content\" aria-label=\"Xem Hình 14.33\">Hình 14.33</a>). Giả sử một vòi như vậy dẫn dòng chất lưu với lưu lượng 40,0 L/s, bắt đầu ở áp suất dư bằng <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1,62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>6</mn></msup><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1,62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mn>6</mn></msup><msup><mrow><mtext>N/m</mtext></mrow><mn>2</mn></msup></mrow></annotation-xml></semantics></math></span>. Vòi vươn lên 10,0 m dọc theo một chiếc thang đến đầu phun có đường kính trong là 3,00 cm. Áp suất trong đầu phun bằng bao nhiêu?",
+      "enClean": "Fire hoses used in major structural fires have an inside diameter of 6.40 cm (Figure 14.33). Suppose such a hose carries a flow of 40.0 L/s, starting at a gauge pressure of 1.62×106N/m21.62×106N/m2. The hose rises up 10.0 m along a ladder to a nozzle having an inside diameter of 3.00 cm. What is the pressure in the nozzle?",
+      "viClean": "Các vòi chữa cháy được sử dụng trong những đám cháy lớn tại các công trình có đường kính trong là 6,40 cm (Hình 14.33). Giả sử một vòi như vậy dẫn dòng chất lưu với lưu lượng 40,0 L/s, bắt đầu ở áp suất dư bằng 1,62×106N/m21,62×106N/m2. Vòi vươn lên 10,0 m dọc theo một chiếc thang đến đầu phun có đường kính trong là 3,00 cm. Áp suất trong đầu phun bằng bao nhiêu?"
+    },
+    {
+      "id": "CNX_UPhysics_Figure_14_06_FireHoseTr",
+      "type": "figure",
+      "imgSrc": "assets/university-physics-volume-1/143d4bf243f807b06202e7e02456b89095972c0e.jpg",
+      "number": "14.33",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Áp suất trong đầu phun của vòi chữa cháy này nhỏ hơn áp suất ở mặt đất vì hai lý do: Nước phải chảy lên dốc để đến đầu phun, và tốc độ tăng lên trong đầu phun. Mặc dù áp suất giảm, nước vẫn có thể tác dụng một lực lớn lên bất kỳ vật nào mà nó va vào nhờ động năng của mình. Áp suất trong tia nước trở nên bằng áp suất khí quyển ngay khi tia nước phun ra không khí.",
+      "captionEn": "Pressure in the nozzle of this fire hose is less than at ground level for two reasons: The water has to go uphill to get to the nozzle, and speed increases in the nozzle. In spite of its lowered pressure, the water can exert a large force on anything it strikes by virtue of its kinetic energy. Pressure in the water stream becomes equal to atmospheric pressure once it emerges into the air."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Strategy",
+      "vi": "Chiến lược",
+      "enClean": "Strategy",
+      "viClean": "Chiến lược"
+    },
+    {
+      "id": "span-p-78",
+      "type": "paragraph",
+      "en": "We must use Bernoulli’s equation to solve for the pressure, since depth is not constant.",
+      "vi": "Chúng ta phải sử dụng phương trình Bernoulli để tìm áp suất, vì độ sâu thay đổi.",
+      "enClean": "We must use Bernoulli’s equation to solve for the pressure, since depth is not constant.",
+      "viClean": "Chúng ta phải sử dụng phương trình Bernoulli để tìm áp suất, vì độ sâu thay đổi."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Solution",
+      "vi": "Lời giải",
+      "enClean": "Solution",
+      "viClean": "Lời giải"
+    },
+    {
+      "id": "span-p-80",
+      "type": "paragraph",
+      "en": "Bernoulli’s equation is",
+      "vi": "Phương trình Bernoulli là",
+      "enClean": "Bernoulli’s equation is",
+      "viClean": "Phương trình Bernoulli là"
+    },
+    {
+      "id": "fs-id1170957601304",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p1+12ρv12+ρgh1=p2+12ρv22+ρgh2p1+12ρv12+ρgh1=p2+12ρv22+ρgh2",
+      "viClean": "p1+12ρv12+ρgh1=p2+12ρv22+ρgh2p1+12ρv12+ρgh1=p2+12ρv22+ρgh2"
+    },
+    {
+      "id": "fs-id1170959806043",
+      "type": "paragraph",
+      "en": "where subscripts 1 and 2 refer to the initial conditions at ground level and the final conditions inside the nozzle, respectively. We must first find the speeds <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>. Since <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>Q</mi><mo>=</mo><msub><mi>A</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>Q</mi><mo>=</mo><msub><mi>A</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>, we get",
+      "vi": "Trong đó, các chỉ số dưới 1 và 2 lần lượt đề cập đến các điều kiện ban đầu ở mặt đất và các điều kiện cuối cùng bên trong đầu phun. Trước hết, chúng ta phải tìm các tốc độ <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> và <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>. Vì <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>Q</mi><mo>=</mo><msub><mi>A</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>Q</mi><mo>=</mo><msub><mi>A</mi><mn>1</mn></msub><msub><mi>v</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>, ta có",
+      "enClean": "where subscripts 1 and 2 refer to the initial conditions at ground level and the final conditions inside the nozzle, respectively. We must first find the speeds v1v1 and v2v2. Since Q=A1v1Q=A1v1, we get",
+      "viClean": "Trong đó, các chỉ số dưới 1 và 2 lần lượt đề cập đến các điều kiện ban đầu ở mặt đất và các điều kiện cuối cùng bên trong đầu phun. Trước hết, chúng ta phải tìm các tốc độ v1v1 và v2v2. Vì Q=A1v1Q=A1v1, ta có"
+    },
+    {
+      "id": "fs-id1170959763430",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mfrac><mi>Q</mi><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>40.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−3</mn></mrow></msup><msup><mtext>m</mtext><mn>3</mn></msup><mtext>/</mtext><mtext>s</mtext></mrow><mrow><mi>π</mi><msup><mrow><mo stretchy=\"false\">(</mo><mn>3.20</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−2</mn></mrow></msup><mtext>m)</mtext></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mn>12.4</mn><mtext>m/s</mtext><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mfrac><mi>Q</mi><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>40.0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−3</mn></mrow></msup><msup><mtext>m</mtext><mn>3</mn></msup><mtext>/</mtext><mtext>s</mtext></mrow><mrow><mi>π</mi><msup><mrow><mo stretchy=\"false\">(</mo><mn>3.20</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−2</mn></mrow></msup><mtext>m)</mtext></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mn>12.4</mn><mtext>m/s</mtext><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mfrac><mi>Q</mi><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>40,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−3</mn></mrow></msup><msup><mtext>m</mtext><mn>3</mn></msup><mtext>/</mtext><mtext>s</mtext></mrow><mrow><mi>π</mi><msup><mrow><mo stretchy=\"false\">(</mo><mn>3,20</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−2</mn></mrow></msup><mtext>m)</mtext></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mn>12,4</mn><mtext>m/s</mtext><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mfrac><mi>Q</mi><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>40,0</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−3</mn></mrow></msup><msup><mtext>m</mtext><mn>3</mn></msup><mtext>/</mtext><mtext>s</mtext></mrow><mrow><mi>π</mi><msup><mrow><mo stretchy=\"false\">(</mo><mn>3,20</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mrow><mn>10</mn></mrow><mrow><mn>−2</mn></mrow></msup><mtext>m)</mtext></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mn>12,4</mn><mtext>m/s</mtext><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "v1=QA1=40.0×10−3m3/sπ(3.20×10−2m)2=12.4m/s.v1=QA1=40.0×10−3m3/sπ(3.20×10−2m)2=12.4m/s.",
+      "viClean": "v1=QA1=40,0×10−3m3/sπ(3,20×10−2m)2=12,4m/s.v1=QA1=40,0×10−3m3/sπ(3,20×10−2m)2=12,4m/s."
+    },
+    {
+      "id": "fs-id1170959808166",
+      "type": "paragraph",
+      "en": "Similarly, we find",
+      "vi": "Tương tự, ta tìm được",
+      "enClean": "Similarly, we find",
+      "viClean": "Tương tự, ta tìm được"
+    },
+    {
+      "id": "fs-id1170960054832",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>56.6</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>56.6</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>56,6</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>=</mo><mn>56,6</mn><mspace width=\"0.2em\"></mspace><mtext>m/s</mtext><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "v2=56.6m/s.v2=56.6m/s.",
+      "viClean": "v2=56,6m/s.v2=56,6m/s."
+    },
+    {
+      "id": "fs-id1170957579599",
+      "type": "paragraph",
+      "en": "This rather large speed is helpful in reaching the fire. Now, taking <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>h</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>h</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> to be zero, we solve Bernoulli’s equation for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>:",
+      "vi": "Tốc độ khá lớn này có ích trong việc đưa nước tới đám cháy. Bây giờ, coi <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>h</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>h</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> bằng không, chúng ta giải phương trình Bernoulli theo <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>:",
+      "enClean": "This rather large speed is helpful in reaching the fire. Now, taking h1h1 to be zero, we solve Bernoulli’s equation for p2p2:",
+      "viClean": "Tốc độ khá lớn này có ích trong việc đưa nước tới đám cháy. Bây giờ, coi h1h1 bằng không, chúng ta giải phương trình Bernoulli theo p2p2:"
+    },
+    {
+      "id": "fs-id1170959698034",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>−</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>−</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>−</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><msub><mi>p</mi><mn>1</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><mo stretchy=\"false\">(</mo><msubsup><mi>v</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>v</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy=\"false\">)</mo><mo>−</mo><mi>ρ</mi><mi>g</mi><msub><mi>h</mi><mn>2</mn></msub><mo>.</mo></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p2=p1+12ρ(v12−v22)−ρgh2.p2=p1+12ρ(v12−v22)−ρgh2.",
+      "viClean": "p2=p1+12ρ(v12−v22)−ρgh2.p2=p1+12ρ(v12−v22)−ρgh2."
+    },
+    {
+      "id": "fs-id1170959750223",
+      "type": "paragraph",
+      "en": "Substituting known values yields",
+      "vi": "Thay các giá trị đã biết vào, ta được",
+      "enClean": "Substituting known values yields",
+      "viClean": "Thay các giá trị đã biết vào, ta được"
+    },
+    {
+      "id": "fs-id1170960181024",
+      "type": "paragraph",
+      "en": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>2</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1.62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>6</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(12.4 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(56.6 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mspace width=\"0.1em\"></mspace><mo>−</mo><mspace width=\"0.1em\"></mspace><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>9.80</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>10.0</mn><mspace width=\"0.2em\"></mspace><mtext>m</mtext><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>–2.9</mn><mspace width=\"0.2em\"></mspace><mtext>kPa</mtext><mo>≈</mo><mspace width=\"0.2em\"></mspace><mn>0</mn><mspace width=\"0.2em\"></mspace><mtext>kPa (when compared to air pressure).</mtext></mtd></mtr></mtable></mrow><annotation-xml encoding=\"MathML-Content\"><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>2</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1.62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>6</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(12.4 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(56.6 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mspace width=\"0.1em\"></mspace><mo>−</mo><mspace width=\"0.1em\"></mspace><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>9.80</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>10.0</mn><mspace width=\"0.2em\"></mspace><mtext>m</mtext><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>–2.9</mn><mspace width=\"0.2em\"></mspace><mtext>kPa</mtext><mo>≈</mo><mspace width=\"0.2em\"></mspace><mn>0</mn><mspace width=\"0.2em\"></mspace><mtext>kPa (when compared to air pressure).</mtext></mtd></mtr></mtable></annotation-xml></semantics></math></div></div>",
+      "vi": "<div class=\"os-equation-block\" style=\"display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0;overflow-x:auto;padding:0.25rem 0;\"><div class=\"os-equation-math\" style=\"flex:1;text-align:center;\"><math display=\"block\"><semantics><mrow><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>2</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1,62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>6</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(12,4 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(56,6 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mspace width=\"0.1em\"></mspace><mo>−</mo><mspace width=\"0.1em\"></mspace><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>9,80</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>10,0</mn><mspace width=\"0.2em\"></mspace><mtext>m</mtext><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>–2,9</mn><mspace width=\"0.2em\"></mspace><mtext>kPa</mtext><mo>≈</mo><mspace width=\"0.2em\"></mspace><mn>0</mn><mspace width=\"0.2em\"></mspace><mtext>kPa (so với áp suất không khí).</mtext></mtd></mtr></mtable></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtable><mtr><mtd columnalign=\"right\"><msub><mi>p</mi><mn>2</mn></msub></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>1,62</mn><mspace width=\"0.2em\"></mspace><mo>×</mo><mspace width=\"0.2em\"></mspace><msup><mn>10</mn><mn>6</mn></msup><mspace width=\"0.2em\"></mspace><msup><mtext>N/m</mtext><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><msup><mrow><mtext>(12,4 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mtext>(56,6 m/s)</mtext></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mspace width=\"0.1em\"></mspace><mo>−</mo><mspace width=\"0.1em\"></mspace><mo stretchy=\"false\">(</mo><mn>1000</mn><mspace width=\"0.2em\"></mspace><msup><mtext>kg/m</mtext><mn>3</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>9,80</mn><mspace width=\"0.2em\"></mspace><msup><mtext>m/s</mtext><mn>2</mn></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>10,0</mn><mspace width=\"0.2em\"></mspace><mtext>m</mtext><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd></mtd><mtd columnalign=\"left\"><mo>=</mo><mn>–2,9</mn><mspace width=\"0.2em\"></mspace><mtext>kPa</mtext><mo>≈</mo><mspace width=\"0.2em\"></mspace><mn>0</mn><mspace width=\"0.2em\"></mspace><mtext>kPa (so với áp suất không khí).</mtext></mtd></mtr></mtable></mrow></annotation-xml></semantics></math></div></div>",
+      "enClean": "p2=1.62×106N/m2+12(1000kg/m3)[(12.4 m/s)2−(56.6 m/s)2]−(1000kg/m3)(9.80m/s2)(10.0m)=–2.9kPa≈0kPa (when compared to air pressure).p2=1.62×106N/m2+12(1000kg/m3)[(12.4 m/s)2−(56.6 m/s)2]−(1000kg/m3)(9.80m/s2)(10.0m)=–2.9kPa≈0kPa (when compared to air pressure).",
+      "viClean": "p2=1,62×106N/m2+12(1000kg/m3)[(12,4 m/s)2−(56,6 m/s)2]−(1000kg/m3)(9,80m/s2)(10,0m)=–2,9kPa≈0kPa (so với áp suất không khí).p2=1,62×106N/m2+12(1000kg/m3)[(12,4 m/s)2−(56,6 m/s)2]−(1000kg/m3)(9,80m/s2)(10,0m)=–2,9kPa≈0kPa (so với áp suất không khí)."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Significance",
+      "vi": "Ý nghĩa",
+      "enClean": "Significance",
+      "viClean": "Ý nghĩa"
+    },
+    {
+      "id": "span-p-91",
+      "type": "paragraph",
+      "en": "This value is a gauge pressure, since the initial pressure was given as a gauge pressure. Thus, the nozzle pressure equals atmospheric pressure because the water exits into the atmosphere without changes in its conditions.",
+      "vi": "Giá trị này là áp suất dư, vì áp suất ban đầu được cho dưới dạng áp suất dư. Do đó, áp suất tại đầu phun bằng áp suất khí quyển, bởi vì nước thoát ra khí quyển mà không có sự thay đổi về các điều kiện của nó.",
+      "enClean": "This value is a gauge pressure, since the initial pressure was given as a gauge pressure. Thus, the nozzle pressure equals atmospheric pressure because the water exits into the atmosphere without changes in its conditions.",
+      "viClean": "Giá trị này là áp suất dư, vì áp suất ban đầu được cho dưới dạng áp suất dư. Do đó, áp suất tại đầu phun bằng áp suất khí quyển, bởi vì nước thoát ra khí quyển mà không có sự thay đổi về các điều kiện của nó."
+    }
+  ]
+}

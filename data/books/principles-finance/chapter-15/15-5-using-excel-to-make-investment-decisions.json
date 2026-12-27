@@ -1,0 +1,316 @@
+{
+  "slug": "15-5-using-excel-to-make-investment-decisions",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-15",
+  "titleVi": "15.5 Sử dụng Excel để đưa ra quyết định đầu tư",
+  "totalBlocks": 32,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">15.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Using Excel to Make Investment Decisions</span>",
+      "vi": "<span class=\"os-number\">15.5</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Sử dụng Excel để đưa ra quyết định đầu tư</span>",
+      "enClean": "15.5 Using Excel to Make Investment Decisions",
+      "viClean": "15.5 Sử dụng Excel để đưa ra quyết định đầu tư"
+    },
+    {
+      "id": "page_8565bc18-a887-4797-a49b-7861f5d3862c_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">15.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Using Excel to Make Investment Decisions</span>",
+      "vi": "<span class=\"os-number\">15.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sử dụng Excel để đưa ra quyết định đầu tư</span>",
+      "enClean": "15.5 Using Excel to Make Investment Decisions",
+      "viClean": "15.5 Sử dụng Excel để đưa ra quyết định đầu tư"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate the average return and standard deviation for a stock.",
+          "vi": "Tính tỷ suất sinh lời bình quân và độ lệch chuẩn của một cổ phiếu."
+        },
+        {
+          "en": "Calculate the average return and standard deviation for a portfolio.",
+          "vi": "Tính tỷ suất sinh lời bình quân và độ lệch chuẩn của một danh mục đầu tư."
+        },
+        {
+          "en": "Calculate the beta of a stock.",
+          "vi": "Tính hệ số beta của một cổ phiếu."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Average Return and Standard Deviation for a Single Stock",
+      "vi": "Tỷ suất sinh lời bình quân và độ lệch chuẩn của một cổ phiếu riêng lẻ",
+      "enClean": "Average Return and Standard Deviation for a Single Stock",
+      "viClean": "Tỷ suất sinh lời bình quân và độ lệch chuẩn của một cổ phiếu riêng lẻ"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Excel can be used to calculate the average returns and the standard deviation of returns for both a single stock and a portfolio of stocks. It can also be used to calculate the beta for a stock. Historic stock price data for stocks you are interested in analyzing can easily be downloaded from sites such as Yahoo! Finance into Excel. The examples in this section use monthly stock data from December 2017 to December 2020 from Yahoo! Finance.",
+      "vi": "Excel có thể được sử dụng để tính tỷ suất sinh lời bình quân và độ lệch chuẩn của tỷ suất sinh lời của một cổ phiếu riêng lẻ cũng như của một danh mục đầu tư gồm nhiều cổ phiếu. Excel cũng có thể được dùng để tính hệ số beta của một cổ phiếu. Bạn có thể dễ dàng tải dữ liệu giá cổ phiếu trong quá khứ của các cổ phiếu muốn phân tích từ những trang web như Yahoo! Finance vào Excel. Các ví dụ trong mục này sử dụng dữ liệu cổ phiếu theo tháng từ tháng 12 năm 2017 đến tháng 12 năm 2020 trên Yahoo! Finance.",
+      "enClean": "Excel can be used to calculate the average returns and the standard deviation of returns for both a single stock and a portfolio of stocks. It can also be used to calculate the beta for a stock. Historic stock price data for stocks you are interested in analyzing can easily be downloaded from sites such as Yahoo! Finance into Excel. The examples in this section use monthly stock data from December 2017 to December 2020 from Yahoo! Finance.",
+      "viClean": "Excel có thể được sử dụng để tính tỷ suất sinh lời bình quân và độ lệch chuẩn của tỷ suất sinh lời của một cổ phiếu riêng lẻ cũng như của một danh mục đầu tư gồm nhiều cổ phiếu. Excel cũng có thể được dùng để tính hệ số beta của một cổ phiếu. Bạn có thể dễ dàng tải dữ liệu giá cổ phiếu trong quá khứ của các cổ phiếu muốn phân tích từ những trang web như Yahoo! Finance vào Excel. Các ví dụ trong mục này sử dụng dữ liệu cổ phiếu theo tháng từ tháng 12 năm 2017 đến tháng 12 năm 2020 trên Yahoo! Finance."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Monthly price data for <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"A\">AMZN (Amazon)</span> is shown in column B of <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 15.4\">Figure 15.4</a>. To begin, monthly returns must be calculated from the price data using the formula",
+      "vi": "Dữ liệu giá theo tháng của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"A\">AMZN (Amazon)</span> được trình bày ở cột B trong <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 15.4\">Hình 15.4</a>. Trước tiên, cần tính tỷ suất sinh lời hằng tháng từ dữ liệu giá bằng công thức",
+      "enClean": "Monthly price data for AMZN (Amazon) is shown in column B of Figure 15.4. To begin, monthly returns must be calculated from the price data using the formula",
+      "viClean": "Dữ liệu giá theo tháng của AMZN (Amazon) được trình bày ở cột B trong Hình 15.4. Trước tiên, cần tính tỷ suất sinh lời hằng tháng từ dữ liệu giá bằng công thức"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Monthly Return</mtext><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mfrac><mrow><mtext>Ending Price</mtext><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mtext>Beginning Price</mtext></mrow><mtext>Beginning Price</mtext></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(15.20)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Tỷ suất sinh lời tháng</mtext><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mfrac><mrow><mtext>Giá cuối kỳ</mtext><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mtext>Giá đầu kỳ</mtext></mrow><mtext>Giá đầu kỳ</mtext></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(15.20)</div></div>",
+      "enClean": "Monthly Return = (Ending Price - Beginning Price)/(Beginning Price)",
+      "viClean": "Tỷ suất sinh lời tháng = (Giá cuối kỳ - Giá đầu kỳ)/(Giá đầu kỳ)"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "The ending prices shown in <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 15.4\">Figure 15.4</a> are the last price the stock traded for each month. Each month, the return is calculated under the assumption that you purchased the stock at the last trading price of the previous month and sold at the last price of the current month. Thus, the return for January 2018 is calculated as",
+      "vi": "Giá cuối kỳ trong <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 15.4\">Hình 15.4</a> là mức giá cuối cùng mà cổ phiếu được giao dịch trong từng tháng. Tỷ suất sinh lời mỗi tháng được tính với giả định rằng bạn mua cổ phiếu ở mức giá giao dịch cuối cùng của tháng trước và bán ở mức giá cuối cùng của tháng hiện tại. Do đó, tỷ suất sinh lời tháng 1 năm 2018 được tính như sau:",
+      "enClean": "The ending prices shown in Figure 15.4 are the last price the stock traded for each month. Each month, the return is calculated under the assumption that you purchased the stock at the last trading price of the previous month and sold at the last price of the current month. Thus, the return for January 2018 is calculated as",
+      "viClean": "Giá cuối kỳ trong Hình 15.4 là mức giá cuối cùng mà cổ phiếu được giao dịch trong từng tháng. Tỷ suất sinh lời mỗi tháng được tính với giả định rằng bạn mua cổ phiếu ở mức giá giao dịch cuối cùng của tháng trước và bán ở mức giá cuối cùng của tháng hiện tại. Do đó, tỷ suất sinh lời tháng 1 năm 2018 được tính như sau:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Monthly Return</mtext><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mfrac><mrow><mi>Jan</mi><mn>2018</mn><mo>&nbsp;</mo><mi>Price</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mi>Dec</mi><mn>2017</mn><mo>&nbsp;</mo><mi>Price</mi></mrow><mrow><mi>Dec</mi><mn>2017</mn><mo>&nbsp;</mo><mi>Price</mi></mrow></mfrac><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mfrac><mrow><mo>$</mo><mn>1,450.89</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mo>$</mo><mn>1,169.47</mn></mrow><mrow><mo>$</mo><mn>1,169.47</mn></mrow></mfrac><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0.2406</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>24.06</mn><mo>%</mo></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(15.21)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Tỷ suất sinh lời tháng</mtext><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mfrac><mrow><mtext>Giá tháng 1/2018</mtext><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mtext>Giá tháng 12/2017</mtext></mrow><mrow><mtext>Giá tháng 12/2017</mtext></mrow></mfrac><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mfrac><mrow><mn>1.450,89</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>1.169,47</mn><mtext>&#xA0;USD</mtext></mrow><mrow><mn>1.169,47</mn><mtext>&#xA0;USD</mtext></mrow></mfrac><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,2406</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>24,06</mn><mo>%</mo></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(15.21)</div></div>",
+      "enClean": "Monthly Return = (Jan2018 Price - Dec2017 Price)/(Dec2017 Price) = ($1,450.89 - $1,169.47)/$1,169.47 = 0.2406 = 24.06%",
+      "viClean": "Tỷ suất sinh lời tháng = (Giá tháng 1/2018 - Giá tháng 12/2017)/(Giá tháng 12/2017) = (1.450,89 USD - 1.169,47 USD)/(1.169,47 USD) = 0,2406 = 24,06%"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "This is accomplished in Excel by placing the formula =(B3-B2)/B2 in cell C3. This formula can then be copied down the spreadsheet through row C38. Now that each monthly return is in column C, you can calculate the average of the monthly returns in cell C39 and the standard deviation of returns in cell C40.",
+      "vi": "Để thực hiện việc này trong Excel, hãy nhập công thức =(B3-B2)/B2 vào ô C3. Sau đó, có thể sao chép công thức xuống bảng tính đến hàng C38. Khi tỷ suất sinh lời hằng tháng đã được tính ở cột C, bạn có thể tính tỷ suất sinh lời bình quân hằng tháng tại ô C39 và độ lệch chuẩn của tỷ suất sinh lời tại ô C40.",
+      "enClean": "This is accomplished in Excel by placing the formula =(B3-B2)/B2 in cell C3. This formula can then be copied down the spreadsheet through row C38. Now that each monthly return is in column C, you can calculate the average of the monthly returns in cell C39 and the standard deviation of returns in cell C40.",
+      "viClean": "Để thực hiện việc này trong Excel, hãy nhập công thức =(B3-B2)/B2 vào ô C3. Sau đó, có thể sao chép công thức xuống bảng tính đến hàng C38. Khi tỷ suất sinh lời hằng tháng đã được tính ở cột C, bạn có thể tính tỷ suất sinh lời bình quân hằng tháng tại ô C39 và độ lệch chuẩn của tỷ suất sinh lời tại ô C40."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/78b5f5554f9c58179660b480b87a7050e9ab1ac4.vi.webp",
+      "number": "15.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tính tỷ suất sinh lời bình quân và độ lệch chuẩn của tỷ suất sinh lời của AMZN. (nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Calculating the Average Return and the Standard Deviation of Returns for AMZN. (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Over the three-year period, the average monthly return for AMZN was 3.3%. However, this return was highly volatile, with a standard deviation of 9.33%. Remember that this means that approximately two-thirds of the time, the monthly return from AMZN was between −6.03% and 12.63%.",
+      "vi": "Trong giai đoạn ba năm, tỷ suất sinh lời bình quân hằng tháng của AMZN là 3,3%. Tuy nhiên, tỷ suất sinh lời này biến động mạnh, với độ lệch chuẩn là 9,33%. Hãy nhớ rằng điều này có nghĩa là khoảng hai phần ba thời gian, tỷ suất sinh lời hằng tháng của AMZN nằm trong khoảng từ −6,03% đến 12,63%.",
+      "enClean": "Over the three-year period, the average monthly return for AMZN was 3.3%. However, this return was highly volatile, with a standard deviation of 9.33%. Remember that this means that approximately two-thirds of the time, the monthly return from AMZN was between −6.03% and 12.63%.",
+      "viClean": "Trong giai đoạn ba năm, tỷ suất sinh lời bình quân hằng tháng của AMZN là 3,3%. Tuy nhiên, tỷ suất sinh lời này biến động mạnh, với độ lệch chuẩn là 9,33%. Hãy nhớ rằng điều này có nghĩa là khoảng hai phần ba thời gian, tỷ suất sinh lời hằng tháng của AMZN nằm trong khoảng từ −6,03% đến 12,63%."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "",
+      "titleEn": "",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00007\">Tải xuống <a href=\"https://openstax.org/r/google_spread_sheet\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> có các hình minh họa Excel quan trọng của chương 15.</p> </div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00007\">Download the <a href=\"https://openstax.org/r/google_spread_sheet\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 15 Excel exhibits.</p> </div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00007\">Download the <a href=\"https://openstax.org/r/google_spread_sheet\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 15 Excel exhibits.</p><p class=\"vn sub-vi\" id=\"para-00007\">Tải xuống <a href=\"https://openstax.org/r/google_spread_sheet\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> có các hình minh họa Excel quan trọng của chương 15.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Download the <a href=\"https://openstax.org/r/google_spread_sheet\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">spreadsheet file</a> containing key Chapter 15 Excel exhibits.",
+          "vi": "Tải xuống <a href=\"https://openstax.org/r/google_spread_sheet\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to spreadsheet file\">tệp bảng tính</a> có các hình minh họa Excel quan trọng của chương 15.",
+          "enClean": "Download the spreadsheet file containing key Chapter 15 Excel exhibits.",
+          "viClean": "Tải xuống tệp bảng tính có các hình minh họa Excel quan trọng của Chương 15."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Average Return and Standard Deviation for a Portfolio",
+      "vi": "Tỷ suất sinh lời bình quân và độ lệch chuẩn của danh mục đầu tư",
+      "enClean": "Average Return and Standard Deviation for a Portfolio",
+      "viClean": "Tỷ suất sinh lời bình quân và độ lệch chuẩn của danh mục đầu tư"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The Excel screenshot in <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 15.5\">Figure 15.5</a> shows the return and standard deviation calculation for a portfolio. This sample four-stock portfolio contains AMZN, CVS, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"A\">AAPL (Apple)</span>, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"N\">NFLX (Netflix)</span>. This portfolio is constructed as an equally weighted portfolio; because there are four stocks in this portfolio, each has a weight of 25%.",
+      "vi": "Ảnh chụp màn hình Excel trong <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 15.5\">Hình 15.5</a> minh họa cách tính tỷ suất sinh lời và độ lệch chuẩn của một danh mục đầu tư. Danh mục đầu tư mẫu gồm bốn cổ phiếu: AMZN, CVS, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"A\">AAPL (Apple)</span> và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"N\">NFLX (Netflix)</span>. Đây là danh mục đầu tư có tỷ trọng bằng nhau; vì danh mục gồm bốn cổ phiếu nên mỗi cổ phiếu chiếm tỷ trọng 25%.",
+      "enClean": "The Excel screenshot in Figure 15.5 shows the return and standard deviation calculation for a portfolio. This sample four-stock portfolio contains AMZN, CVS, AAPL (Apple), and NFLX (Netflix). This portfolio is constructed as an equally weighted portfolio; because there are four stocks in this portfolio, each has a weight of 25%.",
+      "viClean": "Ảnh chụp màn hình Excel trong Hình 15.5 minh họa cách tính tỷ suất sinh lời và độ lệch chuẩn của một danh mục đầu tư. Danh mục đầu tư mẫu gồm bốn cổ phiếu: AMZN, CVS, AAPL (Apple) và NFLX (Netflix). Đây là danh mục đầu tư có tỷ trọng bằng nhau; vì danh mục gồm bốn cổ phiếu nên mỗi cổ phiếu chiếm tỷ trọng 25%."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/3e17b729f41533f36657de510d14c20411c22513.vi.webp",
+      "number": "15.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tính tỷ suất sinh lời bình quân và độ lệch chuẩn của danh mục đầu tư. (nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Calculation of the Average Return and Standard Deviation for a Portfolio. (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "The monthly returns for each stock are recorded in their respective columns. The portfolio return for each month is calculated as the weighted average of the four monthly individual stock returns. The formula for the portfolio return is",
+      "vi": "Tỷ suất sinh lời hằng tháng của từng cổ phiếu được ghi ở cột tương ứng. Tỷ suất sinh lời của danh mục đầu tư trong mỗi tháng được tính bằng bình quân gia quyền của tỷ suất sinh lời hằng tháng của bốn cổ phiếu riêng lẻ. Công thức tính tỷ suất sinh lời của danh mục đầu tư là",
+      "enClean": "The monthly returns for each stock are recorded in their respective columns. The portfolio return for each month is calculated as the weighted average of the four monthly individual stock returns. The formula for the portfolio return is",
+      "viClean": "Tỷ suất sinh lời hằng tháng của từng cổ phiếu được ghi ở cột tương ứng. Tỷ suất sinh lời của danh mục đầu tư trong mỗi tháng được tính bằng bình quân gia quyền của tỷ suất sinh lời hằng tháng của bốn cổ phiếu riêng lẻ. Công thức tính tỷ suất sinh lời của danh mục đầu tư là"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Portfolio Return</mtext><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0.25</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msub><mi>R</mi><mi>AMZN</mi></msub><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.25</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msub><mi>R</mi><mi>CVS</mi></msub><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.25</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msub><mi>R</mi><mi>AAPL</mi></msub><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.25</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msub><mi>R</mi><mi>NFLX</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(15.22)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Tỷ suất sinh lời danh mục đầu tư</mtext><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,25</mn><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msub><mi>R</mi><mi>AMZN</mi></msub><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,25</mn><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msub><mi>R</mi><mi>CVS</mi></msub><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,25</mn><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msub><mi>R</mi><mi>AAPL</mi></msub><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,25</mn><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msub><mi>R</mi><mi>NFLX</mi></msub></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(15.22)</div></div>",
+      "enClean": "Portfolio Return = 0.25 × R_AMZN + 0.25 × R_CVS + 0.25 × R_AAPL + 0.25 × R_NFLX",
+      "viClean": "Tỷ suất sinh lời danh mục đầu tư = 0,25 × R_AMZN + 0,25 × R_CVS + 0,25 × R_AAPL + 0,25 × R_NFLX"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The formula =$B$1*B3+$C$1*C3+$D$1*D3+$E$1*E3 is placed in cell F3. The formula is then copied down column F to calculate the portfolio return for each month. After the monthly portfolio return is calculated, then the average monthly portfolio return is calculated in cell F39. The average monthly portfolio return is 2.69%.",
+      "vi": "Công thức =$B$1*B3+$C$1*C3+$D$1*D3+$E$1*E3 được nhập vào ô F3. Sau đó, công thức được sao chép xuống cột F để tính tỷ suất sinh lời của danh mục đầu tư trong từng tháng. Sau khi tính được tỷ suất sinh lời hằng tháng của danh mục đầu tư, tỷ suất sinh lời bình quân hằng tháng của danh mục được tính tại ô F39. Tỷ suất sinh lời bình quân hằng tháng của danh mục đầu tư là 2,69%.",
+      "enClean": "The formula =$B$1*B3+$C$1*C3+$D$1*D3+$E$1*E3 is placed in cell F3. The formula is then copied down column F to calculate the portfolio return for each month. After the monthly portfolio return is calculated, then the average monthly portfolio return is calculated in cell F39. The average monthly portfolio return is 2.69%.",
+      "viClean": "Công thức =$B$1*B3+$C$1*C3+$D$1*D3+$E$1*E3 được nhập vào ô F3. Sau đó, công thức được sao chép xuống cột F để tính tỷ suất sinh lời của danh mục đầu tư trong từng tháng. Sau khi tính được tỷ suất sinh lời hằng tháng của danh mục đầu tư, tỷ suất sinh lời bình quân hằng tháng của danh mục được tính tại ô F39. Tỷ suất sinh lời bình quân hằng tháng của danh mục đầu tư là 2,69%."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "Because this is an equally weighted portfolio, with each of the four stocks impacting the portfolio return in the same way, the average monthly portfolio return of 2.69% is the same as the sum of the average monthly returns of the four stocks divided by four, or <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>0.0330</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.0021</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.0380</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.0347</mn></mrow><mn>4</mn></mfrac><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0.0269</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2.69%</mn></mrow></math></span>.",
+      "vi": "Vì đây là danh mục đầu tư có tỷ trọng bằng nhau, trong đó mỗi cổ phiếu trong số bốn cổ phiếu tác động như nhau đến tỷ suất sinh lời của danh mục, nên tỷ suất sinh lời bình quân hằng tháng của danh mục là 2,69%, bằng tổng tỷ suất sinh lời bình quân hằng tháng của bốn cổ phiếu chia cho bốn, hay <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mrow><mn>0,0330</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,0021</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,0380</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,0347</mn></mrow><mn>4</mn></mfrac><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>0,0269</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>2,69%</mn></mrow></math></span>.",
+      "enClean": "Because this is an equally weighted portfolio, with each of the four stocks impacting the portfolio return in the same way, the average monthly portfolio return of 2.69% is the same as the sum of the average monthly returns of the four stocks divided by four, or 0.0330 + 0.0021 + 0.0380 + 0.03474 = 0.0269 = 2.69%.",
+      "viClean": "Vì đây là danh mục đầu tư có tỷ trọng bằng nhau, trong đó mỗi cổ phiếu trong số bốn cổ phiếu tác động như nhau đến tỷ suất sinh lời của danh mục, nên tỷ suất sinh lời bình quân hằng tháng của danh mục là 2,69%, bằng tổng tỷ suất sinh lời bình quân hằng tháng của bốn cổ phiếu chia cho bốn, hay 0,0330 + 0,0021 + 0,0380 + 0,03474 = 0,0269 = 2,69%."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "The standard deviation of the monthly portfolio returns is calculated in cell F40. This four-stock portfolio has a standard deviation of 7.10%. Unlike the average return, this standard deviation is not equal to the average of the standard deviations of returns of the four stocks. In fact, the standard deviation for the portfolio is less than the standard deviation for any one of the four stocks. Remember that this occurs because the stock returns are not perfectly positively correlated. The high return of one of the stocks in one month is dampened by a lower return in another stock during the same month. Likewise, a negative return in one stock during a month might be offset by a positive return in one of the other three stocks during the same month. This is the risk reduction benefit of holding a portfolio of stocks.",
+      "vi": "Độ lệch chuẩn của tỷ suất sinh lời danh mục hằng tháng được tính tại ô F40. Danh mục đầu tư gồm bốn cổ phiếu này có độ lệch chuẩn là 7,10%. Khác với tỷ suất sinh lời bình quân, độ lệch chuẩn này không bằng độ lệch chuẩn bình quân của tỷ suất sinh lời bốn cổ phiếu. Trên thực tế, độ lệch chuẩn của danh mục thấp hơn độ lệch chuẩn của từng cổ phiếu trong số bốn cổ phiếu. Hãy nhớ rằng điều này xảy ra vì tỷ suất sinh lời cổ phiếu không tương quan dương hoàn hảo. Trong một tháng, tỷ suất sinh lời cao của một cổ phiếu được bù đắp bởi tỷ suất sinh lời thấp hơn của một cổ phiếu khác. Tương tự, tỷ suất sinh lời âm của một cổ phiếu trong tháng có thể được bù đắp bởi tỷ suất sinh lời dương của một trong ba cổ phiếu còn lại trong cùng tháng. Đây là lợi ích giảm thiểu rủi ro khi nắm giữ danh mục đầu tư cổ phiếu.",
+      "enClean": "The standard deviation of the monthly portfolio returns is calculated in cell F40. This four-stock portfolio has a standard deviation of 7.10%. Unlike the average return, this standard deviation is not equal to the average of the standard deviations of returns of the four stocks. In fact, the standard deviation for the portfolio is less than the standard deviation for any one of the four stocks. Remember that this occurs because the stock returns are not perfectly positively correlated. The high return of one of the stocks in one month is dampened by a lower return in another stock during the same month. Likewise, a negative return in one stock during a month might be offset by a positive return in one of the other three stocks during the same month. This is the risk reduction benefit of holding a portfolio of stocks.",
+      "viClean": "Độ lệch chuẩn của tỷ suất sinh lời danh mục hằng tháng được tính tại ô F40. Danh mục đầu tư gồm bốn cổ phiếu này có độ lệch chuẩn là 7,10%. Khác với tỷ suất sinh lời bình quân, độ lệch chuẩn này không bằng độ lệch chuẩn bình quân của tỷ suất sinh lời bốn cổ phiếu. Trên thực tế, độ lệch chuẩn của danh mục thấp hơn độ lệch chuẩn của từng cổ phiếu trong số bốn cổ phiếu. Hãy nhớ rằng điều này xảy ra vì tỷ suất sinh lời cổ phiếu không tương quan dương hoàn hảo. Trong một tháng, tỷ suất sinh lời cao của một cổ phiếu được bù đắp bởi tỷ suất sinh lời thấp hơn của một cổ phiếu khác. Tương tự, tỷ suất sinh lời âm của một cổ phiếu trong tháng có thể được bù đắp bởi tỷ suất sinh lời dương của một trong ba cổ phiếu còn lại trong cùng tháng. Đây là lợi ích giảm thiểu rủi ro khi nắm giữ danh mục đầu tư cổ phiếu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Calculating Beta",
+      "vi": "Tính hệ số beta",
+      "enClean": "Calculating Beta",
+      "viClean": "Tính hệ số beta"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The standard deviation of a stock’s returns indicates the stock’s volatility. Remember that the volatility is caused by both firm-specific and systematic risk. Investors will not be rewarded for firm-specific risk because they can diversify away from it. Investors are, however, rewarded for systematic risk. To determine how much of a firm’s risk is due to systematic risk, you can use Excel to calculate the stock’s beta.",
+      "vi": "Độ lệch chuẩn của tỷ suất sinh lời cổ phiếu cho biết mức độ biến động của cổ phiếu. Hãy nhớ rằng mức độ biến động bắt nguồn từ cả rủi ro đặc thù doanh nghiệp lẫn rủi ro hệ thống. Nhà đầu tư không được bù đắp cho rủi ro đặc thù doanh nghiệp vì họ có thể đa dạng hóa để loại bỏ rủi ro này. Tuy nhiên, nhà đầu tư được bù đắp cho rủi ro hệ thống. Để xác định phần rủi ro của doanh nghiệp bắt nguồn từ rủi ro hệ thống, bạn có thể sử dụng Excel để tính hệ số beta của cổ phiếu.",
+      "enClean": "The standard deviation of a stock’s returns indicates the stock’s volatility. Remember that the volatility is caused by both firm-specific and systematic risk. Investors will not be rewarded for firm-specific risk because they can diversify away from it. Investors are, however, rewarded for systematic risk. To determine how much of a firm’s risk is due to systematic risk, you can use Excel to calculate the stock’s beta.",
+      "viClean": "Độ lệch chuẩn của tỷ suất sinh lời cổ phiếu cho biết mức độ biến động của cổ phiếu. Hãy nhớ rằng mức độ biến động bắt nguồn từ cả rủi ro đặc thù doanh nghiệp lẫn rủi ro hệ thống. Nhà đầu tư không được bù đắp cho rủi ro đặc thù doanh nghiệp vì họ có thể đa dạng hóa để loại bỏ rủi ro này. Tuy nhiên, nhà đầu tư được bù đắp cho rủi ro hệ thống. Để xác định phần rủi ro của doanh nghiệp bắt nguồn từ rủi ro hệ thống, bạn có thể sử dụng Excel để tính hệ số beta của cổ phiếu."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "To calculate a stock’s beta, you need the monthly return for the market in addition to the monthly market return for the stock. In column B in <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 15.6\">Figure 15.6</a>, the monthly return for <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"S\">SPY</span>, the SPDR S&amp;P 500 Trust, is recorded. SPY is an ETF that was created to mimic the performance of the S&amp;P 500 index by State Street Global Advisors and is often used as a proxy for the overall market performance. The monthly returns for AMZN are visible in column C. It is important that these returns be lined up so that the returns for a particular month for both securities appear in the same row number. Also, you want to place the returns for SPY in the column to the left of the returns for AMZN so that when you create your graph, SPY will automatically appear on the horizontal axis.",
+      "vi": "Để tính hệ số beta của một cổ phiếu, ngoài tỷ suất sinh lời hằng tháng của cổ phiếu, bạn cần có tỷ suất sinh lời hằng tháng của thị trường. Tại cột B trong <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Hình 15.6\">Hình 15.6</a>, tỷ suất sinh lời hằng tháng của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"S\">SPY</span>, quỹ SPDR S&amp;P 500 Trust, được ghi lại. SPY là một quỹ ETF do State Street Global Advisors thành lập nhằm mô phỏng diễn biến của chỉ số S&amp;P 500 và thường được sử dụng làm đại diện cho diễn biến chung của thị trường. Tỷ suất sinh lời hằng tháng của AMZN được hiển thị ở cột C. Điều quan trọng là phải sắp xếp các tỷ suất sinh lời sao cho tỷ suất sinh lời của cả hai chứng khoán trong một tháng cụ thể nằm trên cùng một hàng. Ngoài ra, bạn nên đặt tỷ suất sinh lời của SPY ở cột bên trái tỷ suất sinh lời của AMZN để khi tạo biểu đồ, SPY tự động xuất hiện trên trục hoành.",
+      "enClean": "To calculate a stock’s beta, you need the monthly return for the market in addition to the monthly market return for the stock. In column B in Figure 15.6, the monthly return for SPY, the SPDR S&P 500 Trust, is recorded. SPY is an ETF that was created to mimic the performance of the S&P 500 index by State Street Global Advisors and is often used as a proxy for the overall market performance. The monthly returns for AMZN are visible in column C. It is important that these returns be lined up so that the returns for a particular month for both securities appear in the same row number. Also, you want to place the returns for SPY in the column to the left of the returns for AMZN so that when you create your graph, SPY will automatically appear on the horizontal axis.",
+      "viClean": "Để tính hệ số beta của một cổ phiếu, ngoài tỷ suất sinh lời hằng tháng của cổ phiếu, bạn cần có tỷ suất sinh lời hằng tháng của thị trường. Tại cột B trong Hình 15.6, tỷ suất sinh lời hằng tháng của SPY, quỹ SPDR S&P 500 Trust, được ghi lại. SPY là một quỹ ETF do State Street Global Advisors thành lập nhằm mô phỏng diễn biến của chỉ số S&P 500 và thường được sử dụng làm đại diện cho diễn biến chung của thị trường. Tỷ suất sinh lời hằng tháng của AMZN được hiển thị ở cột C. Điều quan trọng là phải sắp xếp các tỷ suất sinh lời sao cho tỷ suất sinh lời của cả hai chứng khoán trong một tháng cụ thể nằm trên cùng một hàng. Ngoài ra, bạn nên đặt tỷ suất sinh lời của SPY ở cột bên trái tỷ suất sinh lời của AMZN để khi tạo biểu đồ, SPY tự động xuất hiện trên trục hoành."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "State Street Global Advisors",
+      "subtitleEn": "State Street Global Advisors",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00015\">Bạn có thể tìm hiểu thêm về <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"S\">State Street Global Advisors</span> và việc công ty này tạo ra quỹ ETF đầu tiên bằng cách truy cập <a href=\"https://openstax.org/r/ssga_institutional_our-history\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to history page at its website (ssga.com)\">trang lịch sử trên trang web của công ty (ssga.com)</a>.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00015\">You can learn more about <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"S\">State Street Global Advisors</span> and its creation of the first ETF by visiting the company’s <a href=\"https://openstax.org/r/ssga_institutional_our-history\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to history page at its website (ssga.com)\">history page at its website (ssga.com)</a>.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00015\">You can learn more about <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"S\">State Street Global Advisors</span> and its creation of the first ETF by visiting the company’s <a href=\"https://openstax.org/r/ssga_institutional_our-history\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to history page at its website (ssga.com)\">history page at its website (ssga.com)</a>.</p><p class=\"vn sub-vi\" id=\"para-00015\">Bạn có thể tìm hiểu thêm về <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"S\">State Street Global Advisors</span> và việc công ty này tạo ra quỹ ETF đầu tiên bằng cách truy cập <a href=\"https://openstax.org/r/ssga_institutional_our-history\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to history page at its website (ssga.com)\">trang lịch sử trên trang web của công ty (ssga.com)</a>.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "You can learn more about <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"S\">State Street Global Advisors</span> and its creation of the first ETF by visiting the company’s <a href=\"https://openstax.org/r/ssga_institutional_our-history\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to history page at its website (ssga.com)\">history page at its website (ssga.com)</a>.",
+          "vi": "Bạn có thể tìm hiểu thêm về <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"S\">State Street Global Advisors</span> và việc công ty này tạo ra quỹ ETF đầu tiên bằng cách truy cập <a href=\"https://openstax.org/r/ssga_institutional_our-history\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to history page at its website (ssga.com)\">trang lịch sử trên trang web của công ty (ssga.com)</a>.",
+          "enClean": "You can learn more about State Street Global Advisors and its creation of the first ETF by visiting the company’s history page at its website (ssga.com).",
+          "viClean": "Bạn có thể tìm hiểu thêm về State Street Global Advisors và việc công ty này tạo ra quỹ ETF đầu tiên bằng cách truy cập trang lịch sử trên trang web của công ty (ssga.com)."
+        }
+      ]
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "You will use a scatter plot to create a graph. In Excel, go to the Insert tab, and then from the Chart menu, choose the first scatter plot option.",
+      "vi": "Bạn sẽ sử dụng biểu đồ phân tán để tạo biểu đồ. Trong Excel, chọn thẻ Insert, sau đó trong menu Chart, chọn tùy chọn biểu đồ phân tán đầu tiên.",
+      "enClean": "You will use a scatter plot to create a graph. In Excel, go to the Insert tab, and then from the Chart menu, choose the first scatter plot option.",
+      "viClean": "Bạn sẽ sử dụng biểu đồ phân tán để tạo biểu đồ. Trong Excel, chọn thẻ Insert, sau đó trong menu Chart, chọn tùy chọn biểu đồ phân tán đầu tiên."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/cce094e342acfc93b14981c56783e9e399d6a5fe.jpg",
+      "number": "15.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Định dạng Excel để tính hệ số beta. (nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Excel Format for Calculating Beta. (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Selecting the scatter plot option will result in a chart being inserted that looks like the chart in <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 15.7\">Figure 15.7</a>. Each dot represents one month’s combination of returns, with the return for SPY measured on the horizontal axis and the return for AMZN measured on the vertical axis. Consider, for example, the dot in the furthest upper right-hand section of the figure. This dot is the plot of returns for the month of April 2020, when the return for SPY was 13.36% (measured on the horizontal axis) and the return for AMZN was 26.89% (measured on the vertical axis).",
+      "vi": "Khi chọn tùy chọn biểu đồ phân tán, một biểu đồ sẽ được chèn vào, có dạng như biểu đồ trong <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 15.7\">Hình 15.7</a>. Mỗi dấu chấm biểu thị tổ hợp tỷ suất sinh lời trong một tháng, trong đó tỷ suất sinh lời của SPY được đo trên trục hoành và tỷ suất sinh lời của AMZN được đo trên trục tung. Chẳng hạn, hãy xem dấu chấm ở vị trí xa nhất về phía trên bên phải của hình. Dấu chấm này biểu thị tỷ suất sinh lời trong tháng 4 năm 2020, khi tỷ suất sinh lời của SPY là 13,36% (đo trên trục hoành) và tỷ suất sinh lời của AMZN là 26,89% (đo trên trục tung).",
+      "enClean": "Selecting the scatter plot option will result in a chart being inserted that looks like the chart in Figure 15.7. Each dot represents one month’s combination of returns, with the return for SPY measured on the horizontal axis and the return for AMZN measured on the vertical axis. Consider, for example, the dot in the furthest upper right-hand section of the figure. This dot is the plot of returns for the month of April 2020, when the return for SPY was 13.36% (measured on the horizontal axis) and the return for AMZN was 26.89% (measured on the vertical axis).",
+      "viClean": "Khi chọn tùy chọn biểu đồ phân tán, một biểu đồ sẽ được chèn vào, có dạng như biểu đồ trong Hình 15.7. Mỗi dấu chấm biểu thị tổ hợp tỷ suất sinh lời trong một tháng, trong đó tỷ suất sinh lời của SPY được đo trên trục hoành và tỷ suất sinh lời của AMZN được đo trên trục tung. Chẳng hạn, hãy xem dấu chấm ở vị trí xa nhất về phía trên bên phải của hình. Dấu chấm này biểu thị tỷ suất sinh lời trong tháng 4 năm 2020, khi tỷ suất sinh lời của SPY là 13,36% (đo trên trục hoành) và tỷ suất sinh lời của AMZN là 26,89% (đo trên trục tung)."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "Hover your mouse over one of the dots, and right-click the dot to pull up a chart formatting menu. This menu will allow you to add labels to your axis and polish your chart in additional ways if you would like. Select the option Add Trendline.",
+      "vi": "Di chuột lên một trong các dấu chấm, rồi nhấp chuột phải vào dấu chấm để mở menu định dạng biểu đồ. Menu này cho phép bạn thêm nhãn cho các trục và tùy chỉnh biểu đồ theo những cách khác nếu muốn. Chọn tùy chọn Add Trendline.",
+      "enClean": "Hover your mouse over one of the dots, and right-click the dot to pull up a chart formatting menu. This menu will allow you to add labels to your axis and polish your chart in additional ways if you would like. Select the option Add Trendline.",
+      "viClean": "Di chuột lên một trong các dấu chấm, rồi nhấp chuột phải vào dấu chấm để mở menu định dạng biểu đồ. Menu này cho phép bạn thêm nhãn cho các trục và tùy chỉnh biểu đồ theo những cách khác nếu muốn. Chọn tùy chọn Add Trendline."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/8a6aee3f5b17135f3448a6ab2523d0467851514c.jpg",
+      "number": "15.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Tạo biểu đồ phân tán trong Excel. (nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Creating a Scatter Plot in Excel. (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "When the trendline is inserted, a formatting box will appear on the right of your screen (see <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 15.8\">Figure 15.8</a>). If it is not already selected, choose the Linear trendline option. Scroll down and select the “Display Equation on chart” option. You will see the equation <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>y</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1.1477</mn><mi>x</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0.0186</mn></mrow></math></span> appear on the screen. This is the equation for the best-fit line that shows how AMZN moves when the market moves. The slope of this line, 1.1477, is the beta for AMZN. This tells you that for every 10% move the overall market makes, AMZN tends to move 11.477%. Because AMZN tends to move a little more than the broader market, it has a little more systematic risk than the average stock in the market.",
+      "vi": "Khi đường xu hướng được chèn vào, một hộp định dạng sẽ xuất hiện ở bên phải màn hình (xem <a href=\"../chapter-15/15-5-using-excel-to-make-investment-decisions.html#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Hình 15.8\">Hình 15.8</a>). Nếu chưa được chọn, hãy chọn tùy chọn đường xu hướng Linear. Cuộn xuống và chọn tùy chọn “Display Equation on chart”. Bạn sẽ thấy phương trình <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>y</mi><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>1,1477</mn><mi>x</mi><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>0,0186</mn></mrow></math></span> xuất hiện trên màn hình. Đây là phương trình đường thẳng phù hợp nhất, thể hiện biến động của AMZN khi thị trường biến động. Độ dốc của đường thẳng này là 1,1477, chính là hệ số beta của AMZN. Điều này cho biết cứ mỗi khi toàn thị trường biến động 10%, AMZN có xu hướng biến động 11,477%. Vì AMZN có xu hướng biến động mạnh hơn đôi chút so với thị trường nói chung, cổ phiếu này có rủi ro hệ thống cao hơn một chút so với cổ phiếu bình quân trên thị trường.",
+      "enClean": "When the trendline is inserted, a formatting box will appear on the right of your screen (see Figure 15.8). If it is not already selected, choose the Linear trendline option. Scroll down and select the “Display Equation on chart” option. You will see the equation y = 1.1477x + 0.0186 appear on the screen. This is the equation for the best-fit line that shows how AMZN moves when the market moves. The slope of this line, 1.1477, is the beta for AMZN. This tells you that for every 10% move the overall market makes, AMZN tends to move 11.477%. Because AMZN tends to move a little more than the broader market, it has a little more systematic risk than the average stock in the market.",
+      "viClean": "Khi đường xu hướng được chèn vào, một hộp định dạng sẽ xuất hiện ở bên phải màn hình (xem Hình 15.8). Nếu chưa được chọn, hãy chọn tùy chọn đường xu hướng Linear. Cuộn xuống và chọn tùy chọn “Display Equation on chart”. Bạn sẽ thấy phương trình y = 1,1477x + 0,0186 xuất hiện trên màn hình. Đây là phương trình đường thẳng phù hợp nhất, thể hiện biến động của AMZN khi thị trường biến động. Độ dốc của đường thẳng này là 1,1477, chính là hệ số beta của AMZN. Điều này cho biết cứ mỗi khi toàn thị trường biến động 10%, AMZN có xu hướng biến động 11,477%. Vì AMZN có xu hướng biến động mạnh hơn đôi chút so với thị trường nói chung, cổ phiếu này có rủi ro hệ thống cao hơn một chút so với cổ phiếu bình quân trên thị trường."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/e0f01495862c0324feaae1684c64b900454fe5e8.vi.webp",
+      "number": "15.8",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Chèn đường xu hướng để xác định hệ số beta. (nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Inserting a Trendline to Determine Beta. (data source: Yahoo! Finance)"
+    }
+  ]
+}

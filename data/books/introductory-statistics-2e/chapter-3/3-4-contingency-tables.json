@@ -1,0 +1,1166 @@
+{
+  "slug": "3-4-contingency-tables",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-3",
+  "titleVi": "3.4 Bảng tiếp liên",
+  "totalBlocks": 39,
+  "blocks": [
+    {
+      "id": "page_3428f908-8445-4b02-8b19-9806ddd8965e_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">3.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Contingency Tables</span>",
+      "vi": "<span class=\"os-number\">3.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Bảng tiếp liên</span>",
+      "enClean": "3.4 Contingency Tables",
+      "viClean": "3.4 Bảng tiếp liên"
+    },
+    {
+      "id": "element-864",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">contingency table</span> provides a way of portraying data that can facilitate calculating probabilities. The table helps in determining conditional probabilities quite easily. The table displays sample values in relation to two different variables that may be dependent or contingent on one another. Later on, we will use contingency tables again, but in another manner.",
+      "vi": "<span data-type=\"term\" id=\"term-00001\" group-by=\"c\">Bảng tiếp liên</span> là một cách trình bày dữ liệu giúp việc tính xác suất thuận tiện hơn. Bảng này giúp xác định xác suất có điều kiện khá dễ dàng. Bảng thể hiện các giá trị mẫu theo hai biến số khác nhau, có thể phụ thuộc hoặc liên hệ với nhau. Sau này, chúng ta sẽ tiếp tục sử dụng bảng tiếp liên, nhưng theo một cách khác.",
+      "enClean": "A contingency table provides a way of portraying data that can facilitate calculating probabilities. The table helps in determining conditional probabilities quite easily. The table displays sample values in relation to two different variables that may be dependent or contingent on one another. Later on, we will use contingency tables again, but in another manner.",
+      "viClean": "Bảng tiếp liên là một cách trình bày dữ liệu giúp việc tính xác suất thuận tiện hơn. Bảng này giúp xác định xác suất có điều kiện khá dễ dàng. Bảng thể hiện các giá trị mẫu theo hai biến số khác nhau, có thể phụ thuộc hoặc liên hệ với nhau. Sau này, chúng ta sẽ tiếp tục sử dụng bảng tiếp liên, nhưng theo một cách khác."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.20</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.20</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.20",
+      "viClean": "Ví dụ 3.20"
+    },
+    {
+      "id": "add2",
+      "type": "paragraph",
+      "number": "3.3",
+      "en": "Question 3.3. Suppose a study of speeding violations and drivers who use cell phones produced the following fictional data:",
+      "vi": "Câu 3.3. Giả sử một nghiên cứu về các trường hợp vi phạm tốc độ và những người lái xe sử dụng điện thoại di động thu được dữ liệu giả định sau:",
+      "enClean": "Question 3.3. Suppose a study of speeding violations and drivers who use cell phones produced the following fictional data:",
+      "viClean": "Câu 3.3. Giả sử một nghiên cứu về các trường hợp vi phạm tốc độ và những người lái xe sử dụng điện thoại di động thu được dữ liệu giả định sau:"
+    },
+    {
+      "id": "element-838",
+      "type": "table",
+      "number": "3.3",
+      "numberVi": "Bảng 3.3",
+      "numberEn": "Table 3.3",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"element-838\" data-summary=\"A study of speeding violations\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\"> </th><th scope=\"col\" class=\"vn\">Vi phạm tốc độ trong năm vừa qua</th> <th scope=\"col\" class=\"vn\">Không vi phạm tốc độ trong năm vừa qua</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Sử dụng điện thoại di động khi lái xe</td> <td class=\"vn\">25</td> <td class=\"vn\">280</td> <td class=\"vn\">305</td> </tr> <tr> <td class=\"vn\">Không sử dụng điện thoại di động khi lái xe</td> <td class=\"vn\">45</td> <td class=\"vn\">405</td> <td class=\"vn\">450</td> </tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\">70</td> <td class=\"vn\">685</td> <td class=\"vn\">755</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-838\" data-summary=\"A study of speeding violations\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\"> </th><th scope=\"col\" class=\"eng\">Speeding violation in the last year</th> <th scope=\"col\" class=\"eng\">No speeding violation in the last year</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Uses cell phone while driving</td> <td class=\"eng\">25</td> <td class=\"eng\">280</td> <td class=\"eng\">305</td> </tr> <tr> <td class=\"eng\">Does not use cell phone while driving</td> <td class=\"eng\">45</td> <td class=\"eng\">405</td> <td class=\"eng\">450</td> </tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\">70</td> <td class=\"eng\">685</td> <td class=\"eng\">755</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-838\" data-summary=\"A study of speeding violations\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\"> </div><div class=\"th-en\"> </div></th><th><div class=\"th-vi\">Vi phạm tốc độ trong năm vừa qua</div><div class=\"th-en\">Speeding violation in the last year</div></th> <th><div class=\"th-vi\">Không vi phạm tốc độ trong năm vừa qua</div><div class=\"th-en\">No speeding violation in the last year</div></th> <th><div class=\"th-vi\">Tổng</div><div class=\"th-en\">Total</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Sử dụng điện thoại di động khi lái xe</div><div class=\"cell-en\">Uses cell phone while driving</div></td> <td><div class=\"cell-vi\">25</div><div class=\"cell-en\">25</div></td> <td><div class=\"cell-vi\">280</div><div class=\"cell-en\">280</div></td> <td><div class=\"cell-vi\">305</div><div class=\"cell-en\">305</div></td> </tr> <tr> <td><div class=\"cell-vi\">Không sử dụng điện thoại di động khi lái xe</div><div class=\"cell-en\">Does not use cell phone while driving</div></td> <td><div class=\"cell-vi\">45</div><div class=\"cell-en\">45</div></td> <td><div class=\"cell-vi\">405</div><div class=\"cell-en\">405</div></td> <td><div class=\"cell-vi\">450</div><div class=\"cell-en\">450</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tổng</div><div class=\"cell-en\">Total</div></td> <td><div class=\"cell-vi\">70</div><div class=\"cell-en\">70</div></td> <td><div class=\"cell-vi\">685</div><div class=\"cell-en\">685</div></td> <td><div class=\"cell-vi\">755</div><div class=\"cell-en\">755</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "",
+          "vi": "",
+          "enHtml": "",
+          "viHtml": ""
+        },
+        {
+          "en": "Speeding violation in the last year",
+          "vi": "Vi phạm tốc độ trong năm vừa qua",
+          "enHtml": "Speeding violation in the last year",
+          "viHtml": "Vi phạm tốc độ trong năm vừa qua"
+        },
+        {
+          "en": "No speeding violation in the last year",
+          "vi": "Không vi phạm tốc độ trong năm vừa qua",
+          "enHtml": "No speeding violation in the last year",
+          "viHtml": "Không vi phạm tốc độ trong năm vừa qua"
+        },
+        {
+          "en": "Total",
+          "vi": "Tổng",
+          "enHtml": "Total",
+          "viHtml": "Tổng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Uses cell phone while driving",
+            "vi": "Sử dụng điện thoại di động khi lái xe",
+            "enHtml": "Uses cell phone while driving",
+            "viHtml": "Sử dụng điện thoại di động khi lái xe"
+          },
+          {
+            "en": "25",
+            "vi": "25",
+            "enHtml": "25",
+            "viHtml": "25"
+          },
+          {
+            "en": "280",
+            "vi": "280",
+            "enHtml": "280",
+            "viHtml": "280"
+          },
+          {
+            "en": "305",
+            "vi": "305",
+            "enHtml": "305",
+            "viHtml": "305"
+          }
+        ],
+        [
+          {
+            "en": "Does not use cell phone while driving",
+            "vi": "Không sử dụng điện thoại di động khi lái xe",
+            "enHtml": "Does not use cell phone while driving",
+            "viHtml": "Không sử dụng điện thoại di động khi lái xe"
+          },
+          {
+            "en": "45",
+            "vi": "45",
+            "enHtml": "45",
+            "viHtml": "45"
+          },
+          {
+            "en": "405",
+            "vi": "405",
+            "enHtml": "405",
+            "viHtml": "405"
+          },
+          {
+            "en": "450",
+            "vi": "450",
+            "enHtml": "450",
+            "viHtml": "450"
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "Total",
+            "viHtml": "Tổng"
+          },
+          {
+            "en": "70",
+            "vi": "70",
+            "enHtml": "70",
+            "viHtml": "70"
+          },
+          {
+            "en": "685",
+            "vi": "685",
+            "enHtml": "685",
+            "viHtml": "685"
+          },
+          {
+            "en": "755",
+            "vi": "755",
+            "enHtml": "755",
+            "viHtml": "755"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "element-42",
+      "type": "paragraph",
+      "en": "The total number of people in the sample is 755. The row totals are 305 and 450. The column totals are 70 and 685. Notice that 305 + 450 = 755 and 70 + 685 = 755.",
+      "vi": "Tổng số người trong mẫu là 755. Tổng các hàng là 305 và 450. Tổng các cột là 70 và 685. Lưu ý rằng 305 + 450 = 755 và 70 + 685 = 755.",
+      "enClean": "The total number of people in the sample is 755. The row totals are 305 and 450. The column totals are 70 and 685. Notice that 305 + 450 = 755 and 70 + 685 = 755.",
+      "viClean": "Tổng số người trong mẫu là 755. Tổng các hàng là 305 và 450. Tổng các cột là 70 và 685. Lưu ý rằng 305 + 450 = 755 và 70 + 685 = 755."
+    },
+    {
+      "id": "element-818",
+      "type": "paragraph",
+      "en": "Calculate the following probabilities using the table.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "vi": "Tính các xác suất sau bằng cách sử dụng bảng.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "enClean": "Calculate the following probabilities using the table.",
+      "viClean": "Tính các xác suất sau bằng cách sử dụng bảng."
+    },
+    {
+      "id": "eip-150",
+      "type": "paragraph",
+      "en": "a. Find <em data-effect=\"italics\">P</em>(Driver is a cell phone user).<span data-type=\"newline\"><br></span>\n\nb. Find <em data-effect=\"italics\">P</em>(driver had no violation in the last year).<span data-type=\"newline\"><br></span>\nc. Find <em data-effect=\"italics\">P</em>(Driver had no violation in the last year AND was a cell phone user).<span data-type=\"newline\"><br></span>\nd. Find <em data-effect=\"italics\">P</em>(Driver is a cell phone user OR driver had no violation in the last year).<span data-type=\"newline\"><br></span>\ne. Find <em data-effect=\"italics\">P</em>(Driver is a cell phone user GIVEN driver had a violation in the last year).<span data-type=\"newline\"><br></span>\nf. Find <em data-effect=\"italics\">P</em>(Driver had no violation last year GIVEN driver was not a cell phone user)",
+      "vi": "a. Tìm <em data-effect=\"italics\">P</em>(tài xế là người sử dụng điện thoại di động).<span data-type=\"newline\"><br></span> b. Tìm <em data-effect=\"italics\">P</em>(tài xế không vi phạm trong năm vừa qua).<span data-type=\"newline\"><br></span> c. Tìm <em data-effect=\"italics\">P</em>(tài xế không vi phạm trong năm vừa qua VÀ là người sử dụng điện thoại di động).<span data-type=\"newline\"><br></span> d. Tìm <em data-effect=\"italics\">P</em>(tài xế là người sử dụng điện thoại di động HOẶC tài xế không vi phạm trong năm vừa qua).<span data-type=\"newline\"><br></span> e. Tìm <em data-effect=\"italics\">P</em>(tài xế là người sử dụng điện thoại di động BIẾT RẰNG tài xế có vi phạm trong năm vừa qua).<span data-type=\"newline\"><br></span> f. Tìm <em data-effect=\"italics\">P</em>(tài xế không vi phạm trong năm vừa qua BIẾT RẰNG tài xế không sử dụng điện thoại di động)",
+      "enClean": "a. Find P(Driver is a cell phone user). b. Find P(driver had no violation in the last year). c. Find P(Driver had no violation in the last year AND was a cell phone user). d. Find P(Driver is a cell phone user OR driver had no violation in the last year). e. Find P(Driver is a cell phone user GIVEN driver had a violation in the last year). f. Find P(Driver had no violation last year GIVEN driver was not a cell phone user)",
+      "viClean": "a. Tìm P(tài xế là người sử dụng điện thoại di động). b. Tìm P(tài xế không vi phạm trong năm vừa qua). c. Tìm P(tài xế không vi phạm trong năm vừa qua VÀ là người sử dụng điện thoại di động). d. Tìm P(tài xế là người sử dụng điện thoại di động HOẶC tài xế không vi phạm trong năm vừa qua). e. Tìm P(tài xế là người sử dụng điện thoại di động BIẾT RẰNG tài xế có vi phạm trong năm vừa qua). f. Tìm P(tài xế không vi phạm trong năm vừa qua BIẾT RẰNG tài xế không sử dụng điện thoại di động)"
+    },
+    {
+      "id": "add",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">a. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mtext>số người dùng điện thoại di động</mtext><mtext>tổng số người trong nghiên cứu</mtext></mfrac><mo>=</mo><mfrac><mn>305</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>b. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mtext>số người không vi phạm</mtext><mtext>tổng số người trong nghiên cứu</mtext></mfrac><mo>=</mo><mfrac><mn>685</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>c. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>280</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span> d. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow><mo>)</mo></mrow><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>280</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>710</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>e. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>25</mn><mn>70</mn></mfrac></mrow></math></span> (Không gian mẫu được thu hẹp còn số tài xế có vi phạm.)<span data-type=\"newline\" data-count=\"2\"><br><br></span>f. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>405</mn><mn>450</mn></mfrac></mrow></math></span> (Không gian mẫu được thu hẹp còn số tài xế không sử dụng điện thoại di động.)</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>a. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mfrac><mrow><mtext>number&nbsp;of&nbsp;cell&nbsp;phone&nbsp;users</mtext></mrow><mrow><mtext>total&nbsp;number&nbsp;in&nbsp;study</mtext></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>b. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mfrac><mrow><mtext>number&nbsp;that&nbsp;had&nbsp;no&nbsp;violation</mtext></mrow><mrow><mtext>total&nbsp;number&nbsp;in&nbsp;study</mtext></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>c. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>280</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>\nd. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow><mo>)</mo></mrow><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>280</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>710</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>e. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>25</mn><mn>70</mn></mfrac></mrow></math></span> (The sample space is reduced to the number of drivers who had a violation.)<span data-type=\"newline\" data-count=\"2\"><br><br></span>f. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>405</mn><mn>450</mn></mfrac></mrow></math></span> (The sample space is reduced to the number of drivers who were not cell phone users.)</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">a. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mfrac><mrow><mtext>number&nbsp;of&nbsp;cell&nbsp;phone&nbsp;users</mtext></mrow><mrow><mtext>total&nbsp;number&nbsp;in&nbsp;study</mtext></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>b. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mfrac><mrow><mtext>number&nbsp;that&nbsp;had&nbsp;no&nbsp;violation</mtext></mrow><mrow><mtext>total&nbsp;number&nbsp;in&nbsp;study</mtext></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>c. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>280</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>\nd. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow><mo>)</mo></mrow><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>280</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>710</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>e. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>25</mn><mn>70</mn></mfrac></mrow></math></span> (The sample space is reduced to the number of drivers who had a violation.)<span data-type=\"newline\" data-count=\"2\"><br><br></span>f. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>405</mn><mn>450</mn></mfrac></mrow></math></span> (The sample space is reduced to the number of drivers who were not cell phone users.)</p><p class=\"vn sub-vi\">a. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mtext>số người dùng điện thoại di động</mtext><mtext>tổng số người trong nghiên cứu</mtext></mfrac><mo>=</mo><mfrac><mn>305</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>b. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mtext>số người không vi phạm</mtext><mtext>tổng số người trong nghiên cứu</mtext></mfrac><mo>=</mo><mfrac><mn>685</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>c. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>280</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span> d. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow><mo>)</mo></mrow><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>280</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>710</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>e. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>25</mn><mn>70</mn></mfrac></mrow></math></span> (Không gian mẫu được thu hẹp còn số tài xế có vi phạm.)<span data-type=\"newline\" data-count=\"2\"><br><br></span>f. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>405</mn><mn>450</mn></mfrac></mrow></math></span> (Không gian mẫu được thu hẹp còn số tài xế không sử dụng điện thoại di động.)</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "a. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mfrac><mrow><mtext>number&nbsp;of&nbsp;cell&nbsp;phone&nbsp;users</mtext></mrow><mrow><mtext>total&nbsp;number&nbsp;in&nbsp;study</mtext></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>b. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mfrac><mrow><mtext>number&nbsp;that&nbsp;had&nbsp;no&nbsp;violation</mtext></mrow><mrow><mtext>total&nbsp;number&nbsp;in&nbsp;study</mtext></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>c. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>280</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>\nd. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow><mo>)</mo></mrow><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>280</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>710</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>e. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>25</mn><mn>70</mn></mfrac></mrow></math></span> (The sample space is reduced to the number of drivers who had a violation.)<span data-type=\"newline\" data-count=\"2\"><br><br></span>f. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>405</mn><mn>450</mn></mfrac></mrow></math></span> (The sample space is reduced to the number of drivers who were not cell phone users.)",
+          "vi": "a. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mtext>số người dùng điện thoại di động</mtext><mtext>tổng số người trong nghiên cứu</mtext></mfrac><mo>=</mo><mfrac><mn>305</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>b. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mtext>số người không vi phạm</mtext><mtext>tổng số người trong nghiên cứu</mtext></mfrac><mo>=</mo><mfrac><mn>685</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>c. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>280</mn><mn>755</mn></mfrac></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span> d. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mrow><mfrac><mrow><mn>305</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>+</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>685</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow><mo>)</mo></mrow><mo>⁢</mo><mtext>&nbsp;</mtext></mrow><mo>−</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>280</mn></mrow><mrow><mn>755</mn></mrow></mfrac><mo>⁢</mo><mtext>&nbsp;</mtext></mrow></mrow><mo>=</mo><mrow><mtext>&nbsp;</mtext><mo>⁢</mo><mfrac><mrow><mn>710</mn></mrow><mrow><mn>755</mn></mrow></mfrac></mrow></mrow></mrow></math></span><span data-type=\"newline\" data-count=\"2\"><br><br></span>e. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>25</mn><mn>70</mn></mfrac></mrow></math></span> (Không gian mẫu được thu hẹp còn số tài xế có vi phạm.)<span data-type=\"newline\" data-count=\"2\"><br><br></span>f. <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>405</mn><mn>450</mn></mfrac></mrow></math></span> (Không gian mẫu được thu hẹp còn số tài xế không sử dụng điện thoại di động.)",
+          "enClean": "a. number of cell phone userstổng number in study⁢ = ⁢305755number of cell phone userstổng number in study = 305755b. number that had no violationtổng number in study⁢ = ⁢685755number that had no violationtổng number in study = 685755c. 280755280755 d. (305755⁢ + ⁢685755)⁢ − ⁢280755⁢ = ⁢710755(305755 + 685755) − 280755 = 710755e. 25702570 (The sample space is reduced to the number of drivers who had a violation.)f. 405450405450 (The sample space is reduced to the number of drivers who were not cell phone users.)",
+          "viClean": "a. number of cell phone userstổng number in study⁢ = ⁢305755number of cell phone userstổng number in study = 305755b. number that had no violationtổng number in study⁢ = ⁢685755number that had no violationtổng number in study = 685755c. 280755280755 d. (305755⁢ + ⁢685755)⁢ − ⁢280755⁢ = ⁢710755(305755 + 685755) − 280755 = 710755e. 25702570 (Không gian mẫu được thu hẹp còn số tài xế có vi phạm.)f. 405450405450 (Không gian mẫu được thu hẹp còn số tài xế không sử dụng điện thoại di động.)"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm8469088",
+      "type": "callout",
+      "titleVi": "Thử làm 3.20",
+      "titleEn": "Try It 3.20",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm7340080\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm53303712\"><div class=\"os-problem-container\"> <p id=\"fs-idp10168704-vn\" class=\"vn\"><a href=\"#M05_ch03-tbl002\" class=\"autogenerated-content\" aria-label=\"View Table 3.4\">Bảng 3.4</a> cho biết số vận động viên giãn cơ trước khi tập luyện và số người bị chấn thương trong năm vừa qua.</p><div class=\"os-table\" id=\"M05_ch03-tbl002\"><table data-id=\"M05_ch03-tbl002\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"vn\"> </th><th scope=\"col\" class=\"vn\">Bị chấn thương trong năm vừa qua</th> <th scope=\"col\" class=\"vn\">Không bị chấn thương trong năm vừa qua</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Có giãn cơ</td> <td class=\"vn\">55</td> <td class=\"vn\">295</td> <td class=\"vn\">350</td> </tr> <tr> <td class=\"vn\">Không giãn cơ</td> <td class=\"vn\">231</td> <td class=\"vn\">219</td> <td class=\"vn\">450</td> </tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\">286</td> <td class=\"vn\">514</td> <td class=\"vn\">800</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">3.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"fs-idm56428944\" type=\"a\"><li class=\"vn\"><em data-effect=\"italics\">P</em>(vận động viên giãn cơ trước khi tập luyện) là bao nhiêu?</li> <li class=\"vn\"><em data-effect=\"italics\">P</em>(vận động viên giãn cơ trước khi tập luyện|không bị chấn thương trong năm qua) là bao nhiêu?</li> </ol></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm7340080\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm53303712\"><div class=\"os-problem-container\"> <p id=\"fs-idp10168704\" class=\"eng\"><a href=\"#M05_ch03-tbl002\" class=\"autogenerated-content\" aria-label=\"View Table 3.4\">Table 3.4</a> shows the number of athletes who stretch before exercising and how many had injuries within the past year. </p><div class=\"os-table\" id=\"M05_ch03-tbl002\"><table data-id=\"M05_ch03-tbl002\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng\"> </th><th scope=\"col\" class=\"eng\">Injury in last year</th> <th scope=\"col\" class=\"eng\">No injury in last year</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Stretches</td> <td class=\"eng\">55</td> <td class=\"eng\">295</td> <td class=\"eng\">350</td> </tr> <tr> <td class=\"eng\">Does not stretch</td> <td class=\"eng\">231</td> <td class=\"eng\">219</td> <td class=\"eng\">450</td> </tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\">286</td> <td class=\"eng\">514</td> <td class=\"eng\">800</td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">3.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"fs-idm56428944\" type=\"a\"><li class=\"eng\">What is <em data-effect=\"italics\">P</em>(athlete stretches before exercising)?</li> <li class=\"eng\">What is <em data-effect=\"italics\">P</em>(athlete stretches before exercising|no injury in the last year)?</li> </ol></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm7340080\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm53303712\"><div class=\"os-problem-container\"> <p id=\"fs-idp10168704\" class=\"eng sub-en\"><a href=\"#M05_ch03-tbl002\" class=\"autogenerated-content\" aria-label=\"View Table 3.4\">Table 3.4</a> shows the number of athletes who stretch before exercising and how many had injuries within the past year. </p><p id=\"fs-idp10168704-vn\" class=\"vn sub-vi\"><a href=\"#M05_ch03-tbl002\" class=\"autogenerated-content\" aria-label=\"View Table 3.4\">Bảng 3.4</a> cho biết số vận động viên giãn cơ trước khi tập luyện và số người bị chấn thương trong năm vừa qua.</p><div class=\"os-table\" id=\"M05_ch03-tbl002\"><table data-id=\"M05_ch03-tbl002\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\"> </th><th scope=\"col\" class=\"vn visible\"> </th><th scope=\"col\" class=\"eng hidden\">Injury in last year</th><th scope=\"col\" class=\"vn visible\">Bị chấn thương trong năm vừa qua</th> <th scope=\"col\" class=\"eng hidden\">No injury in last year</th><th scope=\"col\" class=\"vn visible\">Không bị chấn thương trong năm vừa qua</th> <th scope=\"col\" class=\"eng hidden\">Total</th><th scope=\"col\" class=\"vn visible\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">Stretches</td><td class=\"vn visible\">Có giãn cơ</td> <td class=\"eng hidden\">55</td><td class=\"vn visible\">55</td> <td class=\"eng hidden\">295</td><td class=\"vn visible\">295</td> <td class=\"eng hidden\">350</td><td class=\"vn visible\">350</td> </tr> <tr> <td class=\"eng hidden\">Does not stretch</td><td class=\"vn visible\">Không giãn cơ</td> <td class=\"eng hidden\">231</td><td class=\"vn visible\">231</td> <td class=\"eng hidden\">219</td><td class=\"vn visible\">219</td> <td class=\"eng hidden\">450</td><td class=\"vn visible\">450</td> </tr> <tr> <td class=\"eng hidden\">Total</td><td class=\"vn visible\">Tổng</td> <td class=\"eng hidden\">286</td><td class=\"vn visible\">286</td> <td class=\"eng hidden\">514</td><td class=\"vn visible\">514</td> <td class=\"eng hidden\">800</td><td class=\"vn visible\">800</td> </tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">3.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div>\n<div class=\"os-caption-container vn sub-vi\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">3.4</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"fs-idm56428944\" type=\"a\"><li class=\"eng sub-en\">What is <em data-effect=\"italics\">P</em>(athlete stretches before exercising)?</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">P</em>(vận động viên giãn cơ trước khi tập luyện) là bao nhiêu?</li> <li class=\"eng sub-en\">What is <em data-effect=\"italics\">P</em>(athlete stretches before exercising|no injury in the last year)?</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">P</em>(vận động viên giãn cơ trước khi tập luyện|không bị chấn thương trong năm qua) là bao nhiêu?</li> </ol></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "<a href=\"#M05_ch03-tbl002\" class=\"autogenerated-content\" aria-label=\"View Table 3.4\">Table 3.4</a> shows the number of athletes who stretch before exercising and how many had injuries within the past year.",
+          "vi": "<a href=\"#M05_ch03-tbl002\" class=\"autogenerated-content\" aria-label=\"View Table 3,4\">Bảng 3.4</a> cho biết số vận động viên giãn cơ trước khi tập luyện và số người bị chấn thương trong năm vừa qua.",
+          "enClean": "Table 3.4 shows the number of athletes who stretch before exercising and how many had injuries within the past year.",
+          "viClean": "Bảng 3.4 cho biết số vận động viên giãn cơ trước khi tập luyện và số người bị chấn thương trong năm vừa qua."
+        }
+      ],
+      "items": [
+        {
+          "en": "What is P(athlete stretches before exercising)?",
+          "vi": "P(vận động viên giãn cơ trước khi tập luyện) là bao nhiêu?"
+        },
+        {
+          "en": "What is P(athlete stretches before exercising|no injury in the last year)?",
+          "vi": "P(vận động viên giãn cơ trước khi tập luyện|không bị chấn thương trong năm qua) là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.21</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.21</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.21",
+      "viClean": "Ví dụ 3.21"
+    },
+    {
+      "id": "element-98",
+      "type": "paragraph",
+      "en": "<a href=\"#M05_ch03-tbl003\" class=\"autogenerated-content\" aria-label=\"View Table 3.5\">Table 3.5</a> shows a random sample of 100 hikers and the areas of hiking they prefer.",
+      "vi": "<a href=\"#M05_ch03-tbl003\" class=\"autogenerated-content\" aria-label=\"View Table 3.5\">Bảng 3.5</a> trình bày một mẫu ngẫu nhiên gồm 100 người đi bộ đường dài và những khu vực đi bộ đường dài mà họ ưa thích.",
+      "enClean": "Table 3.5 shows a random sample of 100 hikers and the areas of hiking they prefer.",
+      "viClean": "Bảng 3.5 trình bày một mẫu ngẫu nhiên gồm 100 người đi bộ đường dài và những khu vực đi bộ đường dài mà họ ưa thích."
+    },
+    {
+      "id": "M05_ch03-tbl003",
+      "type": "table",
+      "number": "3.5",
+      "numberVi": "Bảng 3.5",
+      "numberEn": "Table 3.5",
+      "titleVi": "Khu vực đi bộ đường dài ưa thích",
+      "titleEn": "Hiking Area Preference",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"M05_ch03-tbl003\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Giới tính</th> <th scope=\"col\" class=\"vn\">Đường bờ biển</th> <th scope=\"col\" class=\"vn\">Gần hồ và suối</th> <th scope=\"col\" class=\"vn\">Trên các đỉnh núi</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Nữ</td> <td class=\"vn\">18</td> <td class=\"vn\">16</td> <td class=\"vn\"> </td><td class=\"vn\">45</td> </tr> <tr> <td class=\"vn\">Nam</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\">14</td> <td class=\"vn\">55</td> </tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\"> </td><td class=\"vn\">41</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"M05_ch03-tbl003\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Sex</th> <th scope=\"col\" class=\"eng\">The Coastline</th> <th scope=\"col\" class=\"eng\">Near Lakes and Streams</th> <th scope=\"col\" class=\"eng\">On Mountain Peaks</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Women</td> <td class=\"eng\">18</td> <td class=\"eng\">16</td> <td class=\"eng\"> </td><td class=\"eng\">45</td> </tr> <tr> <td class=\"eng\">Men</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\">14</td> <td class=\"eng\">55</td> </tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\"> </td><td class=\"eng\">41</td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"M05_ch03-tbl003\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Giới tính</div><div class=\"th-en\">Sex</div></th> <th><div class=\"th-vi\">Đường bờ biển</div><div class=\"th-en\">The Coastline</div></th> <th><div class=\"th-vi\">Gần hồ và suối</div><div class=\"th-en\">Near Lakes and Streams</div></th> <th><div class=\"th-vi\">Trên các đỉnh núi</div><div class=\"th-en\">On Mountain Peaks</div></th> <th><div class=\"th-vi\">Tổng</div><div class=\"th-en\">Total</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Nữ</div><div class=\"cell-en\">Women</div></td> <td><div class=\"cell-vi\">18</div><div class=\"cell-en\">18</div></td> <td><div class=\"cell-vi\">16</div><div class=\"cell-en\">16</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">45</div><div class=\"cell-en\">45</div></td> </tr> <tr> <td><div class=\"cell-vi\">Nam</div><div class=\"cell-en\">Men</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> <td><div class=\"cell-vi\">55</div><div class=\"cell-en\">55</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tổng</div><div class=\"cell-en\">Total</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">41</div><div class=\"cell-en\">41</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Sex",
+          "vi": "Giới tính",
+          "enHtml": "Sex",
+          "viHtml": "Giới tính"
+        },
+        {
+          "en": "The Coastline",
+          "vi": "Đường bờ biển",
+          "enHtml": "The Coastline",
+          "viHtml": "Đường bờ biển"
+        },
+        {
+          "en": "Near Lakes and Streams",
+          "vi": "Gần hồ và suối",
+          "enHtml": "Near Lakes and Streams",
+          "viHtml": "Gần hồ và suối"
+        },
+        {
+          "en": "On Mountain Peaks",
+          "vi": "Trên các đỉnh núi",
+          "enHtml": "On Mountain Peaks",
+          "viHtml": "Trên các đỉnh núi"
+        },
+        {
+          "en": "Total",
+          "vi": "Tổng",
+          "enHtml": "Total",
+          "viHtml": "Tổng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Women",
+            "vi": "Nữ",
+            "enHtml": "Women",
+            "viHtml": "Nữ"
+          },
+          {
+            "en": "18",
+            "vi": "18",
+            "enHtml": "18",
+            "viHtml": "18"
+          },
+          {
+            "en": "16",
+            "vi": "16",
+            "enHtml": "16",
+            "viHtml": "16"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "45",
+            "vi": "45",
+            "enHtml": "45",
+            "viHtml": "45"
+          }
+        ],
+        [
+          {
+            "en": "Men",
+            "vi": "Nam",
+            "enHtml": "Men",
+            "viHtml": "Nam"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          },
+          {
+            "en": "55",
+            "vi": "55",
+            "enHtml": "55",
+            "viHtml": "55"
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "Total",
+            "viHtml": "Tổng"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "41",
+            "vi": "41",
+            "enHtml": "41",
+            "viHtml": "41"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "id41647708",
+      "type": "paragraph",
+      "number": "3.6",
+      "en": "Question 3.6. a. Complete the table.",
+      "vi": "Câu 3.6. a. Hoàn thành bảng.",
+      "enClean": "Question 3.6. a. Complete the table.",
+      "viClean": "Câu 3.6. a. Hoàn thành bảng."
+    },
+    {
+      "id": "id41524865",
+      "type": "paragraph",
+      "en": "b. Are the events \"being a woman\" and \"preferring the coastline\" independent events?",
+      "vi": "b. Các biến cố “là nữ” và “ưa thích ven bờ biển” có độc lập với nhau không?",
+      "enClean": "b. Are the events \"being a woman\" and \"preferring the coastline\" independent events?",
+      "viClean": "b. Các biến cố “là nữ” và “ưa thích ven bờ biển” có độc lập với nhau không?"
+    },
+    {
+      "id": "id41524865-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "Find P(F AND C).",
+          "vi": "Tìm P(F VÀ C)."
+        },
+        {
+          "en": "Find P(F)P(C)",
+          "vi": "Tìm P(F)P(C)"
+        }
+      ]
+    },
+    {
+      "id": "element-3532",
+      "type": "paragraph",
+      "en": "Are these two numbers the same? If they are, then <em data-effect=\"italics\">F</em> and <em data-effect=\"italics\">C</em> are independent. If they are not, then <em data-effect=\"italics\">F</em> and <em data-effect=\"italics\">C</em> are not independent.",
+      "vi": "Hai số này có bằng nhau không? Nếu bằng nhau, thì <em data-effect=\"italics\">F</em> và <em data-effect=\"italics\">C</em> độc lập. Nếu không bằng nhau, thì <em data-effect=\"italics\">F</em> và <em data-effect=\"italics\">C</em> không độc lập.",
+      "enClean": "Are these two numbers the same? If they are, then F and C are independent. If they are not, then F and C are not independent.",
+      "viClean": "Hai số này có bằng nhau không? Nếu bằng nhau, thì F và C độc lập. Nếu không bằng nhau, thì F và C không độc lập."
+    },
+    {
+      "id": "id41524993",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">b.</p>\n<ol id=\"eip-idm12758816\"><li class=\"\">Ta có <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> VÀ <em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>18</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></mrow></math> = 0,18</li> <li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>45</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math> = (0,45)(0,34) = 0,153</li> </ol>\n<p class=\"vn\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> VÀ <em data-effect=\"italics\">C</em>) ≠ <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>), vì vậy các biến cố <em data-effect=\"italics\">F</em> và <em data-effect=\"italics\">C</em> không độc lập.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>b.</p>\n<ol id=\"eip-idm12758816\"><li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> AND <em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>18</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></mrow></math> = 0.18</li>\n<li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>45</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math> = (0.45)(0.34) = 0.153</li>\n</ol>\n<p><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> AND <em data-effect=\"italics\">C</em>) ≠ <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>), so the events <em data-effect=\"italics\">F</em> and <em data-effect=\"italics\">C</em> are not independent.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">b.</p><p class=\"vn sub-vi\">b.</p>\n<div class=\"eng sub-en\"><ol id=\"eip-idm12758816\"><li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> AND <em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>18</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></mrow></math> = 0.18</li>\n<li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>45</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math> = (0.45)(0.34) = 0.153</li>\n</ol></div><div class=\"vn sub-vi\"><ol id=\"eip-idm12758816\"><li class=\"\">Ta có <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> VÀ <em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>18</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></mrow></math> = 0,18</li> <li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>45</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math> = (0,45)(0,34) = 0,153</li> </ol></div>\n<p class=\"eng sub-en\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> AND <em data-effect=\"italics\">C</em>) ≠ <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>), so the events <em data-effect=\"italics\">F</em> and <em data-effect=\"italics\">C</em> are not independent.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> VÀ <em data-effect=\"italics\">C</em>) ≠ <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>), vì vậy các biến cố <em data-effect=\"italics\">F</em> và <em data-effect=\"italics\">C</em> không độc lập.<span data-type=\"newline\" data-count=\"2\"><br><br></span></p></div></section>",
+      "paragraphs": [
+        {
+          "en": "b.",
+          "vi": "b.",
+          "enClean": "b.",
+          "viClean": "b."
+        },
+        {
+          "en": "<ol id=\"eip-idm12758816\"><li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> AND <em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>18</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></mrow></math> = 0.18</li>\n<li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>45</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math> = (0.45)(0.34) = 0.153</li>\n</ol>",
+          "vi": "<ol id=\"eip-idm12758816\"><li class=\"\">Ta có <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> VÀ <em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>18</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></mrow></math> = 0,18</li> <li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>) = <math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mn>45</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow></math> = (0,45)(0,34) = 0,153</li> </ol>",
+          "enClean": "P(F AND C) = 1810018100 = 0.18 P(F)P(C) = (45100)⁢(34100)(45100)(34100) = (0.45)(0.34) = 0.153",
+          "viClean": "Ta có P(F VÀ C) = 1810018100 = 0,18 P(F)P(C) = (45100)⁢(34100)(45100)(34100) = (0,45)(0,34) = 0,153"
+        },
+        {
+          "en": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> AND <em data-effect=\"italics\">C</em>) ≠ <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>), so the events <em data-effect=\"italics\">F</em> and <em data-effect=\"italics\">C</em> are not independent.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em> VÀ <em data-effect=\"italics\">C</em>) ≠ <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">F</em>)<em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">C</em>), vì vậy các biến cố <em data-effect=\"italics\">F</em> và <em data-effect=\"italics\">C</em> không độc lập.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "P(F AND C) ≠ P(F)P(C), so the events F and C are not independent.",
+          "viClean": "P(F VÀ C) ≠ P(F)P(C), vì vậy các biến cố F và C không độc lập."
+        }
+      ]
+    },
+    {
+      "id": "id41525175",
+      "type": "paragraph",
+      "en": "c. Find the probability that a person is a man given that the person prefers hiking near lakes and streams. Let <em data-effect=\"italics\">M</em> = being a man, and let <em data-effect=\"italics\">L</em> = prefers hiking near lakes and streams.",
+      "vi": "c. Tìm xác suất một người là nam, biết rằng người đó thích đi bộ đường dài gần hồ và suối. Gọi <em data-effect=\"italics\">M</em> = là nam, và gọi <em data-effect=\"italics\">L</em> = thích đi bộ đường dài gần hồ và suối.",
+      "enClean": "c. Find the probability that a person is a man given that the person prefers hiking near lakes and streams. Let M = being a man, and let L = prefers hiking near lakes and streams.",
+      "viClean": "c. Tìm xác suất một người là nam, biết rằng người đó thích đi bộ đường dài gần hồ và suối. Gọi M = là nam, và gọi L = thích đi bộ đường dài gần hồ và suối."
+    },
+    {
+      "id": "id41525175-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "What word tells you this is a conditional?",
+          "vi": "Từ nào cho biết đây là xác suất có điều kiện?"
+        },
+        {
+          "en": "Fill in the blanks and calculate the probability: P(___|___) = ___.",
+          "vi": "Điền vào chỗ trống và tính xác suất: P(___|___) = ___."
+        },
+        {
+          "en": "Is the sample space for this problem all 100 hikers? If not, what is it?",
+          "vi": "Không gian mẫu của bài toán này có phải là tất cả 100 người đi bộ đường dài không? Nếu không, đó là gì?"
+        }
+      ]
+    },
+    {
+      "id": "id41525272",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">c.</p>\n<ol id=\"element-2341s\" type=\"1\"> <li class=\"\">Từ “biết rằng” ('given') cho biết đây là một xác suất có điều kiện.</li> <li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">M</em>|<em data-effect=\"italics\">L</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>41</mn></mrow></mfrac></mrow></mrow></math> </li> <li class=\"\">Không, không gian mẫu cho bài toán này là 41 người đi bộ đường dài thích hồ và suối.</li> </ol></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>c.</p>\n<ol id=\"element-2341s\" type=\"1\">\n<li class=\"\">The word 'given' tells you that this is a conditional.</li>\n<li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">M</em>|<em data-effect=\"italics\">L</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>41</mn></mrow></mfrac></mrow></mrow></math>\n</li>\n<li class=\"\">No, the sample space for this problem is the 41 hikers who prefer lakes and streams.</li>\n</ol></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">c.</p><p class=\"vn sub-vi\">c.</p>\n<div class=\"eng sub-en\"><ol id=\"element-2341s\" type=\"1\">\n<li class=\"\">The word 'given' tells you that this is a conditional.</li>\n<li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">M</em>|<em data-effect=\"italics\">L</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>41</mn></mrow></mfrac></mrow></mrow></math>\n</li>\n<li class=\"\">No, the sample space for this problem is the 41 hikers who prefer lakes and streams.</li>\n</ol></div><div class=\"vn sub-vi\"><ol id=\"element-2341s\" type=\"1\"> <li class=\"\">Từ “biết rằng” ('given') cho biết đây là một xác suất có điều kiện.</li> <li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">M</em>|<em data-effect=\"italics\">L</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>41</mn></mrow></mfrac></mrow></mrow></math> </li> <li class=\"\">Không, không gian mẫu cho bài toán này là 41 người đi bộ đường dài thích hồ và suối.</li> </ol></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "c.",
+          "vi": "c.",
+          "enClean": "c.",
+          "viClean": "c."
+        },
+        {
+          "en": "<ol id=\"element-2341s\" type=\"1\">\n<li class=\"\">The word 'given' tells you that this is a conditional.</li>\n<li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">M</em>|<em data-effect=\"italics\">L</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>41</mn></mrow></mfrac></mrow></mrow></math>\n</li>\n<li class=\"\">No, the sample space for this problem is the 41 hikers who prefer lakes and streams.</li>\n</ol>",
+          "vi": "<ol id=\"element-2341s\" type=\"1\"> <li class=\"\">Từ “biết rằng” ('given') cho biết đây là một xác suất có điều kiện.</li> <li class=\"\"><em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">M</em>|<em data-effect=\"italics\">L</em>) = <math display=\"inline\"><mrow><mrow><mfrac><mrow><mn>25</mn></mrow><mrow><mn>41</mn></mrow></mfrac></mrow></mrow></math> </li> <li class=\"\">Không, không gian mẫu cho bài toán này là 41 người đi bộ đường dài thích hồ và suối.</li> </ol>",
+          "enClean": "The word 'given' tells you that this is a conditional. P(M|L) = 25412541 No, the sample space for this problem is the 41 hikers who prefer lakes and streams.",
+          "viClean": "Từ “biết rằng” ('given') cho biết đây là một xác suất có điều kiện. P(M|L) = 25412541 Không, không gian mẫu cho bài toán này là 41 người đi bộ đường dài thích hồ và suối."
+        }
+      ]
+    },
+    {
+      "id": "id41525358",
+      "type": "paragraph",
+      "en": "d. Find the probability that a person is a woman or prefers hiking on mountain peaks. Let <em data-effect=\"italics\">F</em> = being a woman, and let <em data-effect=\"italics\">P</em> = prefers mountain peaks.",
+      "vi": "d. Tìm xác suất một người là phụ nữ hoặc thích đi bộ đường dài trên các đỉnh núi. Gọi <em data-effect=\"italics\">F</em> = là phụ nữ và <em data-effect=\"italics\">P</em> = thích các đỉnh núi.",
+      "enClean": "d. Find the probability that a person is a woman or prefers hiking on mountain peaks. Let F = being a woman, and let P = prefers mountain peaks.",
+      "viClean": "d. Tìm xác suất một người là phụ nữ hoặc thích đi bộ đường dài trên các đỉnh núi. Gọi F = là phụ nữ và P = thích các đỉnh núi."
+    },
+    {
+      "id": "id41525358-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "Find P(F).",
+          "vi": "Tìm P(F)."
+        },
+        {
+          "en": "Find P(P).",
+          "vi": "Tìm P(P)."
+        },
+        {
+          "en": "Find P(F AND P).",
+          "vi": "Tìm P(F VÀ P)."
+        },
+        {
+          "en": "Find P(F OR P).",
+          "vi": "Tìm P(F HOẶC P)."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm2360992",
+      "type": "callout",
+      "titleVi": "Thử làm 3.21",
+      "titleEn": "Try It 3.21",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp7366752\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm68351312\"><div class=\"os-problem-container\"> <p id=\"eip-520-vn\" class=\"vn\"><a href=\"#M05_ch03-tbl005\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.7\">Bảng 3.7</a> trình bày một mẫu ngẫu nhiên gồm 200 người đi xe đạp và các tuyến đường họ ưa thích. Gọi <em data-effect=\"italics\">O</em> = lớn tuổi và <em data-effect=\"italics\">H</em> = đường đồi.</p><div class=\"os-table\" id=\"M05_ch03-tbl005\"><table data-id=\"M05_ch03-tbl005\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"vn\">Nhóm tuổi</th> <th scope=\"col\" class=\"vn\">Đường ven hồ</th> <th scope=\"col\" class=\"vn\">Đường đồi</th> <th scope=\"col\" class=\"vn\">Đường rừng</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Trẻ hơn</td> <td class=\"vn\">45</td> <td class=\"vn\">38</td> <td class=\"vn\">27</td> <td class=\"vn\">110</td> </tr> <tr> <td class=\"vn\">Lớn tuổi hơn</td> <td class=\"vn\">26</td> <td class=\"vn\">52</td> <td class=\"vn\">12</td> <td class=\"vn\">90</td> </tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\">71</td> <td class=\"vn\">90</td> <td class=\"vn\">39</td> <td class=\"vn\">200</td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">3.7</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div><ol id=\"fs-idm26020880\" type=\"a\"><li class=\"vn\">Trong nhóm lớn tuổi hơn, xác suất để người đi xe đạp thích đường đồi là bao nhiêu?</li> <li class=\"vn\">Các biến cố “lớn tuổi hơn” và “thích đường đồi” có độc lập không?</li> </ol></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp7366752\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm68351312\"><div class=\"os-problem-container\"> <p id=\"eip-520\" class=\"eng\"><a href=\"#M05_ch03-tbl005\" class=\"autogenerated-content\" aria-label=\"View Table 3.7\">Table 3.7</a> shows a random sample of 200 cyclists and the routes they prefer. Let <em data-effect=\"italics\">O</em> = older and <em data-effect=\"italics\">H</em> = hilly path. </p><div class=\"os-table\" id=\"M05_ch03-tbl005\"><table data-id=\"M05_ch03-tbl005\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng\">Age Group</th> <th scope=\"col\" class=\"eng\">Lake Path</th> <th scope=\"col\" class=\"eng\">Hilly Path</th> <th scope=\"col\" class=\"eng\">Wooded Path</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Younger</td> <td class=\"eng\">45</td> <td class=\"eng\">38</td> <td class=\"eng\">27</td> <td class=\"eng\">110</td> </tr> <tr> <td class=\"eng\">Older</td> <td class=\"eng\">26</td> <td class=\"eng\">52</td> <td class=\"eng\">12</td> <td class=\"eng\">90</td> </tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\">71</td> <td class=\"eng\">90</td> <td class=\"eng\">39</td> <td class=\"eng\">200</td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">3.7</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div><ol id=\"fs-idm26020880\" type=\"a\"><li class=\"eng\">Out of the older group, what is the probability that the cyclist prefers a hilly path?</li> <li class=\"eng\">Are the events “being older” and “preferring the hilly path” independent events?</li> </ol></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idp7366752\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm68351312\"><div class=\"os-problem-container\"> <p id=\"eip-520\" class=\"eng sub-en\"><a href=\"#M05_ch03-tbl005\" class=\"autogenerated-content\" aria-label=\"View Table 3.7\">Table 3.7</a> shows a random sample of 200 cyclists and the routes they prefer. Let <em data-effect=\"italics\">O</em> = older and <em data-effect=\"italics\">H</em> = hilly path. </p><p id=\"eip-520-vn\" class=\"vn sub-vi\"><a href=\"#M05_ch03-tbl005\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.7\">Bảng 3.7</a> trình bày một mẫu ngẫu nhiên gồm 200 người đi xe đạp và các tuyến đường họ ưa thích. Gọi <em data-effect=\"italics\">O</em> = lớn tuổi và <em data-effect=\"italics\">H</em> = đường đồi.</p><div class=\"os-table\" id=\"M05_ch03-tbl005\"><table data-id=\"M05_ch03-tbl005\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Age Group</th><th scope=\"col\" class=\"vn visible\">Nhóm tuổi</th> <th scope=\"col\" class=\"eng hidden\">Lake Path</th><th scope=\"col\" class=\"vn visible\">Đường ven hồ</th> <th scope=\"col\" class=\"eng hidden\">Hilly Path</th><th scope=\"col\" class=\"vn visible\">Đường đồi</th> <th scope=\"col\" class=\"eng hidden\">Wooded Path</th><th scope=\"col\" class=\"vn visible\">Đường rừng</th> <th scope=\"col\" class=\"eng hidden\">Total</th><th scope=\"col\" class=\"vn visible\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">Younger</td><td class=\"vn visible\">Trẻ hơn</td> <td class=\"eng hidden\">45</td><td class=\"vn visible\">45</td> <td class=\"eng hidden\">38</td><td class=\"vn visible\">38</td> <td class=\"eng hidden\">27</td><td class=\"vn visible\">27</td> <td class=\"eng hidden\">110</td><td class=\"vn visible\">110</td> </tr> <tr> <td class=\"eng hidden\">Older</td><td class=\"vn visible\">Lớn tuổi hơn</td> <td class=\"eng hidden\">26</td><td class=\"vn visible\">26</td> <td class=\"eng hidden\">52</td><td class=\"vn visible\">52</td> <td class=\"eng hidden\">12</td><td class=\"vn visible\">12</td> <td class=\"eng hidden\">90</td><td class=\"vn visible\">90</td> </tr> <tr> <td class=\"eng hidden\">Total</td><td class=\"vn visible\">Tổng</td> <td class=\"eng hidden\">71</td><td class=\"vn visible\">71</td> <td class=\"eng hidden\">90</td><td class=\"vn visible\">90</td> <td class=\"eng hidden\">39</td><td class=\"vn visible\">39</td> <td class=\"eng hidden\">200</td><td class=\"vn visible\">200</td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">3.7</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div>\n<div class=\"os-caption-container vn sub-vi\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">3.7</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div><ol id=\"fs-idm26020880\" type=\"a\"><li class=\"eng sub-en\">Out of the older group, what is the probability that the cyclist prefers a hilly path?</li><li class=\"vn sub-vi\">Trong nhóm lớn tuổi hơn, xác suất để người đi xe đạp thích đường đồi là bao nhiêu?</li> <li class=\"eng sub-en\">Are the events “being older” and “preferring the hilly path” independent events?</li><li class=\"vn sub-vi\">Các biến cố “lớn tuổi hơn” và “thích đường đồi” có độc lập không?</li> </ol></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "<a href=\"#M05_ch03-tbl005\" class=\"autogenerated-content\" aria-label=\"View Table 3.7\">Table 3.7</a> shows a random sample of 200 cyclists and the routes they prefer. Let <em data-effect=\"italics\">O</em> = older and <em data-effect=\"italics\">H</em> = hilly path.",
+          "vi": "<a href=\"#M05_ch03-tbl005\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.7\">Bảng 3.7</a> trình bày một mẫu ngẫu nhiên gồm 200 người đi xe đạp và các tuyến đường họ ưa thích. Gọi <em data-effect=\"italics\">O</em> = lớn tuổi và <em data-effect=\"italics\">H</em> = đường đồi.",
+          "enClean": "Table 3.7 shows a random sample of 200 cyclists and the routes they prefer. Let O = older and H = hilly path.",
+          "viClean": "Bảng 3.7 trình bày một mẫu ngẫu nhiên gồm 200 người đi xe đạp và các tuyến đường họ ưa thích. Gọi O = lớn tuổi và H = đường đồi."
+        }
+      ],
+      "items": [
+        {
+          "en": "Out of the older group, what is the probability that the cyclist prefers a hilly path?",
+          "vi": "Trong nhóm lớn tuổi hơn, xác suất để người đi xe đạp thích đường đồi là bao nhiêu?"
+        },
+        {
+          "en": "Are the events “being older” and “preferring the hilly path” independent events?",
+          "vi": "Các biến cố “lớn tuổi hơn” và “thích đường đồi” có độc lập không?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.22</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.22</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.22",
+      "viClean": "Ví dụ 3.22"
+    },
+    {
+      "id": "element-700",
+      "type": "paragraph",
+      "en": "Muddy Mouse lives in a cage with three doors. If Muddy goes out the first door, the probability that he gets caught by Alissa the cat is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>5</mn></mfrac><mtext></mtext></mrow></math></span> and the probability he is not caught is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>5</mn></mfrac><mtext></mtext></mrow></math></span>. If he goes out the second door, the probability he gets caught by Alissa is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></math></span> and the probability he is not caught is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math></span>. The probability that Alissa catches Muddy coming out of the third door is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></math></span> and the probability she does not catch Muddy is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></math></span>. It is equally likely that Muddy will choose any of the three doors so the probability of choosing each door is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></math></span>.",
+      "vi": "Chuột Muddy sống trong một chiếc lồng có ba cửa. Nếu Muddy đi ra bằng cửa thứ nhất, xác suất nó bị mèo Alissa bắt là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>5</mn></mfrac><mtext></mtext></mrow></math></span> và xác suất nó không bị bắt là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>5</mn></mfrac><mtext></mtext></mrow></math></span>. Nếu nó đi ra bằng cửa thứ hai, xác suất bị Alissa bắt là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></math></span> và xác suất nó không bị bắt là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math></span>. Xác suất Alissa bắt được Muddy khi nó đi ra bằng cửa thứ ba là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></math></span> và xác suất Alissa không bắt được Muddy là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></math></span>. Muddy có khả năng chọn mỗi cửa trong ba cửa như nhau, nên xác suất chọn mỗi cửa là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></math></span>.",
+      "enClean": "Muddy Mouse lives in a cage with three doors. If Muddy goes out the first door, the probability that he gets caught by Alissa the cat is (1)/(5) and the probability he is not caught is (4)/(5). If he goes out the second door, the probability he gets caught by Alissa is (1)/(4) and the probability he is not caught is (3)/(4). The probability that Alissa catches Muddy coming out of the third door is (1)/(2) and the probability she does not catch Muddy is (1)/(2). It is equally likely that Muddy will choose any of the three doors so the probability of choosing each door is (1)/(3).",
+      "viClean": "Chuột Muddy sống trong một chiếc lồng có ba cửa. Nếu Muddy đi ra bằng cửa thứ nhất, xác suất nó bị mèo Alissa bắt là (1)/(5) và xác suất nó không bị bắt là (4)/(5). Nếu nó đi ra bằng cửa thứ hai, xác suất bị Alissa bắt là (1)/(4) và xác suất nó không bị bắt là (3)/(4). Xác suất Alissa bắt được Muddy khi nó đi ra bằng cửa thứ ba là (1)/(2) và xác suất Alissa không bắt được Muddy là (1)/(2). Muddy có khả năng chọn mỗi cửa trong ba cửa như nhau, nên xác suất chọn mỗi cửa là (1)/(3)."
+    },
+    {
+      "id": "element-666",
+      "type": "table",
+      "number": "3.8",
+      "numberVi": "Bảng 3.8",
+      "numberEn": "Table 3.8",
+      "titleVi": "Lựa chọn cánh cửa",
+      "titleEn": "Door Choice",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"element-666\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Bị bắt hay không</th> <th scope=\"col\" class=\"vn\">Cửa thứ nhất</th> <th scope=\"col\" class=\"vn\">Cửa thứ hai</th> <th scope=\"col\" class=\"vn\">Cửa thứ ba</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Bị bắt</td> <td class=\"vn\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mtext></mtext></mrow></math></td> <td class=\"vn\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>12</mn></mfrac><mtext></mtext></mrow></math></td> <td class=\"vn\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mtext></mtext></mrow></math></td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Không bị bắt</td> <td class=\"vn\"><math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math></td> <td class=\"vn\"><math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>12</mn></mfrac></mrow></math></td> <td class=\"vn\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></math></td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\">1</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-666\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Caught or Not</th> <th scope=\"col\" class=\"eng\">Door One</th> <th scope=\"col\" class=\"eng\">Door Two</th> <th scope=\"col\" class=\"eng\">Door Three</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">Caught</td> <td class=\"eng\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mtext></mtext></mrow></math></td> <td class=\"eng\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>12</mn></mfrac><mtext></mtext></mrow></math></td> <td class=\"eng\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mtext></mtext></mrow></math></td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Not Caught</td> <td class=\"eng\"><math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math></td> <td class=\"eng\"><math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>12</mn></mfrac></mrow></math></td> <td class=\"eng\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></math></td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\">1</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-666\" data-summary=\"\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Bị bắt hay không</div><div class=\"th-en\">Caught or Not</div></th> <th><div class=\"th-vi\">Cửa thứ nhất</div><div class=\"th-en\">Door One</div></th> <th><div class=\"th-vi\">Cửa thứ hai</div><div class=\"th-en\">Door Two</div></th> <th><div class=\"th-vi\">Cửa thứ ba</div><div class=\"th-en\">Door Three</div></th> <th><div class=\"th-vi\">Tổng</div><div class=\"th-en\">Total</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Bị bắt</div><div class=\"cell-en\">Caught</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mtext></mtext></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mtext></mtext></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>12</mn></mfrac><mtext></mtext></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>12</mn></mfrac><mtext></mtext></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mtext></mtext></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mtext></mtext></mrow></math></div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">Không bị bắt</div><div class=\"cell-en\">Not Caught</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>12</mn></mfrac></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>12</mn></mfrac></mrow></math></div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></math></div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">Tổng</div><div class=\"cell-en\">Total</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Caught or Not",
+          "vi": "Bị bắt hay không",
+          "enHtml": "Caught or Not",
+          "viHtml": "Bị bắt hay không"
+        },
+        {
+          "en": "Door One",
+          "vi": "Cửa thứ nhất",
+          "enHtml": "Door One",
+          "viHtml": "Cửa thứ nhất"
+        },
+        {
+          "en": "Door Two",
+          "vi": "Cửa thứ hai",
+          "enHtml": "Door Two",
+          "viHtml": "Cửa thứ hai"
+        },
+        {
+          "en": "Door Three",
+          "vi": "Cửa thứ ba",
+          "enHtml": "Door Three",
+          "viHtml": "Cửa thứ ba"
+        },
+        {
+          "en": "Total",
+          "vi": "Tổng",
+          "enHtml": "Total",
+          "viHtml": "Tổng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Caught",
+            "vi": "Bị bắt",
+            "enHtml": "Caught",
+            "viHtml": "Bị bắt"
+          },
+          {
+            "en": "(1)/(15)",
+            "vi": "(1)/(15)",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mtext></mtext></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mtext></mtext></mrow></math>"
+          },
+          {
+            "en": "(1)/(12)",
+            "vi": "(1)/(12)",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>12</mn></mfrac><mtext></mtext></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>12</mn></mfrac><mtext></mtext></mrow></math>"
+          },
+          {
+            "en": "(1)/(6)",
+            "vi": "(1)/(6)",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mtext></mtext></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac><mtext></mtext></mrow></math>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Not Caught",
+            "vi": "Không bị bắt",
+            "enHtml": "Not Caught",
+            "viHtml": "Không bị bắt"
+          },
+          {
+            "en": "(4)/(15)",
+            "vi": "(4)/(15)",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math>"
+          },
+          {
+            "en": "(3)/(12)",
+            "vi": "(3)/(12)",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>12</mn></mfrac></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mn>3</mn><mn>12</mn></mfrac></mrow></math>"
+          },
+          {
+            "en": "(1)/(6)",
+            "vi": "(1)/(6)",
+            "enHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></math>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "Total",
+            "viHtml": "Tổng"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "element-791",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"element-791\" class=\"reader-content-list\"> <li class=\"vn\">Ô đầu tiên <math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> là <em data-effect=\"italics\">P</em>(Cửa thứ nhất VÀ Bị bắt)</li> <li class=\"vn\">Ô <math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> là <em data-effect=\"italics\">P</em>(Cửa thứ nhất VÀ Không bị bắt)</li> </ul>",
+      "listHtmlEn": "<ul id=\"element-791\" class=\"reader-content-list\"> <li class=\"eng\">The first entry <math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> is <em data-effect=\"italics\">P</em>(Door One AND Caught)</li> <li class=\"eng\">The entry <math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> is <em data-effect=\"italics\">P</em>(Door One AND Not Caught)</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"element-791\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The first entry <math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> is <em data-effect=\"italics\">P</em>(Door One AND Caught)</li><li class=\"vn sub-vi\">Ô đầu tiên <math display=\"inline\"><mrow><mfrac><mn>1</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> là <em data-effect=\"italics\">P</em>(Cửa thứ nhất VÀ Bị bắt)</li> <li class=\"eng sub-en\">The entry <math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> is <em data-effect=\"italics\">P</em>(Door One AND Not Caught)</li><li class=\"vn sub-vi\">Ô <math display=\"inline\"><mrow><mfrac><mn>4</mn><mn>15</mn></mfrac><mo>=</mo><mrow><mrow><mo>(</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math> là <em data-effect=\"italics\">P</em>(Cửa thứ nhất VÀ Không bị bắt)</li> </ul>",
+      "items": [
+        {
+          "en": "The first entry (1)/(15)=((1)/(5))((1)/(3)) is P(Door One AND Caught)",
+          "vi": "Ô đầu tiên (1)/(15)=((1)/(5))((1)/(3)) là P(Cửa thứ nhất VÀ Bị bắt)"
+        },
+        {
+          "en": "The entry (4)/(15)=((4)/(5))((1)/(3)) is P(Door One AND Not Caught)",
+          "vi": "Ô (4)/(15)=((4)/(5))((1)/(3)) là P(Cửa thứ nhất VÀ Không bị bắt)"
+        }
+      ]
+    },
+    {
+      "id": "element-94",
+      "type": "paragraph",
+      "en": "Verify the remaining entries.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "vi": "Hãy kiểm tra các ô còn lại.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "enClean": "Verify the remaining entries.",
+      "viClean": "Hãy kiểm tra các ô còn lại."
+    },
+    {
+      "id": "id41669984",
+      "type": "paragraph",
+      "number": "3.9",
+      "en": "Question 3.9. a. Complete the probability contingency table. Calculate the entries for the totals. Verify that the lower-right corner entry is 1.",
+      "vi": "Câu 3.9. a. Hoàn thành bảng tiếp liên xác suất. Tính các ô tổng. Kiểm tra để xác nhận ô ở góc dưới bên phải bằng 1.",
+      "enClean": "Question 3.9. a. Complete the probability contingency table. Calculate the entries for the totals. Verify that the lower-right corner entry is 1.",
+      "viClean": "Câu 3.9. a. Hoàn thành bảng tiếp liên xác suất. Tính các ô tổng. Kiểm tra để xác nhận ô ở góc dưới bên phải bằng 1."
+    },
+    {
+      "id": "element-117",
+      "type": "paragraph",
+      "en": "b. What is the probability that Alissa does not catch Muddy?",
+      "vi": "b. Xác suất để Alissa không bắt được Muddy là bao nhiêu?",
+      "enClean": "b. What is the probability that Alissa does not catch Muddy?",
+      "viClean": "b. Xác suất để Alissa không bắt được Muddy là bao nhiêu?"
+    },
+    {
+      "id": "element-45",
+      "type": "paragraph",
+      "en": "c. What is the probability that Muddy chooses Door One OR Door Two given that Muddy is caught by Alissa?",
+      "vi": "c. Xác suất để Muddy chọn Cửa thứ nhất HOẶC Cửa thứ hai, biết rằng Muddy bị Alissa bắt, là bao nhiêu?",
+      "enClean": "c. What is the probability that Muddy chooses Door One OR Door Two given that Muddy is caught by Alissa?",
+      "viClean": "c. Xác suất để Muddy chọn Cửa thứ nhất HOẶC Cửa thứ hai, biết rằng Muddy bị Alissa bắt, là bao nhiêu?"
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Thử làm 3.22",
+      "titleEn": "Try It 3.22",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"exer-00001\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><div class=\"os-problem-container\"> <p id=\"para-00001-vn\" class=\"vn\">Anna phải mua một chiếc ô tô mới. Cô có hai lựa chọn: ô tô A và ô tô B. Anna chỉ đủ khả năng mua một chiếc. Xác suất Anna mua ô tô A là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>25</mn></mrow></math></span>, còn xác suất Anna mua ô tô B là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>65</mn></mrow></math></span>. Hãy tìm:</p> <ul id=\"list-00001\"> <li class=\"vn\"><math display=\"inline\"><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mspace width=\"2pt\"></mspace><mtext>VÀ</mtext><mspace width=\"2pt\"></mspace><mi>B</mi><mo>)</mo></mrow></math></li> <li class=\"vn\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>A</mi><mo>&nbsp;</mo><mrow><mi>O</mi><mo>⁢</mo><mi>R</mi></mrow><mo>&nbsp;</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math></li> </ul> </div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"exer-00001\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><div class=\"os-problem-container\"> <p id=\"para-00001\" class=\"eng\">Anna has to buy a new car. She has two choices, car A and car B. Anna can afford only one car. The probability that Anna will buy car A is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>25</mn></mrow></math></span>, and the probability that Anna will buy car B is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>65</mn></mrow></math></span>. Find:</p> <ul id=\"list-00001\"> <li class=\"eng\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>A</mi><mo>&nbsp;</mo><mrow><mi>A</mi><mo>⁢</mo><mi>N</mi><mo>⁢</mo><mi>D</mi></mrow><mo>&nbsp;</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math></li> <li class=\"eng\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>A</mi><mo>&nbsp;</mo><mrow><mi>O</mi><mo>⁢</mo><mi>R</mi></mrow><mo>&nbsp;</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math></li> </ul> </div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"exer-00001\" class=\"unnumbered os-hasSolution\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"><div class=\"os-problem-container\"> <p id=\"para-00001\" class=\"eng sub-en\">Anna has to buy a new car. She has two choices, car A and car B. Anna can afford only one car. The probability that Anna will buy car A is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>25</mn></mrow></math></span>, and the probability that Anna will buy car B is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>65</mn></mrow></math></span>. Find:</p><p id=\"para-00001-vn\" class=\"vn sub-vi\">Anna phải mua một chiếc ô tô mới. Cô có hai lựa chọn: ô tô A và ô tô B. Anna chỉ đủ khả năng mua một chiếc. Xác suất Anna mua ô tô A là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>25</mn></mrow></math></span>, còn xác suất Anna mua ô tô B là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>65</mn></mrow></math></span>. Hãy tìm:</p> <ul id=\"list-00001\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>A</mi><mo>&nbsp;</mo><mrow><mi>A</mi><mo>⁢</mo><mi>N</mi><mo>⁢</mo><mi>D</mi></mrow><mo>&nbsp;</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math></li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mspace width=\"2pt\"></mspace><mtext>VÀ</mtext><mspace width=\"2pt\"></mspace><mi>B</mi><mo>)</mo></mrow></math></li> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>A</mi><mo>&nbsp;</mo><mrow><mi>O</mi><mo>⁢</mo><mi>R</mi></mrow><mo>&nbsp;</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math></li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>A</mi><mo>&nbsp;</mo><mrow><mi>O</mi><mo>⁢</mo><mi>R</mi></mrow><mo>&nbsp;</mo><mi>B</mi></mrow><mo>)</mo></mrow></mrow></math></li> </ul> </div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Anna has to buy a new car. She has two choices, car A and car B. Anna can afford only one car. The probability that Anna will buy car A is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>25</mn></mrow></math></span>, and the probability that Anna will buy car B is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>65</mn></mrow></math></span>. Find:",
+          "vi": "Anna phải mua một chiếc ô tô mới. Cô có hai lựa chọn: ô tô A và ô tô B. Anna chỉ đủ khả năng mua một chiếc. Xác suất Anna mua ô tô A là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>25</mn></mrow></math></span>, còn xác suất Anna mua ô tô B là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>65</mn></mrow></math></span>. Hãy tìm:",
+          "enClean": "Anna has to buy a new car. She has two choices, car A and car B. Anna can afford only one car. The probability that Anna will buy car A is P(A) = 0.25, and the probability that Anna will buy car B is P(B) = 0.65. Find:",
+          "viClean": "Anna phải mua một chiếc ô tô mới. Cô có hai lựa chọn: ô tô A và ô tô B. Anna chỉ đủ khả năng mua một chiếc. Xác suất Anna mua ô tô A là P(A) = 0.25, còn xác suất Anna mua ô tô B là P(B) = 0.65. Hãy tìm:"
+        }
+      ],
+      "items": [
+        {
+          "en": "P(A AND B)",
+          "vi": "P(AVÀB)"
+        },
+        {
+          "en": "P(A OR B)",
+          "vi": "P(A OR B)"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.23</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.23</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.23",
+      "viClean": "Ví dụ 3.23"
+    },
+    {
+      "id": "fs-idm37807440",
+      "type": "paragraph",
+      "en": "<a href=\"#Ch03_M04_tbl007\" class=\"autogenerated-content\" aria-label=\"View Table 3.10\">Table 3.10</a> contains the number of crimes per 100,000 inhabitants in the United States over the span of several years.",
+      "vi": "<a href=\"#Ch03_M04_tbl007\" class=\"autogenerated-content\" aria-label=\"View Table 3.10\">Bảng 3.10</a> trình bày số vụ phạm tội trên 100.000 cư dân tại Hoa Kỳ trong vài năm.",
+      "enClean": "Table 3.10 contains the number of crimes per 100,000 inhabitants in the United States over the span of several years.",
+      "viClean": "Bảng 3.10 trình bày số vụ phạm tội trên 100.000 cư dân tại Hoa Kỳ trong vài năm."
+    },
+    {
+      "id": "Ch03_M04_tbl007",
+      "type": "table",
+      "number": "3.10",
+      "numberVi": "Bảng 3.10",
+      "numberEn": "Table 3.10",
+      "titleVi": "Tỷ lệ tội phạm tại Hoa Kỳ trên 100.000 cư dân",
+      "titleEn": "United States Crime Index Rates Per 100,000 Inhabitants",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"Ch03_M04_tbl007\" data-summary=\"United States Crime Index Rates Per 100,000 Inhabitants 2008 – 2011\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Năm</th> <th scope=\"col\" class=\"vn\">Cướp</th> <th scope=\"col\" class=\"vn\">Trộm đột nhập</th> <th scope=\"col\" class=\"vn\">Phá hoại</th> <th scope=\"col\" class=\"vn\">Phương tiện</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">1</td> <td class=\"vn\">145,7</td> <td class=\"vn\">732,1</td> <td class=\"vn\">29,7</td> <td class=\"vn\">314,7</td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">2</td> <td class=\"vn\">133,1</td> <td class=\"vn\">717,7</td> <td class=\"vn\">29,1</td> <td class=\"vn\">259,2</td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">3</td> <td class=\"vn\">119,3</td> <td class=\"vn\">701</td> <td class=\"vn\">27,7</td> <td class=\"vn\">239,1</td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">4</td> <td class=\"vn\">113,7</td> <td class=\"vn\">702,2</td> <td class=\"vn\">26,8</td> <td class=\"vn\">229,6</td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"Ch03_M04_tbl007\" data-summary=\"United States Crime Index Rates Per 100,000 Inhabitants 2008 – 2011\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Year</th> <th scope=\"col\" class=\"eng\">Robbery</th> <th scope=\"col\" class=\"eng\">Burglary</th> <th scope=\"col\" class=\"eng\">Vandalism</th> <th scope=\"col\" class=\"eng\">Vehicle</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">1</td> <td class=\"eng\">145.7</td> <td class=\"eng\">732.1</td> <td class=\"eng\">29.7</td> <td class=\"eng\">314.7</td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">2</td> <td class=\"eng\">133.1</td> <td class=\"eng\">717.7</td> <td class=\"eng\">29.1</td> <td class=\"eng\">259.2</td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">3</td> <td class=\"eng\">119.3</td> <td class=\"eng\">701</td> <td class=\"eng\">27.7</td> <td class=\"eng\">239.1</td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">4</td> <td class=\"eng\">113.7</td> <td class=\"eng\">702.2</td> <td class=\"eng\">26.8</td> <td class=\"eng\">229.6</td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"Ch03_M04_tbl007\" data-summary=\"United States Crime Index Rates Per 100,000 Inhabitants 2008 – 2011\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Năm</div><div class=\"th-en\">Year</div></th> <th><div class=\"th-vi\">Cướp</div><div class=\"th-en\">Robbery</div></th> <th><div class=\"th-vi\">Trộm đột nhập</div><div class=\"th-en\">Burglary</div></th> <th><div class=\"th-vi\">Phá hoại</div><div class=\"th-en\">Vandalism</div></th> <th><div class=\"th-vi\">Phương tiện</div><div class=\"th-en\">Vehicle</div></th> <th><div class=\"th-vi\">Tổng</div><div class=\"th-en\">Total</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">145,7</div><div class=\"cell-en\">145.7</div></td> <td><div class=\"cell-vi\">732,1</div><div class=\"cell-en\">732.1</div></td> <td><div class=\"cell-vi\">29,7</div><div class=\"cell-en\">29.7</div></td> <td><div class=\"cell-vi\">314,7</div><div class=\"cell-en\">314.7</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">133,1</div><div class=\"cell-en\">133.1</div></td> <td><div class=\"cell-vi\">717,7</div><div class=\"cell-en\">717.7</div></td> <td><div class=\"cell-vi\">29,1</div><div class=\"cell-en\">29.1</div></td> <td><div class=\"cell-vi\">259,2</div><div class=\"cell-en\">259.2</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">119,3</div><div class=\"cell-en\">119.3</div></td> <td><div class=\"cell-vi\">701</div><div class=\"cell-en\">701</div></td> <td><div class=\"cell-vi\">27,7</div><div class=\"cell-en\">27.7</div></td> <td><div class=\"cell-vi\">239,1</div><div class=\"cell-en\">239.1</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">113,7</div><div class=\"cell-en\">113.7</div></td> <td><div class=\"cell-vi\">702,2</div><div class=\"cell-en\">702.2</div></td> <td><div class=\"cell-vi\">26,8</div><div class=\"cell-en\">26.8</div></td> <td><div class=\"cell-vi\">229,6</div><div class=\"cell-en\">229.6</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> <tr> <td><div class=\"cell-vi\">Tổng</div><div class=\"cell-en\">Total</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Year",
+          "vi": "Năm",
+          "enHtml": "Year",
+          "viHtml": "Năm"
+        },
+        {
+          "en": "Robbery",
+          "vi": "Cướp",
+          "enHtml": "Robbery",
+          "viHtml": "Cướp"
+        },
+        {
+          "en": "Burglary",
+          "vi": "Trộm đột nhập",
+          "enHtml": "Burglary",
+          "viHtml": "Trộm đột nhập"
+        },
+        {
+          "en": "Vandalism",
+          "vi": "Phá hoại",
+          "enHtml": "Vandalism",
+          "viHtml": "Phá hoại"
+        },
+        {
+          "en": "Vehicle",
+          "vi": "Phương tiện",
+          "enHtml": "Vehicle",
+          "viHtml": "Phương tiện"
+        },
+        {
+          "en": "Total",
+          "vi": "Tổng",
+          "enHtml": "Total",
+          "viHtml": "Tổng"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "145.7",
+            "vi": "145,7",
+            "enHtml": "145.7",
+            "viHtml": "145,7"
+          },
+          {
+            "en": "732.1",
+            "vi": "732,1",
+            "enHtml": "732.1",
+            "viHtml": "732,1"
+          },
+          {
+            "en": "29.7",
+            "vi": "29,7",
+            "enHtml": "29.7",
+            "viHtml": "29,7"
+          },
+          {
+            "en": "314.7",
+            "vi": "314,7",
+            "enHtml": "314.7",
+            "viHtml": "314,7"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "133.1",
+            "vi": "133,1",
+            "enHtml": "133.1",
+            "viHtml": "133,1"
+          },
+          {
+            "en": "717.7",
+            "vi": "717,7",
+            "enHtml": "717.7",
+            "viHtml": "717,7"
+          },
+          {
+            "en": "29.1",
+            "vi": "29,1",
+            "enHtml": "29.1",
+            "viHtml": "29,1"
+          },
+          {
+            "en": "259.2",
+            "vi": "259,2",
+            "enHtml": "259.2",
+            "viHtml": "259,2"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "119.3",
+            "vi": "119,3",
+            "enHtml": "119.3",
+            "viHtml": "119,3"
+          },
+          {
+            "en": "701",
+            "vi": "701",
+            "enHtml": "701",
+            "viHtml": "701"
+          },
+          {
+            "en": "27.7",
+            "vi": "27,7",
+            "enHtml": "27.7",
+            "viHtml": "27,7"
+          },
+          {
+            "en": "239.1",
+            "vi": "239,1",
+            "enHtml": "239.1",
+            "viHtml": "239,1"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "113.7",
+            "vi": "113,7",
+            "enHtml": "113.7",
+            "viHtml": "113,7"
+          },
+          {
+            "en": "702.2",
+            "vi": "702,2",
+            "enHtml": "702.2",
+            "viHtml": "702,2"
+          },
+          {
+            "en": "26.8",
+            "vi": "26,8",
+            "enHtml": "26.8",
+            "viHtml": "26,8"
+          },
+          {
+            "en": "229.6",
+            "vi": "229,6",
+            "enHtml": "229.6",
+            "viHtml": "229,6"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "Total",
+            "viHtml": "Tổng"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idm58902352",
+      "type": "paragraph",
+      "en": "TOTAL each column and each row. Total data = 4,520.7",
+      "vi": "TÍNH TỔNG của từng cột và từng hàng. Tổng dữ liệu = 4.520,7",
+      "enClean": "TOTAL each column and each row. Total data = 4,520.7",
+      "viClean": "TÍNH TỔNG của từng cột và từng hàng. Tổng dữ liệu = 4.520,7"
+    },
+    {
+      "id": "fs-idm58902352-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "Find P(Year 2 AND Robbery).",
+          "vi": "Tìm P(Năm 2 VÀ Cướp)."
+        },
+        {
+          "en": "Find P(Year 3 AND Burglary).",
+          "vi": "Tìm P(Năm 3 VÀ Trộm đột nhập)."
+        },
+        {
+          "en": "Find P(Year 3 OR Burglary).",
+          "vi": "Tìm P(Năm 3 HOẶC Trộm đột nhập)."
+        },
+        {
+          "en": "Find P(Year 4 | Vandalism).",
+          "vi": "Tìm P(Năm 4 | Phá hoại)."
+        },
+        {
+          "en": "Find P(Vehicle | Year 1).",
+          "vi": "Tìm P(Phương tiện | Năm 1)."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm31309776",
+      "type": "callout",
+      "titleVi": "Thử làm 3.23",
+      "titleEn": "Try It 3.23",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm30200592\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm54491920\"><div class=\"os-problem-container\"> <p id=\"fs-idm50410048-vn\" class=\"vn\"><a href=\"#M05_ch03-tbl009\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.11\">Bảng 3.11</a> thể hiện mối liên hệ giữa cân nặng và chiều cao của một nhóm người tham gia vào một nghiên cứu quan sát.</p><div class=\"os-table\" id=\"M05_ch03-tbl009\"><table data-id=\"M05_ch03-tbl009\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"vn\">Cân nặng/Chiều cao</th> <th scope=\"col\" class=\"vn\">Cao</th> <th scope=\"col\" class=\"vn\">Trung bình</th> <th scope=\"col\" class=\"vn\">Thấp</th> <th scope=\"col\" class=\"vn\">Tổng</th> </tr></thead><tbody> <tr> <td class=\"vn\">Thừa cân</td> <td class=\"vn\">18</td> <td class=\"vn\">28</td> <td class=\"vn\">14</td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Cân nặng trong phạm vi bình thường</td> <td class=\"vn\">20</td> <td class=\"vn\">51</td> <td class=\"vn\">28</td> <td class=\"vn\"></td></tr> <tr> <td class=\"vn\">Thiếu cân</td> <td class=\"vn\">12</td> <td class=\"vn\">25</td> <td class=\"vn\">9</td> <td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Tổng</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">3.11</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"fs-idm43315168\" type=\"a\"> <li class=\"vn\">Tính tổng cho mỗi hàng và mỗi cột</li> <li class=\"vn\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này có vóc dáng cao.</li> <li class=\"vn\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này vừa thừa cân vừa có vóc dáng cao.</li> <li class=\"vn\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này có vóc dáng cao, biết rằng cá nhân đó thừa cân.</li> <li class=\"vn\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này thừa cân, biết rằng cá nhân đó có vóc dáng cao.</li> <li class=\"vn\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này vừa có vóc dáng cao vừa thiếu cân.</li> <li class=\"vn\">Các biến cố thừa cân và có vóc dáng cao có độc lập không?</li> </ol></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm30200592\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm54491920\"><div class=\"os-problem-container\"> <p id=\"fs-idm50410048\" class=\"eng\"><a href=\"#M05_ch03-tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 3.11\">Table 3.11</a> relates the weights and heights of a group of individuals participating in an observational study.</p><div class=\"os-table\" id=\"M05_ch03-tbl009\"><table data-id=\"M05_ch03-tbl009\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng\">Weight/Height</th> <th scope=\"col\" class=\"eng\">Tall</th> <th scope=\"col\" class=\"eng\">Medium</th> <th scope=\"col\" class=\"eng\">Short</th> <th scope=\"col\" class=\"eng\">Totals</th> </tr></thead><tbody> <tr> <td class=\"eng\">Overweight</td> <td class=\"eng\">18</td> <td class=\"eng\">28</td> <td class=\"eng\">14</td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Typical Weight Range</td> <td class=\"eng\">20</td> <td class=\"eng\">51</td> <td class=\"eng\">28</td> <td class=\"eng\"></td></tr> <tr> <td class=\"eng\">Underweight</td> <td class=\"eng\">12</td> <td class=\"eng\">25</td> <td class=\"eng\">9</td> <td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Totals</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">3.11</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"fs-idm43315168\" type=\"a\"> <li class=\"eng\">Find the total for each row and column</li> <li class=\"eng\">Find the probability that a randomly chosen individual from this group is Tall.</li> <li class=\"eng\">Find the probability that a randomly chosen individual from this group is Overweight and Tall.</li> <li class=\"eng\">Find the probability that a randomly chosen individual from this group is Tall given that the individual is Overweight.</li> <li class=\"eng\">Find the probability that a randomly chosen individual from this group is Overweight given that the individual is Tall.</li> <li class=\"eng\">Find the probability a randomly chosen individual from this group is Tall and Underweight.</li> <li class=\"eng\">Are the events Overweight and Tall independent?</li> </ol></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm30200592\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm54491920\"><div class=\"os-problem-container\"> <p id=\"fs-idm50410048\" class=\"eng sub-en\"><a href=\"#M05_ch03-tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 3.11\">Table 3.11</a> relates the weights and heights of a group of individuals participating in an observational study.</p><p id=\"fs-idm50410048-vn\" class=\"vn sub-vi\"><a href=\"#M05_ch03-tbl009\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.11\">Bảng 3.11</a> thể hiện mối liên hệ giữa cân nặng và chiều cao của một nhóm người tham gia vào một nghiên cứu quan sát.</p><div class=\"os-table\" id=\"M05_ch03-tbl009\"><table data-id=\"M05_ch03-tbl009\" data-summary=\"\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Weight/Height</th><th scope=\"col\" class=\"vn visible\">Cân nặng/Chiều cao</th> <th scope=\"col\" class=\"eng hidden\">Tall</th><th scope=\"col\" class=\"vn visible\">Cao</th> <th scope=\"col\" class=\"eng hidden\">Medium</th><th scope=\"col\" class=\"vn visible\">Trung bình</th> <th scope=\"col\" class=\"eng hidden\">Short</th><th scope=\"col\" class=\"vn visible\">Thấp</th> <th scope=\"col\" class=\"eng hidden\">Totals</th><th scope=\"col\" class=\"vn visible\">Tổng</th> </tr></thead><tbody> <tr> <td class=\"eng hidden\">Overweight</td><td class=\"vn visible\">Thừa cân</td> <td class=\"eng hidden\">18</td><td class=\"vn visible\">18</td> <td class=\"eng hidden\">28</td><td class=\"vn visible\">28</td> <td class=\"eng hidden\">14</td><td class=\"vn visible\">14</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">Typical Weight Range</td><td class=\"vn visible\">Cân nặng trong phạm vi bình thường</td> <td class=\"eng hidden\">20</td><td class=\"vn visible\">20</td> <td class=\"eng hidden\">51</td><td class=\"vn visible\">51</td> <td class=\"eng hidden\">28</td><td class=\"vn visible\">28</td> <td class=\"eng hidden\"></td><td class=\"vn visible\"></td></tr> <tr> <td class=\"eng hidden\">Underweight</td><td class=\"vn visible\">Thiếu cân</td> <td class=\"eng hidden\">12</td><td class=\"vn visible\">12</td> <td class=\"eng hidden\">25</td><td class=\"vn visible\">25</td> <td class=\"eng hidden\">9</td><td class=\"vn visible\">9</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">Totals</td><td class=\"vn visible\">Tổng</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">3.11</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div>\n<div class=\"os-caption-container vn sub-vi\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">3.11</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"fs-idm43315168\" type=\"a\"> <li class=\"eng sub-en\">Find the total for each row and column</li><li class=\"vn sub-vi\">Tính tổng cho mỗi hàng và mỗi cột</li> <li class=\"eng sub-en\">Find the probability that a randomly chosen individual from this group is Tall.</li><li class=\"vn sub-vi\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này có vóc dáng cao.</li> <li class=\"eng sub-en\">Find the probability that a randomly chosen individual from this group is Overweight and Tall.</li><li class=\"vn sub-vi\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này vừa thừa cân vừa có vóc dáng cao.</li> <li class=\"eng sub-en\">Find the probability that a randomly chosen individual from this group is Tall given that the individual is Overweight.</li><li class=\"vn sub-vi\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này có vóc dáng cao, biết rằng cá nhân đó thừa cân.</li> <li class=\"eng sub-en\">Find the probability that a randomly chosen individual from this group is Overweight given that the individual is Tall.</li><li class=\"vn sub-vi\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này thừa cân, biết rằng cá nhân đó có vóc dáng cao.</li> <li class=\"eng sub-en\">Find the probability a randomly chosen individual from this group is Tall and Underweight.</li><li class=\"vn sub-vi\">Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này vừa có vóc dáng cao vừa thiếu cân.</li> <li class=\"eng sub-en\">Are the events Overweight and Tall independent?</li><li class=\"vn sub-vi\">Các biến cố thừa cân và có vóc dáng cao có độc lập không?</li> </ol></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "<a href=\"#M05_ch03-tbl009\" class=\"autogenerated-content\" aria-label=\"View Table 3.11\">Table 3.11</a> relates the weights and heights of a group of individuals participating in an observational study.",
+          "vi": "<a href=\"#M05_ch03-tbl009\" class=\"autogenerated-content\" aria-label=\"Xem Bảng 3.11\">Bảng 3.11</a> thể hiện mối liên hệ giữa cân nặng và chiều cao của một nhóm người tham gia vào một nghiên cứu quan sát.",
+          "enClean": "Table 3.11 relates the weights and heights of a group of individuals participating in an observational study.",
+          "viClean": "Bảng 3.11 thể hiện mối liên hệ giữa cân nặng và chiều cao của một nhóm người tham gia vào một nghiên cứu quan sát."
+        }
+      ],
+      "items": [
+        {
+          "en": "Find the total for each row and column",
+          "vi": "Tính tổng cho mỗi hàng và mỗi cột"
+        },
+        {
+          "en": "Find the probability that a randomly chosen individual from this group is Tall.",
+          "vi": "Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này có vóc dáng cao."
+        },
+        {
+          "en": "Find the probability that a randomly chosen individual from this group is Overweight and Tall.",
+          "vi": "Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này vừa thừa cân vừa có vóc dáng cao."
+        },
+        {
+          "en": "Find the probability that a randomly chosen individual from this group is Tall given that the individual is Overweight.",
+          "vi": "Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này có vóc dáng cao, biết rằng cá nhân đó thừa cân."
+        },
+        {
+          "en": "Find the probability that a randomly chosen individual from this group is Overweight given that the individual is Tall.",
+          "vi": "Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này thừa cân, biết rằng cá nhân đó có vóc dáng cao."
+        },
+        {
+          "en": "Find the probability a randomly chosen individual from this group is Tall and Underweight.",
+          "vi": "Tính xác suất để một cá nhân được chọn ngẫu nhiên từ nhóm này vừa có vóc dáng cao vừa thiếu cân."
+        },
+        {
+          "en": "Are the events Overweight and Tall independent?",
+          "vi": "Các biến cố thừa cân và có vóc dáng cao có độc lập không?"
+        }
+      ]
+    }
+  ]
+}

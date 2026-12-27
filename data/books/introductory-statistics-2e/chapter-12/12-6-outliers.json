@@ -1,0 +1,1804 @@
+{
+  "slug": "12-6-outliers",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-12",
+  "titleVi": "12.6 Các điểm bất thường",
+  "totalBlocks": 58,
+  "blocks": [
+    {
+      "id": "page_d1c162aa-f63f-4466-9efd-27b902bf22d0_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">12.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Outliers</span>",
+      "vi": "<span class=\"os-number\">12.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Các giá trị ngoại lai</span>",
+      "enClean": "12.6 Outliers",
+      "viClean": "12.6 Các giá trị ngoại lai"
+    },
+    {
+      "id": "element-3819",
+      "type": "paragraph",
+      "en": "In some data sets, there are values <strong>(observed data points)</strong> called <span data-type=\"term\" id=\"term-00001\" group-by=\"o\">outliers</span>. <strong>Outliers are observed data points that are far from the least squares line.</strong> They have large \"errors\", where the \"error\" or residual is the vertical distance from the line to the point.",
+      "vi": "Trong một số tập dữ liệu, có những giá trị <strong>(các điểm dữ liệu quan sát được)</strong> được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"o\">các giá trị ngoại lai</span>. <strong>Các giá trị ngoại lai là những điểm dữ liệu quan sát được nằm xa đường bình phương tối thiểu.</strong> Chúng có “sai số” lớn, trong đó “sai số” hay phần dư là khoảng cách theo phương thẳng đứng từ đường thẳng đến điểm dữ liệu.",
+      "enClean": "In some data sets, there are values (observed data points) called outliers. Outliers are observed data points that are far from the least squares line. They have large \"errors\", where the \"error\" or residual is the vertical distance from the line to the point.",
+      "viClean": "Trong một số tập dữ liệu, có những giá trị (các điểm dữ liệu quan sát được) được gọi là các giá trị ngoại lai. Các giá trị ngoại lai là những điểm dữ liệu quan sát được nằm xa đường bình phương tối thiểu. Chúng có “sai số” lớn, trong đó “sai số” hay phần dư là khoảng cách theo phương thẳng đứng từ đường thẳng đến điểm dữ liệu."
+    },
+    {
+      "id": "eip-502",
+      "type": "paragraph",
+      "en": "Outliers need to be examined closely. Sometimes, for some reason or another, they should not be included in the analysis of the data. It is possible that an outlier is a result of erroneous data. Other times, an outlier may\nhold valuable information about the population under study and should remain included in the data. The key is to examine carefully what causes a data point to be an outlier.",
+      "vi": "Cần xem xét kỹ các giá trị ngoại lai. Đôi khi, vì lý do nào đó, không nên đưa chúng vào phân tích dữ liệu. Có thể giá trị ngoại lai là kết quả của dữ liệu sai. Trong những trường hợp khác, giá trị ngoại lai có thể chứa thông tin có giá trị về tổng thể đang được nghiên cứu và nên được giữ lại trong dữ liệu. Điều cốt yếu là phải xem xét cẩn thận nguyên nhân khiến một điểm dữ liệu trở thành giá trị ngoại lai.",
+      "enClean": "Outliers need to be examined closely. Sometimes, for some reason or another, they should not be included in the analysis of the data. It is possible that an outlier is a result of erroneous data. Other times, an outlier may hold valuable information about the population under study and should remain included in the data. The key is to examine carefully what causes a data point to be an outlier.",
+      "viClean": "Cần xem xét kỹ các giá trị ngoại lai. Đôi khi, vì lý do nào đó, không nên đưa chúng vào phân tích dữ liệu. Có thể giá trị ngoại lai là kết quả của dữ liệu sai. Trong những trường hợp khác, giá trị ngoại lai có thể chứa thông tin có giá trị về tổng thể đang được nghiên cứu và nên được giữ lại trong dữ liệu. Điều cốt yếu là phải xem xét cẩn thận nguyên nhân khiến một điểm dữ liệu trở thành giá trị ngoại lai."
+    },
+    {
+      "id": "eip-224",
+      "type": "paragraph",
+      "en": "Besides outliers, a sample may contain one or a few points that are called <span data-type=\"term\" id=\"term-00002\" group-by=\"i\">influential points</span>. Influential points are observed data points that are far from the other observed data points in the horizontal direction. These points may have a big effect on the slope of the regression line. To begin to identify an influential point, you can remove it from the data set and see if the slope of the regression line is changed significantly.",
+      "vi": "Ngoài các giá trị ngoại lai, mẫu có thể chứa một hoặc một vài điểm được gọi là <span data-type=\"term\" id=\"term-00002\" group-by=\"i\">các điểm ảnh hưởng</span>. Các điểm ảnh hưởng là những điểm dữ liệu quan sát được nằm xa các điểm dữ liệu quan sát khác theo phương ngang. Những điểm này có thể tác động lớn đến hệ số góc của đường hồi quy. Để bắt đầu xác định một điểm ảnh hưởng, bạn có thể loại điểm đó khỏi tập dữ liệu rồi xem hệ số góc của đường hồi quy có thay đổi đáng kể hay không.",
+      "enClean": "Besides outliers, a sample may contain one or a few points that are called influential points. Influential points are observed data points that are far from the other observed data points in the horizontal direction. These points may have a big effect on the slope of the regression line. To begin to identify an influential point, you can remove it from the data set and see if the slope of the regression line is changed significantly.",
+      "viClean": "Ngoài các giá trị ngoại lai, mẫu có thể chứa một hoặc một vài điểm được gọi là các điểm ảnh hưởng. Các điểm ảnh hưởng là những điểm dữ liệu quan sát được nằm xa các điểm dữ liệu quan sát khác theo phương ngang. Những điểm này có thể tác động lớn đến hệ số góc của đường hồi quy. Để bắt đầu xác định một điểm ảnh hưởng, bạn có thể loại điểm đó khỏi tập dữ liệu rồi xem hệ số góc của đường hồi quy có thay đổi đáng kể hay không."
+    },
+    {
+      "id": "eip-755",
+      "type": "paragraph",
+      "en": "Computers and many calculators can be used to identify outliers from the data. Computer output for regression analysis will often identify both outliers and influential points so that you can examine them.",
+      "vi": "Có thể dùng máy tính và nhiều loại máy tính cầm tay để xác định các giá trị ngoại lai trong dữ liệu. Kết quả phân tích hồi quy trên máy tính thường chỉ ra cả các giá trị ngoại lai lẫn các điểm ảnh hưởng để bạn xem xét.",
+      "enClean": "Computers and many calculators can be used to identify outliers from the data. Computer output for regression analysis will often identify both outliers and influential points so that you can examine them.",
+      "viClean": "Có thể dùng máy tính và nhiều loại máy tính cầm tay để xác định các giá trị ngoại lai trong dữ liệu. Kết quả phân tích hồi quy trên máy tính thường chỉ ra cả các giá trị ngoại lai lẫn các điểm ảnh hưởng để bạn xem xét."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Identifying Outliers",
+      "vi": "Xác định các giá trị ngoại lai",
+      "enClean": "Identifying Outliers",
+      "viClean": "Xác định các giá trị ngoại lai"
+    },
+    {
+      "id": "eip-511",
+      "type": "paragraph",
+      "en": "We could guess at outliers by looking at a graph of the scatterplot and best fit-line. However, we would like some guideline as to how far away a point needs to be in order to be considered an outlier. <strong> As a rough rule of thumb, we can flag any point that is located further than two standard deviations above or below the best-fit line as an outlier</strong>. The standard deviation used is the standard deviation of the residuals or errors.",
+      "vi": "Ta có thể phỏng đoán các giá trị ngoại lai bằng cách xem biểu đồ phân tán và đường phù hợp nhất. Tuy nhiên, ta cần một hướng dẫn để xác định một điểm phải cách đường bao xa thì mới được xem là giá trị ngoại lai. <strong>Theo quy tắc kinh nghiệm gần đúng, ta có thể đánh dấu là giá trị ngoại lai bất kỳ điểm nào nằm cách đường phù hợp nhất hơn hai độ lệch chuẩn theo hướng lên trên hoặc xuống dưới</strong>. Độ lệch chuẩn được dùng ở đây là độ lệch chuẩn của các phần dư hay sai số.",
+      "enClean": "We could guess at outliers by looking at a graph of the scatterplot and best fit-line. However, we would like some guideline as to how far away a point needs to be in order to be considered an outlier. As a rough rule of thumb, we can flag any point that is located further than two standard deviations above or below the best-fit line as an outlier. The standard deviation used is the standard deviation of the residuals or errors.",
+      "viClean": "Ta có thể phỏng đoán các giá trị ngoại lai bằng cách xem biểu đồ phân tán và đường phù hợp nhất. Tuy nhiên, ta cần một hướng dẫn để xác định một điểm phải cách đường bao xa thì mới được xem là giá trị ngoại lai. Theo quy tắc kinh nghiệm gần đúng, ta có thể đánh dấu là giá trị ngoại lai bất kỳ điểm nào nằm cách đường phù hợp nhất hơn hai độ lệch chuẩn theo hướng lên trên hoặc xuống dưới. Độ lệch chuẩn được dùng ở đây là độ lệch chuẩn của các phần dư hay sai số."
+    },
+    {
+      "id": "eip-526",
+      "type": "paragraph",
+      "en": "We can do this visually in the scatter plot by drawing an extra pair of lines that are two standard deviations above and below the best-fit line. Any data points that are outside this extra pair of lines are flagged as potential outliers. Or we can do this numerically by calculating each residual and comparing it to twice the standard deviation. On the TI-83, 83+, or 84+, the graphical approach is easier. The graphical procedure is shown first, followed by the numerical calculations. You would generally need to use only one of these methods.",
+      "vi": "Ta có thể thực hiện việc này bằng cách trực quan trên biểu đồ phân tán: vẽ thêm một cặp đường nằm phía trên và phía dưới đường phù hợp nhất hai độ lệch chuẩn. Bất kỳ điểm dữ liệu nào nằm ngoài cặp đường bổ sung này đều được đánh dấu là giá trị ngoại lai tiềm năng. Hoặc ta có thể thực hiện bằng cách tính từng phần dư và so sánh với hai lần độ lệch chuẩn. Trên máy TI-83, 83+ hoặc 84+, phương pháp đồ thị dễ thực hiện hơn. Quy trình đồ họa được trình bày trước, sau đó là các phép tính bằng số. Thông thường, bạn chỉ cần sử dụng một trong hai phương pháp này.",
+      "enClean": "We can do this visually in the scatter plot by drawing an extra pair of lines that are two standard deviations above and below the best-fit line. Any data points that are outside this extra pair of lines are flagged as potential outliers. Or we can do this numerically by calculating each residual and comparing it to twice the standard deviation. On the TI-83, 83+, or 84+, the graphical approach is easier. The graphical procedure is shown first, followed by the numerical calculations. You would generally need to use only one of these methods.",
+      "viClean": "Ta có thể thực hiện việc này bằng cách trực quan trên biểu đồ phân tán: vẽ thêm một cặp đường nằm phía trên và phía dưới đường phù hợp nhất hai độ lệch chuẩn. Bất kỳ điểm dữ liệu nào nằm ngoài cặp đường bổ sung này đều được đánh dấu là giá trị ngoại lai tiềm năng. Hoặc ta có thể thực hiện bằng cách tính từng phần dư và so sánh với hai lần độ lệch chuẩn. Trên máy TI-83, 83+ hoặc 84+, phương pháp đồ thị dễ thực hiện hơn. Quy trình đồ họa được trình bày trước, sau đó là các phép tính bằng số. Thông thường, bạn chỉ cần sử dụng một trong hai phương pháp này."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.12</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">12.12</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 12.12",
+      "viClean": "Ví dụ 12.12"
+    },
+    {
+      "id": "id1170949520848",
+      "type": "paragraph",
+      "number": "12.20",
+      "en": "Question 12.20. In the <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">third exam/final exam example</a>, you can determine if there is an outlier or not. If there is an outlier, as an exercise, delete it and fit the remaining data to a new line. For this example, the new line ought to fit the remaining data better. This means the <strong>SSE</strong> should be smaller and the correlation coefficient ought to be closer to 1 or –1.",
+      "vi": "Câu 12.20. Trong <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ</a>, bạn có thể xác định có giá trị ngoại lai hay không. Nếu có giá trị ngoại lai, hãy thử xóa điểm đó rồi khớp dữ liệu còn lại với một đường thẳng mới. Trong ví dụ này, đường thẳng mới sẽ khớp với dữ liệu còn lại tốt hơn. Điều đó có nghĩa là <strong>SSE</strong> sẽ nhỏ hơn và hệ số tương quan sẽ gần 1 hoặc –1 hơn.",
+      "enClean": "Question 12.20. In the third exam/final exam example, you can determine if there is an outlier or not. If there is an outlier, as an exercise, delete it and fit the remaining data to a new line. For this example, the new line ought to fit the remaining data better. This means the SSE should be smaller and the correlation coefficient ought to be closer to 1 or –1.",
+      "viClean": "Câu 12.20. Trong ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ, bạn có thể xác định có giá trị ngoại lai hay không. Nếu có giá trị ngoại lai, hãy thử xóa điểm đó rồi khớp dữ liệu còn lại với một đường thẳng mới. Trong ví dụ này, đường thẳng mới sẽ khớp với dữ liệu còn lại tốt hơn. Điều đó có nghĩa là SSE sẽ nhỏ hơn và hệ số tương quan sẽ gần 1 hoặc –1 hơn."
+    },
+    {
+      "id": "id1170917505276",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">Với các máy tính đồ thị TI-83, 83+, 84+, ta có thể dễ dàng xác định các giá trị ngoại lai bằng đồ thị và trực quan. Nếu đo khoảng cách theo phương thẳng đứng từ bất kỳ điểm dữ liệu nào đến điểm tương ứng trên đường phù hợp nhất và khoảng cách đó lớn hơn hoặc bằng 2<em data-effect=\"italics\">s</em>, thì ta sẽ xem điểm dữ liệu đó nằm “quá xa” đường phù hợp nhất. Ta cần tìm và vẽ đồ thị của các đường thẳng nằm phía dưới và phía trên đường hồi quy hai độ lệch chuẩn. Mọi điểm nằm ngoài hai đường thẳng này đều là giá trị ngoại lai. Ta sẽ gọi hai đường này là Y2 và Y3:</p>\n<p class=\"vn\">Giống như đã làm với phương trình đường hồi quy và hệ số tương quan, ta sẽ sử dụng công cụ công nghệ để tính độ lệch chuẩn này. Khi sử dụng <strong>LinRegTTest</strong> với dữ liệu này, hãy cuộn xuống qua các màn hình kết quả để tìm <strong><em data-effect=\"italics\">s</em> = 16,412</strong>.</p>\n<p class=\"vn\">Đường thẳng Y2 = –173,5 + 4,83<em data-effect=\"italics\">x</em> – 2(16,4) và đường thẳng Y3 = –173,5 + 4,83<em data-effect=\"italics\">x</em> + 2(16,4)<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>trong đó <em data-effect=\"italics\">ŷ</em> = –173,5 + 4,83<em data-effect=\"italics\">x</em> là đường phù hợp nhất. Y2 và Y3 có cùng hệ số góc với đường phù hợp nhất.</p>\n<p class=\"vn\">Vẽ biểu đồ phân tán cùng đường phù hợp nhất ở phương trình Y1, sau đó nhập hai đường thẳng bổ sung dưới dạng Y2 và Y3 vào trình soạn thảo phương trình “Y=” rồi nhấn ZOOM 9. Bạn sẽ thấy điểm dữ liệu duy nhất không nằm giữa hai đường Y2 và Y3 là điểm <em data-effect=\"italics\">x</em> = 65, <em data-effect=\"italics\">y</em> = 175. Trên màn hình máy tính, điểm này chỉ hơi nằm ngoài hai đường thẳng này một chút. Giá trị ngoại lai chính là sinh viên đạt 65 điểm trong bài thi thứ ba và 175 điểm trong bài thi cuối kỳ; điểm này nằm cách đường phù hợp nhất hơn hai độ lệch chuẩn.</p>\n<p class=\"vn\">Đôi khi một điểm nằm quá sát các đường thẳng dùng để đánh dấu giá trị ngoại lai trên đồ thị đến mức khó nhận biết điểm đó nằm giữa hay nằm ngoài hai đường thẳng. Trên máy tính, việc phóng to đồ thị có thể giúp ích; trên màn hình nhỏ của máy tính cầm tay, việc phóng to vùng đồ thị có thể làm đồ thị rõ hơn. Lưu ý rằng khi đồ thị không cho hình ảnh đủ rõ ràng, bạn có thể dùng các phép so sánh bằng số để xác định giá trị ngoại lai.</p>\n<div class=\"os-figure\" id=\"eip-idp140675136\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp140675136\">\n  <span data-type=\"media\" id=\"id1170917557779\" data-alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-1.webp\" src=\"assets/introductory-statistics-2e/img-12-6-1.vi.webp\" data-media-type=\"image/png\" alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" width=\"974\" height=\"611\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">12.20</span>\n\n\n\n  \n  \n</figcaption></figure></div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>With the TI-83, 83+, 84+ graphing calculators, it is easy to  identify the outliers graphically and visually.  If we were to measure the vertical distance from any data point to the corresponding point on the line of best fit and that distance were equal to 2<em data-effect=\"italics\">s</em> or more, then we would consider the data point to be \"too far\" from the line of best fit. We need to find and graph the lines that are two standard deviations below and above the regression line.  Any points that are outside these two lines are outliers. We will call these lines Y2 and Y3:</p>\n<p>As we did with the equation of the regression line and the correlation coefficient, we will use technology to calculate this standard deviation for us.  Using the <strong>LinRegTTest</strong> with this data, scroll down through the output screens to find <strong><em data-effect=\"italics\">s</em> = 16.412</strong>.</p>\n<p>Line Y2 = –173.5 + 4.83<em data-effect=\"italics\">x</em> –2(16.4) and line Y3 = –173.5 + 4.83<em data-effect=\"italics\">x</em> + 2(16.4)<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>where <em data-effect=\"italics\">ŷ</em> = –173.5 + 4.83<em data-effect=\"italics\">x</em> is the line of best fit. Y2 and Y3 have the same slope as the line of best fit.</p>\n<p>Graph the scatterplot with the best fit line in equation Y1, then enter the two extra lines as Y2 and Y3 in the \"Y=\"equation editor and press ZOOM 9. You will find that the only data point that is not between lines Y2 and Y3 is the point <em data-effect=\"italics\">x</em> = 65, <em data-effect=\"italics\">y</em> = 175. On the calculator screen it is just barely outside these lines. The outlier is the student who had a grade of 65 on the third exam and 175 on the final exam; this point is further than two standard deviations away from the best-fit line.</p>\n<p>Sometimes a point is so close to the lines used to flag outliers on the graph that it is difficult to tell if the point is between or outside the lines.  On a computer, enlarging the graph may help;  on a small calculator screen, zooming in may make the graph clearer.  Note that when the graph does not give a clear enough picture, you can use the numerical comparisons to identify outliers.</p>\n<div class=\"os-figure\" id=\"eip-idp140675136\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp140675136\">\n  <span data-type=\"media\" id=\"id1170917557779\" data-alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-1.webp\" src=\"assets/introductory-statistics-2e/img-12-6-1.webp\" data-media-type=\"image/png\" alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" width=\"974\" height=\"611\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.20</span>\n\n\n\n  \n  \n</figcaption></figure></div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">With the TI-83, 83+, 84+ graphing calculators, it is easy to  identify the outliers graphically and visually.  If we were to measure the vertical distance from any data point to the corresponding point on the line of best fit and that distance were equal to 2<em data-effect=\"italics\">s</em> or more, then we would consider the data point to be \"too far\" from the line of best fit. We need to find and graph the lines that are two standard deviations below and above the regression line.  Any points that are outside these two lines are outliers. We will call these lines Y2 and Y3:</p><p class=\"vn sub-vi\">Với các máy tính đồ thị TI-83, 83+, 84+, ta có thể dễ dàng xác định các giá trị ngoại lai bằng đồ thị và trực quan. Nếu đo khoảng cách theo phương thẳng đứng từ bất kỳ điểm dữ liệu nào đến điểm tương ứng trên đường phù hợp nhất và khoảng cách đó lớn hơn hoặc bằng 2<em data-effect=\"italics\">s</em>, thì ta sẽ xem điểm dữ liệu đó nằm “quá xa” đường phù hợp nhất. Ta cần tìm và vẽ đồ thị của các đường thẳng nằm phía dưới và phía trên đường hồi quy hai độ lệch chuẩn. Mọi điểm nằm ngoài hai đường thẳng này đều là giá trị ngoại lai. Ta sẽ gọi hai đường này là Y2 và Y3:</p>\n<p class=\"eng sub-en\">As we did with the equation of the regression line and the correlation coefficient, we will use technology to calculate this standard deviation for us.  Using the <strong>LinRegTTest</strong> with this data, scroll down through the output screens to find <strong><em data-effect=\"italics\">s</em> = 16.412</strong>.</p><p class=\"vn sub-vi\">Giống như đã làm với phương trình đường hồi quy và hệ số tương quan, ta sẽ sử dụng công cụ công nghệ để tính độ lệch chuẩn này. Khi sử dụng <strong>LinRegTTest</strong> với dữ liệu này, hãy cuộn xuống qua các màn hình kết quả để tìm <strong><em data-effect=\"italics\">s</em> = 16,412</strong>.</p>\n<p class=\"eng sub-en\">Line Y2 = –173.5 + 4.83<em data-effect=\"italics\">x</em> –2(16.4) and line Y3 = –173.5 + 4.83<em data-effect=\"italics\">x</em> + 2(16.4)<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>where <em data-effect=\"italics\">ŷ</em> = –173.5 + 4.83<em data-effect=\"italics\">x</em> is the line of best fit. Y2 and Y3 have the same slope as the line of best fit.</p><p class=\"vn sub-vi\">Đường thẳng Y2 = –173,5 + 4,83<em data-effect=\"italics\">x</em> – 2(16,4) và đường thẳng Y3 = –173,5 + 4,83<em data-effect=\"italics\">x</em> + 2(16,4)<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>trong đó <em data-effect=\"italics\">ŷ</em> = –173,5 + 4,83<em data-effect=\"italics\">x</em> là đường phù hợp nhất. Y2 và Y3 có cùng hệ số góc với đường phù hợp nhất.</p>\n<p class=\"eng sub-en\">Graph the scatterplot with the best fit line in equation Y1, then enter the two extra lines as Y2 and Y3 in the \"Y=\"equation editor and press ZOOM 9. You will find that the only data point that is not between lines Y2 and Y3 is the point <em data-effect=\"italics\">x</em> = 65, <em data-effect=\"italics\">y</em> = 175. On the calculator screen it is just barely outside these lines. The outlier is the student who had a grade of 65 on the third exam and 175 on the final exam; this point is further than two standard deviations away from the best-fit line.</p><p class=\"vn sub-vi\">Vẽ biểu đồ phân tán cùng đường phù hợp nhất ở phương trình Y1, sau đó nhập hai đường thẳng bổ sung dưới dạng Y2 và Y3 vào trình soạn thảo phương trình “Y=” rồi nhấn ZOOM 9. Bạn sẽ thấy điểm dữ liệu duy nhất không nằm giữa hai đường Y2 và Y3 là điểm <em data-effect=\"italics\">x</em> = 65, <em data-effect=\"italics\">y</em> = 175. Trên màn hình máy tính, điểm này chỉ hơi nằm ngoài hai đường thẳng này một chút. Giá trị ngoại lai chính là sinh viên đạt 65 điểm trong bài thi thứ ba và 175 điểm trong bài thi cuối kỳ; điểm này nằm cách đường phù hợp nhất hơn hai độ lệch chuẩn.</p>\n<p class=\"eng sub-en\">Sometimes a point is so close to the lines used to flag outliers on the graph that it is difficult to tell if the point is between or outside the lines.  On a computer, enlarging the graph may help;  on a small calculator screen, zooming in may make the graph clearer.  Note that when the graph does not give a clear enough picture, you can use the numerical comparisons to identify outliers.</p><p class=\"vn sub-vi\">Đôi khi một điểm nằm quá sát các đường thẳng dùng để đánh dấu giá trị ngoại lai trên đồ thị đến mức khó nhận biết điểm đó nằm giữa hay nằm ngoài hai đường thẳng. Trên máy tính, việc phóng to đồ thị có thể giúp ích; trên màn hình nhỏ của máy tính cầm tay, việc phóng to vùng đồ thị có thể làm đồ thị rõ hơn. Lưu ý rằng khi đồ thị không cho hình ảnh đủ rõ ràng, bạn có thể dùng các phép so sánh bằng số để xác định giá trị ngoại lai.</p>\n<div class=\"os-figure\" id=\"eip-idp140675136\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp140675136\">\n  <span data-type=\"media\" id=\"id1170917557779\" data-alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-1.webp\" src=\"assets/introductory-statistics-2e/img-12-6-1.vi.webp\" data-media-type=\"image/png\" alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" width=\"974\" height=\"611\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container eng sub-en\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.20</span>\n\n\n\n  \n  \n</figcaption><figcaption class=\"os-caption-container vn sub-vi\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">12.20</span>\n\n\n\n  \n  \n</figcaption></figure></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "With the TI-83, 83+, 84+ graphing calculators, it is easy to  identify the outliers graphically and visually.  If we were to measure the vertical distance from any data point to the corresponding point on the line of best fit and that distance were equal to 2<em data-effect=\"italics\">s</em> or more, then we would consider the data point to be \"too far\" from the line of best fit. We need to find and graph the lines that are two standard deviations below and above the regression line.  Any points that are outside these two lines are outliers. We will call these lines Y2 and Y3:",
+          "vi": "Với các máy tính đồ thị TI-83, 83+, 84+, ta có thể dễ dàng xác định các giá trị ngoại lai bằng đồ thị và trực quan. Nếu đo khoảng cách theo phương thẳng đứng từ bất kỳ điểm dữ liệu nào đến điểm tương ứng trên đường phù hợp nhất và khoảng cách đó lớn hơn hoặc bằng 2<em data-effect=\"italics\">s</em>, thì ta sẽ xem điểm dữ liệu đó nằm “quá xa” đường phù hợp nhất. Ta cần tìm và vẽ đồ thị của các đường thẳng nằm phía dưới và phía trên đường hồi quy hai độ lệch chuẩn. Mọi điểm nằm ngoài hai đường thẳng này đều là giá trị ngoại lai. Ta sẽ gọi hai đường này là Y2 và Y3:",
+          "enClean": "With the TI-83, 83+, 84+ graphing calculators, it is easy to identify the outliers graphically and visually. If we were to measure the vertical distance from any data point to the corresponding point on the line of best fit and that distance were equal to 2s or more, then we would consider the data point to be \"too far\" from the line of best fit. We need to find and graph the lines that are two standard deviations below and above the regression line. Any points that are outside these two lines are outliers. We will call these lines Y2 and Y3:",
+          "viClean": "Với các máy tính đồ thị TI-83, 83+, 84+, ta có thể dễ dàng xác định các giá trị ngoại lai bằng đồ thị và trực quan. Nếu đo khoảng cách theo phương thẳng đứng từ bất kỳ điểm dữ liệu nào đến điểm tương ứng trên đường phù hợp nhất và khoảng cách đó lớn hơn hoặc bằng 2s, thì ta sẽ xem điểm dữ liệu đó nằm “quá xa” đường phù hợp nhất. Ta cần tìm và vẽ đồ thị của các đường thẳng nằm phía dưới và phía trên đường hồi quy hai độ lệch chuẩn. Mọi điểm nằm ngoài hai đường thẳng này đều là giá trị ngoại lai. Ta sẽ gọi hai đường này là Y2 và Y3:"
+        },
+        {
+          "en": "As we did with the equation of the regression line and the correlation coefficient, we will use technology to calculate this standard deviation for us.  Using the <strong>LinRegTTest</strong> with this data, scroll down through the output screens to find <strong><em data-effect=\"italics\">s</em> = 16.412</strong>.",
+          "vi": "Giống như đã làm với phương trình đường hồi quy và hệ số tương quan, ta sẽ sử dụng công cụ công nghệ để tính độ lệch chuẩn này. Khi sử dụng <strong>LinRegTTest</strong> với dữ liệu này, hãy cuộn xuống qua các màn hình kết quả để tìm <strong><em data-effect=\"italics\">s</em> = 16,412</strong>.",
+          "enClean": "As we did with the equation of the regression line and the correlation coefficient, we will use technology to calculate this standard deviation for us. Using the LinRegTTest with this data, scroll down through the output screens to find s = 16.412.",
+          "viClean": "Giống như đã làm với phương trình đường hồi quy và hệ số tương quan, ta sẽ sử dụng công cụ công nghệ để tính độ lệch chuẩn này. Khi sử dụng LinRegTTest với dữ liệu này, hãy cuộn xuống qua các màn hình kết quả để tìm s = 16,412."
+        },
+        {
+          "en": "Line Y2 = –173.5 + 4.83<em data-effect=\"italics\">x</em> –2(16.4) and line Y3 = –173.5 + 4.83<em data-effect=\"italics\">x</em> + 2(16.4)<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>where <em data-effect=\"italics\">ŷ</em> = –173.5 + 4.83<em data-effect=\"italics\">x</em> is the line of best fit. Y2 and Y3 have the same slope as the line of best fit.",
+          "vi": "Đường thẳng Y2 = –173,5 + 4,83<em data-effect=\"italics\">x</em> – 2(16,4) và đường thẳng Y3 = –173,5 + 4,83<em data-effect=\"italics\">x</em> + 2(16,4)<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>trong đó <em data-effect=\"italics\">ŷ</em> = –173,5 + 4,83<em data-effect=\"italics\">x</em> là đường phù hợp nhất. Y2 và Y3 có cùng hệ số góc với đường phù hợp nhất.",
+          "enClean": "Line Y2 = –173.5 + 4.83x –2(16.4) and line Y3 = –173.5 + 4.83x + 2(16.4)where ŷ = –173.5 + 4.83x is the line of best fit. Y2 and Y3 have the same slope as the line of best fit.",
+          "viClean": "Đường thẳng Y2 = –173,5 + 4,83x – 2(16,4) và đường thẳng Y3 = –173,5 + 4,83x + 2(16,4)trong đó ŷ = –173,5 + 4,83x là đường phù hợp nhất. Y2 và Y3 có cùng hệ số góc với đường phù hợp nhất."
+        },
+        {
+          "en": "Graph the scatterplot with the best fit line in equation Y1, then enter the two extra lines as Y2 and Y3 in the \"Y=\"equation editor and press ZOOM 9. You will find that the only data point that is not between lines Y2 and Y3 is the point <em data-effect=\"italics\">x</em> = 65, <em data-effect=\"italics\">y</em> = 175. On the calculator screen it is just barely outside these lines. The outlier is the student who had a grade of 65 on the third exam and 175 on the final exam; this point is further than two standard deviations away from the best-fit line.",
+          "vi": "Vẽ biểu đồ phân tán cùng đường phù hợp nhất ở phương trình Y1, sau đó nhập hai đường thẳng bổ sung dưới dạng Y2 và Y3 vào trình soạn thảo phương trình “Y=” rồi nhấn ZOOM 9. Bạn sẽ thấy điểm dữ liệu duy nhất không nằm giữa hai đường Y2 và Y3 là điểm <em data-effect=\"italics\">x</em> = 65, <em data-effect=\"italics\">y</em> = 175. Trên màn hình máy tính, điểm này chỉ hơi nằm ngoài hai đường thẳng này một chút. Giá trị ngoại lai chính là sinh viên đạt 65 điểm trong bài thi thứ ba và 175 điểm trong bài thi cuối kỳ; điểm này nằm cách đường phù hợp nhất hơn hai độ lệch chuẩn.",
+          "enClean": "Graph the scatterplot with the best fit line in equation Y1, then enter the two extra lines as Y2 and Y3 in the \"Y=\"equation editor and press ZOOM 9. You will find that the only data point that is not between lines Y2 and Y3 is the point x = 65, y = 175. On the calculator screen it is just barely outside these lines. The outlier is the student who had a grade of 65 on the third exam and 175 on the final exam; this point is further than two standard deviations away from the best-fit line.",
+          "viClean": "Vẽ biểu đồ phân tán cùng đường phù hợp nhất ở phương trình Y1, sau đó nhập hai đường thẳng bổ sung dưới dạng Y2 và Y3 vào trình soạn thảo phương trình “Y=” rồi nhấn ZOOM 9. Bạn sẽ thấy điểm dữ liệu duy nhất không nằm giữa hai đường Y2 và Y3 là điểm x = 65, y = 175. Trên màn hình máy tính, điểm này chỉ hơi nằm ngoài hai đường thẳng này một chút. Giá trị ngoại lai chính là sinh viên đạt 65 điểm trong bài thi thứ ba và 175 điểm trong bài thi cuối kỳ; điểm này nằm cách đường phù hợp nhất hơn hai độ lệch chuẩn."
+        },
+        {
+          "en": "Sometimes a point is so close to the lines used to flag outliers on the graph that it is difficult to tell if the point is between or outside the lines.  On a computer, enlarging the graph may help;  on a small calculator screen, zooming in may make the graph clearer.  Note that when the graph does not give a clear enough picture, you can use the numerical comparisons to identify outliers.",
+          "vi": "Đôi khi một điểm nằm quá sát các đường thẳng dùng để đánh dấu giá trị ngoại lai trên đồ thị đến mức khó nhận biết điểm đó nằm giữa hay nằm ngoài hai đường thẳng. Trên máy tính, việc phóng to đồ thị có thể giúp ích; trên màn hình nhỏ của máy tính cầm tay, việc phóng to vùng đồ thị có thể làm đồ thị rõ hơn. Lưu ý rằng khi đồ thị không cho hình ảnh đủ rõ ràng, bạn có thể dùng các phép so sánh bằng số để xác định giá trị ngoại lai.",
+          "enClean": "Sometimes a point is so close to the lines used to flag outliers on the graph that it is difficult to tell if the point is between or outside the lines. On a computer, enlarging the graph may help; on a small calculator screen, zooming in may make the graph clearer. Note that when the graph does not give a clear enough picture, you can use the numerical comparisons to identify outliers.",
+          "viClean": "Đôi khi một điểm nằm quá sát các đường thẳng dùng để đánh dấu giá trị ngoại lai trên đồ thị đến mức khó nhận biết điểm đó nằm giữa hay nằm ngoài hai đường thẳng. Trên máy tính, việc phóng to đồ thị có thể giúp ích; trên màn hình nhỏ của máy tính cầm tay, việc phóng to vùng đồ thị có thể làm đồ thị rõ hơn. Lưu ý rằng khi đồ thị không cho hình ảnh đủ rõ ràng, bạn có thể dùng các phép so sánh bằng số để xác định giá trị ngoại lai."
+        },
+        {
+          "en": "<div class=\"os-figure\" id=\"eip-idp140675136\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp140675136\">\n  <span data-type=\"media\" id=\"id1170917557779\" data-alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-1.webp\" src=\"assets/introductory-statistics-2e/img-12-6-1.webp\" data-media-type=\"image/png\" alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" width=\"974\" height=\"611\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.20</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+          "vi": "<div class=\"os-figure\" id=\"eip-idp140675136\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp140675136\">\n  <span data-type=\"media\" id=\"id1170917557779\" data-alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-1.webp\" src=\"assets/introductory-statistics-2e/img-12-6-1.vi.webp\" data-media-type=\"image/png\" alt=\"The scatter plot of exam scores with a line of best fit.Two yellow dashed lines run parallel to the line of best fit. The dashed lines run above and below the best fit line at equal distances. One data point falls outside the boundary created by the dashed lines—it is an outlier.\" width=\"974\" height=\"611\" loading=\"lazy\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">12.20</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+          "enClean": "Figure 12.20",
+          "viClean": "Hình 12.20"
+        }
+      ]
+    },
+    {
+      "id": "fs-idp112103840",
+      "type": "callout",
+      "titleVi": "Thử làm 12.12",
+      "titleEn": "Try It 12.12",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-365\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-801\"><div class=\"os-problem-container\"> <p id=\"eip-145-vn\" class=\"vn\">Hãy xác định giá trị ngoại lai tiềm năng trong biểu đồ phân tán. Độ lệch chuẩn của các phần dư hoặc sai số xấp xỉ 8,6.</p> <div class=\"os-figure\" id=\"fs-idp117757200\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idp117757200\"><span data-type=\"media\" id=\"eip-idp189014800\" data-alt=\"Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" data-display=\"block\"> <button type=\"button\" aria-label=\"Click to enlarge image of Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-2.webp\" src=\"assets/introductory-statistics-2e/img-12-6-2.vi.webp\" data-media-type=\"image/png\" alt=\"Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" width=\"954\" height=\"636\" loading=\"lazy\"></button> </span> <figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.21</span></figcaption></figure></div></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-365\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-801\"><div class=\"os-problem-container\"> <p id=\"eip-145\" class=\"eng\">Identify the potential outlier in the scatter plot. The standard deviation of the residuals or errors is approximately 8.6.</p> <div class=\"os-figure\" id=\"fs-idp117757200\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idp117757200\"><span data-type=\"media\" id=\"eip-idp189014800\" data-alt=\"Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" data-display=\"block\"> <button type=\"button\" aria-label=\"Click to enlarge image of Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-2.webp\" src=\"assets/introductory-statistics-2e/img-12-6-2.webp\" data-media-type=\"image/png\" alt=\"Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" width=\"954\" height=\"636\" loading=\"lazy\"></button> </span> <figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.21</span> </figcaption></figure></div></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-365\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"eip-801\"><div class=\"os-problem-container\"> <p id=\"eip-145\" class=\"eng sub-en\">Identify the potential outlier in the scatter plot. The standard deviation of the residuals or errors is approximately 8.6.</p><p id=\"eip-145-vn\" class=\"vn sub-vi\">Hãy xác định giá trị ngoại lai tiềm năng trong biểu đồ phân tán. Độ lệch chuẩn của các phần dư hoặc sai số xấp xỉ 8,6.</p> <div class=\"os-figure\" id=\"fs-idp117757200\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fs-idp117757200\"><span data-type=\"media\" id=\"eip-idp189014800\" data-alt=\"Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" data-display=\"block\"> <button type=\"button\" aria-label=\"Click to enlarge image of Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-12-6-2.webp\" src=\"assets/introductory-statistics-2e/img-12-6-2.vi.webp\" data-media-type=\"image/png\" alt=\"Gráfico de dispersión con una línea de regresión lineal y un punto atípico.\" width=\"954\" height=\"636\" loading=\"lazy\"></button> </span> <figcaption class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.21</span> </figcaption><figcaption class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.21</span></figcaption></figure></div></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "Identify the potential outlier in the scatter plot. The standard deviation of the residuals or errors is approximately 8.6.",
+          "vi": "Hãy xác định giá trị ngoại lai tiềm năng trong biểu đồ phân tán. Độ lệch chuẩn của các phần dư hoặc sai số xấp xỉ 8,6.",
+          "enClean": "Identify the potential outlier in the scatter plot. The standard deviation of the residuals or errors is approximately 8.6.",
+          "viClean": "Hãy xác định giá trị ngoại lai tiềm năng trong biểu đồ phân tán. Độ lệch chuẩn của các phần dư hoặc sai số xấp xỉ 8,6."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Numerical Identification of Outliers",
+      "vi": "Xác định giá trị ngoại lai bằng phương pháp số",
+      "enClean": "Numerical Identification of Outliers",
+      "viClean": "Xác định giá trị ngoại lai bằng phương pháp số"
+    },
+    {
+      "id": "element-1763",
+      "type": "paragraph",
+      "en": "In <a href=\"#element-4662\" class=\"autogenerated-content\" aria-label=\"View Table 12.6\">Table 12.6</a>, the first two columns are the third-exam and final-exam data. The third column shows the predicted <em data-effect=\"italics\">ŷ</em> values calculated from the line of best fit: <em data-effect=\"italics\">ŷ</em> = –173.5 + 4.83<em data-effect=\"italics\">x</em>. The residuals, or errors, have been calculated in the fourth column of the table: observed <em data-effect=\"italics\">y</em> value−predicted y value = <em data-effect=\"italics\">y</em> − <em data-effect=\"italics\">ŷ</em>.",
+      "vi": "Trong <a href=\"#element-4662\" class=\"autogenerated-content\" aria-label=\"View Table 12.6\">Bảng 12.6</a>, hai cột đầu tiên là dữ liệu điểm bài thi thứ ba và điểm thi cuối kỳ. Cột thứ ba trình bày các giá trị <em data-effect=\"italics\">ŷ</em> dự đoán được tính từ đường phù hợp nhất: <em data-effect=\"italics\">ŷ</em> = –173,5 + 4,83<em data-effect=\"italics\">x</em>. Các phần dư, hay sai số, được tính trong cột thứ tư của bảng: giá trị <em data-effect=\"italics\">y</em> quan sát được − giá trị y dự đoán = <em data-effect=\"italics\">y</em> − <em data-effect=\"italics\">ŷ</em>.",
+      "enClean": "In Table 12.6, the first two columns are the third-exam and final-exam data. The third column shows the predicted ŷ values calculated from the line of best fit: ŷ = –173.5 + 4.83x. The residuals, or errors, have been calculated in the fourth column of the table: observed y value−predicted y value = y − ŷ.",
+      "viClean": "Trong Bảng 12.6, hai cột đầu tiên là dữ liệu điểm bài thi thứ ba và điểm thi cuối kỳ. Cột thứ ba trình bày các giá trị ŷ dự đoán được tính từ đường phù hợp nhất: ŷ = –173,5 + 4,83x. Các phần dư, hay sai số, được tính trong cột thứ tư của bảng: giá trị y quan sát được − giá trị y dự đoán = y − ŷ."
+    },
+    {
+      "id": "element-973",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">s</em> is the standard deviation of all the <em data-effect=\"italics\">y</em> − <em data-effect=\"italics\">ŷ</em> = <em data-effect=\"italics\">ε</em> values where <em data-effect=\"italics\">n</em> = the total number of data points. If each residual is calculated and squared, and the results are added, we get the SSE. The standard deviation of the residuals is calculated from the SSE as:",
+      "vi": "<em data-effect=\"italics\">s</em> là độ lệch chuẩn của tất cả các giá trị <em data-effect=\"italics\">y</em> − <em data-effect=\"italics\">ŷ</em> = <em data-effect=\"italics\">ε</em>, trong đó <em data-effect=\"italics\">n</em> = tổng số điểm dữ liệu. Nếu tính bình phương từng phần dư rồi cộng các kết quả lại, ta được SSE. Độ lệch chuẩn của các phần dư được tính từ SSE như sau:",
+      "enClean": "s is the standard deviation of all the y − ŷ = ε values where n = the total number of data points. If each residual is calculated and squared, and the results are added, we get the SSE. The standard deviation of the residuals is calculated from the SSE as:",
+      "viClean": "s là độ lệch chuẩn của tất cả các giá trị y − ŷ = ε, trong đó n = tổng số điểm dữ liệu. Nếu tính bình phương từng phần dư rồi cộng các kết quả lại, ta được SSE. Độ lệch chuẩn của các phần dư được tính từ SSE như sau:"
+    },
+    {
+      "id": "fs-idm68726848",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp95645280-vn\" class=\"vn\">Ta chia cho (<em data-effect=\"italics\">n</em> – 2) vì mô hình hồi quy có hai giá trị ước lượng.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp95645280\" class=\"eng\">We divide by (<em data-effect=\"italics\">n</em> – 2) because the regression model involves two estimates.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp95645280\" class=\"eng sub-en\">We divide by (<em data-effect=\"italics\">n</em> – 2) because the regression model involves two estimates.</p><p id=\"fs-idp95645280-vn\" class=\"vn sub-vi\">Ta chia cho (<em data-effect=\"italics\">n</em> – 2) vì mô hình hồi quy có hai giá trị ước lượng.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "We divide by (<em data-effect=\"italics\">n</em> – 2) because the regression model involves two estimates.",
+          "vi": "Ta chia cho (<em data-effect=\"italics\">n</em> – 2) vì mô hình hồi quy có hai giá trị ước lượng.",
+          "enClean": "We divide by (n – 2) because the regression model involves two estimates.",
+          "viClean": "Ta chia cho (n – 2) vì mô hình hồi quy có hai giá trị ước lượng."
+        }
+      ]
+    },
+    {
+      "id": "element-42",
+      "type": "paragraph",
+      "en": "Rather than calculate the value of <em data-effect=\"italics\">s</em> ourselves, we can find <em data-effect=\"italics\">s</em> using the computer or calculator. For this example, the calculator function LinRegTTest found <em data-effect=\"italics\">s</em> = 16.4 as the standard deviation of the residuals <span data-type=\"list\" data-list-type=\"labeled-item\" id=\"set-list2\" data-display=\"inline\"><span data-type=\"item\">35<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–17<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">16<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–6<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–19<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">9<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">3<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–1<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–10<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–9<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–1</span>\n</span>.",
+      "vi": "Thay vì tự tính giá trị <em data-effect=\"italics\">s</em>, ta có thể tìm <em data-effect=\"italics\">s</em> bằng máy tính hoặc máy tính cầm tay. Trong ví dụ này, chức năng LinRegTTest của máy tính đã cho kết quả <em data-effect=\"italics\">s</em> = 16,4 là độ lệch chuẩn của các phần dư <span data-type=\"list\" data-list-type=\"labeled-item\" id=\"set-list2\" data-display=\"inline\"><span data-type=\"item\">35<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–17<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">16<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–6<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–19<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">9<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">3<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–1<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–10<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–9<span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">–1</span>\n</span>.",
+      "enClean": "Rather than calculate the value of s ourselves, we can find s using the computer or calculator. For this example, the calculator function LinRegTTest found s = 16.4 as the standard deviation of the residuals 35; –17; 16; –6; –19; 9; 3; –1; –10; –9; –1 .",
+      "viClean": "Thay vì tự tính giá trị s, ta có thể tìm s bằng máy tính hoặc máy tính cầm tay. Trong ví dụ này, chức năng LinRegTTest của máy tính đã cho kết quả s = 16,4 là độ lệch chuẩn của các phần dư 35; –17; 16; –6; –19; 9; 3; –1; –10; –9; –1 ."
+    },
+    {
+      "id": "element-4662",
+      "type": "table",
+      "number": "12.6",
+      "numberVi": "Bảng 12.6",
+      "numberEn": "Table 12.6",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"element-4662\" data-summary=\"The table contains 4 columns and 11 rows of calculation. The first two columns contain the x and y data values. The third column contains the values predicted by the regression line. The fourth column contains the errors or residuals, calculated as the observed y value minus the predicted value.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">Y</em></th> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">ŷ</em></th> <th scope=\"col\" class=\"vn\"><em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em></th> </tr> </thead><tbody> <tr> <td class=\"vn\">65</td> <td class=\"vn\">175</td> <td class=\"vn\">140</td> <td class=\"vn\">175 – 140 = 35</td> </tr> <tr> <td class=\"vn\">67</td> <td class=\"vn\">133</td> <td class=\"vn\">150</td> <td class=\"vn\">133 – 150= –17</td> </tr> <tr> <td class=\"vn\">71</td> <td class=\"vn\">185</td> <td class=\"vn\">169</td> <td class=\"vn\">185 – 169 = 16</td> </tr> <tr> <td class=\"vn\">71</td> <td class=\"vn\">163</td> <td class=\"vn\">169</td> <td class=\"vn\">163 – 169 = –6</td> </tr> <tr> <td class=\"vn\">66</td> <td class=\"vn\">126</td> <td class=\"vn\">145</td> <td class=\"vn\">126 – 145 = –19</td> </tr> <tr> <td class=\"vn\">75</td> <td class=\"vn\">198</td> <td class=\"vn\">189</td> <td class=\"vn\">198 – 189 = 9</td> </tr> <tr> <td class=\"vn\">67</td> <td class=\"vn\">153</td> <td class=\"vn\">150</td> <td class=\"vn\">153 – 150 = 3</td> </tr> <tr> <td class=\"vn\">70</td> <td class=\"vn\">163</td> <td class=\"vn\">164</td> <td class=\"vn\">163 – 164 = –1</td> </tr> <tr> <td class=\"vn\">71</td> <td class=\"vn\">159</td> <td class=\"vn\">169</td> <td class=\"vn\">159 – 169 = –10</td> </tr> <tr> <td class=\"vn\">69</td> <td class=\"vn\">151</td> <td class=\"vn\">160</td> <td class=\"vn\">151 – 160 = –9</td> </tr> <tr> <td class=\"vn\">69</td> <td class=\"vn\">159</td> <td class=\"vn\">160</td> <td class=\"vn\">159 – 160 = –1</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-4662\" data-summary=\"The table contains 4 columns and 11 rows of calculation. The first two columns contain the x and y data values. The third column contains the values predicted by the regression line. The fourth column contains the errors or residuals, calculated as the observed y value minus the predicted value.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">x</em></th> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">y</em></th> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">ŷ</em></th> <th scope=\"col\" class=\"eng\"><em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em></th> </tr> </thead><tbody> <tr> <td class=\"eng\">65</td> <td class=\"eng\">175</td> <td class=\"eng\">140</td> <td class=\"eng\">175 – 140 = 35</td> </tr> <tr> <td class=\"eng\">67</td> <td class=\"eng\">133</td> <td class=\"eng\">150</td> <td class=\"eng\">133 – 150= –17</td> </tr> <tr> <td class=\"eng\">71</td> <td class=\"eng\">185</td> <td class=\"eng\">169</td> <td class=\"eng\">185 – 169 = 16</td> </tr> <tr> <td class=\"eng\">71</td> <td class=\"eng\">163</td> <td class=\"eng\">169</td> <td class=\"eng\">163 – 169 = –6</td> </tr> <tr> <td class=\"eng\">66</td> <td class=\"eng\">126</td> <td class=\"eng\">145</td> <td class=\"eng\">126 – 145 = –19</td> </tr> <tr> <td class=\"eng\">75</td> <td class=\"eng\">198</td> <td class=\"eng\">189</td> <td class=\"eng\">198 – 189 = 9</td> </tr> <tr> <td class=\"eng\">67</td> <td class=\"eng\">153</td> <td class=\"eng\">150</td> <td class=\"eng\">153 – 150 = 3</td> </tr> <tr> <td class=\"eng\">70</td> <td class=\"eng\">163</td> <td class=\"eng\">164</td> <td class=\"eng\">163 – 164 = –1</td> </tr> <tr> <td class=\"eng\">71</td> <td class=\"eng\">159</td> <td class=\"eng\">169</td> <td class=\"eng\">159 – 169 = –10</td> </tr> <tr> <td class=\"eng\">69</td> <td class=\"eng\">151</td> <td class=\"eng\">160</td> <td class=\"eng\">151 – 160 = –9</td> </tr> <tr> <td class=\"eng\">69</td> <td class=\"eng\">159</td> <td class=\"eng\">160</td> <td class=\"eng\">159 – 160 = –1</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-4662\" data-summary=\"The table contains 4 columns and 11 rows of calculation. The first two columns contain the x and y data values. The third column contains the values predicted by the regression line. The fourth column contains the errors or residuals, calculated as the observed y value minus the predicted value.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">x</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">Y</em></div><div class=\"th-en\"><em data-effect=\"italics\">y</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">ŷ</em></div><div class=\"th-en\"><em data-effect=\"italics\">ŷ</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em></div><div class=\"th-en\"><em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">65</div><div class=\"cell-en\">65</div></td> <td><div class=\"cell-vi\">175</div><div class=\"cell-en\">175</div></td> <td><div class=\"cell-vi\">140</div><div class=\"cell-en\">140</div></td> <td><div class=\"cell-vi\">175 – 140 = 35</div><div class=\"cell-en\">175 – 140 = 35</div></td> </tr> <tr> <td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td> <td><div class=\"cell-vi\">133</div><div class=\"cell-en\">133</div></td> <td><div class=\"cell-vi\">150</div><div class=\"cell-en\">150</div></td> <td><div class=\"cell-vi\">133 – 150= –17</div><div class=\"cell-en\">133 – 150= –17</div></td> </tr> <tr> <td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td> <td><div class=\"cell-vi\">185</div><div class=\"cell-en\">185</div></td> <td><div class=\"cell-vi\">169</div><div class=\"cell-en\">169</div></td> <td><div class=\"cell-vi\">185 – 169 = 16</div><div class=\"cell-en\">185 – 169 = 16</div></td> </tr> <tr> <td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td> <td><div class=\"cell-vi\">163</div><div class=\"cell-en\">163</div></td> <td><div class=\"cell-vi\">169</div><div class=\"cell-en\">169</div></td> <td><div class=\"cell-vi\">163 – 169 = –6</div><div class=\"cell-en\">163 – 169 = –6</div></td> </tr> <tr> <td><div class=\"cell-vi\">66</div><div class=\"cell-en\">66</div></td> <td><div class=\"cell-vi\">126</div><div class=\"cell-en\">126</div></td> <td><div class=\"cell-vi\">145</div><div class=\"cell-en\">145</div></td> <td><div class=\"cell-vi\">126 – 145 = –19</div><div class=\"cell-en\">126 – 145 = –19</div></td> </tr> <tr> <td><div class=\"cell-vi\">75</div><div class=\"cell-en\">75</div></td> <td><div class=\"cell-vi\">198</div><div class=\"cell-en\">198</div></td> <td><div class=\"cell-vi\">189</div><div class=\"cell-en\">189</div></td> <td><div class=\"cell-vi\">198 – 189 = 9</div><div class=\"cell-en\">198 – 189 = 9</div></td> </tr> <tr> <td><div class=\"cell-vi\">67</div><div class=\"cell-en\">67</div></td> <td><div class=\"cell-vi\">153</div><div class=\"cell-en\">153</div></td> <td><div class=\"cell-vi\">150</div><div class=\"cell-en\">150</div></td> <td><div class=\"cell-vi\">153 – 150 = 3</div><div class=\"cell-en\">153 – 150 = 3</div></td> </tr> <tr> <td><div class=\"cell-vi\">70</div><div class=\"cell-en\">70</div></td> <td><div class=\"cell-vi\">163</div><div class=\"cell-en\">163</div></td> <td><div class=\"cell-vi\">164</div><div class=\"cell-en\">164</div></td> <td><div class=\"cell-vi\">163 – 164 = –1</div><div class=\"cell-en\">163 – 164 = –1</div></td> </tr> <tr> <td><div class=\"cell-vi\">71</div><div class=\"cell-en\">71</div></td> <td><div class=\"cell-vi\">159</div><div class=\"cell-en\">159</div></td> <td><div class=\"cell-vi\">169</div><div class=\"cell-en\">169</div></td> <td><div class=\"cell-vi\">159 – 169 = –10</div><div class=\"cell-en\">159 – 169 = –10</div></td> </tr> <tr> <td><div class=\"cell-vi\">69</div><div class=\"cell-en\">69</div></td> <td><div class=\"cell-vi\">151</div><div class=\"cell-en\">151</div></td> <td><div class=\"cell-vi\">160</div><div class=\"cell-en\">160</div></td> <td><div class=\"cell-vi\">151 – 160 = –9</div><div class=\"cell-en\">151 – 160 = –9</div></td> </tr> <tr> <td><div class=\"cell-vi\">69</div><div class=\"cell-en\">69</div></td> <td><div class=\"cell-vi\">159</div><div class=\"cell-en\">159</div></td> <td><div class=\"cell-vi\">160</div><div class=\"cell-en\">160</div></td> <td><div class=\"cell-vi\">159 – 160 = –1</div><div class=\"cell-en\">159 – 160 = –1</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "x",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">x</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "y",
+          "vi": "Y",
+          "enHtml": "<em data-effect=\"italics\">y</em>",
+          "viHtml": "<em data-effect=\"italics\">Y</em>"
+        },
+        {
+          "en": "ŷ",
+          "vi": "ŷ",
+          "enHtml": "<em data-effect=\"italics\">ŷ</em>",
+          "viHtml": "<em data-effect=\"italics\">ŷ</em>"
+        },
+        {
+          "en": "y – ŷ",
+          "vi": "y – ŷ",
+          "enHtml": "<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>",
+          "viHtml": "<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "65",
+            "vi": "65",
+            "enHtml": "65",
+            "viHtml": "65"
+          },
+          {
+            "en": "175",
+            "vi": "175",
+            "enHtml": "175",
+            "viHtml": "175"
+          },
+          {
+            "en": "140",
+            "vi": "140",
+            "enHtml": "140",
+            "viHtml": "140"
+          },
+          {
+            "en": "175 – 140 = 35",
+            "vi": "175 – 140 = 35",
+            "enHtml": "175 – 140 = 35",
+            "viHtml": "175 – 140 = 35"
+          }
+        ],
+        [
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "133",
+            "vi": "133",
+            "enHtml": "133",
+            "viHtml": "133"
+          },
+          {
+            "en": "150",
+            "vi": "150",
+            "enHtml": "150",
+            "viHtml": "150"
+          },
+          {
+            "en": "133 – 150= –17",
+            "vi": "133 – 150= –17",
+            "enHtml": "133 – 150= –17",
+            "viHtml": "133 – 150= –17"
+          }
+        ],
+        [
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "185",
+            "vi": "185",
+            "enHtml": "185",
+            "viHtml": "185"
+          },
+          {
+            "en": "169",
+            "vi": "169",
+            "enHtml": "169",
+            "viHtml": "169"
+          },
+          {
+            "en": "185 – 169 = 16",
+            "vi": "185 – 169 = 16",
+            "enHtml": "185 – 169 = 16",
+            "viHtml": "185 – 169 = 16"
+          }
+        ],
+        [
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "163",
+            "vi": "163",
+            "enHtml": "163",
+            "viHtml": "163"
+          },
+          {
+            "en": "169",
+            "vi": "169",
+            "enHtml": "169",
+            "viHtml": "169"
+          },
+          {
+            "en": "163 – 169 = –6",
+            "vi": "163 – 169 = –6",
+            "enHtml": "163 – 169 = –6",
+            "viHtml": "163 – 169 = –6"
+          }
+        ],
+        [
+          {
+            "en": "66",
+            "vi": "66",
+            "enHtml": "66",
+            "viHtml": "66"
+          },
+          {
+            "en": "126",
+            "vi": "126",
+            "enHtml": "126",
+            "viHtml": "126"
+          },
+          {
+            "en": "145",
+            "vi": "145",
+            "enHtml": "145",
+            "viHtml": "145"
+          },
+          {
+            "en": "126 – 145 = –19",
+            "vi": "126 – 145 = –19",
+            "enHtml": "126 – 145 = –19",
+            "viHtml": "126 – 145 = –19"
+          }
+        ],
+        [
+          {
+            "en": "75",
+            "vi": "75",
+            "enHtml": "75",
+            "viHtml": "75"
+          },
+          {
+            "en": "198",
+            "vi": "198",
+            "enHtml": "198",
+            "viHtml": "198"
+          },
+          {
+            "en": "189",
+            "vi": "189",
+            "enHtml": "189",
+            "viHtml": "189"
+          },
+          {
+            "en": "198 – 189 = 9",
+            "vi": "198 – 189 = 9",
+            "enHtml": "198 – 189 = 9",
+            "viHtml": "198 – 189 = 9"
+          }
+        ],
+        [
+          {
+            "en": "67",
+            "vi": "67",
+            "enHtml": "67",
+            "viHtml": "67"
+          },
+          {
+            "en": "153",
+            "vi": "153",
+            "enHtml": "153",
+            "viHtml": "153"
+          },
+          {
+            "en": "150",
+            "vi": "150",
+            "enHtml": "150",
+            "viHtml": "150"
+          },
+          {
+            "en": "153 – 150 = 3",
+            "vi": "153 – 150 = 3",
+            "enHtml": "153 – 150 = 3",
+            "viHtml": "153 – 150 = 3"
+          }
+        ],
+        [
+          {
+            "en": "70",
+            "vi": "70",
+            "enHtml": "70",
+            "viHtml": "70"
+          },
+          {
+            "en": "163",
+            "vi": "163",
+            "enHtml": "163",
+            "viHtml": "163"
+          },
+          {
+            "en": "164",
+            "vi": "164",
+            "enHtml": "164",
+            "viHtml": "164"
+          },
+          {
+            "en": "163 – 164 = –1",
+            "vi": "163 – 164 = –1",
+            "enHtml": "163 – 164 = –1",
+            "viHtml": "163 – 164 = –1"
+          }
+        ],
+        [
+          {
+            "en": "71",
+            "vi": "71",
+            "enHtml": "71",
+            "viHtml": "71"
+          },
+          {
+            "en": "159",
+            "vi": "159",
+            "enHtml": "159",
+            "viHtml": "159"
+          },
+          {
+            "en": "169",
+            "vi": "169",
+            "enHtml": "169",
+            "viHtml": "169"
+          },
+          {
+            "en": "159 – 169 = –10",
+            "vi": "159 – 169 = –10",
+            "enHtml": "159 – 169 = –10",
+            "viHtml": "159 – 169 = –10"
+          }
+        ],
+        [
+          {
+            "en": "69",
+            "vi": "69",
+            "enHtml": "69",
+            "viHtml": "69"
+          },
+          {
+            "en": "151",
+            "vi": "151",
+            "enHtml": "151",
+            "viHtml": "151"
+          },
+          {
+            "en": "160",
+            "vi": "160",
+            "enHtml": "160",
+            "viHtml": "160"
+          },
+          {
+            "en": "151 – 160 = –9",
+            "vi": "151 – 160 = –9",
+            "enHtml": "151 – 160 = –9",
+            "viHtml": "151 – 160 = –9"
+          }
+        ],
+        [
+          {
+            "en": "69",
+            "vi": "69",
+            "enHtml": "69",
+            "viHtml": "69"
+          },
+          {
+            "en": "159",
+            "vi": "159",
+            "enHtml": "159",
+            "viHtml": "159"
+          },
+          {
+            "en": "160",
+            "vi": "160",
+            "enHtml": "160",
+            "viHtml": "160"
+          },
+          {
+            "en": "159 – 160 = –1",
+            "vi": "159 – 160 = –1",
+            "enHtml": "159 – 160 = –1",
+            "viHtml": "159 – 160 = –1"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "element-508",
+      "type": "paragraph",
+      "en": "We are looking for all data points for which the residual is greater than 2<em data-effect=\"italics\">s</em> = 2(16.4) = 32.8 or less than –32.8. Compare these values to the residuals in column four of the table. The only such data point is the student who had a grade of 65 on the third exam and 175 on the final exam; the residual for this student is 35.",
+      "vi": "Ta cần tìm tất cả các điểm dữ liệu có phần dư lớn hơn 2<em data-effect=\"italics\">s</em> = 2(16,4) = 32,8 hoặc nhỏ hơn –32,8. Hãy so sánh các giá trị này với các phần dư trong cột thứ tư của bảng. Điểm dữ liệu duy nhất thỏa mãn điều kiện này là của sinh viên đạt 65 điểm trong bài thi thứ ba và 175 điểm trong bài thi cuối kỳ; phần dư của sinh viên này là 35.",
+      "enClean": "We are looking for all data points for which the residual is greater than 2s = 2(16.4) = 32.8 or less than –32.8. Compare these values to the residuals in column four of the table. The only such data point is the student who had a grade of 65 on the third exam and 175 on the final exam; the residual for this student is 35.",
+      "viClean": "Ta cần tìm tất cả các điểm dữ liệu có phần dư lớn hơn 2s = 2(16,4) = 32,8 hoặc nhỏ hơn –32,8. Hãy so sánh các giá trị này với các phần dư trong cột thứ tư của bảng. Điểm dữ liệu duy nhất thỏa mãn điều kiện này là của sinh viên đạt 65 điểm trong bài thi thứ ba và 175 điểm trong bài thi cuối kỳ; phần dư của sinh viên này là 35."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "How does the outlier affect the best fit line?",
+      "vi": "Giá trị ngoại lai ảnh hưởng như thế nào đến đường phù hợp nhất?",
+      "enClean": "How does the outlier affect the best fit line?",
+      "viClean": "Giá trị ngoại lai ảnh hưởng như thế nào đến đường phù hợp nhất?"
+    },
+    {
+      "id": "element-8021",
+      "type": "paragraph",
+      "en": "Numerically and graphically, we have identified the point (65, 175) as an outlier. We should re-examine the data for this point to see if there are any problems with the data. If there is an error, we should fix the error if possible, or delete the data. If the data is correct, we would leave it in the data set. For this problem, we will suppose that we examined the data and found that this outlier data was an error. Therefore we will continue on and delete the outlier, so that we can explore how it affects the results, as a learning experience.",
+      "vi": "Bằng phương pháp số và đồ thị, ta đã xác định điểm (65, 175) là một giá trị ngoại lai. Ta nên kiểm tra lại dữ liệu của điểm này để xem có vấn đề nào với dữ liệu hay không. Nếu có sai sót, ta nên sửa nếu có thể, hoặc xóa dữ liệu đó. Nếu dữ liệu chính xác, ta sẽ giữ lại trong tập dữ liệu. Trong bài tập này, giả sử ta đã kiểm tra dữ liệu và phát hiện dữ liệu của giá trị ngoại lai này bị sai. Vì vậy, ta sẽ tiếp tục bằng cách xóa giá trị ngoại lai để tìm hiểu ảnh hưởng của nó đến kết quả, qua đó rút ra bài học.",
+      "enClean": "Numerically and graphically, we have identified the point (65, 175) as an outlier. We should re-examine the data for this point to see if there are any problems with the data. If there is an error, we should fix the error if possible, or delete the data. If the data is correct, we would leave it in the data set. For this problem, we will suppose that we examined the data and found that this outlier data was an error. Therefore we will continue on and delete the outlier, so that we can explore how it affects the results, as a learning experience.",
+      "viClean": "Bằng phương pháp số và đồ thị, ta đã xác định điểm (65, 175) là một giá trị ngoại lai. Ta nên kiểm tra lại dữ liệu của điểm này để xem có vấn đề nào với dữ liệu hay không. Nếu có sai sót, ta nên sửa nếu có thể, hoặc xóa dữ liệu đó. Nếu dữ liệu chính xác, ta sẽ giữ lại trong tập dữ liệu. Trong bài tập này, giả sử ta đã kiểm tra dữ liệu và phát hiện dữ liệu của giá trị ngoại lai này bị sai. Vì vậy, ta sẽ tiếp tục bằng cách xóa giá trị ngoại lai để tìm hiểu ảnh hưởng của nó đến kết quả, qua đó rút ra bài học."
+    },
+    {
+      "id": "element-6691",
+      "type": "paragraph",
+      "en": "Compute a new best-fit line and correlation coefficient using the ten remaining points:",
+      "vi": "Tính đường phù hợp nhất mới và hệ số tương quan bằng 10 điểm còn lại:",
+      "enClean": "Compute a new best-fit line and correlation coefficient using the ten remaining points:",
+      "viClean": "Tính đường phù hợp nhất mới và hệ số tương quan bằng 10 điểm còn lại:"
+    },
+    {
+      "id": "element-669",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">ŷ</em> = –355.19 + 7.39<em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">r</em> = 0.9121",
+      "vi": "<em data-effect=\"italics\">ŷ</em> = –355,19 + 7,39<em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">r</em> = 0,9121",
+      "enClean": "ŷ = –355.19 + 7.39x and r = 0.9121",
+      "viClean": "ŷ = –355,19 + 7,39x và r = 0,9121"
+    },
+    {
+      "id": "element-101",
+      "type": "paragraph",
+      "en": "The new line with <em data-effect=\"italics\">r</em> = 0.9121 is a stronger correlation than the original (<em data-effect=\"italics\">r</em> = 0.6631) because <em data-effect=\"italics\">r</em> = 0.9121 is closer to one. This means that the new line is a better fit to the ten remaining data values. The line can better predict the final exam score given the third exam score.",
+      "vi": "Đường thẳng mới có <em data-effect=\"italics\">r</em> = 0,9121 thể hiện mối tương quan mạnh hơn đường thẳng ban đầu (<em data-effect=\"italics\">r</em> = 0,6631), vì <em data-effect=\"italics\">r</em> = 0,9121 gần bằng một hơn. Điều này có nghĩa là đường thẳng mới phù hợp hơn với 10 giá trị dữ liệu còn lại. Đường thẳng này có thể dự đoán điểm thi cuối kỳ chính xác hơn khi biết điểm bài thi thứ ba.",
+      "enClean": "The new line with r = 0.9121 is a stronger correlation than the original (r = 0.6631) because r = 0.9121 is closer to one. This means that the new line is a better fit to the ten remaining data values. The line can better predict the final exam score given the third exam score.",
+      "viClean": "Đường thẳng mới có r = 0,9121 thể hiện mối tương quan mạnh hơn đường thẳng ban đầu (r = 0,6631), vì r = 0,9121 gần bằng một hơn. Điều này có nghĩa là đường thẳng mới phù hợp hơn với 10 giá trị dữ liệu còn lại. Đường thẳng này có thể dự đoán điểm thi cuối kỳ chính xác hơn khi biết điểm bài thi thứ ba."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Numerical Identification of Outliers: Calculating <em data-effect=\"italics\">s</em> and Finding Outliers Manually",
+      "vi": "Xác định giá trị ngoại lai bằng phương pháp số: Tính <em data-effect=\"italics\">s</em> và tìm giá trị ngoại lai bằng phương pháp thủ công",
+      "enClean": "Numerical Identification of Outliers: Calculating s and Finding Outliers Manually",
+      "viClean": "Xác định giá trị ngoại lai bằng phương pháp số: Tính s và tìm giá trị ngoại lai bằng phương pháp thủ công"
+    },
+    {
+      "id": "eip-819",
+      "type": "paragraph",
+      "en": "If you do not have the function LinRegTTest, then you can calculate the outlier in the first example by doing the following.\n<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>\nFirst, <strong>square each |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>|</strong>",
+      "vi": "Nếu không có hàm LinRegTTest, bạn có thể tính giá trị ngoại lai trong ví dụ đầu tiên bằng cách thực hiện như sau.\n<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>\nTrước tiên, <strong>bình phương từng |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>|</strong>",
+      "enClean": "If you do not have the function LinRegTTest, then you can calculate the outlier in the first example by doing the following. First, square each |y – ŷ|",
+      "viClean": "Nếu không có hàm LinRegTTest, bạn có thể tính giá trị ngoại lai trong ví dụ đầu tiên bằng cách thực hiện như sau. Trước tiên, bình phương từng |y – ŷ|"
+    },
+    {
+      "id": "eip-152",
+      "type": "paragraph",
+      "en": "The squares are <span data-type=\"list\" data-list-type=\"labeled-item\" id=\"list1\" data-display=\"inline\">\n<span data-type=\"item\">35<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">17<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">16<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">6<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">19<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">9<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">3<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">1<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">10<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">9<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">1<sup>2</sup></span>\n</span>",
+      "vi": "Các bình phương là <span data-type=\"list\" data-list-type=\"labeled-item\" id=\"list1\" data-display=\"inline\">\n<span data-type=\"item\">35<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">17<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">16<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">6<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">19<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">9<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">3<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">1<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">10<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">9<sup>2</sup><span class=\"-os-inline-list-separator\">; </span></span>\n<span data-type=\"item\">1<sup>2</sup></span>\n</span>",
+      "enClean": "The squares are 352; 172; 162; 62; 192; 92; 32; 12; 102; 92; 12",
+      "viClean": "Các bình phương là 352; 172; 162; 62; 192; 92; 32; 12; 102; 92; 12"
+    },
+    {
+      "id": "eip-912",
+      "type": "paragraph",
+      "en": "<strong>Then, add (sum) all the |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| squared terms</strong> using the formula",
+      "vi": "<strong>Sau đó, cộng tất cả các số hạng |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| bình phương</strong> bằng công thức",
+      "enClean": "Then, add (sum) all the |y – ŷ| squared terms using the formula",
+      "viClean": "Sau đó, cộng tất cả các số hạng |y – ŷ| bình phương bằng công thức"
+    },
+    {
+      "id": "eip-187",
+      "type": "paragraph",
+      "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover><mrow><munder><mi>Σ</mi><mrow><mrow><mi>i</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>1</mn></mrow></mrow></munder></mrow><mrow><mn>11</mn></mrow></mover><mo>⁢</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>|</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover accent=\"true\"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub></mrow><mo>|</mo></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow><mo>=</mo><mrow><mover><mrow><munder><mi>Σ</mi><mrow><mrow><mi>i</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>1</mn></mrow></mrow></munder></mrow><mrow><mn>11</mn></mrow></mover><mo>⁢</mo><msub><mi>ε</mi><mi>i</mi></msub><mo>⁢</mo><msup><mrow></mrow><mn>2</mn></msup></mrow></mrow></mrow></math></span> (Recall that <em data-effect=\"italics\">y</em><sub>i</sub> – <em data-effect=\"italics\">ŷ</em><sub>i</sub> = <em data-effect=\"italics\">ε</em><sub>i</sub>.)",
+      "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover><mrow><munder><mi>Σ</mi><mrow><mrow><mi>i</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>1</mn></mrow></mrow></munder></mrow><mrow><mn>11</mn></mrow></mover><mo>⁢</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>|</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover accent=\"true\"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub></mrow><mo>|</mo></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow><mo>=</mo><mrow><mover><mrow><munder><mi>Σ</mi><mrow><mrow><mi>i</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>1</mn></mrow></mrow></munder></mrow><mrow><mn>11</mn></mrow></mover><mo>⁢</mo><msub><mi>ε</mi><mi>i</mi></msub><mo>⁢</mo><msup><mrow></mrow><mn>2</mn></msup></mrow></mrow></mrow></math></span> (Nhớ rằng <em data-effect=\"italics\">y</em><sub>i</sub> – <em data-effect=\"italics\">ŷ</em><sub>i</sub> = <em data-effect=\"italics\">ε</em><sub>i</sub>.)",
+      "enClean": "Σi = 111(|yi−y^i|)2=Σi = 111εi2 (Recall that yi – ŷi = εi.)",
+      "viClean": "Σi = 111(|yi−y^i|)2=Σi = 111εi2 (Nhớ rằng yi – ŷi = εi.)"
+    },
+    {
+      "id": "eip-977",
+      "type": "paragraph",
+      "en": "= 35<sup>2</sup> + 17<sup>2</sup> + 16<sup>2</sup> + 6<sup>2</sup> + 19<sup>2</sup> + 9<sup>2</sup> + 3<sup>2</sup> + 1<sup>2</sup> + 10<sup>2</sup> + 9<sup>2</sup> + 1<sup>2</sup>",
+      "vi": "= 35<sup>2</sup> + 17<sup>2</sup> + 16<sup>2</sup> + 6<sup>2</sup> + 19<sup>2</sup> + 9<sup>2</sup> + 3<sup>2</sup> + 1<sup>2</sup> + 10<sup>2</sup> + 9<sup>2</sup> + 1<sup>2</sup>",
+      "enClean": "= 352 + 172 + 162 + 62 + 192 + 92 + 32 + 12 + 102 + 92 + 12",
+      "viClean": "= 352 + 172 + 162 + 62 + 192 + 92 + 32 + 12 + 102 + 92 + 12"
+    },
+    {
+      "id": "eip-684",
+      "type": "paragraph",
+      "en": "= 2440 =  <strong>SSE</strong>. The result, <strong>SSE</strong> is the Sum of Squared Errors.",
+      "vi": "= 2.440 =  <strong>SSE</strong>. Kết quả, <strong>SSE</strong>, là tổng bình phương sai số.",
+      "enClean": "= 2440 = SSE. The result, SSE is the Sum of Squared Errors.",
+      "viClean": "= 2.440 = SSE. Kết quả, SSE, là tổng bình phương sai số."
+    },
+    {
+      "id": "eip-961",
+      "type": "paragraph",
+      "en": "<strong>Next, calculate <em data-effect=\"italics\">s</em>, the standard deviation of all the <em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em> = <em data-effect=\"italics\">ε</em> values where <em data-effect=\"italics\">n</em> = the total number of data points.</strong>",
+      "vi": "<strong>Tiếp theo, tính <em data-effect=\"italics\">s</em>, độ lệch chuẩn của tất cả các giá trị <em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em> = <em data-effect=\"italics\">ε</em>, trong đó <em data-effect=\"italics\">n</em> = tổng số điểm dữ liệu.</strong>",
+      "enClean": "Next, calculate s, the standard deviation of all the y – ŷ = ε values where n = the total number of data points.",
+      "viClean": "Tiếp theo, tính s, độ lệch chuẩn của tất cả các giá trị y – ŷ = ε, trong đó n = tổng số điểm dữ liệu."
+    },
+    {
+      "id": "eip-454",
+      "type": "paragraph",
+      "en": "The calculation is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mtext>SSE</mtext></mrow><mrow><mi>n</mi><mo>–</mo><mn>2</mn></mrow></mfrac></msqrt></mrow></math></span>.",
+      "vi": "Phép tính là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mtext>SSE</mtext></mrow><mrow><mi>n</mi><mo>–</mo><mn>2</mn></mrow></mfrac></msqrt></mrow></math></span>.",
+      "enClean": "The calculation is s=(SSE)/(n–2).",
+      "viClean": "Phép tính là s=(SSE)/(n–2)."
+    },
+    {
+      "id": "eip-284",
+      "type": "paragraph",
+      "en": "For the third exam/final exam problem, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mn>2440</mn></mrow><mrow><mn>11</mn><mo>–</mo><mn>2</mn></mrow></mfrac></msqrt><mo>=</mo><mn>16.47</mn></mrow></math></span>.",
+      "vi": "Đối với bài toán về bài thi thứ ba/bài thi cuối kỳ, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mn>2.440</mn></mrow><mrow><mn>11</mn><mo>–</mo><mn>2</mn></mrow></mfrac></msqrt><mo>=</mo><mn>16,47</mn></mrow></math></span>.",
+      "enClean": "For the third exam/final exam problem, s=(2440)/(11–2)=16.47.",
+      "viClean": "Đối với bài toán về bài thi thứ ba/bài thi cuối kỳ, s=(2.440)/(11–2)=16,47."
+    },
+    {
+      "id": "eip-799",
+      "type": "paragraph",
+      "en": "Next, multiply <em data-effect=\"italics\">s</em> by 2:\n<span data-type=\"newline\"><br></span>(2)(16.47) = 32.94\n<span data-type=\"newline\"><br></span>32.94 is 2 standard deviations away from the mean of the <em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em> values.",
+      "vi": "Tiếp theo, nhân <em data-effect=\"italics\">s</em> với 2:\n<span data-type=\"newline\"><br></span>(2)(16,47) = 32,94\n<span data-type=\"newline\"><br></span>32,94 cách trung bình của các giá trị <em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em> 2 độ lệch chuẩn.",
+      "enClean": "Next, multiply s by 2: (2)(16.47) = 32.94 32.94 is 2 standard deviations away from the mean of the y – ŷ values.",
+      "viClean": "Tiếp theo, nhân s với 2: (2)(16,47) = 32,94 32,94 cách trung bình của các giá trị y – ŷ 2 độ lệch chuẩn."
+    },
+    {
+      "id": "eip-28",
+      "type": "paragraph",
+      "en": "If we were to measure the vertical distance from any data point to the corresponding point on the line of best fit and that distance is at least 2<em data-effect=\"italics\">s</em>, then we would consider the data point to be \"too far\" from the line of best fit. We call that point a <span data-type=\"term\" id=\"term-00003\" group-by=\"p\">potential outlier</span>.",
+      "vi": "Nếu đo khoảng cách theo phương thẳng đứng từ một điểm dữ liệu bất kỳ đến điểm tương ứng trên đường phù hợp nhất và khoảng cách đó ít nhất bằng 2<em data-effect=\"italics\">s</em>, thì ta xem điểm dữ liệu đó là “quá xa” đường phù hợp nhất. Ta gọi điểm đó là <span data-type=\"term\" id=\"term-00003\" group-by=\"p\">giá trị ngoại lai tiềm năng</span>.",
+      "enClean": "If we were to measure the vertical distance from any data point to the corresponding point on the line of best fit and that distance is at least 2s, then we would consider the data point to be \"too far\" from the line of best fit. We call that point a potential outlier.",
+      "viClean": "Nếu đo khoảng cách theo phương thẳng đứng từ một điểm dữ liệu bất kỳ đến điểm tương ứng trên đường phù hợp nhất và khoảng cách đó ít nhất bằng 2s, thì ta xem điểm dữ liệu đó là “quá xa” đường phù hợp nhất. Ta gọi điểm đó là giá trị ngoại lai tiềm năng."
+    },
+    {
+      "id": "eip-130",
+      "type": "paragraph",
+      "en": "For the example, if any of the |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| values are <strong>at least</strong> 32.94, the corresponding (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) data point is a potential outlier.",
+      "vi": "Trong ví dụ này, nếu bất kỳ giá trị |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| nào <strong>ít nhất bằng</strong> 32,94, thì điểm dữ liệu (<em data-effect=\"italics\">x</em>, <em data-effect=\"italics\">y</em>) tương ứng là một giá trị ngoại lai tiềm năng.",
+      "enClean": "For the example, if any of the |y – ŷ| values are at least 32.94, the corresponding (x, y) data point is a potential outlier.",
+      "viClean": "Trong ví dụ này, nếu bất kỳ giá trị |y – ŷ| nào ít nhất bằng 32,94, thì điểm dữ liệu (x, y) tương ứng là một giá trị ngoại lai tiềm năng."
+    },
+    {
+      "id": "eip-696",
+      "type": "paragraph",
+      "en": "For the third exam/final exam problem, all the |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>|'s are less than 31.29 except for the first one which is 35.",
+      "vi": "Đối với bài toán về bài thi thứ ba/bài thi cuối kỳ, tất cả các giá trị |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| đều nhỏ hơn 32,94, ngoại trừ giá trị đầu tiên bằng 35.",
+      "enClean": "For the third exam/final exam problem, all the |y – ŷ|'s are less than 31.29 except for the first one which is 35.",
+      "viClean": "Đối với bài toán về bài thi thứ ba/bài thi cuối kỳ, tất cả các giá trị |y – ŷ| đều nhỏ hơn 32,94, ngoại trừ giá trị đầu tiên bằng 35."
+    },
+    {
+      "id": "eip-994",
+      "type": "paragraph",
+      "en": "35 &gt; 31.29 That is, |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| ≥ (2)(s)",
+      "vi": "35 &gt; 32,94 Tức là, |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| ≥ (2)(s)",
+      "enClean": "35 > 31.29 That is, |y – ŷ| ≥ (2)(s)",
+      "viClean": "35 > 32,94 Tức là, |y – ŷ| ≥ (2)(s)"
+    },
+    {
+      "id": "eip-980",
+      "type": "paragraph",
+      "en": "The point which corresponds to |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| = 35 is (65, 175). <strong>Therefore, the data point (65,175) is a potential outlier.</strong> For this example, we will delete it. (Remember, we do not always delete an outlier.)",
+      "vi": "Điểm tương ứng với |<em data-effect=\"italics\">y</em> – <em data-effect=\"italics\">ŷ</em>| = 35 là (65, 175). <strong>Do đó, điểm dữ liệu (65, 175) là một giá trị ngoại lai tiềm năng.</strong> Trong ví dụ này, chúng ta sẽ loại bỏ điểm đó. (Hãy nhớ rằng, không phải lúc nào chúng ta cũng loại bỏ một giá trị ngoại lai.)",
+      "enClean": "The point which corresponds to |y – ŷ| = 35 is (65, 175). Therefore, the data point (65,175) is a potential outlier. For this example, we will delete it. (Remember, we do not always delete an outlier.)",
+      "viClean": "Điểm tương ứng với |y – ŷ| = 35 là (65, 175). Do đó, điểm dữ liệu (65, 175) là một giá trị ngoại lai tiềm năng. Trong ví dụ này, chúng ta sẽ loại bỏ điểm đó. (Hãy nhớ rằng, không phải lúc nào chúng ta cũng loại bỏ một giá trị ngoại lai.)"
+    },
+    {
+      "id": "fs-idp12863088",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp101044864-vn\" class=\"vn\">Khi loại bỏ các giá trị ngoại lai, nhà nghiên cứu cần ghi lại rằng dữ liệu đã bị loại bỏ và lý do loại bỏ, hoặc cung cấp kết quả cả khi có và khi không có dữ liệu đã bị loại bỏ. Nếu dữ liệu sai và đã biết các giá trị chính xác (ví dụ: sinh viên thứ nhất thực tế đạt 70 điểm chứ không phải 65), thì có thể sửa dữ liệu bằng các giá trị này.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp101044864\" class=\"eng\">When outliers are deleted, the researcher should either record that data was deleted, and why, or the researcher should provide results both with and without the deleted data. If data is erroneous and the correct values are known (e.g., student one actually scored a 70 instead of a 65), then this correction can be made to the data.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idp101044864\" class=\"eng sub-en\">When outliers are deleted, the researcher should either record that data was deleted, and why, or the researcher should provide results both with and without the deleted data. If data is erroneous and the correct values are known (e.g., student one actually scored a 70 instead of a 65), then this correction can be made to the data.</p><p id=\"fs-idp101044864-vn\" class=\"vn sub-vi\">Khi loại bỏ các giá trị ngoại lai, nhà nghiên cứu cần ghi lại rằng dữ liệu đã bị loại bỏ và lý do loại bỏ, hoặc cung cấp kết quả cả khi có và khi không có dữ liệu đã bị loại bỏ. Nếu dữ liệu sai và đã biết các giá trị chính xác (ví dụ: sinh viên thứ nhất thực tế đạt 70 điểm chứ không phải 65), thì có thể sửa dữ liệu bằng các giá trị này.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "When outliers are deleted, the researcher should either record that data was deleted, and why, or the researcher should provide results both with and without the deleted data. If data is erroneous and the correct values are known (e.g., student one actually scored a 70 instead of a 65), then this correction can be made to the data.",
+          "vi": "Khi loại bỏ các giá trị ngoại lai, nhà nghiên cứu cần ghi lại rằng dữ liệu đã bị loại bỏ và lý do loại bỏ, hoặc cung cấp kết quả cả khi có và khi không có dữ liệu đã bị loại bỏ. Nếu dữ liệu sai và đã biết các giá trị chính xác (ví dụ: sinh viên thứ nhất thực tế đạt 70 điểm chứ không phải 65), thì có thể sửa dữ liệu bằng các giá trị này.",
+          "enClean": "When outliers are deleted, the researcher should either record that data was deleted, and why, or the researcher should provide results both with and without the deleted data. If data is erroneous and the correct values are known (e.g., student one actually scored a 70 instead of a 65), then this correction can be made to the data.",
+          "viClean": "Khi loại bỏ các giá trị ngoại lai, nhà nghiên cứu cần ghi lại rằng dữ liệu đã bị loại bỏ và lý do loại bỏ, hoặc cung cấp kết quả cả khi có và khi không có dữ liệu đã bị loại bỏ. Nếu dữ liệu sai và đã biết các giá trị chính xác (ví dụ: sinh viên thứ nhất thực tế đạt 70 điểm chứ không phải 65), thì có thể sửa dữ liệu bằng các giá trị này."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm274617664",
+      "type": "paragraph",
+      "en": "<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>The next step is to compute a new best-fit line using the ten remaining\npoints. The new line of best fit and the correlation coefficient are:",
+      "vi": "<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>Bước tiếp theo là tính đường phù hợp nhất mới bằng 10 điểm còn lại. Đường phù hợp nhất mới và hệ số tương quan là:",
+      "enClean": "The next step is to compute a new best-fit line using the ten remaining points. The new line of best fit and the correlation coefficient are:",
+      "viClean": "Bước tiếp theo là tính đường phù hợp nhất mới bằng 10 điểm còn lại. Đường phù hợp nhất mới và hệ số tương quan là:"
+    },
+    {
+      "id": "eip-451",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">ŷ</em> = –355.19 + 7.39<em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">r</em> = 0.9121",
+      "vi": "<em data-effect=\"italics\">ŷ</em> = –355,19 + 7,39<em data-effect=\"italics\">x</em> và <em data-effect=\"italics\">r</em> = 0,9121",
+      "enClean": "ŷ = –355.19 + 7.39x and r = 0.9121",
+      "viClean": "ŷ = –355,19 + 7,39x và r = 0,9121"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.13</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">12.13</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 12.13",
+      "viClean": "Ví dụ 12.13"
+    },
+    {
+      "id": "id1171155161094",
+      "type": "paragraph",
+      "en": "Using this new line of best fit (based on the remaining ten data points  in the <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">third exam/final exam example</a>), what would a student who receives a 73 on the third exam expect to receive on the final exam? Is this the same as the prediction made using the original line?",
+      "vi": "Dùng đường phù hợp nhất mới này (dựa trên 10 điểm dữ liệu còn lại trong <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">ví dụ về bài thi thứ ba/bài thi cuối kỳ</a>), một sinh viên đạt 73 điểm trong bài thi thứ ba dự kiến sẽ đạt bao nhiêu điểm trong bài thi cuối kỳ? Kết quả này có giống với dự đoán bằng đường thẳng ban đầu không?",
+      "enClean": "Using this new line of best fit (based on the remaining ten data points in the third exam/final exam example), what would a student who receives a 73 on the third exam expect to receive on the final exam? Is this the same as the prediction made using the original line?",
+      "viClean": "Dùng đường phù hợp nhất mới này (dựa trên 10 điểm dữ liệu còn lại trong ví dụ về bài thi thứ ba/bài thi cuối kỳ), một sinh viên đạt 73 điểm trong bài thi thứ ba dự kiến sẽ đạt bao nhiêu điểm trong bài thi cuối kỳ? Kết quả này có giống với dự đoán bằng đường thẳng ban đầu không?"
+    },
+    {
+      "id": "id1171158788502",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">Sử dụng đường phù hợp nhất mới, <em data-effect=\"italics\">ŷ</em> = –355,19 + 7,39(73) = 184,28. Một sinh viên đạt 73 điểm trong bài thi thứ ba có thể kỳ vọng đạt 184 điểm trong bài thi cuối kỳ. <span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span> Đường thẳng ban đầu dự đoán <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83(73) = 179,08, do đó dự đoán bằng đường thẳng mới sau khi loại bỏ giá trị ngoại lai khác với dự đoán ban đầu.</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>Using the new line of best fit, <em data-effect=\"italics\">ŷ</em> = –355.19 + 7.39(73) = 184.28. A student who scored 73 points on the third exam would expect to earn 184 points on the final exam.\n<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>\nThe original line predicted <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83(73) = 179.08 so the prediction using the new line with the outlier eliminated differs from the original prediction.</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">Using the new line of best fit, <em data-effect=\"italics\">ŷ</em> = –355.19 + 7.39(73) = 184.28. A student who scored 73 points on the third exam would expect to earn 184 points on the final exam.\n<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>\nThe original line predicted <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83(73) = 179.08 so the prediction using the new line with the outlier eliminated differs from the original prediction.</p><p class=\"vn sub-vi\">Sử dụng đường phù hợp nhất mới, <em data-effect=\"italics\">ŷ</em> = –355,19 + 7,39(73) = 184,28. Một sinh viên đạt 73 điểm trong bài thi thứ ba có thể kỳ vọng đạt 184 điểm trong bài thi cuối kỳ. <span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span> Đường thẳng ban đầu dự đoán <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83(73) = 179,08, do đó dự đoán bằng đường thẳng mới sau khi loại bỏ giá trị ngoại lai khác với dự đoán ban đầu.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "Using the new line of best fit, <em data-effect=\"italics\">ŷ</em> = –355.19 + 7.39(73) = 184.28. A student who scored 73 points on the third exam would expect to earn 184 points on the final exam.\n<span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span>\nThe original line predicted <em data-effect=\"italics\">ŷ</em> = –173.51 + 4.83(73) = 179.08 so the prediction using the new line with the outlier eliminated differs from the original prediction.",
+          "vi": "Sử dụng đường phù hợp nhất mới, <em data-effect=\"italics\">ŷ</em> = –355,19 + 7,39(73) = 184,28. Một sinh viên đạt 73 điểm trong bài thi thứ ba có thể kỳ vọng đạt 184 điểm trong bài thi cuối kỳ. <span data-type=\"newline\"><br></span><span data-type=\"newline\"><br></span> Đường thẳng ban đầu dự đoán <em data-effect=\"italics\">ŷ</em> = –173,51 + 4,83(73) = 179,08, do đó dự đoán bằng đường thẳng mới sau khi loại bỏ giá trị ngoại lai khác với dự đoán ban đầu.",
+          "enClean": "Using the new line of best fit, ŷ = –355.19 + 7.39(73) = 184.28. A student who scored 73 points on the third exam would expect to earn 184 points on the final exam. The original line predicted ŷ = –173.51 + 4.83(73) = 179.08 so the prediction using the new line with the outlier eliminated differs from the original prediction.",
+          "viClean": "Sử dụng đường phù hợp nhất mới, ŷ = –355,19 + 7,39(73) = 184,28. Một sinh viên đạt 73 điểm trong bài thi thứ ba có thể kỳ vọng đạt 184 điểm trong bài thi cuối kỳ. Đường thẳng ban đầu dự đoán ŷ = –173,51 + 4,83(73) = 179,08, do đó dự đoán bằng đường thẳng mới sau khi loại bỏ giá trị ngoại lai khác với dự đoán ban đầu."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp77690080",
+      "type": "callout",
+      "titleVi": "Thử làm 12.13",
+      "titleEn": "Try It 12.13",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-846\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-372\"><div class=\"os-problem-container\"> <p id=\"eip-353-vn\" class=\"vn\">Các điểm dữ liệu của biểu đồ trong ví dụ về <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">điểm bài thi thứ ba và điểm thi cuối kỳ</a> như sau: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12) và (7, 21). Hãy loại bỏ giá trị ngoại lai và tính lại đường phù hợp nhất. Tìm giá trị của <em data-effect=\"italics\">ŷ</em> khi <em data-effect=\"italics\">x</em> = 10.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-846\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-372\"><div class=\"os-problem-container\"> <p id=\"eip-353\" class=\"eng\">The data points for the graph from the <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">third exam/final exam example</a> are as follows: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12), and (7, 21). Remove the outlier and recalculate the line of best fit. Find the value of <em data-effect=\"italics\">ŷ</em> when <em data-effect=\"italics\">x</em> = 10.</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-846\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-372\"><div class=\"os-problem-container\"> <p id=\"eip-353\" class=\"eng sub-en\">The data points for the graph from the <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">third exam/final exam example</a> are as follows: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12), and (7, 21). Remove the outlier and recalculate the line of best fit. Find the value of <em data-effect=\"italics\">ŷ</em> when <em data-effect=\"italics\">x</em> = 10.</p><p id=\"eip-353-vn\" class=\"vn sub-vi\">Các điểm dữ liệu của biểu đồ trong ví dụ về <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">điểm bài thi thứ ba và điểm thi cuối kỳ</a> như sau: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12) và (7, 21). Hãy loại bỏ giá trị ngoại lai và tính lại đường phù hợp nhất. Tìm giá trị của <em data-effect=\"italics\">ŷ</em> khi <em data-effect=\"italics\">x</em> = 10.</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "The data points for the graph from the <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">third exam/final exam example</a> are as follows: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12), and (7, 21). Remove the outlier and recalculate the line of best fit. Find the value of <em data-effect=\"italics\">ŷ</em> when <em data-effect=\"italics\">x</em> = 10.",
+          "vi": "Các điểm dữ liệu của biểu đồ trong ví dụ về <a href=\"./12-3-the-regression-equation.html#element-22\" aria-label=\"Go to third exam/final exam example\" data-page-slug=\"12-3-the-regression-equation\" data-page-uuid=\"fd60680f-dbb7-4a97-84b8-f352c3a6c141\" data-page-fragment=\"element-22\">điểm bài thi thứ ba và điểm thi cuối kỳ</a> như sau: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12) và (7, 21). Hãy loại bỏ giá trị ngoại lai và tính lại đường phù hợp nhất. Tìm giá trị của <em data-effect=\"italics\">ŷ</em> khi <em data-effect=\"italics\">x</em> = 10.",
+          "enClean": "The data points for the graph from the third exam/final exam example are as follows: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12), and (7, 21). Remove the outlier and recalculate the line of best fit. Find the value of ŷ when x = 10.",
+          "viClean": "Các điểm dữ liệu của biểu đồ trong ví dụ về điểm bài thi thứ ba và điểm thi cuối kỳ như sau: (1, 5), (2, 7), (2, 6), (3, 9), (4, 12), (4, 13), (5, 18), (6, 19), (7, 12) và (7, 21). Hãy loại bỏ giá trị ngoại lai và tính lại đường phù hợp nhất. Tìm giá trị của ŷ khi x = 10."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.14</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">12.14</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 12.14",
+      "viClean": "Ví dụ 12.14"
+    },
+    {
+      "id": "element-719",
+      "type": "paragraph",
+      "en": "The Consumer Price Index (CPI) measures the average change over time in the prices paid by urban consumers for consumer goods and services. The CPI affects nearly all Americans because of the many ways it is used. One of its biggest uses is as a measure of inflation. By providing information about price changes in the Nation's economy to government, business, and labor, the CPI helps them to make economic decisions. The President, Congress, and the Federal Reserve Board use the CPI's trends to formulate monetary and fiscal policies.  In the following table, <em data-effect=\"italics\">x</em> is the year and <em data-effect=\"italics\">y</em> is the CPI.",
+      "vi": "Chỉ số giá tiêu dùng (CPI) đo mức thay đổi giá trung bình theo thời gian mà người tiêu dùng thành thị phải trả cho hàng hóa và dịch vụ tiêu dùng. CPI ảnh hưởng đến hầu hết người dân Mỹ vì được sử dụng theo nhiều cách. Một trong những mục đích sử dụng quan trọng nhất là làm thước đo lạm phát. Bằng cách cung cấp cho chính phủ, doanh nghiệp và người lao động thông tin về những thay đổi giá cả trong nền kinh tế quốc gia, CPI giúp họ đưa ra các quyết định kinh tế. Tổng thống, Quốc hội và Hội đồng Dự trữ Liên bang (Federal Reserve Board) sử dụng xu hướng CPI để xây dựng các chính sách tiền tệ và tài khóa. Trong bảng sau, <em data-effect=\"italics\">x</em> là năm và <em data-effect=\"italics\">y</em> là CPI.",
+      "enClean": "The Consumer Price Index (CPI) measures the average change over time in the prices paid by urban consumers for consumer goods and services. The CPI affects nearly all Americans because of the many ways it is used. One of its biggest uses is as a measure of inflation. By providing information about price changes in the Nation's economy to government, business, and labor, the CPI helps them to make economic decisions. The President, Congress, and the Federal Reserve Board use the CPI's trends to formulate monetary and fiscal policies. In the following table, x is the year and y is the CPI.",
+      "viClean": "Chỉ số giá tiêu dùng (CPI) đo mức thay đổi giá trung bình theo thời gian mà người tiêu dùng thành thị phải trả cho hàng hóa và dịch vụ tiêu dùng. CPI ảnh hưởng đến hầu hết người dân Mỹ vì được sử dụng theo nhiều cách. Một trong những mục đích sử dụng quan trọng nhất là làm thước đo lạm phát. Bằng cách cung cấp cho chính phủ, doanh nghiệp và người lao động thông tin về những thay đổi giá cả trong nền kinh tế quốc gia, CPI giúp họ đưa ra các quyết định kinh tế. Tổng thống, Quốc hội và Hội đồng Dự trữ Liên bang (Federal Reserve Board) sử dụng xu hướng CPI để xây dựng các chính sách tiền tệ và tài khóa. Trong bảng sau, x là năm và y là CPI."
+    },
+    {
+      "id": "element-127",
+      "type": "table",
+      "number": "12.7",
+      "numberVi": "Bảng 12.7",
+      "numberEn": "Table 12.7",
+      "titleVi": "Dữ liệu",
+      "titleEn": "Data",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"element-127\" data-summary=\"..\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">Y</em></th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">X</em></th> <th data-align=\"center\" scope=\"col\" class=\"vn\"><em data-effect=\"italics\">Y</em></th> </tr> </thead><tbody> <tr> <td class=\"vn\">1915</td> <td class=\"vn\">10,1</td> <td class=\"vn\">1979</td> <td class=\"vn\">72,6</td> </tr> <tr> <td class=\"vn\">1926</td> <td class=\"vn\">17,7</td> <td class=\"vn\">1980</td> <td class=\"vn\">82,4</td> </tr> <tr> <td class=\"vn\">1935</td> <td class=\"vn\">13,7</td> <td class=\"vn\">1986</td> <td class=\"vn\">109,6</td> </tr> <tr> <td class=\"vn\">1940</td> <td class=\"vn\">14,7</td> <td class=\"vn\">1991</td> <td class=\"vn\">130,7</td> </tr> <tr> <td class=\"vn\">1947</td> <td class=\"vn\">24,1</td> <td class=\"vn\">1999</td> <td class=\"vn\">166,6</td> </tr> <tr> <td class=\"vn\">1952</td> <td class=\"vn\">26,5</td> <td class=\"vn\">2010</td> <td class=\"vn\">219,2</td> </tr> <tr> <td class=\"vn\">1964</td> <td class=\"vn\">31,0</td> <td class=\"vn\">2020</td> <td class=\"vn\">258</td> </tr> <tr> <td class=\"vn\">1969</td> <td class=\"vn\">36,7</td> <td class=\"vn\">2023</td> <td class=\"vn\">299,2</td> </tr> <tr> <td class=\"vn\">1975</td> <td class=\"vn\">49,3</td> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"element-127\" data-summary=\"..\" class=\"styled-reader-table\"><thead> <tr> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">x</em></th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">y</em></th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">x</em></th> <th data-align=\"center\" scope=\"col\" class=\"eng\"><em data-effect=\"italics\">y</em></th> </tr> </thead><tbody> <tr> <td class=\"eng\">1915</td> <td class=\"eng\">10.1</td> <td class=\"eng\">1979</td> <td class=\"eng\">72.6</td> </tr> <tr> <td class=\"eng\">1926</td> <td class=\"eng\">17.7</td> <td class=\"eng\">1980</td> <td class=\"eng\">82.4</td> </tr> <tr> <td class=\"eng\">1935</td> <td class=\"eng\">13.7</td> <td class=\"eng\">1986</td> <td class=\"eng\">109.6</td> </tr> <tr> <td class=\"eng\">1940</td> <td class=\"eng\">14.7</td> <td class=\"eng\">1991</td> <td class=\"eng\">130.7</td> </tr> <tr> <td class=\"eng\">1947</td> <td class=\"eng\">24.1</td> <td class=\"eng\">1999</td> <td class=\"eng\">166.6</td> </tr> <tr> <td class=\"eng\">1952</td> <td class=\"eng\">26.5</td> <td class=\"eng\">2010</td> <td class=\"eng\">219.2</td> </tr> <tr> <td class=\"eng\">1964</td> <td class=\"eng\">31.0</td> <td class=\"eng\">2020</td> <td class=\"eng\">258</td> </tr> <tr> <td class=\"eng\">1969</td> <td class=\"eng\">36.7</td> <td class=\"eng\">2023</td> <td class=\"eng\">299.2</td> </tr> <tr> <td class=\"eng\">1975</td> <td class=\"eng\">49.3</td> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"element-127\" data-summary=\"..\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">x</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">Y</em></div><div class=\"th-en\"><em data-effect=\"italics\">y</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">X</em></div><div class=\"th-en\"><em data-effect=\"italics\">x</em></div></th> <th><div class=\"th-vi\"><em data-effect=\"italics\">Y</em></div><div class=\"th-en\"><em data-effect=\"italics\">y</em></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1915</div><div class=\"cell-en\">1915</div></td> <td><div class=\"cell-vi\">10,1</div><div class=\"cell-en\">10.1</div></td> <td><div class=\"cell-vi\">1979</div><div class=\"cell-en\">1979</div></td> <td><div class=\"cell-vi\">72,6</div><div class=\"cell-en\">72.6</div></td> </tr> <tr> <td><div class=\"cell-vi\">1926</div><div class=\"cell-en\">1926</div></td> <td><div class=\"cell-vi\">17,7</div><div class=\"cell-en\">17.7</div></td> <td><div class=\"cell-vi\">1980</div><div class=\"cell-en\">1980</div></td> <td><div class=\"cell-vi\">82,4</div><div class=\"cell-en\">82.4</div></td> </tr> <tr> <td><div class=\"cell-vi\">1935</div><div class=\"cell-en\">1935</div></td> <td><div class=\"cell-vi\">13,7</div><div class=\"cell-en\">13.7</div></td> <td><div class=\"cell-vi\">1986</div><div class=\"cell-en\">1986</div></td> <td><div class=\"cell-vi\">109,6</div><div class=\"cell-en\">109.6</div></td> </tr> <tr> <td><div class=\"cell-vi\">1940</div><div class=\"cell-en\">1940</div></td> <td><div class=\"cell-vi\">14,7</div><div class=\"cell-en\">14.7</div></td> <td><div class=\"cell-vi\">1991</div><div class=\"cell-en\">1991</div></td> <td><div class=\"cell-vi\">130,7</div><div class=\"cell-en\">130.7</div></td> </tr> <tr> <td><div class=\"cell-vi\">1947</div><div class=\"cell-en\">1947</div></td> <td><div class=\"cell-vi\">24,1</div><div class=\"cell-en\">24.1</div></td> <td><div class=\"cell-vi\">1999</div><div class=\"cell-en\">1999</div></td> <td><div class=\"cell-vi\">166,6</div><div class=\"cell-en\">166.6</div></td> </tr> <tr> <td><div class=\"cell-vi\">1952</div><div class=\"cell-en\">1952</div></td> <td><div class=\"cell-vi\">26,5</div><div class=\"cell-en\">26.5</div></td> <td><div class=\"cell-vi\">2010</div><div class=\"cell-en\">2010</div></td> <td><div class=\"cell-vi\">219,2</div><div class=\"cell-en\">219.2</div></td> </tr> <tr> <td><div class=\"cell-vi\">1964</div><div class=\"cell-en\">1964</div></td> <td><div class=\"cell-vi\">31,0</div><div class=\"cell-en\">31.0</div></td> <td><div class=\"cell-vi\">2020</div><div class=\"cell-en\">2020</div></td> <td><div class=\"cell-vi\">258</div><div class=\"cell-en\">258</div></td> </tr> <tr> <td><div class=\"cell-vi\">1969</div><div class=\"cell-en\">1969</div></td> <td><div class=\"cell-vi\">36,7</div><div class=\"cell-en\">36.7</div></td> <td><div class=\"cell-vi\">2023</div><div class=\"cell-en\">2023</div></td> <td><div class=\"cell-vi\">299,2</div><div class=\"cell-en\">299.2</div></td> </tr> <tr> <td><div class=\"cell-vi\">1975</div><div class=\"cell-en\">1975</div></td> <td><div class=\"cell-vi\">49,3</div><div class=\"cell-en\">49.3</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "x",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">x</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "y",
+          "vi": "Y",
+          "enHtml": "<em data-effect=\"italics\">y</em>",
+          "viHtml": "<em data-effect=\"italics\">Y</em>"
+        },
+        {
+          "en": "x",
+          "vi": "X",
+          "enHtml": "<em data-effect=\"italics\">x</em>",
+          "viHtml": "<em data-effect=\"italics\">X</em>"
+        },
+        {
+          "en": "y",
+          "vi": "Y",
+          "enHtml": "<em data-effect=\"italics\">y</em>",
+          "viHtml": "<em data-effect=\"italics\">Y</em>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1915",
+            "vi": "1915",
+            "enHtml": "1915",
+            "viHtml": "1915"
+          },
+          {
+            "en": "10.1",
+            "vi": "10,1",
+            "enHtml": "10.1",
+            "viHtml": "10,1"
+          },
+          {
+            "en": "1979",
+            "vi": "1979",
+            "enHtml": "1979",
+            "viHtml": "1979"
+          },
+          {
+            "en": "72.6",
+            "vi": "72,6",
+            "enHtml": "72.6",
+            "viHtml": "72,6"
+          }
+        ],
+        [
+          {
+            "en": "1926",
+            "vi": "1926",
+            "enHtml": "1926",
+            "viHtml": "1926"
+          },
+          {
+            "en": "17.7",
+            "vi": "17,7",
+            "enHtml": "17.7",
+            "viHtml": "17,7"
+          },
+          {
+            "en": "1980",
+            "vi": "1980",
+            "enHtml": "1980",
+            "viHtml": "1980"
+          },
+          {
+            "en": "82.4",
+            "vi": "82,4",
+            "enHtml": "82.4",
+            "viHtml": "82,4"
+          }
+        ],
+        [
+          {
+            "en": "1935",
+            "vi": "1935",
+            "enHtml": "1935",
+            "viHtml": "1935"
+          },
+          {
+            "en": "13.7",
+            "vi": "13,7",
+            "enHtml": "13.7",
+            "viHtml": "13,7"
+          },
+          {
+            "en": "1986",
+            "vi": "1986",
+            "enHtml": "1986",
+            "viHtml": "1986"
+          },
+          {
+            "en": "109.6",
+            "vi": "109,6",
+            "enHtml": "109.6",
+            "viHtml": "109,6"
+          }
+        ],
+        [
+          {
+            "en": "1940",
+            "vi": "1940",
+            "enHtml": "1940",
+            "viHtml": "1940"
+          },
+          {
+            "en": "14.7",
+            "vi": "14,7",
+            "enHtml": "14.7",
+            "viHtml": "14,7"
+          },
+          {
+            "en": "1991",
+            "vi": "1991",
+            "enHtml": "1991",
+            "viHtml": "1991"
+          },
+          {
+            "en": "130.7",
+            "vi": "130,7",
+            "enHtml": "130.7",
+            "viHtml": "130,7"
+          }
+        ],
+        [
+          {
+            "en": "1947",
+            "vi": "1947",
+            "enHtml": "1947",
+            "viHtml": "1947"
+          },
+          {
+            "en": "24.1",
+            "vi": "24,1",
+            "enHtml": "24.1",
+            "viHtml": "24,1"
+          },
+          {
+            "en": "1999",
+            "vi": "1999",
+            "enHtml": "1999",
+            "viHtml": "1999"
+          },
+          {
+            "en": "166.6",
+            "vi": "166,6",
+            "enHtml": "166.6",
+            "viHtml": "166,6"
+          }
+        ],
+        [
+          {
+            "en": "1952",
+            "vi": "1952",
+            "enHtml": "1952",
+            "viHtml": "1952"
+          },
+          {
+            "en": "26.5",
+            "vi": "26,5",
+            "enHtml": "26.5",
+            "viHtml": "26,5"
+          },
+          {
+            "en": "2010",
+            "vi": "2010",
+            "enHtml": "2010",
+            "viHtml": "2010"
+          },
+          {
+            "en": "219.2",
+            "vi": "219,2",
+            "enHtml": "219.2",
+            "viHtml": "219,2"
+          }
+        ],
+        [
+          {
+            "en": "1964",
+            "vi": "1964",
+            "enHtml": "1964",
+            "viHtml": "1964"
+          },
+          {
+            "en": "31.0",
+            "vi": "31,0",
+            "enHtml": "31.0",
+            "viHtml": "31,0"
+          },
+          {
+            "en": "2020",
+            "vi": "2020",
+            "enHtml": "2020",
+            "viHtml": "2020"
+          },
+          {
+            "en": "258",
+            "vi": "258",
+            "enHtml": "258",
+            "viHtml": "258"
+          }
+        ],
+        [
+          {
+            "en": "1969",
+            "vi": "1969",
+            "enHtml": "1969",
+            "viHtml": "1969"
+          },
+          {
+            "en": "36.7",
+            "vi": "36,7",
+            "enHtml": "36.7",
+            "viHtml": "36,7"
+          },
+          {
+            "en": "2023",
+            "vi": "2023",
+            "enHtml": "2023",
+            "viHtml": "2023"
+          },
+          {
+            "en": "299.2",
+            "vi": "299,2",
+            "enHtml": "299.2",
+            "viHtml": "299,2"
+          }
+        ],
+        [
+          {
+            "en": "1975",
+            "vi": "1975",
+            "enHtml": "1975",
+            "viHtml": "1975"
+          },
+          {
+            "en": "49.3",
+            "vi": "49,3",
+            "enHtml": "49.3",
+            "viHtml": "49,3"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "id1171166081082",
+      "type": "paragraph",
+      "number": "12.22",
+      "en": "Question 12.22. Draw a scatterplot of the data.",
+      "vi": "Câu 12.22. Vẽ biểu đồ phân tán của dữ liệu.",
+      "enClean": "Question 12.22. Draw a scatterplot of the data.",
+      "viClean": "Câu 12.22. Vẽ biểu đồ phân tán của dữ liệu."
+    },
+    {
+      "id": "id1171166081082-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "Draw a scatterplot of the data.",
+          "vi": "Vẽ biểu đồ phân tán của dữ liệu."
+        },
+        {
+          "en": "Calculate the least squares line. Write the equation in the form ŷ = a + bx.",
+          "vi": "Tính đường bình phương tối thiểu. Viết phương trình dưới dạng ŷ = a + bx."
+        },
+        {
+          "en": "Draw the line on the scatterplot.",
+          "vi": "Vẽ đường thẳng lên biểu đồ phân tán."
+        },
+        {
+          "en": "Find the correlation coefficient. Is it significant?",
+          "vi": "Tìm hệ số tương quan. Hệ số này có ý nghĩa thống kê không?"
+        },
+        {
+          "en": "What is the average CPI for the year 1990?",
+          "vi": "CPI trung bình của năm 1990 là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "id1171157206888",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><ol id=\"element-298\" type=\"a\"><li class=\"\">Xem Hình 12.22.</li> <li class=\"\"><em data-effect=\"italics\">ŷ</em> = –3.204 + 1,662<em data-effect=\"italics\">x</em> là phương trình của đường phù hợp nhất.</li> <li class=\"\"><em data-effect=\"italics\">r</em> = 0,8694</li> <li class=\"\">Số điểm dữ liệu là <em data-effect=\"italics\">n</em> = 14. Sử dụng Bảng giá trị tới hạn 95% của hệ số tương quan mẫu ở cuối Chương 12. <em data-effect=\"italics\">n</em> – 2 = 12. Giá trị tới hạn tương ứng là 0,532. Vì 0,8694 &gt; 0,532 nên <em data-effect=\"italics\">r</em> có ý nghĩa thống kê. <span data-type=\"newline\"><br></span><em data-effect=\"italics\">ŷ</em> = –3.204 + 1,662(1990) = 103,4 CPI</li> <li class=\"\">Sử dụng chức năng LinRegTTest trên máy tính cầm tay, ta tìm được <em data-effect=\"italics\">s</em> = 25,4; khi vẽ đồ thị các đường thẳng Y2 = –3.204 + 1,662X – 2(25,4) và Y3 = –3.204 + 1,662X + 2(25,4), ta thấy không có giá trị dữ liệu nào nằm ngoài hai đường thẳng đó, tức là không xác định được giá trị ngoại lai nào. (Lưu ý rằng năm 1999 nằm rất sát đường phía trên, nhưng vẫn ở bên trong đường đó.)</li> </ol>\n<div class=\"os-figure\" id=\"eip-idp35936320\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp35936320\">\n<span data-type=\"media\" id=\"id1171151867848\" data-alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-6-3.webp\" data-media-type=\"image/png\" alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" width=\"1013\" height=\"729\" loading=\"lazy\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">12.22</span>\n\n\n\n  \n  \n</figcaption></figure></div></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><ol id=\"element-298\" type=\"a\"><li class=\"\">See <a href=\"/books/introductory-statistics-2e/12-6-outliers#eip-idp35936320\" class=\"autogenerated-content\" aria-label=\"View Figure 12.22\" data-page-slug=\"12-6-outliers\" data-page-fragment=\"eip-idp35936320\">Figure 12.22</a>.</li>\n<li class=\"\"><em data-effect=\"italics\">ŷ</em> = –3204 + 1.662<em data-effect=\"italics\">x</em> is the equation of the line of best fit.</li>\n<li class=\"\"><em data-effect=\"italics\">r</em> = 0.8694</li>\n<li class=\"\">The number of data points is <em data-effect=\"italics\">n</em> = 14. Use the 95% Critical Values of the Sample Correlation Coefficient table at the end of Chapter 12. <em data-effect=\"italics\">n</em> – 2 = 12. The corresponding critical value is 0.532. Since 0.8694 &gt; 0.532, <em data-effect=\"italics\">r</em> is significant.\n<span data-type=\"newline\"><br></span><em data-effect=\"italics\">ŷ</em> = –3204 + 1.662(1990) = 103.4 CPI</li>\n<li class=\"\">Using the calculator LinRegTTest, we find that <em data-effect=\"italics\">s</em> = 25.4 ; graphing the lines Y2 = –3204 + 1.662X – 2(25.4) and Y3 = –3204 + 1.662X + 2(25.4) shows that no data values are outside those lines, identifying no outliers. (Note that the year 1999 was very close to the upper line, but still inside it.)</li>\n</ol>\n<div class=\"os-figure\" id=\"eip-idp35936320\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp35936320\">\n<span data-type=\"media\" id=\"id1171151867848\" data-alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-6-3.webp\" data-media-type=\"image/png\" alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" width=\"1013\" height=\"729\" loading=\"lazy\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.22</span>\n\n\n\n  \n  \n</figcaption></figure></div></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><div class=\"eng sub-en\"><ol id=\"element-298\" type=\"a\"><li class=\"\">See <a href=\"/books/introductory-statistics-2e/12-6-outliers#eip-idp35936320\" class=\"autogenerated-content\" aria-label=\"View Figure 12.22\" data-page-slug=\"12-6-outliers\" data-page-fragment=\"eip-idp35936320\">Figure 12.22</a>.</li>\n<li class=\"\"><em data-effect=\"italics\">ŷ</em> = –3204 + 1.662<em data-effect=\"italics\">x</em> is the equation of the line of best fit.</li>\n<li class=\"\"><em data-effect=\"italics\">r</em> = 0.8694</li>\n<li class=\"\">The number of data points is <em data-effect=\"italics\">n</em> = 14. Use the 95% Critical Values of the Sample Correlation Coefficient table at the end of Chapter 12. <em data-effect=\"italics\">n</em> – 2 = 12. The corresponding critical value is 0.532. Since 0.8694 &gt; 0.532, <em data-effect=\"italics\">r</em> is significant.\n<span data-type=\"newline\"><br></span><em data-effect=\"italics\">ŷ</em> = –3204 + 1.662(1990) = 103.4 CPI</li>\n<li class=\"\">Using the calculator LinRegTTest, we find that <em data-effect=\"italics\">s</em> = 25.4 ; graphing the lines Y2 = –3204 + 1.662X – 2(25.4) and Y3 = –3204 + 1.662X + 2(25.4) shows that no data values are outside those lines, identifying no outliers. (Note that the year 1999 was very close to the upper line, but still inside it.)</li>\n</ol></div><div class=\"vn sub-vi\"><ol id=\"element-298\" type=\"a\"><li class=\"\">Xem Hình 12.22.</li> <li class=\"\"><em data-effect=\"italics\">ŷ</em> = –3.204 + 1,662<em data-effect=\"italics\">x</em> là phương trình của đường phù hợp nhất.</li> <li class=\"\"><em data-effect=\"italics\">r</em> = 0,8694</li> <li class=\"\">Số điểm dữ liệu là <em data-effect=\"italics\">n</em> = 14. Sử dụng Bảng giá trị tới hạn 95% của hệ số tương quan mẫu ở cuối Chương 12. <em data-effect=\"italics\">n</em> – 2 = 12. Giá trị tới hạn tương ứng là 0,532. Vì 0,8694 &gt; 0,532 nên <em data-effect=\"italics\">r</em> có ý nghĩa thống kê. <span data-type=\"newline\"><br></span><em data-effect=\"italics\">ŷ</em> = –3.204 + 1,662(1990) = 103,4 CPI</li> <li class=\"\">Sử dụng chức năng LinRegTTest trên máy tính cầm tay, ta tìm được <em data-effect=\"italics\">s</em> = 25,4; khi vẽ đồ thị các đường thẳng Y2 = –3.204 + 1,662X – 2(25,4) và Y3 = –3.204 + 1,662X + 2(25,4), ta thấy không có giá trị dữ liệu nào nằm ngoài hai đường thẳng đó, tức là không xác định được giá trị ngoại lai nào. (Lưu ý rằng năm 1999 nằm rất sát đường phía trên, nhưng vẫn ở bên trong đường đó.)</li> </ol></div>\n<div class=\"os-figure\" id=\"eip-idp35936320\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp35936320\">\n<span data-type=\"media\" id=\"id1171151867848\" data-alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-6-3.webp\" data-media-type=\"image/png\" alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" width=\"1013\" height=\"729\" loading=\"lazy\"></button>\n</span>\n<figcaption class=\"os-caption-container eng sub-en\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.22</span>\n\n\n\n  \n  \n</figcaption><figcaption class=\"os-caption-container vn sub-vi\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">12.22</span>\n\n\n\n  \n  \n</figcaption></figure></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "<ol id=\"element-298\" type=\"a\"><li class=\"\">See <a href=\"/books/introductory-statistics-2e/12-6-outliers#eip-idp35936320\" class=\"autogenerated-content\" aria-label=\"View Figure 12.22\" data-page-slug=\"12-6-outliers\" data-page-fragment=\"eip-idp35936320\">Figure 12.22</a>.</li>\n<li class=\"\"><em data-effect=\"italics\">ŷ</em> = –3204 + 1.662<em data-effect=\"italics\">x</em> is the equation of the line of best fit.</li>\n<li class=\"\"><em data-effect=\"italics\">r</em> = 0.8694</li>\n<li class=\"\">The number of data points is <em data-effect=\"italics\">n</em> = 14. Use the 95% Critical Values of the Sample Correlation Coefficient table at the end of Chapter 12. <em data-effect=\"italics\">n</em> – 2 = 12. The corresponding critical value is 0.532. Since 0.8694 &gt; 0.532, <em data-effect=\"italics\">r</em> is significant.\n<span data-type=\"newline\"><br></span><em data-effect=\"italics\">ŷ</em> = –3204 + 1.662(1990) = 103.4 CPI</li>\n<li class=\"\">Using the calculator LinRegTTest, we find that <em data-effect=\"italics\">s</em> = 25.4 ; graphing the lines Y2 = –3204 + 1.662X – 2(25.4) and Y3 = –3204 + 1.662X + 2(25.4) shows that no data values are outside those lines, identifying no outliers. (Note that the year 1999 was very close to the upper line, but still inside it.)</li>\n</ol>",
+          "vi": "<ol id=\"element-298\" type=\"a\"><li class=\"\">Xem Hình 12.22.</li> <li class=\"\"><em data-effect=\"italics\">ŷ</em> = –3.204 + 1,662<em data-effect=\"italics\">x</em> là phương trình của đường phù hợp nhất.</li> <li class=\"\"><em data-effect=\"italics\">r</em> = 0,8694</li> <li class=\"\">Số điểm dữ liệu là <em data-effect=\"italics\">n</em> = 14. Sử dụng Bảng giá trị tới hạn 95% của hệ số tương quan mẫu ở cuối Chương 12. <em data-effect=\"italics\">n</em> – 2 = 12. Giá trị tới hạn tương ứng là 0,532. Vì 0,8694 &gt; 0,532 nên <em data-effect=\"italics\">r</em> có ý nghĩa thống kê. <span data-type=\"newline\"><br></span><em data-effect=\"italics\">ŷ</em> = –3.204 + 1,662(1990) = 103,4 CPI</li> <li class=\"\">Sử dụng chức năng LinRegTTest trên máy tính cầm tay, ta tìm được <em data-effect=\"italics\">s</em> = 25,4; khi vẽ đồ thị các đường thẳng Y2 = –3.204 + 1,662X – 2(25,4) và Y3 = –3.204 + 1,662X + 2(25,4), ta thấy không có giá trị dữ liệu nào nằm ngoài hai đường thẳng đó, tức là không xác định được giá trị ngoại lai nào. (Lưu ý rằng năm 1999 nằm rất sát đường phía trên, nhưng vẫn ở bên trong đường đó.)</li> </ol>",
+          "enClean": "See Figure 12.22. ŷ = –3204 + 1.662x is the equation of the line of best fit. r = 0.8694 The number of data points is n = 14. Use the 95% Critical Values of the Sample Correlation Coefficient table at the end of Chapter 12. n – 2 = 12. The corresponding critical value is 0.532. Since 0.8694 > 0.532, r is significant. ŷ = –3204 + 1.662(1990) = 103.4 CPI Using the calculator LinRegTTest, we find that s = 25.4 ; graphing the lines Y2 = –3204 + 1.662X – 2(25.4) and Y3 = –3204 + 1.662X + 2(25.4) shows that no data values are outside those lines, identifying no outliers. (Note that the year 1999 was very close to the upper line, but still inside it.)",
+          "viClean": "Xem Hình 12.22. ŷ = –3.204 + 1,662x là phương trình của đường phù hợp nhất. r = 0,8694 Số điểm dữ liệu là n = 14. Sử dụng Bảng giá trị tới hạn 95% của hệ số tương quan mẫu ở cuối Chương 12. n – 2 = 12. Giá trị tới hạn tương ứng là 0,532. Vì 0,8694 > 0,532 nên r có ý nghĩa thống kê. ŷ = –3.204 + 1,662(1990) = 103,4 CPI Sử dụng chức năng LinRegTTest trên máy tính cầm tay, ta tìm được s = 25,4; khi vẽ đồ thị các đường thẳng Y2 = –3.204 + 1,662X – 2(25,4) và Y3 = –3.204 + 1,662X + 2(25,4), ta thấy không có giá trị dữ liệu nào nằm ngoài hai đường thẳng đó, tức là không xác định được giá trị ngoại lai nào. (Lưu ý rằng năm 1999 nằm rất sát đường phía trên, nhưng vẫn ở bên trong đường đó.)"
+        },
+        {
+          "en": "<div class=\"os-figure\" id=\"eip-idp35936320\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp35936320\">\n<span data-type=\"media\" id=\"id1171151867848\" data-alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-6-3.webp\" data-media-type=\"image/png\" alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" width=\"1013\" height=\"729\" loading=\"lazy\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.22</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+          "vi": "<div class=\"os-figure\" id=\"eip-idp35936320\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"eip-idp35936320\">\n<span data-type=\"media\" id=\"id1171151867848\" data-alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-6-3.webp\" data-media-type=\"image/png\" alt=\"Scatter plot and line of best fit of the consumer price index data, on the y-axis, and year data, on the x-axis.\" width=\"1013\" height=\"729\" loading=\"lazy\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Hình </span>\n<span class=\"os-number\">12.22</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+          "enClean": "Figure 12.22",
+          "viClean": "Hình 12.22"
+        }
+      ]
+    },
+    {
+      "id": "eip-413",
+      "type": "callout",
+      "titleVi": "LƯU Ý",
+      "titleEn": "NOTE",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"><p id=\"fs-idp122850352-vn\" class=\"vn\">Trong ví dụ này, hãy chú ý đến mẫu hình của các điểm so với đường thẳng. Mặc dù hệ số tương quan có ý nghĩa thống kê, mẫu hình trên biểu đồ phân tán cho thấy một đường cong sẽ là mô hình thích hợp hơn đường thẳng. Trong ví dụ này, nhà thống kê nên ưu tiên dùng các phương pháp khác để khớp một đường cong với dữ liệu này, thay vì mô hình hóa dữ liệu bằng đường thẳng đã tìm được. Bên cạnh việc thực hiện các phép tính, khi quyết định mô hình tuyến tính có phù hợp hay không, việc xem xét biểu đồ phân tán luôn rất quan trọng.</p></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"><p id=\"fs-idp122850352\" class=\"eng\">In the example, notice the pattern of the points compared to the line. Although the correlation coefficient is significant, the pattern in the scatterplot indicates that a curve would be a more appropriate model to use than a line. In this example, a statistician should prefer to use other methods to fit a curve to this data, rather than model the data with the line we found. In addition to doing the calculations, it is always important to look at the scatterplot when deciding whether a linear model is appropriate.</p></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"><p id=\"fs-idp122850352\" class=\"eng sub-en\">In the example, notice the pattern of the points compared to the line. Although the correlation coefficient is significant, the pattern in the scatterplot indicates that a curve would be a more appropriate model to use than a line. In this example, a statistician should prefer to use other methods to fit a curve to this data, rather than model the data with the line we found. In addition to doing the calculations, it is always important to look at the scatterplot when deciding whether a linear model is appropriate.</p><p id=\"fs-idp122850352-vn\" class=\"vn sub-vi\">Trong ví dụ này, hãy chú ý đến mẫu hình của các điểm so với đường thẳng. Mặc dù hệ số tương quan có ý nghĩa thống kê, mẫu hình trên biểu đồ phân tán cho thấy một đường cong sẽ là mô hình thích hợp hơn đường thẳng. Trong ví dụ này, nhà thống kê nên ưu tiên dùng các phương pháp khác để khớp một đường cong với dữ liệu này, thay vì mô hình hóa dữ liệu bằng đường thẳng đã tìm được. Bên cạnh việc thực hiện các phép tính, khi quyết định mô hình tuyến tính có phù hợp hay không, việc xem xét biểu đồ phân tán luôn rất quan trọng.</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "In the example, notice the pattern of the points compared to the line.  Although the correlation coefficient is significant, the pattern in the scatterplot indicates that a curve would be a more appropriate model to use than a line.  In this example, a statistician should prefer to use other methods to fit a curve to this data, rather than model the data with the line we found. In addition to doing the calculations, it is always important to look at the scatterplot when deciding whether a linear model is appropriate.",
+          "vi": "Trong ví dụ này, hãy chú ý đến mẫu hình của các điểm so với đường thẳng. Mặc dù hệ số tương quan có ý nghĩa thống kê, mẫu hình trên biểu đồ phân tán cho thấy một đường cong sẽ là mô hình thích hợp hơn đường thẳng. Trong ví dụ này, nhà thống kê nên ưu tiên dùng các phương pháp khác để khớp một đường cong với dữ liệu này, thay vì mô hình hóa dữ liệu bằng đường thẳng đã tìm được. Bên cạnh việc thực hiện các phép tính, khi quyết định mô hình tuyến tính có phù hợp hay không, việc xem xét biểu đồ phân tán luôn rất quan trọng.",
+          "enClean": "In the example, notice the pattern of the points compared to the line. Although the correlation coefficient is significant, the pattern in the scatterplot indicates that a curve would be a more appropriate model to use than a line. In this example, a statistician should prefer to use other methods to fit a curve to this data, rather than model the data with the line we found. In addition to doing the calculations, it is always important to look at the scatterplot when deciding whether a linear model is appropriate.",
+          "viClean": "Trong ví dụ này, hãy chú ý đến mẫu hình của các điểm so với đường thẳng. Mặc dù hệ số tương quan có ý nghĩa thống kê, mẫu hình trên biểu đồ phân tán cho thấy một đường cong sẽ là mô hình thích hợp hơn đường thẳng. Trong ví dụ này, nhà thống kê nên ưu tiên dùng các phương pháp khác để khớp một đường cong với dữ liệu này, thay vì mô hình hóa dữ liệu bằng đường thẳng đã tìm được. Bên cạnh việc thực hiện các phép tính, khi quyết định mô hình tuyến tính có phù hợp hay không, việc xem xét biểu đồ phân tán luôn rất quan trọng."
+        }
+      ]
+    },
+    {
+      "id": "eip-983",
+      "type": "paragraph",
+      "en": "If you are interested in seeing more years of data, visit the Bureau of Labor Statistics CPI website ftp://ftp.bls.gov/pub/special.requests/cpi/cpiai.txt; our data is taken from the column entitled \"Annual Avg.\" (third column from the right). For example you could add more current years of data. Try adding the more recent years: 2010: CPI = 219.2; 2020: CPI = 258.0; 2023: CPI = 299.2. See how it affects the model. (Check: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover><mi>y</mi><mo>⏜</mo></mover><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mrow><mo>-</mo><mn>5030</mn></mrow><mo>+</mo><mn>2</mn></mrow></mrow><mo>.</mo><mrow><mn>598</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math></span>; <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>r</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>9067</mn></mrow></math></span>. Is r significant? Is the fit better with the addition of the new points?)",
+      "vi": "Nếu bạn muốn xem thêm dữ liệu của các năm khác, hãy truy cập trang web CPI của Cục Thống kê Lao động Hoa Kỳ (Bureau of Labor Statistics) tại ftp://ftp.bls.gov/pub/special.requests/cpi/cpiai.txt; dữ liệu của chúng tôi được lấy từ cột có tiêu đề \"Annual Avg.\" (cột thứ ba từ bên phải). Chẳng hạn, bạn có thể bổ sung dữ liệu của những năm gần đây hơn. Hãy thử thêm dữ liệu các năm gần đây: 2010: CPI = 219,2; 2020: CPI = 258,0; 2023: CPI = 299,2. Hãy xem điều này ảnh hưởng đến mô hình như thế nào. (Kiểm tra: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mover><mi>y</mi><mo>⏜</mo></mover><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mrow><mo>-</mo><mn>5.030</mn></mrow><mo>+</mo><mn>2</mn></mrow></mrow><mo>,</mo><mrow><mn>598</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math></span>; <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>r</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>9067</mn></mrow></math></span>. r có ý nghĩa thống kê không? Việc bổ sung các điểm mới có làm cho độ khớp tốt hơn không?)",
+      "enClean": "If you are interested in seeing more years of data, visit the Bureau of Labor Statistics CPI website ftp://ftp.bls.gov/pub/special.requests/cpi/cpiai.txt; our data is taken from the column entitled \"Annual Avg.\" (third column from the right). For example you could add more current years of data. Try adding the more recent years: 2010: CPI = 219.2; 2020: CPI = 258.0; 2023: CPI = 299.2. See how it affects the model. (Check: y⏜ =-5030+2.598x; r = 0.9067. Is r significant? Is the fit better with the addition of the new points?)",
+      "viClean": "Nếu bạn muốn xem thêm dữ liệu của các năm khác, hãy truy cập trang web CPI của Cục Thống kê Lao động Hoa Kỳ (Bureau of Labor Statistics) tại ftp://ftp.bls.gov/pub/special.requests/cpi/cpiai.txt; dữ liệu của chúng tôi được lấy từ cột có tiêu đề \"Annual Avg.\" (cột thứ ba từ bên phải). Chẳng hạn, bạn có thể bổ sung dữ liệu của những năm gần đây hơn. Hãy thử thêm dữ liệu các năm gần đây: 2010: CPI = 219,2; 2020: CPI = 258,0; 2023: CPI = 299,2. Hãy xem điều này ảnh hưởng đến mô hình như thế nào. (Kiểm tra: y⏜ =-5.030+2,598x; r = 0,9067. r có ý nghĩa thống kê không? Việc bổ sung các điểm mới có làm cho độ khớp tốt hơn không?)"
+    },
+    {
+      "id": "fs-idm58078240",
+      "type": "callout",
+      "titleVi": "Thử làm 12.14",
+      "titleEn": "Try It 12.14",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-298\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-109\"><div class=\"os-problem-container\"> <p id=\"eip-987-vn\" class=\"vn\">Bảng sau đây cho biết mức độ phát triển kinh tế, được đo bằng thu nhập bình quân đầu người PCINC.</p> <div class=\"os-table\" id=\"eip-idm147482064\"><table data-id=\"eip-idm147482064\" data-summary=\"..\"><thead> <tr> <th scope=\"col\" class=\"vn\">Năm</th> <th scope=\"col\" class=\"vn\">PCINC</th> <th scope=\"col\" class=\"vn\">Năm</th> <th scope=\"col\" class=\"vn\">PCINC</th> </tr> </thead><tbody> <tr> <td class=\"vn\">1870</td> <td class=\"vn\">340</td> <td class=\"vn\">1920</td> <td class=\"vn\">1.050</td> </tr> <tr> <td class=\"vn\">1880</td> <td class=\"vn\">499</td> <td class=\"vn\">1930</td> <td class=\"vn\">1.170</td> </tr> <tr> <td class=\"vn\">1890</td> <td class=\"vn\">592</td> <td class=\"vn\">1940</td> <td class=\"vn\">1.364</td> </tr> <tr> <td class=\"vn\">1900</td> <td class=\"vn\">757</td> <td class=\"vn\">1950</td> <td class=\"vn\">1.836</td> </tr> <tr> <td class=\"vn\">1910</td> <td class=\"vn\">927</td> <td class=\"vn\">1960</td> <td class=\"vn\">2.132</td> </tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> <ol id=\"eip-idm165132224\" type=\"a\"> <li class=\"vn\">Đâu là biến số độc lập và biến số phụ thuộc?</li> <li class=\"vn\">Vẽ biểu đồ phân tán.</li> <li class=\"vn\">Dùng hồi quy để tìm đường phù hợp nhất và hệ số tương quan.</li> <li class=\"vn\">Diễn giải ý nghĩa của hệ số tương quan.</li> <li class=\"vn\">Có mối quan hệ tuyến tính giữa các biến số hay không?</li> <li class=\"vn\">Tìm hệ số xác định và diễn giải hệ số này.</li> <li class=\"vn\">Hệ số góc của phương trình hồi quy là bao nhiêu? Hệ số này có ý nghĩa gì?</li> <li class=\"vn\">Sử dụng đường phù hợp nhất để ước tính PCINC cho năm 1900 và năm 2000.</li> <li class=\"vn\">Xác định xem có giá trị ngoại lai nào hay không.</li> </ol> </div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-298\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-109\"><div class=\"os-problem-container\"> <p id=\"eip-987\" class=\"eng\">The following table shows economic development measured in per capita income PCINC.</p> <div class=\"os-table\" id=\"eip-idm147482064\"><table data-id=\"eip-idm147482064\" data-summary=\"..\"><thead> <tr> <th scope=\"col\" class=\"eng\">Year</th> <th scope=\"col\" class=\"eng\">PCINC</th> <th scope=\"col\" class=\"eng\">Year</th> <th scope=\"col\" class=\"eng\">PCINC</th> </tr> </thead><tbody> <tr> <td class=\"eng\">1870</td> <td class=\"eng\">340</td> <td class=\"eng\">1920</td> <td class=\"eng\">1050</td> </tr> <tr> <td class=\"eng\">1880</td> <td class=\"eng\">499</td> <td class=\"eng\">1930</td> <td class=\"eng\">1170</td> </tr> <tr> <td class=\"eng\">1890</td> <td class=\"eng\">592</td> <td class=\"eng\">1940</td> <td class=\"eng\">1364</td> </tr> <tr> <td class=\"eng\">1900</td> <td class=\"eng\">757</td> <td class=\"eng\">1950</td> <td class=\"eng\">1836</td> </tr> <tr> <td class=\"eng\">1910</td> <td class=\"eng\">927</td> <td class=\"eng\">1960</td> <td class=\"eng\">2132</td> </tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> <ol id=\"eip-idm165132224\" type=\"a\"> <li class=\"eng\">What are the independent and dependent variables?</li> <li class=\"eng\">Draw a scatter plot.</li> <li class=\"eng\">Use regression to find the line of best fit and the correlation coefficient.</li> <li class=\"eng\">Interpret the significance of the correlation coefficient.</li> <li class=\"eng\">Is there a linear relationship between the variables?</li> <li class=\"eng\">Find the coefficient of determination and interpret it.</li> <li class=\"eng\">What is the slope of the regression equation? What does it mean?</li> <li class=\"eng\">Use the line of best fit to estimate PCINC for 1900, for 2000.</li> <li class=\"eng\">Determine if there are any outliers.</li> </ol> </div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-298\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"eip-109\"><div class=\"os-problem-container\"> <p id=\"eip-987\" class=\"eng sub-en\">The following table shows economic development measured in per capita income PCINC.</p><p id=\"eip-987-vn\" class=\"vn sub-vi\">Bảng sau đây cho biết mức độ phát triển kinh tế, được đo bằng thu nhập bình quân đầu người PCINC.</p> <div class=\"os-table\" id=\"eip-idm147482064\"><table data-id=\"eip-idm147482064\" data-summary=\"..\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Year</th><th scope=\"col\" class=\"vn visible\">Năm</th> <th scope=\"col\" class=\"eng hidden\">PCINC</th><th scope=\"col\" class=\"vn visible\">PCINC</th> <th scope=\"col\" class=\"eng hidden\">Year</th><th scope=\"col\" class=\"vn visible\">Năm</th> <th scope=\"col\" class=\"eng hidden\">PCINC</th><th scope=\"col\" class=\"vn visible\">PCINC</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">1870</td><td class=\"vn visible\">1870</td> <td class=\"eng hidden\">340</td><td class=\"vn visible\">340</td> <td class=\"eng hidden\">1920</td><td class=\"vn visible\">1920</td> <td class=\"eng hidden\">1050</td><td class=\"vn visible\">1.050</td> </tr> <tr> <td class=\"eng hidden\">1880</td><td class=\"vn visible\">1880</td> <td class=\"eng hidden\">499</td><td class=\"vn visible\">499</td> <td class=\"eng hidden\">1930</td><td class=\"vn visible\">1930</td> <td class=\"eng hidden\">1170</td><td class=\"vn visible\">1.170</td> </tr> <tr> <td class=\"eng hidden\">1890</td><td class=\"vn visible\">1890</td> <td class=\"eng hidden\">592</td><td class=\"vn visible\">592</td> <td class=\"eng hidden\">1940</td><td class=\"vn visible\">1940</td> <td class=\"eng hidden\">1364</td><td class=\"vn visible\">1.364</td> </tr> <tr> <td class=\"eng hidden\">1900</td><td class=\"vn visible\">1900</td> <td class=\"eng hidden\">757</td><td class=\"vn visible\">757</td> <td class=\"eng hidden\">1950</td><td class=\"vn visible\">1950</td> <td class=\"eng hidden\">1836</td><td class=\"vn visible\">1.836</td> </tr> <tr> <td class=\"eng hidden\">1910</td><td class=\"vn visible\">1910</td> <td class=\"eng hidden\">927</td><td class=\"vn visible\">927</td> <td class=\"eng hidden\">1960</td><td class=\"vn visible\">1960</td> <td class=\"eng hidden\">2132</td><td class=\"vn visible\">2.132</td> </tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn sub-vi\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.8</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> <ol id=\"eip-idm165132224\" type=\"a\"> <li class=\"eng sub-en\">What are the independent and dependent variables?</li><li class=\"vn sub-vi\">Đâu là biến số độc lập và biến số phụ thuộc?</li> <li class=\"eng sub-en\">Draw a scatter plot.</li><li class=\"vn sub-vi\">Vẽ biểu đồ phân tán.</li> <li class=\"eng sub-en\">Use regression to find the line of best fit and the correlation coefficient.</li><li class=\"vn sub-vi\">Dùng hồi quy để tìm đường phù hợp nhất và hệ số tương quan.</li> <li class=\"eng sub-en\">Interpret the significance of the correlation coefficient.</li><li class=\"vn sub-vi\">Diễn giải ý nghĩa của hệ số tương quan.</li> <li class=\"eng sub-en\">Is there a linear relationship between the variables?</li><li class=\"vn sub-vi\">Có mối quan hệ tuyến tính giữa các biến số hay không?</li> <li class=\"eng sub-en\">Find the coefficient of determination and interpret it.</li><li class=\"vn sub-vi\">Tìm hệ số xác định và diễn giải hệ số này.</li> <li class=\"eng sub-en\">What is the slope of the regression equation? What does it mean?</li><li class=\"vn sub-vi\">Hệ số góc của phương trình hồi quy là bao nhiêu? Hệ số này có ý nghĩa gì?</li> <li class=\"eng sub-en\">Use the line of best fit to estimate PCINC for 1900, for 2000.</li><li class=\"vn sub-vi\">Sử dụng đường phù hợp nhất để ước tính PCINC cho năm 1900 và năm 2000.</li> <li class=\"eng sub-en\">Determine if there are any outliers.</li><li class=\"vn sub-vi\">Xác định xem có giá trị ngoại lai nào hay không.</li> </ol> </div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "The following table shows economic development measured in per capita income PCINC.",
+          "vi": "Bảng sau đây cho biết mức độ phát triển kinh tế, được đo bằng thu nhập bình quân đầu người PCINC.",
+          "enClean": "The following table shows economic development measured in per capita income PCINC.",
+          "viClean": "Bảng sau đây cho biết mức độ phát triển kinh tế, được đo bằng thu nhập bình quân đầu người PCINC."
+        }
+      ],
+      "items": [
+        {
+          "en": "What are the independent and dependent variables?",
+          "vi": "Đâu là biến số độc lập và biến số phụ thuộc?"
+        },
+        {
+          "en": "Draw a scatter plot.",
+          "vi": "Vẽ biểu đồ phân tán."
+        },
+        {
+          "en": "Use regression to find the line of best fit and the correlation coefficient.",
+          "vi": "Dùng hồi quy để tìm đường phù hợp nhất và hệ số tương quan."
+        },
+        {
+          "en": "Interpret the significance of the correlation coefficient.",
+          "vi": "Diễn giải ý nghĩa của hệ số tương quan."
+        },
+        {
+          "en": "Is there a linear relationship between the variables?",
+          "vi": "Có mối quan hệ tuyến tính giữa các biến số hay không?"
+        },
+        {
+          "en": "Find the coefficient of determination and interpret it.",
+          "vi": "Tìm hệ số xác định và diễn giải hệ số này."
+        },
+        {
+          "en": "What is the slope of the regression equation? What does it mean?",
+          "vi": "Hệ số góc của phương trình hồi quy là bao nhiêu? Hệ số này có ý nghĩa gì?"
+        },
+        {
+          "en": "Use the line of best fit to estimate PCINC for 1900, for 2000.",
+          "vi": "Sử dụng đường phù hợp nhất để ước tính PCINC cho năm 1900 và năm 2000."
+        },
+        {
+          "en": "Determine if there are any outliers.",
+          "vi": "Xác định xem có giá trị ngoại lai nào hay không."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "95% Critical Values of the Sample Correlation Coefficient Table",
+      "vi": "Bảng giá trị tới hạn 95% của hệ số tương quan mẫu",
+      "enClean": "95% Critical Values of the Sample Correlation Coefficient Table",
+      "viClean": "Bảng giá trị tới hạn 95% của hệ số tương quan mẫu"
+    },
+    {
+      "id": "eip-idm31993488",
+      "type": "table",
+      "number": "12.9",
+      "numberVi": "Bảng 12.9",
+      "numberEn": "Table 12.9",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"eip-idm31993488\" data-summary=\"This table presents the 95% Critical Values of the Sample Correlation Coefficient with Degrees of Freedom in the first column and Critical Values in the second column.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"vn\">Bậc tự do: <em data-effect=\"italics\">n</em> – 2</th> <th scope=\"col\" class=\"vn\">Các giá trị tới hạn: (+ và –)</th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"vn\">1</td> <td data-align=\"center\" class=\"vn\">0,997</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">2</td> <td data-align=\"center\" class=\"vn\">0,950</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">3</td> <td data-align=\"center\" class=\"vn\">0,878</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">4</td> <td data-align=\"center\" class=\"vn\">0,811</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">5</td> <td data-align=\"center\" class=\"vn\">0,754</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">6</td> <td data-align=\"center\" class=\"vn\">0,707</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">7</td> <td data-align=\"center\" class=\"vn\">0,666</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">8</td> <td data-align=\"center\" class=\"vn\">0,632</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">9</td> <td data-align=\"center\" class=\"vn\">0,602</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">10</td> <td data-align=\"center\" class=\"vn\">0,576</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">11</td> <td data-align=\"center\" class=\"vn\">0,555</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">12</td> <td data-align=\"center\" class=\"vn\">0,532</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">13</td> <td data-align=\"center\" class=\"vn\">0,514</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">14</td> <td data-align=\"center\" class=\"vn\">0,497</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">15</td> <td data-align=\"center\" class=\"vn\">0,482</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">16</td> <td data-align=\"center\" class=\"vn\">0,468</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">17</td> <td data-align=\"center\" class=\"vn\">0,456</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">18</td> <td data-align=\"center\" class=\"vn\">0,444</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">19</td> <td data-align=\"center\" class=\"vn\">0,433</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">20</td> <td data-align=\"center\" class=\"vn\">0,423</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">21</td> <td data-align=\"center\" class=\"vn\">0,413</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">22</td> <td data-align=\"center\" class=\"vn\">0,404</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">23</td> <td data-align=\"center\" class=\"vn\">0,396</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">24</td> <td data-align=\"center\" class=\"vn\">0,388</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">25</td> <td data-align=\"center\" class=\"vn\">0,381</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">26</td> <td data-align=\"center\" class=\"vn\">0,374</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">27</td> <td data-align=\"center\" class=\"vn\">0,367</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">28</td> <td data-align=\"center\" class=\"vn\">0,361</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">29</td> <td data-align=\"center\" class=\"vn\">0,355</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">30</td> <td data-align=\"center\" class=\"vn\">0,349</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">40</td> <td data-align=\"center\" class=\"vn\">0,304</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">50</td> <td data-align=\"center\" class=\"vn\">0,273</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">60</td> <td data-align=\"center\" class=\"vn\">0,250</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">70</td> <td data-align=\"center\" class=\"vn\">0,232</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">80</td> <td data-align=\"center\" class=\"vn\">0,217</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">90</td> <td data-align=\"center\" class=\"vn\">0,205</td> </tr> <tr> <td data-align=\"center\" class=\"vn\">100</td> <td data-align=\"center\" class=\"vn\">0,195</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"eip-idm31993488\" data-summary=\"This table presents the 95% Critical Values of the Sample Correlation Coefficient with Degrees of Freedom in the first column and Critical Values in the second column.\" class=\"styled-reader-table\"><thead> <tr> <th scope=\"col\" class=\"eng\">Degrees of Freedom: <em data-effect=\"italics\">n</em> – 2</th> <th scope=\"col\" class=\"eng\">Critical Values: (+ and –)</th> </tr> </thead><tbody> <tr> <td data-align=\"center\" class=\"eng\">1</td> <td data-align=\"center\" class=\"eng\">0.997</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">2</td> <td data-align=\"center\" class=\"eng\">0.950</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">3</td> <td data-align=\"center\" class=\"eng\">0.878</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">4</td> <td data-align=\"center\" class=\"eng\">0.811</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">5</td> <td data-align=\"center\" class=\"eng\">0.754</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">6</td> <td data-align=\"center\" class=\"eng\">0.707</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">7</td> <td data-align=\"center\" class=\"eng\">0.666</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">8</td> <td data-align=\"center\" class=\"eng\">0.632</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">9</td> <td data-align=\"center\" class=\"eng\">0.602</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">10</td> <td data-align=\"center\" class=\"eng\">0.576</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">11</td> <td data-align=\"center\" class=\"eng\">0.555</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">12</td> <td data-align=\"center\" class=\"eng\">0.532</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">13</td> <td data-align=\"center\" class=\"eng\">0.514</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">14</td> <td data-align=\"center\" class=\"eng\">0.497</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">15</td> <td data-align=\"center\" class=\"eng\">0.482</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">16</td> <td data-align=\"center\" class=\"eng\">0.468</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">17</td> <td data-align=\"center\" class=\"eng\">0.456</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">18</td> <td data-align=\"center\" class=\"eng\">0.444</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">19</td> <td data-align=\"center\" class=\"eng\">0.433</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">20</td> <td data-align=\"center\" class=\"eng\">0.423</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">21</td> <td data-align=\"center\" class=\"eng\">0.413</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">22</td> <td data-align=\"center\" class=\"eng\">0.404</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">23</td> <td data-align=\"center\" class=\"eng\">0.396</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">24</td> <td data-align=\"center\" class=\"eng\">0.388</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">25</td> <td data-align=\"center\" class=\"eng\">0.381</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">26</td> <td data-align=\"center\" class=\"eng\">0.374</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">27</td> <td data-align=\"center\" class=\"eng\">0.367</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">28</td> <td data-align=\"center\" class=\"eng\">0.361</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">29</td> <td data-align=\"center\" class=\"eng\">0.355</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">30</td> <td data-align=\"center\" class=\"eng\">0.349</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">40</td> <td data-align=\"center\" class=\"eng\">0.304</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">50</td> <td data-align=\"center\" class=\"eng\">0.273</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">60</td> <td data-align=\"center\" class=\"eng\">0.250</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">70</td> <td data-align=\"center\" class=\"eng\">0.232</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">80</td> <td data-align=\"center\" class=\"eng\">0.217</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">90</td> <td data-align=\"center\" class=\"eng\">0.205</td> </tr> <tr> <td data-align=\"center\" class=\"eng\">100</td> <td data-align=\"center\" class=\"eng\">0.195</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"eip-idm31993488\" data-summary=\"This table presents the 95% Critical Values of the Sample Correlation Coefficient with Degrees of Freedom in the first column and Critical Values in the second column.\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Bậc tự do: <em data-effect=\"italics\">n</em> – 2</div><div class=\"th-en\">Degrees of Freedom: <em data-effect=\"italics\">n</em> – 2</div></th> <th><div class=\"th-vi\">Các giá trị tới hạn: (+ và –)</div><div class=\"th-en\">Critical Values: (+ and –)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">0,997</div><div class=\"cell-en\">0.997</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">0,950</div><div class=\"cell-en\">0.950</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">0,878</div><div class=\"cell-en\">0.878</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">0,811</div><div class=\"cell-en\">0.811</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">0,754</div><div class=\"cell-en\">0.754</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">0,707</div><div class=\"cell-en\">0.707</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">0,666</div><div class=\"cell-en\">0.666</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">0,632</div><div class=\"cell-en\">0.632</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">0,602</div><div class=\"cell-en\">0.602</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">0,576</div><div class=\"cell-en\">0.576</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">0,555</div><div class=\"cell-en\">0.555</div></td> </tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">0,532</div><div class=\"cell-en\">0.532</div></td> </tr> <tr> <td><div class=\"cell-vi\">13</div><div class=\"cell-en\">13</div></td> <td><div class=\"cell-vi\">0,514</div><div class=\"cell-en\">0.514</div></td> </tr> <tr> <td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> <td><div class=\"cell-vi\">0,497</div><div class=\"cell-en\">0.497</div></td> </tr> <tr> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">0,482</div><div class=\"cell-en\">0.482</div></td> </tr> <tr> <td><div class=\"cell-vi\">16</div><div class=\"cell-en\">16</div></td> <td><div class=\"cell-vi\">0,468</div><div class=\"cell-en\">0.468</div></td> </tr> <tr> <td><div class=\"cell-vi\">17</div><div class=\"cell-en\">17</div></td> <td><div class=\"cell-vi\">0,456</div><div class=\"cell-en\">0.456</div></td> </tr> <tr> <td><div class=\"cell-vi\">18</div><div class=\"cell-en\">18</div></td> <td><div class=\"cell-vi\">0,444</div><div class=\"cell-en\">0.444</div></td> </tr> <tr> <td><div class=\"cell-vi\">19</div><div class=\"cell-en\">19</div></td> <td><div class=\"cell-vi\">0,433</div><div class=\"cell-en\">0.433</div></td> </tr> <tr> <td><div class=\"cell-vi\">20</div><div class=\"cell-en\">20</div></td> <td><div class=\"cell-vi\">0,423</div><div class=\"cell-en\">0.423</div></td> </tr> <tr> <td><div class=\"cell-vi\">21</div><div class=\"cell-en\">21</div></td> <td><div class=\"cell-vi\">0,413</div><div class=\"cell-en\">0.413</div></td> </tr> <tr> <td><div class=\"cell-vi\">22</div><div class=\"cell-en\">22</div></td> <td><div class=\"cell-vi\">0,404</div><div class=\"cell-en\">0.404</div></td> </tr> <tr> <td><div class=\"cell-vi\">23</div><div class=\"cell-en\">23</div></td> <td><div class=\"cell-vi\">0,396</div><div class=\"cell-en\">0.396</div></td> </tr> <tr> <td><div class=\"cell-vi\">24</div><div class=\"cell-en\">24</div></td> <td><div class=\"cell-vi\">0,388</div><div class=\"cell-en\">0.388</div></td> </tr> <tr> <td><div class=\"cell-vi\">25</div><div class=\"cell-en\">25</div></td> <td><div class=\"cell-vi\">0,381</div><div class=\"cell-en\">0.381</div></td> </tr> <tr> <td><div class=\"cell-vi\">26</div><div class=\"cell-en\">26</div></td> <td><div class=\"cell-vi\">0,374</div><div class=\"cell-en\">0.374</div></td> </tr> <tr> <td><div class=\"cell-vi\">27</div><div class=\"cell-en\">27</div></td> <td><div class=\"cell-vi\">0,367</div><div class=\"cell-en\">0.367</div></td> </tr> <tr> <td><div class=\"cell-vi\">28</div><div class=\"cell-en\">28</div></td> <td><div class=\"cell-vi\">0,361</div><div class=\"cell-en\">0.361</div></td> </tr> <tr> <td><div class=\"cell-vi\">29</div><div class=\"cell-en\">29</div></td> <td><div class=\"cell-vi\">0,355</div><div class=\"cell-en\">0.355</div></td> </tr> <tr> <td><div class=\"cell-vi\">30</div><div class=\"cell-en\">30</div></td> <td><div class=\"cell-vi\">0,349</div><div class=\"cell-en\">0.349</div></td> </tr> <tr> <td><div class=\"cell-vi\">40</div><div class=\"cell-en\">40</div></td> <td><div class=\"cell-vi\">0,304</div><div class=\"cell-en\">0.304</div></td> </tr> <tr> <td><div class=\"cell-vi\">50</div><div class=\"cell-en\">50</div></td> <td><div class=\"cell-vi\">0,273</div><div class=\"cell-en\">0.273</div></td> </tr> <tr> <td><div class=\"cell-vi\">60</div><div class=\"cell-en\">60</div></td> <td><div class=\"cell-vi\">0,250</div><div class=\"cell-en\">0.250</div></td> </tr> <tr> <td><div class=\"cell-vi\">70</div><div class=\"cell-en\">70</div></td> <td><div class=\"cell-vi\">0,232</div><div class=\"cell-en\">0.232</div></td> </tr> <tr> <td><div class=\"cell-vi\">80</div><div class=\"cell-en\">80</div></td> <td><div class=\"cell-vi\">0,217</div><div class=\"cell-en\">0.217</div></td> </tr> <tr> <td><div class=\"cell-vi\">90</div><div class=\"cell-en\">90</div></td> <td><div class=\"cell-vi\">0,205</div><div class=\"cell-en\">0.205</div></td> </tr> <tr> <td><div class=\"cell-vi\">100</div><div class=\"cell-en\">100</div></td> <td><div class=\"cell-vi\">0,195</div><div class=\"cell-en\">0.195</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Degrees of Freedom: n – 2",
+          "vi": "Bậc tự do: n – 2",
+          "enHtml": "Degrees of Freedom: <em data-effect=\"italics\">n</em> – 2",
+          "viHtml": "Bậc tự do: <em data-effect=\"italics\">n</em> – 2"
+        },
+        {
+          "en": "Critical Values: (+ and –)",
+          "vi": "Các giá trị tới hạn: (+ và –)",
+          "enHtml": "Critical Values: (+ and –)",
+          "viHtml": "Các giá trị tới hạn: (+ và –)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "0.997",
+            "vi": "0,997",
+            "enHtml": "0.997",
+            "viHtml": "0,997"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "0.950",
+            "vi": "0,950",
+            "enHtml": "0.950",
+            "viHtml": "0,950"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "0.878",
+            "vi": "0,878",
+            "enHtml": "0.878",
+            "viHtml": "0,878"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "0.811",
+            "vi": "0,811",
+            "enHtml": "0.811",
+            "viHtml": "0,811"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "0.754",
+            "vi": "0,754",
+            "enHtml": "0.754",
+            "viHtml": "0,754"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "0.707",
+            "vi": "0,707",
+            "enHtml": "0.707",
+            "viHtml": "0,707"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "0.666",
+            "vi": "0,666",
+            "enHtml": "0.666",
+            "viHtml": "0,666"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "0.632",
+            "vi": "0,632",
+            "enHtml": "0.632",
+            "viHtml": "0,632"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "0.602",
+            "vi": "0,602",
+            "enHtml": "0.602",
+            "viHtml": "0,602"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "0.576",
+            "vi": "0,576",
+            "enHtml": "0.576",
+            "viHtml": "0,576"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "0.555",
+            "vi": "0,555",
+            "enHtml": "0.555",
+            "viHtml": "0,555"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "0.532",
+            "vi": "0,532",
+            "enHtml": "0.532",
+            "viHtml": "0,532"
+          }
+        ],
+        [
+          {
+            "en": "13",
+            "vi": "13",
+            "enHtml": "13",
+            "viHtml": "13"
+          },
+          {
+            "en": "0.514",
+            "vi": "0,514",
+            "enHtml": "0.514",
+            "viHtml": "0,514"
+          }
+        ],
+        [
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          },
+          {
+            "en": "0.497",
+            "vi": "0,497",
+            "enHtml": "0.497",
+            "viHtml": "0,497"
+          }
+        ],
+        [
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "0.482",
+            "vi": "0,482",
+            "enHtml": "0.482",
+            "viHtml": "0,482"
+          }
+        ],
+        [
+          {
+            "en": "16",
+            "vi": "16",
+            "enHtml": "16",
+            "viHtml": "16"
+          },
+          {
+            "en": "0.468",
+            "vi": "0,468",
+            "enHtml": "0.468",
+            "viHtml": "0,468"
+          }
+        ],
+        [
+          {
+            "en": "17",
+            "vi": "17",
+            "enHtml": "17",
+            "viHtml": "17"
+          },
+          {
+            "en": "0.456",
+            "vi": "0,456",
+            "enHtml": "0.456",
+            "viHtml": "0,456"
+          }
+        ],
+        [
+          {
+            "en": "18",
+            "vi": "18",
+            "enHtml": "18",
+            "viHtml": "18"
+          },
+          {
+            "en": "0.444",
+            "vi": "0,444",
+            "enHtml": "0.444",
+            "viHtml": "0,444"
+          }
+        ],
+        [
+          {
+            "en": "19",
+            "vi": "19",
+            "enHtml": "19",
+            "viHtml": "19"
+          },
+          {
+            "en": "0.433",
+            "vi": "0,433",
+            "enHtml": "0.433",
+            "viHtml": "0,433"
+          }
+        ],
+        [
+          {
+            "en": "20",
+            "vi": "20",
+            "enHtml": "20",
+            "viHtml": "20"
+          },
+          {
+            "en": "0.423",
+            "vi": "0,423",
+            "enHtml": "0.423",
+            "viHtml": "0,423"
+          }
+        ],
+        [
+          {
+            "en": "21",
+            "vi": "21",
+            "enHtml": "21",
+            "viHtml": "21"
+          },
+          {
+            "en": "0.413",
+            "vi": "0,413",
+            "enHtml": "0.413",
+            "viHtml": "0,413"
+          }
+        ],
+        [
+          {
+            "en": "22",
+            "vi": "22",
+            "enHtml": "22",
+            "viHtml": "22"
+          },
+          {
+            "en": "0.404",
+            "vi": "0,404",
+            "enHtml": "0.404",
+            "viHtml": "0,404"
+          }
+        ],
+        [
+          {
+            "en": "23",
+            "vi": "23",
+            "enHtml": "23",
+            "viHtml": "23"
+          },
+          {
+            "en": "0.396",
+            "vi": "0,396",
+            "enHtml": "0.396",
+            "viHtml": "0,396"
+          }
+        ],
+        [
+          {
+            "en": "24",
+            "vi": "24",
+            "enHtml": "24",
+            "viHtml": "24"
+          },
+          {
+            "en": "0.388",
+            "vi": "0,388",
+            "enHtml": "0.388",
+            "viHtml": "0,388"
+          }
+        ],
+        [
+          {
+            "en": "25",
+            "vi": "25",
+            "enHtml": "25",
+            "viHtml": "25"
+          },
+          {
+            "en": "0.381",
+            "vi": "0,381",
+            "enHtml": "0.381",
+            "viHtml": "0,381"
+          }
+        ],
+        [
+          {
+            "en": "26",
+            "vi": "26",
+            "enHtml": "26",
+            "viHtml": "26"
+          },
+          {
+            "en": "0.374",
+            "vi": "0,374",
+            "enHtml": "0.374",
+            "viHtml": "0,374"
+          }
+        ],
+        [
+          {
+            "en": "27",
+            "vi": "27",
+            "enHtml": "27",
+            "viHtml": "27"
+          },
+          {
+            "en": "0.367",
+            "vi": "0,367",
+            "enHtml": "0.367",
+            "viHtml": "0,367"
+          }
+        ],
+        [
+          {
+            "en": "28",
+            "vi": "28",
+            "enHtml": "28",
+            "viHtml": "28"
+          },
+          {
+            "en": "0.361",
+            "vi": "0,361",
+            "enHtml": "0.361",
+            "viHtml": "0,361"
+          }
+        ],
+        [
+          {
+            "en": "29",
+            "vi": "29",
+            "enHtml": "29",
+            "viHtml": "29"
+          },
+          {
+            "en": "0.355",
+            "vi": "0,355",
+            "enHtml": "0.355",
+            "viHtml": "0,355"
+          }
+        ],
+        [
+          {
+            "en": "30",
+            "vi": "30",
+            "enHtml": "30",
+            "viHtml": "30"
+          },
+          {
+            "en": "0.349",
+            "vi": "0,349",
+            "enHtml": "0.349",
+            "viHtml": "0,349"
+          }
+        ],
+        [
+          {
+            "en": "40",
+            "vi": "40",
+            "enHtml": "40",
+            "viHtml": "40"
+          },
+          {
+            "en": "0.304",
+            "vi": "0,304",
+            "enHtml": "0.304",
+            "viHtml": "0,304"
+          }
+        ],
+        [
+          {
+            "en": "50",
+            "vi": "50",
+            "enHtml": "50",
+            "viHtml": "50"
+          },
+          {
+            "en": "0.273",
+            "vi": "0,273",
+            "enHtml": "0.273",
+            "viHtml": "0,273"
+          }
+        ],
+        [
+          {
+            "en": "60",
+            "vi": "60",
+            "enHtml": "60",
+            "viHtml": "60"
+          },
+          {
+            "en": "0.250",
+            "vi": "0,250",
+            "enHtml": "0.250",
+            "viHtml": "0,250"
+          }
+        ],
+        [
+          {
+            "en": "70",
+            "vi": "70",
+            "enHtml": "70",
+            "viHtml": "70"
+          },
+          {
+            "en": "0.232",
+            "vi": "0,232",
+            "enHtml": "0.232",
+            "viHtml": "0,232"
+          }
+        ],
+        [
+          {
+            "en": "80",
+            "vi": "80",
+            "enHtml": "80",
+            "viHtml": "80"
+          },
+          {
+            "en": "0.217",
+            "vi": "0,217",
+            "enHtml": "0.217",
+            "viHtml": "0,217"
+          }
+        ],
+        [
+          {
+            "en": "90",
+            "vi": "90",
+            "enHtml": "90",
+            "viHtml": "90"
+          },
+          {
+            "en": "0.205",
+            "vi": "0,205",
+            "enHtml": "0.205",
+            "viHtml": "0,205"
+          }
+        ],
+        [
+          {
+            "en": "100",
+            "vi": "100",
+            "enHtml": "100",
+            "viHtml": "100"
+          },
+          {
+            "en": "0.195",
+            "vi": "0,195",
+            "enHtml": "0.195",
+            "viHtml": "0,195"
+          }
+        ]
+      ]
+    }
+  ]
+}

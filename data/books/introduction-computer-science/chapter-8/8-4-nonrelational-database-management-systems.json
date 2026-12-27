@@ -1,0 +1,673 @@
+{
+  "slug": "8-4-nonrelational-database-management-systems",
+  "bookSlug": "introduction-computer-science",
+  "chapter": "chapter-8",
+  "titleVi": "8.4 Hệ quản trị cơ sở dữ liệu phi quan hệ",
+  "totalBlocks": 66,
+  "blocks": [
+    {
+      "id": "page_72cbc6b8-56a1-4a29-b540-f508c10c4dec_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">8.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Nonrelational Database Management Systems</span>",
+      "vi": "<span class=\"os-number\">8.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Hệ quản trị cơ sở dữ liệu phi quan hệ</span>",
+      "enClean": "8.4 Nonrelational Database Management Systems",
+      "viClean": "8.4 Hệ quản trị cơ sở dữ liệu phi quan hệ"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Discuss the various types of legacy database management systems",
+          "vi": "Thảo luận về các loại hệ quản trị cơ sở dữ liệu cũ khác nhau"
+        },
+        {
+          "en": "Explain the functionality of non-first normal form (NFNF) database management systems",
+          "vi": "Giải thích chức năng của các hệ quản trị cơ sở dữ liệu dạng không chuẩn một (non-first normal form – NFNF)"
+        },
+        {
+          "en": "Identify various characteristics of object databases and object persistence",
+          "vi": "Nhận diện các đặc điểm khác nhau của cơ sở dữ liệu đối tượng và tính bền vững của đối tượng"
+        },
+        {
+          "en": "Differentiate the various relational database management system extensions",
+          "vi": "Phân biệt các phần mở rộng khác nhau của hệ quản trị cơ sở dữ liệu quan hệ"
+        },
+        {
+          "en": "Describe XML databases",
+          "vi": "Mô tả cơ sở dữ liệu XML"
+        },
+        {
+          "en": "Summarize unstructured data and the advent of not only SQL (NoSQL) databases",
+          "vi": "Tóm tắt dữ liệu phi cấu trúc và sự ra đời của các cơ sở dữ liệu không chỉ SQL (NoSQL)"
+        },
+        {
+          "en": "Differentiate cloud-related data management services and other types of databases",
+          "vi": "Phân biệt các dịch vụ quản lý dữ liệu liên quan đến đám mây với những loại cơ sở dữ liệu khác"
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00001\" group-by=\"n\">nonrelational database</span> is a database that does not use a traditional method for storing data such as rows and columns. Instead, nonrelational databases use a different storage model with specific requirements based on the type of data being stored. Relational databases typically store data in tables, with columns representing the attributes of the data and rows representing individual records. This structure is optimized for fast retrieval and manipulation of data using SQL queries. In contrast, nonrelational databases are optimized for storing and querying large amounts of data and are typically stored in a specialized format that allows for efficient indexing and querying. This format may include the use of columnar storage and compression techniques.",
+      "vi": "<span data-type=\"term\" id=\"term-00001\" group-by=\"n\">Cơ sở dữ liệu phi quan hệ</span> là cơ sở dữ liệu không sử dụng phương pháp truyền thống để lưu trữ dữ liệu, chẳng hạn như theo hàng và cột. Thay vào đó, cơ sở dữ liệu phi quan hệ sử dụng mô hình lưu trữ khác, với các yêu cầu cụ thể tùy theo loại dữ liệu được lưu trữ. Cơ sở dữ liệu quan hệ thường lưu trữ dữ liệu trong các bảng, trong đó các cột biểu diễn thuộc tính của dữ liệu và các hàng biểu diễn từng bản ghi. Cấu trúc này được tối ưu hóa để truy xuất và thao tác dữ liệu nhanh bằng các truy vấn SQL. Ngược lại, cơ sở dữ liệu phi quan hệ được tối ưu hóa để lưu trữ và truy vấn lượng dữ liệu lớn, thường được lưu trữ theo định dạng chuyên biệt cho phép lập chỉ số và truy vấn hiệu quả. Định dạng này có thể bao gồm việc sử dụng phương pháp lưu trữ theo cột và các kỹ thuật nén dữ liệu.",
+      "enClean": "A nonrelational database is a database that does not use a traditional method for storing data such as rows and columns. Instead, nonrelational databases use a different storage model with specific requirements based on the type of data being stored. Relational databases typically store data in tables, with columns representing the attributes of the data and rows representing individual records. This structure is optimized for fast retrieval and manipulation of data using SQL queries. In contrast, nonrelational databases are optimized for storing and querying large amounts of data and are typically stored in a specialized format that allows for efficient indexing and querying. This format may include the use of columnar storage and compression techniques.",
+      "viClean": "Cơ sở dữ liệu phi quan hệ là cơ sở dữ liệu không sử dụng phương pháp truyền thống để lưu trữ dữ liệu, chẳng hạn như theo hàng và cột. Thay vào đó, cơ sở dữ liệu phi quan hệ sử dụng mô hình lưu trữ khác, với các yêu cầu cụ thể tùy theo loại dữ liệu được lưu trữ. Cơ sở dữ liệu quan hệ thường lưu trữ dữ liệu trong các bảng, trong đó các cột biểu diễn thuộc tính của dữ liệu và các hàng biểu diễn từng bản ghi. Cấu trúc này được tối ưu hóa để truy xuất và thao tác dữ liệu nhanh bằng các truy vấn SQL. Ngược lại, cơ sở dữ liệu phi quan hệ được tối ưu hóa để lưu trữ và truy vấn lượng dữ liệu lớn, thường được lưu trữ theo định dạng chuyên biệt cho phép lập chỉ số và truy vấn hiệu quả. Định dạng này có thể bao gồm việc sử dụng phương pháp lưu trữ theo cột và các kỹ thuật nén dữ liệu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Legacy Databases",
+      "vi": "Cơ sở dữ liệu cũ",
+      "enClean": "Legacy Databases",
+      "viClean": "Cơ sở dữ liệu cũ"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Flat file database and multifile relational database are the two main legacy DBMSs. A <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">flat file database</span> uses a simple structure to store data in a text file. Each line in the file is holding one record. A <span data-type=\"term\" id=\"term-00003\" group-by=\"m\">multifile relational database</span> is more flexible than flat file structures as it provides more functionality for creating and updating data. It contains multiple tables of data with rows and columns that relate to each other.",
+      "vi": "Cơ sở dữ liệu tập tin phẳng và cơ sở dữ liệu quan hệ đa tập tin là hai hệ quản trị cơ sở dữ liệu kế thừa chính. <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">Cơ sở dữ liệu tập tin phẳng</span> sử dụng cấu trúc đơn giản để lưu trữ dữ liệu trong một tập tin văn bản. Mỗi dòng trong tập tin chứa một bản ghi. <span data-type=\"term\" id=\"term-00003\" group-by=\"m\">Cơ sở dữ liệu quan hệ đa tập tin</span> linh hoạt hơn cấu trúc tập tin phẳng vì cung cấp nhiều chức năng hơn để tạo và cập nhật dữ liệu. Cơ sở dữ liệu này chứa nhiều bảng dữ liệu, gồm các hàng và cột có liên hệ với nhau.",
+      "enClean": "Flat file database and multifile relational database are the two main legacy DBMSs. A flat file database uses a simple structure to store data in a text file. Each line in the file is holding one record. A multifile relational database is more flexible than flat file structures as it provides more functionality for creating and updating data. It contains multiple tables of data with rows and columns that relate to each other.",
+      "viClean": "Cơ sở dữ liệu tập tin phẳng và cơ sở dữ liệu quan hệ đa tập tin là hai hệ quản trị cơ sở dữ liệu kế thừa chính. Cơ sở dữ liệu tập tin phẳng sử dụng cấu trúc đơn giản để lưu trữ dữ liệu trong một tập tin văn bản. Mỗi dòng trong tập tin chứa một bản ghi. Cơ sở dữ liệu quan hệ đa tập tin linh hoạt hơn cấu trúc tập tin phẳng vì cung cấp nhiều chức năng hơn để tạo và cập nhật dữ liệu. Cơ sở dữ liệu này chứa nhiều bảng dữ liệu, gồm các hàng và cột có liên hệ với nhau."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Hierarchical Model",
+      "vi": "Mô hình dữ liệu phân cấp",
+      "enClean": "Hierarchical Model",
+      "viClean": "Mô hình dữ liệu phân cấp"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00004\" group-by=\"h\">hierarchical model</span> is a model in which data are stored in the form of records and organized into a tree structure. The structure is parent-child and each parent may connect to one or more child nodes as in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.15\">Figure 8.15</a>. As an example, IBM IMS is a hierarchical database management software system for OLTP.",
+      "vi": "<span data-type=\"term\" id=\"term-00004\" group-by=\"h\">Mô hình dữ liệu phân cấp</span> là mô hình trong đó dữ liệu được lưu dưới dạng bản ghi và tổ chức theo cấu trúc cây. Cấu trúc này có quan hệ cha-con; mỗi nút cha có thể kết nối với một hoặc nhiều nút con như trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.15\">Hình 8.15</a>. Ví dụ, IBM IMS là một hệ thống phần mềm quản trị cơ sở dữ liệu phân cấp dành cho xử lý giao dịch trực tuyến (OLTP).",
+      "enClean": "A hierarchical model is a model in which data are stored in the form of records and organized into a tree structure. The structure is parent-child and each parent may connect to one or more child nodes as in Figure 8.15. As an example, IBM IMS is a hierarchical database management software system for OLTP.",
+      "viClean": "Mô hình dữ liệu phân cấp là mô hình trong đó dữ liệu được lưu dưới dạng bản ghi và tổ chức theo cấu trúc cây. Cấu trúc này có quan hệ cha-con; mỗi nút cha có thể kết nối với một hoặc nhiều nút con như trong Hình 8.15. Ví dụ, IBM IMS là một hệ thống phần mềm quản trị cơ sở dữ liệu phân cấp dành cho xử lý giao dịch trực tuyến (OLTP)."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-4-1.vi.webp",
+      "number": "8.15",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Mô hình dữ liệu phân cấp thể hiện một nút cha gốc kết nối với ba nút con. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "A hierarchical model shows a root parent connected to three child nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "A hierarchical model has many limitations such as the complexity of navigating the system, its requirement that data be repetitively stored due to a treelike structure with a high level of redundancy, and its need for sequential searching.",
+      "vi": "Mô hình dữ liệu phân cấp có nhiều hạn chế, chẳng hạn như độ phức tạp khi điều hướng hệ thống, yêu cầu lưu trữ lặp lại dữ liệu do cấu trúc dạng cây có mức độ dư thừa cao, và nhu cầu tìm kiếm tuần tự.",
+      "enClean": "A hierarchical model has many limitations such as the complexity of navigating the system, its requirement that data be repetitively stored due to a treelike structure with a high level of redundancy, and its need for sequential searching.",
+      "viClean": "Mô hình dữ liệu phân cấp có nhiều hạn chế, chẳng hạn như độ phức tạp khi điều hướng hệ thống, yêu cầu lưu trữ lặp lại dữ liệu do cấu trúc dạng cây có mức độ dư thừa cao, và nhu cầu tìm kiếm tuần tự."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Non-First Normal Form DBMSs",
+      "vi": "Các hệ quản trị cơ sở dữ liệu dạng không chuẩn một",
+      "enClean": "Non-First Normal Form DBMSs",
+      "viClean": "Các hệ quản trị cơ sở dữ liệu dạng không chuẩn một"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "The database <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"d\">data model</span> that does not meet any of the conditions of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"d\">database normalization</span> defined by the relational model is called a <span data-type=\"term\" id=\"term-00008\" group-by=\"n\">non-first normal form (NFNF)</span>. However, data in this form may require complex joins, which can make querying more complicated, although it does not lead to data duplication.",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"d\">Mô hình dữ liệu</span> cơ sở dữ liệu không đáp ứng bất kỳ điều kiện nào của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"d\">chuẩn hóa cơ sở dữ liệu</span> được xác định theo mô hình quan hệ được gọi là <span data-type=\"term\" id=\"term-00008\" group-by=\"n\">dạng không chuẩn một (non-first normal form – NFNF)</span>. Tuy nhiên, dữ liệu ở dạng này có thể đòi hỏi các phép nối phức tạp, khiến việc truy vấn trở nên phức tạp hơn, dù không dẫn đến trùng lặp dữ liệu.",
+      "enClean": "The database data model that does not meet any of the conditions of database normalization defined by the relational model is called a non-first normal form (NFNF). However, data in this form may require complex joins, which can make querying more complicated, although it does not lead to data duplication.",
+      "viClean": "Mô hình dữ liệu cơ sở dữ liệu không đáp ứng bất kỳ điều kiện nào của chuẩn hóa cơ sở dữ liệu được xác định theo mô hình quan hệ được gọi là dạng không chuẩn một (non-first normal form – NFNF). Tuy nhiên, dữ liệu ở dạng này có thể đòi hỏi các phép nối phức tạp, khiến việc truy vấn trở nên phức tạp hơn, dù không dẫn đến trùng lặp dữ liệu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Object Databases and Object Persistence",
+      "vi": "Cơ sở dữ liệu đối tượng và tính bền vững của đối tượng",
+      "enClean": "Object Databases and Object Persistence",
+      "viClean": "Cơ sở dữ liệu đối tượng và tính bền vững của đối tượng"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "An object-oriented database management system (OODBMS) offers unique object identifiers to access each object. The persistence is established with time and space, and the object exists even after its parent object has been deleted, which means it is persistent with time. An example of an OODBMS is db4o, which is an open-source, embeddable object database for Java and .NET environments. It allows developers to store and retrieve objects directly rather than having to map objects to a relational database schema.",
+      "vi": "Hệ quản trị cơ sở dữ liệu hướng đối tượng (OODBMS) cung cấp các định danh đối tượng duy nhất để truy cập từng đối tượng. Tính bền vững được xác lập theo thời gian và không gian; đối tượng vẫn tồn tại ngay cả sau khi đối tượng cha của nó bị xóa, nghĩa là nó bền vững theo thời gian. Một ví dụ về OODBMS là db4o, một cơ sở dữ liệu đối tượng nhúng, mã nguồn mở dành cho môi trường Java và .NET. Hệ thống này cho phép nhà phát triển lưu trữ và truy xuất trực tiếp các đối tượng thay vì phải ánh xạ chúng vào lược đồ cơ sở dữ liệu quan hệ.",
+      "enClean": "An object-oriented database management system (OODBMS) offers unique object identifiers to access each object. The persistence is established with time and space, and the object exists even after its parent object has been deleted, which means it is persistent with time. An example of an OODBMS is db4o, which is an open-source, embeddable object database for Java and .NET environments. It allows developers to store and retrieve objects directly rather than having to map objects to a relational database schema.",
+      "viClean": "Hệ quản trị cơ sở dữ liệu hướng đối tượng (OODBMS) cung cấp các định danh đối tượng duy nhất để truy cập từng đối tượng. Tính bền vững được xác lập theo thời gian và không gian; đối tượng vẫn tồn tại ngay cả sau khi đối tượng cha của nó bị xóa, nghĩa là nó bền vững theo thời gian. Một ví dụ về OODBMS là db4o, một cơ sở dữ liệu đối tượng nhúng, mã nguồn mở dành cho môi trường Java và .NET. Hệ thống này cho phép nhà phát triển lưu trữ và truy xuất trực tiếp các đối tượng thay vì phải ánh xạ chúng vào lược đồ cơ sở dữ liệu quan hệ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Principles of Object Persistence",
+      "vi": "Các nguyên tắc về tính bền vững của đối tượng",
+      "enClean": "Principles of Object Persistence",
+      "viClean": "Các nguyên tắc về tính bền vững của đối tượng"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "When an object is not deleted until a need emerges to remove it from memory, <span data-type=\"term\" id=\"term-00010\" group-by=\"o\">object persistence</span> appears. In other words, the transient object is only needed during program execution and can be discarded when the program terminates. Persistence strategies include persistence by class, persistence by creation, persistence by marking, persistence by inheritance, and persistence by reachability.",
+      "vi": "Khi một đối tượng không bị xóa cho đến khi cần loại bỏ nó khỏi bộ nhớ, <span data-type=\"term\" id=\"term-00010\" group-by=\"o\">tính bền vững của đối tượng</span> được hình thành. Nói cách khác, đối tượng tạm thời chỉ cần thiết trong quá trình thực thi chương trình và có thể bị loại bỏ khi chương trình kết thúc. Các chiến lược duy trì tính bền vững bao gồm duy trì tính bền vững theo lớp, theo thời điểm tạo, theo đánh dấu, theo kế thừa và theo khả năng truy cập.",
+      "enClean": "When an object is not deleted until a need emerges to remove it from memory, object persistence appears. In other words, the transient object is only needed during program execution and can be discarded when the program terminates. Persistence strategies include persistence by class, persistence by creation, persistence by marking, persistence by inheritance, and persistence by reachability.",
+      "viClean": "Khi một đối tượng không bị xóa cho đến khi cần loại bỏ nó khỏi bộ nhớ, tính bền vững của đối tượng được hình thành. Nói cách khác, đối tượng tạm thời chỉ cần thiết trong quá trình thực thi chương trình và có thể bị loại bỏ khi chương trình kết thúc. Các chiến lược duy trì tính bền vững bao gồm duy trì tính bền vững theo lớp, theo thời điểm tạo, theo đánh dấu, theo kế thừa và theo khả năng truy cập."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "In <span data-type=\"term\" id=\"term-00011\" group-by=\"p\">persistence orthogonality</span>, the environment does not require any actions by a program to retrieve or save their state. In <span data-type=\"term\" id=\"term-00012\" group-by=\"p\">persistence independence</span>, an object is independent of how a program manipulates it. There are many types of orthogonality. For example, all objects can be made persistent irrespective of their type or size, and they can achieve transitive persistence (refers to persistence by reachability). Persistent programming languages extend an OO language with a set of class libraries for object persistence. Serialization translates an object’s state into a format that can be stored (for example, in a file) and reconstructed later.",
+      "vi": "<span data-type=\"term\" id=\"term-00011\" group-by=\"p\">Với trực giao bền vững</span>, môi trường không yêu cầu chương trình thực hiện bất kỳ thao tác nào để truy xuất hoặc lưu trạng thái của chúng. <span data-type=\"term\" id=\"term-00012\" group-by=\"p\">Với độc lập bền vững</span>, một đối tượng độc lập với cách chương trình thao tác trên nó. Có nhiều dạng tính trực giao. Chẳng hạn, mọi đối tượng đều có thể được duy trì tính bền vững bất kể loại hay kích thước, đồng thời có thể đạt được tính bền vững bắc cầu (chỉ tính bền vững theo khả năng truy cập). Các ngôn ngữ lập trình bền vững mở rộng ngôn ngữ hướng đối tượng bằng một tập hợp thư viện lớp để duy trì tính bền vững của đối tượng. Tuần tự hóa chuyển trạng thái của một đối tượng sang định dạng có thể được lưu trữ (ví dụ: trong một tập tin) và tái tạo về sau.",
+      "enClean": "In persistence orthogonality, the environment does not require any actions by a program to retrieve or save their state. In persistence independence, an object is independent of how a program manipulates it. There are many types of orthogonality. For example, all objects can be made persistent irrespective of their type or size, and they can achieve transitive persistence (refers to persistence by reachability). Persistent programming languages extend an OO language with a set of class libraries for object persistence. Serialization translates an object’s state into a format that can be stored (for example, in a file) and reconstructed later.",
+      "viClean": "Với trực giao bền vững, môi trường không yêu cầu chương trình thực hiện bất kỳ thao tác nào để truy xuất hoặc lưu trạng thái của chúng. Với độc lập bền vững, một đối tượng độc lập với cách chương trình thao tác trên nó. Có nhiều dạng tính trực giao. Chẳng hạn, mọi đối tượng đều có thể được duy trì tính bền vững bất kể loại hay kích thước, đồng thời có thể đạt được tính bền vững bắc cầu (chỉ tính bền vững theo khả năng truy cập). Các ngôn ngữ lập trình bền vững mở rộng ngôn ngữ hướng đối tượng bằng một tập hợp thư viện lớp để duy trì tính bền vững của đối tượng. Tuần tự hóa chuyển trạng thái của một đối tượng sang định dạng có thể được lưu trữ (ví dụ: trong một tập tin) và tái tạo về sau."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "OODBMSs and ODBs",
+      "vi": "OODBMS và cơ sở dữ liệu đối tượng",
+      "enClean": "OODBMSs and ODBs",
+      "viClean": "OODBMS và cơ sở dữ liệu đối tượng"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "OODBMSs appeared around 1985 and originated as extensions of OO programming languages. Object-oriented programmers store the developed products as objects and modify existing objects to make new objects within the OODBMS. OODBMSs store persistent objects in a transparent way, support persistence orthogonality, and guarantee the ACID properties. OODBMS has many limitations such as lack of a universal data model, lack of experience compared to RDBMS, lack of support, and complexity. The object data management group (ODMG) was created in 1991 and is based on object management group (OMG) standard; its main idea is to create a set of specifications to develop applications for an object database. There have been five revisions of ODMG and the last version is ODMG 3.0. Most mainstream <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"d\">database application</span>s are built using an OO programming language in combination with an RDBMS rather than using an object-relational mapping (ORM).",
+      "vi": "OODBMS xuất hiện vào khoảng năm 1985, bắt nguồn từ việc mở rộng các ngôn ngữ lập trình hướng đối tượng. Các nhà phát triển hướng đối tượng lưu trữ sản phẩm đã phát triển dưới dạng đối tượng và sửa đổi các đối tượng hiện có để tạo đối tượng mới trong OODBMS. OODBMS lưu trữ các đối tượng bền vững một cách trong suốt, hỗ trợ tính trực giao của tính bền vững và bảo đảm các thuộc tính ACID. OODBMS có nhiều hạn chế, chẳng hạn như thiếu mô hình dữ liệu phổ quát, ít kinh nghiệm hơn so với RDBMS, thiếu hỗ trợ và độ phức tạp. Nhóm quản lý dữ liệu đối tượng (ODMG) được thành lập năm 1991, dựa trên tiêu chuẩn của Nhóm quản lý đối tượng (OMG); ý tưởng chính của nhóm là tạo ra một tập hợp các đặc tả để phát triển ứng dụng cho cơ sở dữ liệu đối tượng. ODMG đã trải qua năm lần sửa đổi và phiên bản mới nhất là ODMG 3.0. Hầu hết các <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"d\">ứng dụng cơ sở dữ liệu</span> phổ biến đều được xây dựng bằng ngôn ngữ lập trình hướng đối tượng kết hợp với RDBMS, thay vì sử dụng ánh xạ đối tượng–quan hệ (ORM).",
+      "enClean": "OODBMSs appeared around 1985 and originated as extensions of OO programming languages. Object-oriented programmers store the developed products as objects and modify existing objects to make new objects within the OODBMS. OODBMSs store persistent objects in a transparent way, support persistence orthogonality, and guarantee the ACID properties. OODBMS has many limitations such as lack of a universal data model, lack of experience compared to RDBMS, lack of support, and complexity. The object data management group (ODMG) was created in 1991 and is based on object management group (OMG) standard; its main idea is to create a set of specifications to develop applications for an object database. There have been five revisions of ODMG and the last version is ODMG 3.0. Most mainstream database applications are built using an OO programming language in combination with an RDBMS rather than using an object-relational mapping (ORM).",
+      "viClean": "OODBMS xuất hiện vào khoảng năm 1985, bắt nguồn từ việc mở rộng các ngôn ngữ lập trình hướng đối tượng. Các nhà phát triển hướng đối tượng lưu trữ sản phẩm đã phát triển dưới dạng đối tượng và sửa đổi các đối tượng hiện có để tạo đối tượng mới trong OODBMS. OODBMS lưu trữ các đối tượng bền vững một cách trong suốt, hỗ trợ tính trực giao của tính bền vững và bảo đảm các thuộc tính ACID. OODBMS có nhiều hạn chế, chẳng hạn như thiếu mô hình dữ liệu phổ quát, ít kinh nghiệm hơn so với RDBMS, thiếu hỗ trợ và độ phức tạp. Nhóm quản lý dữ liệu đối tượng (ODMG) được thành lập năm 1991, dựa trên tiêu chuẩn của Nhóm quản lý đối tượng (OMG); ý tưởng chính của nhóm là tạo ra một tập hợp các đặc tả để phát triển ứng dụng cho cơ sở dữ liệu đối tượng. ODMG đã trải qua năm lần sửa đổi và phiên bản mới nhất là ODMG 3.0. Hầu hết các ứng dụng cơ sở dữ liệu phổ biến đều được xây dựng bằng ngôn ngữ lập trình hướng đối tượng kết hợp với RDBMS, thay vì sử dụng ánh xạ đối tượng–quan hệ (ORM)."
+    },
+    {
+      "id": "note-00002",
+      "type": "callout",
+      "titleVi": "Điểm nhấn trong ngành",
+      "titleEn": "Industry Spotlight",
+      "subtitleVi": "MongoDB",
+      "subtitleEn": "MongoDB",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00012-vn\" class=\"vn\">MongoDB là cơ sở dữ liệu NoSQL phổ biến nhất; hệ thống này đã mang lại giá trị đáng kể cho một số doanh nghiệp gặp khó khăn khi xử lý <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"u\">dữ liệu phi cấu trúc</span> bằng phương pháp RDBMS truyền thống. Sau nhiều năm MetLife cố gắng xây dựng một cơ sở dữ liệu khách hàng tập trung trên RDBMS có thể xử lý tất cả các sản phẩm bảo hiểm của mình, một người tham gia cuộc thi lập trình nội bộ đã xây dựng cơ sở dữ liệu đó bằng MongoDB chỉ trong vài giờ; hệ thống được đưa vào vận hành chính thức sau 90 ngày.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00012\" class=\"eng\">MongoDB is the most popular NoSQL database; it has delivered substantial values for some businesses that have been struggling to handle their <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"u\">unstructured data</span> with the traditional RDBMS approach. After MetLife spent years trying to build a centralized customer database on a RDBMS that could handle all its insurance products, someone at an internal hackathon built one with MongoDB within hours, which went to production in 90 days.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00012\" class=\"eng sub-en\">MongoDB is the most popular NoSQL database; it has delivered substantial values for some businesses that have been struggling to handle their <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"u\">unstructured data</span> with the traditional RDBMS approach. After MetLife spent years trying to build a centralized customer database on a RDBMS that could handle all its insurance products, someone at an internal hackathon built one with MongoDB within hours, which went to production in 90 days.</p><p id=\"para-00012-vn\" class=\"vn sub-vi\">MongoDB là cơ sở dữ liệu NoSQL phổ biến nhất; hệ thống này đã mang lại giá trị đáng kể cho một số doanh nghiệp gặp khó khăn khi xử lý <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"u\">dữ liệu phi cấu trúc</span> bằng phương pháp RDBMS truyền thống. Sau nhiều năm MetLife cố gắng xây dựng một cơ sở dữ liệu khách hàng tập trung trên RDBMS có thể xử lý tất cả các sản phẩm bảo hiểm của mình, một người tham gia cuộc thi lập trình nội bộ đã xây dựng cơ sở dữ liệu đó bằng MongoDB chỉ trong vài giờ; hệ thống được đưa vào vận hành chính thức sau 90 ngày.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "MongoDB is the most popular NoSQL database; it has delivered substantial values for some businesses that have been struggling to handle their <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"u\">unstructured data</span> with the traditional RDBMS approach. After MetLife spent years trying to build a centralized customer database on a RDBMS that could handle all its insurance products, someone at an internal hackathon built one with MongoDB within hours, which went to production in 90 days.",
+          "vi": "MongoDB là cơ sở dữ liệu NoSQL phổ biến nhất; hệ thống này đã mang lại giá trị đáng kể cho một số doanh nghiệp gặp khó khăn khi xử lý <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"u\">dữ liệu phi cấu trúc</span> bằng phương pháp RDBMS truyền thống. Sau nhiều năm MetLife cố gắng xây dựng một cơ sở dữ liệu khách hàng tập trung trên RDBMS có thể xử lý tất cả các sản phẩm bảo hiểm của mình, một người tham gia cuộc thi lập trình nội bộ đã xây dựng cơ sở dữ liệu đó bằng MongoDB chỉ trong vài giờ; hệ thống được đưa vào vận hành chính thức sau 90 ngày.",
+          "enClean": "MongoDB is the most popular NoSQL database; it has delivered substantial values for some businesses that have been struggling to handle their unstructured data with the traditional RDBMS approach. After MetLife spent years trying to build a centralized customer database on a RDBMS that could handle all its insurance products, someone at an internal hackathon built one with MongoDB within hours, which went to production in 90 days.",
+          "viClean": "MongoDB là cơ sở dữ liệu NoSQL phổ biến nhất; hệ thống này đã mang lại giá trị đáng kể cho một số doanh nghiệp gặp khó khăn khi xử lý dữ liệu phi cấu trúc bằng phương pháp RDBMS truyền thống. Sau nhiều năm MetLife cố gắng xây dựng một cơ sở dữ liệu khách hàng tập trung trên RDBMS có thể xử lý tất cả các sản phẩm bảo hiểm của mình, một người tham gia cuộc thi lập trình nội bộ đã xây dựng cơ sở dữ liệu đó bằng MongoDB chỉ trong vài giờ; hệ thống được đưa vào vận hành chính thức sau 90 ngày."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Extended Relational Databases",
+      "vi": "Cơ sở dữ liệu quan hệ mở rộng",
+      "enClean": "Extended Relational Databases",
+      "viClean": "Cơ sở dữ liệu quan hệ mở rộng"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Extended relational databases (ERDBMSs) combine characteristics of RDBMS and OODBMS. The products of ERDBMSs provide a relational data model and query language that have been extended to include features of OODBMSs.",
+      "vi": "Các hệ quản trị cơ sở dữ liệu quan hệ mở rộng (ERDBMS) kết hợp các đặc điểm của hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) và hệ quản trị cơ sở dữ liệu hướng đối tượng (OODBMS). Các sản phẩm ERDBMS cung cấp mô hình dữ liệu quan hệ và ngôn ngữ truy vấn được mở rộng để bao gồm các tính năng của OODBMS.",
+      "enClean": "Extended relational databases (ERDBMSs) combine characteristics of RDBMS and OODBMS. The products of ERDBMSs provide a relational data model and query language that have been extended to include features of OODBMSs.",
+      "viClean": "Các hệ quản trị cơ sở dữ liệu quan hệ mở rộng (ERDBMS) kết hợp các đặc điểm của hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) và hệ quản trị cơ sở dữ liệu hướng đối tượng (OODBMS). Các sản phẩm ERDBMS cung cấp mô hình dữ liệu quan hệ và ngôn ngữ truy vấn được mở rộng để bao gồm các tính năng của OODBMS."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Limitations of the Relational Model",
+      "vi": "Những hạn chế của mô hình quan hệ",
+      "enClean": "Limitations of the Relational Model",
+      "viClean": "Những hạn chế của mô hình quan hệ"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "The relational model has a flat structure, and expensive joins are needed to defragment the data before it can be successfully used, which increases the complexity of the objects due to normalization. Specialization, categorization, and aggregation cannot be directly supported. A tuple constructor can only be used on atomic values while a set constructor can only be used on tuples; however, both constructors are not orthogonal, cannot model behavior or store functions, and both provide poor support for multimedia.",
+      "vi": "Mô hình quan hệ có cấu trúc phẳng; cần thực hiện các phép nối tốn kém để ghép lại dữ liệu bị phân mảnh trước khi có thể sử dụng hiệu quả, làm tăng độ phức tạp của các đối tượng do quá trình chuẩn hóa. Mô hình này không hỗ trợ trực tiếp việc chuyên biệt hóa, phân loại và tổng hợp. Hàm tạo bộ chỉ có thể áp dụng cho các giá trị nguyên tử, trong khi hàm tạo tập hợp chỉ có thể áp dụng cho các bộ; tuy nhiên, hai hàm tạo này không trực giao, không thể mô hình hóa hành vi hoặc lưu trữ hàm, đồng thời đều hỗ trợ kém cho dữ liệu đa phương tiện.",
+      "enClean": "The relational model has a flat structure, and expensive joins are needed to defragment the data before it can be successfully used, which increases the complexity of the objects due to normalization. Specialization, categorization, and aggregation cannot be directly supported. A tuple constructor can only be used on atomic values while a set constructor can only be used on tuples; however, both constructors are not orthogonal, cannot model behavior or store functions, and both provide poor support for multimedia.",
+      "viClean": "Mô hình quan hệ có cấu trúc phẳng; cần thực hiện các phép nối tốn kém để ghép lại dữ liệu bị phân mảnh trước khi có thể sử dụng hiệu quả, làm tăng độ phức tạp của các đối tượng do quá trình chuẩn hóa. Mô hình này không hỗ trợ trực tiếp việc chuyên biệt hóa, phân loại và tổng hợp. Hàm tạo bộ chỉ có thể áp dụng cho các giá trị nguyên tử, trong khi hàm tạo tập hợp chỉ có thể áp dụng cho các bộ; tuy nhiên, hai hàm tạo này không trực giao, không thể mô hình hóa hành vi hoặc lưu trữ hàm, đồng thời đều hỗ trợ kém cho dữ liệu đa phương tiện."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Active RDBMS Extensions",
+      "vi": "Các phần mở rộng của hệ quản trị cơ sở dữ liệu quan hệ chủ động",
+      "enClean": "Active RDBMS Extensions",
+      "viClean": "Các phần mở rộng của hệ quản trị cơ sở dữ liệu quan hệ chủ động"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00015\" group-by=\"t\">trigger</span> is a statement consisting of declarative and/or procedural instructions and is stored in the catalog of the RDBMS. Triggers can also reference <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"a\">attribute</span> types in other tables. Triggers are automatically executed when a triggering event occurs such as any change in the database. Triggers are similar to procedures stored in the database but differ in that they need to be explicitly invoked. Triggers are easy to code, are useful in the validation process, allow calling other procedures from the trigger, and allow recursion.",
+      "vi": "<span data-type=\"term\" id=\"term-00015\" group-by=\"t\">Trigger</span> là một câu lệnh gồm các lệnh khai báo và/hoặc thủ tục, được lưu trong danh mục của hệ quản trị cơ sở dữ liệu quan hệ. Trigger cũng có thể tham chiếu đến các kiểu <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"a\">thuộc tính</span> trong các bảng khác. Trigger được thực thi tự động khi xảy ra sự kiện kích hoạt, chẳng hạn như bất kỳ thay đổi nào trong cơ sở dữ liệu. Trigger tương tự như các thủ tục được lưu trong cơ sở dữ liệu, nhưng khác ở chỗ thủ tục lưu trữ cần được gọi một cách tường minh, còn trigger tự chạy. Trigger dễ viết mã, hữu ích trong quá trình thẩm định, cho phép gọi các thủ tục khác từ trigger và hỗ trợ đệ quy.",
+      "enClean": "A trigger is a statement consisting of declarative and/or procedural instructions and is stored in the catalog of the RDBMS. Triggers can also reference attribute types in other tables. Triggers are automatically executed when a triggering event occurs such as any change in the database. Triggers are similar to procedures stored in the database but differ in that they need to be explicitly invoked. Triggers are easy to code, are useful in the validation process, allow calling other procedures from the trigger, and allow recursion.",
+      "viClean": "Trigger là một câu lệnh gồm các lệnh khai báo và/hoặc thủ tục, được lưu trong danh mục của hệ quản trị cơ sở dữ liệu quan hệ. Trigger cũng có thể tham chiếu đến các kiểu thuộc tính trong các bảng khác. Trigger được thực thi tự động khi xảy ra sự kiện kích hoạt, chẳng hạn như bất kỳ thay đổi nào trong cơ sở dữ liệu. Trigger tương tự như các thủ tục được lưu trong cơ sở dữ liệu, nhưng khác ở chỗ thủ tục lưu trữ cần được gọi một cách tường minh, còn trigger tự chạy. Trigger dễ viết mã, hữu ích trong quá trình thẩm định, cho phép gọi các thủ tục khác từ trigger và hỗ trợ đệ quy."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Object-Relational RDBMS Extensions",
+      "vi": "Các phần mở rộng hướng đối tượng–quan hệ của hệ quản trị cơ sở dữ liệu quan hệ",
+      "enClean": "Object-Relational RDBMS Extensions",
+      "viClean": "Các phần mở rộng hướng đối tượng–quan hệ của hệ quản trị cơ sở dữ liệu quan hệ"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Object-relational DBMSs (ORDBMSs) keep the relation as the fundamental building block and SQL as the core DDL/DML, but they use the following OO extensions: user-defined types (UDTs), user-defined functions (UDFs), inheritance, behavior, polymorphism, collection types, large objects (LOBs), and recursive SQL queries.",
+      "vi": "Các hệ quản trị cơ sở dữ liệu hướng đối tượng–quan hệ (ORDBMS) giữ quan hệ làm khối xây dựng cơ bản và SQL làm ngôn ngữ định nghĩa dữ liệu/ngôn ngữ thao tác dữ liệu cốt lõi, nhưng sử dụng các phần mở rộng hướng đối tượng sau: kiểu do người dùng định nghĩa (UDT), hàm do người dùng định nghĩa (UDF), kế thừa, hành vi, tính đa hình, kiểu tập hợp, đối tượng lớn (LOB) và truy vấn SQL đệ quy.",
+      "enClean": "Object-relational DBMSs (ORDBMSs) keep the relation as the fundamental building block and SQL as the core DDL/DML, but they use the following OO extensions: user-defined types (UDTs), user-defined functions (UDFs), inheritance, behavior, polymorphism, collection types, large objects (LOBs), and recursive SQL queries.",
+      "viClean": "Các hệ quản trị cơ sở dữ liệu hướng đối tượng–quan hệ (ORDBMS) giữ quan hệ làm khối xây dựng cơ bản và SQL làm ngôn ngữ định nghĩa dữ liệu/ngôn ngữ thao tác dữ liệu cốt lõi, nhưng sử dụng các phần mở rộng hướng đối tượng sau: kiểu do người dùng định nghĩa (UDT), hàm do người dùng định nghĩa (UDF), kế thừa, hành vi, tính đa hình, kiểu tập hợp, đối tượng lớn (LOB) và truy vấn SQL đệ quy."
+    },
+    {
+      "id": "note-00003",
+      "type": "callout",
+      "titleVi": "Công nghệ trong đời sống hằng ngày",
+      "titleEn": "Technology in Everyday Life",
+      "subtitleVi": "Hệ quản trị cơ sở dữ liệu phi quan hệ",
+      "subtitleEn": "Nonrelational Database Management System",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00017-vn\" class=\"vn\">Bạn được thông báo rằng một loại cấu trúc dữ liệu mới vừa được công bố và nó đặc trưng cho những dạng dữ liệu mới được thu thập từ các cảm biến đặt ở biên mạng.</p> <p id=\"para-00018-vn\" class=\"vn\">Bạn có kết luận rằng cần phát triển một loại hệ quản trị cơ sở dữ liệu phi quan hệ mới không? Bạn sẽ tiếp cận như thế nào để lựa chọn loại hệ quản trị cơ sở dữ liệu phi quan hệ phù hợp nhất cho ứng dụng này?</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00017\" class=\"eng\">You are told that a new type of data structure has been unveiled and that it characterizes new forms of data being collected from sensors located at the edge of the network.</p> <p id=\"para-00018\" class=\"eng\">Would you conclude that a new kind of nonrelational database management system needs to be developed? What would be your approach for selecting the best possible type of nonrelational database management system for this application?</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00017\" class=\"eng sub-en\">You are told that a new type of data structure has been unveiled and that it characterizes new forms of data being collected from sensors located at the edge of the network.</p><p id=\"para-00017-vn\" class=\"vn sub-vi\">Bạn được thông báo rằng một loại cấu trúc dữ liệu mới vừa được công bố và nó đặc trưng cho những dạng dữ liệu mới được thu thập từ các cảm biến đặt ở biên mạng.</p> <p id=\"para-00018\" class=\"eng sub-en\">Would you conclude that a new kind of nonrelational database management system needs to be developed? What would be your approach for selecting the best possible type of nonrelational database management system for this application?</p><p id=\"para-00018-vn\" class=\"vn sub-vi\">Bạn có kết luận rằng cần phát triển một loại hệ quản trị cơ sở dữ liệu phi quan hệ mới không? Bạn sẽ tiếp cận như thế nào để lựa chọn loại hệ quản trị cơ sở dữ liệu phi quan hệ phù hợp nhất cho ứng dụng này?</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "You are told that a new type of data structure has been unveiled and that it characterizes new forms of data being collected from sensors located at the edge of the network.",
+          "vi": "Bạn được thông báo rằng một loại cấu trúc dữ liệu mới vừa được công bố và nó đặc trưng cho những dạng dữ liệu mới được thu thập từ các cảm biến đặt ở biên mạng.",
+          "enClean": "You are told that a new type of data structure has been unveiled and that it characterizes new forms of data being collected from sensors located at the edge of the network.",
+          "viClean": "Bạn được thông báo rằng một loại cấu trúc dữ liệu mới vừa được công bố và nó đặc trưng cho những dạng dữ liệu mới được thu thập từ các cảm biến đặt ở biên mạng."
+        },
+        {
+          "en": "Would you conclude that a new kind of nonrelational database management system needs to be developed? What would be your approach for selecting the best possible type of nonrelational database management system for this application?",
+          "vi": "Bạn có kết luận rằng cần phát triển một loại hệ quản trị cơ sở dữ liệu phi quan hệ mới không? Bạn sẽ tiếp cận như thế nào để lựa chọn loại hệ quản trị cơ sở dữ liệu phi quan hệ phù hợp nhất cho ứng dụng này?",
+          "enClean": "Would you conclude that a new kind of nonrelational database management system needs to be developed? What would be your approach for selecting the best possible type of nonrelational database management system for this application?",
+          "viClean": "Bạn có kết luận rằng cần phát triển một loại hệ quản trị cơ sở dữ liệu phi quan hệ mới không? Bạn sẽ tiếp cận như thế nào để lựa chọn loại hệ quản trị cơ sở dữ liệu phi quan hệ phù hợp nhất cho ứng dụng này?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "XML Databases",
+      "vi": "Cơ sở dữ liệu XML",
+      "enClean": "XML Databases",
+      "viClean": "Cơ sở dữ liệu XML"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Extensible Markup Language (XML) is a markup language similar to HTML, but users define their tags; predefined tags such as HTML are not used. The oldest schema language for XML is the document type definition (DTD). An XML Schema is the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"m\">metadata</span> that describes the structure of an XML document. Extensible Stylesheet Language (XSL) defines the features and syntax of XML and consists of a language for transforming XML documents (XSLT) and an XML vocabulary for specifying formatting (XSL-FO). An XML namespace is a collection of names that can be used as element names in an XML document. XML Path Language (XPath) uses path expressions to select nodes in an XML document. An XML database is a data persistence system whereby the data are specified and stored in XML format. It is easy to code but has no universally accepted rules for the XML database.",
+      "vi": "Ngôn ngữ đánh dấu mở rộng (XML) là một ngôn ngữ đánh dấu tương tự HTML, nhưng người dùng tự định nghĩa các thẻ; không sử dụng các thẻ được định nghĩa sẵn như trong HTML. Ngôn ngữ lược đồ lâu đời nhất dành cho XML là định nghĩa kiểu tài liệu (DTD). Lược đồ XML là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"m\">siêu dữ liệu</span> mô tả cấu trúc của một tài liệu XML. Ngôn ngữ biểu định kiểu mở rộng (XSL) xác định các tính năng và cú pháp của XML, bao gồm một ngôn ngữ để chuyển đổi tài liệu XML (XSLT) và một bộ từ vựng XML để chỉ định định dạng (XSL-FO). Không gian tên XML là tập hợp các tên có thể được dùng làm tên phần tử trong tài liệu XML. Ngôn ngữ đường dẫn XML (XPath) sử dụng các biểu thức đường dẫn để chọn các nút trong tài liệu XML. Cơ sở dữ liệu XML là một hệ thống lưu trữ dữ liệu lâu dài, trong đó dữ liệu được chỉ định và lưu trữ theo định dạng XML. Cơ sở dữ liệu này dễ lập trình, nhưng chưa có quy tắc nào được chấp nhận rộng rãi cho cơ sở dữ liệu XML.",
+      "enClean": "Extensible Markup Language (XML) is a markup language similar to HTML, but users define their tags; predefined tags such as HTML are not used. The oldest schema language for XML is the document type definition (DTD). An XML Schema is the metadata that describes the structure of an XML document. Extensible Stylesheet Language (XSL) defines the features and syntax of XML and consists of a language for transforming XML documents (XSLT) and an XML vocabulary for specifying formatting (XSL-FO). An XML namespace is a collection of names that can be used as element names in an XML document. XML Path Language (XPath) uses path expressions to select nodes in an XML document. An XML database is a data persistence system whereby the data are specified and stored in XML format. It is easy to code but has no universally accepted rules for the XML database.",
+      "viClean": "Ngôn ngữ đánh dấu mở rộng (XML) là một ngôn ngữ đánh dấu tương tự HTML, nhưng người dùng tự định nghĩa các thẻ; không sử dụng các thẻ được định nghĩa sẵn như trong HTML. Ngôn ngữ lược đồ lâu đời nhất dành cho XML là định nghĩa kiểu tài liệu (DTD). Lược đồ XML là siêu dữ liệu mô tả cấu trúc của một tài liệu XML. Ngôn ngữ biểu định kiểu mở rộng (XSL) xác định các tính năng và cú pháp của XML, bao gồm một ngôn ngữ để chuyển đổi tài liệu XML (XSLT) và một bộ từ vựng XML để chỉ định định dạng (XSL-FO). Không gian tên XML là tập hợp các tên có thể được dùng làm tên phần tử trong tài liệu XML. Ngôn ngữ đường dẫn XML (XPath) sử dụng các biểu thức đường dẫn để chọn các nút trong tài liệu XML. Cơ sở dữ liệu XML là một hệ thống lưu trữ dữ liệu lâu dài, trong đó dữ liệu được chỉ định và lưu trữ theo định dạng XML. Cơ sở dữ liệu này dễ lập trình, nhưng chưa có quy tắc nào được chấp nhận rộng rãi cho cơ sở dữ liệu XML."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Differences between XML and Relational Data",
+      "vi": "Sự khác biệt giữa dữ liệu XML và dữ liệu quan hệ",
+      "enClean": "Differences between XML and Relational Data",
+      "viClean": "Sự khác biệt giữa dữ liệu XML và dữ liệu quan hệ"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "While XML data are hierarchical, relational data are represented in a model of relationships. XML data are self-describing, but relational data are not. XML data have inherent ordering, but relational data do not. RDBMS only supports atomic data types such as integer, string, and date. XML DTDs do not support atomic data types. XML Schema supports both atomic and aggregated types (aggregated types modeled in object-relational databases using user-defined types). XML data are semistructured (can include certain anomalies, and a change to DTD or XSD necessitates regeneration of tables). For example, suppose a banking application needs to transfer money from one account to another. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"t\">transaction</span> may involve multiple steps, such as deducting the amount from the sender's account and adding it to the recipient's account. If any of these steps fail, the entire transaction should be rolled back to ensure that the database remains consistent. Atomicity ensures that the transaction either completes successfully and all the changes are committed, or it fails and none of the changes are committed, leaving the database in a consistent state.",
+      "vi": "Trong khi dữ liệu XML có cấu trúc phân cấp, dữ liệu quan hệ được biểu diễn bằng mô hình các quan hệ. Dữ liệu XML tự mô tả, còn dữ liệu quan hệ thì không. Dữ liệu XML có thứ tự vốn có, còn dữ liệu quan hệ thì không. Hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) chỉ hỗ trợ các kiểu dữ liệu nguyên tử như số nguyên, chuỗi ký tự và ngày tháng. DTD XML không hỗ trợ các kiểu dữ liệu nguyên tử. Lược đồ XML hỗ trợ cả kiểu nguyên tử lẫn kiểu tổng hợp (các kiểu tổng hợp được mô hình hóa trong cơ sở dữ liệu quan hệ đối tượng bằng các kiểu do người dùng định nghĩa). Dữ liệu XML có bán cấu trúc (có thể chứa một số bất thường; khi DTD hoặc XSD thay đổi, cần tạo lại các bảng). Ví dụ, giả sử một ứng dụng ngân hàng cần chuyển tiền từ tài khoản này sang tài khoản khác. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"t\">Giao dịch</span> có thể gồm nhiều bước, chẳng hạn như trừ tiền từ tài khoản người gửi và cộng tiền vào tài khoản người nhận. Nếu bất kỳ bước nào trong số này thất bại, toàn bộ giao dịch cần được hoàn tác để bảo đảm cơ sở dữ liệu luôn nhất quán. Tính nguyên tử bảo đảm rằng giao dịch hoặc hoàn tất thành công và mọi thay đổi đều được xác nhận, hoặc thất bại và không thay đổi nào được xác nhận, nhờ đó cơ sở dữ liệu vẫn ở trạng thái nhất quán.",
+      "enClean": "While XML data are hierarchical, relational data are represented in a model of relationships. XML data are self-describing, but relational data are not. XML data have inherent ordering, but relational data do not. RDBMS only supports atomic data types such as integer, string, and date. XML DTDs do not support atomic data types. XML Schema supports both atomic and aggregated types (aggregated types modeled in object-relational databases using user-defined types). XML data are semistructured (can include certain anomalies, and a change to DTD or XSD necessitates regeneration of tables). For example, suppose a banking application needs to transfer money from one account to another. The transaction may involve multiple steps, such as deducting the amount from the sender's account and adding it to the recipient's account. If any of these steps fail, the entire transaction should be rolled back to ensure that the database remains consistent. Atomicity ensures that the transaction either completes successfully and all the changes are committed, or it fails and none of the changes are committed, leaving the database in a consistent state.",
+      "viClean": "Trong khi dữ liệu XML có cấu trúc phân cấp, dữ liệu quan hệ được biểu diễn bằng mô hình các quan hệ. Dữ liệu XML tự mô tả, còn dữ liệu quan hệ thì không. Dữ liệu XML có thứ tự vốn có, còn dữ liệu quan hệ thì không. Hệ quản trị cơ sở dữ liệu quan hệ (RDBMS) chỉ hỗ trợ các kiểu dữ liệu nguyên tử như số nguyên, chuỗi ký tự và ngày tháng. DTD XML không hỗ trợ các kiểu dữ liệu nguyên tử. Lược đồ XML hỗ trợ cả kiểu nguyên tử lẫn kiểu tổng hợp (các kiểu tổng hợp được mô hình hóa trong cơ sở dữ liệu quan hệ đối tượng bằng các kiểu do người dùng định nghĩa). Dữ liệu XML có bán cấu trúc (có thể chứa một số bất thường; khi DTD hoặc XSD thay đổi, cần tạo lại các bảng). Ví dụ, giả sử một ứng dụng ngân hàng cần chuyển tiền từ tài khoản này sang tài khoản khác. Giao dịch có thể gồm nhiều bước, chẳng hạn như trừ tiền từ tài khoản người gửi và cộng tiền vào tài khoản người nhận. Nếu bất kỳ bước nào trong số này thất bại, toàn bộ giao dịch cần được hoàn tác để bảo đảm cơ sở dữ liệu luôn nhất quán. Tính nguyên tử bảo đảm rằng giao dịch hoặc hoàn tất thành công và mọi thay đổi đều được xác nhận, hoặc thất bại và không thay đổi nào được xác nhận, nhờ đó cơ sở dữ liệu vẫn ở trạng thái nhất quán."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Mappings between XML and Object-Relational Data",
+      "vi": "Ánh xạ giữa dữ liệu XML và dữ liệu quan hệ đối tượng",
+      "enClean": "Mappings between XML and Object-Relational Data",
+      "viClean": "Ánh xạ giữa dữ liệu XML và dữ liệu quan hệ đối tượng"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "An <span data-type=\"term\" id=\"term-00019\" group-by=\"o\">ontology</span> is semantic data used to describe entities of the real world and the relationship between the entities using the Web Ontology Language (OWL) (<a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.16\">Figure 8.16</a>). To convert and map XML data into relational databases, we can use table-based mapping, which copies data from an external source such as XML into the selected table. A database schema is the structure of a database that defines how data are organized within a database. Schema-oblivious mapping stores both OWL class and instance data in a single table, which allows files to be easily parsed and loaded into the database. Schema-aware mapping maps the OWL schema into corresponding tables and then loads the instance data into the selected tables.",
+      "vi": "<span data-type=\"term\" id=\"term-00019\" group-by=\"o\">Bản thể học</span> là dữ liệu ngữ nghĩa được dùng để mô tả các thực thể trong thế giới thực và mối quan hệ giữa chúng bằng Ngôn ngữ bản thể học web (OWL) (<a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.16\">Hình 8.16</a>). Để chuyển đổi và ánh xạ dữ liệu XML vào cơ sở dữ liệu quan hệ, ta có thể sử dụng phương pháp ánh xạ dựa trên bảng, nhân bản dữ liệu từ một nguồn bên ngoài, chẳng hạn như XML, vào bảng được chọn. Lược đồ cơ sở dữ liệu là cấu trúc xác định cách tổ chức dữ liệu trong cơ sở dữ liệu. Phương pháp ánh xạ không phụ thuộc lược đồ lưu trữ dữ liệu tầng và dữ liệu phiên bản OWL trong cùng một bảng, nhờ đó các tập tin có thể dễ dàng được phân tích cú pháp và tải vào cơ sở dữ liệu. Phương pháp ánh xạ có xét đến lược đồ ánh xạ lược đồ OWL vào các bảng tương ứng, sau đó tải dữ liệu phiên bản vào các bảng được chọn.",
+      "enClean": "An ontology is semantic data used to describe entities of the real world and the relationship between the entities using the Web Ontology Language (OWL) (Figure 8.16). To convert and map XML data into relational databases, we can use table-based mapping, which copies data from an external source such as XML into the selected table. A database schema is the structure of a database that defines how data are organized within a database. Schema-oblivious mapping stores both OWL class and instance data in a single table, which allows files to be easily parsed and loaded into the database. Schema-aware mapping maps the OWL schema into corresponding tables and then loads the instance data into the selected tables.",
+      "viClean": "Bản thể học là dữ liệu ngữ nghĩa được dùng để mô tả các thực thể trong thế giới thực và mối quan hệ giữa chúng bằng Ngôn ngữ bản thể học web (OWL) (Hình 8.16). Để chuyển đổi và ánh xạ dữ liệu XML vào cơ sở dữ liệu quan hệ, ta có thể sử dụng phương pháp ánh xạ dựa trên bảng, nhân bản dữ liệu từ một nguồn bên ngoài, chẳng hạn như XML, vào bảng được chọn. Lược đồ cơ sở dữ liệu là cấu trúc xác định cách tổ chức dữ liệu trong cơ sở dữ liệu. Phương pháp ánh xạ không phụ thuộc lược đồ lưu trữ dữ liệu tầng và dữ liệu phiên bản OWL trong cùng một bảng, nhờ đó các tập tin có thể dễ dàng được phân tích cú pháp và tải vào cơ sở dữ liệu. Phương pháp ánh xạ có xét đến lược đồ ánh xạ lược đồ OWL vào các bảng tương ứng, sau đó tải dữ liệu phiên bản vào các bảng được chọn."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-4-2.vi.webp",
+      "number": "8.16",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hồ sơ dịch vụ cho biết dịch vụ thực hiện việc gì, phần nền tảng dịch vụ cho biết cách truy cập dịch vụ, còn mô hình dịch vụ cho biết cách dịch vụ hoạt động. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The service profile tells what the service does, the service grounding tells how to access it, and the service model tells how it works. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "note-00004",
+      "type": "callout",
+      "titleVi": "Các vấn đề toàn cầu trong công nghệ",
+      "titleEn": "Global Issues in Technology",
+      "subtitleVi": "Giải pháp công nghệ thông tin và các vấn đề về tính bảo mật",
+      "subtitleEn": "IT Solutions and Security Issues",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00022-vn\" class=\"vn\">Các giải pháp công nghệ thông tin có thể giúp giải quyết nhiều vấn đề bảo mật mà các tổ chức có thể gặp phải. Một số giải pháp công nghệ thông tin phổ biến cho các vấn đề bảo mật gồm mã hóa và phần mềm diệt vi-rút.</p> <p id=\"para-00023-vn\" class=\"vn\">Xét sự đa dạng của các hệ quản trị cơ sở dữ liệu phi quan hệ và thực tế là đôi khi nhiều hệ thống có thể được sử dụng trong cùng một giải pháp, cần cân nhắc những vấn đề bảo mật nào?</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00022\" class=\"eng\">IT solutions can help to address a range of security issues that organizations may face. Some common IT solutions for security issues include encryption and antivirus software.</p> <p id=\"para-00023\" class=\"eng\">Given the diversity of nonrelational database management systems and the fact that multiple systems may sometimes be used as part of the same solution, what are possible security issues that need to be considered?</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00022\" class=\"eng sub-en\">IT solutions can help to address a range of security issues that organizations may face. Some common IT solutions for security issues include encryption and antivirus software.</p><p id=\"para-00022-vn\" class=\"vn sub-vi\">Các giải pháp công nghệ thông tin có thể giúp giải quyết nhiều vấn đề bảo mật mà các tổ chức có thể gặp phải. Một số giải pháp công nghệ thông tin phổ biến cho các vấn đề bảo mật gồm mã hóa và phần mềm diệt vi-rút.</p> <p id=\"para-00023\" class=\"eng sub-en\">Given the diversity of nonrelational database management systems and the fact that multiple systems may sometimes be used as part of the same solution, what are possible security issues that need to be considered?</p><p id=\"para-00023-vn\" class=\"vn sub-vi\">Xét sự đa dạng của các hệ quản trị cơ sở dữ liệu phi quan hệ và thực tế là đôi khi nhiều hệ thống có thể được sử dụng trong cùng một giải pháp, cần cân nhắc những vấn đề bảo mật nào?</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "IT solutions can help to address a range of security issues that organizations may face. Some common IT solutions for security issues include encryption and antivirus software.",
+          "vi": "Các giải pháp công nghệ thông tin có thể giúp giải quyết nhiều vấn đề bảo mật mà các tổ chức có thể gặp phải. Một số giải pháp công nghệ thông tin phổ biến cho các vấn đề bảo mật gồm mã hóa và phần mềm diệt vi-rút.",
+          "enClean": "IT solutions can help to address a range of security issues that organizations may face. Some common IT solutions for security issues include encryption and antivirus software.",
+          "viClean": "Các giải pháp công nghệ thông tin có thể giúp giải quyết nhiều vấn đề bảo mật mà các tổ chức có thể gặp phải. Một số giải pháp công nghệ thông tin phổ biến cho các vấn đề bảo mật gồm mã hóa và phần mềm diệt vi-rút."
+        },
+        {
+          "en": "Given the diversity of nonrelational database management systems and the fact that multiple systems may sometimes be used as part of the same solution, what are possible security issues that need to be considered?",
+          "vi": "Xét sự đa dạng của các hệ quản trị cơ sở dữ liệu phi quan hệ và thực tế là đôi khi nhiều hệ thống có thể được sử dụng trong cùng một giải pháp, cần cân nhắc những vấn đề bảo mật nào?",
+          "enClean": "Given the diversity of nonrelational database management systems and the fact that multiple systems may sometimes be used as part of the same solution, what are possible security issues that need to be considered?",
+          "viClean": "Xét sự đa dạng của các hệ quản trị cơ sở dữ liệu phi quan hệ và thực tế là đôi khi nhiều hệ thống có thể được sử dụng trong cùng một giải pháp, cần cân nhắc những vấn đề bảo mật nào?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Unstructured Data and NoSQL Databases",
+      "vi": "Dữ liệu phi cấu trúc và cơ sở dữ liệu NoSQL",
+      "enClean": "Unstructured Data and NoSQL Databases",
+      "viClean": "Dữ liệu phi cấu trúc và cơ sở dữ liệu NoSQL"
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "Unstructured data are data that are not arranged according to the data model and cannot be stored in a traditional relational database. NoSQL databases are schema-agnostic and provide the flexibility needed to store and manipulate large volumes of unstructured and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"s\">semistructured data</span>. Users do not need to know what types of data are stored during setup, and the system can accommodate changes in data types and schema. Designed to distribute data across different nodes, NoSQL databases are generally more horizontally scalable and fault-tolerant. MongoDB Atlas is an example of a NoSQL database system that is fully managed and operates on the cloud.",
+      "vi": "Dữ liệu phi cấu trúc là dữ liệu không được sắp xếp theo mô hình dữ liệu và không thể lưu trữ trong cơ sở dữ liệu quan hệ truyền thống. Cơ sở dữ liệu NoSQL không phụ thuộc vào lược đồ và cung cấp tính linh hoạt cần thiết để lưu trữ và thao tác với khối lượng lớn dữ liệu phi cấu trúc và <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"s\">dữ liệu bán cấu trúc</span>. Người dùng không cần biết những kiểu dữ liệu nào sẽ được lưu trữ trong quá trình thiết lập, và hệ thống có thể thích ứng với những thay đổi về kiểu dữ liệu và lược đồ. Được thiết kế để phân phối dữ liệu trên nhiều nút khác nhau, cơ sở dữ liệu NoSQL thường có khả năng mở rộng theo chiều ngang và khả năng chịu lỗi cao hơn. MongoDB Atlas là một ví dụ về hệ thống cơ sở dữ liệu NoSQL được quản lý hoàn toàn và vận hành trên đám mây.",
+      "enClean": "Unstructured data are data that are not arranged according to the data model and cannot be stored in a traditional relational database. NoSQL databases are schema-agnostic and provide the flexibility needed to store and manipulate large volumes of unstructured and semistructured data. Users do not need to know what types of data are stored during setup, and the system can accommodate changes in data types and schema. Designed to distribute data across different nodes, NoSQL databases are generally more horizontally scalable and fault-tolerant. MongoDB Atlas is an example of a NoSQL database system that is fully managed and operates on the cloud.",
+      "viClean": "Dữ liệu phi cấu trúc là dữ liệu không được sắp xếp theo mô hình dữ liệu và không thể lưu trữ trong cơ sở dữ liệu quan hệ truyền thống. Cơ sở dữ liệu NoSQL không phụ thuộc vào lược đồ và cung cấp tính linh hoạt cần thiết để lưu trữ và thao tác với khối lượng lớn dữ liệu phi cấu trúc và dữ liệu bán cấu trúc. Người dùng không cần biết những kiểu dữ liệu nào sẽ được lưu trữ trong quá trình thiết lập, và hệ thống có thể thích ứng với những thay đổi về kiểu dữ liệu và lược đồ. Được thiết kế để phân phối dữ liệu trên nhiều nút khác nhau, cơ sở dữ liệu NoSQL thường có khả năng mở rộng theo chiều ngang và khả năng chịu lỗi cao hơn. MongoDB Atlas là một ví dụ về hệ thống cơ sở dữ liệu NoSQL được quản lý hoàn toàn và vận hành trên đám mây."
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"N\">NoSQL DBMS</span> is not ACID compliant and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"d\">data consistency</span> is not guaranteed. NoSQL DBMSs provide eventual consistency instead: when old data are getting overwritten, results that are a little wrong are temporarily returned. For example, Google’s search engine <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"i\">index</span> cannot overwrite its data while people are simultaneously searching a given term so it does not give the most up-to-date results during a search, but it gives the best answer it can. While this setup does not work in situations where data consistency is necessary, such as financial transactions, it is just fine for tasks that require speed rather than pinpoint accuracy.",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"N\">Hệ quản trị cơ sở dữ liệu NoSQL</span> không tuân thủ ACID và không đảm bảo <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"d\">tính nhất quán của dữ liệu</span>. Thay vào đó, các hệ quản trị cơ sở dữ liệu NoSQL đảm bảo tính nhất quán cuối cùng: khi dữ liệu cũ đang bị ghi đè, hệ thống tạm thời trả về kết quả có thể chưa hoàn toàn chính xác. Ví dụ, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"i\">chỉ số</span> của công cụ tìm kiếm Google không thể ghi đè dữ liệu trong khi mọi người đồng thời tìm kiếm một cụm từ nhất định; do đó, trong lúc tìm kiếm, công cụ không đưa ra kết quả cập nhật nhất mà đưa ra câu trả lời tốt nhất có thể. Cách thiết lập này không phù hợp trong những tình huống cần tính nhất quán của dữ liệu, chẳng hạn như các giao dịch tài chính, nhưng hoàn toàn phù hợp với những tác vụ đòi hỏi tốc độ hơn là độ chính xác tuyệt đối.",
+      "enClean": "NoSQL DBMS is not ACID compliant and data consistency is not guaranteed. NoSQL DBMSs provide eventual consistency instead: when old data are getting overwritten, results that are a little wrong are temporarily returned. For example, Google’s search engine index cannot overwrite its data while people are simultaneously searching a given term so it does not give the most up-to-date results during a search, but it gives the best answer it can. While this setup does not work in situations where data consistency is necessary, such as financial transactions, it is just fine for tasks that require speed rather than pinpoint accuracy.",
+      "viClean": "Hệ quản trị cơ sở dữ liệu NoSQL không tuân thủ ACID và không đảm bảo tính nhất quán của dữ liệu. Thay vào đó, các hệ quản trị cơ sở dữ liệu NoSQL đảm bảo tính nhất quán cuối cùng: khi dữ liệu cũ đang bị ghi đè, hệ thống tạm thời trả về kết quả có thể chưa hoàn toàn chính xác. Ví dụ, chỉ số của công cụ tìm kiếm Google không thể ghi đè dữ liệu trong khi mọi người đồng thời tìm kiếm một cụm từ nhất định; do đó, trong lúc tìm kiếm, công cụ không đưa ra kết quả cập nhật nhất mà đưa ra câu trả lời tốt nhất có thể. Cách thiết lập này không phù hợp trong những tình huống cần tính nhất quán của dữ liệu, chẳng hạn như các giao dịch tài chính, nhưng hoàn toàn phù hợp với những tác vụ đòi hỏi tốc độ hơn là độ chính xác tuyệt đối."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Key-Value Stores",
+      "vi": "Kho khóa–giá trị",
+      "enClean": "Key-Value Stores",
+      "viClean": "Kho khóa–giá trị"
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00024\" group-by=\"k\">key-value store</span> is a simple database that uses an associative array such as Redis, DynamoDB, and Cosmos DB. It stores only key-value pairs, provides basic functionality for retrieving the value associated with a known key, and works best with a simple database schema.",
+      "vi": "<span data-type=\"term\" id=\"term-00024\" group-by=\"k\">Kho khóa–giá trị</span> là một cơ sở dữ liệu đơn giản sử dụng mảng kết hợp, chẳng hạn như Redis, DynamoDB và Cosmos DB. Kho này chỉ lưu trữ các cặp khóa–giá trị, cung cấp chức năng cơ bản để truy xuất giá trị tương ứng với một khóa đã biết và hoạt động hiệu quả nhất với lược đồ cơ sở dữ liệu đơn giản.",
+      "enClean": "A key-value store is a simple database that uses an associative array such as Redis, DynamoDB, and Cosmos DB. It stores only key-value pairs, provides basic functionality for retrieving the value associated with a known key, and works best with a simple database schema.",
+      "viClean": "Kho khóa–giá trị là một cơ sở dữ liệu đơn giản sử dụng mảng kết hợp, chẳng hạn như Redis, DynamoDB và Cosmos DB. Kho này chỉ lưu trữ các cặp khóa–giá trị, cung cấp chức năng cơ bản để truy xuất giá trị tương ứng với một khóa đã biết và hoạt động hiệu quả nhất với lược đồ cơ sở dữ liệu đơn giản."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Tuple and Document Stores",
+      "vi": "Kho bộ và tài liệu",
+      "enClean": "Tuple and Document Stores",
+      "viClean": "Kho bộ và tài liệu"
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00025\" group-by=\"t\">tuple and document store</span> database stores data in XML or JSON format with the document name as key and the contents of the document as value.",
+      "vi": "Cơ sở dữ liệu kho bộ và tài liệu lưu trữ dữ liệu ở định dạng XML hoặc JSON, trong đó tên tài liệu là khóa và nội dung tài liệu là giá trị.",
+      "enClean": "A tuple and document store database stores data in XML or JSON format with the document name as key and the contents of the document as value.",
+      "viClean": "Cơ sở dữ liệu kho bộ và tài liệu lưu trữ dữ liệu ở định dạng XML hoặc JSON, trong đó tên tài liệu là khóa và nội dung tài liệu là giá trị."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-4-3.webp",
+      "number": "8.17",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Cùng một đoạn mã được viết bằng (a) XML và (b) JSON cho thấy sự khác biệt giữa hai định dạng. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "The same code written in (a) XML and (b) JSON shows the differences between the formats. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "Documents can contain many different value types and can be nested, making them particularly well-suited to manage semistructured data across distributed systems. For example, MongoDB and Couchbase are document-oriented databases that store data in flexible, schemaless documents, which allows for a high degree of flexibility in how data are stored and queried. However, MongoDB uses a flexible document model that allows for complex nested structures and hierarchical data, while Couchbase uses a key-value data model with JSON documents. This makes MongoDB more suited for complex data structures and Couchbase more suited for simpler data structures.",
+      "vi": "Tài liệu có thể chứa nhiều kiểu giá trị khác nhau và có thể được lồng nhau, nhờ đó đặc biệt phù hợp để quản lý dữ liệu bán cấu trúc trên các hệ thống phân tán. Ví dụ, MongoDB và Couchbase là các cơ sở dữ liệu hướng tài liệu, lưu trữ dữ liệu trong các tài liệu linh hoạt, không có lược đồ cố định, cho phép linh hoạt cao trong cách lưu trữ và truy vấn dữ liệu. Tuy nhiên, MongoDB sử dụng mô hình tài liệu linh hoạt, cho phép các cấu trúc lồng nhau phức tạp và dữ liệu phân cấp, trong khi Couchbase sử dụng mô hình dữ liệu khóa-giá trị với các tài liệu JSON. Vì vậy, MongoDB phù hợp hơn với các cấu trúc dữ liệu phức tạp, còn Couchbase phù hợp hơn với các cấu trúc dữ liệu đơn giản.",
+      "enClean": "Documents can contain many different value types and can be nested, making them particularly well-suited to manage semistructured data across distributed systems. For example, MongoDB and Couchbase are document-oriented databases that store data in flexible, schemaless documents, which allows for a high degree of flexibility in how data are stored and queried. However, MongoDB uses a flexible document model that allows for complex nested structures and hierarchical data, while Couchbase uses a key-value data model with JSON documents. This makes MongoDB more suited for complex data structures and Couchbase more suited for simpler data structures.",
+      "viClean": "Tài liệu có thể chứa nhiều kiểu giá trị khác nhau và có thể được lồng nhau, nhờ đó đặc biệt phù hợp để quản lý dữ liệu bán cấu trúc trên các hệ thống phân tán. Ví dụ, MongoDB và Couchbase là các cơ sở dữ liệu hướng tài liệu, lưu trữ dữ liệu trong các tài liệu linh hoạt, không có lược đồ cố định, cho phép linh hoạt cao trong cách lưu trữ và truy vấn dữ liệu. Tuy nhiên, MongoDB sử dụng mô hình tài liệu linh hoạt, cho phép các cấu trúc lồng nhau phức tạp và dữ liệu phân cấp, trong khi Couchbase sử dụng mô hình dữ liệu khóa-giá trị với các tài liệu JSON. Vì vậy, MongoDB phù hợp hơn với các cấu trúc dữ liệu phức tạp, còn Couchbase phù hợp hơn với các cấu trúc dữ liệu đơn giản."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Column-Oriented Databases",
+      "vi": "Cơ sở dữ liệu hướng cột",
+      "enClean": "Column-Oriented Databases",
+      "viClean": "Cơ sở dữ liệu hướng cột"
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00026\" group-by=\"c\">column-oriented database</span> stores data in column families or tables and are built to manage petabytes of data across a massive distributed system (e.g., Cassandra and Hbase). Both Cassandra and HBase use a column-family data model to store and manage data and are both NoSQL databases that are designed to handle large volumes of data. However, Cassandra uses a partitioned row-store data model, while HBase uses a column-oriented data model. This means that Cassandra is optimized for high-speed reads and writes of individual rows, while HBase is optimized for scanning large tables of data.",
+      "vi": "<span data-type=\"term\" id=\"term-00026\" group-by=\"c\">Cơ sở dữ liệu hướng cột</span> lưu trữ dữ liệu trong các họ cột hoặc bảng và được xây dựng để quản lý hàng petabyte dữ liệu trên một hệ thống phân tán quy mô lớn (ví dụ: Cassandra và HBase). Cassandra và HBase đều sử dụng mô hình dữ liệu họ cột để lưu trữ và quản lý dữ liệu, đồng thời đều là cơ sở dữ liệu NoSQL được thiết kế để xử lý khối lượng dữ liệu lớn. Tuy nhiên, Cassandra sử dụng mô hình dữ liệu lưu trữ theo hàng có phân vùng, trong khi HBase sử dụng mô hình dữ liệu hướng cột. Điều này có nghĩa là Cassandra được tối ưu hóa cho việc đọc và ghi từng hàng với tốc độ cao, còn HBase được tối ưu hóa cho việc quét các bảng dữ liệu lớn.",
+      "enClean": "A column-oriented database stores data in column families or tables and are built to manage petabytes of data across a massive distributed system (e.g., Cassandra and Hbase). Both Cassandra and HBase use a column-family data model to store and manage data and are both NoSQL databases that are designed to handle large volumes of data. However, Cassandra uses a partitioned row-store data model, while HBase uses a column-oriented data model. This means that Cassandra is optimized for high-speed reads and writes of individual rows, while HBase is optimized for scanning large tables of data.",
+      "viClean": "Cơ sở dữ liệu hướng cột lưu trữ dữ liệu trong các họ cột hoặc bảng và được xây dựng để quản lý hàng petabyte dữ liệu trên một hệ thống phân tán quy mô lớn (ví dụ: Cassandra và HBase). Cassandra và HBase đều sử dụng mô hình dữ liệu họ cột để lưu trữ và quản lý dữ liệu, đồng thời đều là cơ sở dữ liệu NoSQL được thiết kế để xử lý khối lượng dữ liệu lớn. Tuy nhiên, Cassandra sử dụng mô hình dữ liệu lưu trữ theo hàng có phân vùng, trong khi HBase sử dụng mô hình dữ liệu hướng cột. Điều này có nghĩa là Cassandra được tối ưu hóa cho việc đọc và ghi từng hàng với tốc độ cao, còn HBase được tối ưu hóa cho việc quét các bảng dữ liệu lớn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Graph-Based Databases",
+      "vi": "Cơ sở dữ liệu đồ thị",
+      "enClean": "Graph-Based Databases",
+      "viClean": "Cơ sở dữ liệu đồ thị"
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00027\" group-by=\"g\">graph-based database</span> represents data as a network of related nodes or objects to facilitate data visualizations and graph analytics. The graph may represent any relationship such as 1:1, 1:N, and N:M. It is useful for analyzing the relationships between heterogeneous data points, such as in fraud prevention or Facebook’s friend graph.",
+      "vi": "<span data-type=\"term\" id=\"term-00027\" group-by=\"g\">Cơ sở dữ liệu đồ thị</span> biểu diễn dữ liệu dưới dạng mạng gồm các nút hoặc đối tượng có quan hệ với nhau, nhằm hỗ trợ trực quan hóa dữ liệu và phân tích đồ thị. Đồ thị có thể biểu diễn bất kỳ quan hệ nào, chẳng hạn như 1:1, 1:N và N:M. Cách biểu diễn này hữu ích khi phân tích quan hệ giữa các điểm dữ liệu không đồng nhất, chẳng hạn trong việc ngăn chặn gian lận hoặc phân tích đồ thị bạn bè của Facebook.",
+      "enClean": "A graph-based database represents data as a network of related nodes or objects to facilitate data visualizations and graph analytics. The graph may represent any relationship such as 1:1, 1:N, and N:M. It is useful for analyzing the relationships between heterogeneous data points, such as in fraud prevention or Facebook’s friend graph.",
+      "viClean": "Cơ sở dữ liệu đồ thị biểu diễn dữ liệu dưới dạng mạng gồm các nút hoặc đối tượng có quan hệ với nhau, nhằm hỗ trợ trực quan hóa dữ liệu và phân tích đồ thị. Đồ thị có thể biểu diễn bất kỳ quan hệ nào, chẳng hạn như 1:1, 1:N và N:M. Cách biểu diễn này hữu ích khi phân tích quan hệ giữa các điểm dữ liệu không đồng nhất, chẳng hạn trong việc ngăn chặn gian lận hoặc phân tích đồ thị bạn bè của Facebook."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Other NoSQL Databases",
+      "vi": "Các cơ sở dữ liệu NoSQL khác",
+      "enClean": "Other NoSQL Databases",
+      "viClean": "Các cơ sở dữ liệu NoSQL khác"
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "There are many NoSQL databases such as XML databases, OO databases, database systems to deal with time series and streaming events, and database systems to store and query geospatial data (Spatial data refer to data that are associated with a specific location or geographic area. Spatial data can be managed and analyzed using a geographical information system.). There are also database systems such as BayesDB. BayesDB is a probabilistic programming platform that is based on a Bayesian approach to modeling data relationships. The structure of BayesDB can be broken down into several key components, including data tables and models that lets users query the probable implication of their data.",
+      "vi": "Có nhiều cơ sở dữ liệu NoSQL, chẳng hạn như cơ sở dữ liệu XML, cơ sở dữ liệu hướng đối tượng, các hệ thống cơ sở dữ liệu xử lý chuỗi thời gian và sự kiện luồng, cũng như các hệ thống cơ sở dữ liệu lưu trữ và truy vấn dữ liệu không gian địa lý (dữ liệu không gian là dữ liệu gắn với một vị trí hoặc khu vực địa lý cụ thể. Dữ liệu không gian có thể được quản lý và phân tích bằng hệ thống thông tin địa lý). Ngoài ra còn có các hệ thống cơ sở dữ liệu như BayesDB. BayesDB là một nền tảng lập trình xác suất dựa trên phương pháp Bayes để mô hình hóa các quan hệ dữ liệu. Cấu trúc của BayesDB có thể được chia thành một số thành phần chính, bao gồm các bảng dữ liệu và các mô hình cho phép người dùng truy vấn những hệ quả có khả năng xảy ra từ dữ liệu của họ.",
+      "enClean": "There are many NoSQL databases such as XML databases, OO databases, database systems to deal with time series and streaming events, and database systems to store and query geospatial data (Spatial data refer to data that are associated with a specific location or geographic area. Spatial data can be managed and analyzed using a geographical information system.). There are also database systems such as BayesDB. BayesDB is a probabilistic programming platform that is based on a Bayesian approach to modeling data relationships. The structure of BayesDB can be broken down into several key components, including data tables and models that lets users query the probable implication of their data.",
+      "viClean": "Có nhiều cơ sở dữ liệu NoSQL, chẳng hạn như cơ sở dữ liệu XML, cơ sở dữ liệu hướng đối tượng, các hệ thống cơ sở dữ liệu xử lý chuỗi thời gian và sự kiện luồng, cũng như các hệ thống cơ sở dữ liệu lưu trữ và truy vấn dữ liệu không gian địa lý (dữ liệu không gian là dữ liệu gắn với một vị trí hoặc khu vực địa lý cụ thể. Dữ liệu không gian có thể được quản lý và phân tích bằng hệ thống thông tin địa lý). Ngoài ra còn có các hệ thống cơ sở dữ liệu như BayesDB. BayesDB là một nền tảng lập trình xác suất dựa trên phương pháp Bayes để mô hình hóa các quan hệ dữ liệu. Cấu trúc của BayesDB có thể được chia thành một số thành phần chính, bao gồm các bảng dữ liệu và các mô hình cho phép người dùng truy vấn những hệ quả có khả năng xảy ra từ dữ liệu của họ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Transaction Management and Concurrency in NoSQL Databases",
+      "vi": "Quản lý giao dịch và tính tương tranh trong cơ sở dữ liệu NoSQL",
+      "enClean": "Transaction Management and Concurrency in NoSQL Databases",
+      "viClean": "Quản lý giao dịch và tính tương tranh trong cơ sở dữ liệu NoSQL"
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "With the increasing amount of data, the number of parallel transactions has increased. In this case, the capacity can be increased by extending the system capabilities (vertical scaling) or arranging multiple servers in a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"c\">cluster</span> (horizontal scaling). NoSQL databases distribute data over a cluster of database nodes for the sake of performance and availability.",
+      "vi": "Khi khối lượng dữ liệu tăng lên, số lượng giao dịch song song cũng tăng theo. Trong trường hợp này, năng lực có thể được nâng cao bằng cách mở rộng khả năng của hệ thống (mở rộng theo chiều dọc) hoặc bố trí nhiều máy chủ thành một<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"c\"> cụm máy tính</span> (mở rộng theo chiều ngang). Cơ sở dữ liệu NoSQL phân tán dữ liệu trên một cụm các nút cơ sở dữ liệu nhằm cải thiện hiệu năng và tính sẵn sàng.",
+      "enClean": "With the increasing amount of data, the number of parallel transactions has increased. In this case, the capacity can be increased by extending the system capabilities (vertical scaling) or arranging multiple servers in a cluster (horizontal scaling). NoSQL databases distribute data over a cluster of database nodes for the sake of performance and availability.",
+      "viClean": "Khi khối lượng dữ liệu tăng lên, số lượng giao dịch song song cũng tăng theo. Trong trường hợp này, năng lực có thể được nâng cao bằng cách mở rộng khả năng của hệ thống (mở rộng theo chiều dọc) hoặc bố trí nhiều máy chủ thành một cụm máy tính (mở rộng theo chiều ngang). Cơ sở dữ liệu NoSQL phân tán dữ liệu trên một cụm các nút cơ sở dữ liệu nhằm cải thiện hiệu năng và tính sẵn sàng."
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "In many NoSQL implementations (e.g., <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"C\">Cassandra</span>, Google’s <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"B\">BigTable</span>, Amazon’s <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"D\">DynamoDB</span>). all nodes implement the same functionality and are able to perform the role of request coordinator using a membership protocol. The membership protocol checks the availability of each node, which makes it easier to apply index between them but does not guarantee that every node is aware of every other node at all times. Hashing is the process of transforming a key to another value to implement a hash table. Consistent hashing avoids mapping each key to a new node in case nodes are added or deleted. Consistent hashing uses a modulo operator (%) to distribute keys over servers. The syntax is (H(key) = key % N) where N is the number of servers. Eventual consistency means the data and their replicas become consistent at some point in time after each transaction. NoSQL databases are categorized as eventual consistency because it guarantees up-to-date information; therefore, many NoSQL databases guarantee so-called eventual consistency based on the CAP theorem. The <span data-type=\"term\" id=\"term-00032\" group-by=\"C\">CAP theorem</span> states that a distributed computer system cannot attain the following three properties concurrently: consistency (all nodes see the same data at the same time), availability (guarantees that every request receives a response, indicating a success or failure result), and partition tolerance (the system continues to work even if nodes go down or are added).",
+      "vi": "Trong nhiều hệ thống NoSQL (ví dụ: <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"C\">Cassandra</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"B\">BigTable</span> của Google, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"D\">DynamoDB</span> của Amazon), tất cả các nút đều triển khai cùng một chức năng và có thể đảm nhiệm vai trò điều phối yêu cầu bằng giao thức thành viên. Giao thức thành viên kiểm tra tính sẵn sàng của từng nút, giúp việc áp dụng chỉ số giữa các nút dễ dàng hơn, nhưng không bảo đảm rằng mọi nút luôn nhận biết được tất cả các nút khác. Băm dữ liệu là quá trình biến đổi một khóa thành một giá trị khác để triển khai bảng băm. Băm nhất quán tránh việc ánh xạ mỗi khóa sang một nút mới khi các nút được thêm vào hoặc xóa đi. Băm nhất quán sử dụng toán tử chia lấy dư (%) để phân phối khóa trên các máy chủ. Cú pháp là (H(key) = key % N), trong đó N là số lượng máy chủ. Tính nhất quán cuối cùng có nghĩa là dữ liệu và các bản sao của chúng sẽ trở nên nhất quán tại một thời điểm nào đó sau mỗi giao dịch. Cơ sở dữ liệu NoSQL được xếp vào loại có tính nhất quán cuối cùng vì bảo đảm thông tin được cập nhật; do đó, nhiều cơ sở dữ liệu NoSQL bảo đảm tính nhất quán cuối cùng như thường được gọi, dựa trên định lý CAP. <span data-type=\"term\" id=\"term-00032\" group-by=\"C\">Định lý CAP</span> phát biểu rằng một hệ thống máy tính phân tán không thể đồng thời đạt được ba thuộc tính sau: tính nhất quán (mọi nút nhìn thấy cùng một dữ liệu tại cùng một thời điểm), tính sẵn sàng (bảo đảm mọi yêu cầu đều nhận được phản hồi, cho biết kết quả thành công hoặc thất bại) và khả năng chịu phân vùng (hệ thống tiếp tục hoạt động ngay cả khi các nút ngừng hoạt động hoặc được thêm vào).",
+      "enClean": "In many NoSQL implementations (e.g., Cassandra, Google’s BigTable, Amazon’s DynamoDB). all nodes implement the same functionality and are able to perform the role of request coordinator using a membership protocol. The membership protocol checks the availability of each node, which makes it easier to apply index between them but does not guarantee that every node is aware of every other node at all times. Hashing is the process of transforming a key to another value to implement a hash table. Consistent hashing avoids mapping each key to a new node in case nodes are added or deleted. Consistent hashing uses a modulo operator (%) to distribute keys over servers. The syntax is (H(key) = key % N) where N is the number of servers. Eventual consistency means the data and their replicas become consistent at some point in time after each transaction. NoSQL databases are categorized as eventual consistency because it guarantees up-to-date information; therefore, many NoSQL databases guarantee so-called eventual consistency based on the CAP theorem. The CAP theorem states that a distributed computer system cannot attain the following three properties concurrently: consistency (all nodes see the same data at the same time), availability (guarantees that every request receives a response, indicating a success or failure result), and partition tolerance (the system continues to work even if nodes go down or are added).",
+      "viClean": "Trong nhiều hệ thống NoSQL (ví dụ: Cassandra, BigTable của Google, DynamoDB của Amazon), tất cả các nút đều triển khai cùng một chức năng và có thể đảm nhiệm vai trò điều phối yêu cầu bằng giao thức thành viên. Giao thức thành viên kiểm tra tính sẵn sàng của từng nút, giúp việc áp dụng chỉ số giữa các nút dễ dàng hơn, nhưng không bảo đảm rằng mọi nút luôn nhận biết được tất cả các nút khác. Băm dữ liệu là quá trình biến đổi một khóa thành một giá trị khác để triển khai bảng băm. Băm nhất quán tránh việc ánh xạ mỗi khóa sang một nút mới khi các nút được thêm vào hoặc xóa đi. Băm nhất quán sử dụng toán tử chia lấy dư (%) để phân phối khóa trên các máy chủ. Cú pháp là (H(key) = key % N), trong đó N là số lượng máy chủ. Tính nhất quán cuối cùng có nghĩa là dữ liệu và các bản sao của chúng sẽ trở nên nhất quán tại một thời điểm nào đó sau mỗi giao dịch. Cơ sở dữ liệu NoSQL được xếp vào loại có tính nhất quán cuối cùng vì bảo đảm thông tin được cập nhật; do đó, nhiều cơ sở dữ liệu NoSQL bảo đảm tính nhất quán cuối cùng như thường được gọi, dựa trên định lý CAP. Định lý CAP phát biểu rằng một hệ thống máy tính phân tán không thể đồng thời đạt được ba thuộc tính sau: tính nhất quán (mọi nút nhìn thấy cùng một dữ liệu tại cùng một thời điểm), tính sẵn sàng (bảo đảm mọi yêu cầu đều nhận được phản hồi, cho biết kết quả thành công hoặc thất bại) và khả năng chịu phân vùng (hệ thống tiếp tục hoạt động ngay cả khi các nút ngừng hoạt động hoặc được thêm vào)."
+    },
+    {
+      "id": "note-00005",
+      "type": "callout",
+      "titleVi": "Hãy suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "C++ và cơ sở dữ liệu",
+      "subtitleEn": "C++ and Databases",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00034-vn\" class=\"vn\">Bạn được yêu cầu phát triển một chương trình bằng C++ cần lưu trữ và truy xuất dữ liệu để sử dụng sau này.</p> <p id=\"para-00036-vn\" class=\"vn\">Bạn sẽ đề xuất loại hệ quản trị cơ sở dữ liệu phi quan hệ nào cho ứng dụng này?</p> <!--<para id=\"para-00037\">[Answer: Student answers may vary but should include OODBMS/OBD or ORDBMS.]</para>--> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00034\" class=\"eng\">You are asked to develop a program in C++ that needs to store and retrieve data for later use.</p> <p id=\"para-00036\" class=\"eng\">Which type of nonrelational database management system would you recommend for this application?</p> <!--<para id=\"para-00037\">[Answer: Student answers may vary but should include OODBMS/OBD or ORDBMS.]</para>--> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00034\" class=\"eng sub-en\">You are asked to develop a program in C++ that needs to store and retrieve data for later use.</p><p id=\"para-00034-vn\" class=\"vn sub-vi\">Bạn được yêu cầu phát triển một chương trình bằng C++ cần lưu trữ và truy xuất dữ liệu để sử dụng sau này.</p> <p id=\"para-00036\" class=\"eng sub-en\">Which type of nonrelational database management system would you recommend for this application?</p><p id=\"para-00036-vn\" class=\"vn sub-vi\">Bạn sẽ đề xuất loại hệ quản trị cơ sở dữ liệu phi quan hệ nào cho ứng dụng này?</p> <!--<para id=\"para-00037\">[Answer: Student answers may vary but should include OODBMS/OBD or ORDBMS.]</para>--> </div></section>",
+      "paragraphs": [
+        {
+          "en": "You are asked to develop a program in C++ that needs to store and retrieve data for later use.",
+          "vi": "Bạn được yêu cầu phát triển một chương trình bằng C++ cần lưu trữ và truy xuất dữ liệu để sử dụng sau này.",
+          "enClean": "You are asked to develop a program in C++ that needs to store and retrieve data for later use.",
+          "viClean": "Bạn được yêu cầu phát triển một chương trình bằng C++ cần lưu trữ và truy xuất dữ liệu để sử dụng sau này."
+        },
+        {
+          "en": "Which type of nonrelational database management system would you recommend for this application?",
+          "vi": "Bạn sẽ đề xuất loại hệ quản trị cơ sở dữ liệu phi quan hệ nào cho ứng dụng này?",
+          "enClean": "Which type of nonrelational database management system would you recommend for this application?",
+          "viClean": "Bạn sẽ đề xuất loại hệ quản trị cơ sở dữ liệu phi quan hệ nào cho ứng dụng này?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Query Languages and APIs for NoSQL Databases",
+      "vi": "Ngôn ngữ truy vấn và API cho cơ sở dữ liệu NoSQL",
+      "enClean": "Query Languages and APIs for NoSQL Databases",
+      "viClean": "Ngôn ngữ truy vấn và API cho cơ sở dữ liệu NoSQL"
+    },
+    {
+      "id": "para-00038",
+      "type": "paragraph",
+      "en": "Processing an XML within a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"d\">database application</span> requires <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"p\">parsing</span> the document and then processing the code using an API such as Document Object Model (DOM API). DOM API is a tree-based API (i.e., the memory representation is a tree). <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.18\">Figure 8.18</a> shows an example of XML code and the corresponding DOM tree.",
+      "vi": "Việc xử lý một tài liệu XML trong <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"d\">ứng dụng cơ sở dữ liệu</span> đòi hỏi phải <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"p\">phân tích cú pháp</span> tài liệu, sau đó xử lý mã bằng một API như Mô hình đối tượng tài liệu (API DOM). API DOM là API dựa trên cây (tức là sự biểu diễn trong bộ nhớ có dạng cây). <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.18\">Hình 8.18</a> minh họa một ví dụ về mã XML và cây DOM tương ứng.",
+      "enClean": "Processing an XML within a database application requires parsing the document and then processing the code using an API such as Document Object Model (DOM API). DOM API is a tree-based API (i.e., the memory representation is a tree). Figure 8.18 shows an example of XML code and the corresponding DOM tree.",
+      "viClean": "Việc xử lý một tài liệu XML trong ứng dụng cơ sở dữ liệu đòi hỏi phải phân tích cú pháp tài liệu, sau đó xử lý mã bằng một API như Mô hình đối tượng tài liệu (API DOM). API DOM là API dựa trên cây (tức là sự biểu diễn trong bộ nhớ có dạng cây). Hình 8.18 minh họa một ví dụ về mã XML và cây DOM tương ứng."
+    },
+    {
+      "id": "fig-00004",
+      "type": "figure",
+      "imgSrc": "assets/introduction-computer-science/img-8-4-4.vi.webp",
+      "number": "8.18",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hình này minh họa API DOM dựa trên cây: (a) trình bày mã XML đầu vào, (b) làm nổi bật sự biểu diễn dạng cây trong bộ nhớ và (c) minh họa cây DOM tương ứng. (ghi công: Bản quyền thuộc Đại học Rice, OpenStax, theo giấy phép CC BY NC-SA 4.0)",
+      "captionEn": "This figure visualizes the tree-based DOM API: (a) shows the Input XML code, (b) highlights in-memory tree representation, and (c) demonstrates the corresponding DOM tree. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)"
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "NoSQL databases use filters to apply the simple query; that is, they use variables in the query that are populated on the server. Additionally, most NoSQL databases support complex queries using aggregation with MapReduce. <span data-type=\"term\" id=\"term-00035\" group-by=\"M\">MapReduce</span> is an open-source software khung used to apply complex queries. It implements a map function, which is the conversion of a dataset into a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00036\" group-by=\"t\">tuple</span>, and reduces function, which reduces the map into a smaller set.",
+      "vi": "Cơ sở dữ liệu NoSQL sử dụng bộ lọc để thực hiện truy vấn đơn giản; nghĩa là, chúng sử dụng các biến trong truy vấn được gán giá trị trên máy chủ. Ngoài ra, hầu hết cơ sở dữ liệu NoSQL hỗ trợ các truy vấn phức tạp bằng cách tổng hợp dữ liệu với MapReduce. <span data-type=\"term\" id=\"term-00035\" group-by=\"M\">MapReduce</span> là một khung mã nguồn mở được dùng để thực hiện các truy vấn phức tạp. Khung này triển khai hàm map, chuyển đổi một tập dữ liệu thành một <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00036\" group-by=\"t\">bộ</span>, và hàm reduce, thu gọn kết quả của hàm map thành một tập hợp nhỏ hơn.",
+      "enClean": "NoSQL databases use filters to apply the simple query; that is, they use variables in the query that are populated on the server. Additionally, most NoSQL databases support complex queries using aggregation with MapReduce. MapReduce is an open-source software khung used to apply complex queries. It implements a map function, which is the conversion of a dataset into a tuple, and reduces function, which reduces the map into a smaller set.",
+      "viClean": "Cơ sở dữ liệu NoSQL sử dụng bộ lọc để thực hiện truy vấn đơn giản; nghĩa là, chúng sử dụng các biến trong truy vấn được gán giá trị trên máy chủ. Ngoài ra, hầu hết cơ sở dữ liệu NoSQL hỗ trợ các truy vấn phức tạp bằng cách tổng hợp dữ liệu với MapReduce. MapReduce là một khung mã nguồn mở được dùng để thực hiện các truy vấn phức tạp. Khung này triển khai hàm map, chuyển đổi một tập dữ liệu thành một bộ, và hàm reduce, thu gọn kết quả của hàm map thành một tập hợp nhỏ hơn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Cloud and Other Data Management Services",
+      "vi": "Đám mây và các dịch vụ quản lý dữ liệu khác",
+      "enClean": "Cloud and Other Data Management Services",
+      "viClean": "Đám mây và các dịch vụ quản lý dữ liệu khác"
+    },
+    {
+      "id": "para-00040",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00037\" group-by=\"D\">Data as a Service (DaaS)</span> is a data management technique that uses the cloud to store, process, and manage data. DaaS uses web services to handle data located on the Internet. Many vendors provide DaaS such as Azure, AWS, GCP, and IBM Cloud. Amazon Web Service (AWS) offers many solutions for DaaS, such as Aurora, RDS, and Redshift for relational database and DynamoDB for the key-value database.",
+      "vi": "<span data-type=\"term\" id=\"term-00037\" group-by=\"D\">Dữ liệu dưới dạng dịch vụ (DaaS)</span> là một kỹ thuật quản lý dữ liệu sử dụng đám mây để lưu trữ, xử lý và quản lý dữ liệu. DaaS sử dụng các dịch vụ web để xử lý dữ liệu được lưu trữ trên Internet. Nhiều nhà cung cấp cung cấp DaaS, chẳng hạn như Azure, AWS, GCP và IBM Cloud. Nền tảng điện toán đám mây của Amazon (AWS) cung cấp nhiều giải pháp DaaS, chẳng hạn như Aurora, RDS và Redshift dành cho cơ sở dữ liệu quan hệ, cũng như DynamoDB dành cho cơ sở dữ liệu khóa-giá trị.",
+      "enClean": "Data as a Service (DaaS) is a data management technique that uses the cloud to store, process, and manage data. DaaS uses web services to handle data located on the Internet. Many vendors provide DaaS such as Azure, AWS, GCP, and IBM Cloud. Amazon Web Service (AWS) offers many solutions for DaaS, such as Aurora, RDS, and Redshift for relational database and DynamoDB for the key-value database.",
+      "viClean": "Dữ liệu dưới dạng dịch vụ (DaaS) là một kỹ thuật quản lý dữ liệu sử dụng đám mây để lưu trữ, xử lý và quản lý dữ liệu. DaaS sử dụng các dịch vụ web để xử lý dữ liệu được lưu trữ trên Internet. Nhiều nhà cung cấp cung cấp DaaS, chẳng hạn như Azure, AWS, GCP và IBM Cloud. Nền tảng điện toán đám mây của Amazon (AWS) cung cấp nhiều giải pháp DaaS, chẳng hạn như Aurora, RDS và Redshift dành cho cơ sở dữ liệu quan hệ, cũng như DynamoDB dành cho cơ sở dữ liệu khóa-giá trị."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Cloud Data as a Service (DaaS)",
+      "vi": "Dữ liệu dưới dạng dịch vụ trên đám mây",
+      "enClean": "Cloud Data as a Service (DaaS)",
+      "viClean": "Dữ liệu dưới dạng dịch vụ trên đám mây"
+    },
+    {
+      "id": "para-00041",
+      "type": "paragraph",
+      "en": "DaaS is a data management strategy that includes many technologies such as information life cycle solutions, data modeling, replication, and content management. DaaS is on-demand and subscription-based, which means the customer only pays for the services they need. The functionalities of DaaS are data quality, storing, managing, securing, and analyzing data. One of the key advantages of cloud-based database systems is their ability to be \"elastic\" and provide compute and storage resources on-demand. This means that as the size of a dataset grows or decreases as more or fewer users access the database, the system can quickly scale up or down its resources to handle the demand.",
+      "vi": "DaaS là một chiến lược quản lý dữ liệu bao gồm nhiều công nghệ như các giải pháp quản lý vòng đời thông tin, mô hình hóa dữ liệu, sự nhân bản và quản lý nội dung. DaaS được cung cấp theo yêu cầu và dựa trên hình thức đăng ký, nghĩa là khách hàng chỉ trả phí cho những dịch vụ họ cần. Các chức năng của DaaS bao gồm bảo đảm chất lượng dữ liệu, lưu trữ, quản lý, bảo vệ và phân tích dữ liệu. Một trong những ưu điểm chính của các hệ thống cơ sở dữ liệu trên đám mây là khả năng co giãn linh hoạt và cung cấp tài nguyên tính toán cùng bộ lưu trữ theo yêu cầu. Điều này có nghĩa là khi kích thước tập dữ liệu tăng hoặc giảm do có nhiều hoặc ít người dùng truy cập cơ sở dữ liệu hơn, hệ thống có thể nhanh chóng tăng hoặc giảm tài nguyên để đáp ứng nhu cầu.",
+      "enClean": "DaaS is a data management strategy that includes many technologies such as information life cycle solutions, data modeling, replication, and content management. DaaS is on-demand and subscription-based, which means the customer only pays for the services they need. The functionalities of DaaS are data quality, storing, managing, securing, and analyzing data. One of the key advantages of cloud-based database systems is their ability to be \"elastic\" and provide compute and storage resources on-demand. This means that as the size of a dataset grows or decreases as more or fewer users access the database, the system can quickly scale up or down its resources to handle the demand.",
+      "viClean": "DaaS là một chiến lược quản lý dữ liệu bao gồm nhiều công nghệ như các giải pháp quản lý vòng đời thông tin, mô hình hóa dữ liệu, sự nhân bản và quản lý nội dung. DaaS được cung cấp theo yêu cầu và dựa trên hình thức đăng ký, nghĩa là khách hàng chỉ trả phí cho những dịch vụ họ cần. Các chức năng của DaaS bao gồm bảo đảm chất lượng dữ liệu, lưu trữ, quản lý, bảo vệ và phân tích dữ liệu. Một trong những ưu điểm chính của các hệ thống cơ sở dữ liệu trên đám mây là khả năng co giãn linh hoạt và cung cấp tài nguyên tính toán cùng bộ lưu trữ theo yêu cầu. Điều này có nghĩa là khi kích thước tập dữ liệu tăng hoặc giảm do có nhiều hoặc ít người dùng truy cập cơ sở dữ liệu hơn, hệ thống có thể nhanh chóng tăng hoặc giảm tài nguyên để đáp ứng nhu cầu."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Blockchain DBMSs",
+      "vi": "Các hệ quản trị cơ sở dữ liệu chuỗi khối",
+      "enClean": "Blockchain DBMSs",
+      "viClean": "Các hệ quản trị cơ sở dữ liệu chuỗi khối"
+    },
+    {
+      "id": "para-00042",
+      "type": "paragraph",
+      "en": "The technology that records transitions securely is called blockchain. It has the world’s attention because of its use of cryptocurrencies such as Bitcoin. In health care, blockchain technology can be used to create a secure and transparent system for managing health-care data. This can help to improve patient privacy, reduce fraud, and improve the efficiency of health-care systems. A <span data-type=\"term\" id=\"term-00039\" group-by=\"b\">blockchain DBMS</span> is a database that stores data as a block data structure, and each block is connected to other blocks by providing cryptographic security and immutability.",
+      "vi": "Công nghệ ghi lại các giao dịch một cách an toàn được gọi là chuỗi khối. Công nghệ này thu hút sự chú ý trên toàn thế giới nhờ được sử dụng trong các loại tiền mã hóa như Bitcoin. Trong lĩnh vực chăm sóc sức khỏe, công nghệ chuỗi khối có thể được dùng để tạo ra một hệ thống an toàn và minh bạch nhằm quản lý dữ liệu chăm sóc sức khỏe. Điều này có thể giúp cải thiện quyền riêng tư của bệnh nhân, giảm gian lận và nâng cao hiệu quả của các hệ thống chăm sóc sức khỏe. <span data-type=\"term\" id=\"term-00039\" group-by=\"b\">Hệ quản trị cơ sở dữ liệu chuỗi khối</span> là một cơ sở dữ liệu lưu trữ dữ liệu dưới dạng cấu trúc dữ liệu khối, trong đó mỗi khối được kết nối với các khối khác bằng cơ chế bảo mật mật mã và tính bất biến.",
+      "enClean": "The technology that records transitions securely is called blockchain. It has the world’s attention because of its use of cryptocurrencies such as Bitcoin. In health care, blockchain technology can be used to create a secure and transparent system for managing health-care data. This can help to improve patient privacy, reduce fraud, and improve the efficiency of health-care systems. A blockchain DBMS is a database that stores data as a block data structure, and each block is connected to other blocks by providing cryptographic security and immutability.",
+      "viClean": "Công nghệ ghi lại các giao dịch một cách an toàn được gọi là chuỗi khối. Công nghệ này thu hút sự chú ý trên toàn thế giới nhờ được sử dụng trong các loại tiền mã hóa như Bitcoin. Trong lĩnh vực chăm sóc sức khỏe, công nghệ chuỗi khối có thể được dùng để tạo ra một hệ thống an toàn và minh bạch nhằm quản lý dữ liệu chăm sóc sức khỏe. Điều này có thể giúp cải thiện quyền riêng tư của bệnh nhân, giảm gian lận và nâng cao hiệu quả của các hệ thống chăm sóc sức khỏe. Hệ quản trị cơ sở dữ liệu chuỗi khối là một cơ sở dữ liệu lưu trữ dữ liệu dưới dạng cấu trúc dữ liệu khối, trong đó mỗi khối được kết nối với các khối khác bằng cơ chế bảo mật mật mã và tính bất biến."
+    },
+    {
+      "id": "note-00006",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"para-00043-vn\" class=\"vn\">Một trong những cơ sở dữ liệu NoSQL phổ biến nhất là <a href=\"https://openstax.org/r/76DBEngines\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to DB-Engines Ranking\">bảng xếp hạng DB-Engines</a>, nơi xếp hạng các hệ quản trị cơ sở dữ liệu theo mức độ phổ biến. Bảng xếp hạng được cập nhật hằng tháng. Bạn có thể tìm hiểu về phương pháp tính điểm.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"para-00043\" class=\"eng\">One of the most popular NoSQL databases is the <a href=\"https://openstax.org/r/76DBEngines\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to DB-Engines Ranking\">DB-Engines Ranking</a> which ranks database management systems according to their popularity. The ranking is updated monthly. You can read about the method of calculating the scores.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"para-00043\" class=\"eng sub-en\">One of the most popular NoSQL databases is the <a href=\"https://openstax.org/r/76DBEngines\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to DB-Engines Ranking\">DB-Engines Ranking</a> which ranks database management systems according to their popularity. The ranking is updated monthly. You can read about the method of calculating the scores.</p><p id=\"para-00043-vn\" class=\"vn sub-vi\">Một trong những cơ sở dữ liệu NoSQL phổ biến nhất là <a href=\"https://openstax.org/r/76DBEngines\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to DB-Engines Ranking\">bảng xếp hạng DB-Engines</a>, nơi xếp hạng các hệ quản trị cơ sở dữ liệu theo mức độ phổ biến. Bảng xếp hạng được cập nhật hằng tháng. Bạn có thể tìm hiểu về phương pháp tính điểm.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "One of the most popular NoSQL databases is the <a href=\"https://openstax.org/r/76DBEngines\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to DB-Engines Ranking\">DB-Engines Ranking</a> which ranks database management systems according to their popularity. The ranking is updated monthly. You can read about the method of calculating the scores.",
+          "vi": "Một trong những cơ sở dữ liệu NoSQL phổ biến nhất là <a href=\"https://openstax.org/r/76DBEngines\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to DB-Engines Ranking\">bảng xếp hạng DB-Engines</a>, nơi xếp hạng các hệ quản trị cơ sở dữ liệu theo mức độ phổ biến. Bảng xếp hạng được cập nhật hằng tháng. Bạn có thể tìm hiểu về phương pháp tính điểm.",
+          "enClean": "One of the most popular NoSQL databases is the DB-Engines Ranking which ranks database management systems according to their popularity. The ranking is updated monthly. You can read about the method of calculating the scores.",
+          "viClean": "Một trong những cơ sở dữ liệu NoSQL phổ biến nhất là bảng xếp hạng DB-Engines, nơi xếp hạng các hệ quản trị cơ sở dữ liệu theo mức độ phổ biến. Bảng xếp hạng được cập nhật hằng tháng. Bạn có thể tìm hiểu về phương pháp tính điểm."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,744 @@
+{
+  "slug": "13-7-the-r-statistical-analysis-tool",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-13",
+  "titleVi": "13.7 Công cụ phân tích thống kê R",
+  "totalBlocks": 43,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">13.7</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">The R Statistical Analysis Tool</span>",
+      "vi": "<span class=\"os-number\">13.7</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Công cụ phân tích thống kê R</span>",
+      "enClean": "13.7 The R Statistical Analysis Tool",
+      "viClean": "13.7 Công cụ phân tích thống kê R"
+    },
+    {
+      "id": "page_1129068b-6268-42e8-a9ad-b181c1c220d5_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">The R Statistical Analysis Tool</span>",
+      "vi": "<span class=\"os-number\">13.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Công cụ phân tích thống kê R</span>",
+      "enClean": "13.7 The R Statistical Analysis Tool",
+      "viClean": "13.7 Công cụ phân tích thống kê R"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Create a vector of data values for the R statistical analysis tool.",
+          "vi": "Tạo một vectơ gồm các giá trị dữ liệu cho công cụ phân tích thống kê R."
+        },
+        {
+          "en": "Write basic statistical commands using the R statistical analysis tool.",
+          "vi": "Viết các lệnh thống kê cơ bản bằng công cụ phân tích thống kê R."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Commands and Vectors in R",
+      "vi": "Các lệnh và vectơ trong R",
+      "enClean": "Commands and Vectors in R",
+      "viClean": "Các lệnh và vectơ trong R"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "R is a statistical analysis tool that is widely used in the finance industry. It is available as a free program and provides an integrated suite of functions for data analysis, graphing, and statistical programming. R is increasingly being used as a data analysis and statistical tool as it is an open-source language and additional features are constantly being added by the user community. The tool can be used on many different computing platforms and can be downloaded at <a href=\"https://openstax.org/r/the-R-project-website\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to the R Project website\">the R Project website</a>.",
+      "vi": "R là một công cụ phân tích thống kê được sử dụng rộng rãi trong ngành tài chính. Đây là một chương trình miễn phí, cung cấp bộ hàm tích hợp phục vụ phân tích dữ liệu, vẽ biểu đồ và lập trình thống kê. R ngày càng được sử dụng rộng rãi như một công cụ phân tích dữ liệu và thống kê vì đây là ngôn ngữ mã nguồn mở, đồng thời cộng đồng người dùng liên tục bổ sung các tính năng mới. Công cụ này có thể chạy trên nhiều nền tảng máy tính khác nhau và có thể tải xuống tại <a href=\"https://openstax.org/r/the-R-project-website\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to the R Project website\">trang web Dự án R</a>.",
+      "enClean": "R is a statistical analysis tool that is widely used in the finance industry. It is available as a free program and provides an integrated suite of functions for data analysis, graphing, and statistical programming. R is increasingly being used as a data analysis and statistical tool as it is an open-source language and additional features are constantly being added by the user community. The tool can be used on many different computing platforms and can be downloaded at the R Project website.",
+      "viClean": "R là một công cụ phân tích thống kê được sử dụng rộng rãi trong ngành tài chính. Đây là một chương trình miễn phí, cung cấp bộ hàm tích hợp phục vụ phân tích dữ liệu, vẽ biểu đồ và lập trình thống kê. R ngày càng được sử dụng rộng rãi như một công cụ phân tích dữ liệu và thống kê vì đây là ngôn ngữ mã nguồn mở, đồng thời cộng đồng người dùng liên tục bổ sung các tính năng mới. Công cụ này có thể chạy trên nhiều nền tảng máy tính khác nhau và có thể tải xuống tại trang web Dự án R."
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Liên kết tới việc học",
+      "titleEn": "Link to Learning",
+      "subtitleVi": "Sử dụng công cụ thống kê R",
+      "subtitleEn": "Using the R Statistical Tool",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00002\">Có nhiều tài nguyên hướng dẫn cách tìm hiểu và sử dụng công cụ thống kê R, bao gồm:</p> <p class=\"vn\" id=\"para-00003\"><a href=\"https://openstax.org/r/how-to-install\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to install R on different computer operating systems\">Cách cài đặt R trên các hệ điều hành máy tính khác nhau</a></p> <p class=\"vn\" id=\"para-00004\"><a href=\"https://openstax.org/r/introduction-to-using-R\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to using R\">Giới thiệu cách sử dụng R</a></p> <p class=\"vn\" id=\"para-00005\"><a href=\"https://openstax.org/r/how-to-import-and-export\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to import and export data using R\">Cách nhập và xuất dữ liệu bằng R</a></p> <p class=\"vn\" id=\"para-00006\"><a href=\"https://openstax.org/r/frequently-asked-questions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Frequently asked questions (FAQ) on using R\">Câu hỏi thường gặp (FAQ) về cách sử dụng R</a></p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00002\">There are many resources for learning and using the R statistical tool, including the following:</p> <p class=\"eng\" id=\"para-00003\"><a href=\"https://openstax.org/r/how-to-install\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to install R on different computer operating systems\">How to install R on different computer operating systems</a></p> <p class=\"eng\" id=\"para-00004\"><a href=\"https://openstax.org/r/introduction-to-using-R\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to using R\">Introduction to using R</a></p> <p class=\"eng\" id=\"para-00005\"><a href=\"https://openstax.org/r/how-to-import-and-export\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to import and export data using R\">How to import and export data using R</a></p> <p class=\"eng\" id=\"para-00006\"><a href=\"https://openstax.org/r/frequently-asked-questions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Frequently asked questions (FAQ) on using R\">Frequently asked questions (FAQ) on using R</a></p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00002\">There are many resources for learning and using the R statistical tool, including the following:</p><p class=\"vn sub-vi\" id=\"para-00002\">Có nhiều tài nguyên hướng dẫn cách tìm hiểu và sử dụng công cụ thống kê R, bao gồm:</p> <p class=\"eng sub-en\" id=\"para-00003\"><a href=\"https://openstax.org/r/how-to-install\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to install R on different computer operating systems\">How to install R on different computer operating systems</a></p><p class=\"vn sub-vi\" id=\"para-00003\"><a href=\"https://openstax.org/r/how-to-install\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to install R on different computer operating systems\">Cách cài đặt R trên các hệ điều hành máy tính khác nhau</a></p> <p class=\"eng sub-en\" id=\"para-00004\"><a href=\"https://openstax.org/r/introduction-to-using-R\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to using R\">Introduction to using R</a></p><p class=\"vn sub-vi\" id=\"para-00004\"><a href=\"https://openstax.org/r/introduction-to-using-R\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to using R\">Giới thiệu cách sử dụng R</a></p> <p class=\"eng sub-en\" id=\"para-00005\"><a href=\"https://openstax.org/r/how-to-import-and-export\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to import and export data using R\">How to import and export data using R</a></p><p class=\"vn sub-vi\" id=\"para-00005\"><a href=\"https://openstax.org/r/how-to-import-and-export\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to import and export data using R\">Cách nhập và xuất dữ liệu bằng R</a></p> <p class=\"eng sub-en\" id=\"para-00006\"><a href=\"https://openstax.org/r/frequently-asked-questions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Frequently asked questions (FAQ) on using R\">Frequently asked questions (FAQ) on using R</a></p><p class=\"vn sub-vi\" id=\"para-00006\"><a href=\"https://openstax.org/r/frequently-asked-questions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Frequently asked questions (FAQ) on using R\">Câu hỏi thường gặp (FAQ) về cách sử dụng R</a></p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "There are many resources for learning and using the R statistical tool, including the following:",
+          "vi": "Có nhiều tài nguyên hướng dẫn cách tìm hiểu và sử dụng công cụ thống kê R, bao gồm:",
+          "enClean": "There are many resources for learning and using the R statistical tool, including the following:",
+          "viClean": "Có nhiều tài nguyên hướng dẫn cách tìm hiểu và sử dụng công cụ thống kê R, bao gồm:"
+        },
+        {
+          "en": "<a href=\"https://openstax.org/r/how-to-install\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to install R on different computer operating systems\">How to install R on different computer operating systems</a>",
+          "vi": "<a href=\"https://openstax.org/r/how-to-install\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to install R on different computer operating systems\">Cách cài đặt R trên các hệ điều hành máy tính khác nhau</a>",
+          "enClean": "How to install R on different computer operating systems",
+          "viClean": "Cách cài đặt R trên các hệ điều hành máy tính khác nhau"
+        },
+        {
+          "en": "<a href=\"https://openstax.org/r/introduction-to-using-R\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to using R\">Introduction to using R</a>",
+          "vi": "<a href=\"https://openstax.org/r/introduction-to-using-R\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to using R\">Giới thiệu cách sử dụng R</a>",
+          "enClean": "Introduction to using R",
+          "viClean": "Giới thiệu cách sử dụng R"
+        },
+        {
+          "en": "<a href=\"https://openstax.org/r/how-to-import-and-export\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to import and export data using R\">How to import and export data using R</a>",
+          "vi": "<a href=\"https://openstax.org/r/how-to-import-and-export\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to How to import and export data using R\">Cách nhập và xuất dữ liệu bằng R</a>",
+          "enClean": "How to import and export data using R",
+          "viClean": "Cách nhập và xuất dữ liệu bằng R"
+        },
+        {
+          "en": "<a href=\"https://openstax.org/r/frequently-asked-questions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Frequently asked questions (FAQ) on using R\">Frequently asked questions (FAQ) on using R</a>",
+          "vi": "<a href=\"https://openstax.org/r/frequently-asked-questions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Frequently asked questions (FAQ) on using R\">Câu hỏi thường gặp (FAQ) về cách sử dụng R</a>",
+          "enClean": "Frequently asked questions (FAQ) on using R",
+          "viClean": "Câu hỏi thường gặp (FAQ) về cách sử dụng R"
+        }
+      ]
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "Once you have installed and started R on your computer, at the bottom of the R console, you should see the symbol &gt;, which indicates that R is ready to accept commands.",
+      "vi": "Sau khi cài đặt và khởi động R trên máy tính, ở cuối bảng điều khiển R, bạn sẽ thấy ký hiệu &gt;, cho biết R đã sẵn sàng nhận lệnh.",
+      "enClean": "Once you have installed and started R on your computer, at the bottom of the R console, you should see the symbol >, which indicates that R is ready to accept commands.",
+      "viClean": "Sau khi cài đặt và khởi động R trên máy tính, ở cuối bảng điều khiển R, bạn sẽ thấy ký hiệu >, cho biết R đã sẵn sàng nhận lệnh."
+    },
+    {
+      "id": "code-8",
+      "type": "paragraph",
+      "en": "<pre class=\"r\"><span class=\"blue-code\">\n    Type 'demo()' for some demos, 'help()' for on-line help, or\n    'help.start()' for an HTML browser interface to help.\n\n    Type 'q()' to quit R.</span>\n\n    <span class=\"red-code\">&gt;</span> \n    </pre>",
+      "vi": "<pre class=\"r\"><span class=\"blue-code\">\n    Type 'demo()' for some demos, 'help()' for on-line help, or\n    'help.start()' for an HTML browser interface to help.\n\n    Type 'q()' to quit R.</span>\n\n    <span class=\"red-code\">&gt;</span> \n    </pre>",
+      "enClean": "\n    Type 'demo()' for some demos, 'help()' for on-line help, or\n    'help.start()' for an HTML browser interface to help.\n\n    Type 'q()' to quit R.\n\n    > \n    ",
+      "viClean": "\n    Type 'demo()' for some demos, 'help()' for on-line help, or\n    'help.start()' for an HTML browser interface to help.\n\n    Type 'q()' to quit R.\n\n    > \n    "
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "R is a command-driven language, meaning that the user enters commands at the prompt, which R then executes one at a time. R can also execute a program containing multiple commands. There are ways to add a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"g\">graphic user interface (GUI)</span> to R. An example of a GUI tool for R is <a href=\"https://openstax.org/r/RStudio\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to RStudio\">RStudio</a>.",
+      "vi": "R là ngôn ngữ dựa trên lệnh, nghĩa là người dùng nhập lệnh tại dấu nhắc, sau đó R thực thi từng lệnh một. R cũng có thể thực thi một chương trình gồm nhiều lệnh. Có thể bổ sung <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"g\">giao diện người dùng đồ họa (GUI)</span> cho R. <a href=\"https://openstax.org/r/RStudio\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to RStudio\">RStudio</a> là một ví dụ về công cụ GUI dành cho R.",
+      "enClean": "R is a command-driven language, meaning that the user enters commands at the prompt, which R then executes one at a time. R can also execute a program containing multiple commands. There are ways to add a graphic user interface (GUI) to R. An example of a GUI tool for R is RStudio.",
+      "viClean": "R là ngôn ngữ dựa trên lệnh, nghĩa là người dùng nhập lệnh tại dấu nhắc, sau đó R thực thi từng lệnh một. R cũng có thể thực thi một chương trình gồm nhiều lệnh. Có thể bổ sung giao diện người dùng đồ họa (GUI) cho R. RStudio là một ví dụ về công cụ GUI dành cho R."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "The R command line can be used to perform any numeric calculation, similar to a handheld calculator. For example, to evaluate the expression <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>7</mn><mo>,</mo></mrow></math></span> enter the following expression at the command line prompt and hit return:",
+      "vi": "Có thể sử dụng dòng lệnh R để thực hiện mọi phép tính số học, tương tự như máy tính cầm tay. Ví dụ, để tính biểu thức <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>7</mn><mo>,</mo></mrow></math></span>, hãy nhập biểu thức sau tại dấu nhắc dòng lệnh rồi nhấn phím Enter:",
+      "enClean": "The R command line can be used to perform any numeric calculation, similar to a handheld calculator. For example, to evaluate the expression 10+3·7, enter the following expression at the command line prompt and hit return:",
+      "viClean": "Có thể sử dụng dòng lệnh R để thực hiện mọi phép tính số học, tương tự như máy tính cầm tay. Ví dụ, để tính biểu thức 10+3·7,, hãy nhập biểu thức sau tại dấu nhắc dòng lệnh rồi nhấn phím Enter:"
+    },
+    {
+      "id": "code-11",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; 10+3*7</span>\n\n    <span class=\"blue-code\">[1] 31</span>    \n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; 10+3*7</span>\n\n    <span class=\"blue-code\">[1] 31</span>    \n    </pre>",
+      "enClean": "    > 10+3*7\n\n    [1] 31    \n    ",
+      "viClean": "    > 10+3*7\n\n    [1] 31    \n    "
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "Most calculations in R are handled via functions. For statistical analysis, there are many preestablished functions in R to calculate mean, median, standard deviation, quartiles, and so on. Variables can be named and assigned values using the assignment operator &lt;-. For example, the following R commands assign the value of 20 to the variable named <em data-effect=\"italics\">x</em> and assign the value of 30 to the variable named <em data-effect=\"italics\">y</em>:",
+      "vi": "Trong R, hầu hết các phép tính được thực hiện thông qua các hàm. Để phân tích thống kê, R có nhiều hàm được xây dựng sẵn nhằm tính trung bình, trung vị, độ lệch chuẩn, tứ phân vị, v.v. Có thể đặt tên biến và gán giá trị cho biến bằng toán tử gán &lt;-. Ví dụ, các lệnh R sau đây gán giá trị 20 cho biến có tên <em data-effect=\"italics\">x</em> và giá trị 30 cho biến có tên <em data-effect=\"italics\">y</em>:",
+      "enClean": "Most calculations in R are handled via functions. For statistical analysis, there are many preestablished functions in R to calculate mean, median, standard deviation, quartiles, and so on. Variables can be named and assigned values using the assignment operator <-. For example, the following R commands assign the value of 20 to the variable named x and assign the value of 30 to the variable named y:",
+      "viClean": "Trong R, hầu hết các phép tính được thực hiện thông qua các hàm. Để phân tích thống kê, R có nhiều hàm được xây dựng sẵn nhằm tính trung bình, trung vị, độ lệch chuẩn, tứ phân vị, v.v. Có thể đặt tên biến và gán giá trị cho biến bằng toán tử gán <-. Ví dụ, các lệnh R sau đây gán giá trị 20 cho biến có tên x và giá trị 30 cho biến có tên y:"
+    },
+    {
+      "id": "code-13",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; x &lt;- 20</span>\n\n    <span class=\"red-code\">&gt; y &lt;- 30</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; x &lt;- 20</span>\n\n    <span class=\"red-code\">&gt; y &lt;- 30</span>\n    </pre>",
+      "enClean": "    > x <- 20\n\n    > y <- 30\n    ",
+      "viClean": "    > x <- 20\n\n    > y <- 30\n    "
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "These variable names can be used in any calculation, such as multiplying <em data-effect=\"italics\">x</em> by <em data-effect=\"italics\">y</em> to produce the result 600:",
+      "vi": "Có thể dùng các tên biến này trong mọi phép tính, chẳng hạn nhân <em data-effect=\"italics\">x</em> với <em data-effect=\"italics\">y</em> để được kết quả 600:",
+      "enClean": "These variable names can be used in any calculation, such as multiplying x by y to produce the result 600:",
+      "viClean": "Có thể dùng các tên biến này trong mọi phép tính, chẳng hạn nhân x với y để được kết quả 600:"
+    },
+    {
+      "id": "code-15",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; x*y</span>\n\n    <span class=\"blue-code\">[1] 600</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; x*y</span>\n\n    <span class=\"blue-code\">[1] 600</span>\n    </pre>",
+      "enClean": "    > x*y\n\n    [1] 600\n    ",
+      "viClean": "    > x*y\n\n    [1] 600\n    "
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The typical method for using functions in statistical applications is to first create a vector of data values. There are several ways to create vectors in R. For example, the <em data-effect=\"italics\">c</em> function is often used to combine values into a vector. The following R command will generate a vector called <em data-effect=\"italics\">salaries</em> that contains the data values 40,000, 50,000, 75,000, and 92,000:",
+      "vi": "Cách thông thường để sử dụng các hàm trong ứng dụng thống kê là trước tiên tạo một vectơ gồm các giá trị dữ liệu. Có một số cách tạo vectơ trong R. Chẳng hạn, hàm <em data-effect=\"italics\">c</em> thường được dùng để kết hợp các giá trị thành một vectơ. Lệnh R sau đây sẽ tạo một vectơ có tên <em data-effect=\"italics\">salaries</em>, chứa các giá trị dữ liệu 40.000, 50.000, 75.000 và 92.000:",
+      "enClean": "The typical method for using functions in statistical applications is to first create a vector of data values. There are several ways to create vectors in R. For example, the c function is often used to combine values into a vector. The following R command will generate a vector called salaries that contains the data values 40,000, 50,000, 75,000, and 92,000:",
+      "viClean": "Cách thông thường để sử dụng các hàm trong ứng dụng thống kê là trước tiên tạo một vectơ gồm các giá trị dữ liệu. Có một số cách tạo vectơ trong R. Chẳng hạn, hàm c thường được dùng để kết hợp các giá trị thành một vectơ. Lệnh R sau đây sẽ tạo một vectơ có tên salaries, chứa các giá trị dữ liệu 40.000, 50.000, 75.000 và 92.000:"
+    },
+    {
+      "id": "code-17",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; salaries &lt;- c(40000, 50000, 75000, 92000)</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; salaries &lt;- c(40000, 50000, 75000, 92000)</span>\n    </pre>",
+      "enClean": "    > salaries <- c(40000, 50000, 75000, 92000)\n    ",
+      "viClean": "    > salaries <- c(40000, 50000, 75000, 92000)\n    "
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "This vector <em data-effect=\"italics\">salaries</em> can then be used in statistical functions such as mean, median, min, max, and so on, as shown:",
+      "vi": "Sau đó, có thể dùng vectơ <em data-effect=\"italics\">salaries</em> trong các hàm thống kê như mean, median, min, max, v.v., như minh họa dưới đây:",
+      "enClean": "This vector salaries can then be used in statistical functions such as mean, median, min, max, and so on, as shown:",
+      "viClean": "Sau đó, có thể dùng vectơ salaries trong các hàm thống kê như mean, median, min, max, v.v., như minh họa dưới đây:"
+    },
+    {
+      "id": "code-19",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; mean(salaries)</span>\n\n    <span class=\"blue-code\">[1] 64250</span>\n      \n    <span class=\"red-code\">&gt; median(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 62500</span>\n      \n    <span class=\"red-code\">&gt; min(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 40000</span>\n      \n    <span class=\"red-code\">&gt; max(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 92000</span>      \n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; mean(salaries)</span>\n\n    <span class=\"blue-code\">[1] 64250</span>\n      \n    <span class=\"red-code\">&gt; median(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 62500</span>\n      \n    <span class=\"red-code\">&gt; min(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 40000</span>\n      \n    <span class=\"red-code\">&gt; max(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 92000</span>      \n    </pre>",
+      "enClean": "    > mean(salaries)\n\n    [1] 64250\n      \n    > median(salaries)\n      \n    [1] 62500\n      \n    > min(salaries)\n      \n    [1] 40000\n      \n    > max(salaries)\n      \n    [1] 92000      \n    ",
+      "viClean": "    > mean(salaries)\n\n    [1] 64250\n      \n    > median(salaries)\n      \n    [1] 62500\n      \n    > min(salaries)\n      \n    [1] 40000\n      \n    > max(salaries)\n      \n    [1] 92000      \n    "
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "Another option for generating a vector in R is to use the <em data-effect=\"italics\">seq</em> function, which will automatically generate a sequence of numbers. For example, we can generate a sequence of numbers from 1 to 5, incremented by 0.5, and call this vector <em data-effect=\"italics\">example1</em>, as follows:",
+      "vi": "Một cách khác để tạo vectơ trong R là dùng hàm <em data-effect=\"italics\">seq</em>, hàm này tự động tạo một dãy số. Ví dụ, ta có thể tạo dãy số từ 1 đến 5 với bước tăng 0,5 và đặt tên vectơ này là <em data-effect=\"italics\">example1</em>, như sau:",
+      "enClean": "Another option for generating a vector in R is to use the seq function, which will automatically generate a sequence of numbers. For example, we can generate a sequence of numbers from 1 to 5, incremented by 0.5, and call this vector example1, as follows:",
+      "viClean": "Một cách khác để tạo vectơ trong R là dùng hàm seq, hàm này tự động tạo một dãy số. Ví dụ, ta có thể tạo dãy số từ 1 đến 5 với bước tăng 0,5 và đặt tên vectơ này là example1, như sau:"
+    },
+    {
+      "id": "code-21",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; example1 &lt;- seq(1, 5, by=0.5)</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; example1 &lt;- seq(1, 5, by=0.5)</span>\n    </pre>",
+      "enClean": "    > example1 <- seq(1, 5, by=0.5)\n    ",
+      "viClean": "    > example1 <- seq(1, 5, by=0.5)\n    "
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "If we then type the name of the vector and hit enter, R will provide a listing of numeric values for that vector name.",
+      "vi": "Nếu sau đó nhập tên vectơ và nhấn Enter, R sẽ hiển thị danh sách các giá trị số của vectơ đó.",
+      "enClean": "If we then type the name of the vector and hit enter, R will provide a listing of numeric values for that vector name.",
+      "viClean": "Nếu sau đó nhập tên vectơ và nhấn Enter, R sẽ hiển thị danh sách các giá trị số của vectơ đó."
+    },
+    {
+      "id": "code-23",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; salaries</span>\n\n    <span class=\"blue-code\">[1] 40000 50000 75000 92000</span>\n      \n    <span class=\"red-code\">&gt; example1</span>\n      \n    <span class=\"blue-code\">[1] 1.0 1.5 2.0 2.5 3.0 3.5 4.0 4.5 5.0</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; salaries</span>\n\n    <span class=\"blue-code\">[1] 40000 50000 75000 92000</span>\n      \n    <span class=\"red-code\">&gt; example1</span>\n      \n    <span class=\"blue-code\">[1] 1.0 1.5 2.0 2.5 3.0 3.5 4.0 4.5 5.0</span>\n    </pre>",
+      "enClean": "    > salaries\n\n    [1] 40000 50000 75000 92000\n      \n    > example1\n      \n    [1] 1.0 1.5 2.0 2.5 3.0 3.5 4.0 4.5 5.0\n    ",
+      "viClean": "    > salaries\n\n    [1] 40000 50000 75000 92000\n      \n    > example1\n      \n    [1] 1.0 1.5 2.0 2.5 3.0 3.5 4.0 4.5 5.0\n    "
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Often, we are interested in generating a quick statistical summary of a data set in the form of its mean, median, quartiles, min, and max. The R command called <em data-effect=\"italics\">summary</em> provides these results.",
+      "vi": "Thông thường, ta muốn tạo nhanh bản tóm tắt thống kê của một tập dữ liệu, bao gồm trung bình, trung vị, tứ phân vị, giá trị nhỏ nhất và giá trị lớn nhất. Lệnh R có tên <em data-effect=\"italics\">summary</em> sẽ cung cấp các kết quả này.",
+      "enClean": "Often, we are interested in generating a quick statistical summary of a data set in the form of its mean, median, quartiles, min, and max. The R command called summary provides these results.",
+      "viClean": "Thông thường, ta muốn tạo nhanh bản tóm tắt thống kê của một tập dữ liệu, bao gồm trung bình, trung vị, tứ phân vị, giá trị nhỏ nhất và giá trị lớn nhất. Lệnh R có tên summary sẽ cung cấp các kết quả này."
+    },
+    {
+      "id": "code-25",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; summary(salaries)</span>\n\n    <span class=\"blue-code\"> Min. 1st Qu.  Median    Mean 3rd Qu.    Max. </span>\n   \n    <span class=\"blue-code\"> 40000   47500   62500   64250   79250   92000</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; summary(salaries)</span>\n\n    <span class=\"blue-code\"> Min. 1st Qu.  Median    Mean 3rd Qu.    Max. </span>\n   \n    <span class=\"blue-code\"> 40000   47500   62500   64250   79250   92000</span>\n    </pre>",
+      "enClean": "    > summary(salaries)\n\n     Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n   \n     40000   47500   62500   64250   79250   92000\n    ",
+      "viClean": "    > summary(salaries)\n\n     Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n   \n     40000   47500   62500   64250   79250   92000\n    "
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "For measures of spread, R includes a command for standard deviation, called <em data-effect=\"italics\">sd</em>, and a command for variance, called <em data-effect=\"italics\">var</em>. The standard deviation and variance are calculated with the assumption that the data set was collected from a sample.",
+      "vi": "Để đo mức độ phân tán, R có lệnh tính độ lệch chuẩn là <em data-effect=\"italics\">sd</em> và lệnh tính phương sai là <em data-effect=\"italics\">var</em>. Độ lệch chuẩn và phương sai được tính với giả định rằng tập dữ liệu được thu thập từ một mẫu.",
+      "enClean": "For measures of spread, R includes a command for standard deviation, called sd, and a command for variance, called var. The standard deviation and variance are calculated with the assumption that the data set was collected from a sample.",
+      "viClean": "Để đo mức độ phân tán, R có lệnh tính độ lệch chuẩn là sd và lệnh tính phương sai là var. Độ lệch chuẩn và phương sai được tính với giả định rằng tập dữ liệu được thu thập từ một mẫu."
+    },
+    {
+      "id": "code-27",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; sd(salaries)</span>\n\n    <span class=\"blue-code\">[1] 23641.42</span>\n      \n    <span class=\"red-code\">&gt; var(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 558916667</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; sd(salaries)</span>\n\n    <span class=\"blue-code\">[1] 23641.42</span>\n      \n    <span class=\"red-code\">&gt; var(salaries)</span>\n      \n    <span class=\"blue-code\">[1] 558916667</span>\n    </pre>",
+      "enClean": "    > sd(salaries)\n\n    [1] 23641.42\n      \n    > var(salaries)\n      \n    [1] 558916667\n    ",
+      "viClean": "    > sd(salaries)\n\n    [1] 23641.42\n      \n    > var(salaries)\n      \n    [1] 558916667\n    "
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "To calculate a weighted mean in R, create two vectors, one of which contains the data values and the other of which contains the associated weights. Then enter the R command <em data-effect=\"italics\">weighted.mean(values, weights)</em>.",
+      "vi": "Để tính trung bình có trọng số trong R, hãy tạo hai vectơ: một vectơ chứa các giá trị dữ liệu và vectơ còn lại chứa các trọng số tương ứng. Sau đó nhập lệnh R <em data-effect=\"italics\">weighted.mean(values, weights)</em>.",
+      "enClean": "To calculate a weighted mean in R, create two vectors, one of which contains the data values and the other of which contains the associated weights. Then enter the R command weighted.mean(values, weights).",
+      "viClean": "Để tính trung bình có trọng số trong R, hãy tạo hai vectơ: một vectơ chứa các giá trị dữ liệu và vectơ còn lại chứa các trọng số tương ứng. Sau đó nhập lệnh R weighted.mean(values, weights)."
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "The following is an example of a weighted mean calculation in R:<span data-type=\"newline\"><br></span>Assume your portfolio contains 1,000 shares of XYZ Corporation, purchased on three different dates, as shown in <a href=\"../chapter-13/13-7-the-r-statistical-analysis-tool.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 13.14\">Table 13.14</a>. Calculate the weighted mean of the purchase price, where the weights are based on the number of shares in the portfolio.",
+      "vi": "Sau đây là ví dụ về cách tính trung bình có trọng số trong R: Giả sử danh mục đầu tư của bạn gồm 1.000 cổ phiếu của Công ty cổ phần XYZ, được mua vào ba ngày khác nhau như trình bày trong <a href=\"../chapter-13/13-7-the-r-statistical-analysis-tool.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.14\">Bảng 13.14</a>. Hãy tính trung bình có trọng số của giá mua, trong đó trọng số dựa trên số cổ phiếu trong danh mục đầu tư.",
+      "enClean": "The following is an example of a weighted mean calculation in R:Assume your portfolio contains 1,000 shares of XYZ Corporation, purchased on three different dates, as shown in Table 13.14. Calculate the weighted mean of the purchase price, where the weights are based on the number of shares in the portfolio.",
+      "viClean": "Sau đây là ví dụ về cách tính trung bình có trọng số trong R: Giả sử danh mục đầu tư của bạn gồm 1.000 cổ phiếu của Công ty cổ phần XYZ, được mua vào ba ngày khác nhau như trình bày trong Bảng 13.14. Hãy tính trung bình có trọng số của giá mua, trong đó trọng số dựa trên số cổ phiếu trong danh mục đầu tư."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "13.14",
+      "numberVi": "Bảng 13.14",
+      "numberEn": "Table 13.14",
+      "titleVi": "Danh mục đầu tư cổ phiếu XYZ",
+      "titleEn": "Portfolio of XYZ Shares",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Ngày mua</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Giá mua (USD)</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Số cổ phiếu đã mua</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"left\">Ngày 17 tháng 1</td> <td class=\"vn\" data-align=\"center\">78</td> <td class=\"vn\" data-align=\"center\">200</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Ngày 10 tháng 2</td> <td class=\"vn\" data-align=\"center\">122</td> <td class=\"vn\" data-align=\"center\">300</td> </tr> <tr> <td class=\"vn\" data-align=\"left\">Ngày 23 tháng 3</td> <td class=\"vn\" data-align=\"center\">131</td> <td class=\"vn\" data-align=\"center\">500</td> </tr> <tr> <td class=\"vn\" data-align=\"left\"><strong>Tổng</strong></td> <td class=\"vn\" data-align=\"center\"><strong>&nbsp;</strong></td> <td class=\"vn\" data-align=\"center\"><strong>1.000</strong></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Date Purchased</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Purchase Price ($)</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Number of Shares Purchased</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"left\">January 17</td> <td class=\"eng\" data-align=\"center\">78</td> <td class=\"eng\" data-align=\"center\">200</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">February 10</td> <td class=\"eng\" data-align=\"center\">122</td> <td class=\"eng\" data-align=\"center\">300</td> </tr> <tr> <td class=\"eng\" data-align=\"left\">March 23</td> <td class=\"eng\" data-align=\"center\">131</td> <td class=\"eng\" data-align=\"center\">500</td> </tr> <tr> <td class=\"eng\" data-align=\"left\"><strong>Total</strong></td> <td class=\"eng\" data-align=\"center\"><strong>&nbsp;</strong></td> <td class=\"eng\" data-align=\"center\"><strong>1,000</strong></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Ngày mua</div><div class=\"th-en\">Date Purchased</div></th> <th><div class=\"th-vi\">Giá mua (USD)</div><div class=\"th-en\">Purchase Price ($)</div></th> <th><div class=\"th-vi\">Số cổ phiếu đã mua</div><div class=\"th-en\">Number of Shares Purchased</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Ngày 17 tháng 1</div><div class=\"cell-en\">January 17</div></td> <td><div class=\"cell-vi\">78</div><div class=\"cell-en\">78</div></td> <td><div class=\"cell-vi\">200</div><div class=\"cell-en\">200</div></td> </tr> <tr> <td><div class=\"cell-vi\">Ngày 10 tháng 2</div><div class=\"cell-en\">February 10</div></td> <td><div class=\"cell-vi\">122</div><div class=\"cell-en\">122</div></td> <td><div class=\"cell-vi\">300</div><div class=\"cell-en\">300</div></td> </tr> <tr> <td><div class=\"cell-vi\">Ngày 23 tháng 3</div><div class=\"cell-en\">March 23</div></td> <td><div class=\"cell-vi\">131</div><div class=\"cell-en\">131</div></td> <td><div class=\"cell-vi\">500</div><div class=\"cell-en\">500</div></td> </tr> <tr> <td><div class=\"cell-vi\"><strong>Tổng</strong></div><div class=\"cell-en\"><strong>Total</strong></div></td> <td><div class=\"cell-vi\"><strong>&nbsp;</strong></div><div class=\"cell-en\"><strong>&nbsp;</strong></div></td> <td><div class=\"cell-vi\"><strong>1.000</strong></div><div class=\"cell-en\"><strong>1,000</strong></div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Date Purchased",
+          "vi": "Ngày mua",
+          "enHtml": "Date Purchased",
+          "viHtml": "Ngày mua"
+        },
+        {
+          "en": "Purchase Price ($)",
+          "vi": "Giá mua (USD)",
+          "enHtml": "Purchase Price ($)",
+          "viHtml": "Giá mua ($)"
+        },
+        {
+          "en": "Number of Shares Purchased",
+          "vi": "Số cổ phiếu đã mua",
+          "enHtml": "Number of Shares Purchased",
+          "viHtml": "Số cổ phiếu đã mua"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "January 17",
+            "vi": "Ngày 17 tháng 1",
+            "enHtml": "January 17",
+            "viHtml": "Ngày 17 tháng 1"
+          },
+          {
+            "en": "78",
+            "vi": "78",
+            "enHtml": "78",
+            "viHtml": "78"
+          },
+          {
+            "en": "200",
+            "vi": "200",
+            "enHtml": "200",
+            "viHtml": "200"
+          }
+        ],
+        [
+          {
+            "en": "February 10",
+            "vi": "Ngày 10 tháng 2",
+            "enHtml": "February 10",
+            "viHtml": "Ngày 10 tháng 2"
+          },
+          {
+            "en": "122",
+            "vi": "122",
+            "enHtml": "122",
+            "viHtml": "122"
+          },
+          {
+            "en": "300",
+            "vi": "300",
+            "enHtml": "300",
+            "viHtml": "300"
+          }
+        ],
+        [
+          {
+            "en": "March 23",
+            "vi": "Ngày 23 tháng 3",
+            "enHtml": "March 23",
+            "viHtml": "Ngày 23 tháng 3"
+          },
+          {
+            "en": "131",
+            "vi": "131",
+            "enHtml": "131",
+            "viHtml": "131"
+          },
+          {
+            "en": "500",
+            "vi": "500",
+            "enHtml": "500",
+            "viHtml": "500"
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "<strong>Total</strong>",
+            "viHtml": "<strong>Tổng</strong>"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "<strong>&nbsp;</strong>",
+            "viHtml": "<strong>&nbsp;</strong>"
+          },
+          {
+            "en": "1,000",
+            "vi": "1.000",
+            "enHtml": "<strong>1,000</strong>",
+            "viHtml": "<strong>1.000</strong>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "Here is how you would create two vectors in R: the <em data-effect=\"italics\">price</em> vector will contain the purchase price, and the <em data-effect=\"italics\">shares</em> vector will contain the number of shares. Then execute the R command <em data-effect=\"italics\">weighted.mean(price, shares)</em>, as follows:",
+      "vi": "Sau đây là cách tạo hai vectơ trong R: vectơ <em data-effect=\"italics\">price</em> chứa giá mua, còn vectơ <em data-effect=\"italics\">shares</em> chứa số lượng cổ phiếu. Sau đó, thực hiện lệnh R <em data-effect=\"italics\">weighted.mean(price, shares)</em> như sau:",
+      "enClean": "Here is how you would create two vectors in R: the price vector will contain the purchase price, and the shares vector will contain the number of shares. Then execute the R command weighted.mean(price, shares), as follows:",
+      "viClean": "Sau đây là cách tạo hai vectơ trong R: vectơ price chứa giá mua, còn vectơ shares chứa số lượng cổ phiếu. Sau đó, thực hiện lệnh R weighted.mean(price, shares) như sau:"
+    },
+    {
+      "id": "code-32",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt; price &lt;- c(78, 122, 131)</span>\n\n    <span class=\"red-code\">&gt; shares &lt;- c(200, 300, 500)</span>\n      \n    <span class=\"red-code\">&gt; weighted.mean(price, shares)</span>\n      \n    [1] 117.7\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt; price &lt;- c(78, 122, 131)</span>\n\n    <span class=\"red-code\">&gt; shares &lt;- c(200, 300, 500)</span>\n      \n    <span class=\"red-code\">&gt; weighted.mean(price, shares)</span>\n      \n    [1] 117.7\n    </pre>",
+      "enClean": "    > price <- c(78, 122, 131)\n\n    > shares <- c(200, 300, 500)\n      \n    > weighted.mean(price, shares)\n      \n    [1] 117.7\n    ",
+      "viClean": "    > price <- c(78, 122, 131)\n\n    > shares <- c(200, 300, 500)\n      \n    > weighted.mean(price, shares)\n      \n    [1] 117.7\n    "
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "A list of common R statistical commands appears in <a href=\"../chapter-13/13-7-the-r-statistical-analysis-tool.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 13.15\">Table 13.15</a>.",
+      "vi": "Danh sách các lệnh thống kê R thông dụng được trình bày trong <a href=\"../chapter-13/13-7-the-r-statistical-analysis-tool.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.15\">Bảng 13.15</a>.",
+      "enClean": "A list of common R statistical commands appears in Table 13.15.",
+      "viClean": "Danh sách các lệnh thống kê R thông dụng được trình bày trong Bảng 13.15."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "13.15",
+      "numberVi": "Bảng 13.15",
+      "numberEn": "Table 13.15",
+      "titleVi": "Danh sách các lệnh thống kê R thường dùng",
+      "titleEn": "List of Common R Statistical Commands",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Lệnh R</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Kết quả</th> </tr> </thead><tbody> <tr> <td class=\"vn\">mean( )</td> <td class=\"vn\">Tính số trung bình cộng</td> </tr> <tr> <td class=\"vn\">median( )</td> <td class=\"vn\">Tính trung vị</td> </tr> <tr> <td class=\"vn\">min( )</td> <td class=\"vn\">Tính giá trị nhỏ nhất</td> </tr> <tr> <td class=\"vn\">max( )</td> <td class=\"vn\">Tính giá trị lớn nhất</td> </tr> <tr> <td class=\"vn\">weighted.mean( )</td> <td class=\"vn\">Tính trung bình có trọng số</td> </tr> <tr> <td class=\"vn\">sum()</td> <td class=\"vn\">Tính tổng các giá trị</td> </tr> <tr> <td class=\"vn\">summary( )</td> <td class=\"vn\">Tính trung bình, trung vị, các tứ phân vị, giá trị nhỏ nhất và giá trị lớn nhất</td> </tr> <tr> <td class=\"vn\">sd( )</td> <td class=\"vn\">Tính độ lệch chuẩn mẫu</td> </tr> <tr> <td class=\"vn\">var( )</td> <td class=\"vn\">Tính phương sai mẫu</td> </tr> <tr> <td class=\"vn\">IQR( )</td> <td class=\"vn\">Tính khoảng tứ phân vị</td> </tr> <tr> <td class=\"vn\">barplot( )</td> <td class=\"vn\">Vẽ biểu đồ cột cho dữ liệu phi số</td> </tr> <tr> <td class=\"vn\">boxplot( )</td> <td class=\"vn\">Vẽ biểu đồ hộp cho dữ liệu số</td> </tr> <tr> <td class=\"vn\">hist( )</td> <td class=\"vn\">Vẽ biểu đồ tần số cho dữ liệu số</td> </tr> <tr> <td class=\"vn\">plot( )</td> <td class=\"vn\">Vẽ nhiều loại biểu đồ, bao gồm biểu đồ phân tán</td> </tr> <tr> <td class=\"vn\">freq( )</td> <td class=\"vn\">Tạo bảng phân phối tần số</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">R Command</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Result</th> </tr> </thead><tbody> <tr> <td class=\"eng\">mean( )</td> <td class=\"eng\">Calculates the arithmetic mean</td> </tr> <tr> <td class=\"eng\">median( )</td> <td class=\"eng\">Calculates the median</td> </tr> <tr> <td class=\"eng\">min( )</td> <td class=\"eng\">Calculates the minimum value</td> </tr> <tr> <td class=\"eng\">max( )</td> <td class=\"eng\">Calculates the maximum value</td> </tr> <tr> <td class=\"eng\">weighted.mean( )</td> <td class=\"eng\">Calculates the weighted mean</td> </tr> <tr> <td class=\"eng\">sum( )</td> <td class=\"eng\">Calculates the sum of values</td> </tr> <tr> <td class=\"eng\">summary( )</td> <td class=\"eng\">Calculates the mean, median, quartiles, min, and max</td> </tr> <tr> <td class=\"eng\">sd( )</td> <td class=\"eng\">Calculates the sample standard deviation</td> </tr> <tr> <td class=\"eng\">var( )</td> <td class=\"eng\">Calculates the sample variance</td> </tr> <tr> <td class=\"eng\">IQR( )</td> <td class=\"eng\">Calculates the interquartile range</td> </tr> <tr> <td class=\"eng\">barplot( )</td> <td class=\"eng\">Plots a bar chart of non-numeric data</td> </tr> <tr> <td class=\"eng\">boxplot( )</td> <td class=\"eng\">Plots a boxplot of numeric data</td> </tr> <tr> <td class=\"eng\">hist( )</td> <td class=\"eng\">Plots a histogram of numeric data</td> </tr> <tr> <td class=\"eng\">plot( )</td> <td class=\"eng\">Plots various graphs, including a scatter plot</td> </tr> <tr> <td class=\"eng\">freq( )</td> <td class=\"eng\">Creates a frequency distribution table</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Lệnh R</div><div class=\"th-en\">R Command</div></th> <th><div class=\"th-vi\">Kết quả</div><div class=\"th-en\">Result</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">mean( )</div><div class=\"cell-en\">mean( )</div></td> <td><div class=\"cell-vi\">Tính số trung bình cộng</div><div class=\"cell-en\">Calculates the arithmetic mean</div></td> </tr> <tr> <td><div class=\"cell-vi\">median( )</div><div class=\"cell-en\">median( )</div></td> <td><div class=\"cell-vi\">Tính trung vị</div><div class=\"cell-en\">Calculates the median</div></td> </tr> <tr> <td><div class=\"cell-vi\">min( )</div><div class=\"cell-en\">min( )</div></td> <td><div class=\"cell-vi\">Tính giá trị nhỏ nhất</div><div class=\"cell-en\">Calculates the minimum value</div></td> </tr> <tr> <td><div class=\"cell-vi\">max( )</div><div class=\"cell-en\">max( )</div></td> <td><div class=\"cell-vi\">Tính giá trị lớn nhất</div><div class=\"cell-en\">Calculates the maximum value</div></td> </tr> <tr> <td><div class=\"cell-vi\">weighted.mean( )</div><div class=\"cell-en\">weighted.mean( )</div></td> <td><div class=\"cell-vi\">Tính trung bình có trọng số</div><div class=\"cell-en\">Calculates the weighted mean</div></td> </tr> <tr> <td><div class=\"cell-vi\">sum()</div><div class=\"cell-en\">sum( )</div></td> <td><div class=\"cell-vi\">Tính tổng các giá trị</div><div class=\"cell-en\">Calculates the sum of values</div></td> </tr> <tr> <td><div class=\"cell-vi\">summary( )</div><div class=\"cell-en\">summary( )</div></td> <td><div class=\"cell-vi\">Tính trung bình, trung vị, các tứ phân vị, giá trị nhỏ nhất và giá trị lớn nhất</div><div class=\"cell-en\">Calculates the mean, median, quartiles, min, and max</div></td> </tr> <tr> <td><div class=\"cell-vi\">sd( )</div><div class=\"cell-en\">sd( )</div></td> <td><div class=\"cell-vi\">Tính độ lệch chuẩn mẫu</div><div class=\"cell-en\">Calculates the sample standard deviation</div></td> </tr> <tr> <td><div class=\"cell-vi\">var( )</div><div class=\"cell-en\">var( )</div></td> <td><div class=\"cell-vi\">Tính phương sai mẫu</div><div class=\"cell-en\">Calculates the sample variance</div></td> </tr> <tr> <td><div class=\"cell-vi\">IQR( )</div><div class=\"cell-en\">IQR( )</div></td> <td><div class=\"cell-vi\">Tính khoảng tứ phân vị</div><div class=\"cell-en\">Calculates the interquartile range</div></td> </tr> <tr> <td><div class=\"cell-vi\">barplot( )</div><div class=\"cell-en\">barplot( )</div></td> <td><div class=\"cell-vi\">Vẽ biểu đồ cột cho dữ liệu phi số</div><div class=\"cell-en\">Plots a bar chart of non-numeric data</div></td> </tr> <tr> <td><div class=\"cell-vi\">boxplot( )</div><div class=\"cell-en\">boxplot( )</div></td> <td><div class=\"cell-vi\">Vẽ biểu đồ hộp cho dữ liệu số</div><div class=\"cell-en\">Plots a boxplot of numeric data</div></td> </tr> <tr> <td><div class=\"cell-vi\">hist( )</div><div class=\"cell-en\">hist( )</div></td> <td><div class=\"cell-vi\">Vẽ biểu đồ tần số cho dữ liệu số</div><div class=\"cell-en\">Plots a histogram of numeric data</div></td> </tr> <tr> <td><div class=\"cell-vi\">plot( )</div><div class=\"cell-en\">plot( )</div></td> <td><div class=\"cell-vi\">Vẽ nhiều loại biểu đồ, bao gồm biểu đồ phân tán</div><div class=\"cell-en\">Plots various graphs, including a scatter plot</div></td> </tr> <tr> <td><div class=\"cell-vi\">freq( )</div><div class=\"cell-en\">freq( )</div></td> <td><div class=\"cell-vi\">Tạo bảng phân phối tần số</div><div class=\"cell-en\">Creates a frequency distribution table</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "R Command",
+          "vi": "Lệnh R",
+          "enHtml": "R Command",
+          "viHtml": "Lệnh R"
+        },
+        {
+          "en": "Result",
+          "vi": "Kết quả",
+          "enHtml": "Result",
+          "viHtml": "Kết quả"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "mean( )",
+            "vi": "mean( )",
+            "enHtml": "mean( )",
+            "viHtml": "mean( )"
+          },
+          {
+            "en": "Calculates the arithmetic mean",
+            "vi": "Tính số trung bình cộng",
+            "enHtml": "Calculates the arithmetic mean",
+            "viHtml": "Tính số trung bình cộng"
+          }
+        ],
+        [
+          {
+            "en": "median( )",
+            "vi": "median( )",
+            "enHtml": "median( )",
+            "viHtml": "median( )"
+          },
+          {
+            "en": "Calculates the median",
+            "vi": "Tính trung vị",
+            "enHtml": "Calculates the median",
+            "viHtml": "Tính trung vị"
+          }
+        ],
+        [
+          {
+            "en": "min( )",
+            "vi": "min( )",
+            "enHtml": "min( )",
+            "viHtml": "min( )"
+          },
+          {
+            "en": "Calculates the minimum value",
+            "vi": "Tính giá trị nhỏ nhất",
+            "enHtml": "Calculates the minimum value",
+            "viHtml": "Tính giá trị nhỏ nhất"
+          }
+        ],
+        [
+          {
+            "en": "max( )",
+            "vi": "max( )",
+            "enHtml": "max( )",
+            "viHtml": "max( )"
+          },
+          {
+            "en": "Calculates the maximum value",
+            "vi": "Tính giá trị lớn nhất",
+            "enHtml": "Calculates the maximum value",
+            "viHtml": "Tính giá trị lớn nhất"
+          }
+        ],
+        [
+          {
+            "en": "weighted.mean( )",
+            "vi": "weighted.mean( )",
+            "enHtml": "weighted.mean( )",
+            "viHtml": "weighted.mean( )"
+          },
+          {
+            "en": "Calculates the weighted mean",
+            "vi": "Tính trung bình có trọng số",
+            "enHtml": "Calculates the weighted mean",
+            "viHtml": "Tính trung bình có trọng số"
+          }
+        ],
+        [
+          {
+            "en": "sum( )",
+            "vi": "sum()",
+            "enHtml": "sum( )",
+            "viHtml": "sum()"
+          },
+          {
+            "en": "Calculates the sum of values",
+            "vi": "Tính tổng các giá trị",
+            "enHtml": "Calculates the sum of values",
+            "viHtml": "Tính tổng các giá trị"
+          }
+        ],
+        [
+          {
+            "en": "summary( )",
+            "vi": "summary( )",
+            "enHtml": "summary( )",
+            "viHtml": "summary( )"
+          },
+          {
+            "en": "Calculates the mean, median, quartiles, min, and max",
+            "vi": "Tính trung bình, trung vị, các tứ phân vị, giá trị nhỏ nhất và giá trị lớn nhất",
+            "enHtml": "Calculates the mean, median, quartiles, min, and max",
+            "viHtml": "Tính trung bình, trung vị, các tứ phân vị, giá trị nhỏ nhất và giá trị lớn nhất"
+          }
+        ],
+        [
+          {
+            "en": "sd( )",
+            "vi": "sd( )",
+            "enHtml": "sd( )",
+            "viHtml": "sd( )"
+          },
+          {
+            "en": "Calculates the sample standard deviation",
+            "vi": "Tính độ lệch chuẩn mẫu",
+            "enHtml": "Calculates the sample standard deviation",
+            "viHtml": "Tính độ lệch chuẩn mẫu"
+          }
+        ],
+        [
+          {
+            "en": "var( )",
+            "vi": "var( )",
+            "enHtml": "var( )",
+            "viHtml": "var( )"
+          },
+          {
+            "en": "Calculates the sample variance",
+            "vi": "Tính phương sai mẫu",
+            "enHtml": "Calculates the sample variance",
+            "viHtml": "Tính biến động mẫu"
+          }
+        ],
+        [
+          {
+            "en": "IQR( )",
+            "vi": "IQR( )",
+            "enHtml": "IQR( )",
+            "viHtml": "IQR( )"
+          },
+          {
+            "en": "Calculates the interquartile range",
+            "vi": "Tính khoảng tứ phân vị",
+            "enHtml": "Calculates the interquartile range",
+            "viHtml": "Tính khoảng tứ phân vị"
+          }
+        ],
+        [
+          {
+            "en": "barplot( )",
+            "vi": "barplot( )",
+            "enHtml": "barplot( )",
+            "viHtml": "barplot( )"
+          },
+          {
+            "en": "Plots a bar chart of non-numeric data",
+            "vi": "Vẽ biểu đồ cột cho dữ liệu phi số",
+            "enHtml": "Plots a bar chart of non-numeric data",
+            "viHtml": "Vẽ biểu đồ cột cho dữ liệu phi số"
+          }
+        ],
+        [
+          {
+            "en": "boxplot( )",
+            "vi": "boxplot( )",
+            "enHtml": "boxplot( )",
+            "viHtml": "boxplot( )"
+          },
+          {
+            "en": "Plots a boxplot of numeric data",
+            "vi": "Vẽ biểu đồ hộp cho dữ liệu số",
+            "enHtml": "Plots a boxplot of numeric data",
+            "viHtml": "Vẽ biểu đồ hộp cho dữ liệu số"
+          }
+        ],
+        [
+          {
+            "en": "hist( )",
+            "vi": "hist( )",
+            "enHtml": "hist( )",
+            "viHtml": "hist( )"
+          },
+          {
+            "en": "Plots a histogram of numeric data",
+            "vi": "Vẽ biểu đồ tần số cho dữ liệu số",
+            "enHtml": "Plots a histogram of numeric data",
+            "viHtml": "Vẽ biểu đồ tần số cho dữ liệu số"
+          }
+        ],
+        [
+          {
+            "en": "plot( )",
+            "vi": "plot( )",
+            "enHtml": "plot( )",
+            "viHtml": "plot( )"
+          },
+          {
+            "en": "Plots various graphs, including a scatter plot",
+            "vi": "Vẽ nhiều loại biểu đồ, bao gồm biểu đồ phân tán",
+            "enHtml": "Plots various graphs, including a scatter plot",
+            "viHtml": "Vẽ nhiều loại biểu đồ, bao gồm biểu đồ phân tán"
+          }
+        ],
+        [
+          {
+            "en": "freq( )",
+            "vi": "freq( )",
+            "enHtml": "freq( )",
+            "viHtml": "freq( )"
+          },
+          {
+            "en": "Creates a frequency distribution table",
+            "vi": "Tạo bảng phân phối tần số",
+            "enHtml": "Creates a frequency distribution table",
+            "viHtml": "Tạo Bảng phân phối tần số"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Graphing in R",
+      "vi": "Vẽ đồ thị trong R",
+      "enClean": "Graphing in R",
+      "viClean": "Vẽ đồ thị trong R"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "There are many statistical applications in R, and many graphical representations are possible, such as bar graphs, histograms, time series plots, scatter plots, and others. The basic command to create a plot in R is the plot command, <em data-effect=\"italics\">plot(x, y)</em>, where <em data-effect=\"italics\">x</em> is a vector containing the <em data-effect=\"italics\">x</em>-values of the data set and <em data-effect=\"italics\">y</em> is a vector containing the <em data-effect=\"italics\">y</em>-values of the data set.",
+      "vi": "R có nhiều ứng dụng thống kê và hỗ trợ nhiều cách biểu diễn đồ họa, chẳng hạn như biểu đồ cột, biểu đồ tần số, đồ thị chuỗi thời gian, biểu đồ phân tán và các dạng khác. Lệnh cơ bản để tạo đồ thị trong R là lệnh <em data-effect=\"italics\">plot(x, y)</em>, trong đó <em data-effect=\"italics\">x</em> là một vectơ chứa các giá trị <em data-effect=\"italics\">x</em> của tập dữ liệu, còn <em data-effect=\"italics\">y</em> là một vectơ chứa các giá trị <em data-effect=\"italics\">y</em> của tập dữ liệu.",
+      "enClean": "There are many statistical applications in R, and many graphical representations are possible, such as bar graphs, histograms, time series plots, scatter plots, and others. The basic command to create a plot in R is the plot command, plot(x, y), where x is a vector containing the x-values of the data set and y is a vector containing the y-values of the data set.",
+      "viClean": "R có nhiều ứng dụng thống kê và hỗ trợ nhiều cách biểu diễn đồ họa, chẳng hạn như biểu đồ cột, biểu đồ tần số, đồ thị chuỗi thời gian, biểu đồ phân tán và các dạng khác. Lệnh cơ bản để tạo đồ thị trong R là lệnh plot(x, y), trong đó x là một vectơ chứa các giá trị x của tập dữ liệu, còn y là một vectơ chứa các giá trị y của tập dữ liệu."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "The general format of the command is as follows:",
+      "vi": "Định dạng chung của lệnh như sau:",
+      "enClean": "The general format of the command is as follows:",
+      "viClean": "Định dạng chung của lệnh như sau:"
+    },
+    {
+      "id": "code-38",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt;plot(x, y, main=\"text for title of graph\", xlab=\"text for x-axis label\", ylab=\"text for y-axis label\")</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt;plot(x, y, main=\"text for title of graph\", xlab=\"text for x-axis label\", ylab=\"text for y-axis label\")</span>\n    </pre>",
+      "enClean": "    >plot(x, y, main=\"text for title of graph\", xlab=\"text for x-axis label\", ylab=\"text for y-axis label\")\n    ",
+      "viClean": "    >plot(x, y, main=\"text for title of graph\", xlab=\"text for x-axis label\", ylab=\"text for y-axis label\")\n    "
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "For example, we are interested in creating a scatter plot to examine the correlation between the value of the S&amp;P 500 and Nike stock prices. Assume we have the data shown in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 13.13\" data-page-slug=\"13-6-data-visualization-and-graphical-displays\" data-page-uuid=\"a2ca2087-b302-434e-8732-47c677158e5f\" data-page-fragment=\"table-00003\">Table 13.13</a>, collected over a one-year time period.",
+      "vi": "Ví dụ, chúng ta muốn tạo biểu đồ phân tán để xem xét mối tương quan giữa giá trị của S&amp;P 500 và giá cổ phiếu Nike. Giả sử chúng ta có dữ liệu trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#table-00003\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.13\" data-page-slug=\"13-6-data-visualization-and-graphical-displays\" data-page-uuid=\"a2ca2087-b302-434e-8732-47c677158e5f\" data-page-fragment=\"table-00003\">Bảng 13.13</a>, được thu thập trong khoảng thời gian một năm.",
+      "enClean": "For example, we are interested in creating a scatter plot to examine the correlation between the value of the S&P 500 and Nike stock prices. Assume we have the data shown in Table 13.13, collected over a one-year time period.",
+      "viClean": "Ví dụ, chúng ta muốn tạo biểu đồ phân tán để xem xét mối tương quan giữa giá trị của S&P 500 và giá cổ phiếu Nike. Giả sử chúng ta có dữ liệu trong Bảng 13.13, được thu thập trong khoảng thời gian một năm."
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "Note that data can be read into R from a text file or Excel file or from the clipboard by using various R commands. Assume the values of the S&amp;P 500 have been loaded into the vector <em data-effect=\"italics\">SP500</em> and the values of Nike stock prices have been loaded into the vector <em data-effect=\"italics\">Nike</em>. Then, to generate the scatter plot, we can use the following R command:",
+      "vi": "Lưu ý rằng có thể nhập dữ liệu vào R từ tệp văn bản, tệp Excel hoặc bảng tạm bằng nhiều lệnh R khác nhau. Giả sử các giá trị của S&amp;P 500 đã được tải vào vectơ <em data-effect=\"italics\">SP500</em> và giá cổ phiếu Nike đã được tải vào vectơ <em data-effect=\"italics\">Nike</em>. Khi đó, để tạo biểu đồ phân tán, ta có thể sử dụng lệnh R sau:",
+      "enClean": "Note that data can be read into R from a text file or Excel file or from the clipboard by using various R commands. Assume the values of the S&P 500 have been loaded into the vector SP500 and the values of Nike stock prices have been loaded into the vector Nike. Then, to generate the scatter plot, we can use the following R command:",
+      "viClean": "Lưu ý rằng có thể nhập dữ liệu vào R từ tệp văn bản, tệp Excel hoặc bảng tạm bằng nhiều lệnh R khác nhau. Giả sử các giá trị của S&P 500 đã được tải vào vectơ SP500 và giá cổ phiếu Nike đã được tải vào vectơ Nike. Khi đó, để tạo biểu đồ phân tán, ta có thể sử dụng lệnh R sau:"
+    },
+    {
+      "id": "code-41",
+      "type": "paragraph",
+      "en": "<pre class=\"r\">    <span class=\"red-code\">&gt;plot(SP500, Nike, main=\"Scatter Plot of Nike Stock Price vs. S&amp;P 500\", xlab=\"S&amp;P 500\", ylab=\"Nike Stock Price\")</span>\n    </pre>",
+      "vi": "<pre class=\"r\">    <span class=\"red-code\">&gt;plot(SP500, Nike, main=\"Scatter Plot of Nike Stock Price vs. S&amp;P 500\", xlab=\"S&amp;P 500\", ylab=\"Nike Stock Price\")</span>\n    </pre>",
+      "enClean": "    >plot(SP500, Nike, main=\"Scatter Plot of Nike Stock Price vs. S&P 500\", xlab=\"S&P 500\", ylab=\"Nike Stock Price\")\n    ",
+      "viClean": "    >plot(SP500, Nike, main=\"Scatter Plot of Nike Stock Price vs. S&P 500\", xlab=\"S&P 500\", ylab=\"Nike Stock Price\")\n    "
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "As a result of these commands, R provides the scatter plot shown in <a href=\"../chapter-13/13-7-the-r-statistical-analysis-tool.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 13.10\">Figure 13.10</a>. This is the same data that was used to generate the scatter plot in <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 13.8\" data-page-slug=\"13-6-data-visualization-and-graphical-displays\" data-page-uuid=\"a2ca2087-b302-434e-8732-47c677158e5f\" data-page-fragment=\"fig-00004\">Figure 13.8</a> in Excel.",
+      "vi": "Với các lệnh này, R tạo biểu đồ phân tán như trong <a href=\"../chapter-13/13-7-the-r-statistical-analysis-tool.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 13.10\">Hình 13.10</a>. Đây là cùng bộ dữ liệu đã được dùng để tạo biểu đồ phân tán trong <a href=\"../chapter-13/13-6-data-visualization-and-graphical-displays.html#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Hình 13.8\" data-page-slug=\"13-6-data-visualization-and-graphical-displays\" data-page-uuid=\"a2ca2087-b302-434e-8732-47c677158e5f\" data-page-fragment=\"fig-00004\">Hình 13.8</a> bằng Excel.",
+      "enClean": "As a result of these commands, R provides the scatter plot shown in Figure 13.10. This is the same data that was used to generate the scatter plot in Figure 13.8 in Excel.",
+      "viClean": "Với các lệnh này, R tạo biểu đồ phân tán như trong Hình 13.10. Đây là cùng bộ dữ liệu đã được dùng để tạo biểu đồ phân tán trong Hình 13.8 bằng Excel."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/755014eabbbd89381d374365c18b6a7e424170de.vi.webp",
+      "number": "13.10",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán do R tạo ra, thể hiện giá cổ phiếu Nike theo giá trị S&P 500",
+      "captionEn": "Scatter Plot Generated by R for Nike Stock Price versus S&P 500"
+    }
+  ]
+}

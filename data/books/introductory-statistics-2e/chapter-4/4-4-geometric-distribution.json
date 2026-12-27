@@ -1,0 +1,674 @@
+{
+  "slug": "4-4-geometric-distribution",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-4",
+  "titleVi": "4.4 Phân phối hình học",
+  "totalBlocks": 60,
+  "blocks": [
+    {
+      "id": "page_0748ab1e-328c-49c1-92d5-4637e365805d_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">4.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Geometric Distribution</span>",
+      "vi": "<span class=\"os-number\">4.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Phân phối hình học</span>",
+      "enClean": "4.4 Geometric Distribution",
+      "viClean": "4.4 Phân phối hình học"
+    },
+    {
+      "id": "para-00001",
+      "type": "paragraph",
+      "en": "There are four main characteristics of a geometric experiment.",
+      "vi": "Một thí nghiệm hình học có bốn đặc điểm chính.",
+      "enClean": "There are four main characteristics of a geometric experiment.",
+      "viClean": "Một thí nghiệm hình học có bốn đặc điểm chính."
+    },
+    {
+      "id": "list-00001",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00001\" type=\"1\" class=\"reader-content-list\"> <li class=\"vn\">Một phép thử được lặp lại cho đến khi xảy ra thành công. Có thể xem đây là một hoặc nhiều phép thử Bernoulli, trong đó tất cả đều thất bại, ngoại trừ phép thử cuối cùng thành công. Nói cách khác, bạn tiếp tục lặp lại việc mình đang làm cho đến khi thành công lần đầu tiên, rồi dừng lại. Ví dụ, bạn ném phi tiêu vào tâm bia cho đến khi trúng tâm bia. Lần đầu tiên trúng tâm bia được xem là một “thành công”, vì vậy bạn dừng ném phi tiêu. Có thể bạn phải ném sáu lần mới trúng tâm bia. Có thể hình dung các phép thử là: thất bại, thất bại, thất bại, thất bại, thất bại, thành công, DỪNG. Về lý thuyết, số phép thử có thể tiếp tục mãi mãi.</li> <li class=\"vn\">Các phép thử lặp lại độc lập với nhau.</li> <li class=\"vn\">Xác suất thành công p và xác suất thất bại q giống nhau trong mỗi phép thử. <math display=\"inline\"><mrow><mrow><mi>p</mi><mo>+</mo><mrow><mi>q</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow></mrow><mo>=</mo><mn>1</mn></mrow></math> và <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow></mrow><mo>.</mo></mrow></math> Ví dụ, xác suất gieo được mặt ba khi tung một con xúc xắc cân đối là <math display=\"inline\"><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow></math>. Điều này đúng bất kể bạn tung xúc xắc bao nhiêu lần. Giả sử bạn muốn biết xác suất lần đầu tiên gieo được mặt ba là ở lần tung thứ năm. Trong bốn lần tung đầu tiên, bạn không gieo được mặt ba. Xác suất của mỗi lần tung là <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow></mrow><mo>,</mo></mrow></math>, tức xác suất thất bại. Xác suất lần đầu tiên gieo được mặt ba ở lần tung thứ năm là <math display=\"inline\"><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>0804</mn></mrow></math></li> <li class=\"vn\">Biến ngẫu nhiên X biểu thị số thứ tự của phép thử mà ở đó thành công lần đầu tiên xảy ra. Tức là, X = số phép thử độc lập cho đến khi thành công lần đầu tiên.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00001\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng\">A trial is repeated until a success occurs. Think of this as one or more Bernoulli trials with all failures except the last one, which is a success. In other words, you keep repeating what you are doing until the first success. Then you stop. For example, you throw a dart at a bullseye until you hit the bullseye. The first time you hit the bullseye is a \"success,\" so you stop throwing the dart. It might take six tries until you hit the bullseye. You can think of the trials as failure, failure, failure, failure, failure, success, STOP. In theory, the number of trials could go on forever.</li> <li class=\"eng\">The repeated trials are independent of each other.</li> <li class=\"eng\">The probability, p, of a success and the probability, q, of a failure is the same for each trial. <math display=\"inline\"><mrow><mrow><mi>p</mi><mo>+</mo><mrow><mi>q</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow></mrow><mo>=</mo><mn>1</mn></mrow></math> and <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow></mrow><mo>.</mo></mrow></math> For example, the probability of rolling a three when you throw one fair die is <math display=\"inline\"><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow></math>. This is true no matter how many times you roll the die. Suppose you want to know the probability of getting the first three on the fifth roll. On rolls one through four, you do not get a face with a three. The probability for each of the rolls is <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow></mrow><mo>,</mo></mrow></math> the probability of a failure. The probability of getting a first three on the fifth roll is <math display=\"inline\"><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>0804</mn></mrow></math></li> <li class=\"eng\">The random variable X represents the number of the trial in which the first success occurs. That is, X = the number of independent trials until the first success.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00001\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng sub-en\">A trial is repeated until a success occurs. Think of this as one or more Bernoulli trials with all failures except the last one, which is a success. In other words, you keep repeating what you are doing until the first success. Then you stop. For example, you throw a dart at a bullseye until you hit the bullseye. The first time you hit the bullseye is a \"success,\" so you stop throwing the dart. It might take six tries until you hit the bullseye. You can think of the trials as failure, failure, failure, failure, failure, success, STOP. In theory, the number of trials could go on forever.</li><li class=\"vn sub-vi\">Một phép thử được lặp lại cho đến khi xảy ra thành công. Có thể xem đây là một hoặc nhiều phép thử Bernoulli, trong đó tất cả đều thất bại, ngoại trừ phép thử cuối cùng thành công. Nói cách khác, bạn tiếp tục lặp lại việc mình đang làm cho đến khi thành công lần đầu tiên, rồi dừng lại. Ví dụ, bạn ném phi tiêu vào tâm bia cho đến khi trúng tâm bia. Lần đầu tiên trúng tâm bia được xem là một “thành công”, vì vậy bạn dừng ném phi tiêu. Có thể bạn phải ném sáu lần mới trúng tâm bia. Có thể hình dung các phép thử là: thất bại, thất bại, thất bại, thất bại, thất bại, thành công, DỪNG. Về lý thuyết, số phép thử có thể tiếp tục mãi mãi.</li> <li class=\"eng sub-en\">The repeated trials are independent of each other.</li><li class=\"vn sub-vi\">Các phép thử lặp lại độc lập với nhau.</li> <li class=\"eng sub-en\">The probability, p, of a success and the probability, q, of a failure is the same for each trial. <math display=\"inline\"><mrow><mrow><mi>p</mi><mo>+</mo><mrow><mi>q</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow></mrow><mo>=</mo><mn>1</mn></mrow></math> and <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow></mrow><mo>.</mo></mrow></math> For example, the probability of rolling a three when you throw one fair die is <math display=\"inline\"><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow></math>. This is true no matter how many times you roll the die. Suppose you want to know the probability of getting the first three on the fifth roll. On rolls one through four, you do not get a face with a three. The probability for each of the rolls is <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow></mrow><mo>,</mo></mrow></math> the probability of a failure. The probability of getting a first three on the fifth roll is <math display=\"inline\"><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>.</mo><mn>0804</mn></mrow></math></li><li class=\"vn sub-vi\">Xác suất thành công p và xác suất thất bại q giống nhau trong mỗi phép thử. <math display=\"inline\"><mrow><mrow><mi>p</mi><mo>+</mo><mrow><mi>q</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow></mrow><mo>=</mo><mn>1</mn></mrow></math> và <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow></mrow><mo>.</mo></mrow></math> Ví dụ, xác suất gieo được mặt ba khi tung một con xúc xắc cân đối là <math display=\"inline\"><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow></math>. Điều này đúng bất kể bạn tung xúc xắc bao nhiêu lần. Giả sử bạn muốn biết xác suất lần đầu tiên gieo được mặt ba là ở lần tung thứ năm. Trong bốn lần tung đầu tiên, bạn không gieo được mặt ba. Xác suất của mỗi lần tung là <math display=\"inline\"><mrow><mrow><mi>q</mi><mo>=</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow></mrow><mo>,</mo></mrow></math>, tức xác suất thất bại. Xác suất lần đầu tiên gieo được mặt ba ở lần tung thứ năm là <math display=\"inline\"><mrow><mrow><mrow><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>5</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow><mo>,</mo><mn>0804</mn></mrow></math></li> <li class=\"eng sub-en\">The random variable X represents the number of the trial in which the first success occurs. That is, X = the number of independent trials until the first success.</li><li class=\"vn sub-vi\">Biến ngẫu nhiên X biểu thị số thứ tự của phép thử mà ở đó thành công lần đầu tiên xảy ra. Tức là, X = số phép thử độc lập cho đến khi thành công lần đầu tiên.</li> </ol>",
+      "items": [
+        {
+          "en": "A trial is repeated until a success occurs. Think of this as one or more Bernoulli trials with all failures except the last one, which is a success. In other words, you keep repeating what you are doing until the first success. Then you stop. For example, you throw a dart at a bullseye until you hit the bullseye. The first time you hit the bullseye is a \"success,\" so you stop throwing the dart. It might take six tries until you hit the bullseye. You can think of the trials as failure, failure, failure, failure, failure, success, STOP. In theory, the number of trials could go on forever.",
+          "vi": "Một phép thử được lặp lại cho đến khi xảy ra thành công. Có thể xem đây là một hoặc nhiều phép thử Bernoulli, trong đó tất cả đều thất bại, ngoại trừ phép thử cuối cùng thành công. Nói cách khác, bạn tiếp tục lặp lại việc mình đang làm cho đến khi thành công lần đầu tiên, rồi dừng lại. Ví dụ, bạn ném phi tiêu vào tâm bia cho đến khi trúng tâm bia. Lần đầu tiên trúng tâm bia được xem là một “thành công”, vì vậy bạn dừng ném phi tiêu. Có thể bạn phải ném sáu lần mới trúng tâm bia. Có thể hình dung các phép thử là: thất bại, thất bại, thất bại, thất bại, thất bại, thành công, DỪNG. Về lý thuyết, số phép thử có thể tiếp tục mãi mãi."
+        },
+        {
+          "en": "The repeated trials are independent of each other.",
+          "vi": "Các phép thử lặp lại độc lập với nhau."
+        },
+        {
+          "en": "The probability, p, of a success and the probability, q, of a failure is the same for each trial. p+q =1 and q=1-p. For example, the probability of rolling a three when you throw one fair die is 1/6. This is true no matter how many times you roll the die. Suppose you want to know the probability of getting the first three on the fifth roll. On rolls one through four, you do not get a face with a three. The probability for each of the rolls is q=5/6, the probability of a failure. The probability of getting a first three on the fifth roll is (5/6)(5/6)(5/6)(5/6)(1/6) = 0.0804",
+          "vi": "Xác suất thành công p và xác suất thất bại q giống nhau trong mỗi phép thử. p+q =1 và q=1-p. Ví dụ, xác suất gieo được mặt ba khi tung một con xúc xắc cân đối là 1/6. Điều này đúng bất kể bạn tung xúc xắc bao nhiêu lần. Giả sử bạn muốn biết xác suất lần đầu tiên gieo được mặt ba là ở lần tung thứ năm. Trong bốn lần tung đầu tiên, bạn không gieo được mặt ba. Xác suất của mỗi lần tung là q=5/6,, tức xác suất thất bại. Xác suất lần đầu tiên gieo được mặt ba ở lần tung thứ năm là (5/6)(5/6)(5/6)(5/6)(1/6) = 0,0804"
+        },
+        {
+          "en": "The random variable X represents the number of the trial in which the first success occurs. That is, X = the number of independent trials until the first success.",
+          "vi": "Biến ngẫu nhiên X biểu thị số thứ tự của phép thử mà ở đó thành công lần đầu tiên xảy ra. Tức là, X = số phép thử độc lập cho đến khi thành công lần đầu tiên."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "The following are additional attributes of the geometric distribution:",
+      "vi": "Sau đây là các đặc điểm bổ sung của phân phối hình học:",
+      "enClean": "The following are additional attributes of the geometric distribution:",
+      "viClean": "Sau đây là các đặc điểm bổ sung của phân phối hình học:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00002\" type=\"1\" start=\"5\" style=\"counter-reset: list-item 4\" class=\"reader-content-list\"> <li class=\"vn\">Biến ngẫu nhiên là rời rạc. Tùy theo mối quan tâm của người phân tích, biến ngẫu nhiên có thể được định nghĩa theo hai cách. Trong ví dụ tung xúc xắc ở trên, câu hỏi là “Xác suất thành công lần đầu tiên xảy ra ở lần tung thứ năm là bao nhiêu?” Một cách khác là hỏi “Xác suất phải trải qua bốn lần thất bại trước khi thành công là bao nhiêu?” Ta sẽ thấy rằng mỗi cách đặt câu hỏi làm thay đổi đôi chút dạng của hàm mật độ xác suất hình học, đồng thời làm thay đổi trung bình và độ lệch chuẩn của hàm mật độ xác suất hình học.</li> <li class=\"vn\">Biến ngẫu nhiên hàm ý rằng xác suất thành công là hằng số, do đó xác suất thất bại cũng là hằng số. Điều này hiển nhiên khi tung đồng xu, nhưng trong những thí nghiệm đòi hỏi kỹ năng, chẳng hạn như đánh bóng chày hoặc ném phi tiêu, việc học hỏi trong quá trình thí nghiệm có thể làm thay đổi xác suất thành công. Phân phối hình học không thể mô tả được quá trình “học hỏi”; do đó, giả định rằng xác suất thành công theo kinh nghiệm trong quá khứ là hằng số.</li> <li class=\"vn\">Phân phối hình học có tính “không nhớ”. Chỉ có rất ít hàm mật độ xác suất có tính chất được gọi là “không nhớ”, và phân phối hình học là phân phối duy nhất có biến ngẫu nhiên rời rạc mang tính chất này. Chẳng hạn, trong lịch sử bóng chày Major League, cầu thủ Jones có xác suất đánh bóng để tiến ít nhất đến gôn một là 0,20. Jones đã không đánh trúng bóng trong 10 lần lên đánh gần nhất. Xác suất Jones đánh trúng bóng ở lần lên đánh thứ ba là bao nhiêu? Câu trả lời không tính đến 10 lần thất bại trước đó của anh. Tất cả các biến cố xảy ra trước thời điểm hiện tại đều không liên quan và do đó được xem là “không nhớ”.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00002\" type=\"1\" start=\"5\" style=\"counter-reset: list-item 4\" class=\"reader-content-list\"> <li class=\"eng\">The random variable is discrete. The random variable may be defined in two ways depending upon the analyst’s interest. In the example above for throwing a die, the question was “What is the probability that the first success will be on the fifth throw?” Alternatively, the question could be asked as “What is the probability that it takes four failures before a success?” We will see that each way of asking the question will alter the form of the geometric probability density function slightly and will change the mean and standard deviation of the geometric pdf.</li> <li class=\"eng\">Implicit in the random variable is that the probability of a success is constant and therefore so is the probability of a failure. For flipping a coin this is obvious, but in experiments that require skill, such as hitting a baseball or throwing a dart, one might consider that learning during the experiment would alter the probability of a success. The geometric distribution cannot capture “learning” thus the historical probability of success is assumed to be constant.</li> <li class=\"eng\">The geometric distribution is “memoryless.” There are very few probability density functions that are what is known as “memoryless,” and the Geometric distribution is the only one with a discrete random variable that is memoryless. As an example, historically Major League Baseball player Jones has a record of hitting the ball for at least an advance to first base with a probability of 0.20. Jones has not had a hit in his last 10 times at bat. What is the probability that Jones will get a hit in his third time at bat? The answer ignores his 10 previous failures. All events prior to the events in current time are irrelevant and thus are considered “memoryless.”</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00002\" type=\"1\" start=\"5\" style=\"counter-reset: list-item 4\" class=\"reader-content-list\"> <li class=\"eng sub-en\">The random variable is discrete. The random variable may be defined in two ways depending upon the analyst’s interest. In the example above for throwing a die, the question was “What is the probability that the first success will be on the fifth throw?” Alternatively, the question could be asked as “What is the probability that it takes four failures before a success?” We will see that each way of asking the question will alter the form of the geometric probability density function slightly and will change the mean and standard deviation of the geometric pdf.</li><li class=\"vn sub-vi\">Biến ngẫu nhiên là rời rạc. Tùy theo mối quan tâm của người phân tích, biến ngẫu nhiên có thể được định nghĩa theo hai cách. Trong ví dụ tung xúc xắc ở trên, câu hỏi là “Xác suất thành công lần đầu tiên xảy ra ở lần tung thứ năm là bao nhiêu?” Một cách khác là hỏi “Xác suất phải trải qua bốn lần thất bại trước khi thành công là bao nhiêu?” Ta sẽ thấy rằng mỗi cách đặt câu hỏi làm thay đổi đôi chút dạng của hàm mật độ xác suất hình học, đồng thời làm thay đổi trung bình và độ lệch chuẩn của hàm mật độ xác suất hình học.</li> <li class=\"eng sub-en\">Implicit in the random variable is that the probability of a success is constant and therefore so is the probability of a failure. For flipping a coin this is obvious, but in experiments that require skill, such as hitting a baseball or throwing a dart, one might consider that learning during the experiment would alter the probability of a success. The geometric distribution cannot capture “learning” thus the historical probability of success is assumed to be constant.</li><li class=\"vn sub-vi\">Biến ngẫu nhiên hàm ý rằng xác suất thành công là hằng số, do đó xác suất thất bại cũng là hằng số. Điều này hiển nhiên khi tung đồng xu, nhưng trong những thí nghiệm đòi hỏi kỹ năng, chẳng hạn như đánh bóng chày hoặc ném phi tiêu, việc học hỏi trong quá trình thí nghiệm có thể làm thay đổi xác suất thành công. Phân phối hình học không thể mô tả được quá trình “học hỏi”; do đó, giả định rằng xác suất thành công theo kinh nghiệm trong quá khứ là hằng số.</li> <li class=\"eng sub-en\">The geometric distribution is “memoryless.” There are very few probability density functions that are what is known as “memoryless,” and the Geometric distribution is the only one with a discrete random variable that is memoryless. As an example, historically Major League Baseball player Jones has a record of hitting the ball for at least an advance to first base with a probability of 0.20. Jones has not had a hit in his last 10 times at bat. What is the probability that Jones will get a hit in his third time at bat? The answer ignores his 10 previous failures. All events prior to the events in current time are irrelevant and thus are considered “memoryless.”</li><li class=\"vn sub-vi\">Phân phối hình học có tính “không nhớ”. Chỉ có rất ít hàm mật độ xác suất có tính chất được gọi là “không nhớ”, và phân phối hình học là phân phối duy nhất có biến ngẫu nhiên rời rạc mang tính chất này. Chẳng hạn, trong lịch sử bóng chày Major League, cầu thủ Jones có xác suất đánh bóng để tiến ít nhất đến gôn một là 0,20. Jones đã không đánh trúng bóng trong 10 lần lên đánh gần nhất. Xác suất Jones đánh trúng bóng ở lần lên đánh thứ ba là bao nhiêu? Câu trả lời không tính đến 10 lần thất bại trước đó của anh. Tất cả các biến cố xảy ra trước thời điểm hiện tại đều không liên quan và do đó được xem là “không nhớ”.</li> </ol>",
+      "items": [
+        {
+          "en": "The random variable is discrete. The random variable may be defined in two ways depending upon the analyst’s interest. In the example above for throwing a die, the question was “What is the probability that the first success will be on the fifth throw?” Alternatively, the question could be asked as “What is the probability that it takes four failures before a success?” We will see that each way of asking the question will alter the form of the geometric probability density function slightly and will change the mean and standard deviation of the geometric pdf.",
+          "vi": "Biến ngẫu nhiên là rời rạc. Tùy theo mối quan tâm của người phân tích, biến ngẫu nhiên có thể được định nghĩa theo hai cách. Trong ví dụ tung xúc xắc ở trên, câu hỏi là “Xác suất thành công lần đầu tiên xảy ra ở lần tung thứ năm là bao nhiêu?” Một cách khác là hỏi “Xác suất phải trải qua bốn lần thất bại trước khi thành công là bao nhiêu?” Ta sẽ thấy rằng mỗi cách đặt câu hỏi làm thay đổi đôi chút dạng của hàm mật độ xác suất hình học, đồng thời làm thay đổi trung bình và độ lệch chuẩn của hàm mật độ xác suất hình học."
+        },
+        {
+          "en": "Implicit in the random variable is that the probability of a success is constant and therefore so is the probability of a failure. For flipping a coin this is obvious, but in experiments that require skill, such as hitting a baseball or throwing a dart, one might consider that learning during the experiment would alter the probability of a success. The geometric distribution cannot capture “learning” thus the historical probability of success is assumed to be constant.",
+          "vi": "Biến ngẫu nhiên hàm ý rằng xác suất thành công là hằng số, do đó xác suất thất bại cũng là hằng số. Điều này hiển nhiên khi tung đồng xu, nhưng trong những thí nghiệm đòi hỏi kỹ năng, chẳng hạn như đánh bóng chày hoặc ném phi tiêu, việc học hỏi trong quá trình thí nghiệm có thể làm thay đổi xác suất thành công. Phân phối hình học không thể mô tả được quá trình “học hỏi”; do đó, giả định rằng xác suất thành công theo kinh nghiệm trong quá khứ là hằng số."
+        },
+        {
+          "en": "The geometric distribution is “memoryless.” There are very few probability density functions that are what is known as “memoryless,” and the Geometric distribution is the only one with a discrete random variable that is memoryless. As an example, historically Major League Baseball player Jones has a record of hitting the ball for at least an advance to first base with a probability of 0.20. Jones has not had a hit in his last 10 times at bat. What is the probability that Jones will get a hit in his third time at bat? The answer ignores his 10 previous failures. All events prior to the events in current time are irrelevant and thus are considered “memoryless.”",
+          "vi": "Phân phối hình học có tính “không nhớ”. Chỉ có rất ít hàm mật độ xác suất có tính chất được gọi là “không nhớ”, và phân phối hình học là phân phối duy nhất có biến ngẫu nhiên rời rạc mang tính chất này. Chẳng hạn, trong lịch sử bóng chày Major League, cầu thủ Jones có xác suất đánh bóng để tiến ít nhất đến gôn một là 0,20. Jones đã không đánh trúng bóng trong 10 lần lên đánh gần nhất. Xác suất Jones đánh trúng bóng ở lần lên đánh thứ ba là bao nhiêu? Câu trả lời không tính đến 10 lần thất bại trước đó của anh. Tất cả các biến cố xảy ra trước thời điểm hiện tại đều không liên quan và do đó được xem là “không nhớ”."
+        }
+      ]
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Formally: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mrow><mi>x</mi><mo>=</mo><mrow><mi>n</mi><mo>+</mo><mi>k</mi></mrow></mrow><mo>|</mo><mrow><mi>x</mi><mo>≥</mo><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></mrow></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mi>n</mi></mrow><mo>)</mo></mrow></mrow></mrow><mo>,</mo></mrow></math></span> where k = number of previous failures",
+      "vi": "Về mặt hình thức: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mrow><mi>x</mi><mo>=</mo><mrow><mi>n</mi><mo>+</mo><mi>k</mi></mrow></mrow><mo>|</mo><mrow><mi>x</mi><mo>≥</mo><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></mrow></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mi>n</mi></mrow><mo>)</mo></mrow></mrow></mrow><mo>,</mo></mrow></math></span> trong đó k = số lần thất bại trước đó",
+      "enClean": "Formally: P(x=n+k|x≥k+1)=P(x=n), where k = number of previous failures",
+      "viClean": "Về mặt hình thức: P(x=n+k|x≥k+1)=P(x=n), trong đó k = số lần thất bại trước đó"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "Jones’s probability of a hit begins anew each time he comes to bat. This feature of the geometric distribution results in a curious result: Drawing parts from a manufacturing process to test for parts that are defective, the geometric distribution begins with a clean slate each time the tests begin with no consideration of previous test results. More on this when we get to the exponential probability density function.",
+      "vi": "Xác suất đánh trúng bóng của Jones được tính lại từ đầu mỗi lần anh lên đánh. Đặc điểm này của phân phối hình học dẫn đến một kết quả thú vị: Khi lấy các bộ phận từ một quy trình sản xuất để kiểm tra xem chúng có bị lỗi hay không, phân phối hình học bắt đầu lại từ đầu mỗi khi việc kiểm tra bắt đầu, không xét đến kết quả của các lần kiểm tra trước. Chúng ta sẽ tìm hiểu thêm về điều này khi học hàm mật độ xác suất mũ.",
+      "enClean": "Jones’s probability of a hit begins anew each time he comes to bat. This feature of the geometric distribution results in a curious result: Drawing parts from a manufacturing process to test for parts that are defective, the geometric distribution begins with a clean slate each time the tests begin with no consideration of previous test results. More on this when we get to the exponential probability density function.",
+      "viClean": "Xác suất đánh trúng bóng của Jones được tính lại từ đầu mỗi lần anh lên đánh. Đặc điểm này của phân phối hình học dẫn đến một kết quả thú vị: Khi lấy các bộ phận từ một quy trình sản xuất để kiểm tra xem chúng có bị lỗi hay không, phân phối hình học bắt đầu lại từ đầu mỗi khi việc kiểm tra bắt đầu, không xét đến kết quả của các lần kiểm tra trước. Chúng ta sẽ tìm hiểu thêm về điều này khi học hàm mật độ xác suất mũ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.17</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.17</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.17",
+      "viClean": "Ví dụ 4.17"
+    },
+    {
+      "id": "element-341",
+      "type": "paragraph",
+      "en": "You play a game of chance that you can either win or lose (there are no other possibilities) <strong>until</strong> you lose. Your probability of losing is <em data-effect=\"italics\">p</em> = 0.57. What is the\nprobability that it takes five games until you lose? Let <em data-effect=\"italics\">X</em> = the number of games you play until you lose (includes the losing game). Then <em data-effect=\"italics\">X</em> takes on the values 1, 2, 3, ... (could go on indefinitely). The probability question is <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5).",
+      "vi": "Bạn chơi một trò chơi may rủi, trong đó bạn chỉ có thể thắng hoặc thua (không có khả năng nào khác) <strong>cho đến khi</strong> bạn thua. Xác suất thua của bạn là <em data-effect=\"italics\">p</em> = 0,57. Xác suất để bạn chơi năm ván rồi thua là bao nhiêu? Gọi <em data-effect=\"italics\">X</em> là số ván bạn chơi cho đến khi thua (tính cả ván thua). Khi đó, <em data-effect=\"italics\">X</em> nhận các giá trị 1, 2, 3, ... (có thể kéo dài vô hạn). Câu hỏi xác suất là <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 5).",
+      "enClean": "You play a game of chance that you can either win or lose (there are no other possibilities) until you lose. Your probability of losing is p = 0.57. What is the probability that it takes five games until you lose? Let X = the number of games you play until you lose (includes the losing game). Then X takes on the values 1, 2, 3, ... (could go on indefinitely). The probability question is P(x = 5).",
+      "viClean": "Bạn chơi một trò chơi may rủi, trong đó bạn chỉ có thể thắng hoặc thua (không có khả năng nào khác) cho đến khi bạn thua. Xác suất thua của bạn là p = 0,57. Xác suất để bạn chơi năm ván rồi thua là bao nhiêu? Gọi X là số ván bạn chơi cho đến khi thua (tính cả ván thua). Khi đó, X nhận các giá trị 1, 2, 3, ... (có thể kéo dài vô hạn). Câu hỏi xác suất là P(x = 5)."
+    },
+    {
+      "id": "fs-idm23905008",
+      "type": "callout",
+      "titleVi": "Thử làm 4.17",
+      "titleEn": "Try It 4.17",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm107886512\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm74999200\"><div class=\"os-problem-container\"> <p id=\"fs-idm66653104-vn\" class=\"vn\">Bạn ném phi tiêu vào bia cho đến khi trúng vùng tâm. Xác suất trúng vùng tâm là <em data-effect=\"italics\">p</em> = 0,17. Bạn muốn tìm xác suất cần tám lần ném mới trúng tâm. <em data-effect=\"italics\">X</em> nhận những giá trị nào?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm107886512\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm74999200\"><div class=\"os-problem-container\"> <p id=\"fs-idm66653104\" class=\"eng\">You throw darts at a board until you hit the center area. Your probability of hitting the center area is <em data-effect=\"italics\">p</em> = 0.17. You want to find the probability that it takes eight throws until you hit the center. What values does <em data-effect=\"italics\">X</em> take on?</p></div></div> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm107886512\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idm74999200\"><div class=\"os-problem-container\"> <p id=\"fs-idm66653104\" class=\"eng sub-en\">You throw darts at a board until you hit the center area. Your probability of hitting the center area is <em data-effect=\"italics\">p</em> = 0.17. You want to find the probability that it takes eight throws until you hit the center. What values does <em data-effect=\"italics\">X</em> take on?</p><p id=\"fs-idm66653104-vn\" class=\"vn sub-vi\">Bạn ném phi tiêu vào bia cho đến khi trúng vùng tâm. Xác suất trúng vùng tâm là <em data-effect=\"italics\">p</em> = 0,17. Bạn muốn tìm xác suất cần tám lần ném mới trúng tâm. <em data-effect=\"italics\">X</em> nhận những giá trị nào?</p></div></div> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "You throw darts at a board until you hit the center area. Your probability of hitting the center area is <em data-effect=\"italics\">p</em> = 0.17. You want to find the probability that it takes eight throws until you hit the center. What values does <em data-effect=\"italics\">X</em> take on?",
+          "vi": "Bạn ném phi tiêu vào bia cho đến khi trúng vùng tâm. Xác suất trúng vùng tâm là <em data-effect=\"italics\">p</em> = 0,17. Bạn muốn tìm xác suất cần tám lần ném mới trúng tâm. <em data-effect=\"italics\">X</em> nhận những giá trị nào?",
+          "enClean": "You throw darts at a board until you hit the center area. Your probability of hitting the center area is p = 0.17. You want to find the probability that it takes eight throws until you hit the center. What values does X take on?",
+          "viClean": "Bạn ném phi tiêu vào bia cho đến khi trúng vùng tâm. Xác suất trúng vùng tâm là p = 0,17. Bạn muốn tìm xác suất cần tám lần ném mới trúng tâm. X nhận những giá trị nào?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.18</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.18</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.18",
+      "viClean": "Ví dụ 4.18"
+    },
+    {
+      "id": "prob-00001",
+      "type": "paragraph",
+      "en": "A safety engineer feels that 35% of all industrial accidents in the plant are caused by failure of employees to follow instructions. They decide to look at the accident reports (selected randomly and replaced in the pile after reading) <strong>until</strong> they find one that shows an accident caused by failure of employees to follow instructions. On average, how many reports would the safety engineer <strong>expect</strong> to look at until they find a report showing an accident caused by employee failure to follow instructions? What is the probability that the safety engineer will have to examine at least three reports until they find a report showing an accident caused by employee failure to follow instructions?",
+      "vi": "Một kỹ sư an toàn cho rằng 35% tổng số tai nạn công nghiệp tại nhà máy là do nhân viên không tuân thủ hướng dẫn. Họ quyết định xem các báo cáo tai nạn (được chọn ngẫu nhiên và trả lại chồng báo cáo sau khi đọc) <strong>cho đến khi</strong> tìm thấy báo cáo cho thấy tai nạn xảy ra do nhân viên không tuân thủ hướng dẫn. Trung bình, kỹ sư an toàn sẽ <strong>kỳ vọng</strong> phải xem bao nhiêu báo cáo để tìm thấy một báo cáo như vậy? Xác suất kỹ sư an toàn phải xem ít nhất ba báo cáo mới tìm thấy báo cáo về tai nạn do nhân viên không tuân thủ hướng dẫn là bao nhiêu?",
+      "enClean": "A safety engineer feels that 35% of all industrial accidents in the plant are caused by failure of employees to follow instructions. They decide to look at the accident reports (selected randomly and replaced in the pile after reading) until they find one that shows an accident caused by failure of employees to follow instructions. On average, how many reports would the safety engineer expect to look at until they find a report showing an accident caused by employee failure to follow instructions? What is the probability that the safety engineer will have to examine at least three reports until they find a report showing an accident caused by employee failure to follow instructions?",
+      "viClean": "Một kỹ sư an toàn cho rằng 35% tổng số tai nạn công nghiệp tại nhà máy là do nhân viên không tuân thủ hướng dẫn. Họ quyết định xem các báo cáo tai nạn (được chọn ngẫu nhiên và trả lại chồng báo cáo sau khi đọc) cho đến khi tìm thấy báo cáo cho thấy tai nạn xảy ra do nhân viên không tuân thủ hướng dẫn. Trung bình, kỹ sư an toàn sẽ kỳ vọng phải xem bao nhiêu báo cáo để tìm thấy một báo cáo như vậy? Xác suất kỹ sư an toàn phải xem ít nhất ba báo cáo mới tìm thấy báo cáo về tai nạn do nhân viên không tuân thủ hướng dẫn là bao nhiêu?"
+    },
+    {
+      "id": "element-112",
+      "type": "paragraph",
+      "en": "Let <em data-effect=\"italics\">X</em> = the number of accidents the safety engineer must examine <strong>until</strong> they find a report showing an accident caused by employee failure to follow instructions. <em data-effect=\"italics\">X</em> takes on the values 1, 2, 3, .... The first question asks you to find the <strong>expected value</strong> or the mean. The second question asks you to find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 3). (\"At least\" translates to a \"greater than or equal to\" symbol).",
+      "vi": "Gọi <em data-effect=\"italics\">X</em> = số vụ tai nạn mà kỹ sư an toàn phải xem xét <strong>cho đến khi</strong> tìm thấy một báo cáo cho thấy tai nạn xảy ra do nhân viên không tuân thủ hướng dẫn. <em data-effect=\"italics\">X</em> nhận các giá trị 1, 2, 3, .... Câu hỏi thứ nhất yêu cầu bạn tìm <strong>giá trị kỳ vọng</strong> hoặc trung bình. Câu hỏi thứ hai yêu cầu bạn tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> ≥ 3). (Cụm từ \"ít nhất\" được biểu diễn bằng ký hiệu \"lớn hơn hoặc bằng\").",
+      "enClean": "Let X = the number of accidents the safety engineer must examine until they find a report showing an accident caused by employee failure to follow instructions. X takes on the values 1, 2, 3, .... The first question asks you to find the expected value or the mean. The second question asks you to find P(x ≥ 3). (\"At least\" translates to a \"greater than or equal to\" symbol).",
+      "viClean": "Gọi X = số vụ tai nạn mà kỹ sư an toàn phải xem xét cho đến khi tìm thấy một báo cáo cho thấy tai nạn xảy ra do nhân viên không tuân thủ hướng dẫn. X nhận các giá trị 1, 2, 3, .... Câu hỏi thứ nhất yêu cầu bạn tìm giá trị kỳ vọng hoặc trung bình. Câu hỏi thứ hai yêu cầu bạn tìm P(x ≥ 3). (Cụm từ \"ít nhất\" được biểu diễn bằng ký hiệu \"lớn hơn hoặc bằng\")."
+    },
+    {
+      "id": "fs-idm100368272",
+      "type": "callout",
+      "titleVi": "Thử làm 4.18",
+      "titleEn": "Try It 4.18",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm110743488\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm112214080\"><div class=\"os-problem-container\"> <p id=\"fs-idm122054272-vn\" class=\"vn\">Một giảng viên cho rằng 15% sinh viên đạt điểm dưới C trong kỳ thi cuối kỳ. Giảng viên quyết định xem các bài thi cuối kỳ (chọn ngẫu nhiên và đặt lại vào chồng bài sau khi đọc) cho đến khi tìm được bài có điểm dưới C. Ta muốn biết xác suất giảng viên phải xem ít nhất 10 bài thi mới tìm được một bài có điểm dưới C. Câu hỏi xác suất này được biểu diễn bằng toán học như thế nào?</p></div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm110743488\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm112214080\"><div class=\"os-problem-container\"> <p id=\"fs-idm122054272\" class=\"eng\">An instructor feels that 15% of students get below a C on their final exam. They decide to look at final exams (selected randomly and replaced in the pile after reading) until they find one that shows a grade below a C. We want to know the probability that the instructor will have to examine at least ten exams until they find one with a grade below a C. What is the probability question stated mathematically?</p></div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm110743488\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm112214080\"><div class=\"os-problem-container\"> <p id=\"fs-idm122054272\" class=\"eng sub-en\">An instructor feels that 15% of students get below a C on their final exam. They decide to look at final exams (selected randomly and replaced in the pile after reading) until they find one that shows a grade below a C. We want to know the probability that the instructor will have to examine at least ten exams until they find one with a grade below a C. What is the probability question stated mathematically?</p><p id=\"fs-idm122054272-vn\" class=\"vn sub-vi\">Một giảng viên cho rằng 15% sinh viên đạt điểm dưới C trong kỳ thi cuối kỳ. Giảng viên quyết định xem các bài thi cuối kỳ (chọn ngẫu nhiên và đặt lại vào chồng bài sau khi đọc) cho đến khi tìm được bài có điểm dưới C. Ta muốn biết xác suất giảng viên phải xem ít nhất 10 bài thi mới tìm được một bài có điểm dưới C. Câu hỏi xác suất này được biểu diễn bằng toán học như thế nào?</p></div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "An instructor feels that 15% of students get below a C on their final exam. They decide to look at final exams (selected randomly and replaced in the pile after reading) until they find one that shows a grade below a C. We want to know the probability that the instructor will have to examine at least ten exams until they find one with a grade below a C. What is the probability question stated mathematically?",
+          "vi": "Một giảng viên cho rằng 15% sinh viên đạt điểm dưới C trong kỳ thi cuối kỳ. Giảng viên quyết định xem các bài thi cuối kỳ (chọn ngẫu nhiên và đặt lại vào chồng bài sau khi đọc) cho đến khi tìm được bài có điểm dưới C. Ta muốn biết xác suất giảng viên phải xem ít nhất 10 bài thi mới tìm được một bài có điểm dưới C. Câu hỏi xác suất này được biểu diễn bằng toán học như thế nào?",
+          "enClean": "An instructor feels that 15% of students get below a C on their final exam. They decide to look at final exams (selected randomly and replaced in the pile after reading) until they find one that shows a grade below a C. We want to know the probability that the instructor will have to examine at least ten exams until they find one with a grade below a C. What is the probability question stated mathematically?",
+          "viClean": "Một giảng viên cho rằng 15% sinh viên đạt điểm dưới C trong kỳ thi cuối kỳ. Giảng viên quyết định xem các bài thi cuối kỳ (chọn ngẫu nhiên và đặt lại vào chồng bài sau khi đọc) cho đến khi tìm được bài có điểm dưới c. Ta muốn biết xác suất giảng viên phải xem ít nhất mười bài thi mới tìm được một bài có điểm dưới c. Câu hỏi xác suất này được biểu diễn bằng toán học như thế nào?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.19</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.19</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.19",
+      "viClean": "Ví dụ 4.19"
+    },
+    {
+      "id": "element-741",
+      "type": "paragraph",
+      "en": "Suppose that you are looking for a student at your college who lives within five miles of you. You know that 55% of the 25,000 students do live within five miles of you. You randomly contact students from the college <strong>until</strong> one says they live within five miles of you. What is the probability that you need to contact four people?",
+      "vi": "Giả sử bạn đang tìm một sinh viên ở trường cao đẳng của mình sống cách bạn không quá năm dặm. Bạn biết rằng 55% trong số 25.000 sinh viên sống cách bạn không quá năm dặm. Bạn liên hệ ngẫu nhiên với các sinh viên của trường <strong>cho đến khi</strong> có một người cho biết họ sống cách bạn không quá năm dặm. Xác suất bạn cần liên hệ với bốn người là bao nhiêu?",
+      "enClean": "Suppose that you are looking for a student at your college who lives within five miles of you. You know that 55% of the 25,000 students do live within five miles of you. You randomly contact students from the college until one says they live within five miles of you. What is the probability that you need to contact four people?",
+      "viClean": "Giả sử bạn đang tìm một sinh viên ở trường cao đẳng của mình sống cách bạn không quá năm dặm. Bạn biết rằng 55% trong số 25.000 sinh viên sống cách bạn không quá năm dặm. Bạn liên hệ ngẫu nhiên với các sinh viên của trường cho đến khi có một người cho biết họ sống cách bạn không quá năm dặm. Xác suất bạn cần liên hệ với bốn người là bao nhiêu?"
+    },
+    {
+      "id": "element-724",
+      "type": "paragraph",
+      "en": "This is a geometric problem because you may have a number of failures before you have the one success you desire. Also, the probability of a success stays the same each time you ask a student if they live within five miles of you. There is no definite number of trials (number of times you ask a student).<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "vi": "Đây là một bài toán phân phối hình học vì có thể xảy ra một số lần thất bại trước khi đạt được lần thành công mong muốn. Ngoài ra, xác suất thành công không đổi mỗi lần bạn hỏi một sinh viên xem họ có sống cách bạn không quá năm dặm hay không. Số phép thử (số lần bạn hỏi một sinh viên) không được xác định trước.<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+      "enClean": "This is a geometric problem because you may have a number of failures before you have the one success you desire. Also, the probability of a success stays the same each time you ask a student if they live within five miles of you. There is no definite number of trials (number of times you ask a student).",
+      "viClean": "Đây là một bài toán phân phối hình học vì có thể xảy ra một số lần thất bại trước khi đạt được lần thành công mong muốn. Ngoài ra, xác suất thành công không đổi mỗi lần bạn hỏi một sinh viên xem họ có sống cách bạn không quá năm dặm hay không. Số phép thử (số lần bạn hỏi một sinh viên) không được xác định trước."
+    },
+    {
+      "id": "id27319141",
+      "type": "paragraph",
+      "en": "a. Let <em data-effect=\"italics\">X</em> = the number of ____________ you must ask ____________ one says yes.",
+      "vi": "a. Gọi <em data-effect=\"italics\">X</em> = số ____________ bạn phải hỏi ____________ một người trả lời có.",
+      "enClean": "a. Let X = the number of ____________ you must ask ____________ one says yes.",
+      "viClean": "a. Gọi X = số ____________ bạn phải hỏi ____________ một người trả lời có."
+    },
+    {
+      "id": "element-458",
+      "type": "paragraph",
+      "en": "d. The probability question is <em data-effect=\"italics\">P</em>(_______).",
+      "vi": "d. Câu hỏi xác suất là <em data-effect=\"italics\">P</em>(_______).",
+      "enClean": "d. The probability question is P(_______).",
+      "viClean": "d. Câu hỏi xác suất là P(_______)."
+    },
+    {
+      "id": "id27319163",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section><div class=\"os-note-body\"><p class=\"vn\">a. Gọi <em data-effect=\"italics\">X</em> = số <strong>sinh viên</strong> bạn phải hỏi <strong>cho đến khi</strong> có một người trả lời có.</p>\n<p class=\"vn\">b. 1, 2, 3, …, (tổng số sinh viên)</p>\n<p class=\"vn\">c. <em data-effect=\"italics\">p</em> = 0,55 và <em data-effect=\"italics\">q</em> = 0,45<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"vn\">d. Ta có <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4)</p></div></section>",
+      "bodyHtmlEn": "<section><div class=\"os-note-body\"><p>a. Let <em data-effect=\"italics\">X</em> = the number of <strong>students</strong> you must ask <strong>until</strong> one says yes.</p>\n<p>b. 1, 2, 3, …, (total number of students)</p>\n<p>c. <em data-effect=\"italics\">p</em> = 0.55; <em data-effect=\"italics\">q</em> = 0.45<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p>d. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4)</p></div></section>",
+      "bodyHtmlBilingual": "<section><div class=\"os-note-body\"><p class=\"eng sub-en\">a. Let <em data-effect=\"italics\">X</em> = the number of <strong>students</strong> you must ask <strong>until</strong> one says yes.</p><p class=\"vn sub-vi\">a. Gọi <em data-effect=\"italics\">X</em> = số <strong>sinh viên</strong> bạn phải hỏi <strong>cho đến khi</strong> có một người trả lời có.</p>\n<p class=\"eng sub-en\">b. 1, 2, 3, …, (total number of students)</p><p class=\"vn sub-vi\">b. 1, 2, 3, …, (tổng số sinh viên)</p>\n<p class=\"eng sub-en\">c. <em data-effect=\"italics\">p</em> = 0.55; <em data-effect=\"italics\">q</em> = 0.45<span data-type=\"newline\" data-count=\"2\"><br><br></span></p><p class=\"vn sub-vi\">c. <em data-effect=\"italics\">p</em> = 0,55 và <em data-effect=\"italics\">q</em> = 0,45<span data-type=\"newline\" data-count=\"2\"><br><br></span></p>\n<p class=\"eng sub-en\">d. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4)</p><p class=\"vn sub-vi\">d. Ta có <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4)</p></div></section>",
+      "paragraphs": [
+        {
+          "en": "a. Let <em data-effect=\"italics\">X</em> = the number of <strong>students</strong> you must ask <strong>until</strong> one says yes.",
+          "vi": "a. Gọi <em data-effect=\"italics\">X</em> = số <strong>sinh viên</strong> bạn phải hỏi <strong>cho đến khi</strong> có một người trả lời có.",
+          "enClean": "a. Let X = the number of students you must ask until one says yes.",
+          "viClean": "a. Gọi X = số sinh viên bạn phải hỏi cho đến khi có một người trả lời có."
+        },
+        {
+          "en": "b. 1, 2, 3, …, (total number of students)",
+          "vi": "b. 1, 2, 3, …, (tổng số sinh viên)",
+          "enClean": "b. 1, 2, 3, …, (total number of students)",
+          "viClean": "b. 1, 2, 3, …, (tổng số sinh viên)"
+        },
+        {
+          "en": "c. <em data-effect=\"italics\">p</em> = 0.55; <em data-effect=\"italics\">q</em> = 0.45<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "vi": "c. <em data-effect=\"italics\">p</em> = 0,55 và <em data-effect=\"italics\">q</em> = 0,45<span data-type=\"newline\" data-count=\"2\"><br><br></span>",
+          "enClean": "c. p = 0.55; q = 0.45",
+          "viClean": "c. p = 0,55 và q = 0,45"
+        },
+        {
+          "en": "d. <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4)",
+          "vi": "d. Ta có <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 4)",
+          "enClean": "d. P(x = 4)",
+          "viClean": "d. Ta có P(x = 4)"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm34549952",
+      "type": "callout",
+      "titleVi": "Thử làm 4.19",
+      "titleEn": "Try It 4.19",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm110058608\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp36058000\"><div class=\"os-problem-container\"> <p id=\"fs-idm107872832-vn\" class=\"vn\">Bạn cần tìm một cửa hàng có bán mực in đặc biệt cho máy in. Bạn biết rằng trong số các cửa hàng bán mực in, có 10% bán loại mực đặc biệt này. Bạn gọi ngẫu nhiên cho từng cửa hàng cho đến khi tìm được một cửa hàng có loại mực bạn cần. <em data-effect=\"italics\">p</em> và <em data-effect=\"italics\">q</em> bằng bao nhiêu?</p> </div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm110058608\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp36058000\"><div class=\"os-problem-container\"> <p id=\"fs-idm107872832\" class=\"eng\">You need to find a store that carries a special printer ink. You know that of the stores that carry printer ink, 10% of them carry the special ink. You randomly call each store until one has the ink you need. What are <em data-effect=\"italics\">p</em> and <em data-effect=\"italics\">q</em>?</p> </div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm110058608\" class=\"unnumbered\"><header></header><section> <div data-type=\"problem\" id=\"fs-idp36058000\"><div class=\"os-problem-container\"> <p id=\"fs-idm107872832\" class=\"eng sub-en\">You need to find a store that carries a special printer ink. You know that of the stores that carry printer ink, 10% of them carry the special ink. You randomly call each store until one has the ink you need. What are <em data-effect=\"italics\">p</em> and <em data-effect=\"italics\">q</em>?</p><p id=\"fs-idm107872832-vn\" class=\"vn sub-vi\">Bạn cần tìm một cửa hàng có bán mực in đặc biệt cho máy in. Bạn biết rằng trong số các cửa hàng bán mực in, có 10% bán loại mực đặc biệt này. Bạn gọi ngẫu nhiên cho từng cửa hàng cho đến khi tìm được một cửa hàng có loại mực bạn cần. <em data-effect=\"italics\">p</em> và <em data-effect=\"italics\">q</em> bằng bao nhiêu?</p> </div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "You need to find a store that carries a special printer ink. You know that of the stores that carry printer ink, 10% of them carry the special ink. You randomly call each store until one has the ink you need. What are <em data-effect=\"italics\">p</em> and <em data-effect=\"italics\">q</em>?",
+          "vi": "Bạn cần tìm một cửa hàng có bán mực in đặc biệt cho máy in. Bạn biết rằng trong số các cửa hàng bán mực in, có 10% bán loại mực đặc biệt này. Bạn gọi ngẫu nhiên cho từng cửa hàng cho đến khi tìm được một cửa hàng có loại mực bạn cần. <em data-effect=\"italics\">p</em> và <em data-effect=\"italics\">q</em> bằng bao nhiêu?",
+          "enClean": "You need to find a store that carries a special printer ink. You know that of the stores that carry printer ink, 10% of them carry the special ink. You randomly call each store until one has the ink you need. What are p and q?",
+          "viClean": "Bạn cần tìm một cửa hàng có bán mực in đặc biệt cho máy in. Bạn biết rằng trong số các cửa hàng bán mực in, có 10% bán loại mực đặc biệt này. Bạn gọi ngẫu nhiên cho từng cửa hàng cho đến khi tìm được một cửa hàng có loại mực bạn cần. p và q bằng bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Notation for the Geometric: G = Geometric Probability Distribution Function",
+      "vi": "Ký hiệu cho phân phối hình học: G = hàm phân phối xác suất hình học",
+      "enClean": "Notation for the Geometric: G = Geometric Probability Distribution Function",
+      "viClean": "Ký hiệu cho phân phối hình học: G = hàm phân phối xác suất hình học"
+    },
+    {
+      "id": "element-156",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">G</em>(<em data-effect=\"italics\">p</em>)",
+      "vi": "<em data-effect=\"italics\">X</em> ~ <em data-effect=\"italics\">G</em>(<em data-effect=\"italics\">p</em>)",
+      "enClean": "X ~ G(p)",
+      "viClean": "X ~ G(p)"
+    },
+    {
+      "id": "element-953",
+      "type": "paragraph",
+      "en": "Read this as \"<em data-effect=\"italics\">X</em> is a random variable with a <span data-type=\"term\" id=\"term-00001\" group-by=\"g\">geometric distribution</span>.\" The parameter is <em data-effect=\"italics\">p</em>; <em data-effect=\"italics\">p</em> = the probability of a success for each trial.",
+      "vi": "Đọc là “<em data-effect=\"italics\">X</em> là một biến ngẫu nhiên có <span data-type=\"term\" id=\"term-00001\" group-by=\"g\">phân phối hình học</span>”. Tham số là <em data-effect=\"italics\">p</em>; <em data-effect=\"italics\">p</em> = xác suất thành công trong mỗi phép thử.",
+      "enClean": "Read this as \"X is a random variable with a geometric distribution.\" The parameter is p; p = the probability of a success for each trial.",
+      "viClean": "Đọc là “X là một biến ngẫu nhiên có phân phối hình học”. Tham số là p; p = xác suất thành công trong mỗi phép thử."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "CASE I: Random Variable X Is Event of First Success",
+      "vi": "TRƯỜNG HỢP I: Biến ngẫu nhiên X là biến cố lần thành công đầu tiên",
+      "enClean": "CASE I: Random Variable X Is Event of First Success",
+      "viClean": "TRƯỜNG HỢP I: Biến ngẫu nhiên X là biến cố lần thành công đầu tiên"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "In this case we ask, “What is the probability that we will have some number x of events of interest to us of failures before a success?”",
+      "vi": "Trong trường hợp này, ta hỏi: “Xác suất để có một số <em data-effect=\"italics\">x</em> biến cố mà ta quan tâm là thất bại trước khi có một lần thành công là bao nhiêu?”",
+      "enClean": "In this case we ask, “What is the probability that we will have some number x of events of interest to us of failures before a success?”",
+      "viClean": "Trong trường hợp này, ta hỏi: “Xác suất để có một số x biến cố mà ta quan tâm là thất bại trước khi có một lần thành công là bao nhiêu?”"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "The geometric pdf tells us the probability that the first occurrence of success requires x number of failure independent trials, each with probability <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow></math></span>. If the probability of success on each trial is <em data-effect=\"italics\">p</em>, then the probability that the <em data-effect=\"italics\">x</em>th trial (out of x trials) is the first success is:",
+      "vi": "Hàm mật độ xác suất hình học cho biết xác suất để lần xuất hiện thành công đầu tiên đòi hỏi <em data-effect=\"italics\">x</em> phép thử độc lập thất bại, mỗi lần có xác suất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow></math></span>. Nếu xác suất thành công trong mỗi phép thử là <em data-effect=\"italics\">p</em>, thì xác suất để phép thử thứ <em data-effect=\"italics\">x</em> (trong tổng số <em data-effect=\"italics\">x</em> phép thử) là lần thành công đầu tiên bằng:",
+      "enClean": "The geometric pdf tells us the probability that the first occurrence of success requires x number of failure independent trials, each with probability (1-p). If the probability of success on each trial is p, then the probability that the xth trial (out of x trials) is the first success is:",
+      "viClean": "Hàm mật độ xác suất hình học cho biết xác suất để lần xuất hiện thành công đầu tiên đòi hỏi x phép thử độc lập thất bại, mỗi lần có xác suất (1-p). Nếu xác suất thành công trong mỗi phép thử là p, thì xác suất để phép thử thứ x (trong tổng số x phép thử) là lần thành công đầu tiên bằng:"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><msup><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>⁢</mo><mi>p</mi></mrow></mrow></math></span>",
+      "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><msup><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>⁢</mo><mi>p</mi></mrow></mrow></math></span>",
+      "enClean": "P(X=x)=(1-p)x-1p",
+      "viClean": "P(X=x)=(1-p)x-1p"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "for <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>2</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>3</mn></mrow><mo>,</mo><mo>&nbsp;</mo><mrow><mo>.</mo><mo>.</mo><mo>.</mo><mo>.</mo></mrow></mrow></math></span>",
+      "vi": "Với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>2</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>3</mn></mrow><mo>,</mo><mo>&nbsp;</mo><mrow><mo>.</mo><mo>.</mo><mo>.</mo><mo>.</mo></mrow></mrow></math></span>",
+      "enClean": "for x=1, 2, 3, ....",
+      "viClean": "Với x=1, 2, 3, ...."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "Like the binomial distribution, the geometric distribution has the parameters of the mean and standard deviation. The expected value of X, the mean for Case I, is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow><mo>.</mo></mrow></math></span> This tells us how many failed trials to expect until we get the first success. This count includes in the count of trials the trial that results in success. The above form of the geometric distribution is used for modeling the number of trials until the first success. The number of trials includes the one that is a success: x = all trials including the one that is a success. This can be seen in the form of the formula. If X = number of trials including the success, then we must multiply the probability of failure, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow></math></span>, times the number of failures, that is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></math></span>. The standard deviation of Case I of the geometric distribution is:",
+      "vi": "Tương tự như phân phối nhị thức, phân phối hình học có các tham số là trung bình và độ lệch chuẩn. Giá trị kỳ vọng của X, tức trung bình trong Trường hợp I, là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>μ</mi><mo>=</mo><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow><mo>.</mo></mrow></math></span>. Giá trị này cho biết số phép thử thất bại dự kiến trước khi đạt được thành công đầu tiên. Số đếm này bao gồm cả phép thử dẫn đến thành công. Dạng phân phối hình học nêu trên được dùng để mô hình hóa số phép thử cho đến khi đạt được thành công đầu tiên. Số phép thử bao gồm cả phép thử thành công: x = tất cả các phép thử, kể cả phép thử thành công. Điều này có thể thấy từ dạng của công thức. Nếu X = số phép thử, kể cả phép thử thành công, thì ta phải nhân xác suất thất bại, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow></math></span>, với số lần thất bại, tức là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></math></span>. Độ lệch chuẩn của phân phối hình học trong Trường hợp I là:",
+      "enClean": "Like the binomial distribution, the geometric distribution has the parameters of the mean and standard deviation. The expected value of X, the mean for Case I, is μ=(1)/(p). This tells us how many failed trials to expect until we get the first success. This count includes in the count of trials the trial that results in success. The above form of the geometric distribution is used for modeling the number of trials until the first success. The number of trials includes the one that is a success: x = all trials including the one that is a success. This can be seen in the form of the formula. If X = number of trials including the success, then we must multiply the probability of failure, (1-p), times the number of failures, that is x-1. The standard deviation of Case I of the geometric distribution is:",
+      "viClean": "Tương tự như phân phối nhị thức, phân phối hình học có các tham số là trung bình và độ lệch chuẩn. Giá trị kỳ vọng của X, tức trung bình trong Trường hợp I, là μ=(1)/(p).. Giá trị này cho biết số phép thử thất bại dự kiến trước khi đạt được thành công đầu tiên. Số đếm này bao gồm cả phép thử dẫn đến thành công. Dạng phân phối hình học nêu trên được dùng để mô hình hóa số phép thử cho đến khi đạt được thành công đầu tiên. Số phép thử bao gồm cả phép thử thành công: x = tất cả các phép thử, kể cả phép thử thành công. Điều này có thể thấy từ dạng của công thức. Nếu X = số phép thử, kể cả phép thử thành công, thì ta phải nhân xác suất thất bại, (1-p), với số lần thất bại, tức là x-1. Độ lệch chuẩn của phân phối hình học trong Trường hợp I là:"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "CASE II: Random Variable X Is Number of Failures BEFORE a Success",
+      "vi": "TRƯỜNG HỢP II: Biến ngẫu nhiên X là số lần thất bại TRƯỚC khi thành công",
+      "enClean": "CASE II: Random Variable X Is Number of Failures BEFORE a Success",
+      "viClean": "TRƯỜNG HỢP II: Biến ngẫu nhiên X là số lần thất bại TRƯỚC khi thành công"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "By contrast to Case I, the following form of the geometric distribution used for modeling number of failures until the first success is:",
+      "vi": "Khác với Trường hợp I, dạng phân phối hình học sau đây được dùng để mô hình hóa số lần thất bại cho đến khi đạt được thành công đầu tiên:",
+      "enClean": "By contrast to Case I, the following form of the geometric distribution used for modeling number of failures until the first success is:",
+      "viClean": "Khác với Trường hợp I, dạng phân phối hình học sau đây được dùng để mô hình hóa số lần thất bại cho đến khi đạt được thành công đầu tiên:"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><msup><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow><mi>x</mi></msup><mo>⁢</mo><mi>p</mi></mrow></mrow></math></span>",
+      "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><msup><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow><mi>x</mi></msup><mo>⁢</mo><mi>p</mi></mrow></mrow></math></span>",
+      "enClean": "P(X=x)=(1-p)xp",
+      "viClean": "P(X=x)=(1-p)xp"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "for <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>1</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>2</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>3</mn></mrow><mo>,</mo><mo>&nbsp;</mo><mrow><mo>.</mo><mo>.</mo><mo>.</mo><mo>.</mo></mrow></mrow></math></span>",
+      "vi": "Với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>1</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>2</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>3</mn></mrow><mo>,</mo><mo>&nbsp;</mo><mrow><mo>.</mo><mo>.</mo><mo>.</mo><mo>.</mo></mrow></mrow></math></span>",
+      "enClean": "for x=0, 1, 2, 3, ....",
+      "viClean": "Với x=0, 1, 2, 3, ...."
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "In this case the trial that is the success is not counted as a trial in the formula: x = number of failures. The expected value, the mean, of this distribution is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mi>p</mi></mfrac></mrow></math></span>. This tells us how many failures to expect before we have a success. In either case, the sequence of probabilities is a geometric sequence. In Case II, the standard deviation parameter is: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mo>(</mo><mfrac><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mi>p</mi></mfrac><mo>)</mo></mrow></msqrt></mrow><mo>.</mo></mrow></math></span>",
+      "vi": "Trong trường hợp này, phép thử thành công không được tính là một phép thử trong công thức: x = số lần thất bại. Giá trị kỳ vọng, tức trung bình, của phân phối này là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mi>p</mi></mfrac></mrow></math></span>. Giá trị này cho biết số lần thất bại dự kiến trước khi đạt được thành công. Trong cả hai trường hợp, dãy xác suất là một cấp số nhân. Trong Trường hợp II, tham số độ lệch chuẩn là: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mo>(</mo><mfrac><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mi>p</mi></mfrac><mo>)</mo></mrow></msqrt></mrow><mo>.</mo></mrow></math></span>",
+      "enClean": "In this case the trial that is the success is not counted as a trial in the formula: x = number of failures. The expected value, the mean, of this distribution is μ=(1-p)/(p). This tells us how many failures to expect before we have a success. In either case, the sequence of probabilities is a geometric sequence. In Case II, the standard deviation parameter is: σ=((1-p)/(p)).",
+      "viClean": "Trong trường hợp này, phép thử thành công không được tính là một phép thử trong công thức: x = số lần thất bại. Giá trị kỳ vọng, tức trung bình, của phân phối này là μ=(1-p)/(p). Giá trị này cho biết số lần thất bại dự kiến trước khi đạt được thành công. Trong cả hai trường hợp, dãy xác suất là một cấp số nhân. Trong Trường hợp II, tham số độ lệch chuẩn là: σ=((1-p)/(p))."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-4-4-1.vi.webp",
+      "number": "4.4",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "The y-axis in <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.4\">Figure 4.4</a> contains the probability of <em data-effect=\"italics\">x</em>, and the <em data-effect=\"italics\">x</em>-axis is the random number components tested. For example, at <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math></span> the probability it will be found to be defective is 0.0196. With two components tested, the probability the second component is defective is graphed at a probability of 0.0196 at <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math></span> on the x axis. For the probability that the third component is defective we find <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>019208</mn><mo>.</mo></mrow></math></span> (The first two are the same because of rounding in the computations.)",
+      "vi": "Trục y trong <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.4\">Hình 4.4</a> biểu diễn xác suất của <em data-effect=\"italics\">x</em>, còn trục <em data-effect=\"italics\">x</em> biểu diễn số thứ tự của linh kiện được kiểm tra. Chẳng hạn, tại <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math></span>, xác suất linh kiện được phát hiện là bị lỗi bằng 0,0196. Khi kiểm tra hai linh kiện, xác suất linh kiện thứ hai bị lỗi được biểu diễn trên đồ thị bằng 0,0196 tại <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math></span> trên trục x. Để xác định xác suất linh kiện thứ ba bị lỗi, ta có <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mn>019208</mn><mo>.</mo></mrow></math></span> (Hai giá trị đầu tiên giống nhau do làm tròn trong quá trình tính toán.)",
+      "enClean": "The y-axis in Figure 4.4 contains the probability of x, and the x-axis is the random number components tested. For example, at x=1 the probability it will be found to be defective is 0.0196. With two components tested, the probability the second component is defective is graphed at a probability of 0.0196 at x=2 on the x axis. For the probability that the third component is defective we find P(X=3)=0.019208. (The first two are the same because of rounding in the computations.)",
+      "viClean": "Trục y trong Hình 4.4 biểu diễn xác suất của x, còn trục x biểu diễn số thứ tự của linh kiện được kiểm tra. Chẳng hạn, tại x=1, xác suất linh kiện được phát hiện là bị lỗi bằng 0,0196. Khi kiểm tra hai linh kiện, xác suất linh kiện thứ hai bị lỗi được biểu diễn trên đồ thị bằng 0,0196 tại x=2 trên trục x. Để xác định xác suất linh kiện thứ ba bị lỗi, ta có P(X=3)=0,019208. (Hai giá trị đầu tiên giống nhau do làm tròn trong quá trình tính toán.)"
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Notice on <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.4\">Figure 4.4</a> that the probabilities decline by the same step down with each change in the value of x. This increment is called the common ratio. This exists for the geometric probability distribution uniquely. The common ratio, called r, can be calculated by dividing any value by the previous value, e.g., <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><mo>)</mo></mrow></mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0</mn><mo>.</mo><mn>018447</mn></mrow><mrow><mn>0</mn><mo>.</mo><mn>018823</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>98</mn><mo>.</mo></mrow></math></span>",
+      "vi": "Lưu ý trên <a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.4\">Hình 4.4</a> rằng xác suất giảm theo cùng một mức mỗi khi giá trị x thay đổi. Mức tăng này được gọi là công bội. Công bội là đặc điểm riêng của phân phối xác suất hình học. Công bội, ký hiệu là r, có thể được tính bằng cách chia một giá trị bất kỳ cho giá trị liền trước, chẳng hạn <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mfrac><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><mo>)</mo></mrow></mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0</mn><mo>,</mo><mn>018447</mn></mrow><mrow><mn>0</mn><mo>,</mo><mn>018823</mn></mrow></mfrac><mo>=</mo><mn>0</mn></mrow><mo>,</mo><mn>98</mn><mo>.</mo></mrow></math></span>",
+      "enClean": "Notice on Figure 4.4 that the probabilities decline by the same step down with each change in the value of x. This increment is called the common ratio. This exists for the geometric probability distribution uniquely. The common ratio, called r, can be calculated by dividing any value by the previous value, e.g., (P(x=5))/(P(x=4))=(0.018447)/(0.018823)=0.98.",
+      "viClean": "Lưu ý trên Hình 4.4 rằng xác suất giảm theo cùng một mức mỗi khi giá trị x thay đổi. Mức tăng này được gọi là công bội. Công bội là đặc điểm riêng của phân phối xác suất hình học. Công bội, ký hiệu là r, có thể được tính bằng cách chia một giá trị bất kỳ cho giá trị liền trước, chẳng hạn (P(x=5))/(P(x=4))=(0,018447)/(0,018823)=0,98."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "For this set of data, therefore, the common ratio is 0.98. The common ratio then multiplied by any other probability value will provide the next probability value in the sequence. For example, the probability that the sixth component tested is a failure is 0.018078. Check this using the formula from Case I. Now we have the <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><mo>)</mo></mrow></mrow></math></span>. Knowing this and the common ratio we can calculate the <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><mo>)</mo></mrow></mrow></math></span> by simple multiplication: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>018078</mn></mrow><mo>)</mo></mrow><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>*</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>0</mn></mrow></mrow></mrow><mo>.</mo><mrow><mn>98</mn><mo>=</mo><mn>0</mn></mrow><mo>.</mo><mn>017716</mn><mo>,</mo></mrow></math></span>, the same value we found earlier by using the geometric probability distribution. This common ratio increment is the same ratio between every number and is called a geometric progression and thus the name for this probability density function. Once the common ratio is calculated, any <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mi>a</mi></msub></mrow><mo>)</mo></mrow></mrow></math></span> one desires to know can be easily found.",
+      "vi": "Do đó, với tập dữ liệu này, công bội là 0,98. Nhân công bội với bất kỳ giá trị xác suất nào khác sẽ cho giá trị xác suất tiếp theo trong dãy. Ví dụ, xác suất để linh kiện thứ sáu được kiểm tra bị hỏng là 0,018078. Hãy kiểm tra kết quả này bằng công thức trong Trường hợp I. Khi đó, ta có <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><mo>)</mo></mrow></mrow></math></span>. Biết giá trị này và công bội, ta có thể tính <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><mo>)</mo></mrow></mrow></math></span> bằng phép nhân đơn giản: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>(</mo><mi>x</mi><mo>=</mo><mn>7</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>0,018078</mn><mo>)</mo><mo>*</mo><mn>0,98</mn><mo>=</mo><mn>0,017716</mn><mo>,</mo></mrow></math></span>, đúng bằng giá trị ta đã tìm được trước đó khi dùng phân phối xác suất hình học. Mỗi số đều có cùng công bội này; dãy số có tính chất đó được gọi là cấp số nhân, và đây cũng là nguồn gốc tên gọi của hàm mật độ xác suất này. Sau khi tính được công bội, ta có thể dễ dàng tìm bất kỳ <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mi>a</mi></msub></mrow><mo>)</mo></mrow></mrow></math></span> nào cần biết.",
+      "enClean": "For this set of data, therefore, the common ratio is 0.98. The common ratio then multiplied by any other probability value will provide the next probability value in the sequence. For example, the probability that the sixth component tested is a failure is 0.018078. Check this using the formula from Case I. Now we have the P(x=6). Knowing this and the common ratio we can calculate the P(x=7) by simple multiplication: P(x=7)=(0.018078) * 0.98=0.017716,, the same value we found earlier by using the geometric probability distribution. This common ratio increment is the same ratio between every number and is called a geometric progression and thus the name for this probability density function. Once the common ratio is calculated, any P(x=xa) one desires to know can be easily found.",
+      "viClean": "Do đó, với tập dữ liệu này, công bội là 0,98. Nhân công bội với bất kỳ giá trị xác suất nào khác sẽ cho giá trị xác suất tiếp theo trong dãy. Ví dụ, xác suất để linh kiện thứ sáu được kiểm tra bị hỏng là 0,018078. Hãy kiểm tra kết quả này bằng công thức trong Trường hợp I. Khi đó, ta có P(x=6). Biết giá trị này và công bội, ta có thể tính P(x=7) bằng phép nhân đơn giản: P(x=7)=(0,018078)*0,98=0,017716,, đúng bằng giá trị ta đã tìm được trước đó khi dùng phân phối xác suất hình học. Mỗi số đều có cùng công bội này; dãy số có tính chất đó được gọi là cấp số nhân, và đây cũng là nguồn gốc tên gọi của hàm mật độ xác suất này. Sau khi tính được công bội, ta có thể dễ dàng tìm bất kỳ P(x=xa) nào cần biết."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "The number of components that you would expect to test until you find the first defective component is the mean, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi><mo>=</mo><mn>50</mn></mrow></math></span> for this case of defective components. The formula for the mean of the geometric distribution for the random variable defined as number of failures before first success is <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi><mo>=</mo><mfrac><mn>1</mn><mi>p</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>0</mn><mo>.</mo><mn>02</mn></mrow></mfrac><mo>=</mo><mn>50</mn></mrow></math></span>",
+      "vi": "Số linh kiện bạn dự kiến sẽ kiểm tra cho đến khi tìm thấy linh kiện hỏng đầu tiên chính là trung bình, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi><mo>=</mo><mn>50</mn></mrow></math></span>, trong trường hợp linh kiện bị hỏng này. Công thức tính trung bình của phân phối hình học, với biến ngẫu nhiên được định nghĩa là số lần thất bại trước lần thành công đầu tiên, là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi><mo>=</mo><mfrac><mn>1</mn><mi>p</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>0</mn><mo>,</mo><mn>02</mn></mrow></mfrac><mo>=</mo><mn>50</mn></mrow></math></span>",
+      "enClean": "The number of components that you would expect to test until you find the first defective component is the mean, μ=50 for this case of defective components. The formula for the mean of the geometric distribution for the random variable defined as number of failures before first success is μ=(1)/(p)=(1)/(0.02)=50",
+      "viClean": "Số linh kiện bạn dự kiến sẽ kiểm tra cho đến khi tìm thấy linh kiện hỏng đầu tiên chính là trung bình, μ=50, trong trường hợp linh kiện bị hỏng này. Công thức tính trung bình của phân phối hình học, với biến ngẫu nhiên được định nghĩa là số lần thất bại trước lần thành công đầu tiên, là μ=(1)/(p)=(1)/(0,02)=50"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "See <a href=\"#element-340\" class=\"autogenerated-content\" aria-label=\"Go to Example 4.20\">Example 4.20</a> for an example where the geometric random variable is defined as number of trials until first success. The expected value of this formula for the geometric distribution will be different from this version of the distribution. Case II also has a variance, but this is changed from the Case I formula. This formula for the variance is:",
+      "vi": "Xem <a href=\"#element-340\" class=\"autogenerated-content\" aria-label=\"Go to Example 4.20\">Ví dụ 4.20</a> để xem ví dụ trong đó biến ngẫu nhiên hình học được định nghĩa là số phép thử cho đến lần thành công đầu tiên. Giá trị kỳ vọng theo công thức này của phân phối hình học sẽ khác với phiên bản phân phối này. Trường hợp II cũng có phương sai, nhưng công thức khác với công thức trong Trường hợp I. Công thức tính phương sai là:",
+      "enClean": "See Example 4.20 for an example where the geometric random variable is defined as number of trials until first success. The expected value of this formula for the geometric distribution will be different from this version of the distribution. Case II also has a variance, but this is changed from the Case I formula. This formula for the variance is:",
+      "viClean": "Xem Ví dụ 4.20 để xem ví dụ trong đó biến ngẫu nhiên hình học được định nghĩa là số phép thử cho đến lần thành công đầu tiên. Giá trị kỳ vọng theo công thức này của phân phối hình học sẽ khác với phiên bản phân phối này. Trường hợp II cũng có phương sai, nhưng công thức khác với công thức trong Trường hợp I. Công thức tính phương sai là:"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><msup><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>⁢</mo><mi>p</mi></mrow></mrow></math></span>",
+      "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mi>P</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mi>X</mi><mo>=</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mrow><msup><mrow><mo>(</mo><mrow><mn>1</mn><mo>-</mo><mi>p</mi></mrow><mo>)</mo></mrow><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>⁢</mo><mi>p</mi></mrow></mrow></math></span>",
+      "enClean": "P(X=x)=(1-p)x-1p",
+      "viClean": "P(X=x)=(1-p)x-1p"
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "for <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>x</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>1</mn></mrow></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>2</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>3</mn></mrow><mo>,</mo><mo>&nbsp;</mo><mrow><mo>.</mo><mo>.</mo><mo>.</mo><mo>.</mo></mrow></mrow></math></span>",
+      "vi": "Với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mi>x</mi><mo>⁢</mo><mo>&nbsp;</mo></mrow><mo>=</mo><mrow><mo>&nbsp;</mo><mo>⁢</mo><mn>1</mn></mrow></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>2</mn></mrow><mo>,</mo><mrow><mo>&nbsp;</mo><mn>3</mn></mrow><mo>,</mo><mo>&nbsp;</mo><mrow><mo>.</mo><mo>.</mo><mo>.</mo><mo>.</mo></mrow></mrow></math></span>",
+      "enClean": "for x = 1, 2, 3, ....",
+      "viClean": "Với x = 1, 2, 3, ...."
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "The formula for the variance is",
+      "vi": "Công thức tính phương sai là",
+      "enClean": "The formula for the variance is",
+      "viClean": "Công thức tính phương sai là"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "The standard deviation is",
+      "vi": "Độ lệch chuẩn là",
+      "enClean": "The standard deviation is",
+      "viClean": "Độ lệch chuẩn là"
+    },
+    {
+      "id": "element-340",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.20</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.20</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.20",
+      "viClean": "Ví dụ 4.20"
+    },
+    {
+      "id": "element-38",
+      "type": "paragraph",
+      "en": "Assume that the probability of a defective computer component is 0.02. Components are randomly selected. Find the probability that the first defect is caused by the seventh component tested. How many components do you expect to test until one is found to be defective?",
+      "vi": "Giả sử xác suất một linh kiện máy tính bị hỏng là 0,02. Các linh kiện được chọn ngẫu nhiên. Hãy tìm xác suất linh kiện thứ bảy được kiểm tra là linh kiện đầu tiên bị hỏng. Bạn dự kiến sẽ kiểm tra bao nhiêu linh kiện cho đến khi tìm thấy một linh kiện bị hỏng?",
+      "enClean": "Assume that the probability of a defective computer component is 0.02. Components are randomly selected. Find the probability that the first defect is caused by the seventh component tested. How many components do you expect to test until one is found to be defective?",
+      "viClean": "Giả sử xác suất một linh kiện máy tính bị hỏng là 0,02. Các linh kiện được chọn ngẫu nhiên. Hãy tìm xác suất linh kiện thứ bảy được kiểm tra là linh kiện đầu tiên bị hỏng. Bạn dự kiến sẽ kiểm tra bao nhiêu linh kiện cho đến khi tìm thấy một linh kiện bị hỏng?"
+    },
+    {
+      "id": "element-20",
+      "type": "paragraph",
+      "en": "Let <em data-effect=\"italics\">X</em> = the number of computer components tested until the first defect is found.",
+      "vi": "Gọi <em data-effect=\"italics\">X</em> là số linh kiện máy tính được kiểm tra cho đến khi tìm thấy linh kiện hỏng đầu tiên.",
+      "enClean": "Let X = the number of computer components tested until the first defect is found.",
+      "viClean": "Gọi X là số linh kiện máy tính được kiểm tra cho đến khi tìm thấy linh kiện hỏng đầu tiên."
+    },
+    {
+      "id": "element-857",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">X</em> takes on the values 1, 2, 3, ... where <em data-effect=\"italics\">p</em> = 0.02.",
+      "vi": "<em data-effect=\"italics\">X</em> nhận các giá trị 1, 2, 3, ... với <em data-effect=\"italics\">p</em> = 0,02.",
+      "enClean": "X takes on the values 1, 2, 3, ... where p = 0.02.",
+      "viClean": "X nhận các giá trị 1, 2, 3, ... với p = 0,02."
+    },
+    {
+      "id": "element-826",
+      "type": "paragraph",
+      "en": "Find <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7). <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7) = 0.0177.",
+      "vi": "Tìm <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7). <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7) = 0,0177.",
+      "enClean": "Find P(x = 7). P(x = 7) = 0.0177.",
+      "viClean": "Tìm P(x = 7). P(x = 7) = 0,0177."
+    },
+    {
+      "id": "fs-idm55152368",
+      "type": "callout",
+      "titleVi": "Sử dụng máy tính TI-83, 83+, 84, 84+",
+      "titleEn": "Using the TI-83, 83+, 84, 84+ Calculator",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm122297328-vn\" class=\"vn\">Để tìm xác suất <em data-effect=\"italics\">x</em> = 7,</p> <ul id=\"eip-179\"><li class=\"vn\">Nhập <code data-type=\"code\">2nd, DISTR</code></li> <li class=\"vn\">Cuộn xuống và chọn <code data-type=\"code\">geometpdf</code>(</li> <li class=\"vn\">Nhấn <code data-type=\"code\">ENTER</code></li> <li class=\"vn\">Nhập 0.02, 7); nhấn <code data-type=\"code\">ENTER</code> để xem kết quả: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7) = 0,0177</li> </ul></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm122297328\" class=\"eng\">To find the probability that <em data-effect=\"italics\">x</em> = 7,</p> <ul id=\"eip-179\"><li class=\"eng\">Enter <code data-type=\"code\">2<sup>nd</sup>, DISTR</code></li> <li class=\"eng\">Scroll down and select <code data-type=\"code\">geometpdf</code>(</li> <li class=\"eng\">Press <code data-type=\"code\">ENTER</code></li> <li class=\"eng\">Enter 0.02, 7); press <code data-type=\"code\">ENTER</code> to see the result: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7) = 0.0177</li> </ul></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"fs-idm122297328\" class=\"eng sub-en\">To find the probability that <em data-effect=\"italics\">x</em> = 7,</p><p id=\"fs-idm122297328-vn\" class=\"vn sub-vi\">Để tìm xác suất <em data-effect=\"italics\">x</em> = 7,</p> <ul id=\"eip-179\"><li class=\"eng sub-en\">Enter <code data-type=\"code\">2<sup>nd</sup>, DISTR</code></li><li class=\"vn sub-vi\">Nhập <code data-type=\"code\">2nd, DISTR</code></li> <li class=\"eng sub-en\">Scroll down and select <code data-type=\"code\">geometpdf</code>(</li><li class=\"vn sub-vi\">Cuộn xuống và chọn <code data-type=\"code\">geometpdf</code>(</li> <li class=\"eng sub-en\">Press <code data-type=\"code\">ENTER</code></li><li class=\"vn sub-vi\">Nhấn <code data-type=\"code\">ENTER</code></li> <li class=\"eng sub-en\">Enter 0.02, 7); press <code data-type=\"code\">ENTER</code> to see the result: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7) = 0.0177</li><li class=\"vn sub-vi\">Nhập 0.02, 7); nhấn <code data-type=\"code\">ENTER</code> để xem kết quả: <em data-effect=\"italics\">P</em>(<em data-effect=\"italics\">x</em> = 7) = 0,0177</li> </ul></div></section>",
+      "paragraphs": [
+        {
+          "en": "To find the probability that <em data-effect=\"italics\">x</em> = 7,",
+          "vi": "Để tìm xác suất <em data-effect=\"italics\">x</em> = 7,",
+          "enClean": "To find the probability that x = 7,",
+          "viClean": "Để tìm xác suất x = 7,"
+        }
+      ],
+      "items": [
+        {
+          "en": "Enter 2nd, DISTR",
+          "vi": "Nhập 2nd, DISTR"
+        },
+        {
+          "en": "Scroll down and select geometpdf(",
+          "vi": "Cuộn xuống và chọn geometpdf("
+        },
+        {
+          "en": "Press ENTER",
+          "vi": "Nhấn ENTER"
+        },
+        {
+          "en": "Enter 0.02, 7); press ENTER to see the result: P(x = 7) = 0.0177",
+          "vi": "Nhập 0.02, 7); nhấn ENTER để xem kết quả: P(x = 7) = 0,0177"
+        }
+      ]
+    },
+    {
+      "id": "fs-idm136610832",
+      "type": "paragraph",
+      "en": "To find the probability that <em data-effect=\"italics\">x</em> ≤ 7, follow the same instructions EXCEPT select E:geometcdf(as the distribution function.",
+      "vi": "Để tìm xác suất <em data-effect=\"italics\">x</em> ≤ 7, hãy làm theo các hướng dẫn tương tự, NGOẠI TRỪ chọn E:geometcdf(làm hàm phân phối.",
+      "enClean": "To find the probability that x ≤ 7, follow the same instructions EXCEPT select E:geometcdf(as the distribution function.",
+      "viClean": "Để tìm xác suất x ≤ 7, hãy làm theo các hướng dẫn tương tự, NGOẠI TRỪ chọn E:geometcdf(làm hàm phân phối."
+    },
+    {
+      "id": "element-833",
+      "type": "paragraph",
+      "en": "The probability that the seventh component is the first defect is 0.0177.",
+      "vi": "Xác suất linh kiện thứ bảy là linh kiện đầu tiên bị lỗi bằng 0,0177.",
+      "enClean": "The probability that the seventh component is the first defect is 0.0177.",
+      "viClean": "Xác suất linh kiện thứ bảy là linh kiện đầu tiên bị lỗi bằng 0,0177."
+    },
+    {
+      "id": "element-782",
+      "type": "paragraph",
+      "en": "The formula for the variance is <em data-effect=\"italics\">σ</em><sup>2</sup> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></mrow></math></span> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0.02</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0.02</mn></mrow></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></mrow></math></span> = 2,450",
+      "vi": "Công thức tính phương sai là <em data-effect=\"italics\">σ</em><sup>2</sup> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></mrow></math></span> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0,02</mn></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0,02</mn></mrow></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></mrow></math></span> = 2.450",
+      "enClean": "The formula for the variance is σ2 = ((1)/(p))((1)/(p)−1) = ((1)/(0.02))((1)/(0.02)−1) = 2,450",
+      "viClean": "Công thức tính phương sai là σ2 = ((1)/(p))((1)/(p)−1) = ((1)/(0,02))((1)/(0,02)−1) = 2.450"
+    },
+    {
+      "id": "element-443",
+      "type": "paragraph",
+      "en": "The standard deviation is <em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></msqrt></mrow></mrow></math></span> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0.</mn><mo>⁢</mo><mtext>02</mtext></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0.</mn><mo>⁢</mo><mtext>02</mtext></mrow></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></msqrt></mrow></mrow></math></span> = 49.5",
+      "vi": "Độ lệch chuẩn là <em data-effect=\"italics\">σ</em> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mi>p</mi></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></msqrt></mrow></mrow></math></span> = <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><msqrt><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0,</mn><mo>⁢</mo><mtext>02</mtext></mrow></mfrac></mrow><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mrow><mn>0,</mn><mo>⁢</mo><mtext>02</mtext></mrow></mfrac><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow></msqrt></mrow></mrow></math></span> = 49,5",
+      "enClean": "The standard deviation is σ = ((1)/(p))((1)/(p)−1) = ((1)/(0.02))((1)/(0.02)−1) = 49.5",
+      "viClean": "Độ lệch chuẩn là σ = ((1)/(p))((1)/(p)−1) = ((1)/(0,02))((1)/(0,02)−1) = 49,5"
+    },
+    {
+      "id": "fs-idm16727632",
+      "type": "callout",
+      "titleVi": "Thử làm 4.20",
+      "titleEn": "Try It 4.20",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm153734704\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm2610224\"><div class=\"os-problem-container\"> <p id=\"fs-idm122642640-vn\" class=\"vn\">Xác suất một thanh thép bị lỗi là 0,01. Các thanh thép được chọn ngẫu nhiên. Hãy tìm xác suất để lỗi đầu tiên xuất hiện ở thanh thép thứ chín. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án.</p> </div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm153734704\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm2610224\"><div class=\"os-problem-container\"> <p id=\"fs-idm122642640\" class=\"eng\">The probability of a defective steel rod is 0.01. Steel rods are selected at random. Find the probability that the first defect occurs on the ninth steel rod. Use the TI-83+ or TI-84 calculator to find the answer.</p> </div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"fs-idm153734704\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm2610224\"><div class=\"os-problem-container\"> <p id=\"fs-idm122642640\" class=\"eng sub-en\">The probability of a defective steel rod is 0.01. Steel rods are selected at random. Find the probability that the first defect occurs on the ninth steel rod. Use the TI-83+ or TI-84 calculator to find the answer.</p><p id=\"fs-idm122642640-vn\" class=\"vn sub-vi\">Xác suất một thanh thép bị lỗi là 0,01. Các thanh thép được chọn ngẫu nhiên. Hãy tìm xác suất để lỗi đầu tiên xuất hiện ở thanh thép thứ chín. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án.</p> </div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "The probability of a defective steel rod is 0.01. Steel rods are selected at random. Find the probability that the first defect occurs on the ninth steel rod. Use the TI-83+ or TI-84 calculator to find the answer.",
+          "vi": "Xác suất một thanh thép bị lỗi là 0,01. Các thanh thép được chọn ngẫu nhiên. Hãy tìm xác suất để lỗi đầu tiên xuất hiện ở thanh thép thứ chín. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án.",
+          "enClean": "The probability of a defective steel rod is 0.01. Steel rods are selected at random. Find the probability that the first defect occurs on the ninth steel rod. Use the TI-83+ or TI-84 calculator to find the answer.",
+          "viClean": "Xác suất một thanh thép bị lỗi là 0,01. Các thanh thép được chọn ngẫu nhiên. Hãy tìm xác suất để lỗi đầu tiên xuất hiện ở thanh thép thứ chín. Dùng máy tính TI-83+ hoặc TI-84 để tìm đáp án."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">4.21</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">4.21</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 4.21",
+      "viClean": "Ví dụ 4.21"
+    },
+    {
+      "id": "fs-idm65243344",
+      "type": "paragraph",
+      "en": "The lifetime risk of developing cancer is about one in 67 (1.5%). Let <em data-effect=\"italics\">X</em> = the number of people you ask until one says they have cancer. Then <em data-effect=\"italics\">X</em> is a discrete random variable with a geometric distribution: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>X</mi><mo>~</mo><mrow><mi>G</mi><mo>⁡</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>67</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>X</mi><mo>~</mo><mrow><mi>G</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>.</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></math></span>",
+      "vi": "Nguy cơ mắc ung thư trong suốt cuộc đời là khoảng một trên 67 (1,5%). Gọi <em data-effect=\"italics\">X</em> là số người bạn hỏi cho đến khi có một người nói rằng họ mắc ung thư. Khi đó, <em data-effect=\"italics\">X</em> là một biến ngẫu nhiên rời rạc có phân phối hình học: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>X</mi><mo>~</mo><mrow><mi>G</mi><mo>⁡</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>67</mn></mfrac><mo>)</mo></mrow></mrow></mrow></math></span> hoặc <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>X</mi><mo>~</mo><mrow><mi>G</mi><mo>⁡</mo><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mn>015</mn></mrow><mo>)</mo></mrow></mrow></mrow></math></span>",
+      "enClean": "The lifetime risk of developing cancer is about one in 67 (1.5%). Let X = the number of people you ask until one says they have cancer. Then X is a discrete random variable with a geometric distribution: X~G((1)/(67)) or X~G(0.015)",
+      "viClean": "Nguy cơ mắc ung thư trong suốt cuộc đời là khoảng một trên 67 (1,5%). Gọi X là số người bạn hỏi cho đến khi có một người nói rằng họ mắc ung thư. Khi đó, X là một biến ngẫu nhiên rời rạc có phân phối hình học: X~G((1)/(67)) hoặc X~G(0,015)"
+    },
+    {
+      "id": "fs-idm65243344-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "What is the probability of that you ask ten people before one says they have cancer?",
+          "vi": "Xác suất để bạn hỏi 10 người trước khi có một người nói rằng họ mắc ung thư là bao nhiêu?"
+        },
+        {
+          "en": "What is the probability that you must ask 20 people?",
+          "vi": "Xác suất bạn phải hỏi 20 người là bao nhiêu?"
+        },
+        {
+          "en": "Find the (i) mean and (ii) standard deviation of X.",
+          "vi": "Hãy tìm (i) trung bình và (ii) độ lệch chuẩn của X."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm45764336",
+      "type": "callout",
+      "titleVi": "Thử làm 4.21",
+      "titleEn": "Try It 4.21",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-271\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm130962416\"><div class=\"os-problem-container\"> <p id=\"fs-idm153911248-vn\" class=\"vn\">Tỷ lệ biết chữ của một quốc gia đo tỷ lệ người từ 15 tuổi trở lên biết đọc và viết. Tỷ lệ biết chữ của phụ nữ ở Afghanistan là 12%. Gọi <em data-effect=\"italics\">X</em> là số phụ nữ Afghanistan được hỏi cho đến khi có một người cho biết mình biết chữ.</p> <ol id=\"fs-idm111769216\" type=\"a\"> <li class=\"vn\">Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?</li> <li class=\"vn\">Xác suất bạn hỏi năm phụ nữ trước khi có một người cho biết mình biết chữ là bao nhiêu?</li> <li class=\"vn\">Xác suất bạn phải hỏi mười phụ nữ là bao nhiêu?</li> <li class=\"vn\">Tìm (i) trung bình và (ii) độ lệch chuẩn của <em data-effect=\"italics\">X</em>.</li> </ol></div></div> </section></div></div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-271\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm130962416\"><div class=\"os-problem-container\"> <p id=\"fs-idm153911248\" class=\"eng\">The literacy rate for a nation measures the proportion of people age 15 and over who can read and write. The literacy rate for women in Afghanistan is 12%. Let <em data-effect=\"italics\">X</em> = the number of Afghani women you ask until one says that she is literate.</p> <ol id=\"fs-idm111769216\" type=\"a\"> <li class=\"eng\">What is the probability distribution of <em data-effect=\"italics\">X</em>?</li> <li class=\"eng\">What is the probability that you ask five women before one says she is literate?</li> <li class=\"eng\">What is the probability that you must ask ten women?</li> <li class=\"eng\">Find the (i) mean and (ii) standard deviation of <em data-effect=\"italics\">X</em>.</li> </ol></div></div> </section></div></div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" id=\"eip-271\" class=\"unnumbered\"><header></header><section><div data-type=\"problem\" id=\"fs-idm130962416\"><div class=\"os-problem-container\"> <p id=\"fs-idm153911248\" class=\"eng sub-en\">The literacy rate for a nation measures the proportion of people age 15 and over who can read and write. The literacy rate for women in Afghanistan is 12%. Let <em data-effect=\"italics\">X</em> = the number of Afghani women you ask until one says that she is literate.</p><p id=\"fs-idm153911248-vn\" class=\"vn sub-vi\">Tỷ lệ biết chữ của một quốc gia đo tỷ lệ người từ 15 tuổi trở lên biết đọc và viết. Tỷ lệ biết chữ của phụ nữ ở Afghanistan là 12%. Gọi <em data-effect=\"italics\">X</em> là số phụ nữ Afghanistan được hỏi cho đến khi có một người cho biết mình biết chữ.</p> <ol id=\"fs-idm111769216\" type=\"a\"> <li class=\"eng sub-en\">What is the probability distribution of <em data-effect=\"italics\">X</em>?</li><li class=\"vn sub-vi\">Phân phối xác suất của <em data-effect=\"italics\">X</em> là gì?</li> <li class=\"eng sub-en\">What is the probability that you ask five women before one says she is literate?</li><li class=\"vn sub-vi\">Xác suất bạn hỏi năm phụ nữ trước khi có một người cho biết mình biết chữ là bao nhiêu?</li> <li class=\"eng sub-en\">What is the probability that you must ask ten women?</li><li class=\"vn sub-vi\">Xác suất bạn phải hỏi mười phụ nữ là bao nhiêu?</li> <li class=\"eng sub-en\">Find the (i) mean and (ii) standard deviation of <em data-effect=\"italics\">X</em>.</li><li class=\"vn sub-vi\">Tìm (i) trung bình và (ii) độ lệch chuẩn của <em data-effect=\"italics\">X</em>.</li> </ol></div></div> </section></div></div></section>",
+      "paragraphs": [
+        {
+          "en": "The literacy rate for a nation measures the proportion of people age 15 and over who can read and write. The literacy rate for women in Afghanistan is 12%. Let <em data-effect=\"italics\">X</em> = the number of Afghani women you ask until one says that she is literate.",
+          "vi": "Tỷ lệ biết chữ của một quốc gia đo tỷ lệ người từ 15 tuổi trở lên biết đọc và viết. Tỷ lệ biết chữ của phụ nữ ở Afghanistan là 12%. Gọi <em data-effect=\"italics\">X</em> là số phụ nữ Afghanistan được hỏi cho đến khi có một người cho biết mình biết chữ.",
+          "enClean": "The literacy rate for a nation measures the proportion of people age 15 and over who can read and write. The literacy rate for women in Afghanistan is 12%. Let X = the number of Afghani women you ask until one says that she is literate.",
+          "viClean": "Tỷ lệ biết chữ của một quốc gia đo tỷ lệ người từ 15 tuổi trở lên biết đọc và viết. Tỷ lệ biết chữ của phụ nữ ở Afghanistan là 12%. Gọi X là số phụ nữ Afghanistan được hỏi cho đến khi có một người cho biết mình biết chữ."
+        }
+      ],
+      "items": [
+        {
+          "en": "What is the probability distribution of X?",
+          "vi": "Phân phối xác suất của X là gì?"
+        },
+        {
+          "en": "What is the probability that you ask five women before one says she is literate?",
+          "vi": "Xác suất bạn hỏi năm phụ nữ trước khi có một người cho biết mình biết chữ là bao nhiêu?"
+        },
+        {
+          "en": "What is the probability that you must ask ten women?",
+          "vi": "Xác suất bạn phải hỏi mười phụ nữ là bao nhiêu?"
+        },
+        {
+          "en": "Find the (i) mean and (ii) standard deviation of X.",
+          "vi": "Tìm (i) trung bình và (ii) độ lệch chuẩn của X."
+        }
+      ]
+    }
+  ]
+}

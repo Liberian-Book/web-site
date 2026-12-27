@@ -1,0 +1,186 @@
+{
+  "slug": "12-7-regression-distance-from-school",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-12",
+  "titleVi": "12.7 Hồi quy: Khoảng cách từ nhà đến trường",
+  "totalBlocks": 15,
+  "blocks": [
+    {
+      "id": "page_228dbaeb-ea64-44a9-9810-3d549958b844_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">12.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Regression (Distance from School)</span>",
+      "vi": "12.7 Hồi quy: Khoảng cách từ nhà đến trường",
+      "enClean": "12.7 Regression (Distance from School)",
+      "viClean": "12.7 Hồi quy: Khoảng cách từ nhà đến trường"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Regression (Distance from School)</span>",
+      "vi": "<span class=\"os-subtitle-label\">Hồi quy (khoảng cách từ nhà đến trường)</span>",
+      "enClean": "Regression (Distance from School)",
+      "viClean": "Hồi quy (khoảng cách từ nhà đến trường)"
+    },
+    {
+      "id": "fs-idp105700624",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "fs-idp69476432",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcomes",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcomes",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\">Sinh viên sẽ tính và lập đường phù hợp nhất giữa hai biến số.</li> <li class=\"vn\">Sinh viên sẽ đánh giá mối quan hệ giữa hai biến số để xác định liệu mối quan hệ đó có ý nghĩa thống kê hay không.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\">The student will calculate and construct the line of best fit between two variables.</li> <li class=\"eng\">The student will evaluate the relationship between two variables to determine if that relationship is significant. </li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\">The student will calculate and construct the line of best fit between two variables.</li><li class=\"vn sub-vi\">Sinh viên sẽ tính và lập đường phù hợp nhất giữa hai biến số.</li> <li class=\"eng sub-en\">The student will evaluate the relationship between two variables to determine if that relationship is significant. </li><li class=\"vn sub-vi\">Sinh viên sẽ đánh giá mối quan hệ giữa hai biến số để xác định liệu mối quan hệ đó có ý nghĩa thống kê hay không.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will calculate and construct the line of best fit between two variables.",
+          "vi": "Sinh viên sẽ tính và lập đường phù hợp nhất giữa hai biến số."
+        },
+        {
+          "en": "The student will evaluate the relationship between two variables to determine if that relationship is significant.",
+          "vi": "Sinh viên sẽ đánh giá mối quan hệ giữa hai biến số để xác định liệu mối quan hệ đó có ý nghĩa thống kê hay không."
+        }
+      ]
+    },
+    {
+      "id": "element-7",
+      "type": "paragraph",
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "element-7-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">Use eight members of your class for the sample. Collect bivariate data (distance an individual lives\nfrom school, the cost of supplies for the current term).\n</span>",
+      "vi": "Chọn tám thành viên trong lớp của bạn làm mẫu. Thu thập dữ liệu hai biến (khoảng cách từ nơi ở của một người đến trường, chi phí đồ dùng cho học kỳ hiện tại).",
+      "enClean": "Use eight members of your class for the sample. Collect bivariate data (distance an individual lives from school, the cost of supplies for the current term).",
+      "viClean": "Chọn tám thành viên trong lớp của bạn làm mẫu. Thu thập dữ liệu hai biến (khoảng cách từ nơi ở của một người đến trường, chi phí đồ dùng cho học kỳ hiện tại)."
+    },
+    {
+      "id": "fs-idp17639616",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-idp17639616\" class=\"reader-content-list\"> <li><span class=\"vn\">Hoàn thành bảng.</span><div class=\"os-table\" id=\"fs-idp6640\"><table data-id=\"fs-idp6640\" data-summary=\"Blank table with distance from school in the first column and cost of supplies this term in the second column. 16 empty cells\"><thead> <tr> <th scope=\"col\" class=\"vn\">Khoảng cách từ trường học</th> <th scope=\"col\" class=\"vn\">Chi phí đồ dùng trong học kỳ này</th> </tr> </thead><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li class=\"vn\">Biến số nào nên là biến số phụ thuộc và biến số nào nên là biến số độc lập? Tại sao?</li> <li><span class=\"vn\">Vẽ đồ thị “khoảng cách” theo “chi phí”. Biểu diễn các điểm trên đồ thị. Ghi nhãn cả hai trục bằng từ ngữ. Chọn thang đo cho cả hai trục.</span><div class=\"os-figure\" id=\"id6749459\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6749459\"><span data-type=\"media\" id=\"id6749463\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-7-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.23</span></figcaption></figure></div></li> </ol>",
+      "listHtmlEn": "<ol id=\"fs-idp17639616\" class=\"reader-content-list\"> <li><span class=\"eng\">Complete the table. </span><div class=\"os-table\" id=\"fs-idp6640\"><table data-id=\"fs-idp6640\" data-summary=\"Blank table with distance from school in the first column and cost of supplies this term in the second column. 16 empty cells\"><thead> <tr> <th scope=\"col\" class=\"eng\">Distance from school</th> <th scope=\"col\" class=\"eng\">Cost of supplies this term</th> </tr> </thead><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div></li> <li class=\"eng\">Which variable should be the dependent variable and which should be the independent variable? Why?</li> <li><span class=\"eng\">Graph “distance” vs. “cost.” Plot the points on the graph. Label both axes with words. Scale both axes.</span><div class=\"os-figure\" id=\"id6749459\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6749459\"><span data-type=\"media\" id=\"id6749463\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-7-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.23</span> </figcaption></figure></div></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"fs-idp17639616\" class=\"reader-content-list\"> <li><span class=\"eng sub-en\">Complete the table. </span><span class=\"vn sub-vi\">Hoàn thành bảng.</span><div class=\"os-table\" id=\"fs-idp6640\"><table data-id=\"fs-idp6640\" data-summary=\"Blank table with distance from school in the first column and cost of supplies this term in the second column. 16 empty cells\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Distance from school</th><th scope=\"col\" class=\"vn visible\">Khoảng cách từ trường học</th> <th scope=\"col\" class=\"eng hidden\">Cost of supplies this term</th><th scope=\"col\" class=\"vn visible\">Chi phí đồ dùng trong học kỳ này</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">12.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">12.10</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div></li> <li class=\"eng sub-en\">Which variable should be the dependent variable and which should be the independent variable? Why?</li><li class=\"vn sub-vi\">Biến số nào nên là biến số phụ thuộc và biến số nào nên là biến số độc lập? Tại sao?</li> <li><span class=\"eng sub-en\">Graph “distance” vs. “cost.” Plot the points on the graph. Label both axes with words. Scale both axes.</span><span class=\"vn sub-vi\">Vẽ đồ thị “khoảng cách” theo “chi phí”. Biểu diễn các điểm trên đồ thị. Ghi nhãn cả hai trục bằng từ ngữ. Chọn thang đo cho cả hai trục.</span><div class=\"os-figure\" id=\"id6749459\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6749459\"><span data-type=\"media\" id=\"id6749463\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-7-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.23</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.23</span></figcaption></figure></div></li> </ol>",
+      "items": [
+        {
+          "en": "Complete the table.",
+          "vi": "Hoàn thành bảng."
+        },
+        {
+          "en": "Which variable should be the dependent variable and which should be the independent variable? Why?",
+          "vi": "Biến số nào nên là biến số phụ thuộc và biến số nào nên là biến số độc lập? Tại sao?"
+        },
+        {
+          "en": "Graph “distance” vs. “cost.” Plot the points on the graph. Label both axes with words. Scale both axes.",
+          "vi": "Vẽ đồ thị “khoảng cách” theo “chi phí”. Biểu diễn các điểm trên đồ thị. Ghi nhãn cả hai trục bằng từ ngữ. Chọn thang đo cho cả hai trục."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm26666928",
+      "type": "paragraph",
+      "en": "Analyze the Data",
+      "vi": "Phân tích dữ liệu",
+      "enClean": "Analyze the Data",
+      "viClean": "Phân tích dữ liệu"
+    },
+    {
+      "id": "fs-idm26666928-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">Enter your data into your calculator or computer. Write the linear equation, rounding to four decimal places.</span>",
+      "vi": "Nhập dữ liệu của bạn vào máy tính cầm tay hoặc máy tính. Viết phương trình tuyến tính, làm tròn đến bốn chữ số thập phân.",
+      "enClean": "Enter your data into your calculator or computer. Write the linear equation, rounding to four decimal places.",
+      "viClean": "Nhập dữ liệu của bạn vào máy tính cầm tay hoặc máy tính. Viết phương trình tuyến tính, làm tròn đến bốn chữ số thập phân."
+    },
+    {
+      "id": "fs-idm15728672",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-idm15728672\" type=\"1\" class=\"reader-content-list\"> <li><span class=\"vn\">Tính các giá trị sau:</span><ol id=\"fs-idp38070176\" type=\"a\"><li class=\"vn\"><em data-effect=\"italics\">A</em> = ______</li> <li class=\"vn\"><em data-effect=\"italics\">b</em> = ______</li> <li class=\"vn\">Hệ số tương quan = ______</li> <li class=\"vn\"><em data-effect=\"italics\">n</em> = ______</li> <li class=\"vn\">Phương trình: <em data-effect=\"italics\">ŷ</em> = ______</li> <li class=\"vn\">Hệ số tương quan có ý nghĩa thống kê không? Vì sao có hoặc vì sao không? (Trả lời bằng một đến ba câu hoàn chỉnh.)</li> </ol></li> <li><span class=\"vn\">Hãy đưa ra câu trả lời cho các tình huống sau:</span><ol id=\"fs-idm25916576\" type=\"a\"> <li class=\"vn\">Dự đoán tổng chi phí học liệu trong học kỳ này của một người sống cách khuôn viên trường tám dặm:</li> <li class=\"vn\">Dự đoán tổng chi phí học liệu trong học kỳ này của một người sống cách khuôn viên trường 80 dặm:</li> </ol></li> <li><span class=\"vn\">Dùng máy tính cầm tay hoặc máy tính để lấy đồ thị. Phác họa đường hồi quy.</span><div class=\"os-figure\" id=\"id6749694\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6749694\"><span data-type=\"media\" id=\"id6749698\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-7-2.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.24</span></figcaption></figure></div></li> </ol>",
+      "listHtmlEn": "<ol id=\"fs-idm15728672\" type=\"1\" class=\"reader-content-list\"> <li><span class=\"eng\">Calculate the following: </span><ol id=\"fs-idp38070176\" type=\"a\"><li class=\"eng\"><em data-effect=\"italics\">a</em> = ______</li> <li class=\"eng\"><em data-effect=\"italics\">b</em> = ______</li> <li class=\"eng\">correlation = ______</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = ______</li> <li class=\"eng\">equation: <em data-effect=\"italics\">ŷ</em> = ______</li> <li class=\"eng\">Is the correlation significant? Why or why not? (Answer in one to three complete sentences.)</li> </ol></li> <li><span class=\"eng\">Supply an answer for the following senarios: </span><ol id=\"fs-idm25916576\" type=\"a\"> <li class=\"eng\">For a person who lives eight miles from campus, predict the total cost of supplies this term:</li> <li class=\"eng\">For a person who lives eighty miles from campus, predict the total cost of supplies this term:</li> </ol></li> <li><span class=\"eng\">Obtain the graph on your calculator or computer. Sketch the regression line. </span><div class=\"os-figure\" id=\"id6749694\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6749694\"><span data-type=\"media\" id=\"id6749698\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-7-2.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.24</span> </figcaption></figure></div></li> </ol>",
+      "listHtmlBilingual": "<ol id=\"fs-idm15728672\" type=\"1\" class=\"reader-content-list\"> <li><span class=\"eng sub-en\">Calculate the following: </span><span class=\"vn sub-vi\">Tính các giá trị sau:</span><ol id=\"fs-idp38070176\" type=\"a\"><li class=\"eng sub-en\"><em data-effect=\"italics\">a</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">A</em> = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">b</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">b</em> = ______</li> <li class=\"eng sub-en\">correlation = ______</li><li class=\"vn sub-vi\">Hệ số tương quan = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">n</em> = ______</li> <li class=\"eng sub-en\">equation: <em data-effect=\"italics\">ŷ</em> = ______</li><li class=\"vn sub-vi\">Phương trình: <em data-effect=\"italics\">ŷ</em> = ______</li> <li class=\"eng sub-en\">Is the correlation significant? Why or why not? (Answer in one to three complete sentences.)</li><li class=\"vn sub-vi\">Hệ số tương quan có ý nghĩa thống kê không? Vì sao có hoặc vì sao không? (Trả lời bằng một đến ba câu hoàn chỉnh.)</li> </ol></li> <li><span class=\"eng sub-en\">Supply an answer for the following senarios: </span><span class=\"vn sub-vi\">Hãy đưa ra câu trả lời cho các tình huống sau:</span><ol id=\"fs-idm25916576\" type=\"a\"> <li class=\"eng sub-en\">For a person who lives eight miles from campus, predict the total cost of supplies this term:</li><li class=\"vn sub-vi\">Dự đoán tổng chi phí học liệu trong học kỳ này của một người sống cách khuôn viên trường tám dặm:</li> <li class=\"eng sub-en\">For a person who lives eighty miles from campus, predict the total cost of supplies this term:</li><li class=\"vn sub-vi\">Dự đoán tổng chi phí học liệu trong học kỳ này của một người sống cách khuôn viên trường 80 dặm:</li> </ol></li> <li><span class=\"eng sub-en\">Obtain the graph on your calculator or computer. Sketch the regression line. </span><span class=\"vn sub-vi\">Dùng máy tính cầm tay hoặc máy tính để lấy đồ thị. Phác họa đường hồi quy.</span><div class=\"os-figure\" id=\"id6749694\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id6749694\"><span data-type=\"media\" id=\"id6749698\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-12-7-2.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"1252\" height=\"627\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">12.24</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">12.24</span></figcaption></figure></div></li> </ol>",
+      "items": [
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các giá trị sau:"
+        },
+        {
+          "en": "Supply an answer for the following senarios:",
+          "vi": "Hãy đưa ra câu trả lời cho các tình huống sau:"
+        },
+        {
+          "en": "Obtain the graph on your calculator or computer. Sketch the regression line.",
+          "vi": "Dùng máy tính cầm tay hoặc máy tính để lấy đồ thị. Phác họa đường hồi quy."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li><span class=\"vn\">Trả lời mỗi câu hỏi bằng các câu hoàn chỉnh.</span><ol id=\"fs-idp21518976\" type=\"a\"> <li class=\"vn\">Đường thẳng có vẻ phù hợp với dữ liệu không? Vì sao?</li> <li class=\"vn\">Hệ số tương quan cho biết điều gì về mối liên hệ giữa khoảng cách và chi phí?</li> </ol></li> <li class=\"vn\">Có giá trị ngoại lai nào không? Nếu có, điểm nào là giá trị ngoại lai?</li> <li class=\"vn\">Nếu có giá trị ngoại lai, có nên loại bỏ điểm đó không? Vì sao có hoặc vì sao không?</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li><span class=\"eng\">Answer each question in complete sentences. </span><ol id=\"fs-idp21518976\" type=\"a\"> <li class=\"eng\">Does the line seem to fit the data? Why?</li> <li class=\"eng\">What does the correlation imply about the relationship between the distance and the cost?</li> </ol></li> <li class=\"eng\">Are there any outliers? If so, which point is an outlier? </li> <li class=\"eng\">Should the outlier, if it exists, be removed? Why or why not?</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li><span class=\"eng sub-en\">Answer each question in complete sentences. </span><span class=\"vn sub-vi\">Trả lời mỗi câu hỏi bằng các câu hoàn chỉnh.</span><ol id=\"fs-idp21518976\" type=\"a\"> <li class=\"eng sub-en\">Does the line seem to fit the data? Why?</li><li class=\"vn sub-vi\">Đường thẳng có vẻ phù hợp với dữ liệu không? Vì sao?</li> <li class=\"eng sub-en\">What does the correlation imply about the relationship between the distance and the cost?</li><li class=\"vn sub-vi\">Hệ số tương quan cho biết điều gì về mối liên hệ giữa khoảng cách và chi phí?</li> </ol></li> <li class=\"eng sub-en\">Are there any outliers? If so, which point is an outlier? </li><li class=\"vn sub-vi\">Có giá trị ngoại lai nào không? Nếu có, điểm nào là giá trị ngoại lai?</li> <li class=\"eng sub-en\">Should the outlier, if it exists, be removed? Why or why not?</li><li class=\"vn sub-vi\">Nếu có giá trị ngoại lai, có nên loại bỏ điểm đó không? Vì sao có hoặc vì sao không?</li> </ol>",
+      "items": [
+        {
+          "en": "Answer each question in complete sentences.",
+          "vi": "Trả lời mỗi câu hỏi bằng các câu hoàn chỉnh."
+        },
+        {
+          "en": "Are there any outliers? If so, which point is an outlier?",
+          "vi": "Có giá trị ngoại lai nào không? Nếu có, điểm nào là giá trị ngoại lai?"
+        },
+        {
+          "en": "Should the outlier, if it exists, be removed? Why or why not?",
+          "vi": "Nếu có giá trị ngoại lai, có nên loại bỏ điểm đó không? Vì sao có hoặc vì sao không?"
+        }
+      ]
+    }
+  ]
+}

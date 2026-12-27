@@ -1,0 +1,709 @@
+{
+  "slug": "7-4-applications-of-tvm-in-finance",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-7",
+  "titleVi": "7.4 Ứng dụng giá trị thời gian của tiền trong tài chính",
+  "totalBlocks": 83,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">7.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Applications of TVM in Finance</span>",
+      "vi": "<span class=\"os-number\">7.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Ứng dụng giá trị thời gian của tiền trong tài chính</span>",
+      "enClean": "7.4 Applications of TVM in Finance",
+      "viClean": "7.4 Ứng dụng giá trị thời gian của tiền trong tài chính"
+    },
+    {
+      "id": "page_d4931017-9c43-4315-ad09-13566f8567f9_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">7.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Applications of TVM in Finance</span>",
+      "vi": "<span class=\"os-number\">7.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Ứng dụng giá trị thời gian của tiền trong tài chính</span>",
+      "enClean": "7.4 Applications of TVM in Finance",
+      "viClean": "7.4 Ứng dụng giá trị thời gian của tiền trong tài chính"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Explain how the time value of money can impact your personal financial goals.",
+          "vi": "Giải thích cách giá trị thời gian của tiền có thể ảnh hưởng đến các mục tiêu tài chính cá nhân của bạn."
+        },
+        {
+          "en": "Explain how the time value of money is related to inflation.",
+          "vi": "Giải thích mối liên hệ giữa giá trị thời gian của tiền và lạm phát."
+        },
+        {
+          "en": "Explain how the time value of money is related to financial risk.",
+          "vi": "Giải thích mối liên hệ giữa giá trị thời gian của tiền và rủi ro tài chính."
+        },
+        {
+          "en": "Explain how compounding period frequency affects the time value of money.",
+          "vi": "Giải thích tần suất kỳ ghép lãi ảnh hưởng như thế nào đến giá trị thời gian của tiền."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Single-Period Scenario",
+      "vi": "Tình huống một kỳ",
+      "enClean": "Single-Period Scenario",
+      "viClean": "Tình huống một kỳ"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Let’s say you want to buy a new car next year, and the one you have your eye on should be selling for $20,000 a year from now. How much will you need to put away today at 5% interest to have $20,000 a year from now? Essentially, you are trying to determine how much $20,000 one year from now is worth today at 5% interest over the year. To find a present value, we reverse the growth concept and lower or <em data-effect=\"italics\">discount</em> the future value back to the current period.",
+      "vi": "Giả sử bạn muốn mua một chiếc ô tô mới vào năm tới, và chiếc xe bạn đang để ý dự kiến sẽ có giá 20.000 USD vào thời điểm đó. Với lãi suất 5%, hôm nay bạn cần dành ra bao nhiêu tiền để có 20.000 USD sau một năm? Về cơ bản, bạn đang xác định giá trị hiện tại của 20.000 USD nhận được sau một năm, với lãi suất 5% trong suốt năm đó. Để tìm giá trị hiện tại, ta đảo ngược khái niệm tăng trưởng và giảm, hay <em data-effect=\"italics\">chiết khấu</em>, giá trị tương lai về kỳ hiện tại.",
+      "enClean": "Let’s say you want to buy a new car next year, and the one you have your eye on should be selling for $20,000 a year from now. How much will you need to put away today at 5% interest to have $20,000 a year from now? Essentially, you are trying to determine how much $20,000 one year from now is worth today at 5% interest over the year. To find a present value, we reverse the growth concept and lower or discount the future value back to the current period.",
+      "viClean": "Giả sử bạn muốn mua một chiếc ô tô mới vào năm tới, và chiếc xe bạn đang để ý dự kiến sẽ có giá 20.000 USD vào thời điểm đó. Với lãi suất 5%, hôm nay bạn cần dành ra bao nhiêu tiền để có 20.000 USD sau một năm? Về cơ bản, bạn đang xác định giá trị hiện tại của 20.000 USD nhận được sau một năm, với lãi suất 5% trong suốt năm đó. Để tìm giá trị hiện tại, ta đảo ngược khái niệm tăng trưởng và giảm, hay chiết khấu, giá trị tương lai về kỳ hiện tại."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The interest rate that we use to determine the present value of a future cash flow is referred to as the <span data-type=\"term\" id=\"term-00001\" group-by=\"d\">discount rate</span> because it is bringing the money back in time in terms of its value. The discount rate refers to the annual rate of reduction on a future value and is the inverse of the growth rate. Once we know this discount rate, we can solve for the present value (PV), the value today of tomorrow’s cash flow. By changing the FV equation, we can turn",
+      "vi": "Lãi suất được dùng để xác định giá trị hiện tại của một dòng tiền tương lai được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"d\">lãi suất chiết khấu</span>, vì lãi suất này quy đổi giá trị của khoản tiền trong tương lai về hiện tại. Lãi suất chiết khấu là tỷ lệ giảm hằng năm của giá trị tương lai và là nghịch đảo của tốc độ tăng trưởng. Khi đã biết lãi suất chiết khấu này, ta có thể tính giá trị hiện tại (PV), tức giá trị hôm nay của dòng tiền ngày mai. Bằng cách biến đổi phương trình FV, ta có thể chuyển",
+      "enClean": "The interest rate that we use to determine the present value of a future cash flow is referred to as the discount rate because it is bringing the money back in time in terms of its value. The discount rate refers to the annual rate of reduction on a future value and is the inverse of the growth rate. Once we know this discount rate, we can solve for the present value (PV), the value today of tomorrow’s cash flow. By changing the FV equation, we can turn",
+      "viClean": "Lãi suất được dùng để xác định giá trị hiện tại của một dòng tiền tương lai được gọi là lãi suất chiết khấu, vì lãi suất này quy đổi giá trị của khoản tiền trong tương lai về hiện tại. Lãi suất chiết khấu là tỷ lệ giảm hằng năm của giá trị tương lai và là nghịch đảo của tốc độ tăng trưởng. Khi đã biết lãi suất chiết khấu này, ta có thể tính giá trị hiện tại (PV), tức giá trị hôm nay của dòng tiền ngày mai. Bằng cách biến đổi phương trình FV, ta có thể chuyển"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>FV</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>PV</mi><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo>)</mo></mrow><mi>n</mi></msup></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.31)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>FV</mtext><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mtext>PV</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo>)</mo></mrow><mi>n</mi></msup></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.31)</div></div>",
+      "enClean": "FV = PV × ((1 + r))^n",
+      "viClean": "FV = PV × ((1 + r))^n"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "into",
+      "vi": "thành",
+      "enClean": "into",
+      "viClean": "thành"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>PV</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>FV</mi><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mfrac><mn>1</mn><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo>)</mo></mrow><mi>n</mi></msup></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.32)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>PV</mtext><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mtext>FV</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mfrac><mn>1</mn><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo>)</mo></mrow><mi>n</mi></msup></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.32)</div></div>",
+      "enClean": "PV = FV × 1/(((1 + r))^n)",
+      "viClean": "PV = FV × 1/(((1 + r))^n)"
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "which is the present value equation. The fraction shown above is referred to as the present value interest factor (PVIF). The PVIF is simply the reciprocal of the FVIF, which makes sense because these factors are doing exactly opposite things. Therefore, the amount you need to deposit today to earn $20,000 in one year <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>(</mo><mi>n</mi><mo>=</mo><mn>1</mn><mo>)</mo></mrow></math></span> at 5% interest is",
+      "vi": "đây là phương trình giá trị hiện tại. Phân số ở trên được gọi là hệ số lãi suất giá trị hiện tại (PVIF). PVIF đơn giản là nghịch đảo của FVIF, điều này hợp lý vì hai hệ số này thực hiện những tác động hoàn toàn trái ngược nhau. Do đó, số tiền bạn cần gửi hôm nay để nhận được 20.000 USD sau một năm <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>(</mo><mi>n</mi><mo>=</mo><mn>1</mn><mo>)</mo></mrow></math></span> với lãi suất 5% là",
+      "enClean": "which is the present value equation. The fraction shown above is referred to as the present value interest factor (PVIF). The PVIF is simply the reciprocal of the FVIF, which makes sense because these factors are doing exactly opposite things. Therefore, the amount you need to deposit today to earn $20,000 in one year (n=1) at 5% interest is",
+      "viClean": "đây là phương trình giá trị hiện tại. Phân số ở trên được gọi là hệ số lãi suất giá trị hiện tại (PVIF). PVIF đơn giản là nghịch đảo của FVIF, điều này hợp lý vì hai hệ số này thực hiện những tác động hoàn toàn trái ngược nhau. Do đó, số tiền bạn cần gửi hôm nay để nhận được 20.000 USD sau một năm (n=1) với lãi suất 5% là"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mo>$</mo><mn>20,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mfrac><mn>1</mn><msup><mrow><mo>(</mo><mn>1.05</mn><mo>)</mo></mrow><mn>1</mn></msup></mfrac><mo>=</mo><mo>$</mo><mn>20,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0.95238</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>19,047.62</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.33)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mn>20.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mfrac><mn>1</mn><msup><mrow><mo>(</mo><mn>1,05</mn><mo>)</mo></mrow><mn>1</mn></msup></mfrac><mo>=</mo><mn>20.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>0,95238</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>19.047,62</mn><mtext>&#xA0;USD</mtext></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.33)</div></div>",
+      "enClean": "$20,000 × 1/(((1.05))^1) = $20,000 × 0.95238 = $19,047.62",
+      "viClean": "20.000 USD × 1/(((1,05))^1) = 20.000 USD × 0,95238 = 19.047,62 USD"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "The Multiple-Period Scenario",
+      "vi": "Tình huống nhiều kỳ",
+      "enClean": "The Multiple-Period Scenario",
+      "viClean": "Tình huống nhiều kỳ"
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "There will often be situations when you need to determine the present value of a cash flow that is scheduled to occur several years in the future (see <a href=\"../chapter-7/7-4-applications-of-tvm-in-finance.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 7.17\">Figure 7.17</a>). We can again use the formula for present value to calculate a value today of future cash flows over multiple time periods.",
+      "vi": "Thông thường, bạn sẽ cần xác định giá trị hiện tại của một dòng tiền dự kiến phát sinh trong vài năm tới (xem <a href=\"../chapter-7/7-4-applications-of-tvm-in-finance.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 7.17\">Hình 7.17</a>). Một lần nữa, chúng ta có thể sử dụng công thức giá trị hiện tại để tính giá trị hôm nay của các dòng tiền tương lai qua nhiều kỳ.",
+      "enClean": "There will often be situations when you need to determine the present value of a cash flow that is scheduled to occur several years in the future (see Figure 7.17). We can again use the formula for present value to calculate a value today of future cash flows over multiple time periods.",
+      "viClean": "Thông thường, bạn sẽ cần xác định giá trị hiện tại của một dòng tiền dự kiến phát sinh trong vài năm tới (xem Hình 7.17). Một lần nữa, chúng ta có thể sử dụng công thức giá trị hiện tại để tính giá trị hôm nay của các dòng tiền tương lai qua nhiều kỳ."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/f0661d38012e34096d1c5be8224f872bfcea3536.vi.webp",
+      "number": "7.17",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Xác định dòng tiền tương lai",
+      "captionEn": "Determining Future Cash Flow"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "An example of this would be if you wanted to buy a savings bond for Charlotte, the daughter of a close friend. The face value of the savings bond you have in mind is $1,000, which is the amount Charlotte would receive in 30 years (the future value). If the government is currently paying 5% per year on savings bonds, how much will it cost you today to buy this savings bond?",
+      "vi": "Ví dụ về trường hợp này là khi bạn muốn mua một trái phiếu tiết kiệm cho Charlotte, con gái của một người bạn thân. Mệnh giá của trái phiếu tiết kiệm bạn dự định mua là 1.000 USD, tức là số tiền Charlotte sẽ nhận được sau 30 năm (giá trị tương lai). Nếu hiện nay chính phủ trả lãi suất 5% mỗi năm cho trái phiếu tiết kiệm, thì hôm nay bạn phải trả bao nhiêu để mua trái phiếu này?",
+      "enClean": "An example of this would be if you wanted to buy a savings bond for Charlotte, the daughter of a close friend. The face value of the savings bond you have in mind is $1,000, which is the amount Charlotte would receive in 30 years (the future value). If the government is currently paying 5% per year on savings bonds, how much will it cost you today to buy this savings bond?",
+      "viClean": "Ví dụ về trường hợp này là khi bạn muốn mua một trái phiếu tiết kiệm cho Charlotte, con gái của một người bạn thân. Mệnh giá của trái phiếu tiết kiệm bạn dự định mua là 1.000 USD, tức là số tiền Charlotte sẽ nhận được sau 30 năm (giá trị tương lai). Nếu hiện nay chính phủ trả lãi suất 5% mỗi năm cho trái phiếu tiết kiệm, thì hôm nay bạn phải trả bao nhiêu để mua trái phiếu này?"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The $1,000 face value of the bond is the future value, and the number of years <em data-effect=\"italics\">n</em> that Charlotte must wait to get this face value is 30 years. The interest rate <em data-effect=\"italics\">r</em> is 5.0% and is the discount rate for the savings bond. Applying the present value equation, we calculate the current price of this savings bond as follows:",
+      "vi": "Mệnh giá 1.000 USD của trái phiếu là giá trị tương lai, còn số năm <em data-effect=\"italics\">n</em> mà Charlotte phải chờ để nhận được mệnh giá này là 30 năm. Lãi suất <em data-effect=\"italics\">r</em> là 5,0% và cũng là lãi suất chiết khấu của trái phiếu tiết kiệm. Áp dụng phương trình giá trị hiện tại, chúng ta tính giá hiện tại của trái phiếu tiết kiệm này như sau:",
+      "enClean": "The $1,000 face value of the bond is the future value, and the number of years n that Charlotte must wait to get this face value is 30 years. The interest rate r is 5.0% and is the discount rate for the savings bond. Applying the present value equation, we calculate the current price of this savings bond as follows:",
+      "viClean": "Mệnh giá 1.000 USD của trái phiếu là giá trị tương lai, còn số năm n mà Charlotte phải chờ để nhận được mệnh giá này là 30 năm. Lãi suất r là 5,0% và cũng là lãi suất chiết khấu của trái phiếu tiết kiệm. Áp dụng phương trình giá trị hiện tại, chúng ta tính giá hiện tại của trái phiếu tiết kiệm này như sau:"
+    },
+    {
+      "id": "eq-00004",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>PV</mi><mo>=</mo><mo>$</mo><mn>1,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mfrac><mn>1</mn><msup><mrow><mo>(</mo><mn>0.05</mn><mo>)</mo></mrow><mn>30</mn></msup></mfrac><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>1,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>0.231377</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>231.38</mn></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.34)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>PV</mtext><mo>=</mo><mn>1.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mfrac><mn>1</mn><msup><mrow><mo>(</mo><mn>0,05</mn><mo>)</mo></mrow><mn>30</mn></msup></mfrac><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>1.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>0,231377</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>231,38</mn><mtext>&#xA0;USD</mtext></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.34)</div></div>",
+      "enClean": "PV = $1,000 × 1/(((0.05))^30) = $1,000 × 0.231377 = $231.38",
+      "viClean": "PV = 1.000 USD × 1/(((0,05))^30) = 1.000 USD × 0,231377 = 231,38 USD"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "So, it would cost you $231.38 to purchase this 30-year, 5%, $1,000 face-valued bond.",
+      "vi": "Như vậy, bạn sẽ phải trả 231,38 USD để mua trái phiếu có kỳ hạn 30 năm, lãi suất 5% và mệnh giá 1.000 USD này.",
+      "enClean": "So, it would cost you $231.38 to purchase this 30-year, 5%, $1,000 face-valued bond.",
+      "viClean": "Như vậy, bạn sẽ phải trả 231,38 USD để mua trái phiếu có kỳ hạn 30 năm, lãi suất 5% và mệnh giá 1.000 USD này."
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "What we have done in the above example is reduce, or discount, the future value of the bond to arrive at a value expressed in today’s dollars. Effectively, this discounting process is the exact opposite of compounding interest that we covered earlier in our discussion of future value.",
+      "vi": "Trong ví dụ trên, chúng ta đã giảm, hay chiết khấu, giá trị tương lai của trái phiếu để thu được giá trị tính bằng đô la hôm nay. Về bản chất, quá trình chiết khấu này hoàn toàn ngược lại với quá trình tính lãi kép mà chúng ta đã tìm hiểu trước đó khi thảo luận về giá trị tương lai.",
+      "enClean": "What we have done in the above example is reduce, or discount, the future value of the bond to arrive at a value expressed in today’s dollars. Effectively, this discounting process is the exact opposite of compounding interest that we covered earlier in our discussion of future value.",
+      "viClean": "Trong ví dụ trên, chúng ta đã giảm, hay chiết khấu, giá trị tương lai của trái phiếu để thu được giá trị tính bằng đô la hôm nay. Về bản chất, quá trình chiết khấu này hoàn toàn ngược lại với quá trình tính lãi kép mà chúng ta đã tìm hiểu trước đó khi thảo luận về giá trị tương lai."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "An important concept to remember is that <em data-effect=\"italics\">compounding</em> is the process that takes a present valuation of money to some point in the future, while <em data-effect=\"italics\">discounting</em> takes a future value of money and equates it to present dollar value terms.",
+      "vi": "Một khái niệm quan trọng cần ghi nhớ là <em data-effect=\"italics\">tính lãi kép</em> là quá trình chuyển giá trị hiện tại của tiền đến một thời điểm trong tương lai, còn <em data-effect=\"italics\">chiết khấu</em> là quá trình quy đổi giá trị tương lai của tiền về giá trị tính bằng đô la hiện tại.",
+      "enClean": "An important concept to remember is that compounding is the process that takes a present valuation of money to some point in the future, while discounting takes a future value of money and equates it to present dollar value terms.",
+      "viClean": "Một khái niệm quan trọng cần ghi nhớ là tính lãi kép là quá trình chuyển giá trị hiện tại của tiền đến một thời điểm trong tương lai, còn chiết khấu là quá trình quy đổi giá trị tương lai của tiền về giá trị tính bằng đô la hiện tại."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Common applications in which you might use the present value formula include determining how much money you would need to invest in an interest-bearing account today in order to finance a college education for your oldest child and how much you would need to invest today to meet your retirement plans 30 years from now.",
+      "vi": "Các ứng dụng phổ biến của công thức giá trị hiện tại bao gồm xác định số tiền bạn cần đầu tư hôm nay vào một tài khoản sinh lãi để trang trải chi phí học đại học cho con lớn nhất, và số tiền cần đầu tư hôm nay để đáp ứng kế hoạch nghỉ hưu của bạn sau 30 năm nữa.",
+      "enClean": "Common applications in which you might use the present value formula include determining how much money you would need to invest in an interest-bearing account today in order to finance a college education for your oldest child and how much you would need to invest today to meet your retirement plans 30 years from now.",
+      "viClean": "Các ứng dụng phổ biến của công thức giá trị hiện tại bao gồm xác định số tiền bạn cần đầu tư hôm nay vào một tài khoản sinh lãi để trang trải chi phí học đại học cho con lớn nhất, và số tiền cần đầu tư hôm nay để đáp ứng kế hoạch nghỉ hưu của bạn sau 30 năm nữa."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "TVM, Inflation, Compounding Interest, Investing, Opportunity Costs, and Risk",
+      "vi": "Giá trị thời gian của tiền, lạm phát, lãi kép, đầu tư, chi phí cơ hội và rủi ro",
+      "enClean": "TVM, Inflation, Compounding Interest, Investing, Opportunity Costs, and Risk",
+      "viClean": "Giá trị thời gian của tiền, lạm phát, lãi kép, đầu tư, chi phí cơ hội và rủi ro"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "The time value of money (TVM) is a critical concept in understanding the value of money relative to the amount of time it is held, saved, or invested. The TVM concept and its specific applications are frequently used by individuals and organizations that might wish to better understand the values of financial assets and to improve investing and saving strategies, whether these are personal or within business environments.",
+      "vi": "Giá trị thời gian của tiền (TVM) là một khái niệm then chốt giúp hiểu giá trị của tiền thay đổi như thế nào tùy theo khoảng thời gian tiền được nắm giữ, tiết kiệm hoặc đầu tư. Khái niệm TVM và các ứng dụng cụ thể của nó thường được cá nhân và tổ chức sử dụng để hiểu rõ hơn giá trị của tài sản tài chính, đồng thời cải thiện chiến lược đầu tư và tiết kiệm, dù trong phạm vi cá nhân hay môi trường kinh doanh.",
+      "enClean": "The time value of money (TVM) is a critical concept in understanding the value of money relative to the amount of time it is held, saved, or invested. The TVM concept and its specific applications are frequently used by individuals and organizations that might wish to better understand the values of financial assets and to improve investing and saving strategies, whether these are personal or within business environments.",
+      "viClean": "Giá trị thời gian của tiền (TVM) là một khái niệm then chốt giúp hiểu giá trị của tiền thay đổi như thế nào tùy theo khoảng thời gian tiền được nắm giữ, tiết kiệm hoặc đầu tư. Khái niệm TVM và các ứng dụng cụ thể của nó thường được cá nhân và tổ chức sử dụng để hiểu rõ hơn giá trị của tài sản tài chính, đồng thời cải thiện chiến lược đầu tư và tiết kiệm, dù trong phạm vi cá nhân hay môi trường kinh doanh."
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "As we have discussed, the key element behind the concept of TVM is that a given amount of money is worth more today than that same amount of money will be at any point in the future. Again, this is because money can be saved or invested in interest-bearing accounts or investments that will generate interest income over time, thus resulting in increased savings and dollar values as time passes.",
+      "vi": "Như đã thảo luận, yếu tố then chốt làm nền tảng cho khái niệm TVM là một khoản tiền nhất định có giá trị lớn hơn ở hiện tại so với giá trị của chính khoản tiền đó tại bất kỳ thời điểm nào trong tương lai. Điều này là do tiền có thể được gửi tiết kiệm hoặc đầu tư vào các tài khoản sinh lãi hay các khoản đầu tư tạo ra thu nhập lãi theo thời gian, qua đó làm tăng khoản tiết kiệm và giá trị tiền tệ khi thời gian trôi qua.",
+      "enClean": "As we have discussed, the key element behind the concept of TVM is that a given amount of money is worth more today than that same amount of money will be at any point in the future. Again, this is because money can be saved or invested in interest-bearing accounts or investments that will generate interest income over time, thus resulting in increased savings and dollar values as time passes.",
+      "viClean": "Như đã thảo luận, yếu tố then chốt làm nền tảng cho khái niệm TVM là một khoản tiền nhất định có giá trị lớn hơn ở hiện tại so với giá trị của chính khoản tiền đó tại bất kỳ thời điểm nào trong tương lai. Điều này là do tiền có thể được gửi tiết kiệm hoặc đầu tư vào các tài khoản sinh lãi hay các khoản đầu tư tạo ra thu nhập lãi theo thời gian, qua đó làm tăng khoản tiết kiệm và giá trị tiền tệ khi thời gian trôi qua."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Inflation",
+      "vi": "Lạm phát",
+      "enClean": "Inflation",
+      "viClean": "Lạm phát"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"I\">Inflation</span> is defined as a general increase in the prices of goods and services and/or a drop in the value of money and its purchasing power.",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"I\">Lạm phát</span> được định nghĩa là sự gia tăng chung của giá cả hàng hóa và dịch vụ và/hoặc sự sụt giảm giá trị của tiền và sức mua của tiền.",
+      "enClean": "Inflation is defined as a general increase in the prices of goods and services and/or a drop in the value of money and its purchasing power.",
+      "viClean": "Lạm phát được định nghĩa là sự gia tăng chung của giá cả hàng hóa và dịch vụ và/hoặc sự sụt giảm giá trị của tiền và sức mua của tiền."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "The purchasing power of the consumer dollar is a statistic tracked by the part of the US Bureau of Labor Statistics and is part of the consumer price index (CPI) data that is periodically published by that government agency. In a way, purchasing power can be viewed as a mirror image or exact opposite of inflation or increases in consumer prices, as measured by the CPI. <a href=\"../chapter-7/7-4-applications-of-tvm-in-finance.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 7.18\">Figure 7.18</a> demonstrates the decline in the purchasing power of the consumer dollar over the 13-year period from 2007 to 2020.",
+      "vi": "Sức mua của đồng đô la của người tiêu dùng là một chỉ tiêu do bộ phận thuộc Cục Thống kê Lao động Hoa Kỳ theo dõi, đồng thời là một phần trong dữ liệu chỉ số giá tiêu dùng (CPI) được cơ quan chính phủ này công bố định kỳ. Theo một nghĩa nào đó, sức mua có thể được xem là hình ảnh phản chiếu hoặc mặt đối lập hoàn toàn của lạm phát, tức mức tăng giá tiêu dùng được đo lường bằng CPI. <a href=\"../chapter-7/7-4-applications-of-tvm-in-finance.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 7.18\">Hình 7.18</a> minh họa sự suy giảm sức mua của đồng đô la của người tiêu dùng trong 13 năm, từ năm 2007 đến năm 2020.",
+      "enClean": "The purchasing power of the consumer dollar is a statistic tracked by the part of the US Bureau of Labor Statistics and is part of the consumer price index (CPI) data that is periodically published by that government agency. In a way, purchasing power can be viewed as a mirror image or exact opposite of inflation or increases in consumer prices, as measured by the CPI. Figure 7.18 demonstrates the decline in the purchasing power of the consumer dollar over the 13-year period from 2007 to 2020.",
+      "viClean": "Sức mua của đồng đô la của người tiêu dùng là một chỉ tiêu do bộ phận thuộc Cục Thống kê Lao động Hoa Kỳ theo dõi, đồng thời là một phần trong dữ liệu chỉ số giá tiêu dùng (CPI) được cơ quan chính phủ này công bố định kỳ. Theo một nghĩa nào đó, sức mua có thể được xem là hình ảnh phản chiếu hoặc mặt đối lập hoàn toàn của lạm phát, tức mức tăng giá tiêu dùng được đo lường bằng CPI. Hình 7.18 minh họa sự suy giảm sức mua của đồng đô la của người tiêu dùng trong 13 năm, từ năm 2007 đến năm 2020."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "With this in mind, we can work with the TVM formula and use it to help determine the present value of money you have in hand today, as well as how this same amount of money may be valued at any specific point in the future and at any specific rate of interest.",
+      "vi": "Từ đó, chúng ta có thể vận dụng công thức TVM để xác định giá trị hiện tại của số tiền đang nắm giữ hôm nay, cũng như giá trị của chính khoản tiền đó tại bất kỳ thời điểm cụ thể nào trong tương lai và với bất kỳ mức lãi suất cụ thể nào.",
+      "enClean": "With this in mind, we can work with the TVM formula and use it to help determine the present value of money you have in hand today, as well as how this same amount of money may be valued at any specific point in the future and at any specific rate of interest.",
+      "viClean": "Từ đó, chúng ta có thể vận dụng công thức TVM để xác định giá trị hiện tại của số tiền đang nắm giữ hôm nay, cũng như giá trị của chính khoản tiền đó tại bất kỳ thời điểm cụ thể nào trong tương lai và với bất kỳ mức lãi suất cụ thể nào."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/aa3f626e82d19b7b252ba208a385dd104f50d84d.vi.webp",
+      "number": "7.18",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Sự suy giảm sức mua trong quá khứ do lạm phát, 2007–2020. (Nguồn dữ liệu: Cục Thống kê Lao động)",
+      "captionEn": "Historical Purchasing Power Decline as a Result of Inflation, 2007–2020. (data source: Bureau of Labor Statistics)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "The Relationship between TVM and Inflation",
+      "vi": "Mối quan hệ giữa TVM và lạm phát",
+      "enClean": "The Relationship between TVM and Inflation",
+      "viClean": "Mối quan hệ giữa TVM và lạm phát"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "As we have seen, the future value formula can be very helpful in calculating the value of a sum of cash (or any <span data-type=\"term\" id=\"term-00003\" group-by=\"l\">liquid asset</span>) at some future point in time. One of the important ideas relating to the concept of TVM is that it is preferable to spend money today instead of at some point in the future (all other things being equal) when inflation is positive. However, in very rare instances in our economy when inflation is negative, spending money later is preferable to spending it now. This is because in cases of negative inflation, the purchasing power of a dollar is actually greater in the future, as the costs of goods and services are declining as we move into the future.",
+      "vi": "Như đã thấy, công thức giá trị tương lai có thể rất hữu ích trong việc tính giá trị của một khoản tiền mặt (hoặc bất kỳ <span data-type=\"term\" id=\"term-00003\" group-by=\"l\">tài sản có tính thanh khoản</span> nào) tại một thời điểm trong tương lai. Một trong những ý tưởng quan trọng liên quan đến khái niệm TVM là khi lạm phát dương, nên chi tiêu tiền hôm nay thay vì vào một thời điểm nào đó trong tương lai, nếu các yếu tố khác không đổi. Tuy nhiên, trong những trường hợp rất hiếm khi nền kinh tế có lạm phát âm, chi tiêu tiền sau này sẽ có lợi hơn chi tiêu ngay bây giờ. Đó là vì khi lạm phát âm, sức mua của một đô la thực sự sẽ cao hơn trong tương lai, do giá hàng hóa và dịch vụ giảm dần theo thời gian.",
+      "enClean": "As we have seen, the future value formula can be very helpful in calculating the value of a sum of cash (or any liquid asset) at some future point in time. One of the important ideas relating to the concept of TVM is that it is preferable to spend money today instead of at some point in the future (all other things being equal) when inflation is positive. However, in very rare instances in our economy when inflation is negative, spending money later is preferable to spending it now. This is because in cases of negative inflation, the purchasing power of a dollar is actually greater in the future, as the costs of goods and services are declining as we move into the future.",
+      "viClean": "Như đã thấy, công thức giá trị tương lai có thể rất hữu ích trong việc tính giá trị của một khoản tiền mặt (hoặc bất kỳ tài sản có tính thanh khoản nào) tại một thời điểm trong tương lai. Một trong những ý tưởng quan trọng liên quan đến khái niệm TVM là khi lạm phát dương, nên chi tiêu tiền hôm nay thay vì vào một thời điểm nào đó trong tương lai, nếu các yếu tố khác không đổi. Tuy nhiên, trong những trường hợp rất hiếm khi nền kinh tế có lạm phát âm, chi tiêu tiền sau này sẽ có lợi hơn chi tiêu ngay bây giờ. Đó là vì khi lạm phát âm, sức mua của một đô la thực sự sẽ cao hơn trong tương lai, do giá hàng hóa và dịch vụ giảm dần theo thời gian."
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "Most investors would be inclined to take a payment of money today rather than wait five years to receive a payment in the same amount. This is because inflation is almost always positive, which means that general prices of goods and services tend to increase over the passage of time. This is a direct function and result of normal economic growth. The crux of the concept of TVM is directly related to maintaining the present value of financial assets or increasing the value of these financial assets at different points in the future when they may be needed to obtain goods and services. If a consumer’s monetary assets grow at a greater rate than inflation over any period of time, then the consumer will realize an increase in their overall purchasing power. Conversely, if inflation exceeds savings or investment growth, then the consumer will lose purchasing power as time goes by under such conditions.",
+      "vi": "Hầu hết các nhà đầu tư sẽ có xu hướng nhận tiền hôm nay thay vì chờ năm năm để nhận một khoản tiền có giá trị tương đương. Điều này là do lạm phát hầu như luôn dương, nghĩa là mặt bằng giá hàng hóa và dịch vụ thường tăng theo thời gian. Đây là hệ quả trực tiếp của tăng trưởng kinh tế bình thường. Trọng tâm của khái niệm TVM gắn liền với việc duy trì giá trị hiện tại của tài sản tài chính hoặc làm tăng giá trị của các tài sản này tại những thời điểm khác nhau trong tương lai, khi chúng có thể cần đến để mua hàng hóa và dịch vụ. Nếu tài sản tiền tệ của người tiêu dùng tăng trưởng nhanh hơn lạm phát trong một khoảng thời gian bất kỳ, sức mua tổng thể của họ sẽ tăng. Ngược lại, nếu lạm phát cao hơn mức tăng trưởng của tiền tiết kiệm hoặc khoản đầu tư, sức mua của người tiêu dùng sẽ giảm dần theo thời gian.",
+      "enClean": "Most investors would be inclined to take a payment of money today rather than wait five years to receive a payment in the same amount. This is because inflation is almost always positive, which means that general prices of goods and services tend to increase over the passage of time. This is a direct function and result of normal economic growth. The crux of the concept of TVM is directly related to maintaining the present value of financial assets or increasing the value of these financial assets at different points in the future when they may be needed to obtain goods and services. If a consumer’s monetary assets grow at a greater rate than inflation over any period of time, then the consumer will realize an increase in their overall purchasing power. Conversely, if inflation exceeds savings or investment growth, then the consumer will lose purchasing power as time goes by under such conditions.",
+      "viClean": "Hầu hết các nhà đầu tư sẽ có xu hướng nhận tiền hôm nay thay vì chờ năm năm để nhận một khoản tiền có giá trị tương đương. Điều này là do lạm phát hầu như luôn dương, nghĩa là mặt bằng giá hàng hóa và dịch vụ thường tăng theo thời gian. Đây là hệ quả trực tiếp của tăng trưởng kinh tế bình thường. Trọng tâm của khái niệm TVM gắn liền với việc duy trì giá trị hiện tại của tài sản tài chính hoặc làm tăng giá trị của các tài sản này tại những thời điểm khác nhau trong tương lai, khi chúng có thể cần đến để mua hàng hóa và dịch vụ. Nếu tài sản tiền tệ của người tiêu dùng tăng trưởng nhanh hơn lạm phát trong một khoảng thời gian bất kỳ, sức mua tổng thể của họ sẽ tăng. Ngược lại, nếu lạm phát cao hơn mức tăng trưởng của tiền tiết kiệm hoặc khoản đầu tư, sức mua của người tiêu dùng sẽ giảm dần theo thời gian."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "The Impact of Inflation on TVM",
+      "vi": "Tác động của lạm phát đến giá trị thời gian của tiền",
+      "enClean": "The Impact of Inflation on TVM",
+      "viClean": "Tác động của lạm phát đến giá trị thời gian của tiền"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "The difference between present and future values of money can be easily seen when considered under the effects of inflation. As we discussed above, inflation is defined as a state of continuously rising prices for goods and services within an economy. In the study of economics, the laws of supply and demand state that increasing the amount of money within an economy without increasing the amount of goods and services available will give consumers and businesses more money to spend on those goods and services. When more money is created and made available to the consuming public, the value of each unit of currency will diminish. This will then have the effect of incentivizing consumers to spend their money now, or in the very near future, instead of saving cash for later use. Another concept in economics states that this relationship between <span data-type=\"term\" id=\"term-00004\" group-by=\"m\">money supply</span> and monetary value is one of the primary reasons why the <span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Federal Reserve</span> might at times take steps to inject money into a stagnant, lethargic economy. Increasing the money supply will lead to increased economic activity and consumer spending, but it can also have the negative effect of increasing the costs of goods and services, furthering an increase in the rate of inflation.",
+      "vi": "Có thể dễ dàng nhận thấy sự khác biệt giữa giá trị hiện tại và giá trị tương lai của tiền khi xét đến tác động của lạm phát. Như đã thảo luận ở trên, lạm phát được định nghĩa là tình trạng giá cả hàng hóa và dịch vụ trong nền kinh tế liên tục tăng. Trong kinh tế học, quy luật cung cầu cho rằng nếu lượng tiền trong nền kinh tế tăng mà lượng hàng hóa và dịch vụ sẵn có không tăng, người tiêu dùng và doanh nghiệp sẽ có nhiều tiền hơn để chi tiêu cho những hàng hóa và dịch vụ đó. Khi lượng tiền được tạo ra và cung ứng cho công chúng tăng lên, giá trị của mỗi đơn vị tiền tệ sẽ giảm xuống. Điều này sẽ khuyến khích người tiêu dùng chi tiêu ngay hoặc trong tương lai rất gần, thay vì tiết kiệm tiền mặt để sử dụng sau. Một khái niệm khác trong kinh tế học cho rằng mối quan hệ giữa <span data-type=\"term\" id=\"term-00004\" group-by=\"m\">cung tiền</span> và giá trị tiền tệ là một trong những lý do chính khiến <span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Cục Dự trữ Liên bang</span> đôi khi thực hiện các biện pháp bơm tiền vào nền kinh tế trì trệ, kém năng động. Tăng cung tiền sẽ thúc đẩy hoạt động kinh tế và chi tiêu của người tiêu dùng, nhưng cũng có thể làm tăng giá hàng hóa và dịch vụ, từ đó đẩy lạm phát lên cao hơn.",
+      "enClean": "The difference between present and future values of money can be easily seen when considered under the effects of inflation. As we discussed above, inflation is defined as a state of continuously rising prices for goods and services within an economy. In the study of economics, the laws of supply and demand state that increasing the amount of money within an economy without increasing the amount of goods and services available will give consumers and businesses more money to spend on those goods and services. When more money is created and made available to the consuming public, the value of each unit of currency will diminish. This will then have the effect of incentivizing consumers to spend their money now, or in the very near future, instead of saving cash for later use. Another concept in economics states that this relationship between money supply and monetary value is one of the primary reasons why the Federal Reserve might at times take steps to inject money into a stagnant, lethargic economy. Increasing the money supply will lead to increased economic activity and consumer spending, but it can also have the negative effect of increasing the costs of goods and services, furthering an increase in the rate of inflation.",
+      "viClean": "Có thể dễ dàng nhận thấy sự khác biệt giữa giá trị hiện tại và giá trị tương lai của tiền khi xét đến tác động của lạm phát. Như đã thảo luận ở trên, lạm phát được định nghĩa là tình trạng giá cả hàng hóa và dịch vụ trong nền kinh tế liên tục tăng. Trong kinh tế học, quy luật cung cầu cho rằng nếu lượng tiền trong nền kinh tế tăng mà lượng hàng hóa và dịch vụ sẵn có không tăng, người tiêu dùng và doanh nghiệp sẽ có nhiều tiền hơn để chi tiêu cho những hàng hóa và dịch vụ đó. Khi lượng tiền được tạo ra và cung ứng cho công chúng tăng lên, giá trị của mỗi đơn vị tiền tệ sẽ giảm xuống. Điều này sẽ khuyến khích người tiêu dùng chi tiêu ngay hoặc trong tương lai rất gần, thay vì tiết kiệm tiền mặt để sử dụng sau. Một khái niệm khác trong kinh tế học cho rằng mối quan hệ giữa cung tiền và giá trị tiền tệ là một trong những lý do chính khiến Cục Dự trữ Liên bang đôi khi thực hiện các biện pháp bơm tiền vào nền kinh tế trì trệ, kém năng động. Tăng cung tiền sẽ thúc đẩy hoạt động kinh tế và chi tiêu của người tiêu dùng, nhưng cũng có thể làm tăng giá hàng hóa và dịch vụ, từ đó đẩy lạm phát lên cao hơn."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "Consumers who decide to save their money now and for the foreseeable future, as opposed to spending it now, are simply making the economic choice to have their cash on hand and available. So, this ends up being a decision that is made despite the risk of potential inflation and perhaps losing purchasing power. When inflationary risk is low, most people will save their money to have it available to spend later. Conversely, in times when inflationary risk is high, people are more likely to spend their money now, before its purchasing power erodes. This idea of inflationary risk is the primary reason why savers and investors who decide to save now in order to have their money available at some point in the future will insist they are paid, through interest or return on investment, for the future value of any savings or financial instrument.",
+      "vi": "Người tiêu dùng quyết định tiết kiệm tiền ngay lúc này và trong tương lai gần, thay vì chi tiêu ngay, đơn giản là đang lựa chọn giữ tiền mặt sẵn có để sử dụng. Do đó, họ đưa ra quyết định này bất chấp nguy cơ lạm phát và khả năng sức mua bị suy giảm. Khi rủi ro lạm phát thấp, phần lớn mọi người sẽ tiết kiệm tiền để có thể chi tiêu sau này. Ngược lại, khi rủi ro lạm phát cao, mọi người có xu hướng chi tiêu ngay trước khi sức mua của tiền suy giảm. Rủi ro lạm phát là lý do chính khiến người tiết kiệm và nhà đầu tư quyết định tiết kiệm từ bây giờ để có tiền sử dụng vào một thời điểm trong tương lai đòi hỏi phải được trả tiền lãi hoặc lợi tức từ khoản đầu tư, nhằm bù đắp cho giá trị tương lai của khoản tiết kiệm hoặc công cụ tài chính.",
+      "enClean": "Consumers who decide to save their money now and for the foreseeable future, as opposed to spending it now, are simply making the economic choice to have their cash on hand and available. So, this ends up being a decision that is made despite the risk of potential inflation and perhaps losing purchasing power. When inflationary risk is low, most people will save their money to have it available to spend later. Conversely, in times when inflationary risk is high, people are more likely to spend their money now, before its purchasing power erodes. This idea of inflationary risk is the primary reason why savers and investors who decide to save now in order to have their money available at some point in the future will insist they are paid, through interest or return on investment, for the future value of any savings or financial instrument.",
+      "viClean": "Người tiêu dùng quyết định tiết kiệm tiền ngay lúc này và trong tương lai gần, thay vì chi tiêu ngay, đơn giản là đang lựa chọn giữ tiền mặt sẵn có để sử dụng. Do đó, họ đưa ra quyết định này bất chấp nguy cơ lạm phát và khả năng sức mua bị suy giảm. Khi rủi ro lạm phát thấp, phần lớn mọi người sẽ tiết kiệm tiền để có thể chi tiêu sau này. Ngược lại, khi rủi ro lạm phát cao, mọi người có xu hướng chi tiêu ngay trước khi sức mua của tiền suy giảm. Rủi ro lạm phát là lý do chính khiến người tiết kiệm và nhà đầu tư quyết định tiết kiệm từ bây giờ để có tiền sử dụng vào một thời điểm trong tương lai đòi hỏi phải được trả tiền lãi hoặc lợi tức từ khoản đầu tư, nhằm bù đắp cho giá trị tương lai của khoản tiết kiệm hoặc công cụ tài chính."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "Lower interest rates will usually lead to higher inflation. This is because, in a way, interest rates can be viewed as the cost of money. This allows for the idea that interest rates can be further viewed as a tax on holding on to sums of money instead of using it. If an economy is experiencing lower interest rates, this will make money less expensive to hold, thus incentivizing consumers to spend their money more frequently on the goods and services they may require. We have also seen that the more quickly inflation rates rise, the more quickly the general purchasing power of money will be eroded. Rational investors who set money aside for the future will demand higher interest rates to compensate them for such periods of inflation. However, investors who save for future consumption but leave their money <span data-type=\"term\" id=\"term-00006\" group-by=\"u\">uninvested</span> or <span data-type=\"term\" id=\"term-00007\" group-by=\"u\">underinvested</span> in low-interest-bearing accounts will essentially lose value from their financial assets because each of their future dollars will be worth less, carrying less purchasing power when they end up needing it for use. This relationship of saving and planning for the future is one of the most important reasons to understand the concept of the time value of money.",
+      "vi": "Lãi suất thấp thường dẫn đến lạm phát cao hơn. Điều này là do, theo một nghĩa nào đó, lãi suất có thể được xem là chi phí của tiền. Từ đó có thể xem lãi suất như một khoản thuế đánh vào việc nắm giữ tiền thay vì sử dụng tiền. Nếu nền kinh tế đang trải qua giai đoạn lãi suất thấp, việc nắm giữ tiền sẽ ít tốn kém hơn, qua đó khuyến khích người tiêu dùng thường xuyên chi tiêu cho những hàng hóa và dịch vụ họ cần. Ta cũng đã thấy rằng lạm phát tăng càng nhanh thì sức mua chung của tiền càng nhanh chóng suy giảm. Các nhà đầu tư duy lý dành tiền cho tương lai sẽ yêu cầu lãi suất cao hơn để được bù đắp cho những giai đoạn lạm phát như vậy. Tuy nhiên, những nhà đầu tư tiết kiệm để chi tiêu trong tương lai nhưng để tiền <span data-type=\"term\" id=\"term-00006\" group-by=\"u\">chưa được đầu tư</span> hoặc <span data-type=\"term\" id=\"term-00007\" group-by=\"u\">đầu tư chưa đủ mức</span> vào các tài khoản có lãi suất thấp về cơ bản sẽ bị giảm giá trị tài sản tài chính, bởi mỗi đồng tiền họ nhận được trong tương lai sẽ có giá trị thấp hơn và sức mua kém hơn khi họ cần sử dụng. Mối quan hệ giữa tiết kiệm và lập kế hoạch cho tương lai là một trong những lý do quan trọng nhất để hiểu khái niệm giá trị thời gian của tiền.",
+      "enClean": "Lower interest rates will usually lead to higher inflation. This is because, in a way, interest rates can be viewed as the cost of money. This allows for the idea that interest rates can be further viewed as a tax on holding on to sums of money instead of using it. If an economy is experiencing lower interest rates, this will make money less expensive to hold, thus incentivizing consumers to spend their money more frequently on the goods and services they may require. We have also seen that the more quickly inflation rates rise, the more quickly the general purchasing power of money will be eroded. Rational investors who set money aside for the future will demand higher interest rates to compensate them for such periods of inflation. However, investors who save for future consumption but leave their money uninvested or underinvested in low-interest-bearing accounts will essentially lose value from their financial assets because each of their future dollars will be worth less, carrying less purchasing power when they end up needing it for use. This relationship of saving and planning for the future is one of the most important reasons to understand the concept of the time value of money.",
+      "viClean": "Lãi suất thấp thường dẫn đến lạm phát cao hơn. Điều này là do, theo một nghĩa nào đó, lãi suất có thể được xem là chi phí của tiền. Từ đó có thể xem lãi suất như một khoản thuế đánh vào việc nắm giữ tiền thay vì sử dụng tiền. Nếu nền kinh tế đang trải qua giai đoạn lãi suất thấp, việc nắm giữ tiền sẽ ít tốn kém hơn, qua đó khuyến khích người tiêu dùng thường xuyên chi tiêu cho những hàng hóa và dịch vụ họ cần. Ta cũng đã thấy rằng lạm phát tăng càng nhanh thì sức mua chung của tiền càng nhanh chóng suy giảm. Các nhà đầu tư duy lý dành tiền cho tương lai sẽ yêu cầu lãi suất cao hơn để được bù đắp cho những giai đoạn lạm phát như vậy. Tuy nhiên, những nhà đầu tư tiết kiệm để chi tiêu trong tương lai nhưng để tiền chưa được đầu tư hoặc đầu tư chưa đủ mức vào các tài khoản có lãi suất thấp về cơ bản sẽ bị giảm giá trị tài sản tài chính, bởi mỗi đồng tiền họ nhận được trong tương lai sẽ có giá trị thấp hơn và sức mua kém hơn khi họ cần sử dụng. Mối quan hệ giữa tiết kiệm và lập kế hoạch cho tương lai là một trong những lý do quan trọng nhất để hiểu khái niệm giá trị thời gian của tiền."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Nominal versus Real Interest Rates",
+      "vi": "Lãi suất danh nghĩa và lãi suất thực tế",
+      "enClean": "Nominal versus Real Interest Rates",
+      "viClean": "Lãi suất danh nghĩa và lãi suất thực tế"
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "One of the main problems of allowing inflation to determine interest rates is that current interest rates are actually nominal interest rates. Nominal rates are “stated,” not adjusted for the effects of inflation. In order to determine more practical <span data-type=\"term\" id=\"term-00008\" group-by=\"r\">real interest rates</span>, the original nominal rate must be adjusted using an inflation rate, such as those that are calculated and published by the <span data-type=\"term\" id=\"term-00009\" group-by=\"B\">Bureau of Labor Statistics</span> within the <span data-type=\"term\" id=\"term-00010\" group-by=\"c\">consumer price index (CPI)</span>.",
+      "vi": "Một trong những vấn đề chính khi để lạm phát chi phối lãi suất là lãi suất hiện hành thực chất là lãi suất danh nghĩa. Lãi suất danh nghĩa là mức lãi suất “được công bố”, chưa điều chỉnh theo tác động của lạm phát. Để xác định <span data-type=\"term\" id=\"term-00008\" group-by=\"r\">lãi suất thực tế</span> có ý nghĩa thực tiễn hơn, cần điều chỉnh lãi suất danh nghĩa ban đầu bằng tỷ lệ lạm phát, chẳng hạn như tỷ lệ được <span data-type=\"term\" id=\"term-00009\" group-by=\"B\">Cục Thống kê Lao động </span>tính toán và công bố trong <span data-type=\"term\" id=\"term-00010\" group-by=\"c\">chỉ số giá tiêu dùng (CPI)</span>.",
+      "enClean": "One of the main problems of allowing inflation to determine interest rates is that current interest rates are actually nominal interest rates. Nominal rates are “stated,” not adjusted for the effects of inflation. In order to determine more practical real interest rates, the original nominal rate must be adjusted using an inflation rate, such as those that are calculated and published by the Bureau of Labor Statistics within the consumer price index (CPI).",
+      "viClean": "Một trong những vấn đề chính khi để lạm phát chi phối lãi suất là lãi suất hiện hành thực chất là lãi suất danh nghĩa. Lãi suất danh nghĩa là mức lãi suất “được công bố”, chưa điều chỉnh theo tác động của lạm phát. Để xác định lãi suất thực tế có ý nghĩa thực tiễn hơn, cần điều chỉnh lãi suất danh nghĩa ban đầu bằng tỷ lệ lạm phát, chẳng hạn như tỷ lệ được Cục Thống kê Lao động tính toán và công bố trong chỉ số giá tiêu dùng (CPI)."
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "A concept referred to as the <span data-type=\"term\" id=\"term-00011\" group-by=\"F\">Fisher effect</span>, named for economist Irving Fisher, describes the relationship between inflation and the nominal and real interest rates and is expressed using the following formula:",
+      "vi": "Một khái niệm mang tên <span data-type=\"term\" id=\"term-00011\" group-by=\"F\">hiệu ứng Fisher</span>, được đặt theo tên nhà kinh tế học Irving Fisher, mô tả mối quan hệ giữa lạm phát với lãi suất danh nghĩa và lãi suất thực tế, được biểu diễn bằng công thức sau:",
+      "enClean": "A concept referred to as the Fisher effect, named for economist Irving Fisher, describes the relationship between inflation and the nominal and real interest rates and is expressed using the following formula:",
+      "viClean": "Một khái niệm mang tên hiệu ứng Fisher, được đặt theo tên nhà kinh tế học Irving Fisher, mô tả mối quan hệ giữa lạm phát với lãi suất danh nghĩa và lãi suất thực tế, được biểu diễn bằng công thức sau:"
+    },
+    {
+      "id": "eq-00005",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>R</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mo>(</mo><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>h</mi><mo>)</mo></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.35)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>i</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>R</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mo>(</mo><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>h</mi><mo>)</mo></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.35)</div></div>",
+      "enClean": "(1 + i) = (1 + R) × (1 + h)",
+      "viClean": "(1 + i) = (1 + R) × (1 + h)"
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "where <em data-effect=\"italics\">i</em> is the nominal interest rate, <em data-effect=\"italics\">R</em> is the real interest rate, and <em data-effect=\"italics\">h</em> is the expected inflation rate.",
+      "vi": "Trong đó, <em data-effect=\"italics\">i</em> là lãi suất danh nghĩa, <em data-effect=\"italics\">R</em> là lãi suất thực tế và <em data-effect=\"italics\">h</em> là tỷ lệ lạm phát kỳ vọng.",
+      "enClean": "where i is the nominal interest rate, R is the real interest rate, and h is the expected inflation rate.",
+      "viClean": "Trong đó, i là lãi suất danh nghĩa, R là lãi suất thực tế và h là tỷ lệ lạm phát kỳ vọng."
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "An example of the Fisher effect would be seen in the case of a bond investor who is expecting a real interest rate of return of 6% on the bond, in an economy that is experiencing an expected inflation rate of 2%. Using the above formula, we have",
+      "vi": "Có thể thấy hiệu ứng Fisher qua trường hợp một nhà đầu tư trái phiếu kỳ vọng tỷ suất sinh lời thực tế của trái phiếu là 6% trong một nền kinh tế có tỷ lệ lạm phát kỳ vọng là 2%. Áp dụng công thức trên, ta có:",
+      "enClean": "An example of the Fisher effect would be seen in the case of a bond investor who is expecting a real interest rate of return of 6% on the bond, in an economy that is experiencing an expected inflation rate of 2%. Using the above formula, we have",
+      "viClean": "Có thể thấy hiệu ứng Fisher qua trường hợp một nhà đầu tư trái phiếu kỳ vọng tỷ suất sinh lời thực tế của trái phiếu là 6% trong một nền kinh tế có tỷ lệ lạm phát kỳ vọng là 2%. Áp dụng công thức trên, ta có:"
+    },
+    {
+      "id": "eq-00006",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mi>i</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>R</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi>h</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mtd></mtr><mtr><mtd><mi>i</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>6</mn><mi>%</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mi>%</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mtd></mtr><mtr><mtd><mi>i</mi><mo>&nbsp;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&nbsp;</mo><mn>8.12%</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.36)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mi>i</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>R</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mi>h</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mtd></mtr><mtr><mtd><mi>i</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>6</mn><mi>%</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>1</mn><mo>&#xA0;</mo><mo>+</mo><mo>&#xA0;</mo><mn>2</mn><mi>%</mi></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mtd></mtr><mtr><mtd><mi>i</mi><mo>&#xA0;</mo></mtd><mtd><mo>=</mo></mtd><mtd><mo>&#xA0;</mo><mn>8,12%</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.36)</div></div>",
+      "enClean": "i = (1 + R) × (1 + h) - 1 ; i = (1 + 6%) × (1 + 2%) - 1 ; i = 8.12%",
+      "viClean": "i = (1 + R) × (1 + h) - 1 ; i = (1 + 6%) × (1 + 2%) - 1 ; i = 8,12%"
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "So, the nominal interest rate on the bond amounts to 8.12%, with a real interest rate of 6% within an economy that is experiencing a 2% inflation rate. This is a logical result because in a scenario of positive inflation, a real rate of return would always be expected to amount to less than the stated or nominal rate.",
+      "vi": "Như vậy, lãi suất danh nghĩa của trái phiếu là 8,12%, trong khi lãi suất thực tế là 6% ở một nền kinh tế có tỷ lệ lạm phát 2%. Đây là kết quả hợp lý, vì trong bối cảnh lạm phát dương, tỷ suất sinh lời thực tế luôn được kỳ vọng thấp hơn lãi suất công bố hay lãi suất danh nghĩa.",
+      "enClean": "So, the nominal interest rate on the bond amounts to 8.12%, with a real interest rate of 6% within an economy that is experiencing a 2% inflation rate. This is a logical result because in a scenario of positive inflation, a real rate of return would always be expected to amount to less than the stated or nominal rate.",
+      "viClean": "Như vậy, lãi suất danh nghĩa của trái phiếu là 8,12%, trong khi lãi suất thực tế là 6% ở một nền kinh tế có tỷ lệ lạm phát 2%. Đây là kết quả hợp lý, vì trong bối cảnh lạm phát dương, tỷ suất sinh lời thực tế luôn được kỳ vọng thấp hơn lãi suất công bố hay lãi suất danh nghĩa."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Interest and Savings",
+      "vi": "Tiền lãi và tiết kiệm",
+      "enClean": "Interest and Savings",
+      "viClean": "Tiền lãi và tiết kiệm"
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "Savings are adversely affected by negative real interest rates. A person who holds money in the form of cash is actually losing future purchasing value when real interest rates are negative. A saver who decides to hold $1,000 in the form of cash for one year at a negative real interest rate of −3.65% per year will lose <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd></mtd><mtd></mtd><mtd><mo>$</mo><mn>1,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mo>−</mo><mn>0.0365</mn></mtd></mtr></mtable></mrow></math></span> or $36.50, in purchasing power by the end of that year.",
+      "vi": "Tiết kiệm chịu ảnh hưởng bất lợi khi lãi suất thực tế âm. Người giữ tiền dưới dạng tiền mặt thực sự bị mất sức mua trong tương lai khi lãi suất thực tế âm. Người tiết kiệm quyết định giữ 1.000 USD dưới dạng tiền mặt trong một năm, với lãi suất thực tế âm −3,65% mỗi năm, sẽ mất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd></mtd><mtd></mtd><mtd><mn>1.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mo>−</mo><mn>0,0365</mn></mtd></mtr></mtable></mrow></math></span>, tương đương 36,50 USD, sức mua vào cuối năm đó.",
+      "enClean": "Savings are adversely affected by negative real interest rates. A person who holds money in the form of cash is actually losing future purchasing value when real interest rates are negative. A saver who decides to hold $1,000 in the form of cash for one year at a negative real interest rate of −3.65% per year will lose $1,000 × −0.0365 or $36.50, in purchasing power by the end of that year.",
+      "viClean": "Tiết kiệm chịu ảnh hưởng bất lợi khi lãi suất thực tế âm. Người giữ tiền dưới dạng tiền mặt thực sự bị mất sức mua trong tương lai khi lãi suất thực tế âm. Người tiết kiệm quyết định giữ 1.000 USD dưới dạng tiền mặt trong một năm, với lãi suất thực tế âm −3,65% mỗi năm, sẽ mất 1.000 USD × −0,0365, tương đương 36,50 USD, sức mua vào cuối năm đó."
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "Ordinarily, interest rates would rise to compensate for negative real rates, but this might not happen if the Federal Reserve takes steps to maintain low interest rates to help stimulate and stabilize the economy. When interest rates are at such low levels, investors are forced out of Treasury and <span data-type=\"term\" id=\"term-00012\" group-by=\"m\">money market investments</span> due to their extremely poor returns.",
+      "vi": "Thông thường, lãi suất sẽ tăng để bù đắp cho mức lãi suất thực tế âm, nhưng điều này có thể không xảy ra nếu Cục Dự trữ Liên bang thực hiện các biện pháp duy trì lãi suất thấp nhằm kích thích và ổn định nền kinh tế. Khi lãi suất ở mức thấp như vậy, các nhà đầu tư buộc phải rút khỏi trái phiếu kho bạc và <span data-type=\"term\" id=\"term-00012\" group-by=\"m\">các khoản đầu tư trên thị trường tiền tệ</span> do tỷ suất sinh lời cực kỳ thấp.",
+      "enClean": "Ordinarily, interest rates would rise to compensate for negative real rates, but this might not happen if the Federal Reserve takes steps to maintain low interest rates to help stimulate and stabilize the economy. When interest rates are at such low levels, investors are forced out of Treasury and money market investments due to their extremely poor returns.",
+      "viClean": "Thông thường, lãi suất sẽ tăng để bù đắp cho mức lãi suất thực tế âm, nhưng điều này có thể không xảy ra nếu Cục Dự trữ Liên bang thực hiện các biện pháp duy trì lãi suất thấp nhằm kích thích và ổn định nền kinh tế. Khi lãi suất ở mức thấp như vậy, các nhà đầu tư buộc phải rút khỏi trái phiếu kho bạc và các khoản đầu tư trên thị trường tiền tệ do tỷ suất sinh lời cực kỳ thấp."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "It soon becomes obvious that the time value of money is a critical concept because of its tremendous and direct impact on the daily spending, saving, and investment decisions of the people in our society. It is therefore extremely important that we understand how TVM and government fiscal policy can affect our savings, investments, purchasing behavior, and our overall personal financial health.",
+      "vi": "Chẳng bao lâu, có thể thấy rõ giá trị thời gian của tiền là một khái niệm then chốt vì tác động to lớn và trực tiếp của nó đến các quyết định chi tiêu, tiết kiệm và đầu tư hằng ngày của người dân trong xã hội. Vì vậy, điều hết sức quan trọng là chúng ta hiểu được TVM và chính sách tài khóa của chính phủ có thể ảnh hưởng như thế nào đến tiết kiệm, đầu tư, hành vi mua sắm và tình hình tài chính cá nhân nói chung.",
+      "enClean": "It soon becomes obvious that the time value of money is a critical concept because of its tremendous and direct impact on the daily spending, saving, and investment decisions of the people in our society. It is therefore extremely important that we understand how TVM and government fiscal policy can affect our savings, investments, purchasing behavior, and our overall personal financial health.",
+      "viClean": "Chẳng bao lâu, có thể thấy rõ giá trị thời gian của tiền là một khái niệm then chốt vì tác động to lớn và trực tiếp của nó đến các quyết định chi tiêu, tiết kiệm và đầu tư hằng ngày của người dân trong xã hội. Vì vậy, điều hết sức quan trọng là chúng ta hiểu được TVM và chính sách tài khóa của chính phủ có thể ảnh hưởng như thế nào đến tiết kiệm, đầu tư, hành vi mua sắm và tình hình tài chính cá nhân nói chung."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Compounding Interest",
+      "vi": "Lãi kép",
+      "enClean": "Compounding Interest",
+      "viClean": "Lãi kép"
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "As we discussed earlier, compound interest can be defined as interest that is being earned on interest. In cases of <span data-type=\"term\" id=\"term-00013\" group-by=\"c\">compounding interest</span>, the amount of money that is being accrued on previous amounts of earned interest income will continue to grow with each <span data-type=\"term\" id=\"term-00014\" group-by=\"c\">compounding period</span>. So, for example, if you have $1,000 in a savings account and it is earning interest at a 10% annual rate and is compounded every year for a period of five years, the compounding will allow for growth after one year to an amount of $1,100. This comprises the original principal of $1,000 plus $100 in interest. In year two, you would actually be earning interest on the total amount from the previous compounding period—the $1,100 amount.",
+      "vi": "Như đã trình bày trước đó, lãi kép có thể được định nghĩa là tiền lãi phát sinh trên khoản tiền lãi đã tích lũy. Khi <span data-type=\"term\" id=\"term-00013\" group-by=\"c\">tính lãi kép</span>, khoản tiền phát sinh trên phần thu nhập lãi đã tích lũy trước đó sẽ tiếp tục tăng qua mỗi <span data-type=\"term\" id=\"term-00014\" group-by=\"c\">kỳ ghép lãi</span>. Chẳng hạn, nếu bạn có 1.000 USD trong tài khoản tiết kiệm, hưởng lãi suất hằng năm 10% và được ghép lãi hằng năm trong năm năm, thì sau một năm, số tiền sẽ tăng lên 1.100 USD. Số tiền này gồm 1.000 USD tiền gốc ban đầu và 100 USD tiền lãi. Trong năm thứ hai, bạn thực sự sẽ nhận được tiền lãi trên tổng số tiền của kỳ ghép lãi trước đó, tức là 1.100 USD.",
+      "enClean": "As we discussed earlier, compound interest can be defined as interest that is being earned on interest. In cases of compounding interest, the amount of money that is being accrued on previous amounts of earned interest income will continue to grow with each compounding period. So, for example, if you have $1,000 in a savings account and it is earning interest at a 10% annual rate and is compounded every year for a period of five years, the compounding will allow for growth after one year to an amount of $1,100. This comprises the original principal of $1,000 plus $100 in interest. In year two, you would actually be earning interest on the total amount from the previous compounding period—the $1,100 amount.",
+      "viClean": "Như đã trình bày trước đó, lãi kép có thể được định nghĩa là tiền lãi phát sinh trên khoản tiền lãi đã tích lũy. Khi tính lãi kép, khoản tiền phát sinh trên phần thu nhập lãi đã tích lũy trước đó sẽ tiếp tục tăng qua mỗi kỳ ghép lãi. Chẳng hạn, nếu bạn có 1.000 USD trong tài khoản tiết kiệm, hưởng lãi suất hằng năm 10% và được ghép lãi hằng năm trong năm năm, thì sau một năm, số tiền sẽ tăng lên 1.100 USD. Số tiền này gồm 1.000 USD tiền gốc ban đầu và 100 USD tiền lãi. Trong năm thứ hai, bạn thực sự sẽ nhận được tiền lãi trên tổng số tiền của kỳ ghép lãi trước đó, tức là 1.100 USD."
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "So, to continue with this example, by the end of year two, you would have earned $1,210 ($1,100 plus $110 in interest). If you continue on until the end of year five, that $1,000 will have grown to approximately $1,610. Now, if we consider that the highest annual inflation rate over the last 20 years has been 3%, then in this scenario, choosing to invest your present money in an account where interest is being compounded leaves you in a much better position than you would be in if you did not invest your money at all. The concept of the time value of money puts this entire idea into context for us, leading to more informed decisions on personal saving and investing.",
+      "vi": "Tiếp tục ví dụ này, đến cuối năm thứ hai, bạn sẽ nhận được 1.210 USD (1.100 USD cộng 110 USD tiền lãi). Nếu tiếp tục đến hết năm thứ năm, khoản 1.000 USD ban đầu sẽ tăng lên khoảng 1.610 USD. Xét rằng tỷ lệ lạm phát hằng năm cao nhất trong 20 năm qua là 3%, thì trong tình huống này, đầu tư khoản tiền hiện có vào một tài khoản được ghép lãi sẽ giúp bạn có vị thế tài chính tốt hơn nhiều so với việc không đầu tư. Khái niệm giá trị thời gian của tiền giúp chúng ta hiểu rõ toàn bộ vấn đề này, từ đó đưa ra quyết định sáng suốt hơn về tiết kiệm và đầu tư cá nhân.",
+      "enClean": "So, to continue with this example, by the end of year two, you would have earned $1,210 ($1,100 plus $110 in interest). If you continue on until the end of year five, that $1,000 will have grown to approximately $1,610. Now, if we consider that the highest annual inflation rate over the last 20 years has been 3%, then in this scenario, choosing to invest your present money in an account where interest is being compounded leaves you in a much better position than you would be in if you did not invest your money at all. The concept of the time value of money puts this entire idea into context for us, leading to more informed decisions on personal saving and investing.",
+      "viClean": "Tiếp tục ví dụ này, đến cuối năm thứ hai, bạn sẽ nhận được 1.210 USD (1.100 USD cộng 110 USD tiền lãi). Nếu tiếp tục đến hết năm thứ năm, khoản 1.000 USD ban đầu sẽ tăng lên khoảng 1.610 USD. Xét rằng tỷ lệ lạm phát hằng năm cao nhất trong 20 năm qua là 3%, thì trong tình huống này, đầu tư khoản tiền hiện có vào một tài khoản được ghép lãi sẽ giúp bạn có vị thế tài chính tốt hơn nhiều so với việc không đầu tư. Khái niệm giá trị thời gian của tiền giúp chúng ta hiểu rõ toàn bộ vấn đề này, từ đó đưa ra quyết định sáng suốt hơn về tiết kiệm và đầu tư cá nhân."
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "It is important to understand that interest does not always compound annually, as assumed in the examples we have already covered. In some cases, interest can be compounded quarterly, monthly, daily, or even continuously. The general rule to apply is that the more frequent the compounding period, the greater the future value of a savings amount, a bond, or any other financial instrument. This is, of course, assuming that all other variables are constant.",
+      "vi": "Điều quan trọng cần hiểu là tiền lãi không phải lúc nào cũng được ghép lãi hằng năm như giả định trong các ví dụ đã trình bày. Trong một số trường hợp, tiền lãi có thể được ghép theo quý, theo tháng, theo ngày hoặc thậm chí liên tục. Quy tắc chung là kỳ ghép lãi càng thường xuyên thì giá trị tương lai của khoản tiết kiệm, trái phiếu hoặc bất kỳ công cụ tài chính nào khác càng lớn. Tất nhiên, điều này giả định rằng mọi yếu tố khác đều không đổi.",
+      "enClean": "It is important to understand that interest does not always compound annually, as assumed in the examples we have already covered. In some cases, interest can be compounded quarterly, monthly, daily, or even continuously. The general rule to apply is that the more frequent the compounding period, the greater the future value of a savings amount, a bond, or any other financial instrument. This is, of course, assuming that all other variables are constant.",
+      "viClean": "Điều quan trọng cần hiểu là tiền lãi không phải lúc nào cũng được ghép lãi hằng năm như giả định trong các ví dụ đã trình bày. Trong một số trường hợp, tiền lãi có thể được ghép theo quý, theo tháng, theo ngày hoặc thậm chí liên tục. Quy tắc chung là kỳ ghép lãi càng thường xuyên thì giá trị tương lai của khoản tiết kiệm, trái phiếu hoặc bất kỳ công cụ tài chính nào khác càng lớn. Tất nhiên, điều này giả định rằng mọi yếu tố khác đều không đổi."
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "The math for this remains the same, but it is important that you be careful with your treatment and usage of rate (<em data-effect=\"italics\">r</em>) and number of periods (<em data-effect=\"italics\">n</em>) in your calculations.",
+      "vi": "Cách tính vẫn như cũ, nhưng bạn cần cẩn thận khi sử dụng lãi suất (<em data-effect=\"italics\">r</em>) và số kỳ (<em data-effect=\"italics\">n</em>) trong các phép tính.",
+      "enClean": "The math for this remains the same, but it is important that you be careful with your treatment and usage of rate (r) and number of periods (n) in your calculations.",
+      "viClean": "Cách tính vẫn như cũ, nhưng bạn cần cẩn thận khi sử dụng lãi suất (r) và số kỳ (n) trong các phép tính."
+    },
+    {
+      "id": "para-00035",
+      "type": "paragraph",
+      "en": "For example, $1,000 invested at 6% for a year compounded annually would be worth <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>1,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.06</mn><mo>)</mo></mrow><mn>1</mn></msup><mo>=</mo><mo>$</mo><mn>1,060.00</mn></mrow></math></span>. But that same $1,000 invested for that same period of time—one year—and earning interest at the same annual rate but compounded monthly would grow to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>1,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.005</mn><mo>)</mo></mrow><mn>12</mn></msup><mo>=</mo><mo>$</mo><mn>1,061.67</mn></mrow></math></span>, because the interest paid each month is earning interest on interest at a 6% rate. Note that we represent <em data-effect=\"italics\">r </em>as the interest paid per period <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mfrac><mrow><mn>0.06</mn><mo>&nbsp;</mo><mtext>annual interest</mtext></mrow><mrow><mn>12</mn><mo>&nbsp;</mo><mtext>months in a year</mtext></mrow></mfrac><mo>=</mo><mn>0.005</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></math></span>and <em data-effect=\"italics\">n</em> as the number of periods (12 months in a year; <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>12</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mn>1</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>12</mn></mrow></math></span>) rather than the number of years, which is only one.",
+      "vi": "Chẳng hạn, 1.000 USD được đầu tư với lãi suất 6% trong một năm và ghép lãi hằng năm sẽ có giá trị <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,06</mn><mo>)</mo></mrow><mn>1</mn></msup><mo>=</mo><mn>1.060,00</mn><mtext>&#xA0;USD</mtext></mrow></math></span>. Nhưng cũng khoản 1.000 USD đó, được đầu tư trong cùng khoảng thời gian một năm, hưởng cùng lãi suất hằng năm nhưng ghép lãi hằng tháng, sẽ tăng lên thành <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,005</mn><mo>)</mo></mrow><mn>12</mn></msup><mo>=</mo><mn>1.061,67</mn><mtext>&#xA0;USD</mtext></mrow></math></span>, vì tiền lãi được trả mỗi tháng lại tiếp tục sinh lãi theo mức 6%. Lưu ý rằng <em data-effect=\"italics\">r </em>được biểu thị là tiền lãi trả mỗi kỳ <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mfrac><mrow><mn>0,06</mn><mo>&#xA0;</mo><mtext>lãi suất hằng năm</mtext></mrow><mrow><mn>12</mn><mo>&#xA0;</mo><mtext>tháng trong năm</mtext></mrow></mfrac><mo>=</mo><mn>0,005</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mrow></math></span>và <em data-effect=\"italics\">n</em> là số kỳ (12 tháng trong một năm; <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>12</mn><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mn>1</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>12</mn></mrow></math></span>), chứ không phải số năm, vốn chỉ là một.",
+      "enClean": "For example, $1,000 invested at 6% for a year compounded annually would be worth $1,000 × (1.06)1=$1,060.00. But that same $1,000 invested for that same period of time—one year—and earning interest at the same annual rate but compounded monthly would grow to $1,000 × (1.005)12=$1,061.67, because the interest paid each month is earning interest on interest at a 6% rate. Note that we represent r as the interest paid per period 0.06 annual interest12 months in a year=0.0050.06 annual interest12 months in a year=0.005and n as the number of periods (12 months in a year; 12 × 1 = 12) rather than the number of years, which is only one.",
+      "viClean": "Chẳng hạn, 1.000 USD được đầu tư với lãi suất 6% trong một năm và ghép lãi hằng năm sẽ có giá trị 1.000 USD × (1,06)1=1.060,00 USD. Nhưng cũng khoản 1.000 USD đó, được đầu tư trong cùng khoảng thời gian một năm, hưởng cùng lãi suất hằng năm nhưng ghép lãi hằng tháng, sẽ tăng lên thành 1.000 USD × (1,005)12=1.061,67 USD, vì tiền lãi được trả mỗi tháng lại tiếp tục sinh lãi theo mức 6%. Lưu ý rằng r được biểu thị là tiền lãi trả mỗi kỳ (0,06 lãi suất hằng năm12 tháng trong năm=0,005)và n là số kỳ (12 tháng trong một năm; 12 × 1 = 12), chứ không phải số năm, vốn chỉ là một."
+    },
+    {
+      "id": "para-00036",
+      "type": "paragraph",
+      "en": "Continuing with our example, that same $1,000 in an account with interest compounded quarterly, or four times a year, would grow to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>1,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.015</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mo>$</mo><mn>1,061.36</mn></mrow></math></span> in one year. Note that this final amount ends up being greater than the annually compounded future value of $1,060.00 and slightly less than the monthly compounded future value of $1.061.67, which would appear to make logical sense.",
+      "vi": "Tiếp tục ví dụ trên, khoản 1.000 USD đó trong tài khoản ghép lãi theo quý, tức bốn lần một năm, sẽ tăng lên thành <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,015</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>1.061,36</mn><mtext>&#xA0;USD</mtext></mrow></math></span> sau một năm. Lưu ý rằng số tiền cuối kỳ này lớn hơn giá trị tương lai khi ghép lãi hằng năm là 1.060,00 USD và thấp hơn một chút so với giá trị tương lai khi ghép lãi hằng tháng là 1.061,67 USD; kết quả này phù hợp với trực giác.",
+      "enClean": "Continuing with our example, that same $1,000 in an account with interest compounded quarterly, or four times a year, would grow to $1,000 × (1.015)4=$1,061.36 in one year. Note that this final amount ends up being greater than the annually compounded future value of $1,060.00 and slightly less than the monthly compounded future value of $1.061.67, which would appear to make logical sense.",
+      "viClean": "Tiếp tục ví dụ trên, khoản 1.000 USD đó trong tài khoản ghép lãi theo quý, tức bốn lần một năm, sẽ tăng lên thành 1.000 USD × (1,015)4=1.061,36 USD sau một năm. Lưu ý rằng số tiền cuối kỳ này lớn hơn giá trị tương lai khi ghép lãi hằng năm là 1.060,00 USD và thấp hơn một chút so với giá trị tương lai khi ghép lãi hằng tháng là 1.061,67 USD; kết quả này phù hợp với trực giác."
+    },
+    {
+      "id": "para-00037",
+      "type": "paragraph",
+      "en": "The total differences in future values among annual, monthly, and quarterly compounding in these examples are insignificant, amounting to less than $1.70 in total. However, when working with larger amounts, higher interest rates, more frequent compounding periods, and longer terms, compounding periods and frequency become far more important and can generate some exceptionally large differences in future values.",
+      "vi": "Trong các ví dụ này, chênh lệch giữa giá trị tương lai khi ghép lãi hằng năm, hằng tháng và hằng quý không đáng kể, tổng cộng chưa đến 1,70 USD. Tuy nhiên, khi xét các khoản tiền lớn hơn, lãi suất cao hơn, kỳ ghép lãi thường xuyên hơn và thời hạn dài hơn, số kỳ và tần suất ghép lãi trở nên quan trọng hơn nhiều, đồng thời có thể tạo ra những chênh lệch rất lớn về giá trị tương lai.",
+      "enClean": "The total differences in future values among annual, monthly, and quarterly compounding in these examples are insignificant, amounting to less than $1.70 in total. However, when working with larger amounts, higher interest rates, more frequent compounding periods, and longer terms, compounding periods and frequency become far more important and can generate some exceptionally large differences in future values.",
+      "viClean": "Trong các ví dụ này, chênh lệch giữa giá trị tương lai khi ghép lãi hằng năm, hằng tháng và hằng quý không đáng kể, tổng cộng chưa đến 1,70 USD. Tuy nhiên, khi xét các khoản tiền lớn hơn, lãi suất cao hơn, kỳ ghép lãi thường xuyên hơn và thời hạn dài hơn, số kỳ và tần suất ghép lãi trở nên quan trọng hơn nhiều, đồng thời có thể tạo ra những chênh lệch rất lớn về giá trị tương lai."
+    },
+    {
+      "id": "para-00038",
+      "type": "paragraph",
+      "en": "Ten million dollars at 12% growth for one year and compounded annually amounts to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>10,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><mo>(</mo><mn>1.12</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>$</mo><mn>11,200,000</mn></mrow></math></span>, while 10 million dollars on the same terms but compounded quarterly will produce <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>10,000,000</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.03</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mo>$</mo><mn>11,255,088.10</mn></mrow></math></span>. Most wealthy and rational investors and savers would be very pleased to earn that additional $55,088.10 by simply having their funds in an account that features quarterly compounding.",
+      "vi": "Mười triệu đô la tăng trưởng với mức 12% trong một năm và ghép lãi hằng năm sẽ thành <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><mo>(</mo><mn>1,12</mn><mo>)</mo><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>11.200.000</mn><mtext>&#xA0;USD</mtext></mrow></math></span>, trong khi 10 triệu USD với các điều kiện tương tự nhưng ghép lãi theo quý sẽ tạo ra <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>10.000.000</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,03</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>11.255.088,10</mn><mtext>&#xA0;USD</mtext></mrow></math></span>. Hầu hết các nhà đầu tư và người tiết kiệm giàu có, có lý trí đều sẽ rất hài lòng khi nhận thêm 55.088,10 USD chỉ bằng cách gửi tiền vào một tài khoản có tính năng ghép lãi theo quý.",
+      "enClean": "Ten million dollars at 12% growth for one year and compounded annually amounts to $10,000 × (1.12) = $11,200,000, while 10 million dollars on the same terms but compounded quarterly will produce $10,000,000 × (1.03)4=$11,255,088.10. Most wealthy and rational investors and savers would be very pleased to earn that additional $55,088.10 by simply having their funds in an account that features quarterly compounding.",
+      "viClean": "Mười triệu đô la tăng trưởng với mức 12% trong một năm và ghép lãi hằng năm sẽ thành 10.000 USD × (1,12) = 11.200.000 USD, trong khi 10 triệu USD với các điều kiện tương tự nhưng ghép lãi theo quý sẽ tạo ra 10.000.000 USD × (1,03)4=11.255.088,10 USD. Hầu hết các nhà đầu tư và người tiết kiệm giàu có, có lý trí đều sẽ rất hài lòng khi nhận thêm 55.088,10 USD chỉ bằng cách gửi tiền vào một tài khoản có tính năng ghép lãi theo quý."
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "In another example, $200 at 60% interest, compounded annually for six years, becomes <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>200</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.6</mn><mo>)</mo></mrow><mn>6</mn></msup><mo>=</mo><mo>$</mo><mn>3,355.44</mn></mrow></math></span>, while this same amount compounded quarterly grows to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>200</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.15</mn><mo>)</mo></mrow><mn>24</mn></msup><mo>=</mo><mo>$</mo><mn>5,725.04</mn></mrow></math></span>.",
+      "vi": "Trong một ví dụ khác, 200 USD hưởng lãi suất 60%, ghép lãi hằng năm trong sáu năm, sẽ tăng thành <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>200</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,6</mn><mo>)</mo></mrow><mn>6</mn></msup><mo>=</mo><mn>3.355,44</mn><mtext>&#xA0;USD</mtext></mrow></math></span>, trong khi cùng khoản tiền đó nếu ghép lãi theo quý sẽ tăng thành <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>200</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,15</mn><mo>)</mo></mrow><mn>24</mn></msup><mo>=</mo><mn>5.725,04</mn><mtext>&#xA0;USD</mtext></mrow></math></span>.",
+      "enClean": "In another example, $200 at 60% interest, compounded annually for six years, becomes $200 × (1.6)6=$3,355.44, while this same amount compounded quarterly grows to $200 × (1.15)24=$5,725.04.",
+      "viClean": "Trong một ví dụ khác, 200 USD hưởng lãi suất 60%, ghép lãi hằng năm trong sáu năm, sẽ tăng thành 200 USD × (1,6)6=3.355,44 USD, trong khi cùng khoản tiền đó nếu ghép lãi theo quý sẽ tăng thành 200 USD × (1,15)24=5.725,04 USD."
+    },
+    {
+      "id": "para-00040",
+      "type": "paragraph",
+      "en": "An amount of $1 at 3%, compounded annually for 100 years, will be worth <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>1</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.03</mn><mo>)</mo></mrow><mn>100</mn></msup><mo>=</mo><mo>$</mo><mn>19.22</mn></mrow></math></span>. The same dollar at the same interest rate, compounded monthly over the course of a century, will grow to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mo>$</mo><mn>1</mn><mo>&nbsp;</mo><mo>×</mo><mo>&nbsp;</mo><msup><mrow><mo>(</mo><mn>1.0025</mn><mo>)</mo></mrow><mrow><mn>1,200</mn></mrow></msup><mo>=</mo><mo>$</mo><mn>397.44</mn></mrow></math></span>.",
+      "vi": "Một khoản tiền 1 USD với lãi suất 3%, ghép lãi hằng năm trong 100 năm, sẽ có giá trị là <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,03</mn><mo>)</mo></mrow><mn>100</mn></msup><mo>=</mo><mn>19,22</mn><mtext>&#xA0;USD</mtext></mrow></math></span>. Cùng khoản tiền đó, với cùng mức lãi suất, nếu ghép lãi hằng tháng trong một thế kỷ, sẽ tăng lên thành <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>1</mn><mtext>&#xA0;USD</mtext><mo>&#xA0;</mo><mo>×</mo><mo>&#xA0;</mo><msup><mrow><mo>(</mo><mn>1,0025</mn><mo>)</mo></mrow><mrow><mn>1.200</mn></mrow></msup><mo>=</mo><mn>397,44</mn><mtext>&#xA0;USD</mtext></mrow></math></span>.",
+      "enClean": "An amount of $1 at 3%, compounded annually for 100 years, will be worth $1 × (1.03)100=$19.22. The same dollar at the same interest rate, compounded monthly over the course of a century, will grow to $1 × (1.0025)1,200=$397.44.",
+      "viClean": "Một khoản tiền 1 USD với lãi suất 3%, ghép lãi hằng năm trong 100 năm, sẽ có giá trị là 1 USD × (1,03)100=19,22 USD. Cùng khoản tiền đó, với cùng mức lãi suất, nếu ghép lãi hằng tháng trong một thế kỷ, sẽ tăng lên thành 1 USD × (1,0025)1.200=397,44 USD."
+    },
+    {
+      "id": "para-00041",
+      "type": "paragraph",
+      "en": "This would all seem to make sense due to the fact that in situations when compounding increases in frequency, interest income is being received during the year as opposed to at the end of the year and thus grows more rapidly to become a larger and more valuable sum of money. This is important because we know through the concept of TVM that having money now is more useful to us than having that same amount of money at some later point in time.",
+      "vi": "Điều này có vẻ hợp lý vì khi tần suất ghép lãi tăng lên, thu nhập lãi được nhận trong năm thay vì vào cuối năm, do đó tăng nhanh hơn và trở thành một khoản tiền lớn hơn, có giá trị cao hơn. Điều này quan trọng vì theo khái niệm giá trị thời gian của tiền (TVM), có tiền ngay bây giờ hữu ích hơn đối với chúng ta so với việc có cùng một khoản tiền vào một thời điểm nào đó trong tương lai.",
+      "enClean": "This would all seem to make sense due to the fact that in situations when compounding increases in frequency, interest income is being received during the year as opposed to at the end of the year and thus grows more rapidly to become a larger and more valuable sum of money. This is important because we know through the concept of TVM that having money now is more useful to us than having that same amount of money at some later point in time.",
+      "viClean": "Điều này có vẻ hợp lý vì khi tần suất ghép lãi tăng lên, thu nhập lãi được nhận trong năm thay vì vào cuối năm, do đó tăng nhanh hơn và trở thành một khoản tiền lớn hơn, có giá trị cao hơn. Điều này quan trọng vì theo khái niệm giá trị thời gian của tiền (TVM), có tiền ngay bây giờ hữu ích hơn đối với chúng ta so với việc có cùng một khoản tiền vào một thời điểm nào đó trong tương lai."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "The Rule of 72",
+      "vi": "Quy tắc 72",
+      "enClean": "The Rule of 72",
+      "viClean": "Quy tắc 72"
+    },
+    {
+      "id": "para-00042",
+      "type": "paragraph",
+      "en": "The rule of 72 is a simple and often very useful mathematical shortcut that can help you estimate the impact of any interest or growth rate and can be used in situations ranging from financial calculations to projections of population growth. The formula for the rule of 72 is expressed as the unknown (the required amount of time to double a value) calculated by taking the number 72 and dividing it by the known interest rate or growth rate. When using this formula, it is important to note that the rate should be expressed as a whole integer, not as a percentage. So, as a result, we have",
+      "vi": "Quy tắc 72 là một mẹo tính toán đơn giản và thường rất hữu ích, giúp bạn ước tính tác động của bất kỳ mức lãi suất hoặc tốc độ tăng trưởng nào; quy tắc này có thể được áp dụng trong nhiều tình huống, từ tính toán tài chính đến dự báo tăng trưởng dân số. Công thức của quy tắc 72 xác định đại lượng chưa biết (thời gian cần thiết để một giá trị tăng gấp đôi) bằng cách lấy 72 chia cho lãi suất hoặc tốc độ tăng trưởng đã biết. Khi sử dụng công thức này, cần lưu ý biểu thị tỷ lệ dưới dạng số nguyên, không phải phần trăm. Do đó, ta có",
+      "enClean": "The rule of 72 is a simple and often very useful mathematical shortcut that can help you estimate the impact of any interest or growth rate and can be used in situations ranging from financial calculations to projections of population growth. The formula for the rule of 72 is expressed as the unknown (the required amount of time to double a value) calculated by taking the number 72 and dividing it by the known interest rate or growth rate. When using this formula, it is important to note that the rate should be expressed as a whole integer, not as a percentage. So, as a result, we have",
+      "viClean": "Quy tắc 72 là một mẹo tính toán đơn giản và thường rất hữu ích, giúp bạn ước tính tác động của bất kỳ mức lãi suất hoặc tốc độ tăng trưởng nào; quy tắc này có thể được áp dụng trong nhiều tình huống, từ tính toán tài chính đến dự báo tăng trưởng dân số. Công thức của quy tắc 72 xác định đại lượng chưa biết (thời gian cần thiết để một giá trị tăng gấp đôi) bằng cách lấy 72 chia cho lãi suất hoặc tốc độ tăng trưởng đã biết. Khi sử dụng công thức này, cần lưu ý biểu thị tỷ lệ dưới dạng số nguyên, không phải phần trăm. Do đó, ta có"
+    },
+    {
+      "id": "eq-00007",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Years for an Amount to Double</mtext><mo>=</mo><mfrac><mn>72</mn><mtext>Interest or Growth Rate</mtext></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.37)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtext>Số năm để một khoản tiền tăng gấp đôi</mtext><mo>=</mo><mfrac><mn>72</mn><mtext>Lãi suất hoặc tốc độ tăng trưởng</mtext></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(7.37)</div></div>",
+      "enClean": "Years for an Amount to Double = 72/(Interest or Growth Rate)",
+      "viClean": "Số năm để một khoản tiền tăng gấp đôi = 72/(Lãi suất hoặc tốc độ tăng trưởng)"
+    },
+    {
+      "id": "para-00043",
+      "type": "paragraph",
+      "en": "This formula can be extremely practical when working with financial estimates or projections and for understanding how compound interest can have a dramatic effect on an original amount or monetary balance.",
+      "vi": "Công thức này có thể rất hữu ích khi lập các ước tính hoặc dự báo tài chính, cũng như để hiểu tác động đáng kể mà lãi kép có thể tạo ra đối với số tiền ban đầu hoặc số dư tiền tệ.",
+      "enClean": "This formula can be extremely practical when working with financial estimates or projections and for understanding how compound interest can have a dramatic effect on an original amount or monetary balance.",
+      "viClean": "Công thức này có thể rất hữu ích khi lập các ước tính hoặc dự báo tài chính, cũng như để hiểu tác động đáng kể mà lãi kép có thể tạo ra đối với số tiền ban đầu hoặc số dư tiền tệ."
+    },
+    {
+      "id": "para-00044",
+      "type": "paragraph",
+      "en": "Following are just a few examples of how the rule of 72 can help you solve problems very quickly and very easily, often enabling you to solve them “in your head,” without the need for a calculator or spreadsheet.",
+      "vi": "Sau đây là một vài ví dụ về cách quy tắc 72 giúp bạn giải bài tập nhanh chóng và dễ dàng, thường cho phép bạn tính nhẩm mà không cần dùng máy tính hoặc bảng tính.",
+      "enClean": "Following are just a few examples of how the rule of 72 can help you solve problems very quickly and very easily, often enabling you to solve them “in your head,” without the need for a calculator or spreadsheet.",
+      "viClean": "Sau đây là một vài ví dụ về cách quy tắc 72 giúp bạn giải bài tập nhanh chóng và dễ dàng, thường cho phép bạn tính nhẩm mà không cần dùng máy tính hoặc bảng tính."
+    },
+    {
+      "id": "para-00045",
+      "type": "paragraph",
+      "en": "Let’s say you are interested in knowing how long it will take your savings account balance to double. If your account earns an interest rate of 9%, your money will take <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>9</mn></mrow></math></span> or 8, years to double. However, if you are earning only 6% on this same investment, your money will take <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>6</mn></mrow></math></span>, or 12, years to double.",
+      "vi": "Giả sử bạn muốn biết số dư tài khoản tiết kiệm của mình mất bao lâu để tăng gấp đôi. Nếu tài khoản có lãi suất 9%, số tiền của bạn sẽ mất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>9</mn></mrow></math></span>, tức 8 năm, để tăng gấp đôi. Tuy nhiên, nếu khoản đầu tư này chỉ sinh lãi 6%, số tiền của bạn sẽ mất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>6</mn></mrow></math></span>, tức 12 năm, để tăng gấp đôi.",
+      "enClean": "Let’s say you are interested in knowing how long it will take your savings account balance to double. If your account earns an interest rate of 9%, your money will take 72/9 or 8, years to double. However, if you are earning only 6% on this same investment, your money will take 72/6, or 12, years to double.",
+      "viClean": "Giả sử bạn muốn biết số dư tài khoản tiết kiệm của mình mất bao lâu để tăng gấp đôi. Nếu tài khoản có lãi suất 9%, số tiền của bạn sẽ mất 72/9, tức 8 năm, để tăng gấp đôi. Tuy nhiên, nếu khoản đầu tư này chỉ sinh lãi 6%, số tiền của bạn sẽ mất 72/6, tức 12 năm, để tăng gấp đôi."
+    },
+    {
+      "id": "para-00046",
+      "type": "paragraph",
+      "en": "Now let’s say you have a specific future purchasing need and you know that you will need to double your money in five years. In this case, you would be required to invest it at an interest rate of <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>5</mn></mrow></math></span>, or 14.4%. Through these sample examples, it is easy to see how relatively small changes in a growth or interest rate can have significant impact on the time required for a balance to double in size.",
+      "vi": "Giả sử bạn có một nhu cầu chi tiêu cụ thể trong tương lai và biết rằng mình cần làm cho số tiền tăng gấp đôi trong năm năm. Trong trường hợp này, bạn cần đầu tư với lãi suất <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>5</mn></mrow></math></span>, tức 14,4%. Các ví dụ trên cho thấy những thay đổi tương đối nhỏ về tốc độ tăng trưởng hoặc lãi suất có thể ảnh hưởng đáng kể đến thời gian cần thiết để số dư tăng gấp đôi.",
+      "enClean": "Now let’s say you have a specific future purchasing need and you know that you will need to double your money in five years. In this case, you would be required to invest it at an interest rate of 72/5, or 14.4%. Through these sample examples, it is easy to see how relatively small changes in a growth or interest rate can have significant impact on the time required for a balance to double in size.",
+      "viClean": "Giả sử bạn có một nhu cầu chi tiêu cụ thể trong tương lai và biết rằng mình cần làm cho số tiền tăng gấp đôi trong năm năm. Trong trường hợp này, bạn cần đầu tư với lãi suất 72/5, tức 14,4%. Các ví dụ trên cho thấy những thay đổi tương đối nhỏ về tốc độ tăng trưởng hoặc lãi suất có thể ảnh hưởng đáng kể đến thời gian cần thiết để số dư tăng gấp đôi."
+    },
+    {
+      "id": "para-00047",
+      "type": "paragraph",
+      "en": "To further illustrate some uses of the rule of 72, let’s say we have a scenario in which we know that a country’s <span data-type=\"term\" id=\"term-00015\" group-by=\"g\">gross domestic product</span> is growing at 4% a year. By using the rule of 72 formula, we can determine that it will take the economy 72/4, or 18, years to effectively double.",
+      "vi": "Để minh họa thêm một số ứng dụng của quy tắc 72, giả sử tổng sản phẩm quốc nội của một quốc gia <span data-type=\"term\" id=\"term-00015\" group-by=\"g\"></span>tăng trưởng 4% mỗi năm. Áp dụng công thức quy tắc 72, ta xác định được nền kinh tế cần 72/4, tức 18 năm, để tăng gấp đôi.",
+      "enClean": "To further illustrate some uses of the rule of 72, let’s say we have a scenario in which we know that a country’s gross domestic product is growing at 4% a year. By using the rule of 72 formula, we can determine that it will take the economy 72/4, or 18, years to effectively double.",
+      "viClean": "Để minh họa thêm một số ứng dụng của quy tắc 72, giả sử tổng sản phẩm quốc nội của một quốc gia tăng trưởng 4% mỗi năm. Áp dụng công thức quy tắc 72, ta xác định được nền kinh tế cần 72/4, tức 18 năm, để tăng gấp đôi."
+    },
+    {
+      "id": "para-00048",
+      "type": "paragraph",
+      "en": "Now, if the economic growth slips to 2%, the economy will double in <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>2</mn></mrow></math></span>, or 36, years. However, if the rate of growth increases to 11%, the economy will effectively double in <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>11</mn></mrow></math></span>, or 6.55, years. By performing such calculations, it becomes obvious that reducing the time it takes to grow an economy, or increasing its rate of growth, could end up being very important to a population, given its current level of technological innovation and development.",
+      "vi": "Nếu tốc độ tăng trưởng kinh tế giảm xuống còn 2%, nền kinh tế sẽ tăng gấp đôi trong <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>2</mn></mrow></math></span>, tức 36 năm. Tuy nhiên, nếu tốc độ tăng trưởng tăng lên 11%, nền kinh tế sẽ tăng gấp đôi trong <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>11</mn></mrow></math></span>, tức 6,55 năm. Những phép tính này cho thấy việc rút ngắn thời gian tăng trưởng của nền kinh tế hoặc nâng cao tốc độ tăng trưởng có thể rất quan trọng đối với người dân, xét đến trình độ đổi mới công nghệ và phát triển hiện tại.",
+      "enClean": "Now, if the economic growth slips to 2%, the economy will double in 72/2, or 36, years. However, if the rate of growth increases to 11%, the economy will effectively double in 72/11, or 6.55, years. By performing such calculations, it becomes obvious that reducing the time it takes to grow an economy, or increasing its rate of growth, could end up being very important to a population, given its current level of technological innovation and development.",
+      "viClean": "Nếu tốc độ tăng trưởng kinh tế giảm xuống còn 2%, nền kinh tế sẽ tăng gấp đôi trong 72/2, tức 36 năm. Tuy nhiên, nếu tốc độ tăng trưởng tăng lên 11%, nền kinh tế sẽ tăng gấp đôi trong 72/11, tức 6,55 năm. Những phép tính này cho thấy việc rút ngắn thời gian tăng trưởng của nền kinh tế hoặc nâng cao tốc độ tăng trưởng có thể rất quan trọng đối với người dân, xét đến trình độ đổi mới công nghệ và phát triển hiện tại."
+    },
+    {
+      "id": "para-00049",
+      "type": "paragraph",
+      "en": "It is also very easy to use the rule of 72 to express future costs being impacted by inflation or future savings amounts that are earning interest.",
+      "vi": "Quy tắc 72 cũng rất dễ áp dụng để biểu thị mức tăng của các khoản chi phí trong tương lai do lạm phát hoặc số tiền tiết kiệm trong tương lai có sinh lãi.",
+      "enClean": "It is also very easy to use the rule of 72 to express future costs being impacted by inflation or future savings amounts that are earning interest.",
+      "viClean": "Quy tắc 72 cũng rất dễ áp dụng để biểu thị mức tăng của các khoản chi phí trong tương lai do lạm phát hoặc số tiền tiết kiệm trong tương lai có sinh lãi."
+    },
+    {
+      "id": "para-00050",
+      "type": "paragraph",
+      "en": "To apply another example, if the inflation rate in an economy were to increase from 2% to 3%, consumers would lose half of the purchasing power of their money. This is calculated as the value of their money doubling in <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>3</mn></mrow></math></span>, or 24, years as compared to <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>2</mn></mrow></math></span>, or 36, years—quite a substantial difference.",
+      "vi": "Lấy một ví dụ khác: nếu tỷ lệ lạm phát trong nền kinh tế tăng từ 2% lên 3%, người tiêu dùng sẽ mất một nửa sức mua của đồng tiền. Điều này được tính bằng thời gian để giá trị đồng tiền tăng gấp đôi: <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>3</mn></mrow></math></span>, tức 24 năm, so với <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>2</mn></mrow></math></span>, tức 36 năm, một chênh lệch khá đáng kể.",
+      "enClean": "To apply another example, if the inflation rate in an economy were to increase from 2% to 3%, consumers would lose half of the purchasing power of their money. This is calculated as the value of their money doubling in 72/3, or 24, years as compared to 72/2, or 36, years—quite a substantial difference.",
+      "viClean": "Lấy một ví dụ khác: nếu tỷ lệ lạm phát trong nền kinh tế tăng từ 2% lên 3%, người tiêu dùng sẽ mất một nửa sức mua của đồng tiền. Điều này được tính bằng thời gian để giá trị đồng tiền tăng gấp đôi: 72/3, tức 24 năm, so với 72/2, tức 36 năm, một chênh lệch khá đáng kể."
+    },
+    {
+      "id": "para-00051",
+      "type": "paragraph",
+      "en": "Now, let’s say that tuition costs at a certain college are increasing at a rate of 7% per year, which happens to be greater than current inflation rates. In this case, tuition costs would end up doubling in <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>7</mn></mrow></math></span>, or about 10.3, years.",
+      "vi": "Giả sử học phí tại một trường đại học tăng với tốc độ 7% mỗi năm, cao hơn mức lạm phát hiện tại. Khi đó, học phí sẽ tăng gấp đôi trong <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>7</mn></mrow></math></span>, tức khoảng 10,3 năm.",
+      "enClean": "Now, let’s say that tuition costs at a certain college are increasing at a rate of 7% per year, which happens to be greater than current inflation rates. In this case, tuition costs would end up doubling in 72/7, or about 10.3, years.",
+      "viClean": "Giả sử học phí tại một trường đại học tăng với tốc độ 7% mỗi năm, cao hơn mức lạm phát hiện tại. Khi đó, học phí sẽ tăng gấp đôi trong 72/7, tức khoảng 10,3 năm."
+    },
+    {
+      "id": "para-00052",
+      "type": "paragraph",
+      "en": "In an example related to personal finance, we can say that if you happen to have an annual percentage rate of 24% interest on your credit card and you do not make any payments to reduce your balance, the total amount you owe to the credit card company will double in only <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>24</mn></mrow></math></span>, or 3, years.",
+      "vi": "Trong một ví dụ về tài chính cá nhân, giả sử thẻ tín dụng của bạn có lãi suất phần trăm năm là 24% và bạn không thanh toán khoản nào để giảm số dư nợ. Khi đó, tổng số tiền bạn nợ công ty phát hành thẻ tín dụng sẽ tăng gấp đôi chỉ trong <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>24</mn></mrow></math></span>, tức 3 năm.",
+      "enClean": "In an example related to personal finance, we can say that if you happen to have an annual percentage rate of 24% interest on your credit card and you do not make any payments to reduce your balance, the total amount you owe to the credit card company will double in only 72/24, or 3, years.",
+      "viClean": "Trong một ví dụ về tài chính cá nhân, giả sử thẻ tín dụng của bạn có lãi suất phần trăm năm là 24% và bạn không thanh toán khoản nào để giảm số dư nợ. Khi đó, tổng số tiền bạn nợ công ty phát hành thẻ tín dụng sẽ tăng gấp đôi chỉ trong 72/24, tức 3 năm."
+    },
+    {
+      "id": "para-00053",
+      "type": "paragraph",
+      "en": "So, as we have seen, the rule of 72 can clearly demonstrate how a relatively small difference of 1 percentage point in GDP growth or inflation rates can have significant effects on any short- or long-term economic forecasting models.",
+      "vi": "Như vậy, quy tắc 72 cho thấy rõ mức chênh lệch tương đối nhỏ, chỉ 1 điểm phần trăm, trong tốc độ tăng trưởng GDP hoặc lạm phát có thể tác động đáng kể đến các mô hình dự báo kinh tế ngắn hạn hoặc dài hạn.",
+      "enClean": "So, as we have seen, the rule of 72 can clearly demonstrate how a relatively small difference of 1 percentage point in GDP growth or inflation rates can have significant effects on any short- or long-term economic forecasting models.",
+      "viClean": "Như vậy, quy tắc 72 cho thấy rõ mức chênh lệch tương đối nhỏ, chỉ 1 điểm phần trăm, trong tốc độ tăng trưởng GDP hoặc lạm phát có thể tác động đáng kể đến các mô hình dự báo kinh tế ngắn hạn hoặc dài hạn."
+    },
+    {
+      "id": "para-00054",
+      "type": "paragraph",
+      "en": "It is important to understand that the rule of 72 can be applied in any scenario where we have a quantity or an amount that is in the process of growing or is expected to grow for any period of time into the future. A good nonfinancial use of the rule of 72 might be to apply it to some population projections. For example, an increase in a country’s population growth rate from 2% to 3% could present a serious problem for the planning of facilities and infrastructure in that country. Instead of needing to double overall economic capacity in <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>2</mn></mrow></math></span> or 36, years, capacity would have to be expanded in only <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>3</mn></mrow></math></span>, or 24, years. It is easy to see how dramatic an effect this would be when we consider that the entire schedule for growth or infrastructure would be reduced by 12 years due to a simple and relatively small 1% increase in population growth.",
+      "vi": "Điều quan trọng cần hiểu là quy tắc 72 có thể được áp dụng trong mọi tình huống khi một đại lượng hoặc số lượng đang tăng trưởng, hoặc được dự kiến sẽ tăng trưởng trong một khoảng thời gian nào đó trong tương lai. Một ứng dụng hữu ích của quy tắc 72 ngoài lĩnh vực tài chính là áp dụng vào một số dự báo dân số. Chẳng hạn, tốc độ tăng trưởng dân số của một quốc gia tăng từ 2% lên 3% có thể gây ra vấn đề nghiêm trọng cho việc quy hoạch cơ sở vật chất và hạ tầng tại quốc gia đó. Thay vì cần 36 năm để tăng gấp đôi năng lực kinh tế tổng thể, tức <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>2</mn></mrow></math></span>, năng lực này sẽ phải được mở rộng chỉ trong 24 năm, tức <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mn>72</mn><mo>/</mo><mn>3</mn></mrow></math></span>. Có thể dễ dàng nhận thấy tác động sâu sắc của thay đổi này: toàn bộ tiến độ phát triển hoặc xây dựng hạ tầng sẽ được rút ngắn 12 năm chỉ vì tốc độ tăng trưởng dân số tăng thêm 1%, một mức tăng tương đối nhỏ.",
+      "enClean": "It is important to understand that the rule of 72 can be applied in any scenario where we have a quantity or an amount that is in the process of growing or is expected to grow for any period of time into the future. A good nonfinancial use of the rule of 72 might be to apply it to some population projections. For example, an increase in a country’s population growth rate from 2% to 3% could present a serious problem for the planning of facilities and infrastructure in that country. Instead of needing to double overall economic capacity in 72/2 or 36, years, capacity would have to be expanded in only 72/3, or 24, years. It is easy to see how dramatic an effect this would be when we consider that the entire schedule for growth or infrastructure would be reduced by 12 years due to a simple and relatively small 1% increase in population growth.",
+      "viClean": "Điều quan trọng cần hiểu là quy tắc 72 có thể được áp dụng trong mọi tình huống khi một đại lượng hoặc số lượng đang tăng trưởng, hoặc được dự kiến sẽ tăng trưởng trong một khoảng thời gian nào đó trong tương lai. Một ứng dụng hữu ích của quy tắc 72 ngoài lĩnh vực tài chính là áp dụng vào một số dự báo dân số. Chẳng hạn, tốc độ tăng trưởng dân số của một quốc gia tăng từ 2% lên 3% có thể gây ra vấn đề nghiêm trọng cho việc quy hoạch cơ sở vật chất và hạ tầng tại quốc gia đó. Thay vì cần 36 năm để tăng gấp đôi năng lực kinh tế tổng thể, tức 72/2, năng lực này sẽ phải được mở rộng chỉ trong 24 năm, tức 72/3. Có thể dễ dàng nhận thấy tác động sâu sắc của thay đổi này: toàn bộ tiến độ phát triển hoặc xây dựng hạ tầng sẽ được rút ngắn 12 năm chỉ vì tốc độ tăng trưởng dân số tăng thêm 1%, một mức tăng tương đối nhỏ."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Investing and Risk",
+      "vi": "Đầu tư và rủi ro",
+      "enClean": "Investing and Risk",
+      "viClean": "Đầu tư và rủi ro"
+    },
+    {
+      "id": "para-00055",
+      "type": "paragraph",
+      "en": "Investing is usually a sound financial strategy if you have the money to do so. When investing, however, there are certain risks you should always consider first when applying the concepts of the time value of money. For example, making the decision to take $1,000 and invest it in your favorite company, even if it is expected to provide a 5% return each year, is not a guarantee that you will earn that return—or any return at all, for that matter. Instead, as with any investment, you will be accepting the risk of losing some or even all of your money in exchange for the opportunity to beat inflation and increase your future overall wealth. Essentially, it is risk and return that are responsible for the entire idea of the time value of money.",
+      "vi": "Đầu tư thường là một chiến lược tài chính hợp lý nếu bạn có đủ tiền để thực hiện. Tuy nhiên, khi đầu tư, bạn cần luôn cân nhắc một số rủi ro nhất định trước khi áp dụng các khái niệm về giá trị thời gian của tiền. Chẳng hạn, quyết định dùng 1.000 USD để đầu tư vào công ty bạn yêu thích, dù khoản đầu tư được kỳ vọng mang lại tỷ suất sinh lời 5% mỗi năm, không đảm bảo rằng bạn sẽ đạt được mức tỷ suất sinh lời đó, hay bất kỳ khoản sinh lời nào. Cũng như mọi khoản đầu tư khác, bạn chấp nhận rủi ro mất một phần hoặc thậm chí toàn bộ số tiền của mình để có cơ hội vượt qua lạm phát và gia tăng tài sản tổng thể trong tương lai. Về cơ bản, rủi ro và tỷ suất sinh lời là nền tảng của toàn bộ khái niệm giá trị thời gian của tiền.",
+      "enClean": "Investing is usually a sound financial strategy if you have the money to do so. When investing, however, there are certain risks you should always consider first when applying the concepts of the time value of money. For example, making the decision to take $1,000 and invest it in your favorite company, even if it is expected to provide a 5% return each year, is not a guarantee that you will earn that return—or any return at all, for that matter. Instead, as with any investment, you will be accepting the risk of losing some or even all of your money in exchange for the opportunity to beat inflation and increase your future overall wealth. Essentially, it is risk and return that are responsible for the entire idea of the time value of money.",
+      "viClean": "Đầu tư thường là một chiến lược tài chính hợp lý nếu bạn có đủ tiền để thực hiện. Tuy nhiên, khi đầu tư, bạn cần luôn cân nhắc một số rủi ro nhất định trước khi áp dụng các khái niệm về giá trị thời gian của tiền. Chẳng hạn, quyết định dùng 1.000 USD để đầu tư vào công ty bạn yêu thích, dù khoản đầu tư được kỳ vọng mang lại tỷ suất sinh lời 5% mỗi năm, không đảm bảo rằng bạn sẽ đạt được mức tỷ suất sinh lời đó, hay bất kỳ khoản sinh lời nào. Cũng như mọi khoản đầu tư khác, bạn chấp nhận rủi ro mất một phần hoặc thậm chí toàn bộ số tiền của mình để có cơ hội vượt qua lạm phát và gia tăng tài sản tổng thể trong tương lai. Về cơ bản, rủi ro và tỷ suất sinh lời là nền tảng của toàn bộ khái niệm giá trị thời gian của tiền."
+    },
+    {
+      "id": "para-00056",
+      "type": "paragraph",
+      "en": "Risk and return are the factors that will cause a rational person to believe that a dollar risked should end up earning more than that single dollar.",
+      "vi": "Rủi ro và tỷ suất sinh lời là những yếu tố khiến một người duy lý tin rằng một đô la được đem ra chịu rủi ro sẽ tạo ra khoản thu lớn hơn chính một đô la đó.",
+      "enClean": "Risk and return are the factors that will cause a rational person to believe that a dollar risked should end up earning more than that single dollar.",
+      "viClean": "Rủi ro và tỷ suất sinh lời là những yếu tố khiến một người duy lý tin rằng một đô la được đem ra chịu rủi ro sẽ tạo ra khoản thu lớn hơn chính một đô la đó."
+    },
+    {
+      "id": "para-00057",
+      "type": "paragraph",
+      "en": "To summarize, the concept of the time value of money and the related TVM formulas are extremely important because they can be used in different circumstances to help investors and savers understand the value of their money today relative to its earning potential in the future. TVM is critical to understanding the effect that inflation has on your money and why saving your money early can help increase the value of your savings dollars by giving them time to grow and outpace the effects of inflation.",
+      "vi": "Tóm lại, khái niệm giá trị thời gian của tiền và các công thức TVM liên quan vô cùng quan trọng vì có thể được sử dụng trong nhiều hoàn cảnh khác nhau, giúp nhà đầu tư và người tiết kiệm hiểu được giá trị của tiền hiện nay so với tiềm năng sinh lời của tiền trong tương lai. TVM đóng vai trò thiết yếu trong việc hiểu tác động của lạm phát đối với tiền của bạn và lý do việc tiết kiệm sớm có thể giúp gia tăng giá trị khoản tiết kiệm nhờ tạo điều kiện cho khoản tiền tăng trưởng và vượt qua tác động của lạm phát.",
+      "enClean": "To summarize, the concept of the time value of money and the related TVM formulas are extremely important because they can be used in different circumstances to help investors and savers understand the value of their money today relative to its earning potential in the future. TVM is critical to understanding the effect that inflation has on your money and why saving your money early can help increase the value of your savings dollars by giving them time to grow and outpace the effects of inflation.",
+      "viClean": "Tóm lại, khái niệm giá trị thời gian của tiền và các công thức TVM liên quan vô cùng quan trọng vì có thể được sử dụng trong nhiều hoàn cảnh khác nhau, giúp nhà đầu tư và người tiết kiệm hiểu được giá trị của tiền hiện nay so với tiềm năng sinh lời của tiền trong tương lai. TVM đóng vai trò thiết yếu trong việc hiểu tác động của lạm phát đối với tiền của bạn và lý do việc tiết kiệm sớm có thể giúp gia tăng giá trị khoản tiết kiệm nhờ tạo điều kiện cho khoản tiền tăng trưởng và vượt qua tác động của lạm phát."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Opportunity Costs",
+      "vi": "Chi phí cơ hội",
+      "enClean": "Opportunity Costs",
+      "viClean": "Chi phí cơ hội"
+    },
+    {
+      "id": "para-00058",
+      "type": "paragraph",
+      "en": "The concept of <span data-type=\"term\" id=\"term-00016\" group-by=\"o\">opportunity cost</span> arises from the idea that there will always be possible options that are sacrificed with every option we decide on or for every choice that we make. For example, let’s consider the decision to go to college after you graduate from high school. This decision, as with just about any other, will involve evaluating opportunity costs. If you choose to go to college, this will result in your sacrificing four years of potential earnings that you could have had if you had decided to take a job instead of attending school. Also, in addition to the lost salary, you would be losing out on four years of work experience that could have had a positive impact on your résumé or your future earnings prospects.",
+      "vi": "Khái niệm <span data-type=\"term\" id=\"term-00016\" group-by=\"o\">chi phí cơ hội</span> bắt nguồn từ thực tế rằng mỗi khi quyết định chọn một phương án hay đưa ra một lựa chọn, chúng ta luôn phải từ bỏ những phương án khả thi khác. Chẳng hạn, hãy xem xét quyết định học đại học sau khi tốt nghiệp trung học phổ thông. Cũng như hầu hết các quyết định khác, quyết định này đòi hỏi phải đánh giá chi phí cơ hội. Nếu chọn học đại học, bạn sẽ từ bỏ khoản thu nhập tiềm năng trong bốn năm, vốn có thể kiếm được nếu chọn đi làm thay vì đi học. Ngoài khoản tiền lương bị mất, bạn cũng bỏ lỡ bốn năm kinh nghiệm làm việc, vốn có thể tác động tích cực đến sơ yếu lý lịch hoặc triển vọng thu nhập trong tương lai.",
+      "enClean": "The concept of opportunity cost arises from the idea that there will always be possible options that are sacrificed with every option we decide on or for every choice that we make. For example, let’s consider the decision to go to college after you graduate from high school. This decision, as with just about any other, will involve evaluating opportunity costs. If you choose to go to college, this will result in your sacrificing four years of potential earnings that you could have had if you had decided to take a job instead of attending school. Also, in addition to the lost salary, you would be losing out on four years of work experience that could have had a positive impact on your résumé or your future earnings prospects.",
+      "viClean": "Khái niệm chi phí cơ hội bắt nguồn từ thực tế rằng mỗi khi quyết định chọn một phương án hay đưa ra một lựa chọn, chúng ta luôn phải từ bỏ những phương án khả thi khác. Chẳng hạn, hãy xem xét quyết định học đại học sau khi tốt nghiệp trung học phổ thông. Cũng như hầu hết các quyết định khác, quyết định này đòi hỏi phải đánh giá chi phí cơ hội. Nếu chọn học đại học, bạn sẽ từ bỏ khoản thu nhập tiềm năng trong bốn năm, vốn có thể kiếm được nếu chọn đi làm thay vì đi học. Ngoài khoản tiền lương bị mất, bạn cũng bỏ lỡ bốn năm kinh nghiệm làm việc, vốn có thể tác động tích cực đến sơ yếu lý lịch hoặc triển vọng thu nhập trong tương lai."
+    },
+    {
+      "id": "para-00059",
+      "type": "paragraph",
+      "en": "Of course, the entire idea behind furthering one’s education is that you are hopeful that by choosing to go to college, you will increase the likelihood of earning a greater salary over the course of your lifetime than you would have if you had chosen to join the workforce directly out of high school. So, this ends up being a bit of a risk, but one that you have considered. The idea is that you are hoping for a more significant payoff down the road than if you had made the decision not to continue with your studies. When it comes to opportunity costs and the time value of money, it is obvious that there will always be costs associated with every forgone financial opportunity we pass on when we make a different choice. The logical individual can only hope that these choices produce a better end result than if we had made different choices and pursued any of our forgone alternatives. This also applies in situations where we may sit idly by and decide to take no action at all.",
+      "vi": "Dĩ nhiên, mục đích cốt lõi của việc học lên cao là bạn hy vọng rằng lựa chọn học đại học sẽ làm tăng khả năng có được mức lương cao hơn trong suốt cuộc đời so với trường hợp đi làm ngay sau khi tốt nghiệp trung học phổ thông. Vì vậy, đây phần nào là một quyết định có rủi ro, nhưng bạn đã cân nhắc điều đó. Bạn hy vọng lựa chọn này sẽ mang lại lợi ích đáng kể hơn về sau so với việc không tiếp tục học tập. Xét về chi phí cơ hội và giá trị thời gian của tiền, rõ ràng mọi cơ hội tài chính bị bỏ qua khi ta chọn một phương án khác đều đi kèm với chi phí. Người có tư duy hợp lý chỉ có thể hy vọng rằng những lựa chọn này mang lại kết quả tốt hơn so với việc chọn phương án khác và theo đuổi bất kỳ lựa chọn nào đã bị bỏ qua. Điều này cũng đúng trong những tình huống chúng ta có thể chỉ ngồi yên và quyết định không hành động.",
+      "enClean": "Of course, the entire idea behind furthering one’s education is that you are hopeful that by choosing to go to college, you will increase the likelihood of earning a greater salary over the course of your lifetime than you would have if you had chosen to join the workforce directly out of high school. So, this ends up being a bit of a risk, but one that you have considered. The idea is that you are hoping for a more significant payoff down the road than if you had made the decision not to continue with your studies. When it comes to opportunity costs and the time value of money, it is obvious that there will always be costs associated with every forgone financial opportunity we pass on when we make a different choice. The logical individual can only hope that these choices produce a better end result than if we had made different choices and pursued any of our forgone alternatives. This also applies in situations where we may sit idly by and decide to take no action at all.",
+      "viClean": "Dĩ nhiên, mục đích cốt lõi của việc học lên cao là bạn hy vọng rằng lựa chọn học đại học sẽ làm tăng khả năng có được mức lương cao hơn trong suốt cuộc đời so với trường hợp đi làm ngay sau khi tốt nghiệp trung học phổ thông. Vì vậy, đây phần nào là một quyết định có rủi ro, nhưng bạn đã cân nhắc điều đó. Bạn hy vọng lựa chọn này sẽ mang lại lợi ích đáng kể hơn về sau so với việc không tiếp tục học tập. Xét về chi phí cơ hội và giá trị thời gian của tiền, rõ ràng mọi cơ hội tài chính bị bỏ qua khi ta chọn một phương án khác đều đi kèm với chi phí. Người có tư duy hợp lý chỉ có thể hy vọng rằng những lựa chọn này mang lại kết quả tốt hơn so với việc chọn phương án khác và theo đuổi bất kỳ lựa chọn nào đã bị bỏ qua. Điều này cũng đúng trong những tình huống chúng ta có thể chỉ ngồi yên và quyết định không hành động."
+    },
+    {
+      "id": "para-00060",
+      "type": "paragraph",
+      "en": "For example, if you are putting $1,000 in a savings account to save for a house, you may be giving up an opportunity to grow that money in an investment account that would earn a greater rate of return. In another example, being able to calculate the future value of your money will tell you that instead of investing, you probably should be paying down your 24% APR credit card debt that is costing you hundreds of dollars a month—hundreds of dollars more than you might earn from an investment account.",
+      "vi": "Chẳng hạn, nếu gửi 1.000 USD vào tài khoản tiết kiệm để dành mua nhà, bạn có thể đang bỏ lỡ cơ hội làm khoản tiền đó tăng trưởng trong một tài khoản đầu tư có tỷ suất sinh lời cao hơn. Một ví dụ khác: việc tính toán giá trị tương lai của tiền sẽ cho bạn thấy rằng thay vì đầu tư, có lẽ bạn nên trả bớt khoản nợ thẻ tín dụng có lãi suất APR 24%, vốn khiến bạn phải trả hàng trăm đô la mỗi tháng, nhiều hơn hàng trăm đô la so với số tiền bạn có thể kiếm được từ một tài khoản đầu tư.",
+      "enClean": "For example, if you are putting $1,000 in a savings account to save for a house, you may be giving up an opportunity to grow that money in an investment account that would earn a greater rate of return. In another example, being able to calculate the future value of your money will tell you that instead of investing, you probably should be paying down your 24% APR credit card debt that is costing you hundreds of dollars a month—hundreds of dollars more than you might earn from an investment account.",
+      "viClean": "Chẳng hạn, nếu gửi 1.000 USD vào tài khoản tiết kiệm để dành mua nhà, bạn có thể đang bỏ lỡ cơ hội làm khoản tiền đó tăng trưởng trong một tài khoản đầu tư có tỷ suất sinh lời cao hơn. Một ví dụ khác: việc tính toán giá trị tương lai của tiền sẽ cho bạn thấy rằng thay vì đầu tư, có lẽ bạn nên trả bớt khoản nợ thẻ tín dụng có lãi suất APR 24%, vốn khiến bạn phải trả hàng trăm đô la mỗi tháng, nhiều hơn hàng trăm đô la so với số tiền bạn có thể kiếm được từ một tài khoản đầu tư."
+    }
+  ]
+}

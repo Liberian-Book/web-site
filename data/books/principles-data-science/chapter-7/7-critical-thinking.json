@@ -1,0 +1,147 @@
+{
+  "slug": "7-critical-thinking",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-7",
+  "titleVi": "Bài tập tư duy phản biện",
+  "totalBlocks": 16,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-text\">Critical Thinking</span>",
+      "vi": "<span class=\"os-text\">Tư duy phản biện</span>",
+      "enClean": "Critical Thinking",
+      "viClean": "Tư duy phản biện"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-text\">Critical Thinking</span>",
+      "vi": "<span class=\"os-text\">Tư duy phản biện</span>",
+      "enClean": "Critical Thinking",
+      "viClean": "Tư duy phản biện"
+    },
+    {
+      "id": "488643",
+      "type": "paragraph",
+      "number": "1",
+      "en": "Question 1. Consider a single perceptron model that is being trained to diagnose the flu in patients based on three simple markers. Suppose the next data point in the training set is <math alttext=\"\\boldsymbol x={(0.68,0.42,0.99)}\">\n  <mi mathvariant=\"bold-italic\">x</mi>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0.68</mn>\n    <mo>,</mo>\n    <mn>0.42</mn>\n    <mo>,</mo>\n    <mn>0.99</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math>, and suppose that the correct classification for this combination of markers is <math alttext=\"y=1\">\n  <mi>y</mi>\n  <mo>=</mo>\n  <mn>1</mn>\n</math> (flu diagnosed). With current weights <math alttext=\"\\boldsymbol w=(0.7,0.2,-0.3)\">\n  <mi mathvariant=\"bold-italic\">w</mi>\n  <mo>=</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>0.7</mn>\n  <mo>,</mo>\n  <mn>0.2</mn>\n  <mo>,</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>0.3</mn>\n  <mo stretchy=\"false\">)</mo>\n</math> and bias <math alttext=\"b=-0.3\">\n  <mi>b</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>0.3</mn>\n</math>, does the perceptron correctly diagnose the patient as having the flu? If not, use the perceptron learning rule with <math alttext=\"h=0.2\">\n  <mi>h</mi>\n  <mo>=</mo>\n  <mn>0.2</mn>\n</math> to update the weights and bias. Is there an improvement in classifying this data point?",
+      "vi": "Câu 1. Xét một mô hình perceptron đơn đang được huấn luyện để chẩn đoán bệnh cúm ở bệnh nhân dựa trên ba dấu hiệu đơn giản. Giả sử điểm dữ liệu tiếp theo trong tập huấn luyện là <math alttext=\"\\boldsymbol x={(0.68,0.42,0.99)}\">\n  <mi mathvariant=\"bold-italic\">x</mi>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0,68</mn>\n    <mo>;</mo>\n    <mn>0,42</mn>\n    <mo>;</mo>\n    <mn>0,99</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math> và phân loại đúng cho tổ hợp các dấu hiệu này là <math alttext=\"y=1\">\n  <mi>y</mi>\n  <mo>=</mo>\n  <mn>1</mn>\n</math> (được chẩn đoán mắc cúm). Với các trọng số hiện tại <math alttext=\"\\boldsymbol w=(0.7,0.2,-0.3)\">\n  <mi mathvariant=\"bold-italic\">w</mi>\n  <mo>=</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>0,7</mn>\n  <mo>;</mo>\n  <mn>0,2</mn>\n  <mo>;</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>0,3</mn>\n  <mo stretchy=\"false\">)</mo>\n</math> và độ lệch <math alttext=\"b=-0.3\">\n  <mi>b</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>0,3</mn>\n</math>, perceptron có chẩn đoán chính xác bệnh nhân mắc cúm không? Nếu không, hãy dùng quy tắc học perceptron với <math alttext=\"h=0.2\">\n  <mi>h</mi>\n  <mo>=</mo>\n  <mn>0,2</mn>\n</math> để cập nhật các trọng số và độ lệch. Việc phân loại điểm dữ liệu này có được cải thiện không?",
+      "enClean": "Question 1. Consider a single perceptron model that is being trained to diagnose the flu in patients based on three simple markers. Suppose the next data point in the training set is x = ( 0.68 , 0.42 , 0.99 ) , and suppose that the correct classification for this combination of markers is y = 1 (flu diagnosed). With current weights w = ( 0.7 , 0.2 , − 0.3 ) and bias b = − 0.3 , does the perceptron correctly diagnose the patient as having the flu? If not, use the perceptron learning rule with h = 0.2 to update the weights and bias. Is there an improvement in classifying this data point?",
+      "viClean": "Câu 1. Xét một mô hình perceptron đơn đang được huấn luyện để chẩn đoán bệnh cúm ở bệnh nhân dựa trên ba dấu hiệu đơn giản. Giả sử điểm dữ liệu tiếp theo trong tập huấn luyện là x = ( 0,68 ; 0,42 ; 0,99 ) và phân loại đúng cho tổ hợp các dấu hiệu này là y = 1 (được chẩn đoán mắc cúm). Với các trọng số hiện tại w = ( 0,7 ; 0,2 ; − 0,3 ) và độ lệch b = − 0,3 , perceptron có chẩn đoán chính xác bệnh nhân mắc cúm không? Nếu không, hãy dùng quy tắc học perceptron với h = 0,2 để cập nhật các trọng số và độ lệch. Việc phân loại điểm dữ liệu này có được cải thiện không?"
+    },
+    {
+      "id": "497942-wrapper",
+      "type": "paragraph",
+      "number": "2",
+      "en": "Question 2. For each scenario, determine whether a standard neural network, a recurrent neural network (RNN), or a convolutional neural network (CNN) would be most suitable. Explain your choice, detailing the advantages and disadvantages of each type of network for the given scenario.",
+      "vi": "Câu 2. Với mỗi tình huống, hãy xác định loại mạng phù hợp nhất: mạng nơ-ron tiêu chuẩn, mạng nơ-ron hồi tiếp (RNN) hay mạng nơ-ron tích chập (CNN). Giải thích lựa chọn của bạn, nêu rõ ưu điểm và nhược điểm của từng loại mạng trong tình huống đã cho.",
+      "enClean": "Question 2. For each scenario, determine whether a standard neural network, a recurrent neural network (RNN), or a convolutional neural network (CNN) would be most suitable. Explain your choice, detailing the advantages and disadvantages of each type of network for the given scenario.",
+      "viClean": "Câu 2. Với mỗi tình huống, hãy xác định loại mạng phù hợp nhất: mạng nơ-ron tiêu chuẩn, mạng nơ-ron hồi tiếp (RNN) hay mạng nơ-ron tích chập (CNN). Giải thích lựa chọn của bạn, nêu rõ ưu điểm và nhược điểm của từng loại mạng trong tình huống đã cho."
+    },
+    {
+      "id": "497942",
+      "type": "paragraph",
+      "en": "a. A company wants to analyze customer reviews to determine whether they are positive, negative, or neutral. The reviews are provided as text data, and the company is interested in understanding the general sentiment of each review.",
+      "vi": "a. Một công ty muốn phân tích các bài đánh giá của khách hàng để xác định chúng mang sắc thái tích cực, tiêu cực hay trung tính. Các bài đánh giá được cung cấp dưới dạng dữ liệu văn bản và công ty muốn tìm hiểu sắc thái cảm xúc chung của từng bài.",
+      "enClean": "a. A company wants to analyze customer reviews to determine whether they are positive, negative, or neutral. The reviews are provided as text data, and the company is interested in understanding the general sentiment of each review.",
+      "viClean": "a. Một công ty muốn phân tích các bài đánh giá của khách hàng để xác định chúng mang sắc thái tích cực, tiêu cực hay trung tính. Các bài đánh giá được cung cấp dưới dạng dữ liệu văn bản và công ty muốn tìm hiểu sắc thái cảm xúc chung của từng bài."
+    },
+    {
+      "id": "497943",
+      "type": "paragraph",
+      "en": "b. An investment firm is developing a model to predict future stock prices based on historical price data. The firm wants to account for trends, patterns, and time-based dependencies in the data.",
+      "vi": "b. Một công ty đầu tư đang phát triển mô hình dự đoán giá cổ phiếu trong tương lai dựa trên dữ liệu giá trong quá khứ. Công ty muốn tính đến các xu thế, mẫu hình và sự phụ thuộc theo thời gian trong dữ liệu.",
+      "enClean": "b. An investment firm is developing a model to predict future stock prices based on historical price data. The firm wants to account for trends, patterns, and time-based dependencies in the data.",
+      "viClean": "b. Một công ty đầu tư đang phát triển mô hình dự đoán giá cổ phiếu trong tương lai dựa trên dữ liệu giá trong quá khứ. Công ty muốn tính đến các xu thế, mẫu hình và sự phụ thuộc theo thời gian trong dữ liệu."
+    },
+    {
+      "id": "497944",
+      "type": "paragraph",
+      "en": "c. A technology company is building a model to classify images into various categories, such as “cat,” “dog,” and “car.” The input data consists of individual images.",
+      "vi": "c. Một công ty công nghệ đang xây dựng mô hình phân loại hình ảnh thành nhiều nhóm, chẳng hạn như “mèo”, “chó” và “ô tô”. Dữ liệu đầu vào gồm các hình ảnh riêng lẻ.",
+      "enClean": "c. A technology company is building a model to classify images into various categories, such as “cat,” “dog,” and “car.” The input data consists of individual images.",
+      "viClean": "c. Một công ty công nghệ đang xây dựng mô hình phân loại hình ảnh thành nhiều nhóm, chẳng hạn như “mèo”, “chó” và “ô tô”. Dữ liệu đầu vào gồm các hình ảnh riêng lẻ."
+    },
+    {
+      "id": "497945",
+      "type": "paragraph",
+      "en": "d. A company wants to predict whether a customer is likely to cancel their subscription based on a variety of features, such as customer demographics, subscription duration, customer interactions, and usage patterns.",
+      "vi": "d. Một công ty muốn dự đoán liệu khách hàng có khả năng hủy đăng ký hay không dựa trên nhiều đặc trưng, chẳng hạn như nhân khẩu học của khách hàng, thời hạn đăng ký, tương tác với khách hàng và kiểu sử dụng dịch vụ.",
+      "enClean": "d. A company wants to predict whether a customer is likely to cancel their subscription based on a variety of features, such as customer demographics, subscription duration, customer interactions, and usage patterns.",
+      "viClean": "d. Một công ty muốn dự đoán liệu khách hàng có khả năng hủy đăng ký hay không dựa trên nhiều đặc trưng, chẳng hạn như nhân khẩu học của khách hàng, thời hạn đăng ký, tương tác với khách hàng và kiểu sử dụng dịch vụ."
+    },
+    {
+      "id": "510774",
+      "type": "paragraph",
+      "number": "3",
+      "en": "Question 3. The characters in some computer fonts are represented by arrays of color values or grayscale values, called <i>bitmaps</i>. See the following 9-by-9 bitmap representing the Japanese hiragana character “a” in which each number indicates one of two color values, 0 for white and 1 for black, for each pixel.<br><br>\n\nHere is how the character might look when rendered:<br><br>\n\nPartition the bitmap array into 2-by-2 blocks and use the pooling method of averaging to reduce the size of the bitmap. Note: Since the original array’s dimensions are not divisible by 2, you should pad the array by appending a column of zeros to the right and a row of zeros on the bottom. How might the resulting bitmap be interpreted visually?",
+      "vi": "Câu 3. Các ký tự trong một số phông chữ máy tính được biểu diễn bằng các mảng giá trị màu hoặc mức xám, gọi là <i>bitmap</i>. Hãy xem bitmap 9 × 9 sau đây, biểu diễn ký tự hiragana “a” của tiếng Nhật; mỗi số chỉ một trong hai giá trị màu của mỗi điểm ảnh: 0 là trắng và 1 là đen.<br><br>\n\nDưới đây là hình dạng của ký tự khi được hiển thị:<br><br>\n\nChia mảng bitmap thành các khối 2 × 2 và dùng phương pháp gộp lấy trung bình để giảm kích thước bitmap. Lưu ý: Vì số chiều của mảng ban đầu không chia hết cho 2, bạn cần đệm mảng bằng cách thêm một cột số 0 ở bên phải và một hàng số 0 ở phía dưới. Có thể diễn giải trực quan bitmap thu được như thế nào?",
+      "enClean": "Question 3. The characters in some computer fonts are represented by arrays of color values or grayscale values, called bitmaps. See the following 9-by-9 bitmap representing the Japanese hiragana character “a” in which each number indicates one of two color values, 0 for white and 1 for black, for each pixel. Here is how the character might look when rendered: Partition the bitmap array into 2-by-2 blocks and use the pooling method of averaging to reduce the size of the bitmap. Note: Since the original array’s dimensions are not divisible by 2, you should pad the array by appending a column of zeros to the right and a row of zeros on the bottom. How might the resulting bitmap be interpreted visually?",
+      "viClean": "Câu 3. Các ký tự trong một số phông chữ máy tính được biểu diễn bằng các mảng giá trị màu hoặc mức xám, gọi là bitmap. Hãy xem bitmap 9 × 9 sau đây, biểu diễn ký tự hiragana “a” của tiếng Nhật; mỗi số chỉ một trong hai giá trị màu của mỗi điểm ảnh: 0 là trắng và 1 là đen. Dưới đây là hình dạng của ký tự khi được hiển thị: Chia mảng bitmap thành các khối 2 × 2 và dùng phương pháp gộp lấy trung bình để giảm kích thước bitmap. Lưu ý: Vì số chiều của mảng ban đầu không chia hết cho 2, bạn cần đệm mảng bằng cách thêm một cột số 0 ở bên phải và một hàng số 0 ở phía dưới. Có thể diễn giải trực quan bitmap thu được như thế nào?"
+    },
+    {
+      "id": "fig",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/cf3de8b26343bd450684905224d6461bfee23246.jpg",
+      "number": "",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "fig",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/eeb0d9547a693b141ab2612c9f320604bd35546e.jpg",
+      "number": "",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "",
+      "captionEn": ""
+    },
+    {
+      "id": "488357-wrapper",
+      "type": "paragraph",
+      "number": "4",
+      "en": "Question 4. Which loss functions would be most appropriate to use in training a neural network for the following tasks? Why?",
+      "vi": "Câu 4. Nên sử dụng những hàm mất mát nào để huấn luyện mạng nơ-ron cho các tác vụ sau? Vì sao?",
+      "enClean": "Question 4. Which loss functions would be most appropriate to use in training a neural network for the following tasks? Why?",
+      "viClean": "Câu 4. Nên sử dụng những hàm mất mát nào để huấn luyện mạng nơ-ron cho các tác vụ sau? Vì sao?"
+    },
+    {
+      "id": "488357",
+      "type": "paragraph",
+      "en": "a. Predicting the temperature based on day of the year, recent wind speeds, precipitation, and prior temperatures",
+      "vi": "a. Dự đoán nhiệt độ dựa trên ngày trong năm, tốc độ gió gần đây, lượng mưa và nhiệt độ trước đó",
+      "enClean": "a. Predicting the temperature based on day of the year, recent wind speeds, precipitation, and prior temperatures",
+      "viClean": "a. Dự đoán nhiệt độ dựa trên ngày trong năm, tốc độ gió gần đây, lượng mưa và nhiệt độ trước đó"
+    },
+    {
+      "id": "488358",
+      "type": "paragraph",
+      "en": "b. Classifying emails as spam or not spam based on their content",
+      "vi": "b. Phân loại email là thư rác hay không phải thư rác dựa trên nội dung",
+      "enClean": "b. Classifying emails as spam or not spam based on their content",
+      "viClean": "b. Phân loại email là thư rác hay không phải thư rác dựa trên nội dung"
+    },
+    {
+      "id": "488359",
+      "type": "paragraph",
+      "en": "c. Classifying an image into one of several categories, such as animals, vehicles, or plants",
+      "vi": "c. Phân loại một hình ảnh vào một trong nhiều nhóm, chẳng hạn như động vật, phương tiện giao thông hoặc thực vật",
+      "enClean": "c. Classifying an image into one of several categories, such as animals, vehicles, or plants",
+      "viClean": "c. Phân loại một hình ảnh vào một trong nhiều nhóm, chẳng hạn như động vật, phương tiện giao thông hoặc thực vật"
+    },
+    {
+      "id": "488360",
+      "type": "paragraph",
+      "en": "d. Diagnosing cancer in patients based on multiple indicators",
+      "vi": "d. Chẩn đoán ung thư ở bệnh nhân dựa trên nhiều chỉ dấu",
+      "enClean": "d. Diagnosing cancer in patients based on multiple indicators",
+      "viClean": "d. Chẩn đoán ung thư ở bệnh nhân dựa trên nhiều chỉ dấu"
+    }
+  ]
+}

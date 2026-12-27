@@ -1,0 +1,1001 @@
+{
+  "slug": "14-4-regression-applications-in-finance",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-14",
+  "titleVi": "14.4 Ứng dụng phân tích hồi quy trong tài chính",
+  "totalBlocks": 30,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">14.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Regression Applications in Finance</span>",
+      "vi": "<span class=\"os-number\">14.4</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Ứng dụng phân tích hồi quy trong tài chính</span>",
+      "enClean": "14.4 Regression Applications in Finance",
+      "viClean": "14.4 Ứng dụng phân tích hồi quy trong tài chính"
+    },
+    {
+      "id": "page_2c2094fb-a8f2-402c-b37e-b3ce938ea612_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">14.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Regression Applications in Finance</span>",
+      "vi": "<span class=\"os-number\">14.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Ứng dụng phân tích hồi quy trong tài chính</span>",
+      "enClean": "14.4 Regression Applications in Finance",
+      "viClean": "14.4 Ứng dụng phân tích hồi quy trong tài chính"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Calculate the regression model for a single independent variable as applied to financial forecasting.",
+          "vi": "Tính toán mô hình hồi quy với một biến độc lập để ứng dụng vào dự báo tài chính."
+        },
+        {
+          "en": "Extract measures of slope and intercept from regression analysis in financial applications.",
+          "vi": "Rút ra các đại lượng đo độ dốc và tung độ gốc từ phân tích hồi quy trong các ứng dụng tài chính."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Regression Model for a Single Independent Variable",
+      "vi": "Mô hình hồi quy với một biến độc lập",
+      "enClean": "Regression Model for a Single Independent Variable",
+      "viClean": "Mô hình hồi quy với một biến độc lập"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Regression analysis is used extensively in finance-related applications. Many typical applications involve determining if there is a correlation between various stock market indices such as the S&amp;P 500, the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"D\">Dow Jones Industrial Average (DJIA)</span>, and the Russell 2000 index.",
+      "vi": "Phân tích hồi quy được sử dụng rộng rãi trong các ứng dụng liên quan đến tài chính. Nhiều ứng dụng điển hình nhằm xác định liệu có tương quan giữa các chỉ số thị trường chứng khoán khác nhau, chẳng hạn như S&amp;P 500, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"D\">Chỉ số bình quân công nghiệp Dow Jones (DJIA)</span> và chỉ số Russell 2000.",
+      "enClean": "Regression analysis is used extensively in finance-related applications. Many typical applications involve determining if there is a correlation between various stock market indices such as the S&P 500, the Dow Jones Industrial Average (DJIA), and the Russell 2000 index.",
+      "viClean": "Phân tích hồi quy được sử dụng rộng rãi trong các ứng dụng liên quan đến tài chính. Nhiều ứng dụng điển hình nhằm xác định liệu có tương quan giữa các chỉ số thị trường chứng khoán khác nhau, chẳng hạn như S&P 500, Chỉ số bình quân công nghiệp Dow Jones (DJIA) và chỉ số Russell 2000."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "As an example, suppose we would like to determine if there is a correlation between the Russell 2000 index and the DJIA. Does the value of the Russell 2000 index depend on the value of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"D\">DJIA</span>? Is it possible to predict the value of the Russell 2000 index for a certain value of the DJIA? We can explore these questions using regression analysis.",
+      "vi": "Ví dụ, giả sử chúng ta muốn xác định liệu có tương quan giữa chỉ số Russell 2000 và DJIA hay không. Giá trị của chỉ số Russell 2000 có phụ thuộc vào giá trị của <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"D\">DJIA</span> không? Có thể dự báo giá trị của chỉ số Russell 2000 ứng với một giá trị nhất định của DJIA không? Chúng ta có thể tìm hiểu những câu hỏi này bằng phân tích hồi quy.",
+      "enClean": "As an example, suppose we would like to determine if there is a correlation between the Russell 2000 index and the DJIA. Does the value of the Russell 2000 index depend on the value of the DJIA? Is it possible to predict the value of the Russell 2000 index for a certain value of the DJIA? We can explore these questions using regression analysis.",
+      "viClean": "Ví dụ, giả sử chúng ta muốn xác định liệu có tương quan giữa chỉ số Russell 2000 và DJIA hay không. Giá trị của chỉ số Russell 2000 có phụ thuộc vào giá trị của DJIA không? Có thể dự báo giá trị của chỉ số Russell 2000 ứng với một giá trị nhất định của DJIA không? Chúng ta có thể tìm hiểu những câu hỏi này bằng phân tích hồi quy."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "<a href=\"../chapter-14/14-4-regression-applications-in-finance.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 14.6\">Table 14.6</a> shows a summary of monthly closing prices of the DJIA and the Russell 2000 for a 12-month time period. We consider the DJIA to be the independent variable and the Russell 2000 index to be the dependent variable.",
+      "vi": "<a href=\"../chapter-14/14-4-regression-applications-in-finance.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.6\">Bảng 14.6</a> trình bày tóm tắt giá đóng cửa hằng tháng của DJIA và Russell 2000 trong khoảng thời gian 12 tháng. Chúng ta xem DJIA là biến độc lập và chỉ số Russell 2000 là biến phụ thuộc.",
+      "enClean": "Table 14.6 shows a summary of monthly closing prices of the DJIA and the Russell 2000 for a 12-month time period. We consider the DJIA to be the independent variable and the Russell 2000 index to be the dependent variable.",
+      "viClean": "Bảng 14.6 trình bày tóm tắt giá đóng cửa hằng tháng của DJIA và Russell 2000 trong khoảng thời gian 12 tháng. Chúng ta xem DJIA là biến độc lập và chỉ số Russell 2000 là biến phụ thuộc."
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "14.6",
+      "numberVi": "Bảng 14.6",
+      "numberEn": "Table 14.6",
+      "titleVi": "Giá đóng cửa hằng tháng của DJIA và Russell 2000 trong khoảng thời gian 12 tháng",
+      "titleEn": "Monthly Closing Prices of the DJIA and the Russell 2000 for a 12-Month Time Period",
+      "captionVi": "(Nguồn: Yahoo! Finance)",
+      "captionEn": "(source: Yahoo! Finance)",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Giá đóng cửa hằng tháng</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">DJIA</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Russell 2000</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 4-2021</td> <td class=\"vn\" data-align=\"right\">34.200,67</td> <td class=\"vn\" data-align=\"right\">2.262,67</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 3-2021</td> <td class=\"vn\" data-align=\"right\">32.981,55</td> <td class=\"vn\" data-align=\"right\">2.220,52</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 2-2021</td> <td class=\"vn\" data-align=\"right\">30.932,37</td> <td class=\"vn\" data-align=\"right\">2.201,05</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 1-2021</td> <td class=\"vn\" data-align=\"right\">29.982,62</td> <td class=\"vn\" data-align=\"right\">2.073,64</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 12-2020</td> <td class=\"vn\" data-align=\"right\">30.606,48</td> <td class=\"vn\" data-align=\"right\">1.974,86</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 11-2020</td> <td class=\"vn\" data-align=\"right\">29.638,64</td> <td class=\"vn\" data-align=\"right\">1.819,82</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 10-2020</td> <td class=\"vn\" data-align=\"right\">26.501,60</td> <td class=\"vn\" data-align=\"right\">1.538,48</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 9-2020</td> <td class=\"vn\" data-align=\"right\">27.781,70</td> <td class=\"vn\" data-align=\"right\">1.507,69</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 8-2020</td> <td class=\"vn\" data-align=\"right\">28.430,05</td> <td class=\"vn\" data-align=\"right\">1.561,88</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 7-2020</td> <td class=\"vn\" data-align=\"right\">26.428,32</td> <td class=\"vn\" data-align=\"right\">1.480,43</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 6-2020</td> <td class=\"vn\" data-align=\"right\">25.812,88</td> <td class=\"vn\" data-align=\"right\">1.441,37</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">1-tháng 5-2020</td> <td class=\"vn\" data-align=\"right\">25.383,11</td> <td class=\"vn\" data-align=\"right\">1.394,04</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Monthly Close</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">DJIA</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Russell 2000</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1-Apr-21</td> <td class=\"eng\" data-align=\"right\">34,200.67</td> <td class=\"eng\" data-align=\"right\">2,262.67</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Mar-21</td> <td class=\"eng\" data-align=\"right\">32,981.55</td> <td class=\"eng\" data-align=\"right\">2,220.52</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Feb-21</td> <td class=\"eng\" data-align=\"right\">30,932.37</td> <td class=\"eng\" data-align=\"right\">2,201.05</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Jan-21</td> <td class=\"eng\" data-align=\"right\">29,982.62</td> <td class=\"eng\" data-align=\"right\">2,073.64</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Dec-20</td> <td class=\"eng\" data-align=\"right\">30,606.48</td> <td class=\"eng\" data-align=\"right\">1,974.86</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Nov-20</td> <td class=\"eng\" data-align=\"right\">29,638.64</td> <td class=\"eng\" data-align=\"right\">1,819.82</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Oct-20</td> <td class=\"eng\" data-align=\"right\">26,501.60</td> <td class=\"eng\" data-align=\"right\">1,538.48</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Sep-20</td> <td class=\"eng\" data-align=\"right\">27,781.70</td> <td class=\"eng\" data-align=\"right\">1,507.69</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Aug-20</td> <td class=\"eng\" data-align=\"right\">28,430.05</td> <td class=\"eng\" data-align=\"right\">1,561.88</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Jul-20</td> <td class=\"eng\" data-align=\"right\">26,428.32</td> <td class=\"eng\" data-align=\"right\">1,480.43</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-Jun-20</td> <td class=\"eng\" data-align=\"right\">25,812.88</td> <td class=\"eng\" data-align=\"right\">1,441.37</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">1-May-20</td> <td class=\"eng\" data-align=\"right\">25,383.11</td> <td class=\"eng\" data-align=\"right\">1,394.04</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00001\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Giá đóng cửa hằng tháng</div><div class=\"th-en\">Monthly Close</div></th> <th><div class=\"th-vi\">DJIA</div><div class=\"th-en\">DJIA</div></th> <th><div class=\"th-vi\">Russell 2000</div><div class=\"th-en\">Russell 2000</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1-tháng 4-2021</div><div class=\"cell-en\">1-Apr-21</div></td> <td><div class=\"cell-vi\">34.200,67</div><div class=\"cell-en\">34,200.67</div></td> <td><div class=\"cell-vi\">2.262,67</div><div class=\"cell-en\">2,262.67</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 3-2021</div><div class=\"cell-en\">1-Mar-21</div></td> <td><div class=\"cell-vi\">32.981,55</div><div class=\"cell-en\">32,981.55</div></td> <td><div class=\"cell-vi\">2.220,52</div><div class=\"cell-en\">2,220.52</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 2-2021</div><div class=\"cell-en\">1-Feb-21</div></td> <td><div class=\"cell-vi\">30.932,37</div><div class=\"cell-en\">30,932.37</div></td> <td><div class=\"cell-vi\">2.201,05</div><div class=\"cell-en\">2,201.05</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 1-2021</div><div class=\"cell-en\">1-Jan-21</div></td> <td><div class=\"cell-vi\">29.982,62</div><div class=\"cell-en\">29,982.62</div></td> <td><div class=\"cell-vi\">2.073,64</div><div class=\"cell-en\">2,073.64</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 12-2020</div><div class=\"cell-en\">1-Dec-20</div></td> <td><div class=\"cell-vi\">30.606,48</div><div class=\"cell-en\">30,606.48</div></td> <td><div class=\"cell-vi\">1.974,86</div><div class=\"cell-en\">1,974.86</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 11-2020</div><div class=\"cell-en\">1-Nov-20</div></td> <td><div class=\"cell-vi\">29.638,64</div><div class=\"cell-en\">29,638.64</div></td> <td><div class=\"cell-vi\">1.819,82</div><div class=\"cell-en\">1,819.82</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 10-2020</div><div class=\"cell-en\">1-Oct-20</div></td> <td><div class=\"cell-vi\">26.501,60</div><div class=\"cell-en\">26,501.60</div></td> <td><div class=\"cell-vi\">1.538,48</div><div class=\"cell-en\">1,538.48</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 9-2020</div><div class=\"cell-en\">1-Sep-20</div></td> <td><div class=\"cell-vi\">27.781,70</div><div class=\"cell-en\">27,781.70</div></td> <td><div class=\"cell-vi\">1.507,69</div><div class=\"cell-en\">1,507.69</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 8-2020</div><div class=\"cell-en\">1-Aug-20</div></td> <td><div class=\"cell-vi\">28.430,05</div><div class=\"cell-en\">28,430.05</div></td> <td><div class=\"cell-vi\">1.561,88</div><div class=\"cell-en\">1,561.88</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 7-2020</div><div class=\"cell-en\">1-Jul-20</div></td> <td><div class=\"cell-vi\">26.428,32</div><div class=\"cell-en\">26,428.32</div></td> <td><div class=\"cell-vi\">1.480,43</div><div class=\"cell-en\">1,480.43</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 6-2020</div><div class=\"cell-en\">1-Jun-20</div></td> <td><div class=\"cell-vi\">25.812,88</div><div class=\"cell-en\">25,812.88</div></td> <td><div class=\"cell-vi\">1.441,37</div><div class=\"cell-en\">1,441.37</div></td> </tr> <tr> <td><div class=\"cell-vi\">1-tháng 5-2020</div><div class=\"cell-en\">1-May-20</div></td> <td><div class=\"cell-vi\">25.383,11</div><div class=\"cell-en\">25,383.11</div></td> <td><div class=\"cell-vi\">1.394,04</div><div class=\"cell-en\">1,394.04</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Monthly Close",
+          "vi": "Giá đóng cửa hằng tháng",
+          "enHtml": "Monthly Close",
+          "viHtml": "Giá đóng cửa hằng tháng"
+        },
+        {
+          "en": "DJIA",
+          "vi": "DJIA",
+          "enHtml": "DJIA",
+          "viHtml": "DJIA"
+        },
+        {
+          "en": "Russell 2000",
+          "vi": "Russell 2000",
+          "enHtml": "Russell 2000",
+          "viHtml": "Russell 2000"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1-Apr-21",
+            "vi": "1-tháng 4-2021",
+            "enHtml": "1-Apr-21",
+            "viHtml": "1-tháng 4-2021"
+          },
+          {
+            "en": "34,200.67",
+            "vi": "34.200,67",
+            "enHtml": "34,200.67",
+            "viHtml": "34.200,67"
+          },
+          {
+            "en": "2,262.67",
+            "vi": "2.262,67",
+            "enHtml": "2,262.67",
+            "viHtml": "2.262,67"
+          }
+        ],
+        [
+          {
+            "en": "1-Mar-21",
+            "vi": "1-tháng 3-2021",
+            "enHtml": "1-Mar-21",
+            "viHtml": "1-tháng 3-2021"
+          },
+          {
+            "en": "32,981.55",
+            "vi": "32.981,55",
+            "enHtml": "32,981.55",
+            "viHtml": "32.981,55"
+          },
+          {
+            "en": "2,220.52",
+            "vi": "2.220,52",
+            "enHtml": "2,220.52",
+            "viHtml": "2.220,52"
+          }
+        ],
+        [
+          {
+            "en": "1-Feb-21",
+            "vi": "1-tháng 2-2021",
+            "enHtml": "1-Feb-21",
+            "viHtml": "1-tháng 2-2021"
+          },
+          {
+            "en": "30,932.37",
+            "vi": "30.932,37",
+            "enHtml": "30,932.37",
+            "viHtml": "30.932,37"
+          },
+          {
+            "en": "2,201.05",
+            "vi": "2.201,05",
+            "enHtml": "2,201.05",
+            "viHtml": "2.201,05"
+          }
+        ],
+        [
+          {
+            "en": "1-Jan-21",
+            "vi": "1-tháng 1-2021",
+            "enHtml": "1-Jan-21",
+            "viHtml": "1-tháng 1-2021"
+          },
+          {
+            "en": "29,982.62",
+            "vi": "29.982,62",
+            "enHtml": "29,982.62",
+            "viHtml": "29.982,62"
+          },
+          {
+            "en": "2,073.64",
+            "vi": "2.073,64",
+            "enHtml": "2,073.64",
+            "viHtml": "2.073,64"
+          }
+        ],
+        [
+          {
+            "en": "1-Dec-20",
+            "vi": "1-tháng 12-2020",
+            "enHtml": "1-Dec-20",
+            "viHtml": "1-tháng 12-2020"
+          },
+          {
+            "en": "30,606.48",
+            "vi": "30.606,48",
+            "enHtml": "30,606.48",
+            "viHtml": "30.606,48"
+          },
+          {
+            "en": "1,974.86",
+            "vi": "1.974,86",
+            "enHtml": "1,974.86",
+            "viHtml": "1.974,86"
+          }
+        ],
+        [
+          {
+            "en": "1-Nov-20",
+            "vi": "1-tháng 11-2020",
+            "enHtml": "1-Nov-20",
+            "viHtml": "1-tháng 11-2020"
+          },
+          {
+            "en": "29,638.64",
+            "vi": "29.638,64",
+            "enHtml": "29,638.64",
+            "viHtml": "29.638,64"
+          },
+          {
+            "en": "1,819.82",
+            "vi": "1.819,82",
+            "enHtml": "1,819.82",
+            "viHtml": "1.819,82"
+          }
+        ],
+        [
+          {
+            "en": "1-Oct-20",
+            "vi": "1-tháng 10-2020",
+            "enHtml": "1-Oct-20",
+            "viHtml": "1-tháng 10-2020"
+          },
+          {
+            "en": "26,501.60",
+            "vi": "26.501,60",
+            "enHtml": "26,501.60",
+            "viHtml": "26.501,60"
+          },
+          {
+            "en": "1,538.48",
+            "vi": "1.538,48",
+            "enHtml": "1,538.48",
+            "viHtml": "1.538,48"
+          }
+        ],
+        [
+          {
+            "en": "1-Sep-20",
+            "vi": "1-tháng 9-2020",
+            "enHtml": "1-Sep-20",
+            "viHtml": "1-tháng 9-2020"
+          },
+          {
+            "en": "27,781.70",
+            "vi": "27.781,70",
+            "enHtml": "27,781.70",
+            "viHtml": "27.781,70"
+          },
+          {
+            "en": "1,507.69",
+            "vi": "1.507,69",
+            "enHtml": "1,507.69",
+            "viHtml": "1.507,69"
+          }
+        ],
+        [
+          {
+            "en": "1-Aug-20",
+            "vi": "1-tháng 8-2020",
+            "enHtml": "1-Aug-20",
+            "viHtml": "1-tháng 8-2020"
+          },
+          {
+            "en": "28,430.05",
+            "vi": "28.430,05",
+            "enHtml": "28,430.05",
+            "viHtml": "28.430,05"
+          },
+          {
+            "en": "1,561.88",
+            "vi": "1.561,88",
+            "enHtml": "1,561.88",
+            "viHtml": "1.561,88"
+          }
+        ],
+        [
+          {
+            "en": "1-Jul-20",
+            "vi": "1-tháng 7-2020",
+            "enHtml": "1-Jul-20",
+            "viHtml": "1-tháng 7-2020"
+          },
+          {
+            "en": "26,428.32",
+            "vi": "26.428,32",
+            "enHtml": "26,428.32",
+            "viHtml": "26.428,32"
+          },
+          {
+            "en": "1,480.43",
+            "vi": "1.480,43",
+            "enHtml": "1,480.43",
+            "viHtml": "1.480,43"
+          }
+        ],
+        [
+          {
+            "en": "1-Jun-20",
+            "vi": "1-tháng 6-2020",
+            "enHtml": "1-Jun-20",
+            "viHtml": "1-tháng 6-2020"
+          },
+          {
+            "en": "25,812.88",
+            "vi": "25.812,88",
+            "enHtml": "25,812.88",
+            "viHtml": "25.812,88"
+          },
+          {
+            "en": "1,441.37",
+            "vi": "1.441,37",
+            "enHtml": "1,441.37",
+            "viHtml": "1.441,37"
+          }
+        ],
+        [
+          {
+            "en": "1-May-20",
+            "vi": "1-tháng 5-2020",
+            "enHtml": "1-May-20",
+            "viHtml": "1-tháng 5-2020"
+          },
+          {
+            "en": "25,383.11",
+            "vi": "25.383,11",
+            "enHtml": "25,383.11",
+            "viHtml": "25.383,11"
+          },
+          {
+            "en": "1,394.04",
+            "vi": "1.394,04",
+            "enHtml": "1,394.04",
+            "viHtml": "1.394,04"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "The first step is to create a scatter plot to determine if the data points appear to follow a linear pattern. The scatter plot is shown in <a href=\"../chapter-14/14-4-regression-applications-in-finance.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 14.7\">Figure 14.7</a>. The scatter plot clearly shows a linear pattern; the next step is to calculate the correlation coefficient and determine if the correlation is significant.",
+      "vi": "Bước đầu tiên là lập biểu đồ phân tán để xác định xem các điểm dữ liệu có vẻ tuân theo một dạng tuyến tính hay không. Biểu đồ phân tán được trình bày trong <a href=\"../chapter-14/14-4-regression-applications-in-finance.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 14.7\">Hình 14.7</a>. Biểu đồ phân tán cho thấy rõ một dạng tuyến tính; bước tiếp theo là tính hệ số tương quan và xác định xem mối tương quan có ý nghĩa thống kê hay không.",
+      "enClean": "The first step is to create a scatter plot to determine if the data points appear to follow a linear pattern. The scatter plot is shown in Figure 14.7. The scatter plot clearly shows a linear pattern; the next step is to calculate the correlation coefficient and determine if the correlation is significant.",
+      "viClean": "Bước đầu tiên là lập biểu đồ phân tán để xác định xem các điểm dữ liệu có vẻ tuân theo một dạng tuyến tính hay không. Biểu đồ phân tán được trình bày trong Hình 14.7. Biểu đồ phân tán cho thấy rõ một dạng tuyến tính; bước tiếp theo là tính hệ số tương quan và xác định xem mối tương quan có ý nghĩa thống kê hay không."
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Sử dụng lệnh Excel =CORREL, hệ số tương quan được tính là 0,947. Giá trị hệ số tương quan này có ý nghĩa thống kê theo phép kiểm định ý nghĩa đã được đề cập trước đó trong phần <a href=\"../chapter-14/14-1-correlation-analysis.html\" aria-label=\"Go to Correlation Analysis\" data-page-slug=\"14-1-correlation-analysis\" data-page-uuid=\"b01b0ae3-9515-45e6-a5d9-23594abe1042\" data-page-fragment=\"\">Phân tích tương quan</a>.</li> <li class=\"vn\">Sử dụng các lệnh Excel =SLOPE và =INTERCEPT, giá trị độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> lần lượt được tính là 0,11 và <math display=\"inline\"><mrow><mo>-</mo><mn>1.496,34</mn></mrow></math>, sau khi làm tròn đến hai chữ số thập phân.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">Using the Excel command =CORREL, the correlation coefficient is calculated to be 0.947. This value of the correlation coefficient is significant using the test for significance referenced earlier in <a href=\"../chapter-14/14-1-correlation-analysis.html\" aria-label=\"Go to Correlation Analysis\" data-page-slug=\"14-1-correlation-analysis\" data-page-uuid=\"b01b0ae3-9515-45e6-a5d9-23594abe1042\" data-page-fragment=\"\">Correlation Analysis</a>.</li> <li class=\"eng\">Using the Excel commands =SLOPE and =INTERCEPT, the value of the slope and <em data-effect=\"italics\">y</em>-intercept are calculated as 0.11 and <math display=\"inline\"><mrow><mo>-</mo><mn>1,496.34</mn></mrow></math>, respectively, when rounded to two decimal places.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Using the Excel command =CORREL, the correlation coefficient is calculated to be 0.947. This value of the correlation coefficient is significant using the test for significance referenced earlier in <a href=\"../chapter-14/14-1-correlation-analysis.html\" aria-label=\"Go to Correlation Analysis\" data-page-slug=\"14-1-correlation-analysis\" data-page-uuid=\"b01b0ae3-9515-45e6-a5d9-23594abe1042\" data-page-fragment=\"\">Correlation Analysis</a>.</li><li class=\"vn sub-vi\">Sử dụng lệnh Excel =CORREL, hệ số tương quan được tính là 0,947. Giá trị hệ số tương quan này có ý nghĩa thống kê theo phép kiểm định ý nghĩa đã được đề cập trước đó trong phần <a href=\"../chapter-14/14-1-correlation-analysis.html\" aria-label=\"Go to Correlation Analysis\" data-page-slug=\"14-1-correlation-analysis\" data-page-uuid=\"b01b0ae3-9515-45e6-a5d9-23594abe1042\" data-page-fragment=\"\">Phân tích tương quan</a>.</li> <li class=\"eng sub-en\">Using the Excel commands =SLOPE and =INTERCEPT, the value of the slope and <em data-effect=\"italics\">y</em>-intercept are calculated as 0.11 and <math display=\"inline\"><mrow><mo>-</mo><mn>1,496.34</mn></mrow></math>, respectively, when rounded to two decimal places.</li><li class=\"vn sub-vi\">Sử dụng các lệnh Excel =SLOPE và =INTERCEPT, giá trị độ dốc và tung độ gốc <em data-effect=\"italics\">y</em> lần lượt được tính là 0,11 và <math display=\"inline\"><mrow><mo>-</mo><mn>1.496,34</mn></mrow></math>, sau khi làm tròn đến hai chữ số thập phân.</li> </ul>",
+      "items": [
+        {
+          "en": "Using the Excel command =CORREL, the correlation coefficient is calculated to be 0.947. This value of the correlation coefficient is significant using the test for significance referenced earlier in Correlation Analysis.",
+          "vi": "Sử dụng lệnh Excel =CORREL, hệ số tương quan được tính là 0,947. Giá trị hệ số tương quan này có ý nghĩa thống kê theo phép kiểm định ý nghĩa đã được đề cập trước đó trong phần Phân tích tương quan."
+        },
+        {
+          "en": "Using the Excel commands =SLOPE and =INTERCEPT, the value of the slope and y-intercept are calculated as 0.11 and -1,496.34, respectively, when rounded to two decimal places.",
+          "vi": "Sử dụng các lệnh Excel =SLOPE và =INTERCEPT, giá trị độ dốc và tung độ gốc y lần lượt được tính là 0,11 và -1.496,34, sau khi làm tròn đến hai chữ số thập phân."
+        }
+      ]
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The Excel output is shown below:",
+      "vi": "Kết quả Excel được trình bày dưới đây:",
+      "enClean": "The Excel output is shown below:",
+      "viClean": "Kết quả Excel được trình bày dưới đây:"
+    },
+    {
+      "id": "code-12",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=CORREL(C3:C14,B3:B14): 0.947</pre>",
+      "vi": "<pre class=\"centered-code\">=CORREL(C3:C14,B3:B14): 0.947</pre>",
+      "enClean": "=CORREL(C3:C14,B3:B14): 0.947",
+      "viClean": "=CORREL(C3:C14,B3:B14): 0.947"
+    },
+    {
+      "id": "code-13",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=SLOPE(C3:C14,B3:B14): 0.113</pre>",
+      "vi": "<pre class=\"centered-code\">=SLOPE(C3:C14,B3:B14): 0.113</pre>",
+      "enClean": "=SLOPE(C3:C14,B3:B14): 0.113",
+      "viClean": "=SLOPE(C3:C14,B3:B14): 0.113"
+    },
+    {
+      "id": "code-14",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=INTERCEPT(C3:C14,B3:B14): -1,496.340</pre>",
+      "vi": "<pre class=\"centered-code\">=INTERCEPT(C3:C14,B3:B14): -1,496.340</pre>",
+      "enClean": "=INTERCEPT(C3:C14,B3:B14): -1,496.340",
+      "viClean": "=INTERCEPT(C3:C14,B3:B14): -1,496.340"
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/97d473d67155709e5e4ee30e7021b5ebbc1d22be.vi.webp",
+      "number": "14.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán giá đóng cửa hằng tháng của DJIA so với Russell 2000 trong khoảng thời gian 12 tháng. (Nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Scatter Plot for Monthly Closing Prices of the DJIA versus the Russell 2000 for a 12-Month Time Period. (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Based on these results, the corresponding linear regression model is",
+      "vi": "Dựa trên các kết quả này, mô hình hồi quy tuyến tính tương ứng là",
+      "enClean": "Based on these results, the corresponding linear regression model is",
+      "viClean": "Dựa trên các kết quả này, mô hình hồi quy tuyến tính tương ứng là"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mo>-</mo><mn>1,496.34</mn><mo>+</mo><mn>0.11</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.16)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mo>-</mo><mn>1.496,34</mn><mo>+</mo><mn>0,11</mn><mi>x</mi></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.16)</div></div>",
+      "enClean": "y^(^) = a + bx ; y^(^) = - 1,496.34 + 0.11x",
+      "viClean": "y^(^) = a + bx ; y^(^) = - 1.496,34 + 0,11x"
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Assume the DJIA has reached a value of 32,000. Predict the corresponding value of the Russell 2000 index. To determine this, substitute the value of the independent variable, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>32,000</mn></mrow></math></span> (this is the given value of the DJIA), and calculate the corresponding value for the dependent variable, which is the predicted value for the Russell 2000 index:",
+      "vi": "Giả sử chỉ số DJIA đã đạt giá trị 32.000. Hãy dự báo giá trị tương ứng của chỉ số Russell 2000. Để xác định giá trị này, thay giá trị của biến độc lập, <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>x</mi><mo>=</mo><mn>32.000</mn></mrow></math></span> (đây là giá trị DJIA đã cho), vào phương trình và tính giá trị tương ứng của biến phụ thuộc, tức giá trị dự báo của chỉ số Russell 2000:",
+      "enClean": "Assume the DJIA has reached a value of 32,000. Predict the corresponding value of the Russell 2000 index. To determine this, substitute the value of the independent variable, x=32,000 (this is the given value of the DJIA), and calculate the corresponding value for the dependent variable, which is the predicted value for the Russell 2000 index:",
+      "viClean": "Giả sử chỉ số DJIA đã đạt giá trị 32.000. Hãy dự báo giá trị tương ứng của chỉ số Russell 2000. Để xác định giá trị này, thay giá trị của biến độc lập, x=32.000 (đây là giá trị DJIA đã cho), vào phương trình và tính giá trị tương ứng của biến phụ thuộc, tức giá trị dự báo của chỉ số Russell 2000:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnspacing=\"0px\" columnalign=\"right center left\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></mtd><mtd><mo>-</mo><mn>1,496.34</mn><mo>+</mo><mn>0.11</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>32,000</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>2,023.66</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.17)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mtable columnalign=\"right center left\" columnspacing=\"0px\"><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo></mtd><mtd><mo>-</mo><mn>1.496,34</mn><mo>+</mo><mn>0,11</mn><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mn>32.000</mn></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>^</mo></mover></mtd><mtd><mo>=</mo></mtd><mtd><mn>2.023,66</mn></mtd></mtr></mtable></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(14.17)</div></div>",
+      "enClean": "y^(^) = - 1,496.34 + 0.11(32,000) ; y^(^) = 2,023.66",
+      "viClean": "y^(^) = - 1.496,34 + 0,11(32.000) ; y^(^) = 2.023,66"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Thus the predicted value for the Russell 2000 index is approximately 2,024 when the DJIA reached a value of 32,000.",
+      "vi": "Do đó, giá trị dự báo của chỉ số Russell 2000 là khoảng 2.024 khi DJIA đạt giá trị 32.000.",
+      "enClean": "Thus the predicted value for the Russell 2000 index is approximately 2,024 when the DJIA reached a value of 32,000.",
+      "viClean": "Do đó, giá trị dự báo của chỉ số Russell 2000 là khoảng 2.024 khi DJIA đạt giá trị 32.000."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Measures of Slope and Intercept from Regression Analysis",
+      "vi": "Các thước đo độ dốc và hệ số chặn trong phân tích hồi quy",
+      "enClean": "Measures of Slope and Intercept from Regression Analysis",
+      "viClean": "Các thước đo độ dốc và hệ số chặn trong phân tích hồi quy"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "An important application of regression analysis is to determine the systematic risk for a particular stock, which is referred to as <span data-type=\"term\" id=\"term-00005\" group-by=\"b\">beta</span>. A stock’s beta is a measure of the volatility of the stock compared to a benchmark such as the S&amp;P 500 index. If a stock has more volatility compared to the benchmark, then the stock will have a beta greater than 1.0. If a stock has less volatility compared to the benchmark, then the stock will have a beta less than 1.0.",
+      "vi": "Một ứng dụng quan trọng của phân tích hồi quy là xác định rủi ro hệ thống của một cổ phiếu cụ thể, được gọi là <span data-type=\"term\" id=\"term-00005\" group-by=\"b\">hệ số beta</span>. Hệ số beta của cổ phiếu đo lường mức độ biến động của cổ phiếu so với một chỉ số chuẩn như chỉ số S&amp;P 500. Nếu cổ phiếu biến động mạnh hơn so với chỉ số chuẩn, hệ số beta của cổ phiếu sẽ lớn hơn 1,0. Nếu cổ phiếu biến động ít hơn so với chỉ số chuẩn, hệ số beta của cổ phiếu sẽ nhỏ hơn 1,0.",
+      "enClean": "An important application of regression analysis is to determine the systematic risk for a particular stock, which is referred to as beta. A stock’s beta is a measure of the volatility of the stock compared to a benchmark such as the S&P 500 index. If a stock has more volatility compared to the benchmark, then the stock will have a beta greater than 1.0. If a stock has less volatility compared to the benchmark, then the stock will have a beta less than 1.0.",
+      "viClean": "Một ứng dụng quan trọng của phân tích hồi quy là xác định rủi ro hệ thống của một cổ phiếu cụ thể, được gọi là hệ số beta. Hệ số beta của cổ phiếu đo lường mức độ biến động của cổ phiếu so với một chỉ số chuẩn như chỉ số S&P 500. Nếu cổ phiếu biến động mạnh hơn so với chỉ số chuẩn, hệ số beta của cổ phiếu sẽ lớn hơn 1,0. Nếu cổ phiếu biến động ít hơn so với chỉ số chuẩn, hệ số beta của cổ phiếu sẽ nhỏ hơn 1,0."
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "Beta can be determined as the slope of the regression line when the stock returns are plotted versus the returns for the benchmark, such as the S&amp;P 500. As an example, consider the calculation for beta of Nike stock based on monthly returns of Nike stock versus monthly returns for the S&amp;P 500 over the time period from May 2020 to March 2021. The monthly return data is shown in <a href=\"../chapter-14/14-4-regression-applications-in-finance.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 14.7\">Table 14.7</a>.",
+      "vi": "Có thể xác định hệ số beta bằng độ dốc của đường hồi quy khi biểu diễn tỷ suất sinh lời cổ phiếu theo tỷ suất sinh lời của chỉ số chuẩn, chẳng hạn như chỉ số S&amp;P 500. Để minh họa, hãy xem xét cách tính hệ số beta của cổ phiếu Nike dựa trên tỷ suất sinh lời hằng tháng của cổ phiếu Nike so với tỷ suất sinh lời hằng tháng của chỉ số S&amp;P 500 trong giai đoạn từ tháng 5 năm 2020 đến tháng 3 năm 2021. Dữ liệu tỷ suất sinh lời hằng tháng được trình bày trong <a href=\"../chapter-14/14-4-regression-applications-in-finance.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 14.7\">Bảng 14.7</a>.",
+      "enClean": "Beta can be determined as the slope of the regression line when the stock returns are plotted versus the returns for the benchmark, such as the S&P 500. As an example, consider the calculation for beta of Nike stock based on monthly returns of Nike stock versus monthly returns for the S&P 500 over the time period from May 2020 to March 2021. The monthly return data is shown in Table 14.7.",
+      "viClean": "Có thể xác định hệ số beta bằng độ dốc của đường hồi quy khi biểu diễn tỷ suất sinh lời cổ phiếu theo tỷ suất sinh lời của chỉ số chuẩn, chẳng hạn như chỉ số S&P 500. Để minh họa, hãy xem xét cách tính hệ số beta của cổ phiếu Nike dựa trên tỷ suất sinh lời hằng tháng của cổ phiếu Nike so với tỷ suất sinh lời hằng tháng của chỉ số S&P 500 trong giai đoạn từ tháng 5 năm 2020 đến tháng 3 năm 2021. Dữ liệu tỷ suất sinh lời hằng tháng được trình bày trong Bảng 14.7."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "14.7",
+      "numberVi": "Bảng 14.7",
+      "numberEn": "Table 14.7",
+      "titleVi": "Tỷ suất sinh lời hằng tháng của cổ phiếu Nike so với tỷ suất sinh lời hằng tháng của S&P 500",
+      "titleEn": "Monthly Returns of Nike Stock versus Monthly Returns for the S&P 500",
+      "captionVi": "(Nguồn: Yahoo! Finance)",
+      "captionEn": "(source: Yahoo! Finance)",
+      "tableHtmlVi": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Ngày</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">S&amp;P 500</th> <th data-align=\"center\" scope=\"col\">Tỷ suất sinh lời hằng tháng của S&amp;P 500 (%)</th> <th data-align=\"center\" scope=\"col\">Giá cổ phiếu Nike (USD)</th> <th data-align=\"center\" scope=\"col\">Tỷ suất sinh lời hằng tháng của Nike (%)</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"right\">1/4/2020</td> <td class=\"vn\" data-align=\"right\">2.912,43</td> <td class=\"vn\" data-align=\"right\">N/A</td> <td class=\"vn\" data-align=\"right\">87,18</td> <td class=\"vn\" data-align=\"right\">N/A</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/5/2020</td> <td class=\"vn\" data-align=\"right\">3.044,31</td> <td class=\"vn\" data-align=\"right\">0,05</td> <td class=\"vn\" data-align=\"right\">98,58</td> <td class=\"vn\" data-align=\"right\">0,13</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/6/2020</td> <td class=\"vn\" data-align=\"right\">3.100,29</td> <td class=\"vn\" data-align=\"right\">0,02</td> <td class=\"vn\" data-align=\"right\">98,05</td> <td class=\"vn\" data-align=\"right\">-0,01</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/7/2020</td> <td class=\"vn\" data-align=\"right\">3.271,12</td> <td class=\"vn\" data-align=\"right\">0,06</td> <td class=\"vn\" data-align=\"right\">97,61</td> <td class=\"vn\" data-align=\"right\">0,00</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/8/2020</td> <td class=\"vn\" data-align=\"right\">3.500,31</td> <td class=\"vn\" data-align=\"right\">0,07</td> <td class=\"vn\" data-align=\"right\">111,89</td> <td class=\"vn\" data-align=\"right\">0,15</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/9/2020</td> <td class=\"vn\" data-align=\"right\">3.363,00</td> <td class=\"vn\" data-align=\"right\">-0,04</td> <td class=\"vn\" data-align=\"right\">125,54</td> <td class=\"vn\" data-align=\"right\">0,12</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/10/2020</td> <td class=\"vn\" data-align=\"right\">3.269,96</td> <td class=\"vn\" data-align=\"right\">-0,03</td> <td class=\"vn\" data-align=\"right\">120,08</td> <td class=\"vn\" data-align=\"right\">-0,04</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/11/2020</td> <td class=\"vn\" data-align=\"right\">3.621,63</td> <td class=\"vn\" data-align=\"right\">0,11</td> <td class=\"vn\" data-align=\"right\">134,70</td> <td class=\"vn\" data-align=\"right\">0,12</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/12/2020</td> <td class=\"vn\" data-align=\"right\">3.756,07</td> <td class=\"vn\" data-align=\"right\">0,04</td> <td class=\"vn\" data-align=\"right\">141,47</td> <td class=\"vn\" data-align=\"right\">0,05</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/1/2021</td> <td class=\"vn\" data-align=\"right\">3.714,24</td> <td class=\"vn\" data-align=\"right\">-0,01</td> <td class=\"vn\" data-align=\"right\">133,59</td> <td class=\"vn\" data-align=\"right\">-0,06</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/2/2021</td> <td class=\"vn\" data-align=\"right\">3.811,15</td> <td class=\"vn\" data-align=\"right\">0,03</td> <td class=\"vn\" data-align=\"right\">134,78</td> <td class=\"vn\" data-align=\"right\">0,01</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">1/3/2021</td> <td class=\"vn\" data-align=\"right\">3.943,34</td> <td class=\"vn\" data-align=\"right\">0,03</td> <td class=\"vn\" data-align=\"right\">140,45</td> <td class=\"vn\" data-align=\"right\">0,04</td> </tr> <tr> <td class=\"vn\" data-align=\"right\">12/3/2021</td> <td class=\"vn\" data-align=\"right\">3.943,34</td> <td class=\"vn\" data-align=\"right\">0,00</td> <td class=\"vn\" data-align=\"right\">140,45</td> <td class=\"vn\" data-align=\"right\">0,00</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Date</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">S&amp;P 500</th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00006\">S&amp;P</p> <p class=\"eng\" id=\"para-00007\">Monthly</p> <p class=\"eng\" id=\"para-00022\">Return (%)</p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00009\">Nike</p> <p class=\"eng\" id=\"para-00010\">Stock</p> <p class=\"eng\" id=\"para-00023\">Price ($)</p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00011\">Nike</p> <p class=\"eng\" id=\"para-00021\">Monthly</p> <p class=\"eng\" id=\"para-00024\">Return (%)</p></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"right\">4/1/2020</td> <td class=\"eng\" data-align=\"right\">2,912.43</td> <td class=\"eng\" data-align=\"right\">N/A</td> <td class=\"eng\" data-align=\"right\">87.18</td> <td class=\"eng\" data-align=\"right\">N/A</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">5/1/2020</td> <td class=\"eng\" data-align=\"right\">3,044.31</td> <td class=\"eng\" data-align=\"right\">0.05</td> <td class=\"eng\" data-align=\"right\">98.58</td> <td class=\"eng\" data-align=\"right\">0.13</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">6/1/2020</td> <td class=\"eng\" data-align=\"right\">3,100.29</td> <td class=\"eng\" data-align=\"right\">0.02</td> <td class=\"eng\" data-align=\"right\">98.05</td> <td class=\"eng\" data-align=\"right\">-0.01</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">7/1/2020</td> <td class=\"eng\" data-align=\"right\">3,271.12</td> <td class=\"eng\" data-align=\"right\">0.06</td> <td class=\"eng\" data-align=\"right\">97.61</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">8/1/2020</td> <td class=\"eng\" data-align=\"right\">3,500.31</td> <td class=\"eng\" data-align=\"right\">0.07</td> <td class=\"eng\" data-align=\"right\">111.89</td> <td class=\"eng\" data-align=\"right\">0.15</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">9/1/2020</td> <td class=\"eng\" data-align=\"right\">3,363.00</td> <td class=\"eng\" data-align=\"right\">-0.04</td> <td class=\"eng\" data-align=\"right\">125.54</td> <td class=\"eng\" data-align=\"right\">0.12</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">10/1/2020</td> <td class=\"eng\" data-align=\"right\">3,269.96</td> <td class=\"eng\" data-align=\"right\">-0.03</td> <td class=\"eng\" data-align=\"right\">120.08</td> <td class=\"eng\" data-align=\"right\">-0.04</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">11/1/2020</td> <td class=\"eng\" data-align=\"right\">3,621.63</td> <td class=\"eng\" data-align=\"right\">0.11</td> <td class=\"eng\" data-align=\"right\">134.70</td> <td class=\"eng\" data-align=\"right\">0.12</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">12/1/2020</td> <td class=\"eng\" data-align=\"right\">3,756.07</td> <td class=\"eng\" data-align=\"right\">0.04</td> <td class=\"eng\" data-align=\"right\">141.47</td> <td class=\"eng\" data-align=\"right\">0.05</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">1/1/2021</td> <td class=\"eng\" data-align=\"right\">3,714.24</td> <td class=\"eng\" data-align=\"right\">-0.01</td> <td class=\"eng\" data-align=\"right\">133.59</td> <td class=\"eng\" data-align=\"right\">-0.06</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">2/1/2021</td> <td class=\"eng\" data-align=\"right\">3,811.15</td> <td class=\"eng\" data-align=\"right\">0.03</td> <td class=\"eng\" data-align=\"right\">134.78</td> <td class=\"eng\" data-align=\"right\">0.01</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">3/1/2021</td> <td class=\"eng\" data-align=\"right\">3,943.34</td> <td class=\"eng\" data-align=\"right\">0.03</td> <td class=\"eng\" data-align=\"right\">140.45</td> <td class=\"eng\" data-align=\"right\">0.04</td> </tr> <tr> <td class=\"eng\" data-align=\"right\">3/12/2021</td> <td class=\"eng\" data-align=\"right\">3,943.34</td> <td class=\"eng\" data-align=\"right\">0.00</td> <td class=\"eng\" data-align=\"right\">140.45</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\" \" data-id=\"table-00002\" class=\"styled-reader-table\"><thead> <tr> <th><div class=\"th-vi\">Ngày</div><div class=\"th-en\">Date</div></th> <th><div class=\"th-vi\">S&amp;P 500</div><div class=\"th-en\">S&amp;P 500</div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Tỷ suất sinh lời hằng tháng của S&amp;P 500 (%)</div><div class=\"th-en\">S&amp;P Monthly Return (%)</div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Giá cổ phiếu Nike (USD)</div><div class=\"th-en\">Nike Stock Price ($)</div></th> <th data-align=\"center\" scope=\"col\"><div class=\"th-vi\">Tỷ suất sinh lời hằng tháng của Nike (%)</div><div class=\"th-en\">Nike Monthly Return (%)</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1/4/2020</div><div class=\"cell-en\">4/1/2020</div></td> <td><div class=\"cell-vi\">2.912,43</div><div class=\"cell-en\">2,912.43</div></td> <td><div class=\"cell-vi\">N/A</div><div class=\"cell-en\">N/A</div></td> <td><div class=\"cell-vi\">87,18</div><div class=\"cell-en\">87.18</div></td> <td><div class=\"cell-vi\">N/A</div><div class=\"cell-en\">N/A</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/5/2020</div><div class=\"cell-en\">5/1/2020</div></td> <td><div class=\"cell-vi\">3.044,31</div><div class=\"cell-en\">3,044.31</div></td> <td><div class=\"cell-vi\">0,05</div><div class=\"cell-en\">0.05</div></td> <td><div class=\"cell-vi\">98,58</div><div class=\"cell-en\">98.58</div></td> <td><div class=\"cell-vi\">0,13</div><div class=\"cell-en\">0.13</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/6/2020</div><div class=\"cell-en\">6/1/2020</div></td> <td><div class=\"cell-vi\">3.100,29</div><div class=\"cell-en\">3,100.29</div></td> <td><div class=\"cell-vi\">0,02</div><div class=\"cell-en\">0.02</div></td> <td><div class=\"cell-vi\">98,05</div><div class=\"cell-en\">98.05</div></td> <td><div class=\"cell-vi\">-0,01</div><div class=\"cell-en\">-0.01</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/7/2020</div><div class=\"cell-en\">7/1/2020</div></td> <td><div class=\"cell-vi\">3.271,12</div><div class=\"cell-en\">3,271.12</div></td> <td><div class=\"cell-vi\">0,06</div><div class=\"cell-en\">0.06</div></td> <td><div class=\"cell-vi\">97,61</div><div class=\"cell-en\">97.61</div></td> <td><div class=\"cell-vi\">0,00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/8/2020</div><div class=\"cell-en\">8/1/2020</div></td> <td><div class=\"cell-vi\">3.500,31</div><div class=\"cell-en\">3,500.31</div></td> <td><div class=\"cell-vi\">0,07</div><div class=\"cell-en\">0.07</div></td> <td><div class=\"cell-vi\">111,89</div><div class=\"cell-en\">111.89</div></td> <td><div class=\"cell-vi\">0,15</div><div class=\"cell-en\">0.15</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/9/2020</div><div class=\"cell-en\">9/1/2020</div></td> <td><div class=\"cell-vi\">3.363,00</div><div class=\"cell-en\">3,363.00</div></td> <td><div class=\"cell-vi\">-0,04</div><div class=\"cell-en\">-0.04</div></td> <td><div class=\"cell-vi\">125,54</div><div class=\"cell-en\">125.54</div></td> <td><div class=\"cell-vi\">0,12</div><div class=\"cell-en\">0.12</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/10/2020</div><div class=\"cell-en\">10/1/2020</div></td> <td><div class=\"cell-vi\">3.269,96</div><div class=\"cell-en\">3,269.96</div></td> <td><div class=\"cell-vi\">-0,03</div><div class=\"cell-en\">-0.03</div></td> <td><div class=\"cell-vi\">120,08</div><div class=\"cell-en\">120.08</div></td> <td><div class=\"cell-vi\">-0,04</div><div class=\"cell-en\">-0.04</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/11/2020</div><div class=\"cell-en\">11/1/2020</div></td> <td><div class=\"cell-vi\">3.621,63</div><div class=\"cell-en\">3,621.63</div></td> <td><div class=\"cell-vi\">0,11</div><div class=\"cell-en\">0.11</div></td> <td><div class=\"cell-vi\">134,70</div><div class=\"cell-en\">134.70</div></td> <td><div class=\"cell-vi\">0,12</div><div class=\"cell-en\">0.12</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/12/2020</div><div class=\"cell-en\">12/1/2020</div></td> <td><div class=\"cell-vi\">3.756,07</div><div class=\"cell-en\">3,756.07</div></td> <td><div class=\"cell-vi\">0,04</div><div class=\"cell-en\">0.04</div></td> <td><div class=\"cell-vi\">141,47</div><div class=\"cell-en\">141.47</div></td> <td><div class=\"cell-vi\">0,05</div><div class=\"cell-en\">0.05</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/1/2021</div><div class=\"cell-en\">1/1/2021</div></td> <td><div class=\"cell-vi\">3.714,24</div><div class=\"cell-en\">3,714.24</div></td> <td><div class=\"cell-vi\">-0,01</div><div class=\"cell-en\">-0.01</div></td> <td><div class=\"cell-vi\">133,59</div><div class=\"cell-en\">133.59</div></td> <td><div class=\"cell-vi\">-0,06</div><div class=\"cell-en\">-0.06</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/2/2021</div><div class=\"cell-en\">2/1/2021</div></td> <td><div class=\"cell-vi\">3.811,15</div><div class=\"cell-en\">3,811.15</div></td> <td><div class=\"cell-vi\">0,03</div><div class=\"cell-en\">0.03</div></td> <td><div class=\"cell-vi\">134,78</div><div class=\"cell-en\">134.78</div></td> <td><div class=\"cell-vi\">0,01</div><div class=\"cell-en\">0.01</div></td> </tr> <tr> <td><div class=\"cell-vi\">1/3/2021</div><div class=\"cell-en\">3/1/2021</div></td> <td><div class=\"cell-vi\">3.943,34</div><div class=\"cell-en\">3,943.34</div></td> <td><div class=\"cell-vi\">0,03</div><div class=\"cell-en\">0.03</div></td> <td><div class=\"cell-vi\">140,45</div><div class=\"cell-en\">140.45</div></td> <td><div class=\"cell-vi\">0,04</div><div class=\"cell-en\">0.04</div></td> </tr> <tr> <td><div class=\"cell-vi\">12/3/2021</div><div class=\"cell-en\">3/12/2021</div></td> <td><div class=\"cell-vi\">3.943,34</div><div class=\"cell-en\">3,943.34</div></td> <td><div class=\"cell-vi\">0,00</div><div class=\"cell-en\">0.00</div></td> <td><div class=\"cell-vi\">140,45</div><div class=\"cell-en\">140.45</div></td> <td><div class=\"cell-vi\">0,00</div><div class=\"cell-en\">0.00</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Date",
+          "vi": "Ngày",
+          "enHtml": "Date",
+          "viHtml": "Ngày"
+        },
+        {
+          "en": "S&P 500",
+          "vi": "S&P 500",
+          "enHtml": "S&amp;P 500",
+          "viHtml": "Chỉ mục S&amp;P 500"
+        },
+        {
+          "en": "S&P Monthly Return (%)",
+          "vi": "Tỷ suất sinh lời hằng tháng của S&P 500 (%)",
+          "enHtml": "<p class=\"eng\" id=\"para-00006\">S&amp;P</p> <p class=\"eng\" id=\"para-00007\">Monthly</p> <p class=\"eng\" id=\"para-00022\">Return (%)</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00006\">Chỉ mục S&amp;P</p> <p class=\"vn\" id=\"para-00007\">Hằng tháng</p> <p class=\"vn\" id=\"para-00022\">Tỷ suất sinh lợi (%)</p>"
+        },
+        {
+          "en": "Nike Stock Price ($)",
+          "vi": "Giá cổ phiếu Nike (USD)",
+          "enHtml": "<p class=\"eng\" id=\"para-00009\">Nike</p> <p class=\"eng\" id=\"para-00010\">Stock</p> <p class=\"eng\" id=\"para-00023\">Price ($)</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00009\">Cổ phiếu Nike</p> <p class=\"vn\" id=\"para-00010\">Cổ phiếu</p> <p class=\"vn\" id=\"para-00023\">Giá ($)</p>"
+        },
+        {
+          "en": "Nike Monthly Return (%)",
+          "vi": "Tỷ suất sinh lời hằng tháng của Nike (%)",
+          "enHtml": "<p class=\"eng\" id=\"para-00011\">Nike</p> <p class=\"eng\" id=\"para-00021\">Monthly</p> <p class=\"eng\" id=\"para-00024\">Return (%)</p>",
+          "viHtml": "<p class=\"vn\" id=\"para-00011\">Nike</p> <p class=\"vn\" id=\"para-00021\">Hằng tháng</p> <p class=\"vn\" id=\"para-00024\">Tỷ suất sinh lời (%)</p>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "4/1/2020",
+            "vi": "1/4/2020",
+            "enHtml": "4/1/2020",
+            "viHtml": "1/4/2020"
+          },
+          {
+            "en": "2,912.43",
+            "vi": "2.912,43",
+            "enHtml": "2,912.43",
+            "viHtml": "2.912,43"
+          },
+          {
+            "en": "N/A",
+            "vi": "N/A",
+            "enHtml": "N/A",
+            "viHtml": "N/A"
+          },
+          {
+            "en": "87.18",
+            "vi": "87,18",
+            "enHtml": "87.18",
+            "viHtml": "87,18"
+          },
+          {
+            "en": "N/A",
+            "vi": "N/A",
+            "enHtml": "N/A",
+            "viHtml": "N/A"
+          }
+        ],
+        [
+          {
+            "en": "5/1/2020",
+            "vi": "1/5/2020",
+            "enHtml": "5/1/2020",
+            "viHtml": "1/5/2020"
+          },
+          {
+            "en": "3,044.31",
+            "vi": "3.044,31",
+            "enHtml": "3,044.31",
+            "viHtml": "3.044,31"
+          },
+          {
+            "en": "0.05",
+            "vi": "0,05",
+            "enHtml": "0.05",
+            "viHtml": "0,05"
+          },
+          {
+            "en": "98.58",
+            "vi": "98,58",
+            "enHtml": "98.58",
+            "viHtml": "98,58"
+          },
+          {
+            "en": "0.13",
+            "vi": "0,13",
+            "enHtml": "0.13",
+            "viHtml": "0,13"
+          }
+        ],
+        [
+          {
+            "en": "6/1/2020",
+            "vi": "1/6/2020",
+            "enHtml": "6/1/2020",
+            "viHtml": "1/6/2020"
+          },
+          {
+            "en": "3,100.29",
+            "vi": "3.100,29",
+            "enHtml": "3,100.29",
+            "viHtml": "3.100,29"
+          },
+          {
+            "en": "0.02",
+            "vi": "0,02",
+            "enHtml": "0.02",
+            "viHtml": "0,02"
+          },
+          {
+            "en": "98.05",
+            "vi": "98,05",
+            "enHtml": "98.05",
+            "viHtml": "98,05"
+          },
+          {
+            "en": "0.01",
+            "vi": "-0,01",
+            "enHtml": "-0.01",
+            "viHtml": "-0,01"
+          }
+        ],
+        [
+          {
+            "en": "7/1/2020",
+            "vi": "1/7/2020",
+            "enHtml": "7/1/2020",
+            "viHtml": "1/7/2020"
+          },
+          {
+            "en": "3,271.12",
+            "vi": "3.271,12",
+            "enHtml": "3,271.12",
+            "viHtml": "3.271,12"
+          },
+          {
+            "en": "0.06",
+            "vi": "0,06",
+            "enHtml": "0.06",
+            "viHtml": "0,06"
+          },
+          {
+            "en": "97.61",
+            "vi": "97,61",
+            "enHtml": "97.61",
+            "viHtml": "97,61"
+          },
+          {
+            "en": "0.00",
+            "vi": "0,00",
+            "enHtml": "0.00",
+            "viHtml": "0,00"
+          }
+        ],
+        [
+          {
+            "en": "8/1/2020",
+            "vi": "1/8/2020",
+            "enHtml": "8/1/2020",
+            "viHtml": "1/8/2020"
+          },
+          {
+            "en": "3,500.31",
+            "vi": "3.500,31",
+            "enHtml": "3,500.31",
+            "viHtml": "3.500,31"
+          },
+          {
+            "en": "0.07",
+            "vi": "0,07",
+            "enHtml": "0.07",
+            "viHtml": "0,07"
+          },
+          {
+            "en": "111.89",
+            "vi": "111,89",
+            "enHtml": "111.89",
+            "viHtml": "111,89"
+          },
+          {
+            "en": "0.15",
+            "vi": "0,15",
+            "enHtml": "0.15",
+            "viHtml": "0,15"
+          }
+        ],
+        [
+          {
+            "en": "9/1/2020",
+            "vi": "1/9/2020",
+            "enHtml": "9/1/2020",
+            "viHtml": "1/9/2020"
+          },
+          {
+            "en": "3,363.00",
+            "vi": "3.363,00",
+            "enHtml": "3,363.00",
+            "viHtml": "3.363,00"
+          },
+          {
+            "en": "0.04",
+            "vi": "-0,04",
+            "enHtml": "-0.04",
+            "viHtml": "-0,04"
+          },
+          {
+            "en": "125.54",
+            "vi": "125,54",
+            "enHtml": "125.54",
+            "viHtml": "125,54"
+          },
+          {
+            "en": "0.12",
+            "vi": "0,12",
+            "enHtml": "0.12",
+            "viHtml": "0,12"
+          }
+        ],
+        [
+          {
+            "en": "10/1/2020",
+            "vi": "1/10/2020",
+            "enHtml": "10/1/2020",
+            "viHtml": "1/10/2020"
+          },
+          {
+            "en": "3,269.96",
+            "vi": "3.269,96",
+            "enHtml": "3,269.96",
+            "viHtml": "3.269,96"
+          },
+          {
+            "en": "0.03",
+            "vi": "-0,03",
+            "enHtml": "-0.03",
+            "viHtml": "-0,03"
+          },
+          {
+            "en": "120.08",
+            "vi": "120,08",
+            "enHtml": "120.08",
+            "viHtml": "120,08"
+          },
+          {
+            "en": "0.04",
+            "vi": "-0,04",
+            "enHtml": "-0.04",
+            "viHtml": "-0,04"
+          }
+        ],
+        [
+          {
+            "en": "11/1/2020",
+            "vi": "1/11/2020",
+            "enHtml": "11/1/2020",
+            "viHtml": "1/11/2020"
+          },
+          {
+            "en": "3,621.63",
+            "vi": "3.621,63",
+            "enHtml": "3,621.63",
+            "viHtml": "3.621,63"
+          },
+          {
+            "en": "0.11",
+            "vi": "0,11",
+            "enHtml": "0.11",
+            "viHtml": "0,11"
+          },
+          {
+            "en": "134.70",
+            "vi": "134,70",
+            "enHtml": "134.70",
+            "viHtml": "134,70"
+          },
+          {
+            "en": "0.12",
+            "vi": "0,12",
+            "enHtml": "0.12",
+            "viHtml": "0,12"
+          }
+        ],
+        [
+          {
+            "en": "12/1/2020",
+            "vi": "1/12/2020",
+            "enHtml": "12/1/2020",
+            "viHtml": "1/12/2020"
+          },
+          {
+            "en": "3,756.07",
+            "vi": "3.756,07",
+            "enHtml": "3,756.07",
+            "viHtml": "3.756,07"
+          },
+          {
+            "en": "0.04",
+            "vi": "0,04",
+            "enHtml": "0.04",
+            "viHtml": "0,04"
+          },
+          {
+            "en": "141.47",
+            "vi": "141,47",
+            "enHtml": "141.47",
+            "viHtml": "141,47"
+          },
+          {
+            "en": "0.05",
+            "vi": "0,05",
+            "enHtml": "0.05",
+            "viHtml": "0,05"
+          }
+        ],
+        [
+          {
+            "en": "1/1/2021",
+            "vi": "1/1/2021",
+            "enHtml": "1/1/2021",
+            "viHtml": "1/1/2021"
+          },
+          {
+            "en": "3,714.24",
+            "vi": "3.714,24",
+            "enHtml": "3,714.24",
+            "viHtml": "3.714,24"
+          },
+          {
+            "en": "0.01",
+            "vi": "-0,01",
+            "enHtml": "-0.01",
+            "viHtml": "-0,01"
+          },
+          {
+            "en": "133.59",
+            "vi": "133,59",
+            "enHtml": "133.59",
+            "viHtml": "133,59"
+          },
+          {
+            "en": "0.06",
+            "vi": "-0,06",
+            "enHtml": "-0.06",
+            "viHtml": "-0,06"
+          }
+        ],
+        [
+          {
+            "en": "2/1/2021",
+            "vi": "1/2/2021",
+            "enHtml": "2/1/2021",
+            "viHtml": "1/2/2021"
+          },
+          {
+            "en": "3,811.15",
+            "vi": "3.811,15",
+            "enHtml": "3,811.15",
+            "viHtml": "3.811,15"
+          },
+          {
+            "en": "0.03",
+            "vi": "0,03",
+            "enHtml": "0.03",
+            "viHtml": "0,03"
+          },
+          {
+            "en": "134.78",
+            "vi": "134,78",
+            "enHtml": "134.78",
+            "viHtml": "134,78"
+          },
+          {
+            "en": "0.01",
+            "vi": "0,01",
+            "enHtml": "0.01",
+            "viHtml": "0,01"
+          }
+        ],
+        [
+          {
+            "en": "3/1/2021",
+            "vi": "1/3/2021",
+            "enHtml": "3/1/2021",
+            "viHtml": "1/3/2021"
+          },
+          {
+            "en": "3,943.34",
+            "vi": "3.943,34",
+            "enHtml": "3,943.34",
+            "viHtml": "3.943,34"
+          },
+          {
+            "en": "0.03",
+            "vi": "0,03",
+            "enHtml": "0.03",
+            "viHtml": "0,03"
+          },
+          {
+            "en": "140.45",
+            "vi": "140,45",
+            "enHtml": "140.45",
+            "viHtml": "140,45"
+          },
+          {
+            "en": "0.04",
+            "vi": "0,04",
+            "enHtml": "0.04",
+            "viHtml": "0,04"
+          }
+        ],
+        [
+          {
+            "en": "3/12/2021",
+            "vi": "12/3/2021",
+            "enHtml": "3/12/2021",
+            "viHtml": "12/3/2021"
+          },
+          {
+            "en": "3,943.34",
+            "vi": "3.943,34",
+            "enHtml": "3,943.34",
+            "viHtml": "3.943,34"
+          },
+          {
+            "en": "0.00",
+            "vi": "0,00",
+            "enHtml": "0.00",
+            "viHtml": "0,00"
+          },
+          {
+            "en": "140.45",
+            "vi": "140,45",
+            "enHtml": "140.45",
+            "viHtml": "140,45"
+          },
+          {
+            "en": "0.00",
+            "vi": "0,00",
+            "enHtml": "0.00",
+            "viHtml": "0,00"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "The scatter plot that graphs S&amp;P monthly return versus Nike monthly return is shown in <a href=\"../chapter-14/14-4-regression-applications-in-finance.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 14.8\">Figure 14.8</a>.",
+      "vi": "Biểu đồ phân tán thể hiện tỷ suất sinh lời hằng tháng của S&amp;P so với tỷ suất sinh lời hằng tháng của Nike được trình bày trong <a href=\"../chapter-14/14-4-regression-applications-in-finance.html#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Hình 14.8\">Hình 14.8</a>.",
+      "enClean": "The scatter plot that graphs S&P monthly return versus Nike monthly return is shown in Figure 14.8.",
+      "viClean": "Biểu đồ phân tán thể hiện tỷ suất sinh lời hằng tháng của S&P so với tỷ suất sinh lời hằng tháng của Nike được trình bày trong Hình 14.8."
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/d5f00692d138d8e50447fe26c869ad859e06005a.vi.webp",
+      "number": "14.8",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Biểu đồ phân tán về tỷ suất sinh lời hằng tháng của cổ phiếu Nike so với tỷ suất sinh lời hằng tháng của S&P 500 ($). (Nguồn dữ liệu: Yahoo! Finance)",
+      "captionEn": "Scatter Plot of Monthly Returns of Nike Stock versus Monthly Returns for the S&P 500 ($). (data source: Yahoo! Finance)"
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "The slope of the regression line is 0.83, obtained by using the =SLOPE command in Excel.",
+      "vi": "Độ dốc của đường hồi quy là 0,83, được tính bằng lệnh =SLOPE trong Excel.",
+      "enClean": "The slope of the regression line is 0.83, obtained by using the =SLOPE command in Excel.",
+      "viClean": "Độ dốc của đường hồi quy là 0,83, được tính bằng lệnh =SLOPE trong Excel."
+    },
+    {
+      "id": "code-26",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=SLOPE (E4:E15,C4:C15)</pre>",
+      "vi": "<pre class=\"centered-code\">=SLOPE (E4:E15,C4:C15)</pre>",
+      "enClean": "=SLOPE (E4:E15,C4:C15)",
+      "viClean": "=SLOPE (E4:E15,C4:C15)"
+    },
+    {
+      "id": "code-27",
+      "type": "paragraph",
+      "en": "<pre class=\"centered-code\">=0.830681658</pre>",
+      "vi": "<pre class=\"centered-code\">=0.830681658</pre>",
+      "enClean": "=0.830681658",
+      "viClean": "=0.830681658"
+    },
+    {
+      "id": "para-00019",
+      "type": "paragraph",
+      "en": "This indicates the value of beta for Nike stock is 0.83, which indicates that Nike stock had lower volatility versus the S&amp;P 500 for the time period of interest.",
+      "vi": "Điều này cho thấy hệ số beta của cổ phiếu Nike là 0,83, tức là trong giai đoạn được xem xét, cổ phiếu Nike có mức biến động thấp hơn so với chỉ số S&amp;P 500.",
+      "enClean": "This indicates the value of beta for Nike stock is 0.83, which indicates that Nike stock had lower volatility versus the S&P 500 for the time period of interest.",
+      "viClean": "Điều này cho thấy hệ số beta của cổ phiếu Nike là 0,83, tức là trong giai đoạn được xem xét, cổ phiếu Nike có mức biến động thấp hơn so với chỉ số S&P 500."
+    }
+  ]
+}

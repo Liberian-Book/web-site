@@ -1,0 +1,284 @@
+{
+  "slug": "6-3-normal-distribution-lap-times",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-6",
+  "titleVi": "6.3 Phân phối chuẩn: Thời gian chạy một vòng",
+  "totalBlocks": 22,
+  "blocks": [
+    {
+      "id": "page_19dbb18e-b94b-42ec-8477-eca45a10d49e_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">6.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Normal Distribution (Lap Times)</span>",
+      "vi": "6.3 Phân phối chuẩn: Thời gian chạy một vòng",
+      "enClean": "6.3 Normal Distribution (Lap Times)",
+      "viClean": "6.3 Phân phối chuẩn: Thời gian chạy một vòng"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Normal Distribution (Lap Times) </span>",
+      "vi": "<span class=\"os-subtitle-label\">Phân phối chuẩn (thời gian chạy một vòng) </span>",
+      "enClean": "Normal Distribution (Lap Times)",
+      "viClean": "Phân phối chuẩn (thời gian chạy một vòng)"
+    },
+    {
+      "id": "id5906467",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id7315926",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcome",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcome",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"><li class=\"vn\">Sinh viên sẽ so sánh và đối chiếu dữ liệu thực nghiệm với một phân phối lý thuyết để xác định xem thời gian chạy một vòng của Terry Vogel có phù hợp với một phân phối liên tục hay không.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"><li class=\"eng\">The student will compare and contrast empirical data and a theoretical distribution to determine if Terry Vogel's lap times fit a continuous distribution. </li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"><li class=\"eng sub-en\">The student will compare and contrast empirical data and a theoretical distribution to determine if Terry Vogel's lap times fit a continuous distribution. </li><li class=\"vn sub-vi\">Sinh viên sẽ so sánh và đối chiếu dữ liệu thực nghiệm với một phân phối lý thuyết để xác định xem thời gian chạy một vòng của Terry Vogel có phù hợp với một phân phối liên tục hay không.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will compare and contrast empirical data and a theoretical distribution to determine if Terry Vogel's lap times fit a continuous distribution.",
+          "vi": "Sinh viên sẽ so sánh và đối chiếu dữ liệu thực nghiệm với một phân phối lý thuyết để xác định xem thời gian chạy một vòng của Terry Vogel có phù hợp với một phân phối liên tục hay không."
+        }
+      ]
+    },
+    {
+      "id": "element-295",
+      "type": "paragraph",
+      "en": "Directions",
+      "vi": "Hướng dẫn",
+      "enClean": "Directions",
+      "viClean": "Hướng dẫn"
+    },
+    {
+      "id": "element-295-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">Round the relative frequencies and probabilities to four decimal places. Carry all other decimal answers to two places.</span>",
+      "vi": "Làm tròn các tần suất tương đối và xác suất đến bốn chữ số thập phân. Làm tròn tất cả các kết quả thập phân khác đến hai chữ số.",
+      "enClean": "Round the relative frequencies and probabilities to four decimal places. Carry all other decimal answers to two places.",
+      "viClean": "Làm tròn các tần suất tương đối và xác suất đến bốn chữ số thập phân. Làm tròn tất cả các kết quả thập phân khác đến hai chữ số."
+    },
+    {
+      "id": "CollectData",
+      "type": "heading",
+      "level": 4,
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li><span class=\"vn\">Sử dụng dữ liệu từ </span><a href=\"../chapter-20/c-data-sets.html\" aria-label=\"Go to Appendix C\" data-page-slug=\"c-data-sets\" data-page-uuid=\"3ef830bc-5247-460a-9007-e3fd762e5e93\" data-page-fragment=\"\">Phụ lục C</a><span class=\"vn\">. Sử dụng phương pháp lấy mẫu phân tầng theo vòng đua (các vòng đua từ 1 đến 20) và bộ tạo số ngẫu nhiên để chọn sáu thời gian vòng đua từ mỗi tầng. Ghi lại thời gian vòng đua bên dưới cho các vòng từ hai đến bảy.</span><span data-type=\"newline\"><br></span> <div class=\"os-table\" id=\"element-2352564535\"><table data-id=\"element-2352564535\" data-summary=\"Blank table with 36 empty cells.\" role=\"presentation\"><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr></tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">6.1</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li><span class=\"vn\">Lập biểu đồ tần số. Chia dữ liệu thành năm đến sáu khoảng lớp. Phác họa biểu đồ bằng thước và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"fig045324\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fig045324\"><span data-type=\"media\" id=\"id7826845\" data-alt=\"Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\"> <button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-6-3-1.webp\" src=\"assets/introductory-statistics-2e/img-6-3-1.vi.webp\" data-media-type=\"image/png\" alt=\"Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\" width=\"729\" height=\"375\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">6.10</span></figcaption></figure></div></li> <li><span class=\"vn\">Tính các đại lượng sau:</span><ol id=\"list-245243533\" type=\"a\"> <li class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li> <li class=\"vn\"><em data-effect=\"italics\">S</em> = _______</li> </ol></li> <li class=\"vn\">Vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Viết một đến hai câu hoàn chỉnh mô tả hình dạng tổng quát của đường cong. (Hãy diễn đạt đơn giản. Đồ thị có nằm ngang không, có dạng chữ V không, có chỗ lồi ở giữa hoặc ở một đầu không, v.v.?)</li></ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li><span class=\"eng\">Use the data from </span><a href=\"../chapter-20/c-data-sets.html\" aria-label=\"Go to Appendix C\" data-page-slug=\"c-data-sets\" data-page-uuid=\"3ef830bc-5247-460a-9007-e3fd762e5e93\" data-page-fragment=\"\">Appendix C</a><span class=\"eng\">. Use a stratified sampling method by lap (races 1 to 20) and a random number generator to pick six lap times from each stratum. Record the lap times below for laps two to seven.</span><span data-type=\"newline\"><br></span> <div class=\"os-table\" id=\"element-2352564535\"><table data-id=\"element-2352564535\" data-summary=\"Blank table with 36 empty cells.\" role=\"presentation\"><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr></tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">6.1</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </li> <li><span class=\"eng\">Construct a histogram. Make five to six intervals. Sketch the graph using a ruler and pencil. Scale the axes. </span><div class=\"os-figure\" id=\"fig045324\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fig045324\"><span data-type=\"media\" id=\"id7826845\" data-alt=\"Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\"> <button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-6-3-1.webp\" src=\"assets/introductory-statistics-2e/img-6-3-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\" width=\"729\" height=\"375\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">6.10</span> </figcaption></figure></div></li> <li><span class=\"eng\">Calculate the following: </span><ol id=\"list-245243533\" type=\"a\"> <li class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li> <li class=\"eng\"><em data-effect=\"italics\">s</em> = _______</li> </ol></li> <li class=\"eng\">Draw a smooth curve through the tops of the bars of the histogram. Write one to two complete sentences to describe the general shape of the curve. (Keep it simple. Does the graph go straight across, does it have a v-shape, does it have a hump in the middle or at either end, and so on?)</li></ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li><span class=\"eng sub-en\">Use the data from <a href=\"../chapter-20/c-data-sets.html\" aria-label=\"Go to Appendix C\" data-page-slug=\"c-data-sets\" data-page-uuid=\"3ef830bc-5247-460a-9007-e3fd762e5e93\" data-page-fragment=\"\">Appendix C</a>. Use a stratified sampling method by lap (races 1 to 20) and a random number generator to pick six lap times from each stratum. Record the lap times below for laps two to seven.</span><span class=\"vn sub-vi\">Sử dụng dữ liệu từ <a href=\"../chapter-20/c-data-sets.html\" aria-label=\"Go to Appendix C\" data-page-slug=\"c-data-sets\" data-page-uuid=\"3ef830bc-5247-460a-9007-e3fd762e5e93\" data-page-fragment=\"\">Phụ lục C</a>. Sử dụng phương pháp lấy mẫu phân tầng theo vòng đua (các vòng đua từ 1 đến 20) và bộ tạo số ngẫu nhiên để chọn sáu thời gian vòng đua từ mỗi tầng. Ghi lại thời gian vòng đua bên dưới cho các vòng từ hai đến bảy.</span><span data-type=\"newline\"><br></span> <div class=\"os-table\" id=\"element-2352564535\"><table data-id=\"element-2352564535\" data-summary=\"Blank table with 36 empty cells.\" role=\"presentation\"><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr></tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">6.1</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">6.1</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li><span class=\"eng sub-en\">Construct a histogram. Make five to six intervals. Sketch the graph using a ruler and pencil. Scale the axes. </span><span class=\"vn sub-vi\">Lập biểu đồ tần số. Chia dữ liệu thành năm đến sáu khoảng lớp. Phác họa biểu đồ bằng thước và bút chì. Chia thang đo các trục.</span><div class=\"os-figure\" id=\"fig045324\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"fig045324\"><span data-type=\"media\" id=\"id7826845\" data-alt=\"Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\"> <button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\" class=\"image-button-wrapper\"><img data-original-src=\"../assets/img-6-3-1.webp\" src=\"assets/introductory-statistics-2e/img-6-3-1.vi.webp\" data-media-type=\"image/png\" alt=\"Blank graph with relative frequency on the vertical axis and lap time on the horizontal axis.\" width=\"729\" height=\"375\" loading=\"lazy\"></button></span> <figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">6.10</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">6.10</span></figcaption></figure></div></li> <li><span class=\"eng sub-en\">Calculate the following: </span><span class=\"vn sub-vi\">Tính các đại lượng sau:</span><ol id=\"list-245243533\" type=\"a\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = _______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">s</em> = _______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">S</em> = _______</li> </ol></li> <li class=\"eng sub-en\">Draw a smooth curve through the tops of the bars of the histogram. Write one to two complete sentences to describe the general shape of the curve. (Keep it simple. Does the graph go straight across, does it have a v-shape, does it have a hump in the middle or at either end, and so on?)</li><li class=\"vn sub-vi\">Vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Viết một đến hai câu hoàn chỉnh mô tả hình dạng tổng quát của đường cong. (Hãy diễn đạt đơn giản. Đồ thị có nằm ngang không, có dạng chữ V không, có chỗ lồi ở giữa hoặc ở một đầu không, v.v.?)</li></ol>",
+      "items": [
+        {
+          "en": "Use the data from Appendix C. Use a stratified sampling method by lap (races 1 to 20) and a random number generator to pick six lap times from each stratum. Record the lap times below for laps two to seven. Table 6.1",
+          "vi": "Sử dụng dữ liệu từ Phụ lục C. Sử dụng phương pháp lấy mẫu phân tầng theo vòng đua (các vòng đua từ 1 đến 20) và bộ tạo số ngẫu nhiên để chọn sáu thời gian vòng đua từ mỗi tầng. Ghi lại thời gian vòng đua bên dưới cho các vòng từ hai đến bảy. Bảng 6.1"
+        },
+        {
+          "en": "Construct a histogram. Make five to six intervals. Sketch the graph using a ruler and pencil. Scale the axes. Figure 6.10",
+          "vi": "Lập biểu đồ tần số. Chia dữ liệu thành năm đến sáu khoảng lớp. Phác họa biểu đồ bằng thước và bút chì. Chia thang đo các trục. Hình 6.10"
+        },
+        {
+          "en": "Calculate the following:",
+          "vi": "Tính các đại lượng sau:"
+        },
+        {
+          "en": "Draw a smooth curve through the tops of the bars of the histogram. Write one to two complete sentences to describe the general shape of the curve. (Keep it simple. Does the graph go straight across, does it have a v-shape, does it have a hump in the middle or at either end, and so on?)",
+          "vi": "Vẽ một đường cong trơn đi qua đỉnh các cột của biểu đồ tần số. Viết một đến hai câu hoàn chỉnh mô tả hình dạng tổng quát của đường cong. (Hãy diễn đạt đơn giản. Đồ thị có nằm ngang không, có dạng chữ V không, có chỗ lồi ở giữa hoặc ở một đầu không, v.v.?)"
+        }
+      ]
+    },
+    {
+      "id": "element-12",
+      "type": "paragraph",
+      "en": "Analyze the Distribution",
+      "vi": "Phân tích phân phối",
+      "enClean": "Analyze the Distribution",
+      "viClean": "Phân tích phân phối"
+    },
+    {
+      "id": "element-12-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\nUsing your sample mean, sample standard deviation, and histogram to help, what is the approximate theoretical distribution of the data?</span>",
+      "vi": "Dựa vào trung bình mẫu, độ lệch chuẩn mẫu và biểu đồ tần số của bạn, phân phối lý thuyết gần đúng của dữ liệu là gì?",
+      "enClean": "Using your sample mean, sample standard deviation, and histogram to help, what is the approximate theoretical distribution of the data?",
+      "viClean": "Dựa vào trung bình mẫu, độ lệch chuẩn mẫu và biểu đồ tần số của bạn, phân phối lý thuyết gần đúng của dữ liệu là gì?"
+    },
+    {
+      "id": "list-23452",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-23452\" class=\"reader-content-list\"><li class=\"vn\"><em data-effect=\"italics\">X</em> ~ _____(_____,_____)</li> <li class=\"vn\">Biểu đồ tần số giúp bạn xác định phân phối gần đúng như thế nào?</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-23452\" class=\"reader-content-list\"><li class=\"eng\"><em data-effect=\"italics\">X</em> ~ _____(_____,_____)</li> <li class=\"eng\">How does the histogram help you arrive at the approximate distribution?</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-23452\" class=\"reader-content-list\"><li class=\"eng sub-en\"><em data-effect=\"italics\">X</em> ~ _____(_____,_____)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">X</em> ~ _____(_____,_____)</li> <li class=\"eng sub-en\">How does the histogram help you arrive at the approximate distribution?</li><li class=\"vn sub-vi\">Biểu đồ tần số giúp bạn xác định phân phối gần đúng như thế nào?</li> </ul>",
+      "items": [
+        {
+          "en": "X ~ _____(_____,_____)",
+          "vi": "X ~ _____(_____,_____)"
+        },
+        {
+          "en": "How does the histogram help you arrive at the approximate distribution?",
+          "vi": "Biểu đồ tần số giúp bạn xác định phân phối gần đúng như thế nào?"
+        }
+      ]
+    },
+    {
+      "id": "element-50",
+      "type": "paragraph",
+      "en": "Describe the Data",
+      "vi": "Mô tả dữ liệu",
+      "enClean": "Describe the Data",
+      "viClean": "Mô tả dữ liệu"
+    },
+    {
+      "id": "element-50-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\nUse the data you collected to complete the following statements.</span>",
+      "vi": "Sử dụng dữ liệu bạn đã thu thập để hoàn thành các phát biểu sau.",
+      "enClean": "Use the data you collected to complete the following statements.",
+      "viClean": "Sử dụng dữ liệu bạn đã thu thập để hoàn thành các phát biểu sau."
+    },
+    {
+      "id": "list-2342532",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-2342532\" class=\"reader-content-list\"><li class=\"vn\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> trải từ __________ đến __________.</li> <li class=\"vn\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> = __________. (<em data-effect=\"italics\">Khoảng tứ phân vị</em> = <em data-effect=\"italics\">Q</em><sub>3</sub> – <em data-effect=\"italics\">Q</em><sub>1</sub>)</li> <li class=\"vn\">Bách phân vị thứ 15<sup></sup> là _______.</li> <li class=\"vn\">Bách phân vị thứ 85<sup></sup> là _______.</li> <li class=\"vn\">Trung vị là _______.</li> <li class=\"vn\">Xác suất thực nghiệm để một thời gian chạy vòng đua được chọn ngẫu nhiên lớn hơn 130 giây là _______.</li> <li class=\"vn\">Hãy giải thích ý nghĩa của bách phân vị thứ 85<sup></sup> của dữ liệu này.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-2342532\" class=\"reader-content-list\"><li class=\"eng\">The <em data-effect=\"italics\">IQR</em> goes from __________ to __________.</li> <li class=\"eng\"><em data-effect=\"italics\">IQR</em> = __________. (<em data-effect=\"italics\">IQR</em> = <em data-effect=\"italics\">Q</em><sub>3</sub> – <em data-effect=\"italics\">Q</em><sub>1</sub>)</li> <li class=\"eng\">The 15<sup>th</sup> percentile is _______.</li> <li class=\"eng\">The 85<sup>th</sup> percentile is _______.</li> <li class=\"eng\">The median is _______.</li> <li class=\"eng\">The empirical probability that a randomly chosen lap time is more than 130 seconds is _______.</li> <li class=\"eng\">Explain the meaning of the 85<sup>th</sup> percentile of this data.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-2342532\" class=\"reader-content-list\"><li class=\"eng sub-en\">The <em data-effect=\"italics\">IQR</em> goes from __________ to __________.</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> trải từ __________ đến __________.</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">IQR</em> = __________. (<em data-effect=\"italics\">IQR</em> = <em data-effect=\"italics\">Q</em><sub>3</sub> – <em data-effect=\"italics\">Q</em><sub>1</sub>)</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> = __________. (<em data-effect=\"italics\">Khoảng tứ phân vị</em> = <em data-effect=\"italics\">Q</em><sub>3</sub> – <em data-effect=\"italics\">Q</em><sub>1</sub>)</li> <li class=\"eng sub-en\">The 15<sup>th</sup> percentile is _______.</li><li class=\"vn sub-vi\">Bách phân vị thứ 15<sup></sup> là _______.</li> <li class=\"eng sub-en\">The 85<sup>th</sup> percentile is _______.</li><li class=\"vn sub-vi\">Bách phân vị thứ 85<sup></sup> là _______.</li> <li class=\"eng sub-en\">The median is _______.</li><li class=\"vn sub-vi\">Trung vị là _______.</li> <li class=\"eng sub-en\">The empirical probability that a randomly chosen lap time is more than 130 seconds is _______.</li><li class=\"vn sub-vi\">Xác suất thực nghiệm để một thời gian chạy vòng đua được chọn ngẫu nhiên lớn hơn 130 giây là _______.</li> <li class=\"eng sub-en\">Explain the meaning of the 85<sup>th</sup> percentile of this data.</li><li class=\"vn sub-vi\">Hãy giải thích ý nghĩa của bách phân vị thứ 85<sup></sup> của dữ liệu này.</li> </ul>",
+      "items": [
+        {
+          "en": "The IQR goes from __________ to __________.",
+          "vi": "Khoảng tứ phân vị trải từ __________ đến __________."
+        },
+        {
+          "en": "IQR = __________. (IQR = Q3 – Q1)",
+          "vi": "Khoảng tứ phân vị = __________. (Khoảng tứ phân vị = Q3 – Q1)"
+        },
+        {
+          "en": "The 15th percentile is _______.",
+          "vi": "Bách phân vị thứ 15 là _______."
+        },
+        {
+          "en": "The 85th percentile is _______.",
+          "vi": "Bách phân vị thứ 85 là _______."
+        },
+        {
+          "en": "The median is _______.",
+          "vi": "Trung vị là _______."
+        },
+        {
+          "en": "The empirical probability that a randomly chosen lap time is more than 130 seconds is _______.",
+          "vi": "Xác suất thực nghiệm để một thời gian chạy vòng đua được chọn ngẫu nhiên lớn hơn 130 giây là _______."
+        },
+        {
+          "en": "Explain the meaning of the 85th percentile of this data.",
+          "vi": "Hãy giải thích ý nghĩa của bách phân vị thứ 85 của dữ liệu này."
+        }
+      ]
+    },
+    {
+      "id": "element-104",
+      "type": "paragraph",
+      "en": "Theoretical Distribution",
+      "vi": "Phân phối lý thuyết",
+      "enClean": "Theoretical Distribution",
+      "viClean": "Phân phối lý thuyết"
+    },
+    {
+      "id": "element-104-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\nUsing the theoretical distribution, complete the following statements. You should use a normal approximation based on your sample data.</span>",
+      "vi": "Sử dụng phân phối lý thuyết để hoàn thành các phát biểu sau. Bạn nên dùng phép xấp xỉ chuẩn dựa trên dữ liệu mẫu của mình.",
+      "enClean": "Using the theoretical distribution, complete the following statements. You should use a normal approximation based on your sample data.",
+      "viClean": "Sử dụng phân phối lý thuyết để hoàn thành các phát biểu sau. Bạn nên dùng phép xấp xỉ chuẩn dựa trên dữ liệu mẫu của mình."
+    },
+    {
+      "id": "list-23432432",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-23432432\" class=\"reader-content-list\"><li class=\"vn\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> nằm từ __________ đến __________.</li> <li class=\"vn\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> = _______.</li> <li class=\"vn\">Bách phân vị thứ 15 là _______.</li> <li class=\"vn\">Bách phân vị thứ 85 là _______.</li> <li class=\"vn\">Trung vị là _______.</li> <li class=\"vn\">Xác suất để thời gian một vòng đua được chọn ngẫu nhiên lớn hơn 130 giây là _______.</li> <li class=\"vn\">Hãy giải thích ý nghĩa của bách phân vị thứ 85 của phân phối này.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-23432432\" class=\"reader-content-list\"><li class=\"eng\">The <em data-effect=\"italics\">IQR</em> goes from __________ to __________.</li> <li class=\"eng\"><em data-effect=\"italics\">IQR</em> = _______.</li> <li class=\"eng\">The 15<sup>th</sup> percentile is _______.</li> <li class=\"eng\">The 85<sup>th</sup> percentile is _______.</li> <li class=\"eng\">The median is _______.</li> <li class=\"eng\">The probability that a randomly chosen lap time is more than 130 seconds is _______.</li> <li class=\"eng\">Explain the meaning of the 85<sup>th</sup> percentile of this distribution.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-23432432\" class=\"reader-content-list\"><li class=\"eng sub-en\">The <em data-effect=\"italics\">IQR</em> goes from __________ to __________.</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> nằm từ __________ đến __________.</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">IQR</em> = _______.</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">Khoảng tứ phân vị</em> = _______.</li> <li class=\"eng sub-en\">The 15<sup>th</sup> percentile is _______.</li><li class=\"vn sub-vi\">Bách phân vị thứ 15 là _______.</li> <li class=\"eng sub-en\">The 85<sup>th</sup> percentile is _______.</li><li class=\"vn sub-vi\">Bách phân vị thứ 85 là _______.</li> <li class=\"eng sub-en\">The median is _______.</li><li class=\"vn sub-vi\">Trung vị là _______.</li> <li class=\"eng sub-en\">The probability that a randomly chosen lap time is more than 130 seconds is _______.</li><li class=\"vn sub-vi\">Xác suất để thời gian một vòng đua được chọn ngẫu nhiên lớn hơn 130 giây là _______.</li> <li class=\"eng sub-en\">Explain the meaning of the 85<sup>th</sup> percentile of this distribution.</li><li class=\"vn sub-vi\">Hãy giải thích ý nghĩa của bách phân vị thứ 85 của phân phối này.</li> </ul>",
+      "items": [
+        {
+          "en": "The IQR goes from __________ to __________.",
+          "vi": "Khoảng tứ phân vị nằm từ __________ đến __________."
+        },
+        {
+          "en": "IQR = _______.",
+          "vi": "Khoảng tứ phân vị = _______."
+        },
+        {
+          "en": "The 15th percentile is _______.",
+          "vi": "Bách phân vị thứ 15 là _______."
+        },
+        {
+          "en": "The 85th percentile is _______.",
+          "vi": "Bách phân vị thứ 85 là _______."
+        },
+        {
+          "en": "The median is _______.",
+          "vi": "Trung vị là _______."
+        },
+        {
+          "en": "The probability that a randomly chosen lap time is more than 130 seconds is _______.",
+          "vi": "Xác suất để thời gian một vòng đua được chọn ngẫu nhiên lớn hơn 130 giây là _______."
+        },
+        {
+          "en": "Explain the meaning of the 85th percentile of this distribution.",
+          "vi": "Hãy giải thích ý nghĩa của bách phân vị thứ 85 của phân phối này."
+        }
+      ]
+    },
+    {
+      "id": "fs-idm197255200",
+      "type": "paragraph",
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "fs-idm197255200-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">Do the data from the section titled </span><a href=\"/books/introductory-statistics-2e/6-3-normal-distribution-lap-times#CollectData\" aria-label=\"Go to Collect the Data\" data-page-slug=\"6-3-normal-distribution-lap-times\" data-page-fragment=\"CollectData\">Collect the Data</a><span class=\"\"> give a close approximation to the theoretical distribution in the section titled </span><a href=\"/books/introductory-statistics-2e/6-3-normal-distribution-lap-times#AnalyzeDist\" aria-label=\"Go to Analyze the Distribution\" data-page-slug=\"6-3-normal-distribution-lap-times\" data-page-fragment=\"AnalyzeDist\">Analyze the Distribution</a><span class=\"\">? In complete sentences and comparing the result in the sections titled </span><a href=\"/books/introductory-statistics-2e/6-3-normal-distribution-lap-times#DescData\" aria-label=\"Go to Describe the Data\" data-page-slug=\"6-3-normal-distribution-lap-times\" data-page-fragment=\"DescData\">Describe the Data</a><span class=\"\"> and </span><a href=\"/books/introductory-statistics-2e/6-3-normal-distribution-lap-times#TheoDist\" aria-label=\"Go to Theoretical Distribution\" data-page-slug=\"6-3-normal-distribution-lap-times\" data-page-fragment=\"TheoDist\">Theoretical Distribution</a><span class=\"\">, explain why or why not.</span>",
+      "vi": "Dữ liệu từ mục có tiêu đề Thu thập dữ liệu có cho kết quả xấp xỉ gần với phân phối lý thuyết trong mục có tiêu đề Phân tích phân phối hay không? Bằng các câu hoàn chỉnh và so sánh kết quả trong các mục có tiêu đề Mô tả dữ liệu và Phân phối lý thuyết, hãy giải thích vì sao có hoặc không.",
+      "enClean": "Do the data from the section titled Collect the Data give a close approximation to the theoretical distribution in the section titled Analyze the Distribution? In complete sentences and comparing the result in the sections titled Describe the Data and Theoretical Distribution, explain why or why not.",
+      "viClean": "Dữ liệu từ mục có tiêu đề Thu thập dữ liệu có cho kết quả xấp xỉ gần với phân phối lý thuyết trong mục có tiêu đề Phân tích phân phối hay không? Bằng các câu hoàn chỉnh và so sánh kết quả trong các mục có tiêu đề Mô tả dữ liệu và Phân phối lý thuyết, hãy giải thích vì sao có hoặc không."
+    }
+  ]
+}

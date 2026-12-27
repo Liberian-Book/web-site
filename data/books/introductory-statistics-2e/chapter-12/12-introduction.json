@@ -1,0 +1,106 @@
+{
+  "slug": "12-introduction",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-12",
+  "titleVi": "Giới thiệu",
+  "totalBlocks": 8,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "Chapter 12 Linear Regression and Correlation",
+      "vi": "Chương 12 Hồi quy tuyến tính và tương quan",
+      "enClean": "Chapter 12 Linear Regression and Correlation",
+      "viClean": "Chương 12 Hồi quy tuyến tính và tương quan"
+    },
+    {
+      "id": "fs-idm37352640",
+      "type": "figure",
+      "imgSrc": "assets/introductory-statistics-2e/img-12-1.webp",
+      "number": "12.1",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Hồi quy tuyến tính và tương quan có thể giúp bạn xác định liệu mức lương của một thợ sửa ô tô có liên quan đến kinh nghiệm làm việc của người đó hay không. (Nguồn ảnh: chỉnh sửa từ tác phẩm “USPS commissions local repair-shop for some needed work on its older trucks” của Joshua Rothhaas/Flickr, CC BY 2.0)",
+      "captionEn": "Linear regression and correlation can help you determine if an auto mechanic’s salary is related to his work experience. (credit: modification of work “USPS commissions local repair-shop for some needed work on its older trucks” by Joshua Rothhaas/ Flickr, CC BY 2.0)"
+    },
+    {
+      "id": "fs-idm16563264",
+      "type": "callout",
+      "titleVi": "Mục tiêu chương",
+      "titleEn": "Chapter Objectives",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p id=\"element-382-vn\" class=\"vn\">Đến cuối chương này, sinh viên sẽ có thể:</p> <ul id=\"element-22\"> <li class=\"vn\">Trình bày những ý tưởng cơ bản về hồi quy tuyến tính và tương quan.</li> <li class=\"vn\">Lập và diễn giải đường phù hợp nhất.</li> <li class=\"vn\">Tính và diễn giải hệ số tương quan.</li> <li class=\"vn\">Tính toán và diễn giải các giá trị ngoại lai.</li></ul> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p id=\"element-382\" class=\"eng\">By the end of this chapter, the student should be able to:</p> <ul id=\"element-22\"> <li class=\"eng\">Discuss basic ideas of linear regression and correlation.</li> <li class=\"eng\">Create and interpret a line of best fit.</li> <li class=\"eng\">Calculate and interpret the correlation coefficient.</li> <li class=\"eng\">Calculate and interpret outliers.</li></ul> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p id=\"element-382\" class=\"eng sub-en\">By the end of this chapter, the student should be able to:</p><p id=\"element-382-vn\" class=\"vn sub-vi\">Đến cuối chương này, sinh viên sẽ có thể:</p> <ul id=\"element-22\"> <li class=\"eng sub-en\">Discuss basic ideas of linear regression and correlation.</li><li class=\"vn sub-vi\">Trình bày những ý tưởng cơ bản về hồi quy tuyến tính và tương quan.</li> <li class=\"eng sub-en\">Create and interpret a line of best fit.</li><li class=\"vn sub-vi\">Lập và diễn giải đường phù hợp nhất.</li> <li class=\"eng sub-en\">Calculate and interpret the correlation coefficient.</li><li class=\"vn sub-vi\">Tính và diễn giải hệ số tương quan.</li> <li class=\"eng sub-en\">Calculate and interpret outliers.</li><li class=\"vn sub-vi\">Tính toán và diễn giải các giá trị ngoại lai.</li></ul> </div></section>",
+      "paragraphs": [
+        {
+          "en": "By the end of this chapter, the student should be able to:",
+          "vi": "Đến cuối chương này, sinh viên sẽ có thể:",
+          "enClean": "By the end of this chapter, the student should be able to:",
+          "viClean": "Đến cuối chương này, sinh viên sẽ có thể:"
+        }
+      ],
+      "items": [
+        {
+          "en": "Discuss basic ideas of linear regression and correlation.",
+          "vi": "Trình bày những ý tưởng cơ bản về hồi quy tuyến tính và tương quan."
+        },
+        {
+          "en": "Create and interpret a line of best fit.",
+          "vi": "Lập và diễn giải đường phù hợp nhất."
+        },
+        {
+          "en": "Calculate and interpret the correlation coefficient.",
+          "vi": "Tính và diễn giải hệ số tương quan."
+        },
+        {
+          "en": "Calculate and interpret outliers.",
+          "vi": "Tính toán và diễn giải các giá trị ngoại lai."
+        }
+      ]
+    },
+    {
+      "id": "page_74654e37-0383-428c-9be4-f3bdef422275_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span data-type=\"\" itemprop=\"\" class=\"os-text\">Introduction</span>",
+      "vi": "<span data-type=\"\" itemprop=\"\" class=\"os-text\">Giới thiệu</span>",
+      "enClean": "Introduction",
+      "viClean": "Giới thiệu"
+    },
+    {
+      "id": "element-3817",
+      "type": "paragraph",
+      "en": "Professionals often want to know how two or more numeric variables are related. For example, is there a relationship between the grade on the second math exam a student takes and the grade on the final exam? If there is a relationship, what is the relationship and how strong is it?",
+      "vi": "Các chuyên gia thường muốn biết mối liên hệ giữa hai hay nhiều biến số dạng số. Ví dụ, liệu có mối liên hệ nào giữa điểm bài thi toán thứ hai và điểm bài thi cuối kỳ của một sinh viên hay không? Nếu có, mối liên hệ đó là gì và mạnh đến mức nào?",
+      "enClean": "Professionals often want to know how two or more numeric variables are related. For example, is there a relationship between the grade on the second math exam a student takes and the grade on the final exam? If there is a relationship, what is the relationship and how strong is it?",
+      "viClean": "Các chuyên gia thường muốn biết mối liên hệ giữa hai hay nhiều biến số dạng số. Ví dụ, liệu có mối liên hệ nào giữa điểm bài thi toán thứ hai và điểm bài thi cuối kỳ của một sinh viên hay không? Nếu có, mối liên hệ đó là gì và mạnh đến mức nào?"
+    },
+    {
+      "id": "element-814",
+      "type": "paragraph",
+      "en": "In another example, your income may be determined by your education, your profession, your years of experience, and your ability. The amount you pay a repair person for labor is often determined by an initial amount plus an hourly fee.",
+      "vi": "Trong một ví dụ khác, thu nhập của bạn có thể được quyết định bởi trình độ học vấn, nghề nghiệp, số năm kinh nghiệm và năng lực. Số tiền bạn trả cho thợ sửa chữa để thuê nhân công thường được tính bằng một khoản phí ban đầu cộng với phí theo giờ.",
+      "enClean": "In another example, your income may be determined by your education, your profession, your years of experience, and your ability. The amount you pay a repair person for labor is often determined by an initial amount plus an hourly fee.",
+      "viClean": "Trong một ví dụ khác, thu nhập của bạn có thể được quyết định bởi trình độ học vấn, nghề nghiệp, số năm kinh nghiệm và năng lực. Số tiền bạn trả cho thợ sửa chữa để thuê nhân công thường được tính bằng một khoản phí ban đầu cộng với phí theo giờ."
+    },
+    {
+      "id": "element-363",
+      "type": "paragraph",
+      "en": "The type of data described in the examples is <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">bivariate</span> data — \"bi\" for two variables. In reality, statisticians use <span data-type=\"term\" id=\"term-00002\" group-by=\"m\">multivariate</span> data, meaning many variables.",
+      "vi": "Loại dữ liệu được mô tả trong các ví dụ là dữ liệu <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">hai biến</span>, “hai” chỉ hai biến số. Trên thực tế, các nhà thống kê sử dụng dữ liệu <span data-type=\"term\" id=\"term-00002\" group-by=\"m\">đa biến</span>, tức là dữ liệu gồm nhiều biến số.",
+      "enClean": "The type of data described in the examples is bivariate data — \"bi\" for two variables. In reality, statisticians use multivariate data, meaning many variables.",
+      "viClean": "Loại dữ liệu được mô tả trong các ví dụ là dữ liệu hai biến, “hai” chỉ hai biến số. Trên thực tế, các nhà thống kê sử dụng dữ liệu đa biến, tức là dữ liệu gồm nhiều biến số."
+    },
+    {
+      "id": "element-601",
+      "type": "paragraph",
+      "en": "In this chapter, you will be studying the simplest form of regression, \"linear regression\" with one independent variable (<em data-effect=\"italics\">x</em>). This involves data that fits a line in two dimensions. You will also study correlation which measures how strong the relationship is.",
+      "vi": "Trong chương này, bạn sẽ tìm hiểu dạng hồi quy đơn giản nhất, “hồi quy tuyến tính” với một biến số độc lập (<em data-effect=\"italics\">x</em>). Phương pháp này áp dụng cho dữ liệu có thể biểu diễn bằng một đường thẳng trong không gian hai chiều. Bạn cũng sẽ tìm hiểu về tương quan, đại lượng đo mức độ chặt chẽ của mối quan hệ.",
+      "enClean": "In this chapter, you will be studying the simplest form of regression, \"linear regression\" with one independent variable (x). This involves data that fits a line in two dimensions. You will also study correlation which measures how strong the relationship is.",
+      "viClean": "Trong chương này, bạn sẽ tìm hiểu dạng hồi quy đơn giản nhất, “hồi quy tuyến tính” với một biến số độc lập (x). Phương pháp này áp dụng cho dữ liệu có thể biểu diễn bằng một đường thẳng trong không gian hai chiều. Bạn cũng sẽ tìm hiểu về tương quan, đại lượng đo mức độ chặt chẽ của mối quan hệ."
+    }
+  ]
+}

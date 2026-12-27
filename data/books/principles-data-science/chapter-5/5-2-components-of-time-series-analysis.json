@@ -1,0 +1,641 @@
+{
+  "slug": "5-2-components-of-time-series-analysis",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-5",
+  "titleVi": "5.2 Các thành phần của phân tích chuỗi thời gian",
+  "totalBlocks": 47,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">5.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Components of Time Series Analysis</span>",
+      "vi": "<span class=\"os-number\">5.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thành phần của phân tích chuỗi thời gian</span>",
+      "enClean": "5.2 Components of Time Series Analysis",
+      "viClean": "5.2 Các thành phần của phân tích chuỗi thời gian"
+    },
+    {
+      "id": "page_dc9bfc9f-d7d3-4727-a7c6-1f8d892475b8_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">5.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Components of Time Series Analysis</span>",
+      "vi": "<span class=\"os-number\">5.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thành phần của phân tích chuỗi thời gian</span>",
+      "enClean": "5.2 Components of Time Series Analysis",
+      "viClean": "5.2 Các thành phần của phân tích chuỗi thời gian"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you should be able to:",
+      "items": [
+        {
+          "en": "5.2.1 Define the trend curve of a time series.",
+          "vi": "5.2.1 Định nghĩa đường xu thế của một chuỗi thời gian."
+        },
+        {
+          "en": "5.2.2 Define and identify seasonal and cyclic variations in time series data.",
+          "vi": "5.2.2 Định nghĩa và nhận diện các biến động mùa vụ và chu kỳ trong dữ liệu chuỗi thời gian."
+        },
+        {
+          "en": "5.2.3 Discuss how noise and error affect a time series.",
+          "vi": "5.2.3 Thảo luận về ảnh hưởng của nhiễu và sai số đến chuỗi thời gian."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Time series data may be <em data-effect=\"italics\">decomposed</em>, or broken up into several key components. There may be an overall direction (up or down) that the data seems to be following, also known as the <em data-effect=\"italics\">trend</em>. Cycles and seasonal patterns may be present. Finally, noise or random variation can often be separated from the rest of the data. Time series analysis begins with identifying and extracting the components that contribute to the structure of the data.",
+      "vi": "Dữ liệu chuỗi thời gian có thể được <em data-effect=\"italics\">phân rã</em>, tức là chia thành một số thành phần chính. Dữ liệu có thể có một hướng biến động tổng thể (tăng hoặc giảm), còn gọi là <em data-effect=\"italics\">xu thế</em>. Chuỗi thời gian cũng có thể có các chu kỳ và quy luật mùa vụ. Cuối cùng, nhiễu hoặc biến động ngẫu nhiên thường có thể được tách khỏi phần dữ liệu còn lại. Phân tích chuỗi thời gian bắt đầu bằng việc xác định và trích xuất các thành phần góp phần tạo nên cấu trúc của dữ liệu.",
+      "enClean": "Time series data may be decomposed, or broken up into several key components. There may be an overall direction (up or down) that the data seems to be following, also known as the trend. Cycles and seasonal patterns may be present. Finally, noise or random variation can often be separated from the rest of the data. Time series analysis begins with identifying and extracting the components that contribute to the structure of the data.",
+      "viClean": "Dữ liệu chuỗi thời gian có thể được phân rã, tức là chia thành một số thành phần chính. Dữ liệu có thể có một hướng biến động tổng thể (tăng hoặc giảm), còn gọi là xu thế. Chuỗi thời gian cũng có thể có các chu kỳ và quy luật mùa vụ. Cuối cùng, nhiễu hoặc biến động ngẫu nhiên thường có thể được tách khỏi phần dữ liệu còn lại. Phân tích chuỗi thời gian bắt đầu bằng việc xác định và trích xuất các thành phần góp phần tạo nên cấu trúc của dữ liệu."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Summarizing, the four main components of a time series are defined as follows:",
+      "vi": "Tóm lại, bốn thành phần chính của một chuỗi thời gian được định nghĩa như sau:",
+      "enClean": "Summarizing, the four main components of a time series are defined as follows:",
+      "viClean": "Tóm lại, bốn thành phần chính của một chuỗi thời gian được định nghĩa như sau:"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00002\" type=\"1\" class=\"reader-content-list\"> <li class=\"vn\"><span data-type=\"term\" id=\"term-00001\" group-by=\"T\">Xu thế</span>. Hướng biến động dài hạn của dữ liệu chuỗi thời gian khi không có các biến động khác.</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00002\" group-by=\"C\">Thành phần chu kỳ</span>. Những biến động lớn trong dữ liệu, lặp lại theo các khoảng thời gian dài hơn biến động mùa vụ nhưng không có tần số cố định.</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00003\" group-by=\"S\">Thành phần mùa vụ</span> (thường được gọi là <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">tính mùa vụ</span>). Biến động trong dữ liệu xảy ra theo các khoảng thời gian cố định, chẳng hạn như vào cùng những tháng mỗi năm hoặc cùng những ngày mỗi tuần.</li> <li class=\"vn\"><span data-type=\"term\" id=\"term-00005\" group-by=\"N\">Nhiễu</span>/<span data-type=\"term\" id=\"term-00006\" group-by=\"R\">Sai số ngẫu nhiên</span>. Những biến thiên ngẫu nhiên, không thể dự đoán trong chuỗi thời gian và không thể quy cho bất kỳ thành phần nào khác đã nêu ở trên. (Lưu ý, thuật ngữ “ngẫu nhiên” không đồng nghĩa với <em data-effect=\"italics\">độc lập về mặt thống kê</em>.)</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00002\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng\"><span data-type=\"term\" id=\"term-00001\" group-by=\"T\">Trend</span>. The long-term direction of time series data in the absence of any other variation.</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00002\" group-by=\"C\">Cyclic component</span>. Large variations in the data that recur over longer time periods than seasonal fluctuations but not with a fixed frequency.</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00003\" group-by=\"S\">Seasonal component</span> (often referred to as <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">seasonality</span>). Variation in the data that occurs at fixed time periods, such as every year in the same months or every week on the same days.</li> <li class=\"eng\"><span data-type=\"term\" id=\"term-00005\" group-by=\"N\">Noise</span>/<span data-type=\"term\" id=\"term-00006\" group-by=\"R\">Random Error</span>. Random, unpredictable variations that occur in the time series that cannot be attributed to any of the other components previously listed. (Note, the term “random” is not the same as <em data-effect=\"italics\">statistically independent</em>.)</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00002\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00001\" group-by=\"T\">Trend</span>. The long-term direction of time series data in the absence of any other variation.</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00001\" group-by=\"T\">Xu thế</span>. Hướng biến động dài hạn của dữ liệu chuỗi thời gian khi không có các biến động khác.</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00002\" group-by=\"C\">Cyclic component</span>. Large variations in the data that recur over longer time periods than seasonal fluctuations but not with a fixed frequency.</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00002\" group-by=\"C\">Thành phần chu kỳ</span>. Những biến động lớn trong dữ liệu, lặp lại theo các khoảng thời gian dài hơn biến động mùa vụ nhưng không có tần số cố định.</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00003\" group-by=\"S\">Seasonal component</span> (often referred to as <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">seasonality</span>). Variation in the data that occurs at fixed time periods, such as every year in the same months or every week on the same days.</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00003\" group-by=\"S\">Thành phần mùa vụ</span> (thường được gọi là <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">tính mùa vụ</span>). Biến động trong dữ liệu xảy ra theo các khoảng thời gian cố định, chẳng hạn như vào cùng những tháng mỗi năm hoặc cùng những ngày mỗi tuần.</li> <li class=\"eng sub-en\"><span data-type=\"term\" id=\"term-00005\" group-by=\"N\">Noise</span>/<span data-type=\"term\" id=\"term-00006\" group-by=\"R\">Random Error</span>. Random, unpredictable variations that occur in the time series that cannot be attributed to any of the other components previously listed. (Note, the term “random” is not the same as <em data-effect=\"italics\">statistically independent</em>.)</li><li class=\"vn sub-vi\"><span data-type=\"term\" id=\"term-00005\" group-by=\"N\">Nhiễu</span>/<span data-type=\"term\" id=\"term-00006\" group-by=\"R\">Sai số ngẫu nhiên</span>. Những biến thiên ngẫu nhiên, không thể dự đoán trong chuỗi thời gian và không thể quy cho bất kỳ thành phần nào khác đã nêu ở trên. (Lưu ý, thuật ngữ “ngẫu nhiên” không đồng nghĩa với <em data-effect=\"italics\">độc lập về mặt thống kê</em>.)</li> </ol>",
+      "items": [
+        {
+          "en": "Trend. The long-term direction of time series data in the absence of any other variation.",
+          "vi": "Xu thế. Hướng biến động dài hạn của dữ liệu chuỗi thời gian khi không có các biến động khác."
+        },
+        {
+          "en": "Cyclic component. Large variations in the data that recur over longer time periods than seasonal fluctuations but not with a fixed frequency.",
+          "vi": "Thành phần chu kỳ. Những biến động lớn trong dữ liệu, lặp lại theo các khoảng thời gian dài hơn biến động mùa vụ nhưng không có tần số cố định."
+        },
+        {
+          "en": "Seasonal component (often referred to as seasonality). Variation in the data that occurs at fixed time periods, such as every year in the same months or every week on the same days.",
+          "vi": "Thành phần mùa vụ (thường được gọi là tính mùa vụ). Biến động trong dữ liệu xảy ra theo các khoảng thời gian cố định, chẳng hạn như vào cùng những tháng mỗi năm hoặc cùng những ngày mỗi tuần."
+        },
+        {
+          "en": "Noise/Random Error. Random, unpredictable variations that occur in the time series that cannot be attributed to any of the other components previously listed. (Note, the term “random” is not the same as statistically independent.)",
+          "vi": "Nhiễu/Sai số ngẫu nhiên. Những biến thiên ngẫu nhiên, không thể dự đoán trong chuỗi thời gian và không thể quy cho bất kỳ thành phần nào khác đã nêu ở trên. (Lưu ý, thuật ngữ “ngẫu nhiên” không đồng nghĩa với độc lập về mặt thống kê.)"
+        }
+      ]
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "In practice, the cyclic component is often included with the trend, which is known as the <span data-type=\"term\" id=\"term-00007\" group-by=\"t\">trend-cycle component</span>, since the cyclic component cannot be predicted in the same way that a seasonal component might be. Thus, time series data may be considered to be made up of three components: the trend (or trend-cycle) component, the seasonal component (or components), and noise or random error. Indeed, you might consider that trend, seasonal, and noise components are three separate time series that all contribute to the time series data. Although we still want to think of each component as a sequence of values, it is customary to drop the parentheses in the notation. Thus, the time series will be denoted simply by <math display=\"inline\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub></annotation-xml></semantics></math> rather than <math display=\"inline\"><semantics><mrow><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math>, and the three components will be denoted in a similar way.",
+      "vi": "Trong thực tế, thành phần chu kỳ thường được gộp vào xu thế, tạo thành <span data-type=\"term\" id=\"term-00007\" group-by=\"t\">thành phần xu thế–chu kỳ</span>, vì không thể dự báo thành phần chu kỳ theo cách dự báo thành phần mùa vụ. Do đó, dữ liệu chuỗi thời gian có thể được xem là gồm ba thành phần: thành phần xu thế (hoặc xu thế–chu kỳ), thành phần mùa vụ (hoặc các thành phần mùa vụ) và nhiễu hay sai số ngẫu nhiên. Thật vậy, có thể xem các thành phần xu thế, mùa vụ và nhiễu là ba chuỗi thời gian riêng biệt, cùng đóng góp vào dữ liệu chuỗi thời gian. Mặc dù vẫn xem mỗi thành phần là một dãy giá trị, theo quy ước, ta bỏ dấu ngoặc trong ký hiệu. Vì vậy, chuỗi thời gian được ký hiệu đơn giản là <math display=\"inline\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub></annotation-xml></semantics></math> thay vì <math display=\"inline\"><semantics><mrow><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math>, và ba thành phần cũng được ký hiệu tương tự.",
+      "enClean": "In practice, the cyclic component is often included with the trend, which is known as the trend-cycle component, since the cyclic component cannot be predicted in the same way that a seasonal component might be. Thus, time series data may be considered to be made up of three components: the trend (or trend-cycle) component, the seasonal component (or components), and noise or random error. Indeed, you might consider that trend, seasonal, and noise components are three separate time series that all contribute to the time series data. Although we still want to think of each component as a sequence of values, it is customary to drop the parentheses in the notation. Thus, the time series will be denoted simply by xnxn rather than (xn)(xn), and the three components will be denoted in a similar way.",
+      "viClean": "Trong thực tế, thành phần chu kỳ thường được gộp vào xu thế, tạo thành thành phần xu thế–chu kỳ, vì không thể dự báo thành phần chu kỳ theo cách dự báo thành phần mùa vụ. Do đó, dữ liệu chuỗi thời gian có thể được xem là gồm ba thành phần: thành phần xu thế (hoặc xu thế–chu kỳ), thành phần mùa vụ (hoặc các thành phần mùa vụ) và nhiễu hay sai số ngẫu nhiên. Thật vậy, có thể xem các thành phần xu thế, mùa vụ và nhiễu là ba chuỗi thời gian riêng biệt, cùng đóng góp vào dữ liệu chuỗi thời gian. Mặc dù vẫn xem mỗi thành phần là một dãy giá trị, theo quy ước, ta bỏ dấu ngoặc trong ký hiệu. Vì vậy, chuỗi thời gian được ký hiệu đơn giản là xnxn thay vì (xn)(xn), và ba thành phần cũng được ký hiệu tương tự."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "Now the ways in which the components are combined in a time series analysis varies. There are additive decompositions, multiplicative decompositions, and hybrid decompositions.",
+      "vi": "Trong phân tích chuỗi thời gian, có nhiều cách kết hợp các thành phần. Có phân rã cộng tính, phân rã nhân và phân rã lai.",
+      "enClean": "Now the ways in which the components are combined in a time series analysis varies. There are additive decompositions, multiplicative decompositions, and hybrid decompositions.",
+      "viClean": "Trong phân tích chuỗi thời gian, có nhiều cách kết hợp các thành phần. Có phân rã cộng tính, phân rã nhân và phân rã lai."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "In a simple <span data-type=\"term\" id=\"term-00008\" group-by=\"a\">additive decomposition</span>, the time series is decomposed into the sum of its three components, <math display=\"inline\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>t</mi><mi>n</mi></msub></annotation-xml></semantics></math> for the trend, <math display=\"inline\"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math> for the seasonal variation, and <math display=\"inline\"><semantics><mrow><msub><mi>ε</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>ε</mi><mi>n</mi></msub></annotation-xml></semantics></math> for the error term, as shown:",
+      "vi": "Trong <span data-type=\"term\" id=\"term-00008\" group-by=\"a\">phân rã cộng tính</span> đơn giản, chuỗi thời gian được phân rã thành tổng của ba thành phần: <math display=\"inline\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>t</mi><mi>n</mi></msub></annotation-xml></semantics></math> biểu thị xu thế, <math display=\"inline\"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math> biểu thị biến thiên mùa vụ và <math display=\"inline\"><semantics><mrow><msub><mi>ε</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>ε</mi><mi>n</mi></msub></annotation-xml></semantics></math> biểu thị thành phần sai số, như sau:",
+      "enClean": "In a simple additive decomposition, the time series is decomposed into the sum of its three components, tntn for the trend, snsn for the seasonal variation, and εnεn for the error term, as shown:",
+      "viClean": "Trong phân rã cộng tính đơn giản, chuỗi thời gian được phân rã thành tổng của ba thành phần: tntn biểu thị xu thế, snsn biểu thị biến thiên mùa vụ và εnεn biểu thị thành phần sai số, như sau:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>t</mi><mi>n</mi></msub><mo>+</mo><msub><mi>s</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>t</mi><mi>n</mi></msub><mo>+</mo><msub><mi>s</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>t</mi><mi>n</mi></msub><mo>+</mo><msub><mi>s</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>t</mi><mi>n</mi></msub><mo>+</mo><msub><mi>s</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "enClean": "x n = t n + s n + ε n",
+      "viClean": "x n = t n + s n + ε n"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "In a strictly <span data-type=\"term\" id=\"term-00009\" group-by=\"m\">multiplicative decomposition</span>, the time series is decomposed into the product of its components (which will look quite different from their additive counterparts, and so capital letters are used to distinguish them).",
+      "vi": "Trong <span data-type=\"term\" id=\"term-00009\" group-by=\"m\">phân rã nhân</span> thuần túy, chuỗi thời gian được phân rã thành tích của các thành phần (cách biểu diễn này sẽ khác đáng kể so với dạng cộng tính tương ứng, vì vậy các chữ cái viết hoa được dùng để phân biệt).",
+      "enClean": "In a strictly multiplicative decomposition, the time series is decomposed into the product of its components (which will look quite different from their additive counterparts, and so capital letters are used to distinguish them).",
+      "viClean": "Trong phân rã nhân thuần túy, chuỗi thời gian được phân rã thành tích của các thành phần (cách biểu diễn này sẽ khác đáng kể so với dạng cộng tính tương ứng, vì vậy các chữ cái viết hoa được dùng để phân biệt)."
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "enClean": "x n = T n · S n · E n",
+      "viClean": "x n = T n · S n · E n"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "Finally, a hybrid decomposition in which the trend-cycle and seasonal components are multiplied while the error term remains as an additive component is often useful. In this case, we might write:",
+      "vi": "Cuối cùng, phân rã lai thường hữu ích: trong đó thành phần xu thế–chu kỳ và thành phần mùa vụ được nhân với nhau, còn thành phần sai số vẫn được cộng vào. Trong trường hợp này, ta có thể viết:",
+      "enClean": "Finally, a hybrid decomposition in which the trend-cycle and seasonal components are multiplied while the error term remains as an additive component is often useful. In this case, we might write:",
+      "viClean": "Cuối cùng, phân rã lai thường hữu ích: trong đó thành phần xu thế–chu kỳ và thành phần mùa vụ được nhân với nhau, còn thành phần sai số vẫn được cộng vào. Trong trường hợp này, ta có thể viết:"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>x</mi><mi>n</mi></msub><mo>=</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "enClean": "x n = T n · S n + ε n",
+      "viClean": "x n = T n · S n + ε n"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Multiplicative and hybrid decompositions can be more useful if the variation above and below the trend curve seems to be proportional to the level of the trend itself. In other words, when the trend is higher, the variation around the trend is also larger. We will focus only on additive decomposition in this text. In fact, there is a simple transformation using properties of logarithms that changes a strictly multiplicative decomposition into an additive one as long as all of the components consist of positive values.",
+      "vi": "Phân rã nhân và phân rã lai có thể hữu ích hơn nếu mức biến thiên phía trên và phía dưới đường xu thế dường như tỷ lệ thuận với mức của chính xu thế đó. Nói cách khác, khi xu thế cao hơn, mức biến thiên quanh xu thế cũng lớn hơn. Trong tài liệu này, chúng ta chỉ tập trung vào phân rã cộng tính. Thực tế, có một phép biến đổi đơn giản dựa trên các tính chất của logarit, giúp chuyển phân rã nhân thuần túy thành phân rã cộng tính, miễn là tất cả các thành phần đều có giá trị dương.",
+      "enClean": "Multiplicative and hybrid decompositions can be more useful if the variation above and below the trend curve seems to be proportional to the level of the trend itself. In other words, when the trend is higher, the variation around the trend is also larger. We will focus only on additive decomposition in this text. In fact, there is a simple transformation using properties of logarithms that changes a strictly multiplicative decomposition into an additive one as long as all of the components consist of positive values.",
+      "viClean": "Phân rã nhân và phân rã lai có thể hữu ích hơn nếu mức biến thiên phía trên và phía dưới đường xu thế dường như tỷ lệ thuận với mức của chính xu thế đó. Nói cách khác, khi xu thế cao hơn, mức biến thiên quanh xu thế cũng lớn hơn. Trong tài liệu này, chúng ta chỉ tập trung vào phân rã cộng tính. Thực tế, có một phép biến đổi đơn giản dựa trên các tính chất của logarit, giúp chuyển phân rã nhân thuần túy thành phân rã cộng tính, miễn là tất cả các thành phần đều có giá trị dương."
+    },
+    {
+      "id": "eq-00004",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>S</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>S</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>S</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>·</mo><msub><mi>S</mi><mi>n</mi></msub><mo>·</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo><mo>=</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>T</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>S</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mtext>log</mtext><mspace width=\"0.2em\"></mspace><mo>(</mo><msub><mi>E</mi><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math></div>",
+      "enClean": "log ( x n ) = log ( T n · S n · E n ) = log ( T n ) + log ( S n ) + log ( E n )",
+      "viClean": "log ( x n ) = log ( T n · S n · E n ) = log ( T n ) + log ( S n ) + log ( E n )"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "Note that regression methods may be used in conjunction with decomposition. This section will cover the fundamentals of decomposition and regression for time series analysis.",
+      "vi": "Lưu ý rằng có thể kết hợp các phương pháp hồi quy với phương pháp phân rã. Mục này trình bày những kiến thức cơ bản về phân rã và hồi quy trong phân tích chuỗi thời gian.",
+      "enClean": "Note that regression methods may be used in conjunction with decomposition. This section will cover the fundamentals of decomposition and regression for time series analysis.",
+      "viClean": "Lưu ý rằng có thể kết hợp các phương pháp hồi quy với phương pháp phân rã. Mục này trình bày những kiến thức cơ bản về phân rã và hồi quy trong phân tích chuỗi thời gian."
+    },
+    {
+      "id": "sect-00002",
+      "type": "heading",
+      "level": 3,
+      "en": "The Trend Curve and Trend-Cycle Component",
+      "vi": "Đường cong xu thế và thành phần xu thế–chu kỳ",
+      "enClean": "The Trend Curve and Trend-Cycle Component",
+      "viClean": "Đường cong xu thế và thành phần xu thế–chu kỳ"
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "As previously defined, the <em data-effect=\"italics\">trend</em> is the direction that the data follows when variations such as seasonal ups and downs and random noise and error are ignored. The <span data-type=\"term\" id=\"term-00010\" group-by=\"t\">trend curve</span> (or <span data-type=\"term\" id=\"term-00011\" group-by=\"t\">trendline</span>) models the trend by a line or curve, representing something like a <em data-effect=\"italics\">mean value</em> for the time series in any given time frame. By this definition, the linear regression shown in <a href=\"/books/principles-data-science/5-1-introduction-to-time-series-analysis#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 5.1\" data-page-slug=\"5-1-introduction-to-time-series-analysis\" data-page-uuid=\"799ea0fa-9fd5-4354-85a4-8578b37892c5\" data-page-fragment=\"exam-00001\">Example 5.1</a> would be a trend curve for the S&amp;P 500 Index values. If there is no significant rise or fall in the long-term (that is, only short-term fluctuations or patterns exist), then the trend may be estimated by a constant called the <span data-type=\"term\" id=\"term-00012\" group-by=\"l\">level</span>, which is the mean of all the time series data.",
+      "vi": "Như đã định nghĩa, <em data-effect=\"italics\">xu thế</em> là hướng biến đổi của dữ liệu khi bỏ qua những biến thiên như các đợt tăng giảm theo mùa, nhiễu ngẫu nhiên và sai số. <span data-type=\"term\" id=\"term-00010\" group-by=\"t\">Đường cong xu thế</span> (hay <span data-type=\"term\" id=\"term-00011\" group-by=\"t\">đường xu thế</span>) mô hình hóa xu thế bằng một đường thẳng hoặc đường cong, thể hiện một giá trị gần như <em data-effect=\"italics\">trung bình</em> của chuỗi thời gian trong một khoảng thời gian nhất định. Theo định nghĩa này, đường hồi quy tuyến tính trong <a href=\"/books/principles-data-science/5-1-introduction-to-time-series-analysis#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 5.1\" data-page-slug=\"5-1-introduction-to-time-series-analysis\" data-page-uuid=\"799ea0fa-9fd5-4354-85a4-8578b37892c5\" data-page-fragment=\"exam-00001\">Ví dụ 5.1</a> là đường cong xu thế của các giá trị chỉ số S&amp;P 500. Nếu không có xu hướng tăng hoặc giảm đáng kể trong dài hạn (tức là chỉ có những dao động hoặc quy luật ngắn hạn), thì xu thế có thể được ước lượng bằng một hằng số gọi là <span data-type=\"term\" id=\"term-00012\" group-by=\"l\">mức</span>, tức giá trị trung bình của toàn bộ dữ liệu chuỗi thời gian.",
+      "enClean": "As previously defined, the trend is the direction that the data follows when variations such as seasonal ups and downs and random noise and error are ignored. The trend curve (or trendline) models the trend by a line or curve, representing something like a mean value for the time series in any given time frame. By this definition, the linear regression shown in Example 5.1 would be a trend curve for the S&P 500 Index values. If there is no significant rise or fall in the long-term (that is, only short-term fluctuations or patterns exist), then the trend may be estimated by a constant called the level, which is the mean of all the time series data.",
+      "viClean": "Như đã định nghĩa, xu thế là hướng biến đổi của dữ liệu khi bỏ qua những biến thiên như các đợt tăng giảm theo mùa, nhiễu ngẫu nhiên và sai số. Đường cong xu thế (hay đường xu thế) mô hình hóa xu thế bằng một đường thẳng hoặc đường cong, thể hiện một giá trị gần như trung bình của chuỗi thời gian trong một khoảng thời gian nhất định. Theo định nghĩa này, đường hồi quy tuyến tính trong Ví dụ 5.1 là đường cong xu thế của các giá trị chỉ số S&P 500. Nếu không có xu hướng tăng hoặc giảm đáng kể trong dài hạn (tức là chỉ có những dao động hoặc quy luật ngắn hạn), thì xu thế có thể được ước lượng bằng một hằng số gọi là mức, tức giá trị trung bình của toàn bộ dữ liệu chuỗi thời gian."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Visualizing a Trend Curve",
+      "vi": "Trực quan hóa đường cong xu thế",
+      "enClean": "Visualizing a Trend Curve",
+      "viClean": "Trực quan hóa đường cong xu thế"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "There is no single agreed-upon approach to finding the trend of a time series. The mechanics of isolating a trend curve or trend-cycle component are covered in detail in <a href=\"/books/principles-data-science/5-3-time-series-forecasting-methods\" aria-label=\"Go to Time Series Forecasting Methods\" data-page-slug=\"5-3-time-series-forecasting-methods\" data-page-uuid=\"7c142147-83d3-4475-83b4-aa401f23e32e\" data-page-fragment=\"\">Time Series Forecasting Methods</a>. For now, we shall see by example what a trend curve might look like in a dataset.",
+      "vi": "Không có phương pháp duy nhất nào được thống nhất rộng rãi để xác định xu thế của một chuỗi thời gian. Các bước xác định đường cong xu thế hoặc thành phần xu thế–chu kỳ được trình bày chi tiết trong <a href=\"/books/principles-data-science/5-3-time-series-forecasting-methods\" aria-label=\"Go to Time Series Forecasting Methods\" data-page-slug=\"5-3-time-series-forecasting-methods\" data-page-uuid=\"7c142147-83d3-4475-83b4-aa401f23e32e\" data-page-fragment=\"\">Các phương pháp dự báo chuỗi thời gian</a>. Trước hết, hãy xem qua ví dụ để hình dung đường cong xu thế có thể trông như thế nào trong một tập dữ liệu.",
+      "enClean": "There is no single agreed-upon approach to finding the trend of a time series. The mechanics of isolating a trend curve or trend-cycle component are covered in detail in Time Series Forecasting Methods. For now, we shall see by example what a trend curve might look like in a dataset.",
+      "viClean": "Không có phương pháp duy nhất nào được thống nhất rộng rãi để xác định xu thế của một chuỗi thời gian. Các bước xác định đường cong xu thế hoặc thành phần xu thế–chu kỳ được trình bày chi tiết trong Các phương pháp dự báo chuỗi thời gian. Trước hết, hãy xem qua ví dụ để hình dung đường cong xu thế có thể trông như thế nào trong một tập dữ liệu."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.5\">Figure 5.5</a> shows the monthly consumption of coal for generating electricity in the United States from 2016 through 2022, as provided in the dataset <a href=\"https://openstax.org/r/spreadsheetsd1j\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to MonthlyCoalConsumption.xlsx\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"M\">MonthlyCoalConsumption.xlsx</span></a> (source: <a href=\"https://openstax.org/r/statistics\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\">https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/</a>. Note: The data was cleaned in the following ways: <em data-effect=\"italics\">Month</em> converted to a standard date format from string format; <em data-effect=\"italics\">Value</em> converted to numerical data from string format.)",
+      "vi": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.5\">Hình 5.5</a> cho thấy mức tiêu thụ than hằng tháng để sản xuất điện tại Hoa Kỳ từ năm 2016 đến năm 2022, theo tập dữ liệu <a href=\"https://openstax.org/r/spreadsheetsd1j\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to MonthlyCoalConsumption.xlsx\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"M\">MonthlyCoalConsumption.xlsx</span></a> (Nguồn: <a href=\"https://openstax.org/r/statistics\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\">https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/</a>. Lưu ý: Dữ liệu được làm sạch theo các cách sau: <em data-effect=\"italics\">Month</em> được chuyển từ định dạng chuỗi sang định dạng ngày chuẩn; <em data-effect=\"italics\">Value</em> được chuyển từ định dạng chuỗi sang dữ liệu dạng số.)",
+      "enClean": "Figure 5.5 shows the monthly consumption of coal for generating electricity in the United States from 2016 through 2022, as provided in the dataset MonthlyCoalConsumption.xlsx (source: https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/. Note: The data was cleaned in the following ways: Month converted to a standard date format from string format; Value converted to numerical data from string format.)",
+      "viClean": "Hình 5.5 cho thấy mức tiêu thụ than hằng tháng để sản xuất điện tại Hoa Kỳ từ năm 2016 đến năm 2022, theo tập dữ liệu MonthlyCoalConsumption.xlsx (Nguồn: https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/. Lưu ý: Dữ liệu được làm sạch theo các cách sau: Month được chuyển từ định dạng chuỗi sang định dạng ngày chuẩn; Value được chuyển từ định dạng chuỗi sang dữ liệu dạng số.)"
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/537bcc4c7b5174a51c8115c874610fe266d6df33.vi.webp",
+      "number": "5.5",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Mức tiêu thụ than hằng tháng để sản xuất điện tại Hoa Kỳ từ năm 2016 đến năm 2022, tính bằng nghìn tấn (nguồn dữ liệu: <a href=\"https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\">https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/</a>)",
+      "captionEn": "Monthly Consumption of Coal for Electricity Generation in the United States from 2016 to 2022, in 1000s of Tons (data source: <a href=\"https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\">https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/</a>)"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Although there are numerous ups and downs, there is clearly an overall trajectory of the data. If you were given the task to draw a curve that best captures the underlying trend, you might draw something like the curve shown in <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.6\">Figure 5.6</a>. (This is what we refer to as a <em data-effect=\"italics\">trendline</em> or <em data-effect=\"italics\">trend curve</em>.)",
+      "vi": "Mặc dù dữ liệu có nhiều biến động tăng giảm, nhưng xu thế tổng thể của dữ liệu rất rõ ràng. Nếu được giao nhiệm vụ vẽ một đường cong thể hiện tốt nhất xu thế tiềm ẩn, bạn có thể vẽ đường cong tương tự như trong <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.6\">Hình 5.6</a>. (Đây là đường mà chúng ta gọi là <em data-effect=\"italics\">đường xu thế</em> hoặc <em data-effect=\"italics\">đường cong xu thế</em>.)",
+      "enClean": "Although there are numerous ups and downs, there is clearly an overall trajectory of the data. If you were given the task to draw a curve that best captures the underlying trend, you might draw something like the curve shown in Figure 5.6. (This is what we refer to as a trendline or trend curve.)",
+      "viClean": "Mặc dù dữ liệu có nhiều biến động tăng giảm, nhưng xu thế tổng thể của dữ liệu rất rõ ràng. Nếu được giao nhiệm vụ vẽ một đường cong thể hiện tốt nhất xu thế tiềm ẩn, bạn có thể vẽ đường cong tương tự như trong Hình 5.6. (Đây là đường mà chúng ta gọi là đường xu thế hoặc đường cong xu thế.)"
+    },
+    {
+      "id": "fig-00002",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/7a54ef327b4cb5b34ace5836c5ffd44901c6e64a.vi.webp",
+      "number": "5.6",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Mức tiêu thụ than hằng tháng để sản xuất điện tại Hoa Kỳ từ năm 2016 đến năm 2022, tính bằng nghìn tấn, kèm đường cong xu thế (nguồn dữ liệu: <a href=\"https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\">https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/</a>)",
+      "captionEn": "Monthly Consumption of Coal for Electricity Generation in the United States from 2016 to 2022, in 1000s of Tons with Trend Curve Shown (data source: <a href=\"https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/\">https://www.statista.com/statistics/1170053/monthly-coal-energy-consumption-in-the-us/</a>)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Trendline in Excel",
+      "vi": "Đường xu thế trong Microsoft Excel",
+      "enClean": "Trendline in Excel",
+      "viClean": "Đường xu thế trong Microsoft Excel"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"E\">Excel</span> has some built-in features that make it easy to include trend curves directly onto the graph of a time series. First, make a line graph of the data in the same way as shown in <a href=\"/books/principles-data-science/5-1-introduction-to-time-series-analysis\" aria-label=\"Go to Introduction to Time Series Analysis\" data-page-slug=\"5-1-introduction-to-time-series-analysis\" data-page-uuid=\"799ea0fa-9fd5-4354-85a4-8578b37892c5\" data-page-fragment=\"\">Introduction to Time Series Analysis</a>. (Note: If “Recommended Charts” does not display the type of chart that you want, you can click on the “All Charts” tab and choose another. For <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.7\">Figure 5.7</a>, we chose the line chart rather than the default column chart.) Next, you can click on “Add Chart Element” in the “Chart Design” area of Excel. One of the options is “Trendline” (see <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.7\">Figure 5.7</a>). To get a trendline like the one in <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.6\">Figure 5.6</a>, select “More Options” and adjust the period of the trendline to 12. After adding the trendline, you can change its color and design if you wish.",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"E\">Microsoft Excel</span> có một số tính năng tích hợp giúp dễ dàng thêm đường cong xu thế trực tiếp vào biểu đồ chuỗi thời gian. Trước tiên, hãy tạo biểu đồ đường cho dữ liệu theo cách đã trình bày trong phần <a href=\"/books/principles-data-science/5-1-introduction-to-time-series-analysis\" aria-label=\"Go to Introduction to Time Series Analysis\" data-page-slug=\"5-1-introduction-to-time-series-analysis\" data-page-uuid=\"799ea0fa-9fd5-4354-85a4-8578b37892c5\" data-page-fragment=\"\">Giới thiệu về phân tích chuỗi thời gian</a>. (Lưu ý: Nếu mục “Biểu đồ được đề xuất” không hiển thị loại biểu đồ bạn muốn, bạn có thể nhấp vào thẻ “Tất cả biểu đồ” và chọn loại khác. Với <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.7\">Hình 5.7</a>, chúng tôi chọn biểu đồ đường thay vì biểu đồ cột mặc định.) Tiếp theo, bạn có thể nhấp vào “Thêm thành phần biểu đồ” trong khu vực “Thiết kế biểu đồ” của Microsoft Excel. Một trong các tùy chọn là “Đường xu thế” (xem <a href=\"#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.7\">Hình 5.7</a>). Để có đường xu thế như trong <a href=\"#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.6\">Hình 5.6</a>, hãy chọn “Tùy chọn khác” và điều chỉnh chu kỳ của đường xu thế thành 12. Sau khi thêm đường xu thế, bạn có thể thay đổi màu sắc và kiểu dáng của đường nếu muốn.",
+      "enClean": "Excel has some built-in features that make it easy to include trend curves directly onto the graph of a time series. First, make a line graph of the data in the same way as shown in Introduction to Time Series Analysis. (Note: If “Recommended Charts” does not display the type of chart that you want, you can click on the “All Charts” tab and choose another. For Figure 5.7, we chose the line chart rather than the default column chart.) Next, you can click on “Add Chart Element” in the “Chart Design” area of Excel. One of the options is “Trendline” (see Figure 5.7). To get a trendline like the one in Figure 5.6, select “More Options” and adjust the period of the trendline to 12. After adding the trendline, you can change its color and design if you wish.",
+      "viClean": "Microsoft Excel có một số tính năng tích hợp giúp dễ dàng thêm đường cong xu thế trực tiếp vào biểu đồ chuỗi thời gian. Trước tiên, hãy tạo biểu đồ đường cho dữ liệu theo cách đã trình bày trong phần Giới thiệu về phân tích chuỗi thời gian. (Lưu ý: Nếu mục “Biểu đồ được đề xuất” không hiển thị loại biểu đồ bạn muốn, bạn có thể nhấp vào thẻ “Tất cả biểu đồ” và chọn loại khác. Với Hình 5.7, chúng tôi chọn biểu đồ đường thay vì biểu đồ cột mặc định.) Tiếp theo, bạn có thể nhấp vào “Thêm thành phần biểu đồ” trong khu vực “Thiết kế biểu đồ” của Microsoft Excel. Một trong các tùy chọn là “Đường xu thế” (xem Hình 5.7). Để có đường xu thế như trong Hình 5.6, hãy chọn “Tùy chọn khác” và điều chỉnh chu kỳ của đường xu thế thành 12. Sau khi thêm đường xu thế, bạn có thể thay đổi màu sắc và kiểu dáng của đường nếu muốn."
+    },
+    {
+      "id": "fig-00003",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/9719f1523ddd588ab662183f08d1bff4c161534e.vi.webp",
+      "number": "5.7",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Thêm đường xu thế vào biểu đồ đường trong Microsoft Excel (được sử dụng với sự cho phép của Microsoft)",
+      "captionEn": "Adding a Trendline to a Line Chart in Excel (Used with permission from Microsoft)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Seasonal Variations",
+      "vi": "Biến động mùa vụ",
+      "enClean": "Seasonal Variations",
+      "viClean": "Biến động mùa vụ"
+    },
+    {
+      "id": "para-00016",
+      "type": "paragraph",
+      "en": "We’ve seen that <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"s\">seasonality</span></em>, or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"s\">seasonal variations</span>, are predictable changes in the data occurring at regular intervals. The smallest interval of time at which the pattern seems to repeat (at least approximately so) is called its <span data-type=\"term\" id=\"term-00016\" group-by=\"p\">period</span>.",
+      "vi": "Chúng ta đã thấy rằng <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"s\">tính mùa vụ</span></em>, hay <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"s\">biến động mùa vụ</span>, là những thay đổi có thể dự đoán được trong dữ liệu, diễn ra theo những khoảng thời gian đều đặn. Khoảng thời gian ngắn nhất mà mẫu hình dường như lặp lại (ít nhất là gần đúng) được gọi là <span data-type=\"term\" id=\"term-00016\" group-by=\"p\">chu kỳ mùa vụ</span> của mẫu hình đó.",
+      "enClean": "We’ve seen that seasonality, or seasonal variations, are predictable changes in the data occurring at regular intervals. The smallest interval of time at which the pattern seems to repeat (at least approximately so) is called its period.",
+      "viClean": "Chúng ta đã thấy rằng tính mùa vụ, hay biến động mùa vụ, là những thay đổi có thể dự đoán được trong dữ liệu, diễn ra theo những khoảng thời gian đều đặn. Khoảng thời gian ngắn nhất mà mẫu hình dường như lặp lại (ít nhất là gần đúng) được gọi là chu kỳ mùa vụ của mẫu hình đó."
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "For example, suppose you live in a temperate climate in the northern hemisphere and you record the temperature every day for a period of multiple years. You will find that temperatures are warmer in the summer months and colder in the winter months. There is a natural and predicatable pattern of rise and fall on a time scale that repeats every year. This is a classic example of seasonal variation with period 1 year.",
+      "vi": "Ví dụ, giả sử bạn sống ở vùng khí hậu ôn hòa thuộc bán cầu Bắc và ghi lại nhiệt độ mỗi ngày trong nhiều năm. Bạn sẽ nhận thấy nhiệt độ cao hơn vào những tháng mùa hè và thấp hơn vào những tháng mùa đông. Nhiệt độ tăng rồi giảm theo một mẫu hình tự nhiên, có thể dự đoán được, lặp lại theo chu kỳ một năm. Đây là ví dụ điển hình về biến động mùa vụ có chu kỳ 1 năm.",
+      "enClean": "For example, suppose you live in a temperate climate in the northern hemisphere and you record the temperature every day for a period of multiple years. You will find that temperatures are warmer in the summer months and colder in the winter months. There is a natural and predicatable pattern of rise and fall on a time scale that repeats every year. This is a classic example of seasonal variation with period 1 year.",
+      "viClean": "Ví dụ, giả sử bạn sống ở vùng khí hậu ôn hòa thuộc bán cầu Bắc và ghi lại nhiệt độ mỗi ngày trong nhiều năm. Bạn sẽ nhận thấy nhiệt độ cao hơn vào những tháng mùa hè và thấp hơn vào những tháng mùa đông. Nhiệt độ tăng rồi giảm theo một mẫu hình tự nhiên, có thể dự đoán được, lặp lại theo chu kỳ một năm. Đây là ví dụ điển hình về biến động mùa vụ có chu kỳ 1 năm."
+    },
+    {
+      "id": "para-00018",
+      "type": "paragraph",
+      "en": "However, the period of seasonal variation may be much longer or much shorter than a year. Suppose that you record temperatures near your home every hour for a week or so. Then you will notice a clear repeating cycle of rising and falling temperatures each day—warmer in the daytime and colder each night. This daily cycle of rising and falling temperatures is also a seasonal variation in the time series of period 24 hours. Indeed, any given time series may have multiple seasonal variation patterns at different periods.",
+      "vi": "Tuy nhiên, chu kỳ của biến động mùa vụ có thể dài hơn hoặc ngắn hơn nhiều so với một năm. Giả sử bạn ghi lại nhiệt độ gần nhà mỗi giờ trong khoảng một tuần. Khi đó, bạn sẽ nhận thấy một chu kỳ tăng giảm lặp lại rõ rệt mỗi ngày: nhiệt độ cao hơn vào ban ngày và thấp hơn mỗi đêm. Chu kỳ nhiệt độ tăng giảm hằng ngày này cũng là một biến động mùa vụ trong chuỗi thời gian, có chu kỳ 24 giờ. Thực tế, một chuỗi thời gian bất kỳ có thể có nhiều mẫu hình biến động mùa vụ với các chu kỳ khác nhau.",
+      "enClean": "However, the period of seasonal variation may be much longer or much shorter than a year. Suppose that you record temperatures near your home every hour for a week or so. Then you will notice a clear repeating cycle of rising and falling temperatures each day—warmer in the daytime and colder each night. This daily cycle of rising and falling temperatures is also a seasonal variation in the time series of period 24 hours. Indeed, any given time series may have multiple seasonal variation patterns at different periods.",
+      "viClean": "Tuy nhiên, chu kỳ của biến động mùa vụ có thể dài hơn hoặc ngắn hơn nhiều so với một năm. Giả sử bạn ghi lại nhiệt độ gần nhà mỗi giờ trong khoảng một tuần. Khi đó, bạn sẽ nhận thấy một chu kỳ tăng giảm lặp lại rõ rệt mỗi ngày: nhiệt độ cao hơn vào ban ngày và thấp hơn mỗi đêm. Chu kỳ nhiệt độ tăng giảm hằng ngày này cũng là một biến động mùa vụ trong chuỗi thời gian, có chu kỳ 24 giờ. Thực tế, một chuỗi thời gian bất kỳ có thể có nhiều mẫu hình biến động mùa vụ với các chu kỳ khác nhau."
+    },
+    {
+      "id": "exam-00001",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">5.2</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">5.2</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 5.2",
+      "viClean": "Ví dụ 5.2"
+    },
+    {
+      "id": "prob-00001",
+      "type": "paragraph",
+      "en": "Walt’s Water Adventures is a local company that rents kayaks and canoes for river excursions. Due to mild winters in the area, WWA is able to rent these items year-round. Quarterly revenues from rentals were recorded for three consecutive years and also shown in <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 5.2\">Table 5.2</a>. Is there a clear seasonal variation in the dataset, and if so, what is the period of the seasonal variation? When do the high points and low points generally occur within each seasonal pattern?",
+      "vi": "Walt’s Water Adventures là một công ty địa phương cho thuê thuyền kayak và ca nô để đi dã ngoại trên sông. Do mùa đông trong khu vực khá ôn hòa, WWA có thể cho thuê các phương tiện này quanh năm. Doanh thu cho thuê theo quý trong ba năm liên tiếp được ghi nhận và trình bày trong <a href=\"#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 5.2\">Bảng 5.2</a>. Tập dữ liệu có thể hiện biến động mùa vụ rõ rệt hay không? Nếu có, chu kỳ mùa vụ là bao lâu? Các mức cao nhất và thấp nhất thường xuất hiện vào thời điểm nào trong mỗi chu kỳ mùa vụ?",
+      "enClean": "Walt’s Water Adventures is a local company that rents kayaks and canoes for river excursions. Due to mild winters in the area, WWA is able to rent these items year-round. Quarterly revenues from rentals were recorded for three consecutive years and also shown in Table 5.2. Is there a clear seasonal variation in the dataset, and if so, what is the period of the seasonal variation? When do the high points and low points generally occur within each seasonal pattern?",
+      "viClean": "Walt’s Water Adventures là một công ty địa phương cho thuê thuyền kayak và ca nô để đi dã ngoại trên sông. Do mùa đông trong khu vực khá ôn hòa, WWA có thể cho thuê các phương tiện này quanh năm. Doanh thu cho thuê theo quý trong ba năm liên tiếp được ghi nhận và trình bày trong Bảng 5.2. Tập dữ liệu có thể hiện biến động mùa vụ rõ rệt hay không? Nếu có, chu kỳ mùa vụ là bao lâu? Các mức cao nhất và thấp nhất thường xuất hiện vào thời điểm nào trong mỗi chu kỳ mùa vụ?"
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "5.2",
+      "numberVi": "Bảng 5.2",
+      "numberEn": "Table 5.2",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Doanh thu theo quý từ dịch vụ cho thuê thuyền kayak và ca nô",
+      "captionEn": "Quarterly Revenues for Kayak and Canoe Rentals",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"2,1\"><colgroup><col data-width=\"2*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Quý</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Doanh thu ($)</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa xuân năm 2021</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1799</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa hè năm 2021</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">3304</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa thu năm 2021</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1279</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa đông năm 2021</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">999</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa xuân năm 2022</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">2284</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa hè năm 2022</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">3459</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa thu năm 2022</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1964</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa đông năm 2022</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1594</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa xuân năm 2023</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">2704</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa hè năm 2023</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">3849</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa thu năm 2023</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">2131</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Mùa đông năm 2023</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1939</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"2,1\"><colgroup><col data-width=\"2*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Quarter</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Revenues ($)</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2021 Spring</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1799</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2021 Summer</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">3304</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2021 Fall</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1279</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2021 Winter</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">999</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2022 Spring</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2284</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2022 Summer</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">3459</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2022 Fall</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1964</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2022 Winter</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1594</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2023 Spring</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2704</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2023 Summer</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">3849</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2023 Fall</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2131</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2023 Winter</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1939</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"2,1\"><colgroup><col data-width=\"2*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Quý</strong></div><div class=\"th-en\"><strong>Quarter</strong></div></th> <th><div class=\"th-vi\"><strong>Doanh thu ($)</strong></div><div class=\"th-en\"><strong>Revenues ($)</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Mùa xuân năm 2021</div><div class=\"cell-en\">2021 Spring</div></td> <td><div class=\"cell-vi\">1799</div><div class=\"cell-en\">1799</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa hè năm 2021</div><div class=\"cell-en\">2021 Summer</div></td> <td><div class=\"cell-vi\">3304</div><div class=\"cell-en\">3304</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa thu năm 2021</div><div class=\"cell-en\">2021 Fall</div></td> <td><div class=\"cell-vi\">1279</div><div class=\"cell-en\">1279</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa đông năm 2021</div><div class=\"cell-en\">2021 Winter</div></td> <td><div class=\"cell-vi\">999</div><div class=\"cell-en\">999</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa xuân năm 2022</div><div class=\"cell-en\">2022 Spring</div></td> <td><div class=\"cell-vi\">2284</div><div class=\"cell-en\">2284</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa hè năm 2022</div><div class=\"cell-en\">2022 Summer</div></td> <td><div class=\"cell-vi\">3459</div><div class=\"cell-en\">3459</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa thu năm 2022</div><div class=\"cell-en\">2022 Fall</div></td> <td><div class=\"cell-vi\">1964</div><div class=\"cell-en\">1964</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa đông năm 2022</div><div class=\"cell-en\">2022 Winter</div></td> <td><div class=\"cell-vi\">1594</div><div class=\"cell-en\">1594</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa xuân năm 2023</div><div class=\"cell-en\">2023 Spring</div></td> <td><div class=\"cell-vi\">2704</div><div class=\"cell-en\">2704</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa hè năm 2023</div><div class=\"cell-en\">2023 Summer</div></td> <td><div class=\"cell-vi\">3849</div><div class=\"cell-en\">3849</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa thu năm 2023</div><div class=\"cell-en\">2023 Fall</div></td> <td><div class=\"cell-vi\">2131</div><div class=\"cell-en\">2131</div></td> </tr> <tr> <td><div class=\"cell-vi\">Mùa đông năm 2023</div><div class=\"cell-en\">2023 Winter</div></td> <td><div class=\"cell-vi\">1939</div><div class=\"cell-en\">1939</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Quarter",
+          "vi": "Quý",
+          "enHtml": "<strong>Quarter</strong>",
+          "viHtml": "<strong>Quý</strong>"
+        },
+        {
+          "en": "Revenues ($)",
+          "vi": "Doanh thu ($)",
+          "enHtml": "<strong>Revenues ($)</strong>",
+          "viHtml": "<strong>Doanh thu ($)</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "2021 Spring",
+            "vi": "Mùa xuân năm 2021",
+            "enHtml": "2021 Spring",
+            "viHtml": "Mùa xuân năm 2021"
+          },
+          {
+            "en": "1799",
+            "vi": "1799",
+            "enHtml": "1799",
+            "viHtml": "1799"
+          }
+        ],
+        [
+          {
+            "en": "2021 Summer",
+            "vi": "Mùa hè năm 2021",
+            "enHtml": "2021 Summer",
+            "viHtml": "Mùa hè năm 2021"
+          },
+          {
+            "en": "3304",
+            "vi": "3304",
+            "enHtml": "3304",
+            "viHtml": "3304"
+          }
+        ],
+        [
+          {
+            "en": "2021 Fall",
+            "vi": "Mùa thu năm 2021",
+            "enHtml": "2021 Fall",
+            "viHtml": "Mùa thu năm 2021"
+          },
+          {
+            "en": "1279",
+            "vi": "1279",
+            "enHtml": "1279",
+            "viHtml": "1279"
+          }
+        ],
+        [
+          {
+            "en": "2021 Winter",
+            "vi": "Mùa đông năm 2021",
+            "enHtml": "2021 Winter",
+            "viHtml": "Mùa đông năm 2021"
+          },
+          {
+            "en": "999",
+            "vi": "999",
+            "enHtml": "999",
+            "viHtml": "999"
+          }
+        ],
+        [
+          {
+            "en": "2022 Spring",
+            "vi": "Mùa xuân năm 2022",
+            "enHtml": "2022 Spring",
+            "viHtml": "Mùa xuân năm 2022"
+          },
+          {
+            "en": "2284",
+            "vi": "2284",
+            "enHtml": "2284",
+            "viHtml": "2284"
+          }
+        ],
+        [
+          {
+            "en": "2022 Summer",
+            "vi": "Mùa hè năm 2022",
+            "enHtml": "2022 Summer",
+            "viHtml": "Mùa hè năm 2022"
+          },
+          {
+            "en": "3459",
+            "vi": "3459",
+            "enHtml": "3459",
+            "viHtml": "3459"
+          }
+        ],
+        [
+          {
+            "en": "2022 Fall",
+            "vi": "Mùa thu năm 2022",
+            "enHtml": "2022 Fall",
+            "viHtml": "Mùa thu năm 2022"
+          },
+          {
+            "en": "1964",
+            "vi": "1964",
+            "enHtml": "1964",
+            "viHtml": "1964"
+          }
+        ],
+        [
+          {
+            "en": "2022 Winter",
+            "vi": "Mùa đông năm 2022",
+            "enHtml": "2022 Winter",
+            "viHtml": "Mùa đông năm 2022"
+          },
+          {
+            "en": "1594",
+            "vi": "1594",
+            "enHtml": "1594",
+            "viHtml": "1594"
+          }
+        ],
+        [
+          {
+            "en": "2023 Spring",
+            "vi": "Mùa xuân năm 2023",
+            "enHtml": "2023 Spring",
+            "viHtml": "Mùa xuân năm 2023"
+          },
+          {
+            "en": "2704",
+            "vi": "2704",
+            "enHtml": "2704",
+            "viHtml": "2704"
+          }
+        ],
+        [
+          {
+            "en": "2023 Summer",
+            "vi": "Mùa hè năm 2023",
+            "enHtml": "2023 Summer",
+            "viHtml": "Mùa hè năm 2023"
+          },
+          {
+            "en": "3849",
+            "vi": "3849",
+            "enHtml": "3849",
+            "viHtml": "3849"
+          }
+        ],
+        [
+          {
+            "en": "2023 Fall",
+            "vi": "Mùa thu năm 2023",
+            "enHtml": "2023 Fall",
+            "viHtml": "Mùa thu năm 2023"
+          },
+          {
+            "en": "2131",
+            "vi": "2131",
+            "enHtml": "2131",
+            "viHtml": "2131"
+          }
+        ],
+        [
+          {
+            "en": "2023 Winter",
+            "vi": "Mùa đông năm 2023",
+            "enHtml": "2023 Winter",
+            "viHtml": "Mùa đông năm 2023"
+          },
+          {
+            "en": "1939",
+            "vi": "1939",
+            "enHtml": "1939",
+            "viHtml": "1939"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sol-00001",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00020\">Chu kỳ mùa vụ là 1 năm, hay 4 quý, với các giá trị cao xuất hiện vào mùa hè hằng năm và các giá trị thấp xuất hiện vào mùa đông hằng năm như minh họa trong <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.8\">Hình 5.8</a>.</p> <div class=\"os-figure\" id=\"fig-00004\"> <figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/644a1057be6bcbda0837e4da6fdb01714e17cfcd.vi.webp\" alt=\"A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> <figcaption class=\"os-caption-container\"> <span class=\"os-title-label\">Hình </span> <span class=\"os-number\">5.8</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Doanh thu theo quý từ dịch vụ cho thuê thuyền kayak và ca nô</span> </figcaption></figure> </div>",
+      "bodyHtmlEn": "<p id=\"para-00020\">The period is 1 year, or 4 quarters, with high values occurring in summer of each year and low values occurring in winter of each year as shown in <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.8\">Figure 5.8</a>.</p> <div class=\"os-figure\" id=\"fig-00004\"> <figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/644a1057be6bcbda0837e4da6fdb01714e17cfcd.jpg\" alt=\"A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> <figcaption class=\"os-caption-container\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">5.8</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Quarterly Revenues for Kayak and Canoe Rentals</span> </figcaption></figure> </div>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00020\">Chu kỳ mùa vụ là 1 năm, hay 4 quý, với các giá trị cao xuất hiện vào mùa hè hằng năm và các giá trị thấp xuất hiện vào mùa đông hằng năm như minh họa trong <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.8\">Hình 5.8</a>.</p> <div class=\"os-figure\" id=\"fig-00004\"> <figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/644a1057be6bcbda0837e4da6fdb01714e17cfcd.vi.webp\" alt=\"A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> <figcaption class=\"os-caption-container\"> <span class=\"os-title-label\">Hình </span> <span class=\"os-number\">5.8</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Doanh thu theo quý từ dịch vụ cho thuê thuyền kayak và ca nô</span> </figcaption></figure> </div></div><div class=\"col-en\"><p>The period is 1 year, or 4 quarters, with high values occurring in summer of each year and low values occurring in winter of each year as shown in <a href=\"#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.8\">Figure 5.8</a>.</p> <div class=\"os-figure\"> <figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\"> <button type=\"button\" aria-label=\"Click to enlarge image of A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" class=\"image-button-wrapper\"><img src=\"assets/principles-data-science/644a1057be6bcbda0837e4da6fdb01714e17cfcd.jpg\" alt=\"A line chart titled Revenues. The X axis has dates from Spring 2021 to Winter 2023. The Y axis ranges from $0 to $4,500. A jagged blue line shows ups and downs with peaks in the summers and lows in the winters. Revenues fluctuate between $1,000 and $4,000 per quarter. There is a general upward trend from 2021 to 2023, with the highest revenue in the summer of 2023.\" loading=\"lazy\" style=\"max-width:100%;height:auto;display:block;margin:0.75em auto;\"></button> <figcaption class=\"os-caption-container\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">5.8</span> <span class=\"os-divider\"> </span> <span class=\"os-caption\">Quarterly Revenues for Kayak and Canoe Rentals</span> </figcaption></figure> </div></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Noise and Random Variation",
+      "vi": "Nhiễu và biến động ngẫu nhiên",
+      "enClean": "Noise and Random Variation",
+      "viClean": "Nhiễu và biến động ngẫu nhiên"
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "All data is noisy. There are often complex factors that affect data in ways that are difficult or impossible to predict. Even if all factors could be accounted for, there will inevitably be some error in the data due to mistakes, imprecise measurements, or even how the values are rounded.",
+      "vi": "Mọi dữ liệu đều có nhiễu. Thường có những yếu tố phức tạp ảnh hưởng đến dữ liệu theo những cách khó hoặc không thể dự đoán. Ngay cả khi có thể tính đến tất cả các yếu tố, dữ liệu vẫn không tránh khỏi một phần sai số do nhầm lẫn, phép đo thiếu chính xác hoặc cách làm tròn giá trị.",
+      "enClean": "All data is noisy. There are often complex factors that affect data in ways that are difficult or impossible to predict. Even if all factors could be accounted for, there will inevitably be some error in the data due to mistakes, imprecise measurements, or even how the values are rounded.",
+      "viClean": "Mọi dữ liệu đều có nhiễu. Thường có những yếu tố phức tạp ảnh hưởng đến dữ liệu theo những cách khó hoặc không thể dự đoán. Ngay cả khi có thể tính đến tất cả các yếu tố, dữ liệu vẫn không tránh khỏi một phần sai số do nhầm lẫn, phép đo thiếu chính xác hoặc cách làm tròn giá trị."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"N\">Noise</span> shows up in time series data as small random ups and downs without an identifiable pattern. When visualizing the time series, noise is the component of the data that makes the line graph look jagged. In the absence of noise or random variation, the plot of a time series would look fairly smooth.",
+      "vi": "<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"N\">Nhiễu</span> xuất hiện trong chuỗi thời gian dưới dạng những dao động nhỏ, ngẫu nhiên và không theo một quy luật nhận biết được. Khi biểu diễn chuỗi thời gian bằng đồ thị, nhiễu là thành phần khiến đường biểu diễn trông gấp khúc. Nếu không có nhiễu hay biến động ngẫu nhiên, đồ thị chuỗi thời gian sẽ khá trơn.",
+      "enClean": "Noise shows up in time series data as small random ups and downs without an identifiable pattern. When visualizing the time series, noise is the component of the data that makes the line graph look jagged. In the absence of noise or random variation, the plot of a time series would look fairly smooth.",
+      "viClean": "Nhiễu xuất hiện trong chuỗi thời gian dưới dạng những dao động nhỏ, ngẫu nhiên và không theo một quy luật nhận biết được. Khi biểu diễn chuỗi thời gian bằng đồ thị, nhiễu là thành phần khiến đường biểu diễn trông gấp khúc. Nếu không có nhiễu hay biến động ngẫu nhiên, đồ thị chuỗi thời gian sẽ khá trơn."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "In a time series, once the trend, cyclic variation, and seasonal variation are all quantified, whatever is “left over” in the data will generally be noise or random fluctuations. In other words, once the trend (or trend-cycle component) <math display=\"inline\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>t</mi><mi>n</mi></msub></annotation-xml></semantics></math> and seasonal variation <math display=\"inline\"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math> are accounted for, then the noise component is just the remaining component:",
+      "vi": "Trong chuỗi thời gian, sau khi đã định lượng xu thế, biến động chu kỳ và biến động mùa vụ, phần dữ liệu còn lại thường là nhiễu hoặc dao động ngẫu nhiên. Nói cách khác, sau khi đã tính đến xu thế (hay thành phần xu thế–chu kỳ) <math display=\"inline\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>t</mi><mi>n</mi></msub></annotation-xml></semantics></math> và biến động mùa vụ <math display=\"inline\"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math>, thành phần nhiễu chính là phần còn lại:",
+      "enClean": "In a time series, once the trend, cyclic variation, and seasonal variation are all quantified, whatever is “left over” in the data will generally be noise or random fluctuations. In other words, once the trend (or trend-cycle component) tntn and seasonal variation snsn are accounted for, then the noise component is just the remaining component:",
+      "viClean": "Trong chuỗi thời gian, sau khi đã định lượng xu thế, biến động chu kỳ và biến động mùa vụ, phần dữ liệu còn lại thường là nhiễu hoặc dao động ngẫu nhiên. Nói cách khác, sau khi đã tính đến xu thế (hay thành phần xu thế–chu kỳ) tntn và biến động mùa vụ snsn, thành phần nhiễu chính là phần còn lại:"
+    },
+    {
+      "id": "eq-00005",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mi>t</mi><mi>n</mi></msub><mo>−</mo><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mi>t</mi><mi>n</mi></msub><mo>−</mo><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mi>t</mi><mi>n</mi></msub><mo>−</mo><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mi>t</mi><mi>n</mi></msub><mo>−</mo><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "enClean": "ε n = x n − t n − s n",
+      "viClean": "ε n = x n − t n − s n"
+    },
+    {
+      "id": "para-00024",
+      "type": "paragraph",
+      "en": "In the real world, we rarely have access to the actual <math display=\"inline\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>t</mi><mi>n</mi></msub></annotation-xml></semantics></math> or <math display=\"inline\"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math> series directly. Instead, almost all time series forecast methods produce a model <math display=\"inline\"><semantics><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math> that tries to capture the trend-cycle curve and seasonal variation. The <span data-type=\"term\" id=\"term-00018\" group-by=\"r\">residuals</span>, which are the time series of differences between the given time series <math display=\"inline\"><semantics><mrow><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math> and the model, provide a measure of the error of the model with respect to the original series. If the model is good, in the sense that it captures as much of the predictable aspects of the time series as possible, then the residuals should give an estimate of the noise component of the time series. Therefore, it is customary to use the same notation for residuals as for the noise term. Thus,",
+      "vi": "Trong thực tế, chúng ta hiếm khi có thể tiếp cận trực tiếp chuỗi <math display=\"inline\"><semantics><mrow><msub><mi>t</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>t</mi><mi>n</mi></msub></annotation-xml></semantics></math> hoặc <math display=\"inline\"><semantics><mrow><msub><mi>s</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>s</mi><mi>n</mi></msub></annotation-xml></semantics></math> thực tế. Thay vào đó, hầu hết các phương pháp dự báo chuỗi thời gian đều tạo ra một mô hình <math display=\"inline\"><semantics><mrow><mo>(</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math> nhằm mô tả đường cong xu thế–chu kỳ và biến động mùa vụ. <span data-type=\"term\" id=\"term-00018\" group-by=\"r\">Phần dư</span>, là chuỗi thời gian biểu diễn hiệu giữa chuỗi thời gian <math display=\"inline\"><semantics><mrow><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></annotation-xml></semantics></math> đã cho và mô hình, cung cấp thước đo sai số của mô hình so với chuỗi ban đầu. Nếu mô hình tốt, nghĩa là mô hình nắm bắt được nhiều nhất có thể những khía cạnh có thể dự đoán của chuỗi thời gian, thì phần dư sẽ ước lượng thành phần nhiễu của chuỗi thời gian. Vì vậy, theo thông lệ, phần dư được ký hiệu giống như số hạng nhiễu. Do đó,",
+      "enClean": "In the real world, we rarely have access to the actual tntn or snsn series directly. Instead, almost all time series forecast methods produce a model (x^n)(x^n) that tries to capture the trend-cycle curve and seasonal variation. The residuals, which are the time series of differences between the given time series (xn)(xn) and the model, provide a measure of the error of the model with respect to the original series. If the model is good, in the sense that it captures as much of the predictable aspects of the time series as possible, then the residuals should give an estimate of the noise component of the time series. Therefore, it is customary to use the same notation for residuals as for the noise term. Thus,",
+      "viClean": "Trong thực tế, chúng ta hiếm khi có thể tiếp cận trực tiếp chuỗi tntn hoặc snsn thực tế. Thay vào đó, hầu hết các phương pháp dự báo chuỗi thời gian đều tạo ra một mô hình (x^n)(x^n) nhằm mô tả đường cong xu thế–chu kỳ và biến động mùa vụ. Phần dư, là chuỗi thời gian biểu diễn hiệu giữa chuỗi thời gian (xn)(xn) đã cho và mô hình, cung cấp thước đo sai số của mô hình so với chuỗi ban đầu. Nếu mô hình tốt, nghĩa là mô hình nắm bắt được nhiều nhất có thể những khía cạnh có thể dự đoán của chuỗi thời gian, thì phần dư sẽ ước lượng thành phần nhiễu của chuỗi thời gian. Vì vậy, theo thông lệ, phần dư được ký hiệu giống như số hạng nhiễu. Do đó,"
+    },
+    {
+      "id": "eq-00006",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>ε</mi><mi>n</mi></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>−</mo><msub><mover><mi>x</mi><mo>^</mo></mover><mi>n</mi></msub></annotation-xml></semantics></math></div>",
+      "enClean": "ε n = x n − x ^ n",
+      "viClean": "ε n = x n − x ^ n"
+    },
+    {
+      "id": "para-00025",
+      "type": "paragraph",
+      "en": "The residuals should have the characteristics of a truly random time series, known as <span data-type=\"term\" id=\"term-00019\" group-by=\"w\">white noise</span>, which has the following key characteristics:",
+      "vi": "Phần dư cần có các đặc điểm của một chuỗi thời gian thực sự ngẫu nhiên, gọi là <span data-type=\"term\" id=\"term-00019\" group-by=\"w\">nhiễu trắng</span>, với các đặc điểm chính sau:",
+      "enClean": "The residuals should have the characteristics of a truly random time series, known as white noise, which has the following key characteristics:",
+      "viClean": "Phần dư cần có các đặc điểm của một chuỗi thời gian thực sự ngẫu nhiên, gọi là nhiễu trắng, với các đặc điểm chính sau:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00003\" type=\"1\" class=\"reader-content-list\"> <li class=\"vn\"><strong>Trung bình luôn bằng không.</strong> Giá trị trung bình cần xấp xỉ bằng không ở mọi vị trí trong chuỗi.</li> <li class=\"vn\"><strong>Phương sai không đổi.</strong> Phương sai cần xấp xỉ như nhau ở mọi vị trí trong chuỗi. (Lưu ý: <em data-effect=\"italics\">Phương sai</em> được định nghĩa trong <a href=\"/books/principles-data-science/3-2-measures-of-variation\" aria-label=\"Go to Measures of Variation\" data-page-slug=\"3-2-measures-of-variation\" data-page-uuid=\"aa553f23-fc11-4f7c-a69e-cfdf04d609f9\" data-page-fragment=\"\">Các thước đo độ biến thiên</a>.)</li> <li class=\"vn\"><strong>Không tương quan.</strong> Dãy giá trị tại một vị trí trong chuỗi cần có tương quan gần bằng không với mọi dãy giá trị có cùng kích thước ở bất kỳ vị trí nào khác trong chuỗi. (Lưu ý: <em data-effect=\"italics\">Tương quan</em> được trình bày trong <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Phân tích tương quan và hồi quy tuyến tính</a>.)</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00003\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng\"><strong>Constant zero mean.</strong> The mean should be close to zero anywhere in the series.</li> <li class=\"eng\"><strong>Constant variance.</strong> The variance should be approximately the same anywhere in the series. (Note: <em data-effect=\"italics\">Variance</em> is defined in <a href=\"/books/principles-data-science/3-2-measures-of-variation\" aria-label=\"Go to Measures of Variation\" data-page-slug=\"3-2-measures-of-variation\" data-page-uuid=\"aa553f23-fc11-4f7c-a69e-cfdf04d609f9\" data-page-fragment=\"\">Measures of Variation</a>.)</li> <li class=\"eng\"><strong>Uncorrelated.</strong> The sequence of values at one point in the series should have a correlation close to zero when compared to any sequence of values of the same size anywhere else in the series. (Note: <em data-effect=\"italics\">Correlation</em> is covered in <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Correlation and Linear Regression Analysis</a>.)</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00003\" type=\"1\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><strong>Constant zero mean.</strong> The mean should be close to zero anywhere in the series.</li><li class=\"vn sub-vi\"><strong>Trung bình luôn bằng không.</strong> Giá trị trung bình cần xấp xỉ bằng không ở mọi vị trí trong chuỗi.</li> <li class=\"eng sub-en\"><strong>Constant variance.</strong> The variance should be approximately the same anywhere in the series. (Note: <em data-effect=\"italics\">Variance</em> is defined in <a href=\"/books/principles-data-science/3-2-measures-of-variation\" aria-label=\"Go to Measures of Variation\" data-page-slug=\"3-2-measures-of-variation\" data-page-uuid=\"aa553f23-fc11-4f7c-a69e-cfdf04d609f9\" data-page-fragment=\"\">Measures of Variation</a>.)</li><li class=\"vn sub-vi\"><strong>Phương sai không đổi.</strong> Phương sai cần xấp xỉ như nhau ở mọi vị trí trong chuỗi. (Lưu ý: <em data-effect=\"italics\">Phương sai</em> được định nghĩa trong <a href=\"/books/principles-data-science/3-2-measures-of-variation\" aria-label=\"Go to Measures of Variation\" data-page-slug=\"3-2-measures-of-variation\" data-page-uuid=\"aa553f23-fc11-4f7c-a69e-cfdf04d609f9\" data-page-fragment=\"\">Các thước đo độ biến thiên</a>.)</li> <li class=\"eng sub-en\"><strong>Uncorrelated.</strong> The sequence of values at one point in the series should have a correlation close to zero when compared to any sequence of values of the same size anywhere else in the series. (Note: <em data-effect=\"italics\">Correlation</em> is covered in <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Correlation and Linear Regression Analysis</a>.)</li><li class=\"vn sub-vi\"><strong>Không tương quan.</strong> Dãy giá trị tại một vị trí trong chuỗi cần có tương quan gần bằng không với mọi dãy giá trị có cùng kích thước ở bất kỳ vị trí nào khác trong chuỗi. (Lưu ý: <em data-effect=\"italics\">Tương quan</em> được trình bày trong <a href=\"/books/principles-data-science/4-3-correlation-and-linear-regression-analysis\" aria-label=\"Go to Correlation and Linear Regression Analysis\" data-page-slug=\"4-3-correlation-and-linear-regression-analysis\" data-page-uuid=\"38cf5266-263f-4734-8d19-a27eb7b3fdeb\" data-page-fragment=\"\">Phân tích tương quan và hồi quy tuyến tính</a>.)</li> </ol>",
+      "items": [
+        {
+          "en": "Constant zero mean. The mean should be close to zero anywhere in the series.",
+          "vi": "Trung bình luôn bằng không. Giá trị trung bình cần xấp xỉ bằng không ở mọi vị trí trong chuỗi."
+        },
+        {
+          "en": "Constant variance. The variance should be approximately the same anywhere in the series. (Note: Variance is defined in Measures of Variation.)",
+          "vi": "Phương sai không đổi. Phương sai cần xấp xỉ như nhau ở mọi vị trí trong chuỗi. (Lưu ý: Phương sai được định nghĩa trong Các thước đo độ biến thiên.)"
+        },
+        {
+          "en": "Uncorrelated. The sequence of values at one point in the series should have a correlation close to zero when compared to any sequence of values of the same size anywhere else in the series. (Note: Correlation is covered in Correlation and Linear Regression Analysis.)",
+          "vi": "Không tương quan. Dãy giá trị tại một vị trí trong chuỗi cần có tương quan gần bằng không với mọi dãy giá trị có cùng kích thước ở bất kỳ vị trí nào khác trong chuỗi. (Lưu ý: Tương quan được trình bày trong Phân tích tương quan và hồi quy tuyến tính.)"
+        }
+      ]
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "In the definitions given, the phrase <em data-effect=\"italics\">anywhere in the series</em> refers to a sample of consecutive terms taken from the series <math display=\"inline\"><semantics><mrow><msub><mrow><mo>(</mo><msub><mi>x</mi><mi>k</mi></msub><mo>,</mo><mi>x</mi></mrow><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>3</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mi>r</mi></mrow></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mo>(</mo><msub><mi>x</mi><mi>k</mi></msub><mo>,</mo><mi>x</mi></mrow><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>3</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mi>r</mi></mrow></msub><mo>)</mo></annotation-xml></semantics></math>, which is also called a <strong>window</strong>. How many terms are included in a window? That depends on the time series, but just keep in mind that the window should be large enough to accurately reflect the mean and variance of nearby points while not being so large that it fails to detect actual ups and downs present in the data. Statistical software can be used to check whether a time series has the characteristics of white noise, and we will discuss the topic further in the next section. For now, check out <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.9\">Figure 5.9</a>, which displays a time series of white noise.",
+      "vi": "Trong các định nghĩa trên, cụm từ <em data-effect=\"italics\">ở bất kỳ vị trí nào trong chuỗi</em> chỉ một mẫu gồm các số hạng liên tiếp lấy từ chuỗi <math display=\"inline\"><semantics><mrow><msub><mrow><mo>(</mo><msub><mi>x</mi><mi>k</mi></msub><mo>,</mo><mi>x</mi></mrow><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>3</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mi>r</mi></mrow></msub><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mrow><mo>(</mo><msub><mi>x</mi><mi>k</mi></msub><mo>,</mo><mi>x</mi></mrow><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>3</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mi>r</mi></mrow></msub><mo>)</mo></annotation-xml></semantics></math>, còn gọi là một <strong>cửa sổ</strong>. Một cửa sổ gồm bao nhiêu số hạng? Điều đó tùy thuộc vào chuỗi thời gian, nhưng cần lưu ý rằng cửa sổ phải đủ lớn để phản ánh chính xác trung bình và phương sai của các điểm lân cận, đồng thời không quá lớn đến mức không phát hiện được những mức tăng giảm thực sự trong dữ liệu. Có thể dùng phần mềm thống kê để kiểm tra xem chuỗi thời gian có các đặc điểm của nhiễu trắng hay không; chúng ta sẽ thảo luận thêm về chủ đề này trong mục tiếp theo. Trước mắt, hãy xem <a href=\"#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.9\">Hình 5.9</a>, minh họa một chuỗi thời gian nhiễu trắng.",
+      "enClean": "In the definitions given, the phrase anywhere in the series refers to a sample of consecutive terms taken from the series (xk,xk+1,xk+2,xk+3,…,xk+r)(xk,xk+1,xk+2,xk+3,…,xk+r), which is also called a window. How many terms are included in a window? That depends on the time series, but just keep in mind that the window should be large enough to accurately reflect the mean and variance of nearby points while not being so large that it fails to detect actual ups and downs present in the data. Statistical software can be used to check whether a time series has the characteristics of white noise, and we will discuss the topic further in the next section. For now, check out Figure 5.9, which displays a time series of white noise.",
+      "viClean": "Trong các định nghĩa trên, cụm từ ở bất kỳ vị trí nào trong chuỗi chỉ một mẫu gồm các số hạng liên tiếp lấy từ chuỗi (xk,xk+1,xk+2,xk+3,…,xk+r)(xk,xk+1,xk+2,xk+3,…,xk+r), còn gọi là một cửa sổ. Một cửa sổ gồm bao nhiêu số hạng? Điều đó tùy thuộc vào chuỗi thời gian, nhưng cần lưu ý rằng cửa sổ phải đủ lớn để phản ánh chính xác trung bình và phương sai của các điểm lân cận, đồng thời không quá lớn đến mức không phát hiện được những mức tăng giảm thực sự trong dữ liệu. Có thể dùng phần mềm thống kê để kiểm tra xem chuỗi thời gian có các đặc điểm của nhiễu trắng hay không; chúng ta sẽ thảo luận thêm về chủ đề này trong mục tiếp theo. Trước mắt, hãy xem Hình 5.9, minh họa một chuỗi thời gian nhiễu trắng."
+    },
+    {
+      "id": "fig-00005",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/0f419862a7c01fa539491c4172220d5c5cccf3c8.vi.webp",
+      "number": "5.9",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Nhiễu trắng. Nhiễu trắng là một loại nhiễu ngẫu nhiên. Giá trị trung bình luôn gần bằng không. Phương sai khá ổn định ở mọi vị trí trong chuỗi, gần bằng 1. Không có mẫu hình lặp lại nào có thể quan sát được.",
+      "captionEn": "White Noise. White noise is a type of random noise. The mean is constantly near zero. Variance is pretty constant everywhere in the series, close to a value of 1. There are no observable patterns that repeat."
+    }
+  ]
+}

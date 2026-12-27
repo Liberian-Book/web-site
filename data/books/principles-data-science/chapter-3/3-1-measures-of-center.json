@@ -1,0 +1,857 @@
+{
+  "slug": "3-1-measures-of-center",
+  "bookSlug": "principles-data-science",
+  "chapter": "chapter-3",
+  "titleVi": "3.1 Các thước đo xu hướng trung tâm",
+  "totalBlocks": 68,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">3.1</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Measures of Center</span>",
+      "vi": "<span class=\"os-number\">3.1</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thước đo xu hướng trung tâm</span>",
+      "enClean": "3.1 Measures of Center",
+      "viClean": "3.1 Các thước đo xu hướng trung tâm"
+    },
+    {
+      "id": "page_af3817c2-a797-4818-8502-436660ea1cc3_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">3.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Measures of Center</span>",
+      "vi": "<span class=\"os-number\">3.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thước đo xu hướng trung tâm</span>",
+      "enClean": "3.1 Measures of Center",
+      "viClean": "3.1 Các thước đo xu hướng trung tâm"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Kết quả học tập",
+      "titleEn": "Learning Outcomes",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you should be able to:",
+      "items": [
+        {
+          "en": "3.1.1 Define and calculate mean, trimmed mean, median, and mode for a dataset.",
+          "vi": "3.1.1 Định nghĩa và tính trung bình, trung bình cắt ngọn, trung vị và mốt của một tập dữ liệu."
+        },
+        {
+          "en": "3.1.2 Determine the effect of outliers on the mean and the median.",
+          "vi": "3.1.2 Xác định ảnh hưởng của các giá trị ngoại lai đến trung bình và trung vị."
+        },
+        {
+          "en": "3.1.3 Use Python to calculate measures of center for a dataset.",
+          "vi": "3.1.3 Sử dụng Python để tính các thước đo xu hướng trung tâm của một tập dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "Measures of center are statistical measurements that provide a central, or typical, representation of a dataset. These measures can help indicate where the bulk of the data is concentrated and are often called the data’s <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">central tendency</span>. The most widely used measures of the center of a dataset are the <em data-effect=\"italics\">mean</em> (average), the <em data-effect=\"italics\">median</em>, and the <em data-effect=\"italics\">mode</em>.",
+      "vi": "Các thước đo xu hướng trung tâm là những đại lượng thống kê biểu thị vị trí trung tâm, hay giá trị điển hình, của một tập dữ liệu. Những thước đo này giúp xác định phần lớn dữ liệu tập trung ở đâu và thường được gọi là <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">xu hướng trung tâm</span> của dữ liệu. Các thước đo xu hướng trung tâm được sử dụng phổ biến nhất là <em data-effect=\"italics\">trung bình</em>, <em data-effect=\"italics\">trung vị</em> và <em data-effect=\"italics\">mốt</em>.",
+      "enClean": "Measures of center are statistical measurements that provide a central, or typical, representation of a dataset. These measures can help indicate where the bulk of the data is concentrated and are often called the data’s central tendency. The most widely used measures of the center of a dataset are the mean (average), the median, and the mode.",
+      "viClean": "Các thước đo xu hướng trung tâm là những đại lượng thống kê biểu thị vị trí trung tâm, hay giá trị điển hình, của một tập dữ liệu. Những thước đo này giúp xác định phần lớn dữ liệu tập trung ở đâu và thường được gọi là xu hướng trung tâm của dữ liệu. Các thước đo xu hướng trung tâm được sử dụng phổ biến nhất là trung bình, trung vị và mốt."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Mean and Trimmed Mean",
+      "vi": "Trung bình và trung bình cắt ngọn",
+      "enClean": "Mean and Trimmed Mean",
+      "viClean": "Trung bình và trung bình cắt ngọn"
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "The <span data-type=\"term\" id=\"term-00002\" group-by=\"m\">mean</span>, or average, (sometimes referred to as the <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"a\">arithmetic mean</span></em>) is the most commonly used measure of the center of a dataset. Sometimes the mean can be skewed by the presence of <span data-type=\"term\" id=\"term-00004\" group-by=\"o\">outliers</span>, or data values that are significantly different as compared to the remainder of the dataset. In these instances, the <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"t\">trimmed mean</span></em> is often used to provide a more representative measure of the center of the dataset, as we will discuss in the following section.",
+      "vi": "<span data-type=\"term\" id=\"term-00002\" group-by=\"m\">Trung bình</span>, hay giá trị trung bình (đôi khi được gọi là <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"a\">trung bình số học</span></em>), là thước đo xu hướng trung tâm được sử dụng phổ biến nhất cho một tập dữ liệu. Đôi khi, trung bình có thể bị lệch do sự hiện diện của các <span data-type=\"term\" id=\"term-00004\" group-by=\"o\">giá trị ngoại lai</span>, tức là những giá trị dữ liệu khác biệt đáng kể so với phần còn lại của tập dữ liệu. Trong những trường hợp này, người ta thường dùng <em data-effect=\"italics\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"t\">trung bình cắt ngọn</span></em> để đưa ra thước đo xu hướng trung tâm đại diện hơn cho tập dữ liệu, như sẽ thảo luận trong mục tiếp theo.",
+      "enClean": "The mean, or average, (sometimes referred to as the arithmetic mean) is the most commonly used measure of the center of a dataset. Sometimes the mean can be skewed by the presence of outliers, or data values that are significantly different as compared to the remainder of the dataset. In these instances, the trimmed mean is often used to provide a more representative measure of the center of the dataset, as we will discuss in the following section.",
+      "viClean": "Trung bình, hay giá trị trung bình (đôi khi được gọi là trung bình số học), là thước đo xu hướng trung tâm được sử dụng phổ biến nhất cho một tập dữ liệu. Đôi khi, trung bình có thể bị lệch do sự hiện diện của các giá trị ngoại lai, tức là những giá trị dữ liệu khác biệt đáng kể so với phần còn lại của tập dữ liệu. Trong những trường hợp này, người ta thường dùng trung bình cắt ngọn để đưa ra thước đo xu hướng trung tâm đại diện hơn cho tập dữ liệu, như sẽ thảo luận trong mục tiếp theo."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Mean",
+      "vi": "Trung bình",
+      "enClean": "Mean",
+      "viClean": "Trung bình"
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "To calculate the mean, add the values of all the items in a dataset and divide by the number of items. For example, if the scores on your last three exams were 87, 92, and 73, then the mean score would be <math display=\"inline\"><semantics><mrow><mfrac><mrow><mn>87</mn><mo>+</mo><mn>92</mn><mo>+</mo><mn>73</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>84</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mn>87</mn><mo>+</mo><mn>92</mn><mo>+</mo><mn>73</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>84</mn></annotation-xml></semantics></math>. If you had a large number of data values, you would proceed in the same way. For example, to calculate the mean value of 50 exam scores, add the 50 scores together and divide by 50. If the 50 scores add up to 4,050, for example, the mean score is <math display=\"inline\"><semantics><mrow><mfrac><mn>4050</mn><mn>50</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mn>4050</mn><mn>50</mn></mfrac></annotation-xml></semantics></math>, or 81.",
+      "vi": "Để tính trung bình, hãy cộng các giá trị của tất cả phần tử trong tập dữ liệu rồi chia cho số phần tử. Ví dụ, nếu điểm của bạn trong ba bài thi gần đây nhất lần lượt là 87, 92 và 73, thì điểm trung bình sẽ là <math display=\"inline\"><semantics><mrow><mfrac><mrow><mn>87</mn><mo>+</mo><mn>92</mn><mo>+</mo><mn>73</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>84</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mn>87</mn><mo>+</mo><mn>92</mn><mo>+</mo><mn>73</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>84</mn></annotation-xml></semantics></math>. Nếu có nhiều giá trị dữ liệu, bạn cũng thực hiện theo cách tương tự. Chẳng hạn, để tính điểm trung bình của 50 bài thi, hãy cộng 50 điểm lại rồi chia cho 50. Ví dụ, nếu tổng điểm của 50 bài thi là 4.050, thì điểm trung bình là <math display=\"inline\"><semantics><mrow><mfrac><mn>4.050</mn><mn>50</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mn>4.050</mn><mn>50</mn></mfrac></annotation-xml></semantics></math>, hay 81.",
+      "enClean": "To calculate the mean, add the values of all the items in a dataset and divide by the number of items. For example, if the scores on your last three exams were 87, 92, and 73, then the mean score would be 87+92+733=8487+92+733=84. If you had a large number of data values, you would proceed in the same way. For example, to calculate the mean value of 50 exam scores, add the 50 scores together and divide by 50. If the 50 scores add up to 4,050, for example, the mean score is 405050405050, or 81.",
+      "viClean": "Để tính trung bình, hãy cộng các giá trị của tất cả phần tử trong tập dữ liệu rồi chia cho số phần tử. Ví dụ, nếu điểm của bạn trong ba bài thi gần đây nhất lần lượt là 87, 92 và 73, thì điểm trung bình sẽ là 87 + 92 + 73 3 = 84 . Nếu có nhiều giá trị dữ liệu, bạn cũng thực hiện theo cách tương tự. Chẳng hạn, để tính điểm trung bình của 50 bài thi, hãy cộng 50 điểm lại rồi chia cho 50. Ví dụ, nếu tổng điểm của 50 bài thi là 4.050, thì điểm trung bình là 4.050 50 , hay 81."
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "In data science applications, you will encounter two types of datasets: sample data and population data. <span data-type=\"term\" id=\"term-00006\" group-by=\"P\">Population data</span> represents all the outcomes or measurements that are of interest. <span data-type=\"term\" id=\"term-00007\" group-by=\"S\">Sample data</span> represents outcomes or measurements collected from a subset, or part, of the population of interest. Of course in many applications, collecting data from an entire population is not practical or feasible, and so we often rely on sample data.",
+      "vi": "Trong các ứng dụng khoa học dữ liệu, bạn sẽ gặp hai loại tập dữ liệu: dữ liệu mẫu và dữ liệu tổng thể. <span data-type=\"term\" id=\"term-00006\" group-by=\"P\">Dữ liệu tổng thể</span> bao gồm tất cả các kết quả hoặc phép đo mà ta quan tâm. <span data-type=\"term\" id=\"term-00007\" group-by=\"S\">Dữ liệu mẫu</span> bao gồm các kết quả hoặc phép đo được thu thập từ một tập con, hay một phần, của tổng thể đang xét. Dĩ nhiên, trong nhiều ứng dụng, việc thu thập dữ liệu từ toàn bộ tổng thể không thực tế hoặc không khả thi, vì vậy ta thường dựa vào dữ liệu mẫu.",
+      "enClean": "In data science applications, you will encounter two types of datasets: sample data and population data. Population data represents all the outcomes or measurements that are of interest. Sample data represents outcomes or measurements collected from a subset, or part, of the population of interest. Of course in many applications, collecting data from an entire population is not practical or feasible, and so we often rely on sample data.",
+      "viClean": "Trong các ứng dụng khoa học dữ liệu, bạn sẽ gặp hai loại tập dữ liệu: dữ liệu mẫu và dữ liệu tổng thể. Dữ liệu tổng thể bao gồm tất cả các kết quả hoặc phép đo mà ta quan tâm. Dữ liệu mẫu bao gồm các kết quả hoặc phép đo được thu thập từ một tập con, hay một phần, của tổng thể đang xét. Dĩ nhiên, trong nhiều ứng dụng, việc thu thập dữ liệu từ toàn bộ tổng thể không thực tế hoặc không khả thi, vì vậy ta thường dựa vào dữ liệu mẫu."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "The notation <math display=\"inline\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover></annotation-xml></semantics></math> is used to indicate the <span data-type=\"term\" id=\"term-00008\" group-by=\"s\">sample mean</span>, where the mean is calculated based on data taken from a sample. The notation <math display=\"inline\"><semantics><mrow><mo>∑</mo><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>∑</mo><mi>x</mi></annotation-xml></semantics></math> is used to denote the sum of the data values, and <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is used to indicate the number of data values in the sample, also known as the <span data-type=\"term\" id=\"term-00009\" group-by=\"s\">sample size</span>.",
+      "vi": "Ký hiệu <math display=\"inline\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover></annotation-xml></semantics></math> được dùng để biểu thị <span data-type=\"term\" id=\"term-00008\" group-by=\"s\">trung bình mẫu</span>, tức là giá trị trung bình được tính dựa trên dữ liệu lấy từ một mẫu. Ký hiệu <math display=\"inline\"><semantics><mrow><mo>∑</mo><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>∑</mo><mi>x</mi></annotation-xml></semantics></math> dùng để chỉ tổng các giá trị dữ liệu, còn <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> dùng để biểu thị số lượng giá trị dữ liệu trong mẫu, còn gọi là <span data-type=\"term\" id=\"term-00009\" group-by=\"s\">cỡ mẫu</span>.",
+      "enClean": "The notation x–x– is used to indicate the sample mean, where the mean is calculated based on data taken from a sample. The notation ∑x∑x is used to denote the sum of the data values, and nn is used to indicate the number of data values in the sample, also known as the sample size.",
+      "viClean": "Ký hiệu x–x– được dùng để biểu thị trung bình mẫu, tức là giá trị trung bình được tính dựa trên dữ liệu lấy từ một mẫu. Ký hiệu ∑x∑x dùng để chỉ tổng các giá trị dữ liệu, còn nn dùng để biểu thị số lượng giá trị dữ liệu trong mẫu, còn gọi là cỡ mẫu."
+    },
+    {
+      "id": "para-00064",
+      "type": "paragraph",
+      "en": "The sample mean can be calculated using the following formula:",
+      "vi": "Có thể tính trung bình mẫu bằng công thức sau:",
+      "enClean": "The sample mean can be calculated using the following formula:",
+      "viClean": "Có thể tính trung bình mẫu bằng công thức sau:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac></annotation-xml></semantics></math></div>",
+      "enClean": "x – = ∑ x n",
+      "viClean": "x – = ∑ x n"
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "The notation <math display=\"inline\"><semantics><mrow><mi>µ</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>µ</mi></annotation-xml></semantics></math> is used to indicate the <span data-type=\"term\" id=\"term-00010\" group-by=\"p\">population mean</span>, where the mean is calculated based on data taken from the entire population, and <math display=\"inline\"><semantics><mrow><mi>N</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>N</mi></annotation-xml></semantics></math> is used to indicate the number of data values in the population, also known as the <span data-type=\"term\" id=\"term-00011\" group-by=\"p\">population size</span>. The population mean can be calculated using the following formula:",
+      "vi": "Ký hiệu <math display=\"inline\"><semantics><mrow><mi>µ</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>µ</mi></annotation-xml></semantics></math> được dùng để biểu thị <span data-type=\"term\" id=\"term-00010\" group-by=\"p\">trung bình tổng thể</span>, tức là giá trị trung bình được tính dựa trên dữ liệu lấy từ toàn bộ tổng thể; còn <math display=\"inline\"><semantics><mrow><mi>N</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>N</mi></annotation-xml></semantics></math> dùng để biểu thị số lượng giá trị dữ liệu trong tổng thể, còn gọi là <span data-type=\"term\" id=\"term-00011\" group-by=\"p\">kích thước tổng thể</span>. Có thể tính trung bình tổng thể bằng công thức sau:",
+      "enClean": "The notation µµ is used to indicate the population mean, where the mean is calculated based on data taken from the entire population, and NN is used to indicate the number of data values in the population, also known as the population size. The population mean can be calculated using the following formula:",
+      "viClean": "Ký hiệu µµ được dùng để biểu thị trung bình tổng thể, tức là giá trị trung bình được tính dựa trên dữ liệu lấy từ toàn bộ tổng thể; còn NN dùng để biểu thị số lượng giá trị dữ liệu trong tổng thể, còn gọi là kích thước tổng thể. Có thể tính trung bình tổng thể bằng công thức sau:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mi>µ</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>N</mi></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>µ</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>N</mi></mfrac></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mi>µ</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>N</mi></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>µ</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>N</mi></mfrac></annotation-xml></semantics></math></div>",
+      "enClean": "µ = ∑ x N",
+      "viClean": "µ = ∑ x N"
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "The mean can also be determined by its frequency distribution. For every unique data value in the dataset, the <span data-type=\"term\" id=\"term-00012\" group-by=\"f\">frequency distribution</span> gives the number of times, or <span data-type=\"term\" id=\"term-00013\" group-by=\"f\">frequency</span>, that this unique value appears in the dataset. In this type of situation, the mean can be calculated by multiplying each distinct value by its frequency, summing these values, and then dividing this sum by the total number of data values. Here is the corresponding formula for the sample mean using the frequency distribution:",
+      "vi": "Cũng có thể xác định giá trị trung bình từ phân phối tần số. Với mỗi giá trị dữ liệu duy nhất trong tập dữ liệu, <span data-type=\"term\" id=\"term-00012\" group-by=\"f\">phân phối tần số</span> cho biết số lần, hay <span data-type=\"term\" id=\"term-00013\" group-by=\"f\">tần số</span>, giá trị duy nhất đó xuất hiện trong tập dữ liệu. Trong trường hợp này, có thể tính trung bình bằng cách nhân từng giá trị riêng biệt với tần số tương ứng, cộng các tích lại, rồi chia tổng đó cho tổng số giá trị dữ liệu. Công thức tương ứng để tính trung bình mẫu bằng phân phối tần số là:",
+      "enClean": "The mean can also be determined by its frequency distribution. For every unique data value in the dataset, the frequency distribution gives the number of times, or frequency, that this unique value appears in the dataset. In this type of situation, the mean can be calculated by multiplying each distinct value by its frequency, summing these values, and then dividing this sum by the total number of data values. Here is the corresponding formula for the sample mean using the frequency distribution:",
+      "viClean": "Cũng có thể xác định giá trị trung bình từ phân phối tần số. Với mỗi giá trị dữ liệu duy nhất trong tập dữ liệu, phân phối tần số cho biết số lần, hay tần số, giá trị duy nhất đó xuất hiện trong tập dữ liệu. Trong trường hợp này, có thể tính trung bình bằng cách nhân từng giá trị riêng biệt với tần số tương ứng, cộng các tích lại, rồi chia tổng đó cho tổng số giá trị dữ liệu. Công thức tương ứng để tính trung bình mẫu bằng phân phối tần số là:"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi><mo>·</mo><mi>f</mi></mrow><mi>n</mi></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi><mo>·</mo><mi>f</mi></mrow><mi>n</mi></mfrac></annotation-xml></semantics></math></div>",
+      "vi": "<div class=\"display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.75em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi><mo>·</mo><mi>f</mi></mrow><mi>n</mi></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi><mo>·</mo><mi>f</mi></mrow><mi>n</mi></mfrac></annotation-xml></semantics></math></div>",
+      "enClean": "x – = ∑ x · f n",
+      "viClean": "x – = ∑ x · f n"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "When all the values in the dataset are unique, this reduces to the previous formula given for the sample mean.",
+      "vi": "Khi tất cả các giá trị trong tập dữ liệu đều khác nhau, công thức này rút gọn thành công thức tính trung bình mẫu đã nêu trước đó.",
+      "enClean": "When all the values in the dataset are unique, this reduces to the previous formula given for the sample mean.",
+      "viClean": "Khi tất cả các giá trị trong tập dữ liệu đều khác nhau, công thức này rút gọn thành công thức tính trung bình mẫu đã nêu trước đó."
+    },
+    {
+      "id": "exam-00001",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.1</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.1</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.1",
+      "viClean": "Ví dụ 3.1"
+    },
+    {
+      "id": "prob-00001",
+      "type": "paragraph",
+      "en": "During a clinical trial, a sample is taken of 10 patients and pulse rates are measured in beats per minute:",
+      "vi": "Trong một thử nghiệm lâm sàng, người ta chọn mẫu gồm 10 bệnh nhân và đo nhịp mạch theo số nhịp mỗi phút:",
+      "enClean": "During a clinical trial, a sample is taken of 10 patients and pulse rates are measured in beats per minute:",
+      "viClean": "Trong một thử nghiệm lâm sàng, người ta chọn mẫu gồm 10 bệnh nhân và đo nhịp mạch theo số nhịp mỗi phút:"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59",
+      "vi": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59",
+      "enClean": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59",
+      "viClean": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59"
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Calculate the mean pulse rate for this sample.",
+      "vi": "Hãy tính nhịp mạch trung bình của mẫu này.",
+      "enClean": "Calculate the mean pulse rate for this sample.",
+      "viClean": "Hãy tính nhịp mạch trung bình của mẫu này."
+    },
+    {
+      "id": "sol-00001",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00014\">Cộng 10 giá trị dữ liệu lại, ta được tổng là 748. Chia tổng này cho số lượng giá trị dữ liệu là 10. Kết quả là:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00004\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74,8</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74,8</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div>",
+      "bodyHtmlEn": "<p id=\"para-00014\">Add the 10 data values, and the sum is 748. Divide this sum by the number of data values, which is 10. The result is:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00004\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74.8</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74.8</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00014\">Cộng 10 giá trị dữ liệu lại, ta được tổng là 748. Chia tổng này cho số lượng giá trị dữ liệu là 10. Kết quả là:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00004\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74.8</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74.8</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div></div><div class=\"col-en\"><p>Add the 10 data values, and the sum is 748. Divide this sum by the number of data values, which is 10. The result is:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74.8</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>748</mn>\n          <mn>10</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74.8</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.2</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.2</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.2",
+      "viClean": "Ví dụ 3.2"
+    },
+    {
+      "id": "prob-00002",
+      "type": "paragraph",
+      "en": "A college professor records the ages of 25 students in a data science class as shown:",
+      "vi": "Một giáo sư đại học ghi lại độ tuổi của 25 sinh viên trong một lớp khoa học dữ liệu như sau:",
+      "enClean": "A college professor records the ages of 25 students in a data science class as shown:",
+      "viClean": "Một giáo sư đại học ghi lại độ tuổi của 25 sinh viên trong một lớp khoa học dữ liệu như sau:"
+    },
+    {
+      "id": "table-00001",
+      "type": "table",
+      "number": "Bảng",
+      "numberVi": "Bảng",
+      "numberEn": "Table",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table class=\"unnumbered full-width styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Tuổi sinh viên</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Số sinh viên<span data-type=\"newline\"><br></span>(Tần số)</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">19</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">3</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">20</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">4</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">21</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">8</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">22</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">6</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">23</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">2</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">27</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">31</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">1</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\"><strong>Tổng</strong></td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\"><strong>25</strong></td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"unnumbered full-width styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Student Age</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Number of Students<span data-type=\"newline\"><br></span>(Frequency)</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">19</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">3</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">20</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">4</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">21</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">8</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">22</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">6</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">23</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">2</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">27</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">31</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">1</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\"><strong>Total</strong></td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\"><strong>25</strong></td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"unnumbered full-width styled-reader-table\" data-id=\"table-00001\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Tuổi sinh viên</strong></div><div class=\"th-en\"><strong>Student Age</strong></div></th> <th><div class=\"th-vi\"><strong>Số sinh viên<span data-type=\"newline\"><br></span>(Tần số)</strong></div><div class=\"th-en\"><strong>Number of Students<span data-type=\"newline\"><br></span>(Frequency)</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">19</div><div class=\"cell-en\">19</div></td> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> </tr> <tr> <td><div class=\"cell-vi\">20</div><div class=\"cell-en\">20</div></td> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> </tr> <tr> <td><div class=\"cell-vi\">21</div><div class=\"cell-en\">21</div></td> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> </tr> <tr> <td><div class=\"cell-vi\">22</div><div class=\"cell-en\">22</div></td> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> </tr> <tr> <td><div class=\"cell-vi\">23</div><div class=\"cell-en\">23</div></td> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> </tr> <tr> <td><div class=\"cell-vi\">27</div><div class=\"cell-en\">27</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> </tr> <tr> <td><div class=\"cell-vi\">31</div><div class=\"cell-en\">31</div></td> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> </tr> <tr> <td><div class=\"cell-vi\"><strong>Tổng</strong></div><div class=\"cell-en\"><strong>Total</strong></div></td> <td><div class=\"cell-vi\"><strong>25</strong></div><div class=\"cell-en\"><strong>25</strong></div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Student Age",
+          "vi": "Tuổi sinh viên",
+          "enHtml": "<strong>Student Age</strong>",
+          "viHtml": "<strong>Tuổi sinh viên</strong>"
+        },
+        {
+          "en": "Number of Students(Frequency)",
+          "vi": "Số sinh viên(Tần số)",
+          "enHtml": "<strong>Number of Students<span data-type=\"newline\"><br></span>(Frequency)</strong>",
+          "viHtml": "<strong>Số sinh viên<span data-type=\"newline\"><br></span>(Tần số)</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "19",
+            "vi": "19",
+            "enHtml": "19",
+            "viHtml": "19"
+          },
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          }
+        ],
+        [
+          {
+            "en": "20",
+            "vi": "20",
+            "enHtml": "20",
+            "viHtml": "20"
+          },
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          }
+        ],
+        [
+          {
+            "en": "21",
+            "vi": "21",
+            "enHtml": "21",
+            "viHtml": "21"
+          },
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          }
+        ],
+        [
+          {
+            "en": "22",
+            "vi": "22",
+            "enHtml": "22",
+            "viHtml": "22"
+          },
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          }
+        ],
+        [
+          {
+            "en": "23",
+            "vi": "23",
+            "enHtml": "23",
+            "viHtml": "23"
+          },
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          }
+        ],
+        [
+          {
+            "en": "27",
+            "vi": "27",
+            "enHtml": "27",
+            "viHtml": "27"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          }
+        ],
+        [
+          {
+            "en": "31",
+            "vi": "31",
+            "enHtml": "31",
+            "viHtml": "31"
+          },
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          }
+        ],
+        [
+          {
+            "en": "Total",
+            "vi": "Tổng",
+            "enHtml": "<strong>Total</strong>",
+            "viHtml": "<strong>Tổng</strong>"
+          },
+          {
+            "en": "25",
+            "vi": "25",
+            "enHtml": "<strong>25</strong>",
+            "viHtml": "<strong>25</strong>"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00017",
+      "type": "paragraph",
+      "en": "Calculate the mean age for this sample of students.",
+      "vi": "Hãy tính tuổi trung bình của mẫu sinh viên này.",
+      "enClean": "Calculate the mean age for this sample of students.",
+      "viClean": "Hãy tính tuổi trung bình của mẫu sinh viên này."
+    },
+    {
+      "id": "sol-00002",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00019\">Thay các giá trị từ bảng vào công thức sau:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00005\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21,64</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21,64</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div>",
+      "bodyHtmlEn": "<p id=\"para-00019\">Substitute the values from the table in the following formula:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00005\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21.64</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21.64</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00019\">Thay các giá trị từ bảng vào công thức sau:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00005\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21.64</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21.64</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div></div><div class=\"col-en\"><p>Substitute the values from the table in the following formula:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21.64</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mo>∑</mo>\n            <mi>x</mi>\n            <mo>·</mo>\n            <mi>f</mi>\n          </mrow>\n          <mi>n</mi>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>19</mn>\n            <mo>·</mo>\n            <mn>3</mn>\n            <mo>+</mo>\n            <mn>20</mn>\n            <mo>·</mo>\n            <mn>4</mn>\n            <mo>+</mo>\n            <mn>21</mn>\n            <mo>·</mo>\n            <mn>8</mn>\n            <mo>+</mo>\n            <mn>22</mn>\n            <mo>·</mo>\n            <mn>6</mn>\n            <mo>+</mo>\n            <mn>23</mn>\n            <mo>·</mo>\n            <mn>2</mn>\n            <mo>+</mo>\n            <mn>27</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n            <mo>+</mo>\n            <mn>31</mn>\n            <mo>·</mo>\n            <mn>1</mn>\n          </mrow>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>541</mn>\n          <mn>25</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>21.64</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "Trimmed Mean",
+      "vi": "Trung bình cắt ngọn",
+      "enClean": "Trimmed Mean",
+      "viClean": "Trung bình cắt ngọn"
+    },
+    {
+      "id": "para-00020",
+      "type": "paragraph",
+      "en": "A <span data-type=\"term\" id=\"term-00014\" group-by=\"t\">trimmed mean</span> helps mitigate the effects of outliers, which are data values that are significantly different from most of the other data values in the dataset. In the dataset given in <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.1\">Example 3.1</a>, a pulse rate of 35 or 120 would be considered outlier data values since these pulse rates are significantly different as compared to the rest of the values in <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.1\">Example 3.1</a>. We will see that there is a formal method for determining outliers, and in fact there are several methods to identify outliers in a dataset.",
+      "vi": "<span data-type=\"term\" id=\"term-00014\" group-by=\"t\">Trung bình cắt ngọn</span> giúp giảm thiểu ảnh hưởng của các giá trị ngoại lai, tức là những giá trị dữ liệu khác biệt đáng kể so với phần lớn các giá trị dữ liệu khác trong tập dữ liệu. Trong tập dữ liệu ở <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.1\">Ví dụ 3.1</a>, nhịp mạch 35 hoặc 120 được xem là các giá trị ngoại lai vì chúng khác biệt đáng kể so với các giá trị còn lại trong <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.1\">Ví dụ 3.1</a>. Ta sẽ thấy rằng có một phương pháp chính thức để xác định giá trị ngoại lai; trên thực tế, có một số phương pháp để nhận diện các giá trị ngoại lai trong một tập dữ liệu.",
+      "enClean": "A trimmed mean helps mitigate the effects of outliers, which are data values that are significantly different from most of the other data values in the dataset. In the dataset given in Example 3.1, a pulse rate of 35 or 120 would be considered outlier data values since these pulse rates are significantly different as compared to the rest of the values in Example 3.1. We will see that there is a formal method for determining outliers, and in fact there are several methods to identify outliers in a dataset.",
+      "viClean": "Trung bình cắt ngọn giúp giảm thiểu ảnh hưởng của các giá trị ngoại lai, tức là những giá trị dữ liệu khác biệt đáng kể so với phần lớn các giá trị dữ liệu khác trong tập dữ liệu. Trong tập dữ liệu ở Ví dụ 3.1, nhịp mạch 35 hoặc 120 được xem là các giá trị ngoại lai vì chúng khác biệt đáng kể so với các giá trị còn lại trong Ví dụ 3.1. Ta sẽ thấy rằng có một phương pháp chính thức để xác định giá trị ngoại lai; trên thực tế, có một số phương pháp để nhận diện các giá trị ngoại lai trong một tập dữ liệu."
+    },
+    {
+      "id": "para-00021",
+      "type": "paragraph",
+      "en": "The presence of outlier data values tends to disproportionally skew the mean and produce a potentially misleading result for the mean.",
+      "vi": "Sự hiện diện của các giá trị dữ liệu ngoại lai thường kéo lệch trung bình một cách không tương xứng, khiến kết quả trung bình có thể gây hiểu lầm.",
+      "enClean": "The presence of outlier data values tends to disproportionally skew the mean and produce a potentially misleading result for the mean.",
+      "viClean": "Sự hiện diện của các giá trị dữ liệu ngoại lai thường kéo lệch trung bình một cách không tương xứng, khiến kết quả trung bình có thể gây hiểu lầm."
+    },
+    {
+      "id": "para-00022",
+      "type": "paragraph",
+      "en": "To calculate the trimmed mean for a dataset, first sort the data in ascending order (from smallest to largest). Then decide on a certain percentage of data values to be deleted from the lower and upper ends of the dataset. This might represent the extent of outliers in the dataset; trimmed mean percentages of 10% and 20% are common. Then delete the specified percentage of data values from both the lower end and upper end of the dataset. Then find the mean for the remaining undeleted data values.",
+      "vi": "Để tính trung bình cắt ngọn cho một tập dữ liệu, trước tiên hãy sắp xếp dữ liệu theo thứ tự tăng dần (từ nhỏ nhất đến lớn nhất). Sau đó, xác định một tỷ lệ phần trăm giá trị dữ liệu cần loại bỏ ở hai đầu dưới và trên của tập dữ liệu. Tỷ lệ này có thể phản ánh mức độ ảnh hưởng của các giá trị ngoại lai trong tập dữ liệu; các tỷ lệ trung bình cắt ngọn 10% và 20% thường được sử dụng. Tiếp theo, loại bỏ tỷ lệ phần trăm giá trị dữ liệu đã xác định ở cả hai đầu dưới và trên của tập dữ liệu. Cuối cùng, tính trung bình của các giá trị dữ liệu còn lại.",
+      "enClean": "To calculate the trimmed mean for a dataset, first sort the data in ascending order (from smallest to largest). Then decide on a certain percentage of data values to be deleted from the lower and upper ends of the dataset. This might represent the extent of outliers in the dataset; trimmed mean percentages of 10% and 20% are common. Then delete the specified percentage of data values from both the lower end and upper end of the dataset. Then find the mean for the remaining undeleted data values.",
+      "viClean": "Để tính trung bình cắt ngọn cho một tập dữ liệu, trước tiên hãy sắp xếp dữ liệu theo thứ tự tăng dần (từ nhỏ nhất đến lớn nhất). Sau đó, xác định một tỷ lệ phần trăm giá trị dữ liệu cần loại bỏ ở hai đầu dưới và trên của tập dữ liệu. Tỷ lệ này có thể phản ánh mức độ ảnh hưởng của các giá trị ngoại lai trong tập dữ liệu; các tỷ lệ trung bình cắt ngọn 10% và 20% thường được sử dụng. Tiếp theo, loại bỏ tỷ lệ phần trăm giá trị dữ liệu đã xác định ở cả hai đầu dưới và trên của tập dữ liệu. Cuối cùng, tính trung bình của các giá trị dữ liệu còn lại."
+    },
+    {
+      "id": "para-00023",
+      "type": "paragraph",
+      "en": "As an example, to calculate a 10% trimmed mean, first sort the data values from smallest to largest. Then delete the lower 10% of the data values and delete the upper 10% of the data values. Then calculate the mean for the resulting dataset. Any outliers would tend to be deleted as part of the trimmed mean calculation, and thus the trimmed mean would then be a more representative measure of the center of the data for datasets containing outliers.",
+      "vi": "Ví dụ, để tính trung bình cắt ngọn 10%, trước tiên hãy sắp xếp các giá trị dữ liệu từ nhỏ nhất đến lớn nhất. Sau đó, loại bỏ 10% giá trị dữ liệu ở đầu dưới và 10% giá trị dữ liệu ở đầu trên. Tiếp theo, tính trung bình của tập dữ liệu thu được. Các giá trị ngoại lai thường sẽ bị loại bỏ trong quá trình tính trung bình cắt ngọn; vì vậy, đối với các tập dữ liệu có chứa giá trị ngoại lai, trung bình cắt ngọn sẽ là thước đo trung tâm của dữ liệu có tính đại diện cao hơn.",
+      "enClean": "As an example, to calculate a 10% trimmed mean, first sort the data values from smallest to largest. Then delete the lower 10% of the data values and delete the upper 10% of the data values. Then calculate the mean for the resulting dataset. Any outliers would tend to be deleted as part of the trimmed mean calculation, and thus the trimmed mean would then be a more representative measure of the center of the data for datasets containing outliers.",
+      "viClean": "Ví dụ, để tính trung bình cắt ngọn 10%, trước tiên hãy sắp xếp các giá trị dữ liệu từ nhỏ nhất đến lớn nhất. Sau đó, loại bỏ 10% giá trị dữ liệu ở đầu dưới và 10% giá trị dữ liệu ở đầu trên. Tiếp theo, tính trung bình của tập dữ liệu thu được. Các giá trị ngoại lai thường sẽ bị loại bỏ trong quá trình tính trung bình cắt ngọn; vì vậy, đối với các tập dữ liệu có chứa giá trị ngoại lai, trung bình cắt ngọn sẽ là thước đo trung tâm của dữ liệu có tính đại diện cao hơn."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.3</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.3</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.3",
+      "viClean": "Ví dụ 3.3"
+    },
+    {
+      "id": "prob-00003",
+      "type": "paragraph",
+      "en": "A real estate agent collects data on a sample of recently sold homes in a certain neighborhood, and the data are shown in the following dataset:",
+      "vi": "Một nhân viên môi giới bất động sản thu thập dữ liệu về một mẫu nhà mới được bán gần đây trong một khu dân cư nhất định. Dữ liệu được trình bày trong tập dữ liệu sau:",
+      "enClean": "A real estate agent collects data on a sample of recently sold homes in a certain neighborhood, and the data are shown in the following dataset:",
+      "viClean": "Một nhân viên môi giới bất động sản thu thập dữ liệu về một mẫu nhà mới được bán gần đây trong một khu dân cư nhất định. Dữ liệu được trình bày trong tập dữ liệu sau:"
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "397900, 452600, 507400, 488300, 623400, 573200, 1689300, 403890, 612300, 599000, 2345800, 499000, 525000, 675000, 385000",
+      "vi": "397.900, 452.600, 507.400, 488.300, 623.400, 573.200, 1.689.300, 403.890, 612.300, 599.000, 2.345.800, 499.000, 525.000, 675.000, 385.000",
+      "enClean": "397900, 452600, 507400, 488300, 623400, 573200, 1689300, 403890, 612300, 599000, 2345800, 499000, 525000, 675000, 385000",
+      "viClean": "397.900, 452.600, 507.400, 488.300, 623.400, 573.200, 1.689.300, 403.890, 612.300, 599.000, 2.345.800, 499.000, 525.000, 675.000, 385.000"
+    },
+    {
+      "id": "prob-00003-ans",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "Calculate the mean of the dataset.",
+          "vi": "Tính trung bình của tập dữ liệu."
+        },
+        {
+          "en": "Calculate a 20% trimmed mean rate for the dataset.",
+          "vi": "Tính tỷ lệ trung bình cắt ngọn 20% cho tập dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "sol-00003",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<ol id=\"list-00004\" type=\"1\"> <li>Để tính trung bình, cộng 15 giá trị dữ liệu lại, ta được tổng là 10.777.090. Chia tổng này cho số lượng giá trị dữ liệu là 15. Kết quả là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00006\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10.777.090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718.472,70</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10.777.090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718.472,70</mn></annotation-xml></semantics></math></div></li> <li>Để tính trung bình cắt ngọn, trước tiên hãy sắp xếp dữ liệu từ nhỏ nhất đến lớn nhất. Tập dữ liệu đã sắp xếp là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 385.000, 397.900, 403.890, 452.600, 488.300, 499.000, 507.400, 525.000, 573.200, 599.000, 612.300, 623.400, 675.000, 1.689.300, 2.345.800<span data-type=\"newline\" data-count=\"2\"><br><br></span> Hai mươi phần trăm của 15 giá trị dữ liệu là 3, điều này cho biết cần loại bỏ 3 giá trị dữ liệu ở mỗi đầu dưới và đầu trên của tập dữ liệu. 9 giá trị dữ liệu còn lại là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 452.600, 488.300, 499.000, 507.400, 525.000, 573.200, 599.000, 612.300, 623.400<span data-type=\"newline\" data-count=\"2\"><br><br></span> Tiếp theo, tính trung bình của các giá trị dữ liệu còn lại. Tổng của 9 giá trị dữ liệu này là 4.880.200. Chia tổng này cho số lượng giá trị dữ liệu (9). Kết quả là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00007\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4.880.200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542.244,40</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4.880.200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542.244,40</mn></annotation-xml></semantics></math></div></li> </ol> <p id=\"para-00033\">Lưu ý rằng giá trị trung bình tính được ở Phần (a) lớn hơn đáng kể so với trung bình cắt ngọn tính được ở Phần (b). Nguyên nhân là do có một số mức giá nhà ngoại lai rất lớn. Khi các giá trị ngoại lai này được loại bỏ thông qua phép tính trung bình cắt ngọn, giá trị trung bình cắt ngọn thu được phản ánh sát hơn mức giá nhà điển hình trong khu dân cư này so với giá trị trung bình.</p>",
+      "bodyHtmlEn": "<ol id=\"list-00004\" type=\"1\"> <li>For the mean, add the 15 data values, and the sum is 10,777,090. Divide this sum by the number of data values, which is 15. The result is:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00006\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10,777,090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718,472.70</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10,777,090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718,472.70</mn></annotation-xml></semantics></math></div></li> <li>For the trimmed mean, first order the data from smallest to largest. The sorted dataset is:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 385000, 397900, 403890, 452600, 488300, 499000, 507400, 525000, 573200, 599000, 612300, 623400, 675000, 1689300, 2345800<span data-type=\"newline\" data-count=\"2\"><br><br></span> Twenty percent of 15 data values is 3, and this indicates that 3 data values are to be deleted from each of the lower end and upper end of the dataset. The resulting 9 undeleted data values are:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 452600, 488300, 499000, 507400, 525000, 573200, 599000, 612300, 623400<span data-type=\"newline\" data-count=\"2\"><br><br></span> Then find the mean for the remaining data values. The sum of these 9 data values is 4,880,200. Divide this sum by the number of data values (9). The result is:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00007\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4,880,200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542,244.40</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4,880,200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542,244.40</mn></annotation-xml></semantics></math></div></li> </ol> <p id=\"para-00033\">Notice how the mean calculated in Part (a) is significantly larger as compared to the trimmed mean calculated in Part (b). The reason is the presence of several large outlier home prices. Once these outlier data values are removed by the trimmed mean calculation, the resulting trimmed mean is more representative of the typical home price in this neighborhood as compared to the mean.</p>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><ol id=\"list-00004\" type=\"1\"> <li>Để tính trung bình, cộng 15 giá trị dữ liệu lại, ta được tổng là 10.777.090. Chia tổng này cho số lượng giá trị dữ liệu là 15. Kết quả là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00006\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10.777.090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718.472,70</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10.777.090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718.472,70</mn></annotation-xml></semantics></math></div></li> <li>Để tính trung bình cắt ngọn, trước tiên hãy sắp xếp dữ liệu từ nhỏ nhất đến lớn nhất. Tập dữ liệu đã sắp xếp là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 385.000, 397.900, 403.890, 452.600, 488.300, 499.000, 507.400, 525.000, 573.200, 599.000, 612.300, 623.400, 675.000, 1.689.300, 2.345.800<span data-type=\"newline\" data-count=\"2\"><br><br></span> Hai mươi phần trăm của 15 giá trị dữ liệu là 3, điều này cho biết cần loại bỏ 3 giá trị dữ liệu ở mỗi đầu dưới và đầu trên của tập dữ liệu. 9 giá trị dữ liệu còn lại là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 452.600, 488.300, 499.000, 507.400, 525.000, 573.200, 599.000, 612.300, 623.400<span data-type=\"newline\" data-count=\"2\"><br><br></span> Tiếp theo, tính trung bình của các giá trị dữ liệu còn lại. Tổng của 9 giá trị dữ liệu này là 4.880.200. Chia tổng này cho số lượng giá trị dữ liệu (9). Kết quả là:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00007\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4.880.200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542.244,40</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4.880.200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542.244,40</mn></annotation-xml></semantics></math></div></li> </ol> <p id=\"para-00033\">Lưu ý rằng giá trị trung bình tính được ở Phần (a) lớn hơn đáng kể so với trung bình cắt ngọn tính được ở Phần (b). Nguyên nhân là do có một số mức giá nhà ngoại lai rất lớn. Khi các giá trị ngoại lai này được loại bỏ thông qua phép tính trung bình cắt ngọn, giá trị trung bình cắt ngọn thu được phản ánh sát hơn mức giá nhà điển hình trong khu dân cư này so với giá trị trung bình.</p></div><div class=\"col-en\"><ol type=\"1\"> <li>For the mean, add the 15 data values, and the sum is 10,777,090. Divide this sum by the number of data values, which is 15. The result is:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10,777,090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718,472.70</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mn>10,777,090</mn><mn>15</mn></mfrac><mo>=</mo><mn>718,472.70</mn></annotation-xml></semantics></math></div></li> <li>For the trimmed mean, first order the data from smallest to largest. The sorted dataset is:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 385000, 397900, 403890, 452600, 488300, 499000, 507400, 525000, 573200, 599000, 612300, 623400, 675000, 1689300, 2345800<span data-type=\"newline\" data-count=\"2\"><br><br></span> Twenty percent of 15 data values is 3, and this indicates that 3 data values are to be deleted from each of the lower end and upper end of the dataset. The resulting 9 undeleted data values are:<span data-type=\"newline\" data-count=\"2\"><br><br></span> 452600, 488300, 499000, 507400, 525000, 573200, 599000, 612300, 623400<span data-type=\"newline\" data-count=\"2\"><br><br></span> Then find the mean for the remaining data values. The sum of these 9 data values is 4,880,200. Divide this sum by the number of data values (9). The result is:<span data-type=\"newline\" data-count=\"2\"><br><br></span> <div data-type=\"equation\" class=\"unnumbered display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"><math display=\"block\"><semantics><mrow><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4,880,200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542,244.40</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mover><mi>x</mi><mo>–</mo></mover><mo>=</mo><mfrac><mrow><mo>∑</mo><mi>x</mi></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4,880,200</mn></mrow><mn>9</mn></mfrac><mo>=</mo><mn>542,244.40</mn></annotation-xml></semantics></math></div></li> </ol> <p>Notice how the mean calculated in Part (a) is significantly larger as compared to the trimmed mean calculated in Part (b). The reason is the presence of several large outlier home prices. Once these outlier data values are removed by the trimmed mean calculation, the resulting trimmed mean is more representative of the typical home price in this neighborhood as compared to the mean.</p></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Median",
+      "vi": "Trung vị",
+      "enClean": "Median",
+      "viClean": "Trung vị"
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "The median provides another measure of central tendency for a dataset. The <span data-type=\"term\" id=\"term-00015\" group-by=\"m\">median</span> is generally a better measure of the central tendency when there are outliers (extreme values) in the dataset. Since the median focuses on the middle value of the ordered dataset, the median is preferred when outliers are present because the median is not affected by the numerical values of the outliers.",
+      "vi": "Trung vị cung cấp một thước đo khác về xu hướng trung tâm của tập dữ liệu. <span data-type=\"term\" id=\"term-00015\" group-by=\"m\">Trung vị</span> thường là thước đo xu hướng trung tâm phù hợp hơn khi tập dữ liệu có các giá trị ngoại lai (các giá trị cực đoan). Vì trung vị tập trung vào giá trị ở giữa của tập dữ liệu đã được sắp xếp, nên đây là thước đo được ưu tiên khi có giá trị ngoại lai, bởi trung vị không bị ảnh hưởng bởi giá trị số của các giá trị ngoại lai.",
+      "enClean": "The median provides another measure of central tendency for a dataset. The median is generally a better measure of the central tendency when there are outliers (extreme values) in the dataset. Since the median focuses on the middle value of the ordered dataset, the median is preferred when outliers are present because the median is not affected by the numerical values of the outliers.",
+      "viClean": "Trung vị cung cấp một thước đo khác về xu hướng trung tâm của tập dữ liệu. Trung vị thường là thước đo xu hướng trung tâm phù hợp hơn khi tập dữ liệu có các giá trị ngoại lai (các giá trị cực đoan). Vì trung vị tập trung vào giá trị ở giữa của tập dữ liệu đã được sắp xếp, nên đây là thước đo được ưu tiên khi có giá trị ngoại lai, bởi trung vị không bị ảnh hưởng bởi giá trị số của các giá trị ngoại lai."
+    },
+    {
+      "id": "para-00035",
+      "type": "paragraph",
+      "en": "To determine the median of a dataset, first order the data from smallest to largest, and then find the middle value in the ordered dataset. For example, to find the median value of 50 exam scores, find the score that splits the data into two equal parts. The exam scores for 25 students will be below the median, and 25 students will have exam scores above the median.",
+      "vi": "Để xác định trung vị của một tập dữ liệu, trước tiên hãy sắp xếp dữ liệu từ nhỏ nhất đến lớn nhất, sau đó tìm giá trị ở giữa trong tập dữ liệu đã sắp xếp. Chẳng hạn, để tìm trung vị của 50 điểm thi, hãy tìm điểm chia dữ liệu thành hai phần bằng nhau. Điểm thi của 25 sinh viên sẽ thấp hơn trung vị và điểm thi của 25 sinh viên sẽ cao hơn trung vị.",
+      "enClean": "To determine the median of a dataset, first order the data from smallest to largest, and then find the middle value in the ordered dataset. For example, to find the median value of 50 exam scores, find the score that splits the data into two equal parts. The exam scores for 25 students will be below the median, and 25 students will have exam scores above the median.",
+      "viClean": "Để xác định trung vị của một tập dữ liệu, trước tiên hãy sắp xếp dữ liệu từ nhỏ nhất đến lớn nhất, sau đó tìm giá trị ở giữa trong tập dữ liệu đã sắp xếp. Chẳng hạn, để tìm trung vị của 50 điểm thi, hãy tìm điểm chia dữ liệu thành hai phần bằng nhau. Điểm thi của 25 sinh viên sẽ thấp hơn trung vị và điểm thi của 25 sinh viên sẽ cao hơn trung vị."
+    },
+    {
+      "id": "para-00036",
+      "type": "paragraph",
+      "en": "If there is an odd number of data values in the dataset, then there will be one data value that represents the middle value, and this is the median. If there is an even number of data values in the dataset, then to find the median, add the two middle values together and divide by 2 (this is essentially finding the mean of the two middle values in the dataset).",
+      "vi": "Nếu tập dữ liệu có số lượng giá trị dữ liệu lẻ, sẽ có một giá trị dữ liệu nằm ở giữa và đó chính là trung vị. Nếu tập dữ liệu có số lượng giá trị dữ liệu chẵn, để tìm trung vị, hãy cộng hai giá trị ở giữa rồi chia cho 2 (về cơ bản, đây là cách tính trung bình của hai giá trị ở giữa trong tập dữ liệu).",
+      "enClean": "If there is an odd number of data values in the dataset, then there will be one data value that represents the middle value, and this is the median. If there is an even number of data values in the dataset, then to find the median, add the two middle values together and divide by 2 (this is essentially finding the mean of the two middle values in the dataset).",
+      "viClean": "Nếu tập dữ liệu có số lượng giá trị dữ liệu lẻ, sẽ có một giá trị dữ liệu nằm ở giữa và đó chính là trung vị. Nếu tập dữ liệu có số lượng giá trị dữ liệu chẵn, để tìm trung vị, hãy cộng hai giá trị ở giữa rồi chia cho 2 (về cơ bản, đây là cách tính trung bình của hai giá trị ở giữa trong tập dữ liệu)."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.4</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.4</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.4",
+      "viClean": "Ví dụ 3.4"
+    },
+    {
+      "id": "prob-00004",
+      "type": "paragraph",
+      "en": "The same dataset of pulse rates from <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.1\">Example 3.1</a> is:",
+      "vi": "Tập dữ liệu về nhịp mạch tương tự như trong <a href=\"#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 3.1\">Ví dụ 3.1</a> là:",
+      "enClean": "The same dataset of pulse rates from Example 3.1 is:",
+      "viClean": "Tập dữ liệu về nhịp mạch tương tự như trong Ví dụ 3.1 là:"
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59",
+      "vi": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59",
+      "enClean": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59",
+      "viClean": "68, 92, 76, 51, 65, 83, 94, 72, 88, 59"
+    },
+    {
+      "id": "para-00039",
+      "type": "paragraph",
+      "en": "Calculate the median pulse rate for this sample.",
+      "vi": "Hãy tính trung vị nhịp mạch của mẫu này.",
+      "enClean": "Calculate the median pulse rate for this sample.",
+      "viClean": "Hãy tính trung vị nhịp mạch của mẫu này."
+    },
+    {
+      "id": "sol-00004",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00041\">Trước tiên, sắp xếp 10 giá trị dữ liệu từ nhỏ nhất đến lớn nhất. Chia tổng này cho số lượng giá trị dữ liệu là 10. Kết quả là:</p> <p id=\"para-00024\">51, 59, 65, 68, 72, 76, 83, 88, 92, 94</p> <p id=\"para-00065\">Vì số lượng giá trị dữ liệu là chẵn, hãy cộng hai giá trị ở giữa lại với nhau rồi chia cho 2.<span data-type=\"newline\"><br></span> Hai giá trị ở giữa là 72 và 76.</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00008\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mtext>Trung vị</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mtext>Trung vị</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div>",
+      "bodyHtmlEn": "<p id=\"para-00041\">First, order the 10 data values from smallest to largest. Divide this sum by the number of data values, which is 10. The result is:</p> <p id=\"para-00024\">51, 59, 65, 68, 72, 76, 83, 88, 92, 94</p> <p id=\"para-00065\">Since there is an even number of data values, add the two middle values together and divide by 2.<span data-type=\"newline\"><br></span> The two middle values are 72 and 76.</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00008\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mtext>Median</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mtext>Median</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00041\">Trước tiên, sắp xếp 10 giá trị dữ liệu từ nhỏ nhất đến lớn nhất. Chia tổng này cho số lượng giá trị dữ liệu là 10. Kết quả là:</p> <p id=\"para-00024\">51, 59, 65, 68, 72, 76, 83, 88, 92, 94</p> <p id=\"para-00065\">Vì số lượng giá trị dữ liệu là chẵn, hãy cộng hai giá trị ở giữa lại với nhau rồi chia cho 2.<span data-type=\"newline\"><br></span> Hai giá trị ở giữa là 72 và 76.</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00008\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mtext>Median</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mtext>Median</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div></div><div class=\"col-en\"><p>First, order the 10 data values from smallest to largest. Divide this sum by the number of data values, which is 10. The result is:</p> <p>51, 59, 65, 68, 72, 76, 83, 88, 92, 94</p> <p>Since there is an even number of data values, add the two middle values together and divide by 2.<span data-type=\"newline\"><br></span> The two middle values are 72 and 76.</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mtext>Median</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mtext>Median</mtext>\n        <mspace width=\"0.2em\"></mspace>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>72</mn>\n            <mo>+</mo>\n            <mn>76</mn>\n          </mrow>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mfrac>\n          <mn>148</mn>\n          <mn>2</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>74</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "para-00042",
+      "type": "paragraph",
+      "en": "You can also quickly find the sample median of a dataset as follows.",
+      "vi": "Bạn cũng có thể nhanh chóng tìm trung vị mẫu của một tập dữ liệu như sau.",
+      "enClean": "You can also quickly find the sample median of a dataset as follows.",
+      "viClean": "Bạn cũng có thể nhanh chóng tìm trung vị mẫu của một tập dữ liệu như sau."
+    },
+    {
+      "id": "para-00043",
+      "type": "paragraph",
+      "en": "Let <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> represent the number of data values in the sample.",
+      "vi": "Gọi <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số lượng giá trị dữ liệu trong mẫu.",
+      "enClean": "Let nn represent the number of data values in the sample.",
+      "viClean": "Gọi nn là số lượng giá trị dữ liệu trong mẫu."
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">Nếu <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số lẻ, trung vị là giá trị dữ liệu ở vị trí <math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>.</li> <li class=\"vn\">Nếu <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số chẵn, trung vị là trung bình cộng của các quan sát ở vị trí <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac></annotation-xml></semantics></math> và vị trí <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">If <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is odd, then the median is the data value in position <math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>.</li> <li class=\"eng\">If <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is even, the median is the mean of the observations in position <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac></annotation-xml></semantics></math> and position <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">If <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is odd, then the median is the data value in position <math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>.</li><li class=\"vn sub-vi\">Nếu <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số lẻ, trung vị là giá trị dữ liệu ở vị trí <math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>.</li> <li class=\"eng sub-en\">If <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is even, the median is the mean of the observations in position <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac></annotation-xml></semantics></math> and position <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>.</li><li class=\"vn sub-vi\">Nếu <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số chẵn, trung vị là trung bình cộng của các quan sát ở vị trí <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac></annotation-xml></semantics></math> và vị trí <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>.</li> </ul>",
+      "items": [
+        {
+          "en": "If nn is odd, then the median is the data value in position n+12n+12.",
+          "vi": "Nếu nn là số lẻ, trung vị là giá trị dữ liệu ở vị trí n+12n+12."
+        },
+        {
+          "en": "If nn is even, the median is the mean of the observations in position n2n2 and position n2+1n2+1.",
+          "vi": "Nếu nn là số chẵn, trung vị là trung bình cộng của các quan sát ở vị trí n2n2 và vị trí n2+1n2+1."
+        }
+      ]
+    },
+    {
+      "id": "para-00044",
+      "type": "paragraph",
+      "en": "For example, let’s say a dataset has 25 data values. Since <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is odd, to identify the position of the median, calculate <math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>, which is <math display=\"inline\"><semantics><mrow><mfrac><mrow><mn>25</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mn>25</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>, or 13. This indicates that the median is located in the 13th data position.",
+      "vi": "Ví dụ, giả sử một tập dữ liệu có 25 giá trị dữ liệu. Vì <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số lẻ, để xác định vị trí của trung vị, hãy tính <math display=\"inline\"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>, bằng <math display=\"inline\"><semantics><mrow><mfrac><mrow><mn>25</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mrow><mn>25</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></annotation-xml></semantics></math>, tức là 13. Điều này cho biết trung vị nằm ở vị trí dữ liệu thứ 13.",
+      "enClean": "For example, let’s say a dataset has 25 data values. Since nn is odd, to identify the position of the median, calculate n+12n+12, which is 25+1225+12, or 13. This indicates that the median is located in the 13th data position.",
+      "viClean": "Ví dụ, giả sử một tập dữ liệu có 25 giá trị dữ liệu. Vì nn là số lẻ, để xác định vị trí của trung vị, hãy tính n+12n+12, bằng 25+1225+12, tức là 13. Điều này cho biết trung vị nằm ở vị trí dữ liệu thứ 13."
+    },
+    {
+      "id": "para-00045",
+      "type": "paragraph",
+      "en": "As another example, let’s say a dataset has 100 data values. Since <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> is even, to identify the position of the median, calculate <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac></annotation-xml></semantics></math>, which is <math display=\"inline\"><semantics><mrow><mfrac><mn>100</mn><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mn>100</mn><mn>2</mn></mfrac></annotation-xml></semantics></math>, which is 50, and also calculate <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>, which is <math display=\"inline\"><semantics><mrow><mn>50</mn><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>50</mn><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>, which is 51. This indicates that the median is calculated as the mean of the 50th and 51st data values.",
+      "vi": "Một ví dụ khác, giả sử một tập dữ liệu có 100 giá trị dữ liệu. Vì <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> là số chẵn, để xác định vị trí của trung vị, hãy tính <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac></annotation-xml></semantics></math>, bằng <math display=\"inline\"><semantics><mrow><mfrac><mn>100</mn><mn>2</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mn>100</mn><mn>2</mn></mfrac></annotation-xml></semantics></math>, tức là 50; đồng thời tính <math display=\"inline\"><semantics><mrow><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>, bằng <math display=\"inline\"><semantics><mrow><mn>50</mn><mo>+</mo><mn>1</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>50</mn><mo>+</mo><mn>1</mn></annotation-xml></semantics></math>, tức là 51. Điều này cho biết trung vị được tính bằng trung bình cộng của giá trị dữ liệu thứ 50 và thứ 51.",
+      "enClean": "As another example, let’s say a dataset has 100 data values. Since nn is even, to identify the position of the median, calculate n2n2, which is 10021002, which is 50, and also calculate n2+1n2+1, which is 50+150+1, which is 51. This indicates that the median is calculated as the mean of the 50th and 51st data values.",
+      "viClean": "Một ví dụ khác, giả sử một tập dữ liệu có 100 giá trị dữ liệu. Vì nn là số chẵn, để xác định vị trí của trung vị, hãy tính n2n2, bằng 10021002, tức là 50; đồng thời tính n2+1n2+1, bằng 50+150+1, tức là 51. Điều này cho biết trung vị được tính bằng trung bình cộng của giá trị dữ liệu thứ 50 và thứ 51."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Mode",
+      "vi": "Mốt",
+      "enClean": "Mode",
+      "viClean": "Mốt"
+    },
+    {
+      "id": "para-00046",
+      "type": "paragraph",
+      "en": "Another measure of center is the <span data-type=\"term\" id=\"term-00016\" group-by=\"m\">mode</span>. The mode is the data value that occurs with the greatest frequency. If there are no repeating data values in a dataset, then there is no mode. If two data values occur with same greatest frequency, then there are two modes, and we say the data is <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"b\">bimodal</span>. For example, assume that the weekly closing stock price for a technology stock, in dollars, is recorded for 20 consecutive weeks as follows:",
+      "vi": "Một thước đo xu hướng trung tâm khác là <span data-type=\"term\" id=\"term-00016\" group-by=\"m\">mốt</span>. Mốt là giá trị dữ liệu xuất hiện với tần số cao nhất. Nếu một tập dữ liệu không có giá trị nào lặp lại thì tập dữ liệu đó không có mốt. Nếu hai giá trị dữ liệu cùng xuất hiện với tần số cao nhất thì có hai mốt; khi đó, ta nói dữ liệu là <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"b\">hai mốt</span>. Ví dụ, giả sử giá đóng cửa hằng tuần của một cổ phiếu công nghệ, tính bằng đô la, được ghi nhận trong 20 tuần liên tiếp như sau:",
+      "enClean": "Another measure of center is the mode. The mode is the data value that occurs with the greatest frequency. If there are no repeating data values in a dataset, then there is no mode. If two data values occur with same greatest frequency, then there are two modes, and we say the data is bimodal. For example, assume that the weekly closing stock price for a technology stock, in dollars, is recorded for 20 consecutive weeks as follows:",
+      "viClean": "Một thước đo xu hướng trung tâm khác là mốt. Mốt là giá trị dữ liệu xuất hiện với tần số cao nhất. Nếu một tập dữ liệu không có giá trị nào lặp lại thì tập dữ liệu đó không có mốt. Nếu hai giá trị dữ liệu cùng xuất hiện với tần số cao nhất thì có hai mốt; khi đó, ta nói dữ liệu là hai mốt. Ví dụ, giả sử giá đóng cửa hằng tuần của một cổ phiếu công nghệ, tính bằng đô la, được ghi nhận trong 20 tuần liên tiếp như sau:"
+    },
+    {
+      "id": "para-00047",
+      "type": "paragraph",
+      "en": "50, 53, 59, 59, 63, 63, 72, 72, 72, 72, 72, 76, 78, 81, 83, 84, 84, 84, 90, 93",
+      "vi": "50, 53, 59, 59, 63, 63, 72, 72, 72, 72, 72, 76, 78, 81, 83, 84, 84, 84, 90, 93",
+      "enClean": "50, 53, 59, 59, 63, 63, 72, 72, 72, 72, 72, 76, 78, 81, 83, 84, 84, 84, 90, 93",
+      "viClean": "50, 53, 59, 59, 63, 63, 72, 72, 72, 72, 72, 76, 78, 81, 83, 84, 84, 84, 90, 93"
+    },
+    {
+      "id": "para-00048",
+      "type": "paragraph",
+      "en": "To find the mode, determine the most frequent score, which is 72, which occurs five times. Thus, the mode of this dataset is 72.",
+      "vi": "Để tìm mốt, hãy xác định giá trị xuất hiện thường xuyên nhất, đó là 72 và xuất hiện năm lần. Vì vậy, mốt của tập dữ liệu này là 72.",
+      "enClean": "To find the mode, determine the most frequent score, which is 72, which occurs five times. Thus, the mode of this dataset is 72.",
+      "viClean": "Để tìm mốt, hãy xác định giá trị xuất hiện thường xuyên nhất, đó là 72 và xuất hiện năm lần. Vì vậy, mốt của tập dữ liệu này là 72."
+    },
+    {
+      "id": "para-00049",
+      "type": "paragraph",
+      "en": "The mode can also be applied to non-numeric (<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"q\">qualitative</span>) data, whereas the mean and the median can only be applied for numeric (<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"q\">quantitative</span>) data. For example, a restaurant manager might want to determine the mode for responses to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"c\">customer surveys</span> on the quality of the service of a restaurant, as shown in <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 3.1\">Table 3.1</a>.",
+      "vi": "Mốt cũng có thể áp dụng cho dữ liệu phi số (<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"q\">định tính</span>), trong khi trung bình cộng và trung vị chỉ có thể áp dụng cho dữ liệu số (<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"q\">định lượng</span>). Ví dụ, người quản lý nhà hàng có thể muốn xác định mốt trong các câu trả lời cho <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"c\">khảo sát khách hàng</span> về chất lượng dịch vụ của nhà hàng, như minh họa trong <a href=\"#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 3.1\">Bảng 3.1</a>.",
+      "enClean": "The mode can also be applied to non-numeric (qualitative) data, whereas the mean and the median can only be applied for numeric (quantitative) data. For example, a restaurant manager might want to determine the mode for responses to customer surveys on the quality of the service of a restaurant, as shown in Table 3.1.",
+      "viClean": "Mốt cũng có thể áp dụng cho dữ liệu phi số (định tính), trong khi trung bình cộng và trung vị chỉ có thể áp dụng cho dữ liệu số (định lượng). Ví dụ, người quản lý nhà hàng có thể muốn xác định mốt trong các câu trả lời cho khảo sát khách hàng về chất lượng dịch vụ của nhà hàng, như minh họa trong Bảng 3.1."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "3.1",
+      "numberVi": "Bảng 3.1",
+      "numberEn": "Table 3.1",
+      "titleVi": "",
+      "titleEn": "",
+      "captionVi": "Kết quả khảo sát khách hàng về mức đánh giá dịch vụ khách hàng",
+      "captionEn": "Customer Survey Results for Customer Survey Rating",
+      "tableHtmlVi": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Đánh giá<span data-type=\"newline\"><br></span>dịch vụ khách hàng</strong></th> <th class=\"vn\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Số lượng<span data-type=\"newline\"><br></span>người trả lời</strong></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Xuất sắc</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">267</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Rất tốt</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">410</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Tốt</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">392</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Trung bình</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">107</td> </tr> <tr> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">Kém</td> <td class=\"vn\" data-valign=\"top\" data-align=\"center\">18</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Customer Service<span data-type=\"newline\"><br></span>Rating</strong></th> <th class=\"eng\" data-valign=\"top\" data-align=\"center\" scope=\"col\"><strong>Number of<span data-type=\"newline\"><br></span>Respondents</strong></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Excellent</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">267</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Very Good</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">410</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Good</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">392</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Fair</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">107</td> </tr> <tr> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">Poor</td> <td class=\"eng\" data-valign=\"top\" data-align=\"center\">18</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table class=\"vertically-tight styled-reader-table\" data-id=\"table-00002\" data-columns=\"2\" data-ratio=\"1,1\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead> <tr> <th><div class=\"th-vi\"><strong>Đánh giá<span data-type=\"newline\"><br></span>dịch vụ khách hàng</strong></div><div class=\"th-en\"><strong>Customer Service<span data-type=\"newline\"><br></span>Rating</strong></div></th> <th><div class=\"th-vi\"><strong>Số lượng<span data-type=\"newline\"><br></span>người trả lời</strong></div><div class=\"th-en\"><strong>Number of<span data-type=\"newline\"><br></span>Respondents</strong></div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">Xuất sắc</div><div class=\"cell-en\">Excellent</div></td> <td><div class=\"cell-vi\">267</div><div class=\"cell-en\">267</div></td> </tr> <tr> <td><div class=\"cell-vi\">Rất tốt</div><div class=\"cell-en\">Very Good</div></td> <td><div class=\"cell-vi\">410</div><div class=\"cell-en\">410</div></td> </tr> <tr> <td><div class=\"cell-vi\">Tốt</div><div class=\"cell-en\">Good</div></td> <td><div class=\"cell-vi\">392</div><div class=\"cell-en\">392</div></td> </tr> <tr> <td><div class=\"cell-vi\">Trung bình</div><div class=\"cell-en\">Fair</div></td> <td><div class=\"cell-vi\">107</div><div class=\"cell-en\">107</div></td> </tr> <tr> <td><div class=\"cell-vi\">Kém</div><div class=\"cell-en\">Poor</div></td> <td><div class=\"cell-vi\">18</div><div class=\"cell-en\">18</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Customer ServiceRating",
+          "vi": "Đánh giádịch vụ khách hàng",
+          "enHtml": "<strong>Customer Service<span data-type=\"newline\"><br></span>Rating</strong>",
+          "viHtml": "<strong>Đánh giá<span data-type=\"newline\"><br></span>dịch vụ khách hàng</strong>"
+        },
+        {
+          "en": "Number ofRespondents",
+          "vi": "Số lượngngười trả lời",
+          "enHtml": "<strong>Number of<span data-type=\"newline\"><br></span>Respondents</strong>",
+          "viHtml": "<strong>Số lượng<span data-type=\"newline\"><br></span>người trả lời</strong>"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Excellent",
+            "vi": "Xuất sắc",
+            "enHtml": "Excellent",
+            "viHtml": "Xuất sắc"
+          },
+          {
+            "en": "267",
+            "vi": "267",
+            "enHtml": "267",
+            "viHtml": "267"
+          }
+        ],
+        [
+          {
+            "en": "Very Good",
+            "vi": "Rất tốt",
+            "enHtml": "Very Good",
+            "viHtml": "Rất tốt"
+          },
+          {
+            "en": "410",
+            "vi": "410",
+            "enHtml": "410",
+            "viHtml": "410"
+          }
+        ],
+        [
+          {
+            "en": "Good",
+            "vi": "Tốt",
+            "enHtml": "Good",
+            "viHtml": "Tốt"
+          },
+          {
+            "en": "392",
+            "vi": "392",
+            "enHtml": "392",
+            "viHtml": "392"
+          }
+        ],
+        [
+          {
+            "en": "Fair",
+            "vi": "Trung bình",
+            "enHtml": "Fair",
+            "viHtml": "Trung bình"
+          },
+          {
+            "en": "107",
+            "vi": "107",
+            "enHtml": "107",
+            "viHtml": "107"
+          }
+        ],
+        [
+          {
+            "en": "Poor",
+            "vi": "Kém",
+            "enHtml": "Poor",
+            "viHtml": "Kém"
+          },
+          {
+            "en": "18",
+            "vi": "18",
+            "enHtml": "18",
+            "viHtml": "18"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00050",
+      "type": "paragraph",
+      "en": "Based on the survey responses, the mode is the Customer Service Rating of “Very Good,” since this is the data value with the greatest frequency.",
+      "vi": "Dựa trên các câu trả lời khảo sát, mốt là mức đánh giá dịch vụ khách hàng “Rất tốt”, vì đây là giá trị dữ liệu có tần số lớn nhất.",
+      "enClean": "Based on the survey responses, the mode is the Customer Service Rating of “Very Good,” since this is the data value with the greatest frequency.",
+      "viClean": "Dựa trên các câu trả lời khảo sát, mốt là mức đánh giá dịch vụ khách hàng “Rất tốt”, vì đây là giá trị dữ liệu có tần số lớn nhất."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Influence of Outliers on Measures of Center",
+      "vi": "Ảnh hưởng của giá trị ngoại lai đến các thước đo xu hướng trung tâm",
+      "enClean": "Influence of Outliers on Measures of Center",
+      "viClean": "Ảnh hưởng của giá trị ngoại lai đến các thước đo xu hướng trung tâm"
+    },
+    {
+      "id": "para-00051",
+      "type": "paragraph",
+      "en": "As mentioned earlier, when outliers are present in a dataset, the mean may not represent the center of the dataset, and the median will provide a better measure of center. The reason is that the median focuses on the middle value of the ordered dataset. Thus, any outliers at the lower end of the dataset or any outliers at the upper end of the dataset will not affect the median. Note: A formal method for identifying outliers is presented in <a href=\"/books/principles-data-science/3-3-measures-of-position\" aria-label=\"Go to Measures of Position\" data-page-slug=\"3-3-measures-of-position\" data-page-uuid=\"5913a702-d3e4-4e7b-a49e-8b06e3872b1c\" data-page-fragment=\"\">Measures of Position</a> when measures of position are discussed. The following example illustrates the point that the median is a better measure of central tendency when potential outliers are present.",
+      "vi": "Như đã đề cập trước đó, khi có giá trị ngoại lai trong tập dữ liệu, giá trị trung bình có thể không đại diện cho trung tâm của tập dữ liệu, trong khi trung vị sẽ là thước đo trung tâm tốt hơn. Lý do là trung vị tập trung vào giá trị ở giữa của tập dữ liệu đã được sắp xếp. Vì vậy, các giá trị ngoại lai ở đầu thấp hoặc đầu cao của tập dữ liệu sẽ không ảnh hưởng đến trung vị. Lưu ý: Một phương pháp chính thức để xác định giá trị ngoại lai được trình bày trong <a href=\"/books/principles-data-science/3-3-measures-of-position\" aria-label=\"Go to Measures of Position\" data-page-slug=\"3-3-measures-of-position\" data-page-uuid=\"5913a702-d3e4-4e7b-a49e-8b06e3872b1c\" data-page-fragment=\"\">Các thước đo vị trí</a>, khi thảo luận về các thước đo vị trí. Ví dụ sau minh họa rằng trung vị là thước đo xu hướng trung tâm tốt hơn khi có các giá trị ngoại lai tiềm tàng.",
+      "enClean": "As mentioned earlier, when outliers are present in a dataset, the mean may not represent the center of the dataset, and the median will provide a better measure of center. The reason is that the median focuses on the middle value of the ordered dataset. Thus, any outliers at the lower end of the dataset or any outliers at the upper end of the dataset will not affect the median. Note: A formal method for identifying outliers is presented in Measures of Position when measures of position are discussed. The following example illustrates the point that the median is a better measure of central tendency when potential outliers are present.",
+      "viClean": "Như đã đề cập trước đó, khi có giá trị ngoại lai trong tập dữ liệu, giá trị trung bình có thể không đại diện cho trung tâm của tập dữ liệu, trong khi trung vị sẽ là thước đo trung tâm tốt hơn. Lý do là trung vị tập trung vào giá trị ở giữa của tập dữ liệu đã được sắp xếp. Vì vậy, các giá trị ngoại lai ở đầu thấp hoặc đầu cao của tập dữ liệu sẽ không ảnh hưởng đến trung vị. Lưu ý: Một phương pháp chính thức để xác định giá trị ngoại lai được trình bày trong Các thước đo vị trí, khi thảo luận về các thước đo vị trí. Ví dụ sau minh họa rằng trung vị là thước đo xu hướng trung tâm tốt hơn khi có các giá trị ngoại lai tiềm tàng."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "<span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">3.5</span>\n  <span class=\"os-divider\"> </span>",
+      "vi": "<span class=\"os-title-label\">Ví dụ </span>\n  <span class=\"os-number\">3.5</span>\n  <span class=\"os-divider\"> </span>",
+      "enClean": "Example 3.5",
+      "viClean": "Ví dụ 3.5"
+    },
+    {
+      "id": "prob-00005",
+      "type": "paragraph",
+      "en": "Suppose that in a small company of 40 employees, one person earns a salary of $3 million per year, and the other 39 individuals each earn $40,000. Which is the better measure of center: the mean or the median?",
+      "vi": "Giả sử trong một công ty nhỏ có 40 nhân viên, một người nhận mức lương 3 triệu đô la mỗi năm, còn 39 người kia mỗi người nhận 40.000 đô la. Thước đo trung tâm nào phù hợp hơn: giá trị trung bình hay trung vị?",
+      "enClean": "Suppose that in a small company of 40 employees, one person earns a salary of $3 million per year, and the other 39 individuals each earn $40,000. Which is the better measure of center: the mean or the median?",
+      "viClean": "Giả sử trong một công ty nhỏ có 40 nhân viên, một người nhận mức lương 3 triệu đô la mỗi năm, còn 39 người kia mỗi người nhận 40.000 đô la. Thước đo trung tâm nào phù hợp hơn: giá trị trung bình hay trung vị?"
+    },
+    {
+      "id": "sol-00005",
+      "type": "callout",
+      "titleVi": "Lời giải",
+      "titleEn": "Solution",
+      "subtitleVi": "",
+      "subtitleEn": "",
+      "bodyHtmlVi": "<p id=\"para-00055\">Giá trị trung bình, tính bằng đô la, được tính theo công thức toán học như sau:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00009\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3.000.000</mn>\n            <mo>+</mo>\n            <mn>39(40.000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114.000</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3.000.000</mn>\n            <mo>+</mo>\n            <mn>39(40.000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114.000</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div> <p id=\"para-00056\">Tuy nhiên, trung vị là 40.000 đô la vì đây là giá trị dữ liệu nằm ở giữa trong tập dữ liệu đã được sắp xếp. Có 39 người kiếm được 40.000 đô la và một người kiếm được 3.000.000 đô la.</p> <p id=\"para-00057\">Lưu ý rằng giá trị trung bình không đại diện cho giá trị điển hình trong tập dữ liệu, vì 114.000 đô la không phản ánh mức lương trung bình của phần lớn nhân viên (những người kiếm được 40.000 đô la). Trong trường hợp này, trung vị là thước đo “trung bình” tốt hơn nhiều so với giá trị trung bình, bởi 39 giá trị là 40.000 đô la và một giá trị là 3.000.000 đô la. Giá trị dữ liệu 3.000.000 đô la là một giá trị ngoại lai. Kết quả trung vị 40.000 đô la cho chúng ta hình dung chính xác hơn về vị trí trung tâm của tập dữ liệu.</p>",
+      "bodyHtmlEn": "<p id=\"para-00055\">The mean, in dollars, would be arrived at mathematically as follows:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00009\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3,000,000</mn>\n            <mo>+</mo>\n            <mn>39(40,000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114,000</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3,000,000</mn>\n            <mo>+</mo>\n            <mn>39(40,000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114,000</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div> <p id=\"para-00056\">However, the median would be $40,000 since this is the middle data value in the ordered dataset. There are 39 people who earn $40,000 and one person who earns $3,000,000.</p> <p id=\"para-00057\">Notice that the mean is not representative of the typical value in the dataset since $114,000 is not reflective of the average salary for most employees (who are earning $40,000). The median is a much better measure of the “average” than the mean in this case because 39 of the values are $40,000 and one is $3,000,000. The data value of $3,000,000 is an outlier. The median result of $40,000 gives us a better sense of the center of the dataset.</p>",
+      "bodyHtmlBilingual": "<div class=\"bilingual-row\"><div class=\"col-vn\"><p id=\"para-00055\">Giá trị trung bình, tính bằng đô la, được tính theo công thức toán học như sau:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" id=\"eq-00009\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3,000,000</mn>\n            <mo>+</mo>\n            <mn>39(40,000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114,000</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3,000,000</mn>\n            <mo>+</mo>\n            <mn>39(40,000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114,000</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div> <p id=\"para-00056\">Tuy nhiên, trung vị là 40.000 đô la vì đây là giá trị dữ liệu nằm ở giữa trong tập dữ liệu đã được sắp xếp. Có 39 người kiếm được 40.000 đô la và một người kiếm được 3.000.000 đô la.</p> <p id=\"para-00057\">Lưu ý rằng giá trị trung bình không đại diện cho giá trị điển hình trong tập dữ liệu, vì 114.000 đô la không phản ánh mức lương trung bình của phần lớn nhân viên (những người kiếm được 40.000 đô la). Trong trường hợp này, trung vị là thước đo “trung bình” tốt hơn nhiều so với giá trị trung bình, bởi 39 giá trị là 40.000 đô la và một giá trị là 3.000.000 đô la. Giá trị dữ liệu 3.000.000 đô la là một giá trị ngoại lai. Kết quả trung vị 40.000 đô la cho chúng ta hình dung chính xác hơn về vị trí trung tâm của tập dữ liệu.</p></div><div class=\"col-en\"><p>The mean, in dollars, would be arrived at mathematically as follows:</p> <div data-type=\"equation\" class=\"unnumbered display-equation\" style=\"overflow-x:auto;text-align:center;margin:0.65em 0;\"> <math display=\"block\">\n    <semantics>\n      <mrow>\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3,000,000</mn>\n            <mo>+</mo>\n            <mn>39(40,000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114,000</mn>\n      </mrow>\n      <annotation-xml encoding=\"MathML-Content\">\n        <mover>\n          <mi>x</mi>\n          <mo>–</mo>\n        </mover>\n        <mo>=</mo>\n        <mfrac>\n          <mrow>\n            <mn>3,000,000</mn>\n            <mo>+</mo>\n            <mn>39(40,000</mn>\n            <mo>)</mo>\n          </mrow>\n          <mn>40</mn>\n        </mfrac>\n        <mo>=</mo>\n        <mn>114,000</mn>\n      </annotation-xml>\n    </semantics>\n  </math> </div> <p>However, the median would be $40,000 since this is the middle data value in the ordered dataset. There are 39 people who earn $40,000 and one person who earns $3,000,000.</p> <p>Notice that the mean is not representative of the typical value in the dataset since $114,000 is not reflective of the average salary for most employees (who are earning $40,000). The median is a much better measure of the “average” than the mean in this case because 39 of the values are $40,000 and one is $3,000,000. The data value of $3,000,000 is an outlier. The median result of $40,000 gives us a better sense of the center of the dataset.</p></div></div>",
+      "paragraphs": []
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Using Python for Measures of Center",
+      "vi": "Sử dụng Python để tính các thước đo xu hướng trung tâm",
+      "enClean": "Using Python for Measures of Center",
+      "viClean": "Sử dụng Python để tính các thước đo xu hướng trung tâm"
+    },
+    {
+      "id": "para-00058",
+      "type": "paragraph",
+      "en": "We learned in <a href=\"/books/principles-data-science/1-introduction\" aria-label=\"Go to What Are Data and Data Science?\" data-page-slug=\"1-introduction\" data-page-uuid=\"1d14136b-0193-4791-bdb7-2207a401c053\" data-page-fragment=\"\">What Are Data and Data Science?</a> how the <code data-type=\"code\"><span class=\"green-code\">DataFrame.describe</span>()</code> method is used to summarize data. Recall that the method <code data-type=\"code\"><span class=\"green-code\">describe</span>()</code> is defined for a DataFrame type object so should be called upon a DataFrame type variable (e.g. given a DataFrame <code data-type=\"code\"><span class=\"green-code\">d</span></code>, use <code data-type=\"code\"><span class=\"green-code\">d.describe</span>()</code>).",
+      "vi": "Trong <a href=\"/books/principles-data-science/1-introduction\" aria-label=\"Go to What Are Data and Data Science?\" data-page-slug=\"1-introduction\" data-page-uuid=\"1d14136b-0193-4791-bdb7-2207a401c053\" data-page-fragment=\"\">Dữ liệu và khoa học dữ liệu là gì?</a>, chúng ta đã tìm hiểu cách sử dụng phương thức <code data-type=\"code\"><span class=\"green-code\">DataFrame.describe</span>()</code> để tóm tắt dữ liệu. Hãy nhớ rằng phương thức <code data-type=\"code\"><span class=\"green-code\">describe</span>()</code> được định nghĩa cho đối tượng thuộc kiểu DataFrame, vì vậy cần gọi phương thức này trên một biến kiểu DataFrame (ví dụ: với một DataFrame <code data-type=\"code\"><span class=\"green-code\">d</span></code>, hãy dùng <code data-type=\"code\"><span class=\"green-code\">d.describe</span>()</code>).",
+      "enClean": "We learned in What Are Data and Data Science? how the DataFrame.describe() method is used to summarize data. Recall that the method describe() is defined for a DataFrame type object so should be called upon a DataFrame type variable (e.g. given a DataFrame d, use d.describe()).",
+      "viClean": "Trong Dữ liệu và khoa học dữ liệu là gì?, chúng ta đã tìm hiểu cách sử dụng phương thức DataFrame.describe() để tóm tắt dữ liệu. Hãy nhớ rằng phương thức describe() được định nghĩa cho đối tượng thuộc kiểu DataFrame, vì vậy cần gọi phương thức này trên một biến kiểu DataFrame (ví dụ: với một DataFrame d, hãy dùng d.describe())."
+    },
+    {
+      "id": "para-00059",
+      "type": "paragraph",
+      "en": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.2\">Figure 3.2</a> shows the output of <code data-type=\"code\"><span class=\"green-code\">DataFrame.describe</span>()</code> on the “Movie Profit” dataset we used in <a href=\"/books/principles-data-science/1-introduction\" aria-label=\"Go to What Are Data and Data Science?\" data-page-slug=\"1-introduction\" data-page-uuid=\"1d14136b-0193-4791-bdb7-2207a401c053\" data-page-fragment=\"\">What Are Data and Data Science?</a>, <a href=\"/books/principles-data-science/1-3-data-and-datasets\" aria-label=\"Go to movie_profit.csv\" data-page-slug=\"1-3-data-and-datasets\" data-page-uuid=\"ecd3adff-c5ac-4b89-9368-15f7583b6b17\" data-page-fragment=\"\">movie_profit.csv</a>. The mean and 50% quartile show the average and median of each column. For example, the average worldwide gross earnings are $410.14 million, and the median earnings are $309.35 million. Note that average and/or median of some columns are not as meaningful as the others. The first column—Unnamed: 0—was simply used as an identifier of each item in the dataset, so the average and mean of this column is not quite useful. <code data-type=\"code\"><span class=\"green-code\">DataFrame.describe</span>()</code> still computes the values because it can (and it does <em data-effect=\"italics\">not</em> care which column is meaningful to do so or not).",
+      "vi": "<a href=\"#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.2\">Hình 3.2</a> cho thấy kết quả của <code data-type=\"code\"><span class=\"green-code\">DataFrame.describe</span>()</code> trên tập dữ liệu “Lợi nhuận phim” mà chúng ta đã sử dụng trong <a href=\"/books/principles-data-science/1-introduction\" aria-label=\"Go to What Are Data and Data Science?\" data-page-slug=\"1-introduction\" data-page-uuid=\"1d14136b-0193-4791-bdb7-2207a401c053\" data-page-fragment=\"\">Dữ liệu và khoa học dữ liệu là gì?</a>, <a href=\"/books/principles-data-science/1-3-data-and-datasets\" aria-label=\"Go to movie_profit.csv\" data-page-slug=\"1-3-data-and-datasets\" data-page-uuid=\"ecd3adff-c5ac-4b89-9368-15f7583b6b17\" data-page-fragment=\"\">movie_profit.csv</a>. Giá trị trung bình và tứ phân vị 50% lần lượt cho biết số trung bình và trung vị của từng cột. Ví dụ, doanh thu phòng vé toàn cầu trung bình là 410,14 triệu đô la, còn trung vị là 309,35 triệu đô la. Lưu ý rằng giá trị trung bình và/hoặc trung vị của một số cột không có nhiều ý nghĩa như các cột khác. Cột đầu tiên (Unnamed: 0) chỉ được dùng làm mã định danh cho từng mục dữ liệu trong tập dữ liệu, nên giá trị trung bình của cột này không hữu ích lắm. <code data-type=\"code\"><span class=\"green-code\">DataFrame.describe</span>()</code> vẫn tính các giá trị này vì phương thức có thể thực hiện phép tính (và không quan tâm cột nào có ý nghĩa hay không).",
+      "enClean": "Figure 3.2 shows the output of DataFrame.describe() on the “Movie Profit” dataset we used in What Are Data and Data Science?, movie_profit.csv. The mean and 50% quartile show the average and median of each column. For example, the average worldwide gross earnings are $410.14 million, and the median earnings are $309.35 million. Note that average and/or median of some columns are not as meaningful as the others. The first column—Unnamed: 0—was simply used as an identifier of each item in the dataset, so the average and mean of this column is not quite useful. DataFrame.describe() still computes the values because it can (and it does not care which column is meaningful to do so or not).",
+      "viClean": "Hình 3.2 cho thấy kết quả của DataFrame.describe() trên tập dữ liệu “Lợi nhuận phim” mà chúng ta đã sử dụng trong Dữ liệu và khoa học dữ liệu là gì?, movie_profit.csv. Giá trị trung bình và tứ phân vị 50% lần lượt cho biết số trung bình và trung vị của từng cột. Ví dụ, doanh thu phòng vé toàn cầu trung bình là 410,14 triệu đô la, còn trung vị là 309,35 triệu đô la. Lưu ý rằng giá trị trung bình và/hoặc trung vị của một số cột không có nhiều ý nghĩa như các cột khác. Cột đầu tiên (Unnamed: 0) chỉ được dùng làm mã định danh cho từng mục dữ liệu trong tập dữ liệu, nên giá trị trung bình của cột này không hữu ích lắm. DataFrame.describe() vẫn tính các giá trị này vì phương thức có thể thực hiện phép tính (và không quan tâm cột nào có ý nghĩa hay không)."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-data-science/1be0c019a6f85411803ab8b40115f017b3a713ea.vi.webp",
+      "number": "3.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Kết quả của DataFrame.describe() trên tập dữ liệu lợi nhuận phim",
+      "captionEn": "The Output of DataFrame.describe() with the Movie Profit Dataset"
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Tìm hiểu thêm",
+      "titleEn": "Exploring Further",
+      "subtitleVi": "Làm việc với Python",
+      "subtitleEn": "Working with Python",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <p class=\"vn\" id=\"para-00060\">Truy cập <a href=\"https://openstax.org/r/python\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Python website\">trang web Python</a> để biết thêm chi tiết về cách sử dụng, cài đặt và làm việc với Python. Xem thêm tài liệu hướng dẫn này để biết thông tin cụ thể hơn về <a href=\"https://openstax.org/r/docspython\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to statistics module\">mô-đun statistics</a>.</p> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <p class=\"eng\" id=\"para-00060\">See the <a href=\"https://openstax.org/r/python\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Python website\">Python website</a> for more details on using, installing, and working with Python. See this additional documentation, for more specific information on the <a href=\"https://openstax.org/r/docspython\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to statistics module\">statistics module</a>.</p> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <p class=\"eng sub-en\" id=\"para-00060\">See the <a href=\"https://openstax.org/r/python\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Python website\">Python website</a> for more details on using, installing, and working with Python. See this additional documentation, for more specific information on the <a href=\"https://openstax.org/r/docspython\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to statistics module\">statistics module</a>.</p><p class=\"vn sub-vi\" id=\"para-00060\">Truy cập <a href=\"https://openstax.org/r/python\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Python website\">trang web Python</a> để biết thêm chi tiết về cách sử dụng, cài đặt và làm việc với Python. Xem thêm tài liệu hướng dẫn này để biết thông tin cụ thể hơn về <a href=\"https://openstax.org/r/docspython\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to statistics module\">mô-đun statistics</a>.</p> </div></section>",
+      "paragraphs": [
+        {
+          "en": "See the <a href=\"https://openstax.org/r/python\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Python website\">Python website</a> for more details on using, installing, and working with Python. See this additional documentation, for more specific information on the <a href=\"https://openstax.org/r/docspython\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to statistics module\">statistics module</a>.",
+          "vi": "Truy cập <a href=\"https://openstax.org/r/python\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Python website\">trang web Python</a> để biết thêm chi tiết về cách sử dụng, cài đặt và làm việc với Python. Xem thêm tài liệu hướng dẫn này để biết thông tin cụ thể hơn về <a href=\"https://openstax.org/r/docspython\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to statistics module\">mô-đun statistics</a>.",
+          "enClean": "See the Python website for more details on using, installing, and working with Python. See this additional documentation, for more specific information on the statistics module.",
+          "viClean": "Truy cập trang web Python để biết thêm chi tiết về cách sử dụng, cài đặt và làm việc với Python. Xem thêm tài liệu hướng dẫn này để biết thông tin cụ thể hơn về mô-đun statistics."
+        }
+      ]
+    }
+  ]
+}

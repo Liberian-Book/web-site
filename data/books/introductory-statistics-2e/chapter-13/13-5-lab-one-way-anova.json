@@ -1,0 +1,157 @@
+{
+  "slug": "13-5-lab-one-way-anova",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-13",
+  "titleVi": "13.5 Thực hành thống kê: Phân tích phương sai một chiều",
+  "totalBlocks": 11,
+  "blocks": [
+    {
+      "id": "page_0ff56944-3847-4360-b113-579259df69f8_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Lab: One-Way ANOVA</span>",
+      "vi": "<span class=\"os-number\">13.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Thực hành thống kê: ANOVA một yếu tố</span>",
+      "enClean": "13.5 Lab: One-Way ANOVA",
+      "viClean": "13.5 Thực hành thống kê: ANOVA một yếu tố"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">One-Way ANOVA </span>",
+      "vi": "<span class=\"os-subtitle-label\">ANOVA một yếu tố </span>",
+      "enClean": "One-Way ANOVA",
+      "viClean": "ANOVA một yếu tố"
+    },
+    {
+      "id": "id11393456",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id11393462",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcome",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcome",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\">Sinh viên sẽ thực hiện kiểm định ANOVA một yếu tố đơn giản liên quan đến ba biến số.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\">The student will conduct a simple one-way ANOVA test involving three variables.</li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\">The student will conduct a simple one-way ANOVA test involving three variables.</li><li class=\"vn sub-vi\">Sinh viên sẽ thực hiện kiểm định ANOVA một yếu tố đơn giản liên quan đến ba biến số.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will conduct a simple one-way ANOVA test involving three variables.",
+          "vi": "Sinh viên sẽ thực hiện kiểm định ANOVA một yếu tố đơn giản liên quan đến ba biến số."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"> <li><span class=\"vn\">Ghi lại giá mỗi pound của tám loại trái cây, tám loại rau củ và tám loại bánh mì tại siêu thị địa phương của bạn.</span><div class=\"os-table\" id=\"table38247y9\"><table data-id=\"table38247y9\" data-summary=\"The blank table has fruits in the first column, vegetables in the second column, and bread in the third column. 24 empty cells\"><thead> <tr> <th scope=\"col\" class=\"vn\">Trái cây</th> <th scope=\"col\" class=\"vn\">Rau củ</th> <th scope=\"col\" class=\"vn\">Bánh mì</th> </tr> </thead><tbody> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container vn\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">13.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li class=\"vn\">Giải thích cách bạn có thể thử thu thập dữ liệu một cách ngẫu nhiên.</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"> <li><span class=\"eng\">Record the price per pound of eight fruits, eight vegetables, and eight breads in your local supermarket. </span><div class=\"os-table\" id=\"table38247y9\"><table data-id=\"table38247y9\" data-summary=\"The blank table has fruits in the first column, vegetables in the second column, and bread in the third column. 24 empty cells\"><thead> <tr> <th scope=\"col\" class=\"eng\">Fruits</th> <th scope=\"col\" class=\"eng\">Vegetables</th> <th scope=\"col\" class=\"eng\">Breads</th> </tr> </thead><tbody> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container eng\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">13.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div> </div> </li> <li class=\"eng\">Explain how you could try to collect the data randomly.</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"> <li><span class=\"eng sub-en\">Record the price per pound of eight fruits, eight vegetables, and eight breads in your local supermarket. </span><span class=\"vn sub-vi\">Ghi lại giá mỗi pound của tám loại trái cây, tám loại rau củ và tám loại bánh mì tại siêu thị địa phương của bạn.</span><div class=\"os-table\" id=\"table38247y9\"><table data-id=\"table38247y9\" data-summary=\"The blank table has fruits in the first column, vegetables in the second column, and bread in the third column. 24 empty cells\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\">Fruits</th><th scope=\"col\" class=\"vn visible\">Trái cây</th> <th scope=\"col\" class=\"eng hidden\">Vegetables</th><th scope=\"col\" class=\"vn visible\">Rau củ</th> <th scope=\"col\" class=\"eng hidden\">Breads</th><th scope=\"col\" class=\"vn visible\">Bánh mì</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">13.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span> </div><div class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">13.12</span> <span class=\"os-divider\"> </span> <span class=\"os-divider\"> </span></div> </div> </li> <li class=\"eng sub-en\">Explain how you could try to collect the data randomly.</li><li class=\"vn sub-vi\">Giải thích cách bạn có thể thử thu thập dữ liệu một cách ngẫu nhiên.</li> </ol>",
+      "items": [
+        {
+          "en": "Record the price per pound of eight fruits, eight vegetables, and eight breads in your local supermarket.",
+          "vi": "Ghi lại giá mỗi pound của tám loại trái cây, tám loại rau củ và tám loại bánh mì tại siêu thị địa phương của bạn."
+        },
+        {
+          "en": "Explain how you could try to collect the data randomly.",
+          "vi": "Giải thích cách bạn có thể thử thu thập dữ liệu một cách ngẫu nhiên."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Analyze the Data and Conduct a Hypothesis Test",
+      "vi": "Phân tích dữ liệu và thực hiện kiểm định giả thuyết",
+      "enClean": "Analyze the Data and Conduct a Hypothesis Test",
+      "viClean": "Phân tích dữ liệu và thực hiện kiểm định giả thuyết"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li class=\"vn\">Nêu giả thuyết không và giả thuyết đối.</li> <li><span class=\"vn\">Tính các đại lượng sau:</span><ol id=\"list-234235\" type=\"a\"> <li><span class=\"vn\">Trái cây:</span><ol id=\"list-2343456235\" type=\"i\"> <li class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"vn\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"vn\"><em data-effect=\"italics\">N</em> = ______</li> </ol></li> <li><span class=\"vn\">Rau củ:</span><ol id=\"list-2344634235\" type=\"i\"> <li class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"vn\"> <math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"vn\"><em data-effect=\"italics\">N</em> = ______</li> </ol></li> <li><span class=\"vn\">Bánh mì:</span><ol id=\"list-2343346235\" type=\"i\"> <li class=\"vn\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"vn\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"vn\"><em data-effect=\"italics\">N</em> = ______</li> </ol></li> </ol></li> <li><span class=\"vn\">Tìm các giá trị sau:</span><ol id=\"list-976234\" type=\"a\"> <li class=\"vn\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>) = ______</li> <li class=\"vn\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>) = ______</li> </ol></li> <li class=\"vn\">Nêu phân phối xấp xỉ dùng cho kiểm định.</li> <li class=\"vn\">Thống kê kiểm định: <em data-effect=\"italics\">F</em> = ______</li> <li class=\"vn\">Phác họa đồ thị cho tình huống này. GHI RÕ nhãn và chia thang đo cho trục hoành, đồng thời tô bóng (các) miền tương ứng với <em data-effect=\"italics\"></em>giá trị p.</li> <li class=\"vn\"><em data-effect=\"italics\">G</em>iá trị p = ______</li> <li class=\"vn\">Thực hiện kiểm định với <em data-effect=\"italics\">α</em> = 0,05. Nêu quyết định và kết luận của bạn.</li> <li> <ol id=\"list-235263\" type=\"a\"><li class=\"vn\">Quyết định: Vì sao bạn đưa ra quyết định này?</li> <li class=\"vn\">Kết luận (viết thành một câu hoàn chỉnh).</li> <li class=\"vn\">Dựa trên kết quả nghiên cứu của bạn, có cần khảo sát giá của nhóm thực phẩm nào không? Giải thích vì sao.</li> </ol></li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li class=\"eng\">State the null hypothesis and the alternative hypothesis.</li> <li><span class=\"eng\">Compute the following: </span><ol id=\"list-234235\" type=\"a\"> <li><span class=\"eng\">Fruit: </span><ol id=\"list-2343456235\" type=\"i\"> <li class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = ______</li> </ol></li> <li><span class=\"eng\">Vegetables: </span><ol id=\"list-2344634235\" type=\"i\"> <li class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng\"> <math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = ______</li> </ol></li> <li><span class=\"eng\">Bread: </span><ol id=\"list-2343346235\" type=\"i\"> <li class=\"eng\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"eng\"><em data-effect=\"italics\">n</em> = ______</li> </ol></li> </ol></li> <li><span class=\"eng\">Find the following: </span><ol id=\"list-976234\" type=\"a\"> <li class=\"eng\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>) = ______</li> <li class=\"eng\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>) = ______</li> </ol></li> <li class=\"eng\">State the approximate distribution for the test.</li> <li class=\"eng\">Test statistic: <em data-effect=\"italics\">F</em> = ______</li> <li class=\"eng\">Sketch a graph of this situation. CLEARLY, label and scale the horizontal axis and shade the region(s) corresponding to the <em data-effect=\"italics\">p</em>-value.</li> <li class=\"eng\"><em data-effect=\"italics\">p</em>-value = ______</li> <li class=\"eng\">Test at <em data-effect=\"italics\">α</em> = 0.05. State your decision and conclusion.</li> <li> <ol id=\"list-235263\" type=\"a\"><li class=\"eng\">Decision: Why did you make this decision?</li> <li class=\"eng\">Conclusion (write a complete sentence).</li> <li class=\"eng\">Based on the results of your study, is there a need to investigate any of the food groups’ prices? Why or why not?</li> </ol></li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li class=\"eng sub-en\">State the null hypothesis and the alternative hypothesis.</li><li class=\"vn sub-vi\">Nêu giả thuyết không và giả thuyết đối.</li> <li><span class=\"eng sub-en\">Compute the following: </span><span class=\"vn sub-vi\">Tính các đại lượng sau:</span><ol id=\"list-234235\" type=\"a\"> <li><span class=\"eng sub-en\">Fruit: </span><span class=\"vn sub-vi\">Trái cây:</span><ol id=\"list-2343456235\" type=\"i\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">N</em> = ______</li> </ol></li> <li><span class=\"eng sub-en\">Vegetables: </span><span class=\"vn sub-vi\">Rau củ:</span><ol id=\"list-2344634235\" type=\"i\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng sub-en\"> <math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li><li class=\"vn sub-vi\"> <math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">N</em> = ______</li> </ol></li> <li><span class=\"eng sub-en\">Bread: </span><span class=\"vn sub-vi\">Bánh mì:</span><ol id=\"list-2343346235\" type=\"i\"> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mover accent=\"true\"><mi>x</mi><mo>¯</mo></mover></mrow></math> = ______</li> <li class=\"eng sub-en\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li><li class=\"vn sub-vi\"><math display=\"inline\"><mrow><mrow><msub><mi>s</mi><mi>x</mi></msub></mrow></mrow></math> = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">n</em> = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">N</em> = ______</li> </ol></li> </ol></li> <li><span class=\"eng sub-en\">Find the following: </span><span class=\"vn sub-vi\">Tìm các giá trị sau:</span><ol id=\"list-976234\" type=\"a\"> <li class=\"eng sub-en\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>) = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">num</em>) = ______</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>) = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">df</em>(<em data-effect=\"italics\">denom</em>) = ______</li> </ol></li> <li class=\"eng sub-en\">State the approximate distribution for the test.</li><li class=\"vn sub-vi\">Nêu phân phối xấp xỉ dùng cho kiểm định.</li> <li class=\"eng sub-en\">Test statistic: <em data-effect=\"italics\">F</em> = ______</li><li class=\"vn sub-vi\">Thống kê kiểm định: <em data-effect=\"italics\">F</em> = ______</li> <li class=\"eng sub-en\">Sketch a graph of this situation. CLEARLY, label and scale the horizontal axis and shade the region(s) corresponding to the <em data-effect=\"italics\">p</em>-value.</li><li class=\"vn sub-vi\">Phác họa đồ thị cho tình huống này. GHI RÕ nhãn và chia thang đo cho trục hoành, đồng thời tô bóng (các) miền tương ứng với <em data-effect=\"italics\"></em>giá trị p.</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">p</em>-value = ______</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">G</em>iá trị p = ______</li> <li class=\"eng sub-en\">Test at <em data-effect=\"italics\">α</em> = 0.05. State your decision and conclusion.</li><li class=\"vn sub-vi\">Thực hiện kiểm định với <em data-effect=\"italics\">α</em> = 0,05. Nêu quyết định và kết luận của bạn.</li> <li> <ol id=\"list-235263\" type=\"a\"><li class=\"eng sub-en\">Decision: Why did you make this decision?</li><li class=\"vn sub-vi\">Quyết định: Vì sao bạn đưa ra quyết định này?</li> <li class=\"eng sub-en\">Conclusion (write a complete sentence).</li><li class=\"vn sub-vi\">Kết luận (viết thành một câu hoàn chỉnh).</li> <li class=\"eng sub-en\">Based on the results of your study, is there a need to investigate any of the food groups’ prices? Why or why not?</li><li class=\"vn sub-vi\">Dựa trên kết quả nghiên cứu của bạn, có cần khảo sát giá của nhóm thực phẩm nào không? Giải thích vì sao.</li> </ol></li> </ol>",
+      "items": [
+        {
+          "en": "State the null hypothesis and the alternative hypothesis.",
+          "vi": "Nêu giả thuyết không và giả thuyết đối."
+        },
+        {
+          "en": "Compute the following:",
+          "vi": "Tính các đại lượng sau:"
+        },
+        {
+          "en": "Find the following:",
+          "vi": "Tìm các giá trị sau:"
+        },
+        {
+          "en": "State the approximate distribution for the test.",
+          "vi": "Nêu phân phối xấp xỉ dùng cho kiểm định."
+        },
+        {
+          "en": "Test statistic: F = ______",
+          "vi": "Thống kê kiểm định: F = ______"
+        },
+        {
+          "en": "Sketch a graph of this situation. CLEARLY, label and scale the horizontal axis and shade the region(s) corresponding to the p-value.",
+          "vi": "Phác họa đồ thị cho tình huống này. GHI RÕ nhãn và chia thang đo cho trục hoành, đồng thời tô bóng (các) miền tương ứng với giá trị p."
+        },
+        {
+          "en": "p-value = ______",
+          "vi": "Giá trị p = ______"
+        },
+        {
+          "en": "Test at α = 0.05. State your decision and conclusion.",
+          "vi": "Thực hiện kiểm định với α = 0,05. Nêu quyết định và kết luận của bạn."
+        },
+        {
+          "en": "",
+          "vi": ""
+        }
+      ]
+    }
+  ]
+}

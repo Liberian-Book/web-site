@@ -1,0 +1,827 @@
+{
+  "slug": "8-6-confidence-interval-womens-heights",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-8",
+  "titleVi": "8.6 Khoảng tin cậy: Chiều cao của phụ nữ",
+  "totalBlocks": 12,
+  "blocks": [
+    {
+      "id": "page_1a9dbb29-2846-4d72-bd7c-9926f9cfb98c_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">8.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Confidence Interval (Women's Heights)</span>",
+      "vi": "8.6 Khoảng tin cậy: Chiều cao của phụ nữ",
+      "enClean": "8.6 Confidence Interval (Women's Heights)",
+      "viClean": "8.6 Khoảng tin cậy: Chiều cao của phụ nữ"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Confidence Interval (Women's Heights)</span>",
+      "vi": "<span class=\"os-subtitle-label\">Khoảng tin cậy (chiều cao của phụ nữ)</span>",
+      "enClean": "Confidence Interval (Women's Heights)",
+      "viClean": "Khoảng tin cậy (chiều cao của phụ nữ)"
+    },
+    {
+      "id": "id11579196",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id13027182",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcomes",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcomes",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\">Sinh viên sẽ tính khoảng tin cậy 90% bằng cách sử dụng dữ liệu đã cho.</li> <li class=\"vn\">Sinh viên sẽ xác định mối liên hệ giữa độ tin cậy và tỷ lệ các khoảng tin cậy được lập có chứa trung bình của tổng thể.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\">The student will calculate a 90% confidence interval using the given data.</li> <li class=\"eng\">The student will determine the relationship between the confidence level and the percentage of constructed intervals that contain the population mean. </li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\">The student will calculate a 90% confidence interval using the given data.</li><li class=\"vn sub-vi\">Sinh viên sẽ tính khoảng tin cậy 90% bằng cách sử dụng dữ liệu đã cho.</li> <li class=\"eng sub-en\">The student will determine the relationship between the confidence level and the percentage of constructed intervals that contain the population mean. </li><li class=\"vn sub-vi\">Sinh viên sẽ xác định mối liên hệ giữa độ tin cậy và tỷ lệ các khoảng tin cậy được lập có chứa trung bình của tổng thể.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will calculate a 90% confidence interval using the given data.",
+          "vi": "Sinh viên sẽ tính khoảng tin cậy 90% bằng cách sử dụng dữ liệu đã cho."
+        },
+        {
+          "en": "The student will determine the relationship between the confidence level and the percentage of constructed intervals that contain the population mean.",
+          "vi": "Sinh viên sẽ xác định mối liên hệ giữa độ tin cậy và tỷ lệ các khoảng tin cậy được lập có chứa trung bình của tổng thể."
+        }
+      ]
+    },
+    {
+      "id": "fs-idp195589104",
+      "type": "paragraph",
+      "en": "Given:",
+      "vi": "Cho:",
+      "enClean": "Given:",
+      "viClean": "Cho:"
+    },
+    {
+      "id": "id1319758f0167",
+      "type": "table",
+      "number": "8.8",
+      "numberVi": "Bảng 8.8",
+      "numberEn": "Table 8.8",
+      "titleVi": "Chiều cao của 100 phụ nữ (tính bằng inch)",
+      "titleEn": "Heights of 100 Women (in Inches)",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-id=\"id1319758f0167\" data-summary=\"Table presenting women's heights in 100 cells.\" class=\"styled-reader-table\"><tbody> <tr> <td class=\"vn\">59,4</td> <td class=\"vn\">71,6</td> <td class=\"vn\">69,3</td> <td class=\"vn\">65,0</td> <td class=\"vn\">62,9</td> <td class=\"vn\">66,5</td> <td class=\"vn\">61,7</td> <td class=\"vn\">55,2</td> </tr> <tr> <td class=\"vn\">67,5</td> <td class=\"vn\">67,2</td> <td class=\"vn\">63,8</td> <td class=\"vn\">62,9</td> <td class=\"vn\">63,0</td> <td class=\"vn\">63,9</td> <td class=\"vn\">68,7</td> <td class=\"vn\">65,5</td> </tr> <tr> <td class=\"vn\">61,9</td> <td class=\"vn\">69,6</td> <td class=\"vn\">58,7</td> <td class=\"vn\">63,4</td> <td class=\"vn\">61,8</td> <td class=\"vn\">60,6</td> <td class=\"vn\">69,8</td> <td class=\"vn\">60,0</td> </tr> <tr> <td class=\"vn\">64,9</td> <td class=\"vn\">66,1</td> <td class=\"vn\">66,8</td> <td class=\"vn\">60,6</td> <td class=\"vn\">65,6</td> <td class=\"vn\">63,8</td> <td class=\"vn\">61,3</td> <td class=\"vn\">59,2</td> </tr> <tr> <td class=\"vn\">64,1</td> <td class=\"vn\">59,3</td> <td class=\"vn\">64,9</td> <td class=\"vn\">62,4</td> <td class=\"vn\">63,5</td> <td class=\"vn\">60,9</td> <td class=\"vn\">63,3</td> <td class=\"vn\">66,3</td> </tr> <tr> <td class=\"vn\">61,5</td> <td class=\"vn\">64,3</td> <td class=\"vn\">62,9</td> <td class=\"vn\">60,6</td> <td class=\"vn\">63,8</td> <td class=\"vn\">58,8</td> <td class=\"vn\">64,9</td> <td class=\"vn\">65,7</td> </tr> <tr> <td class=\"vn\">62,5</td> <td class=\"vn\">70,9</td> <td class=\"vn\">62,9</td> <td class=\"vn\">63,1</td> <td class=\"vn\">62,2</td> <td class=\"vn\">58,7</td> <td class=\"vn\">64,7</td> <td class=\"vn\">66,0</td> </tr> <tr> <td class=\"vn\">60,5</td> <td class=\"vn\">64,7</td> <td class=\"vn\">65,4</td> <td class=\"vn\">60,2</td> <td class=\"vn\">65,0</td> <td class=\"vn\">64,1</td> <td class=\"vn\">61,1</td> <td class=\"vn\">65,3</td> </tr> <tr> <td class=\"vn\">64,6</td> <td class=\"vn\">59,2</td> <td class=\"vn\">61,4</td> <td class=\"vn\">62,0</td> <td class=\"vn\">63,5</td> <td class=\"vn\">61,4</td> <td class=\"vn\">65,5</td> <td class=\"vn\">62,3</td> </tr> <tr> <td class=\"vn\">65,5</td> <td class=\"vn\">64,7</td> <td class=\"vn\">58,8</td> <td class=\"vn\">66,1</td> <td class=\"vn\">64,9</td> <td class=\"vn\">66,9</td> <td class=\"vn\">57,9</td> <td class=\"vn\">69,8</td> </tr> <tr> <td class=\"vn\">58,5</td> <td class=\"vn\">63,4</td> <td class=\"vn\">69,2</td> <td class=\"vn\">65,9</td> <td class=\"vn\">62,2</td> <td class=\"vn\">60,0</td> <td class=\"vn\">58,1</td> <td class=\"vn\">62,5</td> </tr> <tr> <td class=\"vn\">62,4</td> <td class=\"vn\">59,1</td> <td class=\"vn\">66,4</td> <td class=\"vn\">61,2</td> <td class=\"vn\">60,4</td> <td class=\"vn\">58,7</td> <td class=\"vn\">66,7</td> <td class=\"vn\">67,5</td> </tr> <tr> <td class=\"vn\">63,2</td> <td class=\"vn\">56,6</td> <td class=\"vn\">67,7</td> <td class=\"vn\">62,5</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table>",
+      "tableHtmlEn": "<table data-id=\"id1319758f0167\" data-summary=\"Table presenting women's heights in 100 cells.\" class=\"styled-reader-table\"><tbody> <tr> <td class=\"eng\">59.4</td> <td class=\"eng\">71.6</td> <td class=\"eng\">69.3</td> <td class=\"eng\">65.0</td> <td class=\"eng\">62.9</td> <td class=\"eng\">66.5</td> <td class=\"eng\">61.7</td> <td class=\"eng\">55.2</td> </tr> <tr> <td class=\"eng\">67.5</td> <td class=\"eng\">67.2</td> <td class=\"eng\">63.8</td> <td class=\"eng\">62.9</td> <td class=\"eng\">63.0</td> <td class=\"eng\">63.9</td> <td class=\"eng\">68.7</td> <td class=\"eng\">65.5</td> </tr> <tr> <td class=\"eng\">61.9</td> <td class=\"eng\">69.6</td> <td class=\"eng\">58.7</td> <td class=\"eng\">63.4</td> <td class=\"eng\">61.8</td> <td class=\"eng\">60.6</td> <td class=\"eng\">69.8</td> <td class=\"eng\">60.0</td> </tr> <tr> <td class=\"eng\">64.9</td> <td class=\"eng\">66.1</td> <td class=\"eng\">66.8</td> <td class=\"eng\">60.6</td> <td class=\"eng\">65.6</td> <td class=\"eng\">63.8</td> <td class=\"eng\">61.3</td> <td class=\"eng\">59.2</td> </tr> <tr> <td class=\"eng\">64.1</td> <td class=\"eng\">59.3</td> <td class=\"eng\">64.9</td> <td class=\"eng\">62.4</td> <td class=\"eng\">63.5</td> <td class=\"eng\">60.9</td> <td class=\"eng\">63.3</td> <td class=\"eng\">66.3</td> </tr> <tr> <td class=\"eng\">61.5</td> <td class=\"eng\">64.3</td> <td class=\"eng\">62.9</td> <td class=\"eng\">60.6</td> <td class=\"eng\">63.8</td> <td class=\"eng\">58.8</td> <td class=\"eng\">64.9</td> <td class=\"eng\">65.7</td> </tr> <tr> <td class=\"eng\">62.5</td> <td class=\"eng\">70.9</td> <td class=\"eng\">62.9</td> <td class=\"eng\">63.1</td> <td class=\"eng\">62.2</td> <td class=\"eng\">58.7</td> <td class=\"eng\">64.7</td> <td class=\"eng\">66.0</td> </tr> <tr> <td class=\"eng\">60.5</td> <td class=\"eng\">64.7</td> <td class=\"eng\">65.4</td> <td class=\"eng\">60.2</td> <td class=\"eng\">65.0</td> <td class=\"eng\">64.1</td> <td class=\"eng\">61.1</td> <td class=\"eng\">65.3</td> </tr> <tr> <td class=\"eng\">64.6</td> <td class=\"eng\">59.2</td> <td class=\"eng\">61.4</td> <td class=\"eng\">62.0</td> <td class=\"eng\">63.5</td> <td class=\"eng\">61.4</td> <td class=\"eng\">65.5</td> <td class=\"eng\">62.3</td> </tr> <tr> <td class=\"eng\">65.5</td> <td class=\"eng\">64.7</td> <td class=\"eng\">58.8</td> <td class=\"eng\">66.1</td> <td class=\"eng\">64.9</td> <td class=\"eng\">66.9</td> <td class=\"eng\">57.9</td> <td class=\"eng\">69.8</td> </tr> <tr> <td class=\"eng\">58.5</td> <td class=\"eng\">63.4</td> <td class=\"eng\">69.2</td> <td class=\"eng\">65.9</td> <td class=\"eng\">62.2</td> <td class=\"eng\">60.0</td> <td class=\"eng\">58.1</td> <td class=\"eng\">62.5</td> </tr> <tr> <td class=\"eng\">62.4</td> <td class=\"eng\">59.1</td> <td class=\"eng\">66.4</td> <td class=\"eng\">61.2</td> <td class=\"eng\">60.4</td> <td class=\"eng\">58.7</td> <td class=\"eng\">66.7</td> <td class=\"eng\">67.5</td> </tr> <tr> <td class=\"eng\">63.2</td> <td class=\"eng\">56.6</td> <td class=\"eng\">67.7</td> <td class=\"eng\">62.5</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-id=\"id1319758f0167\" data-summary=\"Table presenting women's heights in 100 cells.\" class=\"styled-reader-table\"><tbody> <tr> <td><div class=\"cell-vi\">59,4</div><div class=\"cell-en\">59.4</div></td> <td><div class=\"cell-vi\">71,6</div><div class=\"cell-en\">71.6</div></td> <td><div class=\"cell-vi\">69,3</div><div class=\"cell-en\">69.3</div></td> <td><div class=\"cell-vi\">65,0</div><div class=\"cell-en\">65.0</div></td> <td><div class=\"cell-vi\">62,9</div><div class=\"cell-en\">62.9</div></td> <td><div class=\"cell-vi\">66,5</div><div class=\"cell-en\">66.5</div></td> <td><div class=\"cell-vi\">61,7</div><div class=\"cell-en\">61.7</div></td> <td><div class=\"cell-vi\">55,2</div><div class=\"cell-en\">55.2</div></td> </tr> <tr> <td><div class=\"cell-vi\">67,5</div><div class=\"cell-en\">67.5</div></td> <td><div class=\"cell-vi\">67,2</div><div class=\"cell-en\">67.2</div></td> <td><div class=\"cell-vi\">63,8</div><div class=\"cell-en\">63.8</div></td> <td><div class=\"cell-vi\">62,9</div><div class=\"cell-en\">62.9</div></td> <td><div class=\"cell-vi\">63,0</div><div class=\"cell-en\">63.0</div></td> <td><div class=\"cell-vi\">63,9</div><div class=\"cell-en\">63.9</div></td> <td><div class=\"cell-vi\">68,7</div><div class=\"cell-en\">68.7</div></td> <td><div class=\"cell-vi\">65,5</div><div class=\"cell-en\">65.5</div></td> </tr> <tr> <td><div class=\"cell-vi\">61,9</div><div class=\"cell-en\">61.9</div></td> <td><div class=\"cell-vi\">69,6</div><div class=\"cell-en\">69.6</div></td> <td><div class=\"cell-vi\">58,7</div><div class=\"cell-en\">58.7</div></td> <td><div class=\"cell-vi\">63,4</div><div class=\"cell-en\">63.4</div></td> <td><div class=\"cell-vi\">61,8</div><div class=\"cell-en\">61.8</div></td> <td><div class=\"cell-vi\">60,6</div><div class=\"cell-en\">60.6</div></td> <td><div class=\"cell-vi\">69,8</div><div class=\"cell-en\">69.8</div></td> <td><div class=\"cell-vi\">60,0</div><div class=\"cell-en\">60.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">64,9</div><div class=\"cell-en\">64.9</div></td> <td><div class=\"cell-vi\">66,1</div><div class=\"cell-en\">66.1</div></td> <td><div class=\"cell-vi\">66,8</div><div class=\"cell-en\">66.8</div></td> <td><div class=\"cell-vi\">60,6</div><div class=\"cell-en\">60.6</div></td> <td><div class=\"cell-vi\">65,6</div><div class=\"cell-en\">65.6</div></td> <td><div class=\"cell-vi\">63,8</div><div class=\"cell-en\">63.8</div></td> <td><div class=\"cell-vi\">61,3</div><div class=\"cell-en\">61.3</div></td> <td><div class=\"cell-vi\">59,2</div><div class=\"cell-en\">59.2</div></td> </tr> <tr> <td><div class=\"cell-vi\">64,1</div><div class=\"cell-en\">64.1</div></td> <td><div class=\"cell-vi\">59,3</div><div class=\"cell-en\">59.3</div></td> <td><div class=\"cell-vi\">64,9</div><div class=\"cell-en\">64.9</div></td> <td><div class=\"cell-vi\">62,4</div><div class=\"cell-en\">62.4</div></td> <td><div class=\"cell-vi\">63,5</div><div class=\"cell-en\">63.5</div></td> <td><div class=\"cell-vi\">60,9</div><div class=\"cell-en\">60.9</div></td> <td><div class=\"cell-vi\">63,3</div><div class=\"cell-en\">63.3</div></td> <td><div class=\"cell-vi\">66,3</div><div class=\"cell-en\">66.3</div></td> </tr> <tr> <td><div class=\"cell-vi\">61,5</div><div class=\"cell-en\">61.5</div></td> <td><div class=\"cell-vi\">64,3</div><div class=\"cell-en\">64.3</div></td> <td><div class=\"cell-vi\">62,9</div><div class=\"cell-en\">62.9</div></td> <td><div class=\"cell-vi\">60,6</div><div class=\"cell-en\">60.6</div></td> <td><div class=\"cell-vi\">63,8</div><div class=\"cell-en\">63.8</div></td> <td><div class=\"cell-vi\">58,8</div><div class=\"cell-en\">58.8</div></td> <td><div class=\"cell-vi\">64,9</div><div class=\"cell-en\">64.9</div></td> <td><div class=\"cell-vi\">65,7</div><div class=\"cell-en\">65.7</div></td> </tr> <tr> <td><div class=\"cell-vi\">62,5</div><div class=\"cell-en\">62.5</div></td> <td><div class=\"cell-vi\">70,9</div><div class=\"cell-en\">70.9</div></td> <td><div class=\"cell-vi\">62,9</div><div class=\"cell-en\">62.9</div></td> <td><div class=\"cell-vi\">63,1</div><div class=\"cell-en\">63.1</div></td> <td><div class=\"cell-vi\">62,2</div><div class=\"cell-en\">62.2</div></td> <td><div class=\"cell-vi\">58,7</div><div class=\"cell-en\">58.7</div></td> <td><div class=\"cell-vi\">64,7</div><div class=\"cell-en\">64.7</div></td> <td><div class=\"cell-vi\">66,0</div><div class=\"cell-en\">66.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">60,5</div><div class=\"cell-en\">60.5</div></td> <td><div class=\"cell-vi\">64,7</div><div class=\"cell-en\">64.7</div></td> <td><div class=\"cell-vi\">65,4</div><div class=\"cell-en\">65.4</div></td> <td><div class=\"cell-vi\">60,2</div><div class=\"cell-en\">60.2</div></td> <td><div class=\"cell-vi\">65,0</div><div class=\"cell-en\">65.0</div></td> <td><div class=\"cell-vi\">64,1</div><div class=\"cell-en\">64.1</div></td> <td><div class=\"cell-vi\">61,1</div><div class=\"cell-en\">61.1</div></td> <td><div class=\"cell-vi\">65,3</div><div class=\"cell-en\">65.3</div></td> </tr> <tr> <td><div class=\"cell-vi\">64,6</div><div class=\"cell-en\">64.6</div></td> <td><div class=\"cell-vi\">59,2</div><div class=\"cell-en\">59.2</div></td> <td><div class=\"cell-vi\">61,4</div><div class=\"cell-en\">61.4</div></td> <td><div class=\"cell-vi\">62,0</div><div class=\"cell-en\">62.0</div></td> <td><div class=\"cell-vi\">63,5</div><div class=\"cell-en\">63.5</div></td> <td><div class=\"cell-vi\">61,4</div><div class=\"cell-en\">61.4</div></td> <td><div class=\"cell-vi\">65,5</div><div class=\"cell-en\">65.5</div></td> <td><div class=\"cell-vi\">62,3</div><div class=\"cell-en\">62.3</div></td> </tr> <tr> <td><div class=\"cell-vi\">65,5</div><div class=\"cell-en\">65.5</div></td> <td><div class=\"cell-vi\">64,7</div><div class=\"cell-en\">64.7</div></td> <td><div class=\"cell-vi\">58,8</div><div class=\"cell-en\">58.8</div></td> <td><div class=\"cell-vi\">66,1</div><div class=\"cell-en\">66.1</div></td> <td><div class=\"cell-vi\">64,9</div><div class=\"cell-en\">64.9</div></td> <td><div class=\"cell-vi\">66,9</div><div class=\"cell-en\">66.9</div></td> <td><div class=\"cell-vi\">57,9</div><div class=\"cell-en\">57.9</div></td> <td><div class=\"cell-vi\">69,8</div><div class=\"cell-en\">69.8</div></td> </tr> <tr> <td><div class=\"cell-vi\">58,5</div><div class=\"cell-en\">58.5</div></td> <td><div class=\"cell-vi\">63,4</div><div class=\"cell-en\">63.4</div></td> <td><div class=\"cell-vi\">69,2</div><div class=\"cell-en\">69.2</div></td> <td><div class=\"cell-vi\">65,9</div><div class=\"cell-en\">65.9</div></td> <td><div class=\"cell-vi\">62,2</div><div class=\"cell-en\">62.2</div></td> <td><div class=\"cell-vi\">60,0</div><div class=\"cell-en\">60.0</div></td> <td><div class=\"cell-vi\">58,1</div><div class=\"cell-en\">58.1</div></td> <td><div class=\"cell-vi\">62,5</div><div class=\"cell-en\">62.5</div></td> </tr> <tr> <td><div class=\"cell-vi\">62,4</div><div class=\"cell-en\">62.4</div></td> <td><div class=\"cell-vi\">59,1</div><div class=\"cell-en\">59.1</div></td> <td><div class=\"cell-vi\">66,4</div><div class=\"cell-en\">66.4</div></td> <td><div class=\"cell-vi\">61,2</div><div class=\"cell-en\">61.2</div></td> <td><div class=\"cell-vi\">60,4</div><div class=\"cell-en\">60.4</div></td> <td><div class=\"cell-vi\">58,7</div><div class=\"cell-en\">58.7</div></td> <td><div class=\"cell-vi\">66,7</div><div class=\"cell-en\">66.7</div></td> <td><div class=\"cell-vi\">67,5</div><div class=\"cell-en\">67.5</div></td> </tr> <tr> <td><div class=\"cell-vi\">63,2</div><div class=\"cell-en\">63.2</div></td> <td><div class=\"cell-vi\">56,6</div><div class=\"cell-en\">56.6</div></td> <td><div class=\"cell-vi\">67,7</div><div class=\"cell-en\">67.7</div></td> <td><div class=\"cell-vi\">62,5</div><div class=\"cell-en\">62.5</div></td> <td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td><td><div class=\"cell-vi\"> </div><div class=\"cell-en\"> </div></td></tr> </tbody></table>",
+      "headers": [],
+      "rows": [
+        [
+          {
+            "en": "59.4",
+            "vi": "59,4",
+            "enHtml": "59.4",
+            "viHtml": "59,4"
+          },
+          {
+            "en": "71.6",
+            "vi": "71,6",
+            "enHtml": "71.6",
+            "viHtml": "71,6"
+          },
+          {
+            "en": "69.3",
+            "vi": "69,3",
+            "enHtml": "69.3",
+            "viHtml": "69,3"
+          },
+          {
+            "en": "65.0",
+            "vi": "65,0",
+            "enHtml": "65.0",
+            "viHtml": "65,0"
+          },
+          {
+            "en": "62.9",
+            "vi": "62,9",
+            "enHtml": "62.9",
+            "viHtml": "62,9"
+          },
+          {
+            "en": "66.5",
+            "vi": "66,5",
+            "enHtml": "66.5",
+            "viHtml": "66,5"
+          },
+          {
+            "en": "61.7",
+            "vi": "61,7",
+            "enHtml": "61.7",
+            "viHtml": "61,7"
+          },
+          {
+            "en": "55.2",
+            "vi": "55,2",
+            "enHtml": "55.2",
+            "viHtml": "55,2"
+          }
+        ],
+        [
+          {
+            "en": "67.5",
+            "vi": "67,5",
+            "enHtml": "67.5",
+            "viHtml": "67,5"
+          },
+          {
+            "en": "67.2",
+            "vi": "67,2",
+            "enHtml": "67.2",
+            "viHtml": "67,2"
+          },
+          {
+            "en": "63.8",
+            "vi": "63,8",
+            "enHtml": "63.8",
+            "viHtml": "63,8"
+          },
+          {
+            "en": "62.9",
+            "vi": "62,9",
+            "enHtml": "62.9",
+            "viHtml": "62,9"
+          },
+          {
+            "en": "63.0",
+            "vi": "63,0",
+            "enHtml": "63.0",
+            "viHtml": "63,0"
+          },
+          {
+            "en": "63.9",
+            "vi": "63,9",
+            "enHtml": "63.9",
+            "viHtml": "63,9"
+          },
+          {
+            "en": "68.7",
+            "vi": "68,7",
+            "enHtml": "68.7",
+            "viHtml": "68,7"
+          },
+          {
+            "en": "65.5",
+            "vi": "65,5",
+            "enHtml": "65.5",
+            "viHtml": "65,5"
+          }
+        ],
+        [
+          {
+            "en": "61.9",
+            "vi": "61,9",
+            "enHtml": "61.9",
+            "viHtml": "61,9"
+          },
+          {
+            "en": "69.6",
+            "vi": "69,6",
+            "enHtml": "69.6",
+            "viHtml": "69,6"
+          },
+          {
+            "en": "58.7",
+            "vi": "58,7",
+            "enHtml": "58.7",
+            "viHtml": "58,7"
+          },
+          {
+            "en": "63.4",
+            "vi": "63,4",
+            "enHtml": "63.4",
+            "viHtml": "63,4"
+          },
+          {
+            "en": "61.8",
+            "vi": "61,8",
+            "enHtml": "61.8",
+            "viHtml": "61,8"
+          },
+          {
+            "en": "60.6",
+            "vi": "60,6",
+            "enHtml": "60.6",
+            "viHtml": "60,6"
+          },
+          {
+            "en": "69.8",
+            "vi": "69,8",
+            "enHtml": "69.8",
+            "viHtml": "69,8"
+          },
+          {
+            "en": "60.0",
+            "vi": "60,0",
+            "enHtml": "60.0",
+            "viHtml": "60,0"
+          }
+        ],
+        [
+          {
+            "en": "64.9",
+            "vi": "64,9",
+            "enHtml": "64.9",
+            "viHtml": "64,9"
+          },
+          {
+            "en": "66.1",
+            "vi": "66,1",
+            "enHtml": "66.1",
+            "viHtml": "66,1"
+          },
+          {
+            "en": "66.8",
+            "vi": "66,8",
+            "enHtml": "66.8",
+            "viHtml": "66,8"
+          },
+          {
+            "en": "60.6",
+            "vi": "60,6",
+            "enHtml": "60.6",
+            "viHtml": "60,6"
+          },
+          {
+            "en": "65.6",
+            "vi": "65,6",
+            "enHtml": "65.6",
+            "viHtml": "65,6"
+          },
+          {
+            "en": "63.8",
+            "vi": "63,8",
+            "enHtml": "63.8",
+            "viHtml": "63,8"
+          },
+          {
+            "en": "61.3",
+            "vi": "61,3",
+            "enHtml": "61.3",
+            "viHtml": "61,3"
+          },
+          {
+            "en": "59.2",
+            "vi": "59,2",
+            "enHtml": "59.2",
+            "viHtml": "59,2"
+          }
+        ],
+        [
+          {
+            "en": "64.1",
+            "vi": "64,1",
+            "enHtml": "64.1",
+            "viHtml": "64,1"
+          },
+          {
+            "en": "59.3",
+            "vi": "59,3",
+            "enHtml": "59.3",
+            "viHtml": "59,3"
+          },
+          {
+            "en": "64.9",
+            "vi": "64,9",
+            "enHtml": "64.9",
+            "viHtml": "64,9"
+          },
+          {
+            "en": "62.4",
+            "vi": "62,4",
+            "enHtml": "62.4",
+            "viHtml": "62,4"
+          },
+          {
+            "en": "63.5",
+            "vi": "63,5",
+            "enHtml": "63.5",
+            "viHtml": "63,5"
+          },
+          {
+            "en": "60.9",
+            "vi": "60,9",
+            "enHtml": "60.9",
+            "viHtml": "60,9"
+          },
+          {
+            "en": "63.3",
+            "vi": "63,3",
+            "enHtml": "63.3",
+            "viHtml": "63,3"
+          },
+          {
+            "en": "66.3",
+            "vi": "66,3",
+            "enHtml": "66.3",
+            "viHtml": "66,3"
+          }
+        ],
+        [
+          {
+            "en": "61.5",
+            "vi": "61,5",
+            "enHtml": "61.5",
+            "viHtml": "61,5"
+          },
+          {
+            "en": "64.3",
+            "vi": "64,3",
+            "enHtml": "64.3",
+            "viHtml": "64,3"
+          },
+          {
+            "en": "62.9",
+            "vi": "62,9",
+            "enHtml": "62.9",
+            "viHtml": "62,9"
+          },
+          {
+            "en": "60.6",
+            "vi": "60,6",
+            "enHtml": "60.6",
+            "viHtml": "60,6"
+          },
+          {
+            "en": "63.8",
+            "vi": "63,8",
+            "enHtml": "63.8",
+            "viHtml": "63,8"
+          },
+          {
+            "en": "58.8",
+            "vi": "58,8",
+            "enHtml": "58.8",
+            "viHtml": "58,8"
+          },
+          {
+            "en": "64.9",
+            "vi": "64,9",
+            "enHtml": "64.9",
+            "viHtml": "64,9"
+          },
+          {
+            "en": "65.7",
+            "vi": "65,7",
+            "enHtml": "65.7",
+            "viHtml": "65,7"
+          }
+        ],
+        [
+          {
+            "en": "62.5",
+            "vi": "62,5",
+            "enHtml": "62.5",
+            "viHtml": "62,5"
+          },
+          {
+            "en": "70.9",
+            "vi": "70,9",
+            "enHtml": "70.9",
+            "viHtml": "70,9"
+          },
+          {
+            "en": "62.9",
+            "vi": "62,9",
+            "enHtml": "62.9",
+            "viHtml": "62,9"
+          },
+          {
+            "en": "63.1",
+            "vi": "63,1",
+            "enHtml": "63.1",
+            "viHtml": "63,1"
+          },
+          {
+            "en": "62.2",
+            "vi": "62,2",
+            "enHtml": "62.2",
+            "viHtml": "62,2"
+          },
+          {
+            "en": "58.7",
+            "vi": "58,7",
+            "enHtml": "58.7",
+            "viHtml": "58,7"
+          },
+          {
+            "en": "64.7",
+            "vi": "64,7",
+            "enHtml": "64.7",
+            "viHtml": "64,7"
+          },
+          {
+            "en": "66.0",
+            "vi": "66,0",
+            "enHtml": "66.0",
+            "viHtml": "66,0"
+          }
+        ],
+        [
+          {
+            "en": "60.5",
+            "vi": "60,5",
+            "enHtml": "60.5",
+            "viHtml": "60,5"
+          },
+          {
+            "en": "64.7",
+            "vi": "64,7",
+            "enHtml": "64.7",
+            "viHtml": "64,7"
+          },
+          {
+            "en": "65.4",
+            "vi": "65,4",
+            "enHtml": "65.4",
+            "viHtml": "65,4"
+          },
+          {
+            "en": "60.2",
+            "vi": "60,2",
+            "enHtml": "60.2",
+            "viHtml": "60,2"
+          },
+          {
+            "en": "65.0",
+            "vi": "65,0",
+            "enHtml": "65.0",
+            "viHtml": "65,0"
+          },
+          {
+            "en": "64.1",
+            "vi": "64,1",
+            "enHtml": "64.1",
+            "viHtml": "64,1"
+          },
+          {
+            "en": "61.1",
+            "vi": "61,1",
+            "enHtml": "61.1",
+            "viHtml": "61,1"
+          },
+          {
+            "en": "65.3",
+            "vi": "65,3",
+            "enHtml": "65.3",
+            "viHtml": "65,3"
+          }
+        ],
+        [
+          {
+            "en": "64.6",
+            "vi": "64,6",
+            "enHtml": "64.6",
+            "viHtml": "64,6"
+          },
+          {
+            "en": "59.2",
+            "vi": "59,2",
+            "enHtml": "59.2",
+            "viHtml": "59,2"
+          },
+          {
+            "en": "61.4",
+            "vi": "61,4",
+            "enHtml": "61.4",
+            "viHtml": "61,4"
+          },
+          {
+            "en": "62.0",
+            "vi": "62,0",
+            "enHtml": "62.0",
+            "viHtml": "62,0"
+          },
+          {
+            "en": "63.5",
+            "vi": "63,5",
+            "enHtml": "63.5",
+            "viHtml": "63,5"
+          },
+          {
+            "en": "61.4",
+            "vi": "61,4",
+            "enHtml": "61.4",
+            "viHtml": "61,4"
+          },
+          {
+            "en": "65.5",
+            "vi": "65,5",
+            "enHtml": "65.5",
+            "viHtml": "65,5"
+          },
+          {
+            "en": "62.3",
+            "vi": "62,3",
+            "enHtml": "62.3",
+            "viHtml": "62,3"
+          }
+        ],
+        [
+          {
+            "en": "65.5",
+            "vi": "65,5",
+            "enHtml": "65.5",
+            "viHtml": "65,5"
+          },
+          {
+            "en": "64.7",
+            "vi": "64,7",
+            "enHtml": "64.7",
+            "viHtml": "64,7"
+          },
+          {
+            "en": "58.8",
+            "vi": "58,8",
+            "enHtml": "58.8",
+            "viHtml": "58,8"
+          },
+          {
+            "en": "66.1",
+            "vi": "66,1",
+            "enHtml": "66.1",
+            "viHtml": "66,1"
+          },
+          {
+            "en": "64.9",
+            "vi": "64,9",
+            "enHtml": "64.9",
+            "viHtml": "64,9"
+          },
+          {
+            "en": "66.9",
+            "vi": "66,9",
+            "enHtml": "66.9",
+            "viHtml": "66,9"
+          },
+          {
+            "en": "57.9",
+            "vi": "57,9",
+            "enHtml": "57.9",
+            "viHtml": "57,9"
+          },
+          {
+            "en": "69.8",
+            "vi": "69,8",
+            "enHtml": "69.8",
+            "viHtml": "69,8"
+          }
+        ],
+        [
+          {
+            "en": "58.5",
+            "vi": "58,5",
+            "enHtml": "58.5",
+            "viHtml": "58,5"
+          },
+          {
+            "en": "63.4",
+            "vi": "63,4",
+            "enHtml": "63.4",
+            "viHtml": "63,4"
+          },
+          {
+            "en": "69.2",
+            "vi": "69,2",
+            "enHtml": "69.2",
+            "viHtml": "69,2"
+          },
+          {
+            "en": "65.9",
+            "vi": "65,9",
+            "enHtml": "65.9",
+            "viHtml": "65,9"
+          },
+          {
+            "en": "62.2",
+            "vi": "62,2",
+            "enHtml": "62.2",
+            "viHtml": "62,2"
+          },
+          {
+            "en": "60.0",
+            "vi": "60,0",
+            "enHtml": "60.0",
+            "viHtml": "60,0"
+          },
+          {
+            "en": "58.1",
+            "vi": "58,1",
+            "enHtml": "58.1",
+            "viHtml": "58,1"
+          },
+          {
+            "en": "62.5",
+            "vi": "62,5",
+            "enHtml": "62.5",
+            "viHtml": "62,5"
+          }
+        ],
+        [
+          {
+            "en": "62.4",
+            "vi": "62,4",
+            "enHtml": "62.4",
+            "viHtml": "62,4"
+          },
+          {
+            "en": "59.1",
+            "vi": "59,1",
+            "enHtml": "59.1",
+            "viHtml": "59,1"
+          },
+          {
+            "en": "66.4",
+            "vi": "66,4",
+            "enHtml": "66.4",
+            "viHtml": "66,4"
+          },
+          {
+            "en": "61.2",
+            "vi": "61,2",
+            "enHtml": "61.2",
+            "viHtml": "61,2"
+          },
+          {
+            "en": "60.4",
+            "vi": "60,4",
+            "enHtml": "60.4",
+            "viHtml": "60,4"
+          },
+          {
+            "en": "58.7",
+            "vi": "58,7",
+            "enHtml": "58.7",
+            "viHtml": "58,7"
+          },
+          {
+            "en": "66.7",
+            "vi": "66,7",
+            "enHtml": "66.7",
+            "viHtml": "66,7"
+          },
+          {
+            "en": "67.5",
+            "vi": "67,5",
+            "enHtml": "67.5",
+            "viHtml": "67,5"
+          }
+        ],
+        [
+          {
+            "en": "63.2",
+            "vi": "63,2",
+            "enHtml": "63.2",
+            "viHtml": "63,2"
+          },
+          {
+            "en": "56.6",
+            "vi": "56,6",
+            "enHtml": "56.6",
+            "viHtml": "56,6"
+          },
+          {
+            "en": "67.7",
+            "vi": "67,7",
+            "enHtml": "67.7",
+            "viHtml": "67,7"
+          },
+          {
+            "en": "62.5",
+            "vi": "62,5",
+            "enHtml": "62.5",
+            "viHtml": "62,5"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "",
+            "viHtml": ""
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fs-idp7345344",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"fs-idp7345344\" class=\"reader-content-list\"> <li class=\"vn\"><a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Bảng 8.8</a> liệt kê chiều cao của 100 phụ nữ. Hãy dùng bộ tạo số ngẫu nhiên để chọn ngẫu nhiên 10 giá trị dữ liệu.</li> <li class=\"vn\">Tính trung bình mẫu và độ lệch chuẩn mẫu. Giả sử độ lệch chuẩn của tổng thể đã biết là 3,3 inch. Dùng các giá trị này để lập khoảng tin cậy 90% cho mẫu gồm 10 giá trị của bạn. Ghi khoảng tin cậy thu được vào ô đầu tiên của <a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Bảng 8.9</a>.</li> <li><span class=\"vn\">Bây giờ, hãy ghi khoảng tin cậy của bạn lên bảng. Khi các bạn khác trong lớp ghi khoảng tin cậy của mình lên bảng, hãy chép các khoảng đó vào</span><a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Table 8.9</a><span class=\"vn\">. </span><div class=\"os-table\" id=\"element-838\"><table data-id=\"element-838\" data-summary=\"Blank table of 40 empty cells.\"><tbody> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> <tr> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> <td class=\"vn\">__________ </td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">8.9</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Các khoảng tin cậy 90%</span> <span class=\"os-divider\"> </span> </div> </div> </li></ol>",
+      "listHtmlEn": "<ol id=\"fs-idp7345344\" class=\"reader-content-list\"> <li class=\"eng\"><a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Table 8.8</a> lists the heights of 100 women. Use a random number generator to select ten data values randomly.</li> <li class=\"eng\">Calculate the sample mean and the sample standard deviation. Assume that the population standard deviation is known to be 3.3 inches. With these values, construct a 90% confidence interval for your sample of ten values. Write the confidence interval you obtained in the first space of <a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Table 8.9</a>.</li> <li><span class=\"eng\">Now write your confidence interval on the board. As others in the class write their confidence intervals on the board, copy them into </span><a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Table 8.9</a><span class=\"eng\">. </span><div class=\"os-table\" id=\"element-838\"><table data-id=\"element-838\" data-summary=\"Blank table of 40 empty cells.\"><tbody> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> <tr> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> <td class=\"eng\">__________ </td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">8.9</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">90% Confidence Intervals</span> <span class=\"os-divider\"> </span> </div> </div> </li></ol>",
+      "listHtmlBilingual": "<ol id=\"fs-idp7345344\" class=\"reader-content-list\"> <li class=\"eng sub-en\"><a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Table 8.8</a> lists the heights of 100 women. Use a random number generator to select ten data values randomly.</li><li class=\"vn sub-vi\"><a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Bảng 8.8</a> liệt kê chiều cao của 100 phụ nữ. Hãy dùng bộ tạo số ngẫu nhiên để chọn ngẫu nhiên 10 giá trị dữ liệu.</li> <li class=\"eng sub-en\">Calculate the sample mean and the sample standard deviation. Assume that the population standard deviation is known to be 3.3 inches. With these values, construct a 90% confidence interval for your sample of ten values. Write the confidence interval you obtained in the first space of <a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Table 8.9</a>.</li><li class=\"vn sub-vi\">Tính trung bình mẫu và độ lệch chuẩn mẫu. Giả sử độ lệch chuẩn của tổng thể đã biết là 3,3 inch. Dùng các giá trị này để lập khoảng tin cậy 90% cho mẫu gồm 10 giá trị của bạn. Ghi khoảng tin cậy thu được vào ô đầu tiên của <a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Bảng 8.9</a>.</li> <li><span class=\"eng sub-en\">Now write your confidence interval on the board. As others in the class write their confidence intervals on the board, copy them into </span><span class=\"vn sub-vi\">Bây giờ, hãy ghi khoảng tin cậy của bạn lên bảng. Khi các bạn khác trong lớp ghi khoảng tin cậy của mình lên bảng, hãy chép các khoảng đó vào</span><a href=\"#element-838\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Table 8.9</a><span class=\"eng sub-en\">. </span><span class=\"vn sub-vi\">. </span><div class=\"os-table\" id=\"element-838\"><table data-id=\"element-838\" data-summary=\"Blank table of 40 empty cells.\"><tbody> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> <tr> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> <td class=\"eng hidden\">__________ </td><td class=\"vn visible\">__________ </td> </tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">8.9</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">90% Confidence Intervals</span> <span class=\"os-divider\"> </span> </div>\n<div class=\"os-caption-container vn sub-vi\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">8.9</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Các khoảng tin cậy 90%</span> <span class=\"os-divider\"> </span> </div> </div> </li></ol>",
+      "items": [
+        {
+          "en": "Table 8.8 lists the heights of 100 women. Use a random number generator to select ten data values randomly.",
+          "vi": "Bảng 8.8 liệt kê chiều cao của 100 phụ nữ. Hãy dùng bộ tạo số ngẫu nhiên để chọn ngẫu nhiên 10 giá trị dữ liệu."
+        },
+        {
+          "en": "Calculate the sample mean and the sample standard deviation. Assume that the population standard deviation is known to be 3.3 inches. With these values, construct a 90% confidence interval for your sample of ten values. Write the confidence interval you obtained in the first space of Table 8.9.",
+          "vi": "Tính trung bình mẫu và độ lệch chuẩn mẫu. Giả sử độ lệch chuẩn của tổng thể đã biết là 3,3 inch. Dùng các giá trị này để lập khoảng tin cậy 90% cho mẫu gồm 10 giá trị của bạn. Ghi khoảng tin cậy thu được vào ô đầu tiên của Bảng 8.9."
+        },
+        {
+          "en": "Now write your confidence interval on the board. As others in the class write their confidence intervals on the board, copy them into .",
+          "vi": "Bây giờ, hãy ghi khoảng tin cậy của bạn lên bảng. Khi các bạn khác trong lớp ghi khoảng tin cậy của mình lên bảng, hãy chép các khoảng đó vào."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"> <li class=\"vn\">Trung bình thực của tổng thể đối với 100 chiều cao trong <a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Bảng 8.8</a> là <em data-effect=\"italics\">μ</em> = 63,4. Dựa trên danh sách các khoảng tin cậy của lớp, hãy đếm xem có bao nhiêu khoảng chứa trung bình tổng thể <em data-effect=\"italics\">μ</em>; tức là, trong bao nhiêu khoảng, giá trị <em data-effect=\"italics\">μ</em> nằm giữa hai đầu mút của khoảng tin cậy?</li> <li class=\"vn\">Chia số này cho tổng số khoảng tin cậy mà cả lớp đã lập để xác định tỷ lệ phần trăm các khoảng tin cậy chứa trung bình <em data-effect=\"italics\">μ</em>. Ghi tỷ lệ phần trăm này vào đây: _____________.</li> <li class=\"vn\">Tỷ lệ phần trăm các khoảng tin cậy chứa trung bình tổng thể <em data-effect=\"italics\">μ</em> có gần bằng 90% không?</li> <li class=\"vn\">Giả sử chúng ta lập 100 khoảng tin cậy. Theo bạn, tỷ lệ phần trăm các khoảng tin cậy chứa trung bình tổng thể sẽ thay đổi như thế nào?</li> <li class=\"vn\">Khi lập khoảng tin cậy 90%, ta nói rằng mình <strong>tin cậy 90% rằng trung bình thực của tổng thể nằm trong khoảng tin cậy.</strong> Hãy giải thích ý nghĩa của cụm từ này bằng các câu hoàn chỉnh.</li> <li class=\"vn\">Một số sinh viên cho rằng khoảng tin cậy 90% chứa 90% dữ liệu. Hãy sử dụng danh sách dữ liệu đã cho (chiều cao của phụ nữ) và đếm xem có bao nhiêu giá trị dữ liệu nằm trong khoảng tin cậy bạn tính được từ dữ liệu đó. Có bao nhiêu trong số 100 giá trị dữ liệu nằm trong khoảng tin cậy của bạn? Tỷ lệ này là bao nhiêu phần trăm? Tỷ lệ này có gần 90% không?</li> <li class=\"vn\">Hãy giải thích vì sao việc đếm các giá trị dữ liệu nằm trong một khoảng tin cậy là không hợp lý. Hãy nghĩ về biến ngẫu nhiên được sử dụng trong bài toán.</li> <li class=\"vn\">Giả sử bạn đo chiều cao của 10 phụ nữ và tính được một khoảng tin cậy từ những thông tin này. Nếu không biết trung bình tổng thể <em data-effect=\"italics\">μ</em>, liệu bạn có cách nào biết <strong>chắc chắn</strong> khoảng của mình thực sự chứa giá trị <em data-effect=\"italics\">μ</em> hay không? Hãy giải thích.</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"> <li class=\"eng\">The actual population mean for the 100 heights given <a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Table 8.8</a> is <em data-effect=\"italics\">μ</em> = 63.4. Using the class listing of confidence intervals, count how many of them contain the population mean <em data-effect=\"italics\">μ</em>; i.e., for how many intervals does the value of <em data-effect=\"italics\">μ</em> lie between the endpoints of the confidence interval?</li> <li class=\"eng\">Divide this number by the total number of confidence intervals generated by the class to determine the percent of confidence intervals that contains the mean <em data-effect=\"italics\">μ</em>. Write this percent here: _____________.</li> <li class=\"eng\">Is the percent of confidence intervals that contain the population mean <em data-effect=\"italics\">μ</em> close to 90%? </li> <li class=\"eng\">Suppose we had generated 100 confidence intervals. What do you think would happen to the percent of confidence intervals that contained the population mean?</li> <li class=\"eng\">When we construct a 90% confidence interval, we say that we are <strong>90% confident that the true population mean lies within the confidence interval. </strong>Using complete sentences, explain what we mean by this phrase.</li> <li class=\"eng\">Some students think that a 90% confidence interval contains 90% of the data. Use the list of data given (the heights of women) and count how many of the data values lie within the confidence interval that you generated based on that data. How many of the 100 data values lie within your confidence interval? What percent is this? Is this percent close to 90%?</li> <li class=\"eng\">Explain why it does not make sense to count data values that lie in a confidence interval. Think about the random variable that is being used in the problem.</li> <li class=\"eng\">Suppose you obtained the heights of ten women and calculated a confidence interval from this information. Without knowing the population mean <em data-effect=\"italics\">μ</em>, would you have any way of knowing <strong>for certain</strong> if your interval actually contained the value of <em data-effect=\"italics\">μ</em>? Explain.</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"> <li class=\"eng sub-en\">The actual population mean for the 100 heights given <a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Table 8.8</a> is <em data-effect=\"italics\">μ</em> = 63.4. Using the class listing of confidence intervals, count how many of them contain the population mean <em data-effect=\"italics\">μ</em>; i.e., for how many intervals does the value of <em data-effect=\"italics\">μ</em> lie between the endpoints of the confidence interval?</li><li class=\"vn sub-vi\">Trung bình thực của tổng thể đối với 100 chiều cao trong <a href=\"#id1319758f0167\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Bảng 8.8</a> là <em data-effect=\"italics\">μ</em> = 63,4. Dựa trên danh sách các khoảng tin cậy của lớp, hãy đếm xem có bao nhiêu khoảng chứa trung bình tổng thể <em data-effect=\"italics\">μ</em>; tức là, trong bao nhiêu khoảng, giá trị <em data-effect=\"italics\">μ</em> nằm giữa hai đầu mút của khoảng tin cậy?</li> <li class=\"eng sub-en\">Divide this number by the total number of confidence intervals generated by the class to determine the percent of confidence intervals that contains the mean <em data-effect=\"italics\">μ</em>. Write this percent here: _____________.</li><li class=\"vn sub-vi\">Chia số này cho tổng số khoảng tin cậy mà cả lớp đã lập để xác định tỷ lệ phần trăm các khoảng tin cậy chứa trung bình <em data-effect=\"italics\">μ</em>. Ghi tỷ lệ phần trăm này vào đây: _____________.</li> <li class=\"eng sub-en\">Is the percent of confidence intervals that contain the population mean <em data-effect=\"italics\">μ</em> close to 90%? </li><li class=\"vn sub-vi\">Tỷ lệ phần trăm các khoảng tin cậy chứa trung bình tổng thể <em data-effect=\"italics\">μ</em> có gần bằng 90% không?</li> <li class=\"eng sub-en\">Suppose we had generated 100 confidence intervals. What do you think would happen to the percent of confidence intervals that contained the population mean?</li><li class=\"vn sub-vi\">Giả sử chúng ta lập 100 khoảng tin cậy. Theo bạn, tỷ lệ phần trăm các khoảng tin cậy chứa trung bình tổng thể sẽ thay đổi như thế nào?</li> <li class=\"eng sub-en\">When we construct a 90% confidence interval, we say that we are <strong>90% confident that the true population mean lies within the confidence interval. </strong>Using complete sentences, explain what we mean by this phrase.</li><li class=\"vn sub-vi\">Khi lập khoảng tin cậy 90%, ta nói rằng mình <strong>tin cậy 90% rằng trung bình thực của tổng thể nằm trong khoảng tin cậy.</strong> Hãy giải thích ý nghĩa của cụm từ này bằng các câu hoàn chỉnh.</li> <li class=\"eng sub-en\">Some students think that a 90% confidence interval contains 90% of the data. Use the list of data given (the heights of women) and count how many of the data values lie within the confidence interval that you generated based on that data. How many of the 100 data values lie within your confidence interval? What percent is this? Is this percent close to 90%?</li><li class=\"vn sub-vi\">Một số sinh viên cho rằng khoảng tin cậy 90% chứa 90% dữ liệu. Hãy sử dụng danh sách dữ liệu đã cho (chiều cao của phụ nữ) và đếm xem có bao nhiêu giá trị dữ liệu nằm trong khoảng tin cậy bạn tính được từ dữ liệu đó. Có bao nhiêu trong số 100 giá trị dữ liệu nằm trong khoảng tin cậy của bạn? Tỷ lệ này là bao nhiêu phần trăm? Tỷ lệ này có gần 90% không?</li> <li class=\"eng sub-en\">Explain why it does not make sense to count data values that lie in a confidence interval. Think about the random variable that is being used in the problem.</li><li class=\"vn sub-vi\">Hãy giải thích vì sao việc đếm các giá trị dữ liệu nằm trong một khoảng tin cậy là không hợp lý. Hãy nghĩ về biến ngẫu nhiên được sử dụng trong bài toán.</li> <li class=\"eng sub-en\">Suppose you obtained the heights of ten women and calculated a confidence interval from this information. Without knowing the population mean <em data-effect=\"italics\">μ</em>, would you have any way of knowing <strong>for certain</strong> if your interval actually contained the value of <em data-effect=\"italics\">μ</em>? Explain.</li><li class=\"vn sub-vi\">Giả sử bạn đo chiều cao của 10 phụ nữ và tính được một khoảng tin cậy từ những thông tin này. Nếu không biết trung bình tổng thể <em data-effect=\"italics\">μ</em>, liệu bạn có cách nào biết <strong>chắc chắn</strong> khoảng của mình thực sự chứa giá trị <em data-effect=\"italics\">μ</em> hay không? Hãy giải thích.</li> </ol>",
+      "items": [
+        {
+          "en": "The actual population mean for the 100 heights given Table 8.8 is μ = 63.4. Using the class listing of confidence intervals, count how many of them contain the population mean μ; i.e., for how many intervals does the value of μ lie between the endpoints of the confidence interval?",
+          "vi": "Trung bình thực của tổng thể đối với 100 chiều cao trong Bảng 8.8 là μ = 63,4. Dựa trên danh sách các khoảng tin cậy của lớp, hãy đếm xem có bao nhiêu khoảng chứa trung bình tổng thể μ; tức là, trong bao nhiêu khoảng, giá trị μ nằm giữa hai đầu mút của khoảng tin cậy?"
+        },
+        {
+          "en": "Divide this number by the total number of confidence intervals generated by the class to determine the percent of confidence intervals that contains the mean μ. Write this percent here: _____________.",
+          "vi": "Chia số này cho tổng số khoảng tin cậy mà cả lớp đã lập để xác định tỷ lệ phần trăm các khoảng tin cậy chứa trung bình μ. Ghi tỷ lệ phần trăm này vào đây: _____________."
+        },
+        {
+          "en": "Is the percent of confidence intervals that contain the population mean μ close to 90%?",
+          "vi": "Tỷ lệ phần trăm các khoảng tin cậy chứa trung bình tổng thể μ có gần bằng 90% không?"
+        },
+        {
+          "en": "Suppose we had generated 100 confidence intervals. What do you think would happen to the percent of confidence intervals that contained the population mean?",
+          "vi": "Giả sử chúng ta lập 100 khoảng tin cậy. Theo bạn, tỷ lệ phần trăm các khoảng tin cậy chứa trung bình tổng thể sẽ thay đổi như thế nào?"
+        },
+        {
+          "en": "When we construct a 90% confidence interval, we say that we are 90% confident that the true population mean lies within the confidence interval. Using complete sentences, explain what we mean by this phrase.",
+          "vi": "Khi lập khoảng tin cậy 90%, ta nói rằng mình tin cậy 90% rằng trung bình thực của tổng thể nằm trong khoảng tin cậy. Hãy giải thích ý nghĩa của cụm từ này bằng các câu hoàn chỉnh."
+        },
+        {
+          "en": "Some students think that a 90% confidence interval contains 90% of the data. Use the list of data given (the heights of women) and count how many of the data values lie within the confidence interval that you generated based on that data. How many of the 100 data values lie within your confidence interval? What percent is this? Is this percent close to 90%?",
+          "vi": "Một số sinh viên cho rằng khoảng tin cậy 90% chứa 90% dữ liệu. Hãy sử dụng danh sách dữ liệu đã cho (chiều cao của phụ nữ) và đếm xem có bao nhiêu giá trị dữ liệu nằm trong khoảng tin cậy bạn tính được từ dữ liệu đó. Có bao nhiêu trong số 100 giá trị dữ liệu nằm trong khoảng tin cậy của bạn? Tỷ lệ này là bao nhiêu phần trăm? Tỷ lệ này có gần 90% không?"
+        },
+        {
+          "en": "Explain why it does not make sense to count data values that lie in a confidence interval. Think about the random variable that is being used in the problem.",
+          "vi": "Hãy giải thích vì sao việc đếm các giá trị dữ liệu nằm trong một khoảng tin cậy là không hợp lý. Hãy nghĩ về biến ngẫu nhiên được sử dụng trong bài toán."
+        },
+        {
+          "en": "Suppose you obtained the heights of ten women and calculated a confidence interval from this information. Without knowing the population mean μ, would you have any way of knowing for certain if your interval actually contained the value of μ? Explain.",
+          "vi": "Giả sử bạn đo chiều cao của 10 phụ nữ và tính được một khoảng tin cậy từ những thông tin này. Nếu không biết trung bình tổng thể μ, liệu bạn có cách nào biết chắc chắn khoảng của mình thực sự chứa giá trị μ hay không? Hãy giải thích."
+        }
+      ]
+    }
+  ]
+}

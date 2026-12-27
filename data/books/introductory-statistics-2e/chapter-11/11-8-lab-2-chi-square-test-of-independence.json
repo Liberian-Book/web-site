@@ -1,0 +1,191 @@
+{
+  "slug": "11-8-lab-2-chi-square-test-of-independence",
+  "bookSlug": "introductory-statistics-2e",
+  "chapter": "chapter-11",
+  "titleVi": "11.8 Thực hành thống kê: Kiểm định chi bình phương về tính độc lập",
+  "totalBlocks": 14,
+  "blocks": [
+    {
+      "id": "page_b67cca2b-a727-4f24-8173-14bec70c921a_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">11.8</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Lab 2: Chi-Square Test of Independence</span>",
+      "vi": "11.8 Thực hành thống kê 2: Kiểm định khi bình phương về tính độc lập",
+      "enClean": "11.8 Lab 2: Chi-Square Test of Independence",
+      "viClean": "11.8 Thực hành thống kê 2: Kiểm định khi bình phương về tính độc lập"
+    },
+    {
+      "id": "lab-header",
+      "type": "heading",
+      "level": 3,
+      "en": "Stats Lab",
+      "vi": "Thực hành thống kê",
+      "enClean": "Stats Lab",
+      "viClean": "Thực hành thống kê"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 4,
+      "en": "<span class=\"os-subtitle-label\">Lab 2: Chi-Square Test of Independence</span>",
+      "vi": "<span class=\"os-subtitle-label\">Thực hành thống kê 2: Kiểm định khi bình phương về tính độc lập</span>",
+      "enClean": "Lab 2: Chi-Square Test of Independence",
+      "viClean": "Thực hành thống kê 2: Kiểm định khi bình phương về tính độc lập"
+    },
+    {
+      "id": "id8363924",
+      "type": "paragraph",
+      "en": "Class Time:",
+      "vi": "Thời gian trên lớp:",
+      "enClean": "Class Time:",
+      "viClean": "Thời gian trên lớp:"
+    },
+    {
+      "id": "id7668722",
+      "type": "paragraph",
+      "en": "Names:",
+      "vi": "Họ và tên:",
+      "enClean": "Names:",
+      "viClean": "Họ và tên:"
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Student Learning Outcome",
+      "vi": "Kết quả học tập của sinh viên",
+      "enClean": "Student Learning Outcome",
+      "viClean": "Kết quả học tập của sinh viên"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul class=\"reader-content-list\"> <li class=\"vn\">Sinh viên sẽ đánh giá liệu có mối liên hệ có ý nghĩa thống kê giữa loại đồ ăn nhẹ yêu thích và giới tính hay không.</li> </ul>",
+      "listHtmlEn": "<ul class=\"reader-content-list\"> <li class=\"eng\">The student will evaluate if there is a significant relationship between favorite type of snack and gender. </li> </ul>",
+      "listHtmlBilingual": "<ul class=\"reader-content-list\"> <li class=\"eng sub-en\">The student will evaluate if there is a significant relationship between favorite type of snack and gender. </li><li class=\"vn sub-vi\">Sinh viên sẽ đánh giá liệu có mối liên hệ có ý nghĩa thống kê giữa loại đồ ăn nhẹ yêu thích và giới tính hay không.</li> </ul>",
+      "items": [
+        {
+          "en": "The student will evaluate if there is a significant relationship between favorite type of snack and gender.",
+          "vi": "Sinh viên sẽ đánh giá liệu có mối liên hệ có ý nghĩa thống kê giữa loại đồ ăn nhẹ yêu thích và giới tính hay không."
+        }
+      ]
+    },
+    {
+      "id": "list-8652384",
+      "type": "heading",
+      "level": 4,
+      "en": "Collect the Data",
+      "vi": "Thu thập dữ liệu",
+      "enClean": "Collect the Data",
+      "viClean": "Thu thập dữ liệu"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"> <li><span class=\"vn\">Sử dụng lớp học của bạn làm mẫu, hãy hoàn thành bảng sau. Hỏi nhau về món ăn nhẹ yêu thích, sau đó tính tổng các kết quả. </span><p id=\"fs-idm375259168-vn\" class=\"vn\"><strong>Lưu ý: </strong>Bạn có thể cần gộp hai loại thực phẩm để mỗi ô có giá trị kỳ vọng ít nhất là năm.</p><div class=\"os-table\" id=\"id89871qw3984l8\"><table data-id=\"id89871qw3984l8\" data-summary=\"This table presents the favorite type of snack in columns 2-5 and the total in the sixth column. The first row is male, the second row is female, and the third row is total.\"><thead> <tr> <th scope=\"col\" class=\"vn\"> </th><th scope=\"col\" class=\"vn\">Đồ ngọt (kẹo và bánh nướng)</th> <th scope=\"col\" class=\"vn\">Kem</th> <th scope=\"col\" class=\"vn\">Khoai tây chiên và bánh quy xoắn</th> <th scope=\"col\" class=\"vn\">Trái cây và rau củ</th> <th scope=\"col\" class=\"vn\">Tổng cộng</th> </tr> </thead><tbody> <tr> <td class=\"vn\">Nam</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Nữ</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> <tr> <td class=\"vn\">Tổng cộng</td> <td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td><td class=\"vn\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.26</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Loại đồ ăn nhẹ yêu thích</span> <span class=\"os-divider\"> </span> </div> </div></li> <li class=\"vn\">Quan sát <a href=\"#id89871qw3984l8\" class=\"autogenerated-content\" aria-label=\"View Table 11.26\">Bảng 11.26</a>, bạn có cho rằng giới tính và loại đồ ăn nhẹ yêu thích có mối liên hệ phụ thuộc không? Giải thích vì sao.</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"> <li><span class=\"eng\">Using your class as a sample, complete the following chart. Ask each other what your favorite snack is, then total the results. </span><p id=\"fs-idm375259168\" class=\"eng\"><strong>Note</strong>You may need to combine two food categories so that each cell has an expected value of at least five. </p><div class=\"os-table\" id=\"id89871qw3984l8\"><table data-id=\"id89871qw3984l8\" data-summary=\"This table presents the favorite type of snack in columns 2-5 and the total in the sixth column. The first row is male, the second row is female, and the third row is total.\"><thead> <tr> <th scope=\"col\" class=\"eng\"> </th><th scope=\"col\" class=\"eng\">sweets (candy &amp; baked goods)</th> <th scope=\"col\" class=\"eng\">ice cream</th> <th scope=\"col\" class=\"eng\">chips &amp; pretzels</th> <th scope=\"col\" class=\"eng\">fruits &amp; vegetables</th> <th scope=\"col\" class=\"eng\">Total</th> </tr> </thead><tbody> <tr> <td class=\"eng\">men</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">women</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> <tr> <td class=\"eng\">Total</td> <td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td><td class=\"eng\"> </td></tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.26</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">Favorite type of snack</span> <span class=\"os-divider\"> </span> </div> </div></li> <li class=\"eng\">Looking at <a href=\"#id89871qw3984l8\" class=\"autogenerated-content\" aria-label=\"View Table 11.26\">Table 11.26</a>, does it appear to you that there is a dependence between gender and favorite type of snack food? Why or why not?</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"> <li><span class=\"eng sub-en\">Using your class as a sample, complete the following chart. Ask each other what your favorite snack is, then total the results. </span><span class=\"vn sub-vi\">Sử dụng lớp học của bạn làm mẫu, hãy hoàn thành bảng sau. Hỏi nhau về món ăn nhẹ yêu thích, sau đó tính tổng các kết quả. </span><p id=\"fs-idm375259168\" class=\"eng sub-en\"><strong>Note</strong>You may need to combine two food categories so that each cell has an expected value of at least five. </p><p id=\"fs-idm375259168-vn\" class=\"vn sub-vi\"><strong>Lưu ý: </strong>Bạn có thể cần gộp hai loại thực phẩm để mỗi ô có giá trị kỳ vọng ít nhất là năm.</p><div class=\"os-table\" id=\"id89871qw3984l8\"><table data-id=\"id89871qw3984l8\" data-summary=\"This table presents the favorite type of snack in columns 2-5 and the total in the sixth column. The first row is male, the second row is female, and the third row is total.\"><thead> <tr> <th scope=\"col\" class=\"eng hidden\"> </th><th scope=\"col\" class=\"vn visible\"> </th><th scope=\"col\" class=\"eng hidden\">sweets (candy &amp; baked goods)</th><th scope=\"col\" class=\"vn visible\">Đồ ngọt (kẹo và bánh nướng)</th> <th scope=\"col\" class=\"eng hidden\">ice cream</th><th scope=\"col\" class=\"vn visible\">Kem</th> <th scope=\"col\" class=\"eng hidden\">chips &amp; pretzels</th><th scope=\"col\" class=\"vn visible\">Khoai tây chiên và bánh quy xoắn</th> <th scope=\"col\" class=\"eng hidden\">fruits &amp; vegetables</th><th scope=\"col\" class=\"vn visible\">Trái cây và rau củ</th> <th scope=\"col\" class=\"eng hidden\">Total</th><th scope=\"col\" class=\"vn visible\">Tổng cộng</th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\">men</td><td class=\"vn visible\">Nam</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">women</td><td class=\"vn visible\">Nữ</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> <tr> <td class=\"eng hidden\">Total</td><td class=\"vn visible\">Tổng cộng</td> <td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td><td class=\"eng hidden\"> </td><td class=\"vn visible\"> </td></tr> </tbody></table><div class=\"os-caption-container eng sub-en\"> <span class=\"os-title-label\">Table </span> <span class=\"os-number\">11.26</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">Favorite type of snack</span> <span class=\"os-divider\"> </span> </div>\n<div class=\"os-caption-container vn sub-vi\"> <span class=\"os-title-label\">Bảng </span> <span class=\"os-number\">11.26</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Loại đồ ăn nhẹ yêu thích</span> <span class=\"os-divider\"> </span> </div> </div></li> <li class=\"eng sub-en\">Looking at <a href=\"#id89871qw3984l8\" class=\"autogenerated-content\" aria-label=\"View Table 11.26\">Table 11.26</a>, does it appear to you that there is a dependence between gender and favorite type of snack food? Why or why not?</li><li class=\"vn sub-vi\">Quan sát <a href=\"#id89871qw3984l8\" class=\"autogenerated-content\" aria-label=\"View Table 11.26\">Bảng 11.26</a>, bạn có cho rằng giới tính và loại đồ ăn nhẹ yêu thích có mối liên hệ phụ thuộc không? Giải thích vì sao.</li> </ol>",
+      "items": [
+        {
+          "en": "Using your class as a sample, complete the following chart. Ask each other what your favorite snack is, then total the results. NoteYou may need to combine two food categories so that each cell has an expected value of at least five.",
+          "vi": "Sử dụng lớp học của bạn làm mẫu, hãy hoàn thành bảng sau. Hỏi nhau về món ăn nhẹ yêu thích, sau đó tính tổng các kết quả. Lưu ý: Bạn có thể cần gộp hai loại thực phẩm để mỗi ô có giá trị kỳ vọng ít nhất là năm."
+        },
+        {
+          "en": "Looking at Table 11.26, does it appear to you that there is a dependence between gender and favorite type of snack food? Why or why not?",
+          "vi": "Quan sát Bảng 11.26, bạn có cho rằng giới tính và loại đồ ăn nhẹ yêu thích có mối liên hệ phụ thuộc không? Giải thích vì sao."
+        }
+      ]
+    },
+    {
+      "id": "element-52",
+      "type": "paragraph",
+      "en": "Hypothesis Test",
+      "vi": "Kiểm định giả thuyết",
+      "enClean": "Hypothesis Test",
+      "viClean": "Kiểm định giả thuyết"
+    },
+    {
+      "id": "element-52-body",
+      "type": "paragraph",
+      "en": "<span class=\"\">\n   Conduct a hypothesis test to determine if the factors are independent:</span>",
+      "vi": "Tiến hành kiểm định giả thuyết để xác định xem các yếu tố có độc lập hay không:",
+      "enClean": "Conduct a hypothesis test to determine if the factors are independent:",
+      "viClean": "Tiến hành kiểm định giả thuyết để xác định xem các yếu tố có độc lập hay không:"
+    },
+    {
+      "id": "list-76474",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-76474\" class=\"reader-content-list\"><li class=\"vn\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li class=\"vn\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li class=\"vn\">Bạn nên sử dụng phân phối nào để kiểm định giả thuyết?</li> <li class=\"vn\">Tại sao bạn chọn phân phối này?</li> <li class=\"vn\">Tính thống kê kiểm định.</li> <li class=\"vn\">Tìm <em data-effect=\"italics\"></em>giá trị p.</li> <li><span class=\"vn\">Phác họa đồ thị cho tình huống này. Ghi nhãn và chia thang đo cho trục </span><em data-effect=\"italics\">x</em><span class=\"vn\">. Tô đậm vùng tương ứng với giá trị </span><em data-effect=\"italics\">p</em><span class=\"vn\">.</span><div class=\"os-figure\" id=\"id3390530\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id3390530\"><span data-type=\"media\" id=\"id3497794\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-8-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"729\" height=\"375\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container vn\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.12</span></figcaption></figure></div></li> <li class=\"vn\">Nêu quyết định của bạn.</li> <li class=\"vn\">Nêu kết luận của bạn bằng một câu hoàn chỉnh.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-76474\" class=\"reader-content-list\"><li class=\"eng\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li class=\"eng\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li class=\"eng\">What distribution should you use for a hypothesis test?</li> <li class=\"eng\">Why did you choose this distribution?</li> <li class=\"eng\">Calculate the test statistic.</li> <li class=\"eng\">Find the <em data-effect=\"italics\">p</em>-value.</li> <li><span class=\"eng\">Sketch a graph of the situation. Label and scale the </span><em data-effect=\"italics\">x</em><span class=\"eng\">-axis. Shade the area corresponding to the </span><em data-effect=\"italics\">p</em><span class=\"eng\">-value. </span><div class=\"os-figure\" id=\"id3390530\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id3390530\"><span data-type=\"media\" id=\"id3497794\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-8-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"729\" height=\"375\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.12</span> </figcaption></figure></div></li> <li class=\"eng\">State your decision.</li> <li class=\"eng\">State your conclusion in a complete sentence.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-76474\" class=\"reader-content-list\"><li class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>0</sub></em>: ________</li> <li class=\"eng sub-en\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li><li class=\"vn sub-vi\"><em data-effect=\"italics\">H<sub>a</sub></em>: ________</li> <li class=\"eng sub-en\">What distribution should you use for a hypothesis test?</li><li class=\"vn sub-vi\">Bạn nên sử dụng phân phối nào để kiểm định giả thuyết?</li> <li class=\"eng sub-en\">Why did you choose this distribution?</li><li class=\"vn sub-vi\">Tại sao bạn chọn phân phối này?</li> <li class=\"eng sub-en\">Calculate the test statistic.</li><li class=\"vn sub-vi\">Tính thống kê kiểm định.</li> <li class=\"eng sub-en\">Find the <em data-effect=\"italics\">p</em>-value.</li><li class=\"vn sub-vi\">Tìm <em data-effect=\"italics\"></em>giá trị p.</li> <li><span class=\"eng sub-en\">Sketch a graph of the situation. Label and scale the <em data-effect=\"italics\">x</em>-axis. Shade the area corresponding to the <em data-effect=\"italics\">p</em>-value. </span><span class=\"vn sub-vi\">Phác họa đồ thị cho tình huống này. Ghi nhãn và chia thang đo cho trục <em data-effect=\"italics\">x</em>. Tô đậm vùng tương ứng với giá trị <em data-effect=\"italics\">p</em>.</span><div class=\"os-figure\" id=\"id3390530\"><figure class=\"scaled-down ui-has-child-figcaption\" data-id=\"id3390530\"><span data-type=\"media\" id=\"id3497794\" data-alt=\"Blank graph with vertical and horizontal axes.\"><button type=\"button\" aria-label=\"Click to enlarge image of Blank graph with vertical and horizontal axes.\" class=\"image-button-wrapper\"><img src=\"assets/introductory-statistics-2e/img-11-8-1.webp\" data-media-type=\"image/png\" alt=\"Blank graph with vertical and horizontal axes.\" width=\"729\" height=\"375\" loading=\"lazy\"></button></span><figcaption class=\"os-caption-container eng hidden\"> <span class=\"os-title-label\">Figure </span> <span class=\"os-number\">11.12</span> </figcaption><figcaption class=\"os-caption-container vn visible\"><span class=\"os-title-label\">Hình </span> <span class=\"os-number\">11.12</span></figcaption></figure></div></li> <li class=\"eng sub-en\">State your decision.</li><li class=\"vn sub-vi\">Nêu quyết định của bạn.</li> <li class=\"eng sub-en\">State your conclusion in a complete sentence.</li><li class=\"vn sub-vi\">Nêu kết luận của bạn bằng một câu hoàn chỉnh.</li> </ol>",
+      "items": [
+        {
+          "en": "H0: ________",
+          "vi": "H0: ________"
+        },
+        {
+          "en": "Ha: ________",
+          "vi": "Ha: ________"
+        },
+        {
+          "en": "What distribution should you use for a hypothesis test?",
+          "vi": "Bạn nên sử dụng phân phối nào để kiểm định giả thuyết?"
+        },
+        {
+          "en": "Why did you choose this distribution?",
+          "vi": "Tại sao bạn chọn phân phối này?"
+        },
+        {
+          "en": "Calculate the test statistic.",
+          "vi": "Tính thống kê kiểm định."
+        },
+        {
+          "en": "Find the p-value.",
+          "vi": "Tìm giá trị p."
+        },
+        {
+          "en": "Sketch a graph of the situation. Label and scale the -axis. Shade the area corresponding to the -value.",
+          "vi": "Phác họa đồ thị cho tình huống này. Ghi nhãn và chia thang đo cho trục x. Tô đậm vùng tương ứng với giá trị p."
+        },
+        {
+          "en": "State your decision.",
+          "vi": "Nêu quyết định của bạn."
+        },
+        {
+          "en": "State your conclusion in a complete sentence.",
+          "vi": "Nêu kết luận của bạn bằng một câu hoàn chỉnh."
+        }
+      ]
+    },
+    {
+      "id": "section-sub-title",
+      "type": "heading",
+      "level": 4,
+      "en": "Discussion Questions",
+      "vi": "Câu hỏi thảo luận",
+      "enClean": "Discussion Questions",
+      "viClean": "Câu hỏi thảo luận"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol class=\"reader-content-list\"><li class=\"vn\">Kết luận trong nghiên cứu của bạn giống hay khác với câu trả lời cho câu hỏi thứ hai trong mục <a href=\"#list-8652384\" aria-label=\"Go to Collect the Data\">Thu thập dữ liệu</a>?</li> <li class=\"vn\">Theo bạn, tại sao điều đó lại xảy ra?</li> </ol>",
+      "listHtmlEn": "<ol class=\"reader-content-list\"><li class=\"eng\"> Is the conclusion of your study the same as or different from your answer to answer to question two under <a href=\"#list-8652384\" aria-label=\"Go to Collect the Data\">Collect the Data</a>?</li> <li class=\"eng\"> Why do you think that occurred?</li> </ol>",
+      "listHtmlBilingual": "<ol class=\"reader-content-list\"><li class=\"eng sub-en\"> Is the conclusion of your study the same as or different from your answer to answer to question two under <a href=\"#list-8652384\" aria-label=\"Go to Collect the Data\">Collect the Data</a>?</li><li class=\"vn sub-vi\">Kết luận trong nghiên cứu của bạn giống hay khác với câu trả lời cho câu hỏi thứ hai trong mục <a href=\"#list-8652384\" aria-label=\"Go to Collect the Data\">Thu thập dữ liệu</a>?</li> <li class=\"eng sub-en\"> Why do you think that occurred?</li><li class=\"vn sub-vi\">Theo bạn, tại sao điều đó lại xảy ra?</li> </ol>",
+      "items": [
+        {
+          "en": "Is the conclusion of your study the same as or different from your answer to answer to question two under Collect the Data?",
+          "vi": "Kết luận trong nghiên cứu của bạn giống hay khác với câu trả lời cho câu hỏi thứ hai trong mục Thu thập dữ liệu?"
+        },
+        {
+          "en": "Why do you think that occurred?",
+          "vi": "Theo bạn, tại sao điều đó lại xảy ra?"
+        }
+      ]
+    }
+  ]
+}

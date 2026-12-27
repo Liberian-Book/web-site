@@ -1,0 +1,1032 @@
+{
+  "slug": "13-2-measures-of-spread",
+  "bookSlug": "principles-finance",
+  "chapter": "chapter-13",
+  "titleVi": "13.2 Các thước đo độ phân tán",
+  "totalBlocks": 41,
+  "blocks": [
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 1,
+      "en": "<span class=\"os-number\">13.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Measures of Spread</span>",
+      "vi": "<span class=\"os-number\">13.2</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thước đo độ phân tán</span>",
+      "enClean": "13.2 Measures of Spread",
+      "viClean": "13.2 Các thước đo độ phân tán"
+    },
+    {
+      "id": "page_97a226f5-360b-4081-af5d-5a765fe6b1a0_titlecreatedbycookbook",
+      "type": "heading",
+      "level": 2,
+      "en": "<span class=\"os-number\">13.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Measures of Spread</span>",
+      "vi": "<span class=\"os-number\">13.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Các thước đo độ phân tán</span>",
+      "enClean": "13.2 Measures of Spread",
+      "viClean": "13.2 Các thước đo độ phân tán"
+    },
+    {
+      "id": "sect-00001",
+      "type": "learning-objectives",
+      "titleVi": "Mục tiêu học tập",
+      "titleEn": "Learning Objectives",
+      "leadVi": "Đến cuối phần này, bạn sẽ có thể:",
+      "leadEn": "By the end of this section, you will be able to:",
+      "items": [
+        {
+          "en": "Define and calculate standard deviation for a data set.",
+          "vi": "Định nghĩa và tính độ lệch chuẩn của một tập dữ liệu."
+        },
+        {
+          "en": "Define and calculate variance for a data set.",
+          "vi": "Định nghĩa và tính phương sai của một tập dữ liệu."
+        },
+        {
+          "en": "Explain the relationship between standard deviation and variance.",
+          "vi": "Giải thích mối quan hệ giữa độ lệch chuẩn và phương sai."
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Standard Deviation",
+      "vi": "Độ lệch chuẩn",
+      "enClean": "Standard Deviation",
+      "viClean": "Độ lệch chuẩn"
+    },
+    {
+      "id": "para-00002",
+      "type": "paragraph",
+      "en": "An important characteristic of any set of data is the variation in the data. In some data sets, the data values are concentrated close to the mean; in other data sets, the data values are more widely spread out. For example, an investor might examine the yearly returns for Stock A, which are 1%, 2%, -1%, 0%, and 3%, and compare them to the yearly returns for Stock B, which are -9%, 2%, 15%, -5%, and 0%.",
+      "vi": "Một đặc điểm quan trọng của mọi tập dữ liệu là mức độ biến thiên của dữ liệu. Trong một số tập dữ liệu, các giá trị tập trung gần giá trị trung bình; trong những tập dữ liệu khác, các giá trị phân tán rộng hơn. Chẳng hạn, một nhà đầu tư có thể xem xét tỷ suất sinh lời hằng năm của cổ phiếu A lần lượt là 1%, 2%, -1%, 0% và 3%, rồi so sánh với tỷ suất sinh lời hằng năm của cổ phiếu B lần lượt là -9%, 2%, 15%, -5% và 0%.",
+      "enClean": "An important characteristic of any set of data is the variation in the data. In some data sets, the data values are concentrated close to the mean; in other data sets, the data values are more widely spread out. For example, an investor might examine the yearly returns for Stock A, which are 1%, 2%, -1%, 0%, and 3%, and compare them to the yearly returns for Stock B, which are -9%, 2%, 15%, -5%, and 0%.",
+      "viClean": "Một đặc điểm quan trọng của mọi tập dữ liệu là mức độ biến thiên của dữ liệu. Trong một số tập dữ liệu, các giá trị tập trung gần giá trị trung bình; trong những tập dữ liệu khác, các giá trị phân tán rộng hơn. Chẳng hạn, một nhà đầu tư có thể xem xét tỷ suất sinh lời hằng năm của cổ phiếu A lần lượt là 1%, 2%, -1%, 0% và 3%, rồi so sánh với tỷ suất sinh lời hằng năm của cổ phiếu B lần lượt là -9%, 2%, 15%, -5% và 0%."
+    },
+    {
+      "id": "para-00003",
+      "type": "paragraph",
+      "en": "Notice that Stock B exhibits more volatility in yearly returns than Stock A. The investor may want to quantify this variation in order to make the best investment decisions for a particular investment objective.",
+      "vi": "Có thể thấy tỷ suất sinh lời hằng năm của cổ phiếu B biến động mạnh hơn cổ phiếu A. Nhà đầu tư có thể muốn định lượng mức độ biến thiên này để đưa ra các quyết định đầu tư phù hợp nhất với mục tiêu đầu tư cụ thể.",
+      "enClean": "Notice that Stock B exhibits more volatility in yearly returns than Stock A. The investor may want to quantify this variation in order to make the best investment decisions for a particular investment objective.",
+      "viClean": "Có thể thấy tỷ suất sinh lời hằng năm của cổ phiếu B biến động mạnh hơn cổ phiếu A. Nhà đầu tư có thể muốn định lượng mức độ biến thiên này để đưa ra các quyết định đầu tư phù hợp nhất với mục tiêu đầu tư cụ thể."
+    },
+    {
+      "id": "para-00004",
+      "type": "paragraph",
+      "en": "The most common measure of variation, or spread, is standard deviation. The <span data-type=\"term\" id=\"term-00001\" group-by=\"s\">standard deviation</span> of a data set is a measure of how far the data values are from their mean. A standard deviation",
+      "vi": "Thước đo phổ biến nhất về mức độ biến thiên, hay độ phân tán, là độ lệch chuẩn. <span data-type=\"term\" id=\"term-00001\" group-by=\"s\">Độ lệch chuẩn</span> của một tập dữ liệu là thước đo khoảng cách giữa các giá trị dữ liệu và giá trị trung bình của chúng. Độ lệch chuẩn",
+      "enClean": "The most common measure of variation, or spread, is standard deviation. The standard deviation of a data set is a measure of how far the data values are from their mean. A standard deviation",
+      "viClean": "Thước đo phổ biến nhất về mức độ biến thiên, hay độ phân tán, là độ lệch chuẩn. Độ lệch chuẩn của một tập dữ liệu là thước đo khoảng cách giữa các giá trị dữ liệu và giá trị trung bình của chúng. Độ lệch chuẩn"
+    },
+    {
+      "id": "list-00002",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"vn\">cung cấp một thước đo bằng số về mức độ biến thiên tổng thể của một tập dữ liệu; và</li> <li class=\"vn\">có thể được dùng để xác định một giá trị dữ liệu cụ thể nằm gần hay xa giá trị trung bình.</li> </ul>",
+      "listHtmlEn": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng\">provides a numerical measure of the overall amount of variation in a data set; and</li> <li class=\"eng\">can be used to determine whether a particular data value is close to or far from the mean.</li> </ul>",
+      "listHtmlBilingual": "<ul id=\"list-00002\" class=\"reader-content-list\"> <li class=\"eng sub-en\">provides a numerical measure of the overall amount of variation in a data set; and</li><li class=\"vn sub-vi\">cung cấp một thước đo bằng số về mức độ biến thiên tổng thể của một tập dữ liệu; và</li> <li class=\"eng sub-en\">can be used to determine whether a particular data value is close to or far from the mean.</li><li class=\"vn sub-vi\">có thể được dùng để xác định một giá trị dữ liệu cụ thể nằm gần hay xa giá trị trung bình.</li> </ul>",
+      "items": [
+        {
+          "en": "provides a numerical measure of the overall amount of variation in a data set; and",
+          "vi": "cung cấp một thước đo bằng số về mức độ biến thiên tổng thể của một tập dữ liệu; và"
+        },
+        {
+          "en": "can be used to determine whether a particular data value is close to or far from the mean.",
+          "vi": "có thể được dùng để xác định một giá trị dữ liệu cụ thể nằm gần hay xa giá trị trung bình."
+        }
+      ]
+    },
+    {
+      "id": "para-00005",
+      "type": "paragraph",
+      "en": "<em data-effect=\"italics\">The standard deviation provides a measure of the overall variation in a data set.</em> The standard deviation is always positive or zero. It is small when the data values are all concentrated close to the mean, exhibiting little variation or spread. It is larger when the data values are more spread out from the mean, exhibiting more variation.",
+      "vi": "<em data-effect=\"italics\">Độ lệch chuẩn đo lường mức độ biến động tổng thể của một tập dữ liệu.</em> Độ lệch chuẩn luôn dương hoặc bằng không. Độ lệch chuẩn nhỏ khi các giá trị dữ liệu tập trung gần giá trị trung bình, cho thấy mức độ biến động hoặc độ phân tán thấp. Độ lệch chuẩn lớn hơn khi các giá trị dữ liệu phân tán xa giá trị trung bình hơn, cho thấy mức độ biến động cao hơn.",
+      "enClean": "The standard deviation provides a measure of the overall variation in a data set. The standard deviation is always positive or zero. It is small when the data values are all concentrated close to the mean, exhibiting little variation or spread. It is larger when the data values are more spread out from the mean, exhibiting more variation.",
+      "viClean": "Độ lệch chuẩn đo lường mức độ biến động tổng thể của một tập dữ liệu. Độ lệch chuẩn luôn dương hoặc bằng không. Độ lệch chuẩn nhỏ khi các giá trị dữ liệu tập trung gần giá trị trung bình, cho thấy mức độ biến động hoặc độ phân tán thấp. Độ lệch chuẩn lớn hơn khi các giá trị dữ liệu phân tán xa giá trị trung bình hơn, cho thấy mức độ biến động cao hơn."
+    },
+    {
+      "id": "para-00006",
+      "type": "paragraph",
+      "en": "Suppose that we are studying the variability of two different stocks, Stock A and Stock B. The average stock price for both stocks is $5. For Stock A, the standard deviation of the stock price is 2, whereas the standard deviation for Stock B is 4. Because Stock B has a higher standard deviation, we know that there is more variation in the stock price for Stock B than in the price for Stock A.",
+      "vi": "Giả sử chúng ta đang nghiên cứu mức độ biến động của hai cổ phiếu khác nhau, cổ phiếu A và cổ phiếu B. Giá cổ phiếu trung bình của cả hai cổ phiếu đều là 5 USD. Độ lệch chuẩn của giá cổ phiếu A là 2, trong khi độ lệch chuẩn của giá cổ phiếu B là 4. Vì cổ phiếu B có độ lệch chuẩn cao hơn, chúng ta biết rằng giá cổ phiếu B biến động nhiều hơn giá cổ phiếu A.",
+      "enClean": "Suppose that we are studying the variability of two different stocks, Stock A and Stock B. The average stock price for both stocks is $5. For Stock A, the standard deviation of the stock price is 2, whereas the standard deviation for Stock B is 4. Because Stock B has a higher standard deviation, we know that there is more variation in the stock price for Stock B than in the price for Stock A.",
+      "viClean": "Giả sử chúng ta đang nghiên cứu mức độ biến động của hai cổ phiếu khác nhau, cổ phiếu A và cổ phiếu B. Giá cổ phiếu trung bình của cả hai cổ phiếu đều là 5 USD. Độ lệch chuẩn của giá cổ phiếu A là 2, trong khi độ lệch chuẩn của giá cổ phiếu B là 4. Vì cổ phiếu B có độ lệch chuẩn cao hơn, chúng ta biết rằng giá cổ phiếu B biến động nhiều hơn giá cổ phiếu A."
+    },
+    {
+      "id": "para-00007",
+      "type": "paragraph",
+      "en": "There are two different formulas for calculating standard deviation. Which formula to use depends on whether the data represents a sample or a population. The notation <em data-effect=\"italics\">s</em> is used to represent the sample standard deviation, and the notation <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>σ</mi></mrow></math></span> is used to represent the population standard deviation. In the formulas shown below, <em data-effect=\"italics\">x̄</em> is the sample mean, <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi></mrow></math></span></em> is the population mean, <em data-effect=\"italics\">n</em> is the sample size, and <em data-effect=\"italics\">N</em> is the population size.",
+      "vi": "Có hai công thức khác nhau để tính độ lệch chuẩn. Việc sử dụng công thức nào phụ thuộc vào việc dữ liệu đại diện cho mẫu hay tổng thể. Ký hiệu <em data-effect=\"italics\">s</em> được dùng để biểu thị độ lệch chuẩn mẫu, còn ký hiệu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>σ</mi></mrow></math></span> được dùng để biểu thị độ lệch chuẩn tổng thể. Trong các công thức dưới đây, <em data-effect=\"italics\">x̄</em> là giá trị trung bình mẫu, <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi>μ</mi></mrow></math></span></em> là giá trị trung bình tổng thể, <em data-effect=\"italics\">n</em> là cỡ mẫu và <em data-effect=\"italics\">N</em> là quy mô tổng thể.",
+      "enClean": "There are two different formulas for calculating standard deviation. Which formula to use depends on whether the data represents a sample or a population. The notation s is used to represent the sample standard deviation, and the notation σ is used to represent the population standard deviation. In the formulas shown below, x̄ is the sample mean, μ is the population mean, n is the sample size, and N is the population size.",
+      "viClean": "Có hai công thức khác nhau để tính độ lệch chuẩn. Việc sử dụng công thức nào phụ thuộc vào việc dữ liệu đại diện cho mẫu hay tổng thể. Ký hiệu s được dùng để biểu thị độ lệch chuẩn mẫu, còn ký hiệu σ được dùng để biểu thị độ lệch chuẩn tổng thể. Trong các công thức dưới đây, x̄ là giá trị trung bình mẫu, μ là giá trị trung bình tổng thể, n là cỡ mẫu và N là quy mô tổng thể."
+    },
+    {
+      "id": "para-00008",
+      "type": "paragraph",
+      "en": "Formula for the sample standard deviation:",
+      "vi": "Công thức tính độ lệch chuẩn mẫu:",
+      "enClean": "Formula for the sample standard deviation:",
+      "viClean": "Công thức tính độ lệch chuẩn mẫu:"
+    },
+    {
+      "id": "eq-00001",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo mathvariant=\"italic\">&nbsp;</mo><mover><mi mathvariant=\"italic\">x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.8)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\"> </mo><mo>-</mo><mo mathvariant=\"italic\"> </mo><mover><mi mathvariant=\"italic\">x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\"> </mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mrow></mfrac></msqrt></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.8)</div></div>",
+      "enClean": "s = √((∑(x - x^(¯)())^2)/(n - 1))",
+      "viClean": "s = √((∑(x - x^(¯)())^2)/(n - 1))"
+    },
+    {
+      "id": "para-00009",
+      "type": "paragraph",
+      "en": "Formula for the population standard deviation:",
+      "vi": "Công thức tính độ lệch chuẩn tổng thể:",
+      "enClean": "Formula for the population standard deviation:",
+      "viClean": "Công thức tính độ lệch chuẩn tổng thể:"
+    },
+    {
+      "id": "eq-00002",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mo>&nbsp;</mo><mi>σ</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mi>μ</mi><msup><mo>)</mo><mn>2</mn></msup></mrow></mrow><mi>N</mi></mfrac></msqrt></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.9)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mo>&#xA0;</mo><mi>σ</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mi>μ</mi><msup><mo>)</mo><mn>2</mn></msup></mrow></mrow><mi>N</mi></mfrac></msqrt></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.9)</div></div>",
+      "enClean": "σ = √((∑(x - μ())^2)/N)",
+      "viClean": "σ = √((∑(x - μ())^2)/N)"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Variance",
+      "vi": "Phương sai",
+      "enClean": "Variance",
+      "viClean": "Phương sai"
+    },
+    {
+      "id": "para-00010",
+      "type": "paragraph",
+      "en": "<span data-type=\"term\" id=\"term-00002\" group-by=\"V\">Variance</span> also provides a measure of the spread of data values. The variance of a data set measures the extent to which each data value differs from the mean. The more the individual data values differ from the mean, the larger the variance. Both the standard deviation and the variance provide similar information.",
+      "vi": "<span data-type=\"term\" id=\"term-00002\" group-by=\"V\">Phương sai</span> cũng đo lường mức độ phân tán của các giá trị dữ liệu. Phương sai của một tập dữ liệu đo lường mức độ chênh lệch giữa từng giá trị dữ liệu và giá trị trung bình. Các giá trị dữ liệu riêng lẻ càng chênh lệch nhiều so với giá trị trung bình thì phương sai càng lớn. Độ lệch chuẩn và phương sai cung cấp thông tin tương tự nhau.",
+      "enClean": "Variance also provides a measure of the spread of data values. The variance of a data set measures the extent to which each data value differs from the mean. The more the individual data values differ from the mean, the larger the variance. Both the standard deviation and the variance provide similar information.",
+      "viClean": "Phương sai cũng đo lường mức độ phân tán của các giá trị dữ liệu. Phương sai của một tập dữ liệu đo lường mức độ chênh lệch giữa từng giá trị dữ liệu và giá trị trung bình. Các giá trị dữ liệu riêng lẻ càng chênh lệch nhiều so với giá trị trung bình thì phương sai càng lớn. Độ lệch chuẩn và phương sai cung cấp thông tin tương tự nhau."
+    },
+    {
+      "id": "para-00011",
+      "type": "paragraph",
+      "en": "In a finance application, variance can be used to determine the volatility of an investment and therefore to help guide financial decisions. For example, a more cautious investor might opt for investments with low volatility.",
+      "vi": "Trong lĩnh vực tài chính, phương sai có thể được sử dụng để xác định mức độ biến động của một khoản đầu tư, qua đó hỗ trợ đưa ra các quyết định tài chính. Chẳng hạn, một nhà đầu tư thận trọng hơn có thể chọn các khoản đầu tư có mức độ biến động thấp.",
+      "enClean": "In a finance application, variance can be used to determine the volatility of an investment and therefore to help guide financial decisions. For example, a more cautious investor might opt for investments with low volatility.",
+      "viClean": "Trong lĩnh vực tài chính, phương sai có thể được sử dụng để xác định mức độ biến động của một khoản đầu tư, qua đó hỗ trợ đưa ra các quyết định tài chính. Chẳng hạn, một nhà đầu tư thận trọng hơn có thể chọn các khoản đầu tư có mức độ biến động thấp."
+    },
+    {
+      "id": "para-00012",
+      "type": "paragraph",
+      "en": "Similar to standard deviation, the formula used to calculate variance also depends on whether the data is collected from a sample or a population. The notation <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mi>s</mi><mn>2</mn></msup></mrow></math></span> is used to represent the sample variance, and the notation <em data-effect=\"italics\">σ</em><sup>2</sup> is used to represent the population variance.",
+      "vi": "Tương tự như độ lệch chuẩn, công thức tính phương sai cũng phụ thuộc vào việc dữ liệu được thu thập từ một mẫu hay một tổng thể. Ký hiệu <span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mi>s</mi><mn>2</mn></msup></mrow></math></span> được dùng để biểu thị phương sai mẫu, còn ký hiệu <em data-effect=\"italics\">σ</em><sup>2</sup> được dùng để biểu thị phương sai tổng thể.",
+      "enClean": "Similar to standard deviation, the formula used to calculate variance also depends on whether the data is collected from a sample or a population. The notation s2 is used to represent the sample variance, and the notation σ2 is used to represent the population variance.",
+      "viClean": "Tương tự như độ lệch chuẩn, công thức tính phương sai cũng phụ thuộc vào việc dữ liệu được thu thập từ một mẫu hay một tổng thể. Ký hiệu s2 được dùng để biểu thị phương sai mẫu, còn ký hiệu σ2 được dùng để biểu thị phương sai tổng thể."
+    },
+    {
+      "id": "para-00013",
+      "type": "paragraph",
+      "en": "Formula for the sample variance:",
+      "vi": "Công thức tính phương sai mẫu:",
+      "enClean": "Formula for the sample variance:",
+      "viClean": "Công thức tính phương sai mẫu:"
+    },
+    {
+      "id": "eq-00003",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo mathvariant=\"italic\">&nbsp;</mo><mover><mi>x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.10)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\"> </mo><mo>-</mo><mo mathvariant=\"italic\"> </mo><mover><mi>x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\"> </mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mrow></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.10)</div></div>",
+      "enClean": "s^2 = (∑(x - x^(¯)())^2)/(n - 1)",
+      "viClean": "s^2 = (∑(x - x^(¯)())^2)/(n - 1)"
+    },
+    {
+      "id": "para-00014",
+      "type": "paragraph",
+      "en": "Formula for the population variance:",
+      "vi": "Công thức tính phương sai tổng thể:",
+      "enClean": "Formula for the population variance:",
+      "viClean": "Công thức tính phương sai tổng thể:"
+    },
+    {
+      "id": "eq-00004",
+      "type": "paragraph",
+      "en": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mo>&nbsp;</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mi>μ</mi><msup><mo>)</mo><mn>2</mn></msup></mrow></mrow><mi>N</mi></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.11)</div></div>",
+      "vi": "<div data-type=\"equation\" style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:12px 16px;background:#ffffff;border:1px solid #e7e5e4;border-radius:8px;overflow-x:auto;\"><div style=\"flex:1;min-width:0;overflow-x:auto;text-align:center;\"><math display=\"block\"><mrow><mo>&#xA0;</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mi>μ</mi><msup><mo>)</mo><mn>2</mn></msup></mrow></mrow><mi>N</mi></mfrac></mrow></math></div><div class=\"os-equation-number\" style=\"font-weight:600;color:#57534e;white-space:nowrap;padding-left:12px;\">(13.11)</div></div>",
+      "enClean": "σ^2 = (∑(x - μ())^2)/N",
+      "viClean": "σ^2 = (∑(x - μ())^2)/N"
+    },
+    {
+      "id": "para-00015",
+      "type": "paragraph",
+      "en": "This is the method to calculate standard deviation and variance for a sample:",
+      "vi": "Sau đây là phương pháp tính độ lệch chuẩn và phương sai của một mẫu:",
+      "enClean": "This is the method to calculate standard deviation and variance for a sample:",
+      "viClean": "Sau đây là phương pháp tính độ lệch chuẩn và phương sai của một mẫu:"
+    },
+    {
+      "id": "list-00003",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00003\" class=\"reader-content-list\"> <li class=\"vn\">Trước tiên, hãy tính giá trị trung bình <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math> của tập dữ liệu bằng cách cộng các giá trị dữ liệu rồi chia tổng cho số lượng giá trị dữ liệu.</li> <li class=\"vn\">Lập một bảng gồm ba cột và liệt kê các giá trị dữ liệu trong tập dữ liệu ở cột thứ nhất.</li> <li class=\"vn\">Ở mỗi hàng, lấy giá trị dữ liệu <math display=\"inline\"><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo>)</mo></mrow></math> trừ đi giá trị trung bình, rồi ghi hiệu số vào cột thứ hai. Lưu ý rằng các giá trị trong cột này có thể dương hoặc âm. Tổng các giá trị trong cột này bằng không.</li> <li class=\"vn\">Ở cột thứ ba, bình phương giá trị trong cột thứ hai của từng hàng. Vì vậy, cột thứ ba sẽ chứa đại lượng (Giá trị dữ liệu – Giá trị trung bình)<sup>2</sup> cho mỗi hàng. Ta có thể viết đại lượng này là <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi>x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>. Lưu ý rằng các giá trị trong cột thứ ba luôn dương vì chúng là bình phương.</li> <li class=\"vn\">Cộng tất cả các giá trị trong cột thứ ba. Tổng này có thể được viết là <math display=\"inline\"><mrow><mo>∑</mo><mstyle displaystyle=\"false\"><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mstyle></mrow></math>.</li> <li class=\"vn\">Chia tổng này cho đại lượng (<em data-effect=\"italics\">n</em> – 1), trong đó <em data-effect=\"italics\">n</em> là số điểm dữ liệu. Ta có thể viết phép tính này là <math display=\"inline\"><mrow><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li> <li class=\"vn\">Kết quả này được gọi là phương sai mẫu, ký hiệu là <em data-effect=\"italics\">s</em><sup>2</sup>. Do đó, công thức tính phương sai mẫu là <math display=\"inline\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li> <li class=\"vn\">Tiếp theo, lấy căn bậc hai của phương sai mẫu. Giá trị này là độ lệch chuẩn mẫu, ký hiệu là <em data-effect=\"italics\">s</em>. Do đó, công thức tính độ lệch chuẩn mẫu là <math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo mathvariant=\"italic\">&nbsp;</mo><mover><mi mathvariant=\"italic\">x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt></mrow></math>.</li> <li class=\"vn\">Quy tắc làm tròn: Phương sai mẫu và độ lệch chuẩn mẫu thường được làm tròn lấy thêm một chữ số thập phân so với các giá trị dữ liệu.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng\">First, find the mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math> of the data set by adding the data values and dividing the sum by the number of data values.</li> <li class=\"eng\">Set up a table with three columns, and in the first column, list the data values in the data set.</li> <li class=\"eng\">For each row, subtract the mean from the data value <math display=\"inline\"><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo>)</mo></mrow></math>, and enter the difference in the second column. Note that the values in this column may be positive or negative. The sum of the values in this column will be zero.</li> <li class=\"eng\">In the third column, for each row, square the value in the second column. So this third column will contain the quantity (Data Value – Mean)<sup>2</sup> for each row. We can write this quantity as <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi>x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>. Note that the values in this third column will always be positive because they represent a squared quantity.</li> <li class=\"eng\">Add up all the values in the third column. This sum can be written as <math display=\"inline\"><mrow><mo>∑</mo><mstyle displaystyle=\"false\"><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mstyle></mrow></math>.</li> <li class=\"eng\">Divide this sum by the quantity (<em data-effect=\"italics\">n</em> – 1), where <em data-effect=\"italics\">n</em> is the number of data points. We can write this as <math display=\"inline\"><mrow><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li> <li class=\"eng\">This result is called the sample variance, denoted by <em data-effect=\"italics\">s</em><sup>2</sup>. Thus, the formula for the sample variance is <math display=\"inline\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li> <li class=\"eng\">Now take the square root of the sample variance. This value is the sample standard deviation, called <em data-effect=\"italics\">s</em>. Thus, the formula for the sample standard deviation is <math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo mathvariant=\"italic\">&nbsp;</mo><mover><mi mathvariant=\"italic\">x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt></mrow></math>.</li> <li class=\"eng\">Round-off rule: The sample variance and sample standard deviation are typically rounded to one more decimal place than the data values themselves.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00003\" class=\"reader-content-list\"> <li class=\"eng sub-en\">First, find the mean <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math> of the data set by adding the data values and dividing the sum by the number of data values.</li><li class=\"vn sub-vi\">Trước tiên, hãy tính giá trị trung bình <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover></mrow></math> của tập dữ liệu bằng cách cộng các giá trị dữ liệu rồi chia tổng cho số lượng giá trị dữ liệu.</li> <li class=\"eng sub-en\">Set up a table with three columns, and in the first column, list the data values in the data set.</li><li class=\"vn sub-vi\">Lập một bảng gồm ba cột và liệt kê các giá trị dữ liệu trong tập dữ liệu ở cột thứ nhất.</li> <li class=\"eng sub-en\">For each row, subtract the mean from the data value <math display=\"inline\"><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo>)</mo></mrow></math>, and enter the difference in the second column. Note that the values in this column may be positive or negative. The sum of the values in this column will be zero.</li><li class=\"vn sub-vi\">Ở mỗi hàng, lấy giá trị dữ liệu <math display=\"inline\"><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo>)</mo></mrow></math> trừ đi giá trị trung bình, rồi ghi hiệu số vào cột thứ hai. Lưu ý rằng các giá trị trong cột này có thể dương hoặc âm. Tổng các giá trị trong cột này bằng không.</li> <li class=\"eng sub-en\">In the third column, for each row, square the value in the second column. So this third column will contain the quantity (Data Value – Mean)<sup>2</sup> for each row. We can write this quantity as <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi>x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>. Note that the values in this third column will always be positive because they represent a squared quantity.</li><li class=\"vn sub-vi\">Ở cột thứ ba, bình phương giá trị trong cột thứ hai của từng hàng. Vì vậy, cột thứ ba sẽ chứa đại lượng (Giá trị dữ liệu – Giá trị trung bình)<sup>2</sup> cho mỗi hàng. Ta có thể viết đại lượng này là <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi>x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>. Lưu ý rằng các giá trị trong cột thứ ba luôn dương vì chúng là bình phương.</li> <li class=\"eng sub-en\">Add up all the values in the third column. This sum can be written as <math display=\"inline\"><mrow><mo>∑</mo><mstyle displaystyle=\"false\"><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mstyle></mrow></math>.</li><li class=\"vn sub-vi\">Cộng tất cả các giá trị trong cột thứ ba. Tổng này có thể được viết là <math display=\"inline\"><mrow><mo>∑</mo><mstyle displaystyle=\"false\"><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mstyle></mrow></math>.</li> <li class=\"eng sub-en\">Divide this sum by the quantity (<em data-effect=\"italics\">n</em> – 1), where <em data-effect=\"italics\">n</em> is the number of data points. We can write this as <math display=\"inline\"><mrow><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li><li class=\"vn sub-vi\">Chia tổng này cho đại lượng (<em data-effect=\"italics\">n</em> – 1), trong đó <em data-effect=\"italics\">n</em> là số điểm dữ liệu. Ta có thể viết phép tính này là <math display=\"inline\"><mrow><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li> <li class=\"eng sub-en\">This result is called the sample variance, denoted by <em data-effect=\"italics\">s</em><sup>2</sup>. Thus, the formula for the sample variance is <math display=\"inline\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li><li class=\"vn sub-vi\">Kết quả này được gọi là phương sai mẫu, ký hiệu là <em data-effect=\"italics\">s</em><sup>2</sup>. Do đó, công thức tính phương sai mẫu là <math display=\"inline\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></mrow></math>.</li> <li class=\"eng sub-en\">Now take the square root of the sample variance. This value is the sample standard deviation, called <em data-effect=\"italics\">s</em>. Thus, the formula for the sample standard deviation is <math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo mathvariant=\"italic\">&nbsp;</mo><mover><mi mathvariant=\"italic\">x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt></mrow></math>.</li><li class=\"vn sub-vi\">Tiếp theo, lấy căn bậc hai của phương sai mẫu. Giá trị này là độ lệch chuẩn mẫu, ký hiệu là <em data-effect=\"italics\">s</em>. Do đó, công thức tính độ lệch chuẩn mẫu là <math display=\"inline\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><mo>(</mo><mi>x</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo mathvariant=\"italic\">&nbsp;</mo><mover><mi mathvariant=\"italic\">x</mi><mo mathvariant=\"italic\">¯</mo></mover><msup><mo>)</mo><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo mathvariant=\"italic\">&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt></mrow></math>.</li> <li class=\"eng sub-en\">Round-off rule: The sample variance and sample standard deviation are typically rounded to one more decimal place than the data values themselves.</li><li class=\"vn sub-vi\">Quy tắc làm tròn: Phương sai mẫu và độ lệch chuẩn mẫu thường được làm tròn lấy thêm một chữ số thập phân so với các giá trị dữ liệu.</li> </ol>",
+      "items": [
+        {
+          "en": "First, find the mean x¯ of the data set by adding the data values and dividing the sum by the number of data values.",
+          "vi": "Trước tiên, hãy tính giá trị trung bình x¯ của tập dữ liệu bằng cách cộng các giá trị dữ liệu rồi chia tổng cho số lượng giá trị dữ liệu."
+        },
+        {
+          "en": "Set up a table with three columns, and in the first column, list the data values in the data set.",
+          "vi": "Lập một bảng gồm ba cột và liệt kê các giá trị dữ liệu trong tập dữ liệu ở cột thứ nhất."
+        },
+        {
+          "en": "For each row, subtract the mean from the data value (x-x¯), and enter the difference in the second column. Note that the values in this column may be positive or negative. The sum of the values in this column will be zero.",
+          "vi": "Ở mỗi hàng, lấy giá trị dữ liệu (x-x¯) trừ đi giá trị trung bình, rồi ghi hiệu số vào cột thứ hai. Lưu ý rằng các giá trị trong cột này có thể dương hoặc âm. Tổng các giá trị trong cột này bằng không."
+        },
+        {
+          "en": "In the third column, for each row, square the value in the second column. So this third column will contain the quantity (Data Value – Mean)2 for each row. We can write this quantity as x - x¯2x - x¯2. Note that the values in this third column will always be positive because they represent a squared quantity.",
+          "vi": "Ở cột thứ ba, bình phương giá trị trong cột thứ hai của từng hàng. Vì vậy, cột thứ ba sẽ chứa đại lượng (Giá trị dữ liệu – Giá trị trung bình)2 cho mỗi hàng. Ta có thể viết đại lượng này là x - x¯2x - x¯2. Lưu ý rằng các giá trị trong cột thứ ba luôn dương vì chúng là bình phương."
+        },
+        {
+          "en": "Add up all the values in the third column. This sum can be written as ∑x-x¯2∑x-x¯2.",
+          "vi": "Cộng tất cả các giá trị trong cột thứ ba. Tổng này có thể được viết là ∑x-x¯2∑x-x¯2."
+        },
+        {
+          "en": "Divide this sum by the quantity (n – 1), where n is the number of data points. We can write this as ∑x - x¯2n - 1∑x - x¯2n - 1.",
+          "vi": "Chia tổng này cho đại lượng (n – 1), trong đó n là số điểm dữ liệu. Ta có thể viết phép tính này là ∑x - x¯2n - 1∑x - x¯2n - 1."
+        },
+        {
+          "en": "This result is called the sample variance, denoted by s2. Thus, the formula for the sample variance is s2=∑x - x¯2n - 1s2=∑x - x¯2n - 1.",
+          "vi": "Kết quả này được gọi là phương sai mẫu, ký hiệu là s2. Do đó, công thức tính phương sai mẫu là s2=∑x - x¯2n - 1s2=∑x - x¯2n - 1."
+        },
+        {
+          "en": "Now take the square root of the sample variance. This value is the sample standard deviation, called s. Thus, the formula for the sample standard deviation is s=∑(x - x¯)2n - 1.",
+          "vi": "Tiếp theo, lấy căn bậc hai của phương sai mẫu. Giá trị này là độ lệch chuẩn mẫu, ký hiệu là s. Do đó, công thức tính độ lệch chuẩn mẫu là s=∑(x - x¯)2n - 1."
+        },
+        {
+          "en": "Round-off rule: The sample variance and sample standard deviation are typically rounded to one more decimal place than the data values themselves.",
+          "vi": "Quy tắc làm tròn: Phương sai mẫu và độ lệch chuẩn mẫu thường được làm tròn lấy thêm một chữ số thập phân so với các giá trị dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "note-00001",
+      "type": "callout",
+      "titleVi": "Suy ngẫm",
+      "titleEn": "Think It Through",
+      "subtitleVi": "Tính độ lệch chuẩn và phương sai",
+      "subtitleEn": "Finding Standard Deviation and Variance",
+      "bodyHtmlVi": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"> <p class=\"vn\" id=\"para-00016\">Một công ty môi giới quảng cáo tuyển dụng vị trí chuyên viên phân tích tài chính mới và nhận được 210 hồ sơ ứng tuyển. Độ tuổi của một mẫu gồm 10 ứng viên cho vị trí này như sau:</p> <div data-type=\"equation\" id=\"eq-00005\"><math display=\"block\"><mrow><mn>40</mn><mo>,</mo><mo>&#xA0;</mo><mn>36</mn><mo>,</mo><mo>&#xA0;</mo><mn>44</mn><mo>,</mo><mo>&#xA0;</mo><mn>51</mn><mo>,</mo><mo>&#xA0;</mo><mn>54</mn><mo>,</mo><mo>&#xA0;</mo><mn>55</mn><mo>,</mo><mo>&#xA0;</mo><mn>39</mn><mo>,</mo><mo>&#xA0;</mo><mn>47</mn><mo>,</mo><mo>&#xA0;</mo><mn>44</mn><mo>,</mo><mo>&#xA0;</mo><mn>50</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.12</span> </div> </div> <p class=\"vn\" id=\"para-00017\">Công ty môi giới muốn xác định độ lệch chuẩn và phương sai của mẫu gồm 10 độ tuổi này.</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"> <p class=\"vn\" id=\"para-00018\"><strong>Lời giải:</strong></p> <p class=\"vn\" id=\"para-00019\">Tính phương sai mẫu và độ lệch chuẩn mẫu bằng cách lập Bảng gồm ba cột (xem <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.3\">Bảng 13.3</a>).</p> <ol id=\"list-00004\"> <li class=\"vn\">Tập dữ liệu là 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.</li> <li class=\"vn\">Tập dữ liệu này có 10 giá trị. Do đó, <math display=\"inline\"><mrow><mi>n</mi><mo>=</mo> <mn>10</mn></mrow></math>.</li> <li class=\"vn\">Giá trị trung bình được tính như sau: <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mn>46</mn></mrow></math>.</li> <li class=\"vn\">Cột 1 sẽ chứa chính các giá trị dữ liệu.</li> <li class=\"vn\">Cột 2 sẽ chứa <math display=\"inline\"><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo></mo></mrow></math>.</li> <li><span class=\"vn\">Cột 3 sẽ chứa <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>.</span><div class=\"os-table\" id=\"table-00001\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\"><thead> <tr> <th data-align=\"center\" scope=\"col\"><p class=\"vn\" id=\"para-00020\">Cột 1</p><p class=\"vn\" id=\"para-00021\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi mathvariant=\"bold-italic\">x</mi></mrow></math></span></p></th> <th data-align=\"center\" scope=\"col\"><p class=\"vn\" id=\"para-00022\">Cột 2</p><p class=\"vn\" id=\"para-00023\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle></mrow></math></span></p></th> <th data-align=\"center\" scope=\"col\"><p class=\"vn\" id=\"para-00024\">Cột 3</p><p class=\"vn\" id=\"para-00025\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle><mn mathvariant=\"bold\">2</mn></msup></mrow></math></span></p></th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">40</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>40</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mo>-</mo><mn>6</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>6</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>36</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">36</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>36</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mo>-</mo><mn>10</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>10</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>100</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">44</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mo>&#xA0;</mo><mo>-</mo><mn>2</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>4</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">51</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>51</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>5</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>5</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>25</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">54</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>54</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>8</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>8</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>64</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">55</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>55</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>9</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>9</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>81</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">39</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>39</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mo>-</mo><mn>7</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>7</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>49</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">47</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>47</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>1</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>1</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>1</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">44</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mo>-</mo><mn>2</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>4</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">50</td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mn>50</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>46</mn><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>4</mn></mrow></math></td> <td class=\"vn\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>4</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&#xA0;</mo><mo>=</mo><mo>&#xA0;</mo><mn>16</mn></mrow></math></td> </tr> <tr> <td class=\"vn\" data-align=\"center\">&nbsp;</td> <td class=\"vn\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&#xA0;</mo><mn mathvariant=\"bold\">0</mn></mrow></math></strong></td> <td class=\"vn\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&#xA0;</mo><mn mathvariant=\"bold\">380</mn></mrow></math></strong></td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label vn\">Bảng</span> <span class=\"os-number\">13.3</span> <span class=\"os-divider\"> </span> <span class=\"os-title vn\" data-type=\"title\">Các phép tính độ lệch chuẩn trong ví dụ về độ tuổi</span> <span class=\"os-divider\"> </span> </div> </div> </li> <li class=\"vn\">Để tính phương sai mẫu, hãy sử dụng công thức tính phương sai mẫu: <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mrow><mn>10</mn><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mn>9</mn></mfrac><mo>≈</mo><mn>42,2</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.13</span> </div> </div></li> <li class=\"vn\">Để tính độ lệch chuẩn mẫu, hãy sử dụng công thức tính độ lệch chuẩn mẫu: <div data-type=\"equation\" id=\"eq-00007\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&#xA0;</mo><mo>-</mo><mo>&#xA0;</mo><mn>1</mn></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mn>380</mn><mn>9</mn></mfrac></msqrt><mo>≈</mo><mn>6,5</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.14</span> </div> </div></li> </ol> </section> </details> </section></div> </div></section>",
+      "bodyHtmlEn": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"> <p class=\"eng\" id=\"para-00016\">A brokerage firm advertises a new financial analyst position and receives 210 applications. The ages of a sample of 10 applicants for the position are as follows:</p> <div data-type=\"equation\" id=\"eq-00005\"><math display=\"block\"><mrow><mn>40</mn><mo>,</mo><mo>&nbsp;</mo><mn>36</mn><mo>,</mo><mo>&nbsp;</mo><mn>44</mn><mo>,</mo><mo>&nbsp;</mo><mn>51</mn><mo>,</mo><mo>&nbsp;</mo><mn>54</mn><mo>,</mo><mo>&nbsp;</mo><mn>55</mn><mo>,</mo><mo>&nbsp;</mo><mn>39</mn><mo>,</mo><mo>&nbsp;</mo><mn>47</mn><mo>,</mo><mo>&nbsp;</mo><mn>44</mn><mo>,</mo><mo>&nbsp;</mo><mn>50</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.12</span> </div> </div> <p class=\"eng\" id=\"para-00017\">The brokerage firm is interested in determining the standard deviation and variance for this sample of 10 ages.</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"> <p class=\"eng\" id=\"para-00018\"><strong>Solution:</strong></p> <p class=\"eng\" id=\"para-00019\">Find the sample variance and sample standard deviation by creating a table with three columns (see <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 13.3\">Table 13.3</a>).</p> <ol id=\"list-00004\"> <li class=\"eng\">The data set is 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.</li> <li class=\"eng\">This data set has 10 data values. Thus, <math display=\"inline\"><mrow><mi>n</mi><mo>=</mo> <mn>10</mn></mrow></math>.</li> <li class=\"eng\">The mean is calculated as <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mn>46</mn></mrow></math>.</li> <li class=\"eng\">Column 1 will contain the data values themselves.</li> <li class=\"eng\">Column 2 will contain <math display=\"inline\"><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo></mo></mrow></math>.</li> <li><span class=\"eng\">Column 3 will contain <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>. </span><div class=\"os-table\" id=\"table-00001\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\"><thead> <tr> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00020\">Column 1</p><p class=\"eng\" id=\"para-00021\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi mathvariant=\"bold-italic\">x</mi></mrow></math></span></p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00022\">Column 2</p><p class=\"eng\" id=\"para-00023\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle></mrow></math></span></p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng\" id=\"para-00024\">Column 3</p><p class=\"eng\" id=\"para-00025\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle><mn mathvariant=\"bold\">2</mn></msup></mrow></math></span></p></th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">40</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>40</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>6</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>6</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>36</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">36</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>36</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>10</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>10</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>100</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">44</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>&nbsp;</mo><mo>-</mo><mn>2</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">51</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>51</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>5</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>5</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>25</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">54</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>54</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>8</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>8</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>64</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">55</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>55</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>9</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>9</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>81</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">39</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>39</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>7</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>7</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>49</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">47</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>47</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>1</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">44</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>2</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">50</td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mn>50</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td> <td class=\"eng\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>4</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn></mrow></math></td> </tr> <tr> <td class=\"eng\" data-align=\"center\">&nbsp;</td> <td class=\"eng\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&nbsp;</mo><mn mathvariant=\"bold\">0</mn></mrow></math></strong></td> <td class=\"eng\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&nbsp;</mo><mn mathvariant=\"bold\">380</mn></mrow></math></strong></td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng\">Table </span> <span class=\"os-number\">13.3</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng\" data-type=\"title\">Calculations for Standard Deviation for Age Example</span> <span class=\"os-divider\"> </span> </div> </div> </li> <li class=\"eng\">To calculate the sample variance, use the sample variance formula: <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mrow><mn>10</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mn>9</mn></mfrac><mo>≈</mo><mn>42.2</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.13</span> </div> </div></li> <li class=\"eng\">To calculate the sample standard deviation, use the sample standard deviation formula: <div data-type=\"equation\" id=\"eq-00007\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mn>380</mn><mn>9</mn></mfrac></msqrt><mo>≈</mo><mn>6.5</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.14</span> </div> </div></li> </ol> </section> </details> </section></div> </div></section>",
+      "bodyHtmlBilingual": "<section> <div class=\"os-note-body\"> <div data-type=\"exercise\" class=\"unnumbered\" id=\"exer-00001\"><header></header><section> <div data-type=\"problem\" id=\"prob-00001\"> <p class=\"eng sub-en\" id=\"para-00016\">A brokerage firm advertises a new financial analyst position and receives 210 applications. The ages of a sample of 10 applicants for the position are as follows:</p><p class=\"vn sub-vi\" id=\"para-00016\">Một công ty môi giới quảng cáo tuyển dụng vị trí chuyên viên phân tích tài chính mới và nhận được 210 hồ sơ ứng tuyển. Độ tuổi của một mẫu gồm 10 ứng viên cho vị trí này như sau:</p> <div data-type=\"equation\" id=\"eq-00005\"><math display=\"block\"><mrow><mn>40</mn><mo>,</mo><mo>&nbsp;</mo><mn>36</mn><mo>,</mo><mo>&nbsp;</mo><mn>44</mn><mo>,</mo><mo>&nbsp;</mo><mn>51</mn><mo>,</mo><mo>&nbsp;</mo><mn>54</mn><mo>,</mo><mo>&nbsp;</mo><mn>55</mn><mo>,</mo><mo>&nbsp;</mo><mn>39</mn><mo>,</mo><mo>&nbsp;</mo><mn>47</mn><mo>,</mo><mo>&nbsp;</mo><mn>44</mn><mo>,</mo><mo>&nbsp;</mo><mn>50</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.12</span> </div> </div> <p class=\"eng sub-en\" id=\"para-00017\">The brokerage firm is interested in determining the standard deviation and variance for this sample of 10 ages.</p><p class=\"vn sub-vi\" id=\"para-00017\">Công ty môi giới muốn xác định độ lệch chuẩn và phương sai của mẫu gồm 10 độ tuổi này.</p> </div> <details data-type=\"solution\" id=\"sol-00001\" aria-label=\"Show/Hide Solution\"> <summary class=\"btn-link ui-toggle\" title=\"Show/Hide Solution\" data-content=\"Show/Hide Solution\"></summary> <section class=\"ui-body\" role=\"alert\"> <p class=\"eng sub-en\" id=\"para-00018\"><strong>Solution:</strong></p><p class=\"vn sub-vi\" id=\"para-00018\"><strong>Lời giải:</strong></p> <p class=\"eng sub-en\" id=\"para-00019\">Find the sample variance and sample standard deviation by creating a table with three columns (see <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 13.3\">Table 13.3</a>).</p><p class=\"vn sub-vi\" id=\"para-00019\">Tính phương sai mẫu và độ lệch chuẩn mẫu bằng cách lập Bảng gồm ba cột (xem <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.3\">Bảng 13.3</a>).</p> <ol id=\"list-00004\"> <li class=\"eng sub-en\">The data set is 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.</li><li class=\"vn sub-vi\">Tập dữ liệu là 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.</li> <li class=\"eng sub-en\">This data set has 10 data values. Thus, <math display=\"inline\"><mrow><mi>n</mi><mo>=</mo> <mn>10</mn></mrow></math>.</li><li class=\"vn sub-vi\">Tập dữ liệu này có 10 giá trị. Do đó, <math display=\"inline\"><mrow><mi>n</mi><mo>=</mo> <mn>10</mn></mrow></math>.</li> <li class=\"eng sub-en\">The mean is calculated as <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mn>46</mn></mrow></math>.</li><li class=\"vn sub-vi\">Giá trị trung bình được tính như sau: <math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo><mn>46</mn></mrow></math>.</li> <li class=\"eng sub-en\">Column 1 will contain the data values themselves.</li><li class=\"vn sub-vi\">Cột 1 sẽ chứa chính các giá trị dữ liệu.</li> <li class=\"eng sub-en\">Column 2 will contain <math display=\"inline\"><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo></mo></mrow></math>.</li><li class=\"vn sub-vi\">Cột 2 sẽ chứa <math display=\"inline\"><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover><mo></mo></mrow></math>.</li> <li><span class=\"eng sub-en\">Column 3 will contain <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>. </span><span class=\"vn sub-vi\">Cột 3 sẽ chứa <math display=\"inline\"><mrow><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>-</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow></math>.</span><div class=\"os-table\" id=\"table-00001\"><table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00001\"><thead> <tr> <th data-align=\"center\" scope=\"col\"><p class=\"eng sub-en\" id=\"para-00020\">Column 1</p><p class=\"vn sub-vi\" id=\"para-00020\">Cột 1</p><p class=\"eng sub-en\" id=\"para-00021\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi mathvariant=\"bold-italic\">x</mi></mrow></math></span></p><p class=\"vn sub-vi\" id=\"para-00021\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi mathvariant=\"bold-italic\">x</mi></mrow></math></span></p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng sub-en\" id=\"para-00022\">Column 2</p><p class=\"vn sub-vi\" id=\"para-00022\">Cột 2</p><p class=\"eng sub-en\" id=\"para-00023\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle></mrow></math></span></p><p class=\"vn sub-vi\" id=\"para-00023\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle></mrow></math></span></p></th> <th data-align=\"center\" scope=\"col\"><p class=\"eng sub-en\" id=\"para-00024\">Column 3</p><p class=\"vn sub-vi\" id=\"para-00024\">Cột 3</p><p class=\"eng sub-en\" id=\"para-00025\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle><mn mathvariant=\"bold\">2</mn></msup></mrow></math></span></p><p class=\"vn sub-vi\" id=\"para-00025\"><span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle><mn mathvariant=\"bold\">2</mn></msup></mrow></math></span></p></th> </tr> </thead><tbody> <tr> <td class=\"eng hidden\" data-align=\"center\">40</td><td class=\"vn visible\" data-align=\"center\">40</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>40</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>6</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>40</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>6</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>6</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>36</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>6</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>36</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">36</td><td class=\"vn visible\" data-align=\"center\">36</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>36</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>10</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>36</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>10</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>10</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>100</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>10</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>100</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">44</td><td class=\"vn visible\" data-align=\"center\">44</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>&nbsp;</mo><mo>-</mo><mn>2</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>&nbsp;</mo><mo>-</mo><mn>2</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">51</td><td class=\"vn visible\" data-align=\"center\">51</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>51</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>5</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>51</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>5</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>5</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>25</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>5</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>25</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">54</td><td class=\"vn visible\" data-align=\"center\">54</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>54</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>8</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>54</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>8</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>8</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>64</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>8</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>64</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">55</td><td class=\"vn visible\" data-align=\"center\">55</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>55</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>9</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>55</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>9</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>9</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>81</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>9</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>81</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">39</td><td class=\"vn visible\" data-align=\"center\">39</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>39</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>7</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>39</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>7</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>7</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>49</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>7</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>49</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">47</td><td class=\"vn visible\" data-align=\"center\">47</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>47</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>47</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>1</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>1</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">44</td><td class=\"vn visible\" data-align=\"center\">44</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>2</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>44</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>-</mo><mn>2</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">50</td><td class=\"vn visible\" data-align=\"center\">50</td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mn>50</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mn>50</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>46</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>4</mn></mrow></math></td> <td class=\"eng hidden\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>4</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn></mrow></math></td><td class=\"vn visible\" data-align=\"center\"><math display=\"inline\"><mrow><mo>(</mo><mn>4</mn><msup><mo>)</mo><mn>2</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn></mrow></math></td> </tr> <tr> <td class=\"eng hidden\" data-align=\"center\">&nbsp;</td><td class=\"vn visible\" data-align=\"center\">&nbsp;</td> <td class=\"eng hidden\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&nbsp;</mo><mn mathvariant=\"bold\">0</mn></mrow></math></strong></td><td class=\"vn visible\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&nbsp;</mo><mn mathvariant=\"bold\">0</mn></mrow></math></strong></td> <td class=\"eng hidden\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&nbsp;</mo><mn mathvariant=\"bold\">380</mn></mrow></math></strong></td><td class=\"vn visible\" data-align=\"center\"><strong><math display=\"inline\"><mrow><mpadded lspace=\"-1px\"><mi mathvariant=\"bold\">Sum</mi></mpadded><mo mathvariant=\"bold\">=</mo><mo mathvariant=\"bold\">&nbsp;</mo><mn mathvariant=\"bold\">380</mn></mrow></math></strong></td> </tr> </tbody></table><div class=\"os-caption-container\"> <span class=\"os-title-label eng sub-en\">Table </span><span class=\"os-title-label vn sub-vi\">Bảng</span> <span class=\"os-number\">13.3</span> <span class=\"os-divider\"> </span> <span class=\"os-title eng sub-en\" data-type=\"title\">Calculations for Standard Deviation for Age Example</span><span class=\"os-title vn sub-vi\" data-type=\"title\">Các phép tính độ lệch chuẩn trong ví dụ về độ tuổi</span> <span class=\"os-divider\"> </span> </div> </div> </li> <li class=\"eng sub-en\">To calculate the sample variance, use the sample variance formula: <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mrow><mn>10</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mn>9</mn></mfrac><mo>≈</mo><mn>42.2</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.13</span> </div> </div></li><li class=\"vn sub-vi\">Để tính phương sai mẫu, hãy sử dụng công thức tính phương sai mẫu: <div data-type=\"equation\" id=\"eq-00006\"><math display=\"block\"><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mrow><mn>10</mn><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>380</mn><mn>9</mn></mfrac><mo>≈</mo><mn>42,2</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.13</span> </div> </div></li> <li class=\"eng sub-en\">To calculate the sample standard deviation, use the sample standard deviation formula: <div data-type=\"equation\" id=\"eq-00007\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mn>380</mn><mn>9</mn></mfrac></msqrt><mo>≈</mo><mn>6.5</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.14</span> </div> </div></li><li class=\"vn sub-vi\">Để tính độ lệch chuẩn mẫu, hãy sử dụng công thức tính độ lệch chuẩn mẫu: <div data-type=\"equation\" id=\"eq-00007\"><math display=\"block\"><mrow><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mo>∑</mo><msup><mrow><mo stretchy=\"true\" fence=\"true\" form=\"prefix\">(</mo><mrow><mi>x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mover><mi>x</mi><mo>¯</mo></mover></mrow><mo stretchy=\"true\" fence=\"true\" form=\"postfix\">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mn>380</mn><mn>9</mn></mfrac></msqrt><mo>≈</mo><mn>6,5</mn></mrow></math><div class=\"os-equation-number\"> <span class=\"os-number\">13.14</span> </div> </div></li> </ol> </section> </details> </section></div> </div></section>",
+      "paragraphs": [
+        {
+          "en": "A brokerage firm advertises a new financial analyst position and receives 210 applications. The ages of a sample of 10 applicants for the position are as follows:",
+          "vi": "Một công ty môi giới quảng cáo tuyển dụng vị trí chuyên viên phân tích tài chính mới và nhận được 210 hồ sơ ứng tuyển. Độ tuổi của một mẫu gồm 10 ứng viên cho vị trí này như sau:",
+          "enClean": "A brokerage firm advertises a new financial analyst position and receives 210 applications. The ages of a sample of 10 applicants for the position are as follows:",
+          "viClean": "Một công ty môi giới quảng cáo tuyển dụng vị trí chuyên viên phân tích tài chính mới và nhận được 210 hồ sơ ứng tuyển. Độ tuổi của một mẫu gồm 10 ứng viên cho vị trí này như sau:"
+        },
+        {
+          "en": "The brokerage firm is interested in determining the standard deviation and variance for this sample of 10 ages.",
+          "vi": "Công ty môi giới muốn xác định độ lệch chuẩn và phương sai của mẫu gồm 10 độ tuổi này.",
+          "enClean": "The brokerage firm is interested in determining the standard deviation and variance for this sample of 10 ages.",
+          "viClean": "Công ty môi giới muốn xác định độ lệch chuẩn và biến động của mẫu gồm 10 độ tuổi này."
+        },
+        {
+          "en": "<strong>Solution:</strong>",
+          "vi": "<strong>Lời giải:</strong>",
+          "enClean": "Solution:",
+          "viClean": "Lời giải:"
+        },
+        {
+          "en": "Find the sample variance and sample standard deviation by creating a table with three columns (see <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 13.3\">Table 13.3</a>).",
+          "vi": "Tính phương sai mẫu và độ lệch chuẩn mẫu bằng cách lập Bảng gồm ba cột (xem <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00001\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.3\">Bảng 13.3</a>).",
+          "enClean": "Find the sample variance and sample standard deviation by creating a table with three columns (see Table 13.3).",
+          "viClean": "Tính biến động mẫu và độ lệch chuẩn mẫu bằng cách lập Bảng gồm ba cột (xem Bảng 13.3)."
+        },
+        {
+          "en": "Column 1",
+          "vi": "Cột 1",
+          "enClean": "Column 1",
+          "viClean": "Cột 1"
+        },
+        {
+          "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi mathvariant=\"bold-italic\">x</mi></mrow></math></span>",
+          "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mi mathvariant=\"bold-italic\">x</mi></mrow></math></span>",
+          "enClean": "x",
+          "viClean": "x"
+        },
+        {
+          "en": "Column 2",
+          "vi": "Cột 2",
+          "enClean": "Column 2",
+          "viClean": "Cột 2"
+        },
+        {
+          "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle></mrow></math></span>",
+          "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle></mrow></math></span>",
+          "enClean": "(x - x¯)",
+          "viClean": "(x - x¯)"
+        },
+        {
+          "en": "Column 3",
+          "vi": "Cột 3",
+          "enClean": "Column 3",
+          "viClean": "Cột 3"
+        },
+        {
+          "en": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle><mn mathvariant=\"bold\">2</mn></msup></mrow></math></span>",
+          "vi": "<span class=\"os-math-in-para\"><math display=\"inline\"><mrow><msup><mstyle mathvariant=\"bold\"><mo stretchy=\"true\">(</mo><mrow><mi mathvariant=\"bold-italic\">x</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mpadded lspace=\"-1px\"><mover><mi mathvariant=\"bold-italic\">x</mi><mo>¯</mo></mover></mpadded></mrow><mo stretchy=\"true\">)</mo></mstyle><mn mathvariant=\"bold\">2</mn></msup></mrow></math></span>",
+          "enClean": "(x - x¯)2",
+          "viClean": "(x - x¯)2"
+        }
+      ],
+      "items": [
+        {
+          "en": "The data set is 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.",
+          "vi": "Tập dữ liệu là 40, 36, 44, 51, 54, 55, 39, 47, 44, 50."
+        },
+        {
+          "en": "This data set has 10 data values. Thus, n= 10.",
+          "vi": "Tập dữ liệu này có 10 giá trị. Do đó, n= 10."
+        },
+        {
+          "en": "The mean is calculated as x¯=46.",
+          "vi": "Giá trị trung bình được tính như sau: x¯=46."
+        },
+        {
+          "en": "Column 1 will contain the data values themselves.",
+          "vi": "Cột 1 sẽ chứa chính các giá trị dữ liệu."
+        },
+        {
+          "en": "Column 2 will contain x-x¯.",
+          "vi": "Cột 2 sẽ chứa x-x¯."
+        },
+        {
+          "en": "To calculate the sample variance, use the sample variance formula: s2=∑x - x¯2n - 1=38010 - 1=3809≈42.2s2=∑x - x¯2n - 1=38010 - 1=3809≈42.2 13.13",
+          "vi": "Để tính phương sai mẫu, hãy sử dụng công thức tính phương sai mẫu: s2=∑x - x¯2n - 1=38010 - 1=3809≈42.2s2=∑x - x¯2n - 1=38010 - 1=3809≈42.2 13.13"
+        },
+        {
+          "en": "To calculate the sample standard deviation, use the sample standard deviation formula: s=∑x - x¯2n - 1=3809≈6.5s=∑x - x¯2n - 1=3809≈6.5 13.14",
+          "vi": "Để tính độ lệch chuẩn mẫu, hãy sử dụng công thức tính độ lệch chuẩn mẫu: s=∑x - x¯2n - 1=3809≈6.5s=∑x - x¯2n - 1=3809≈6.5 13.14"
+        }
+      ]
+    },
+    {
+      "id": "para-00026",
+      "type": "paragraph",
+      "en": "As the above example illustrates, calculating the variance and standard deviation is a tedious process. A financial calculator can calculate statistical measurements such as mean and standard deviation quickly and efficiently.",
+      "vi": "Như ví dụ trên minh họa, việc tính phương sai và độ lệch chuẩn là một quy trình tốn nhiều công sức. Máy tính tài chính có thể tính nhanh chóng và hiệu quả các chỉ số thống kê như số trung bình và độ lệch chuẩn.",
+      "enClean": "As the above example illustrates, calculating the variance and standard deviation is a tedious process. A financial calculator can calculate statistical measurements such as mean and standard deviation quickly and efficiently.",
+      "viClean": "Như ví dụ trên minh họa, việc tính phương sai và độ lệch chuẩn là một quy trình tốn nhiều công sức. Máy tính tài chính có thể tính nhanh chóng và hiệu quả các chỉ số thống kê như số trung bình và độ lệch chuẩn."
+    },
+    {
+      "id": "para-00027",
+      "type": "paragraph",
+      "en": "There are two steps needed to perform statistical calculations on the calculator:",
+      "vi": "Có hai bước cần thực hiện để tiến hành các phép tính thống kê trên máy tính:",
+      "enClean": "There are two steps needed to perform statistical calculations on the calculator:",
+      "viClean": "Có hai bước cần thực hiện để tiến hành các phép tính thống kê trên máy tính:"
+    },
+    {
+      "id": "list-00005",
+      "type": "list",
+      "ordered": true,
+      "listHtmlVi": "<ol id=\"list-00005\" class=\"reader-content-list\"> <li class=\"vn\">Nhập dữ liệu vào máy tính bằng chức năng <span class=\"secondary-function\">[DATA]</span>, nằm phía trên phím <span class=\"primary-function\">7</span>.</li> <li class=\"vn\">Truy cập các kết quả thống kê do máy tính cung cấp bằng chức năng <span class=\"secondary-function\">[STAT]</span>, nằm phía trên phím <span class=\"primary-function\">8</span>.</li> </ol>",
+      "listHtmlEn": "<ol id=\"list-00005\" class=\"reader-content-list\"> <li class=\"eng\">Enter the data in the calculator using the <span class=\"secondary-function\">[DATA]</span> function, which is located above the <span class=\"primary-function\">7</span> key.</li> <li class=\"eng\">Access the statistical results provided by the calculator using the <span class=\"secondary-function\">[STAT]</span> function, which is located above the <span class=\"primary-function\">8</span> key.</li> </ol>",
+      "listHtmlBilingual": "<ol id=\"list-00005\" class=\"reader-content-list\"> <li class=\"eng sub-en\">Enter the data in the calculator using the <span class=\"secondary-function\">[DATA]</span> function, which is located above the <span class=\"primary-function\">7</span> key.</li><li class=\"vn sub-vi\">Nhập dữ liệu vào máy tính bằng chức năng <span class=\"secondary-function\">[DATA]</span>, nằm phía trên phím <span class=\"primary-function\">7</span>.</li> <li class=\"eng sub-en\">Access the statistical results provided by the calculator using the <span class=\"secondary-function\">[STAT]</span> function, which is located above the <span class=\"primary-function\">8</span> key.</li><li class=\"vn sub-vi\">Truy cập các kết quả thống kê do máy tính cung cấp bằng chức năng <span class=\"secondary-function\">[STAT]</span>, nằm phía trên phím <span class=\"primary-function\">8</span>.</li> </ol>",
+      "items": [
+        {
+          "en": "Enter the data in the calculator using the [DATA] function, which is located above the 7 key.",
+          "vi": "Nhập dữ liệu vào máy tính bằng chức năng [DATA], nằm phía trên phím 7."
+        },
+        {
+          "en": "Access the statistical results provided by the calculator using the [STAT] function, which is located above the 8 key.",
+          "vi": "Truy cập các kết quả thống kê do máy tính cung cấp bằng chức năng [STAT], nằm phía trên phím 8."
+        }
+      ]
+    },
+    {
+      "id": "para-00028",
+      "type": "paragraph",
+      "en": "Follow the steps in <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 13.4\">Table 13.4</a> to calculate mean and standard deviation using the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"f\">financial calculator</span>. The ages data set from the Think It Through example above is used again here: 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.",
+      "vi": "Thực hiện các bước trong <a href=\"../chapter-13/13-2-measures-of-spread.html#table-00002\" class=\"autogenerated-content\" aria-label=\"View Bảng 13.4\">Bảng 13.4</a> để tính trung bình và độ lệch chuẩn bằng <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"f\">máy tính tài chính</span>. Bộ dữ liệu về độ tuổi trong ví dụ Suy ngẫm ở trên được sử dụng lại ở đây: 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.",
+      "enClean": "Follow the steps in Table 13.4 to calculate mean and standard deviation using the financial calculator. The ages data set from the Think It Through example above is used again here: 40, 36, 44, 51, 54, 55, 39, 47, 44, 50.",
+      "viClean": "Thực hiện các bước trong Bảng 13.4 để tính trung bình và độ lệch chuẩn bằng máy tính tài chính. Bộ dữ liệu về độ tuổi trong ví dụ Suy ngẫm ở trên được sử dụng lại ở đây: 40, 36, 44, 51, 54, 55, 39, 47, 44, 50."
+    },
+    {
+      "id": "table-00002",
+      "type": "table",
+      "number": "13.4",
+      "numberVi": "Bảng 13.4",
+      "numberEn": "Table 13.4",
+      "titleVi": "Các bước sử dụng máy tính để tính số trung bình cộng và độ lệch chuẩn<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup>",
+      "titleEn": "Calculator Steps for Mean and Standard Deviation<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"#foot-00001\" role=\"doc-noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup>",
+      "captionVi": "",
+      "captionEn": "",
+      "tableHtmlVi": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"vn\" data-align=\"center\" scope=\"col\">Bước</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Mô tả</th> <th class=\"vn\" data-align=\"center\" scope=\"col\">Nhập</th> <th class=\"vn\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Hiển thị</th> </tr> </thead><tbody> <tr> <td class=\"vn\" data-align=\"center\">1</td> <td class=\"vn\">Chuyển sang chế độ nhập dữ liệu <span class=\"secondary-function\">[DATA]</span></td> <td class=\"vn\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></td> <td class=\"vn\">X01</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">2</td> <td class=\"vn\">Xóa mọi dữ liệu trước đó</td> <td class=\"vn\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"vn\">X01</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">3</td> <td class=\"vn\">Nhập giá trị dữ liệu đầu tiên là 40</td> <td class=\"vn\">40 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\">X01 =</td> <td class=\"vn\" data-align=\"right\">40.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">4</td> <td class=\"vn\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\">Y01 =&nbsp;</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">5</td> <td class=\"vn\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\">X02</td> <td class=\"vn\" data-align=\"right\">0.0</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">6</td> <td class=\"vn\">Nhập giá trị dữ liệu thứ hai là 36</td> <td class=\"vn\">36 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\">X02 =</td> <td class=\"vn\" data-align=\"right\">36.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">7</td> <td class=\"vn\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\">Y02 =</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">8</td> <td class=\"vn\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\">X03</td> <td class=\"vn\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">9</td> <td class=\"vn\">Nhập giá trị dữ liệu thứ ba là 44</td> <td class=\"vn\">44 <span class=\"primary-function\">ENTER</span></td> <td class=\"vn\">X03 =</td> <td class=\"vn\" data-align=\"right\">44.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">10</td> <td class=\"vn\">Chuyển đến mục nhập dữ liệu tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\">Y03 =&nbsp;</td> <td class=\"vn\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">11</td> <td class=\"vn\">Tiếp tục nhập các giá trị dữ liệu còn lại</td> <td class=\"vn\">&nbsp;</td> <td class=\"vn\">&nbsp;</td> <td class=\"vn\" data-align=\"right\">&nbsp;</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">12</td> <td class=\"vn\">Vào chế độ <span class=\"secondary-function\">[STAT]</span></td> <td class=\"vn\"><span class=\"primary-function\">2<sup>nd</sup></span> <span class=\"secondary-function\">[STAT]</span></td> <td class=\"vn\">LIN</td> <td class=\"vn\" data-align=\"right\">&nbsp;</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">13</td> <td class=\"vn\">Chuyển đến kết quả thống kê đầu tiên</td> <td class=\"vn\">↓</td> <td class=\"vn\"><em data-effect=\"italics\">n</em> =</td> <td class=\"vn\" data-align=\"right\">10.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">14</td> <td class=\"vn\">Chuyển đến kết quả thống kê tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></td> <td class=\"vn\" data-align=\"right\">46.00</td> </tr> <tr> <td class=\"vn\" data-align=\"center\">15</td> <td class=\"vn\">Chuyển đến kết quả thống kê tiếp theo</td> <td class=\"vn\">↓</td> <td class=\"vn\"><em data-effect=\"italics\">Sx</em> =</td> <td class=\"vn\" data-align=\"right\">6.50</td> </tr> </tbody></table>",
+      "tableHtmlEn": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th class=\"eng\" data-align=\"center\" scope=\"col\">Step</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Description</th> <th class=\"eng\" data-align=\"center\" scope=\"col\">Enter</th> <th class=\"eng\" colspan=\"2\" data-align=\"center\" scope=\"colgroup\">Display</th> </tr> </thead><tbody> <tr> <td class=\"eng\" data-align=\"center\">1</td> <td class=\"eng\">Enter <span class=\"secondary-function\">[DATA]</span> entry mode</td> <td class=\"eng\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></td> <td class=\"eng\">X01</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">2</td> <td class=\"eng\">Clear any previous data</td> <td class=\"eng\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></td> <td class=\"eng\">X01</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">3</td> <td class=\"eng\">Enter first data value of 40</td> <td class=\"eng\">40 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\">X01 =</td> <td class=\"eng\" data-align=\"right\">40.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">4</td> <td class=\"eng\">Move to next data entry</td> <td class=\"eng\">↓</td> <td class=\"eng\">Y01 =&nbsp;</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">5</td> <td class=\"eng\">Move to next data entry</td> <td class=\"eng\">↓</td> <td class=\"eng\">X02</td> <td class=\"eng\" data-align=\"right\">0.0</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">6</td> <td class=\"eng\">Enter second data value of 36</td> <td class=\"eng\">36 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\">X02 =</td> <td class=\"eng\" data-align=\"right\">36.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">7</td> <td class=\"eng\">Move to next data entry</td> <td class=\"eng\">↓</td> <td class=\"eng\">Y02 =</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">8</td> <td class=\"eng\">Move to next data entry</td> <td class=\"eng\">↓</td> <td class=\"eng\">X03</td> <td class=\"eng\" data-align=\"right\">0.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">9</td> <td class=\"eng\">Enter third data value of 44</td> <td class=\"eng\">44 <span class=\"primary-function\">ENTER</span></td> <td class=\"eng\">X03 =</td> <td class=\"eng\" data-align=\"right\">44.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">10</td> <td class=\"eng\">Move to next data entry</td> <td class=\"eng\">↓</td> <td class=\"eng\">Y03 =&nbsp;</td> <td class=\"eng\" data-align=\"right\">1.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">11</td> <td class=\"eng\">Continue to enter remaining data values</td> <td class=\"eng\">&nbsp;</td> <td class=\"eng\">&nbsp;</td> <td class=\"eng\" data-align=\"right\">&nbsp;</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">12</td> <td class=\"eng\">Enter <span class=\"secondary-function\">[STAT]</span> mode</td> <td class=\"eng\"><span class=\"primary-function\">2<sup>nd</sup></span> <span class=\"secondary-function\">[STAT]</span></td> <td class=\"eng\">LIN</td> <td class=\"eng\" data-align=\"right\">&nbsp;</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">13</td> <td class=\"eng\">Move to first statistical result</td> <td class=\"eng\">↓</td> <td class=\"eng\"><em data-effect=\"italics\">n</em> = </td> <td class=\"eng\" data-align=\"right\">10.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">14</td> <td class=\"eng\">Move to next statistical result</td> <td class=\"eng\">↓</td> <td class=\"eng\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></td> <td class=\"eng\" data-align=\"right\">46.00</td> </tr> <tr> <td class=\"eng\" data-align=\"center\">15</td> <td class=\"eng\">Move to next statistical result</td> <td class=\"eng\">↓</td> <td class=\"eng\"><em data-effect=\"italics\">Sx</em> =</td> <td class=\"eng\" data-align=\"right\">6.50</td> </tr> </tbody></table>",
+      "tableHtmlBilingual": "<table data-summary=\"Some cells are left blank for visual design purposes.\" data-id=\"table-00002\" class=\"styled-reader-table\"><colgroup><col data-width=\"0*\"><col data-width=\"5*\"><col data-width=\"3*\"><col data-width=\"2*\"><col data-width=\"0*\"></colgroup><thead> <tr> <th><div class=\"th-vi\">Bước</div><div class=\"th-en\">Step</div></th> <th><div class=\"th-vi\">Mô tả</div><div class=\"th-en\">Description</div></th> <th><div class=\"th-vi\">Nhập</div><div class=\"th-en\">Enter</div></th> <th><div class=\"th-vi\">Hiển thị</div><div class=\"th-en\">Display</div></th> </tr> </thead><tbody> <tr> <td><div class=\"cell-vi\">1</div><div class=\"cell-en\">1</div></td> <td><div class=\"cell-vi\">Chuyển sang chế độ nhập dữ liệu <span class=\"secondary-function\">[DATA]</span></div><div class=\"cell-en\">Enter <span class=\"secondary-function\">[DATA]</span> entry mode</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span></div></td> <td><div class=\"cell-vi\">X01</div><div class=\"cell-en\">X01</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">2</div><div class=\"cell-en\">2</div></td> <td><div class=\"cell-vi\">Xóa mọi dữ liệu trước đó</div><div class=\"cell-en\">Clear any previous data</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span></div></td> <td><div class=\"cell-vi\">X01</div><div class=\"cell-en\">X01</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">3</div><div class=\"cell-en\">3</div></td> <td><div class=\"cell-vi\">Nhập giá trị dữ liệu đầu tiên là 40</div><div class=\"cell-en\">Enter first data value of 40</div></td> <td><div class=\"cell-vi\">40 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">40 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X01 =</div><div class=\"cell-en\">X01 =</div></td> <td><div class=\"cell-vi\">40.00</div><div class=\"cell-en\">40.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">4</div><div class=\"cell-en\">4</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y01 =&nbsp;</div><div class=\"cell-en\">Y01 =&nbsp;</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">5</div><div class=\"cell-en\">5</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">X02</div><div class=\"cell-en\">X02</div></td> <td><div class=\"cell-vi\">0.0</div><div class=\"cell-en\">0.0</div></td> </tr> <tr> <td><div class=\"cell-vi\">6</div><div class=\"cell-en\">6</div></td> <td><div class=\"cell-vi\">Nhập giá trị dữ liệu thứ hai là 36</div><div class=\"cell-en\">Enter second data value of 36</div></td> <td><div class=\"cell-vi\">36 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">36 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X02 =</div><div class=\"cell-en\">X02 =</div></td> <td><div class=\"cell-vi\">36.00</div><div class=\"cell-en\">36.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">7</div><div class=\"cell-en\">7</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y02 =</div><div class=\"cell-en\">Y02 =</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">8</div><div class=\"cell-en\">8</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">X03</div><div class=\"cell-en\">X03</div></td> <td><div class=\"cell-vi\">0.00</div><div class=\"cell-en\">0.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">9</div><div class=\"cell-en\">9</div></td> <td><div class=\"cell-vi\">Nhập giá trị dữ liệu thứ ba là 44</div><div class=\"cell-en\">Enter third data value of 44</div></td> <td><div class=\"cell-vi\">44 <span class=\"primary-function\">ENTER</span></div><div class=\"cell-en\">44 <span class=\"primary-function\">ENTER</span></div></td> <td><div class=\"cell-vi\">X03 =</div><div class=\"cell-en\">X03 =</div></td> <td><div class=\"cell-vi\">44.00</div><div class=\"cell-en\">44.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">10</div><div class=\"cell-en\">10</div></td> <td><div class=\"cell-vi\">Chuyển đến mục nhập dữ liệu tiếp theo</div><div class=\"cell-en\">Move to next data entry</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\">Y03 =&nbsp;</div><div class=\"cell-en\">Y03 =&nbsp;</div></td> <td><div class=\"cell-vi\">1.00</div><div class=\"cell-en\">1.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">11</div><div class=\"cell-en\">11</div></td> <td><div class=\"cell-vi\">Tiếp tục nhập các giá trị dữ liệu còn lại</div><div class=\"cell-en\">Continue to enter remaining data values</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> </tr> <tr> <td><div class=\"cell-vi\">12</div><div class=\"cell-en\">12</div></td> <td><div class=\"cell-vi\">Vào chế độ <span class=\"secondary-function\">[STAT]</span></div><div class=\"cell-en\">Enter <span class=\"secondary-function\">[STAT]</span> mode</div></td> <td><div class=\"cell-vi\"><span class=\"primary-function\">2<sup>nd</sup></span> <span class=\"secondary-function\">[STAT]</span></div><div class=\"cell-en\"><span class=\"primary-function\">2<sup>nd</sup></span> <span class=\"secondary-function\">[STAT]</span></div></td> <td><div class=\"cell-vi\">LIN</div><div class=\"cell-en\">LIN</div></td> <td><div class=\"cell-vi\">&nbsp;</div><div class=\"cell-en\">&nbsp;</div></td> </tr> <tr> <td><div class=\"cell-vi\">13</div><div class=\"cell-en\">13</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê đầu tiên</div><div class=\"cell-en\">Move to first statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">n</em> =</div><div class=\"cell-en\"><em data-effect=\"italics\">n</em> = </div></td> <td><div class=\"cell-vi\">10.00</div><div class=\"cell-en\">10.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">14</div><div class=\"cell-en\">14</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê tiếp theo</div><div class=\"cell-en\">Move to next statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></div><div class=\"cell-en\"><math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math></div></td> <td><div class=\"cell-vi\">46.00</div><div class=\"cell-en\">46.00</div></td> </tr> <tr> <td><div class=\"cell-vi\">15</div><div class=\"cell-en\">15</div></td> <td><div class=\"cell-vi\">Chuyển đến kết quả thống kê tiếp theo</div><div class=\"cell-en\">Move to next statistical result</div></td> <td><div class=\"cell-vi\">↓</div><div class=\"cell-en\">↓</div></td> <td><div class=\"cell-vi\"><em data-effect=\"italics\">Sx</em> =</div><div class=\"cell-en\"><em data-effect=\"italics\">Sx</em> =</div></td> <td><div class=\"cell-vi\">6.50</div><div class=\"cell-en\">6.50</div></td> </tr> </tbody></table>",
+      "headers": [
+        {
+          "en": "Step",
+          "vi": "Bước",
+          "enHtml": "Step",
+          "viHtml": "Bước"
+        },
+        {
+          "en": "Description",
+          "vi": "Mô tả",
+          "enHtml": "Description",
+          "viHtml": "Mô tả"
+        },
+        {
+          "en": "Enter",
+          "vi": "Nhập",
+          "enHtml": "Enter",
+          "viHtml": "Nhập"
+        },
+        {
+          "en": "Display",
+          "vi": "Hiển thị",
+          "enHtml": "Display",
+          "viHtml": "Màn hình hiển thị"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "vi": "1",
+            "enHtml": "1",
+            "viHtml": "1"
+          },
+          {
+            "en": "Enter [DATA] entry mode",
+            "vi": "Chuyển sang chế độ nhập dữ liệu [DATA]",
+            "enHtml": "Enter <span class=\"secondary-function\">[DATA]</span> entry mode",
+            "viHtml": "Chuyển sang chế độ nhập dữ liệu <span class=\"secondary-function\">[DATA]</span>"
+          },
+          {
+            "en": "2ND [DATA]",
+            "vi": "2ND [DATA]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DATA]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[DỮ LIỆU]</span>"
+          },
+          {
+            "en": "X01",
+            "vi": "X01",
+            "enHtml": "X01",
+            "viHtml": "X01"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "vi": "2",
+            "enHtml": "2",
+            "viHtml": "2"
+          },
+          {
+            "en": "Clear any previous data",
+            "vi": "Xóa mọi dữ liệu trước đó",
+            "enHtml": "Clear any previous data",
+            "viHtml": "Xóa mọi dữ liệu trước đó"
+          },
+          {
+            "en": "2ND [CLR WORK]",
+            "vi": "2ND [CLR WORK]",
+            "enHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span>",
+            "viHtml": "<span class=\"primary-function\">2ND</span> <span class=\"secondary-function\">[CLR WORK]</span>"
+          },
+          {
+            "en": "X01",
+            "vi": "X01",
+            "enHtml": "X01",
+            "viHtml": "X01"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "vi": "3",
+            "enHtml": "3",
+            "viHtml": "3"
+          },
+          {
+            "en": "Enter first data value of 40",
+            "vi": "Nhập giá trị dữ liệu đầu tiên là 40",
+            "enHtml": "Enter first data value of 40",
+            "viHtml": "Nhập giá trị dữ liệu đầu tiên là 40"
+          },
+          {
+            "en": "40 ENTER",
+            "vi": "40 ENTER",
+            "enHtml": "40 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "40 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X01 =",
+            "vi": "X01 =",
+            "enHtml": "X01 =",
+            "viHtml": "X01 ="
+          },
+          {
+            "en": "40.00",
+            "vi": "40.00",
+            "enHtml": "40.00",
+            "viHtml": "40.00"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "vi": "4",
+            "enHtml": "4",
+            "viHtml": "4"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y01 =",
+            "vi": "Y01 =",
+            "enHtml": "Y01 =&nbsp;",
+            "viHtml": "Y01 =&nbsp;"
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "vi": "5",
+            "enHtml": "5",
+            "viHtml": "5"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "X02",
+            "vi": "X02",
+            "enHtml": "X02",
+            "viHtml": "X02"
+          },
+          {
+            "en": "0.0",
+            "vi": "0.0",
+            "enHtml": "0.0",
+            "viHtml": "0.0"
+          }
+        ],
+        [
+          {
+            "en": "6",
+            "vi": "6",
+            "enHtml": "6",
+            "viHtml": "6"
+          },
+          {
+            "en": "Enter second data value of 36",
+            "vi": "Nhập giá trị dữ liệu thứ hai là 36",
+            "enHtml": "Enter second data value of 36",
+            "viHtml": "Nhập giá trị dữ liệu thứ hai là 36"
+          },
+          {
+            "en": "36 ENTER",
+            "vi": "36 ENTER",
+            "enHtml": "36 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "36 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X02 =",
+            "vi": "X02 =",
+            "enHtml": "X02 =",
+            "viHtml": "X02 ="
+          },
+          {
+            "en": "36.00",
+            "vi": "36.00",
+            "enHtml": "36.00",
+            "viHtml": "36.00"
+          }
+        ],
+        [
+          {
+            "en": "7",
+            "vi": "7",
+            "enHtml": "7",
+            "viHtml": "7"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y02 =",
+            "vi": "Y02 =",
+            "enHtml": "Y02 =",
+            "viHtml": "Y02 ="
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "8",
+            "vi": "8",
+            "enHtml": "8",
+            "viHtml": "8"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "X03",
+            "vi": "X03",
+            "enHtml": "X03",
+            "viHtml": "X03"
+          },
+          {
+            "en": "0.00",
+            "vi": "0.00",
+            "enHtml": "0.00",
+            "viHtml": "0.00"
+          }
+        ],
+        [
+          {
+            "en": "9",
+            "vi": "9",
+            "enHtml": "9",
+            "viHtml": "9"
+          },
+          {
+            "en": "Enter third data value of 44",
+            "vi": "Nhập giá trị dữ liệu thứ ba là 44",
+            "enHtml": "Enter third data value of 44",
+            "viHtml": "Nhập giá trị dữ liệu thứ ba là 44"
+          },
+          {
+            "en": "44 ENTER",
+            "vi": "44 ENTER",
+            "enHtml": "44 <span class=\"primary-function\">ENTER</span>",
+            "viHtml": "44 <span class=\"primary-function\">ENTER</span>"
+          },
+          {
+            "en": "X03 =",
+            "vi": "X03 =",
+            "enHtml": "X03 =",
+            "viHtml": "X03 ="
+          },
+          {
+            "en": "44.00",
+            "vi": "44.00",
+            "enHtml": "44.00",
+            "viHtml": "44.00"
+          }
+        ],
+        [
+          {
+            "en": "10",
+            "vi": "10",
+            "enHtml": "10",
+            "viHtml": "10"
+          },
+          {
+            "en": "Move to next data entry",
+            "vi": "Chuyển đến mục nhập dữ liệu tiếp theo",
+            "enHtml": "Move to next data entry",
+            "viHtml": "Chuyển đến mục nhập dữ liệu tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Y03 =",
+            "vi": "Y03 =",
+            "enHtml": "Y03 =&nbsp;",
+            "viHtml": "Y03 =&nbsp;"
+          },
+          {
+            "en": "1.00",
+            "vi": "1.00",
+            "enHtml": "1.00",
+            "viHtml": "1.00"
+          }
+        ],
+        [
+          {
+            "en": "11",
+            "vi": "11",
+            "enHtml": "11",
+            "viHtml": "11"
+          },
+          {
+            "en": "Continue to enter remaining data values",
+            "vi": "Tiếp tục nhập các giá trị dữ liệu còn lại",
+            "enHtml": "Continue to enter remaining data values",
+            "viHtml": "Tiếp tục nhập các giá trị dữ liệu còn lại"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "vi": "12",
+            "enHtml": "12",
+            "viHtml": "12"
+          },
+          {
+            "en": "Enter [STAT] mode",
+            "vi": "Vào chế độ [STAT]",
+            "enHtml": "Enter <span class=\"secondary-function\">[STAT]</span> mode",
+            "viHtml": "Vào chế độ <span class=\"secondary-function\">[STAT]</span>"
+          },
+          {
+            "en": "2nd [STAT]",
+            "vi": "2nd [STAT]",
+            "enHtml": "<span class=\"primary-function\">2<sup>nd</sup></span> <span class=\"secondary-function\">[STAT]</span>",
+            "viHtml": "<span class=\"primary-function\">2<sup>nd</sup></span> <span class=\"secondary-function\">[THỐNG KÊ]</span>"
+          },
+          {
+            "en": "LIN",
+            "vi": "LIN",
+            "enHtml": "LIN",
+            "viHtml": "LIN"
+          },
+          {
+            "en": "",
+            "vi": "",
+            "enHtml": "&nbsp;",
+            "viHtml": "&nbsp;"
+          }
+        ],
+        [
+          {
+            "en": "13",
+            "vi": "13",
+            "enHtml": "13",
+            "viHtml": "13"
+          },
+          {
+            "en": "Move to first statistical result",
+            "vi": "Chuyển đến kết quả thống kê đầu tiên",
+            "enHtml": "Move to first statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê đầu tiên"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "n =",
+            "vi": "n =",
+            "enHtml": "<em data-effect=\"italics\">n</em> =",
+            "viHtml": "<em data-effect=\"italics\">n</em> ="
+          },
+          {
+            "en": "10.00",
+            "vi": "10.00",
+            "enHtml": "10.00",
+            "viHtml": "10.00"
+          }
+        ],
+        [
+          {
+            "en": "14",
+            "vi": "14",
+            "enHtml": "14",
+            "viHtml": "14"
+          },
+          {
+            "en": "Move to next statistical result",
+            "vi": "Chuyển đến kết quả thống kê tiếp theo",
+            "enHtml": "Move to next statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "x¯=",
+            "vi": "x¯=",
+            "enHtml": "<math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math>",
+            "viHtml": "<math display=\"inline\"><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>=</mo></mrow></math>"
+          },
+          {
+            "en": "46.00",
+            "vi": "46.00",
+            "enHtml": "46.00",
+            "viHtml": "46.00"
+          }
+        ],
+        [
+          {
+            "en": "15",
+            "vi": "15",
+            "enHtml": "15",
+            "viHtml": "15"
+          },
+          {
+            "en": "Move to next statistical result",
+            "vi": "Chuyển đến kết quả thống kê tiếp theo",
+            "enHtml": "Move to next statistical result",
+            "viHtml": "Chuyển đến kết quả thống kê tiếp theo"
+          },
+          {
+            "en": "↓",
+            "vi": "↓",
+            "enHtml": "↓",
+            "viHtml": "↓"
+          },
+          {
+            "en": "Sx =",
+            "vi": "Sx =",
+            "enHtml": "<em data-effect=\"italics\">Sx</em> =",
+            "viHtml": "<em data-effect=\"italics\">Sx</em> ="
+          },
+          {
+            "en": "6.50",
+            "vi": "6.50",
+            "enHtml": "6.50",
+            "viHtml": "6.50"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "para-00029",
+      "type": "paragraph",
+      "en": "From the statistical results, the mean is shown as 46, and the sample standard deviation is shown as 6.50.",
+      "vi": "Theo kết quả thống kê, số trung bình cộng là 46 và độ lệch chuẩn mẫu là 6,50.",
+      "enClean": "From the statistical results, the mean is shown as 46, and the sample standard deviation is shown as 6.50.",
+      "viClean": "Theo kết quả thống kê, số trung bình cộng là 46 và độ lệch chuẩn mẫu là 6,50."
+    },
+    {
+      "id": "para-00030",
+      "type": "paragraph",
+      "en": "Excel provides a similar analysis using the built-in functions =AVERAGE (for the mean) and =STDEV.S (for the sample standard deviation). To calculate these statistical results in Excel, enter the data values in a column. Let’s assume the data values are placed in cells A2 through A11. In any cell, type the Excel command =AVERAGE(A2:A11) and press enter. Excel will calculate the arithmetic mean in this cell. Then, in any other cell, type the Excel command =STDEV.S(A2:A11) and press enter. Excel will calculate the sample standard deviation in this cell. <a href=\"../chapter-13/13-2-measures-of-spread.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 13.2\">Figure 13.2</a> shows the mean and standard deviation for the 10 ages.",
+      "vi": "Excel cung cấp cách phân tích tương tự bằng các hàm tích hợp =AVERAGE (để tính số trung bình cộng) và =STDEV.S (để tính độ lệch chuẩn mẫu). Để tính các kết quả thống kê này trong Excel, hãy nhập các giá trị dữ liệu vào một cột. Giả sử các giá trị dữ liệu nằm trong các ô từ A2 đến A11. Trong một ô bất kỳ, nhập lệnh Excel =AVERAGE(A2:A11) rồi nhấn Enter. Excel sẽ tính số trung bình cộng trong ô này. Sau đó, trong một ô khác, nhập lệnh Excel =STDEV.S(A2:A11) rồi nhấn Enter. Excel sẽ tính độ lệch chuẩn mẫu trong ô này. <a href=\"../chapter-13/13-2-measures-of-spread.html#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Hình 13.2\">Hình 13.2</a> trình bày số trung bình cộng và độ lệch chuẩn của 10 độ tuổi.",
+      "enClean": "Excel provides a similar analysis using the built-in functions =AVERAGE (for the mean) and =STDEV.S (for the sample standard deviation). To calculate these statistical results in Excel, enter the data values in a column. Let’s assume the data values are placed in cells A2 through A11. In any cell, type the Excel command =AVERAGE(A2:A11) and press enter. Excel will calculate the arithmetic mean in this cell. Then, in any other cell, type the Excel command =STDEV.S(A2:A11) and press enter. Excel will calculate the sample standard deviation in this cell. Figure 13.2 shows the mean and standard deviation for the 10 ages.",
+      "viClean": "Excel cung cấp cách phân tích tương tự bằng các hàm tích hợp =AVERAGE (để tính số trung bình cộng) và =STDEV.S (để tính độ lệch chuẩn mẫu). Để tính các kết quả thống kê này trong Excel, hãy nhập các giá trị dữ liệu vào một cột. Giả sử các giá trị dữ liệu nằm trong các ô từ A2 đến A11. Trong một ô bất kỳ, nhập lệnh Excel =AVERAGE(A2:A11) rồi nhấn Enter. Excel sẽ tính số trung bình cộng trong ô này. Sau đó, trong một ô khác, nhập lệnh Excel =STDEV.S(A2:A11) rồi nhấn Enter. Excel sẽ tính độ lệch chuẩn mẫu trong ô này. Hình 13.2 trình bày số trung bình cộng và độ lệch chuẩn của 10 độ tuổi."
+    },
+    {
+      "id": "fig-00001",
+      "type": "figure",
+      "imgSrc": "assets/principles-finance/c9c38be003cb1e66ae4f42e85287beba9d400de6.vi.webp",
+      "number": "13.2",
+      "labelVi": "Hình",
+      "labelEn": "Figure",
+      "captionVi": "Số trung bình cộng và độ lệch chuẩn trong Excel",
+      "captionEn": "Mean and Standard Deviation in Excel"
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Relationship between Standard Deviation and Variance",
+      "vi": "Mối quan hệ giữa độ lệch chuẩn và phương sai",
+      "enClean": "Relationship between Standard Deviation and Variance",
+      "viClean": "Mối quan hệ giữa độ lệch chuẩn và phương sai"
+    },
+    {
+      "id": "para-00031",
+      "type": "paragraph",
+      "en": "In the formulas shown above for variance and standard deviation, notice that the variance is the square of the standard deviation, and the standard deviation is the square root of the variance.",
+      "vi": "Trong các công thức tính phương sai và độ lệch chuẩn ở trên, hãy lưu ý rằng phương sai bằng bình phương độ lệch chuẩn, còn độ lệch chuẩn bằng căn bậc hai của phương sai.",
+      "enClean": "In the formulas shown above for variance and standard deviation, notice that the variance is the square of the standard deviation, and the standard deviation is the square root of the variance.",
+      "viClean": "Trong các công thức tính phương sai và độ lệch chuẩn ở trên, hãy lưu ý rằng phương sai bằng bình phương độ lệch chuẩn, còn độ lệch chuẩn bằng căn bậc hai của phương sai."
+    },
+    {
+      "id": "para-00032",
+      "type": "paragraph",
+      "en": "Once you have calculated one of these values, you can directly calculate the other value. For example, if you know the standard deviation of a data set is 12.5, you can calculate the variance by squaring this standard deviation. The variance is then 12.5<sup>2</sup>, which is 156.25.",
+      "vi": "Sau khi tính được một trong hai giá trị này, bạn có thể trực tiếp tính giá trị còn lại. Chẳng hạn, nếu biết độ lệch chuẩn của một tập dữ liệu là 12,5, bạn có thể tính phương sai bằng cách bình phương độ lệch chuẩn này. Khi đó, phương sai là 12,5<sup>2</sup>, tức 156,25.",
+      "enClean": "Once you have calculated one of these values, you can directly calculate the other value. For example, if you know the standard deviation of a data set is 12.5, you can calculate the variance by squaring this standard deviation. The variance is then 12.52, which is 156.25.",
+      "viClean": "Sau khi tính được một trong hai giá trị này, bạn có thể trực tiếp tính giá trị còn lại. Chẳng hạn, nếu biết độ lệch chuẩn của một tập dữ liệu là 12,5, bạn có thể tính phương sai bằng cách bình phương độ lệch chuẩn này. Khi đó, phương sai là 12,52, tức 156,25."
+    },
+    {
+      "id": "para-00033",
+      "type": "paragraph",
+      "en": "In the same way, if you know the value of the variance, you can determine the standard deviation by calculating the square root of the variance. For example, if the variance of a data set is known to be 31.36, then the standard deviation can be calculated as the square root of 31.36, which is 5.6.",
+      "vi": "Tương tự, nếu biết giá trị phương sai, bạn có thể xác định độ lệch chuẩn bằng cách tính căn bậc hai của phương sai. Chẳng hạn, nếu phương sai của một tập dữ liệu được biết là 31,36, thì độ lệch chuẩn bằng căn bậc hai của 31,36, tức 5,6.",
+      "enClean": "In the same way, if you know the value of the variance, you can determine the standard deviation by calculating the square root of the variance. For example, if the variance of a data set is known to be 31.36, then the standard deviation can be calculated as the square root of 31.36, which is 5.6.",
+      "viClean": "Tương tự, nếu biết giá trị phương sai, bạn có thể xác định độ lệch chuẩn bằng cách tính căn bậc hai của phương sai. Chẳng hạn, nếu phương sai của một tập dữ liệu được biết là 31,36, thì độ lệch chuẩn bằng căn bậc hai của 31,36, tức 5,6."
+    },
+    {
+      "id": "para-00034",
+      "type": "paragraph",
+      "en": "One disadvantage of using the variance is that the variance is measured in <em data-effect=\"italics\">square units</em>, which are different from the units in the data set. For example, if the data set consists of ages measured in years, then the variance would be measured in years squared, which can be confusing. The standard deviation is measured in the same units as the original data set, and thus the standard deviation is used more commonly than the variance to measure the spread of a data set.",
+      "vi": "Một nhược điểm của phương sai là giá trị này được đo bằng <em data-effect=\"italics\">đơn vị bình phương</em>, khác với đơn vị của tập dữ liệu. Ví dụ, nếu tập dữ liệu gồm các độ tuổi được đo bằng năm, thì phương sai được đo bằng năm bình phương, điều này có thể gây nhầm lẫn. Độ lệch chuẩn được đo bằng cùng đơn vị với tập dữ liệu ban đầu; vì vậy, độ lệch chuẩn thường được dùng để đo độ phân tán của tập dữ liệu hơn phương sai.",
+      "enClean": "One disadvantage of using the variance is that the variance is measured in square units, which are different from the units in the data set. For example, if the data set consists of ages measured in years, then the variance would be measured in years squared, which can be confusing. The standard deviation is measured in the same units as the original data set, and thus the standard deviation is used more commonly than the variance to measure the spread of a data set.",
+      "viClean": "Một nhược điểm của phương sai là giá trị này được đo bằng đơn vị bình phương, khác với đơn vị của tập dữ liệu. Ví dụ, nếu tập dữ liệu gồm các độ tuổi được đo bằng năm, thì phương sai được đo bằng năm bình phương, điều này có thể gây nhầm lẫn. Độ lệch chuẩn được đo bằng cùng đơn vị với tập dữ liệu ban đầu; vì vậy, độ lệch chuẩn thường được dùng để đo độ phân tán của tập dữ liệu hơn phương sai."
+    },
+    {
+      "id": "heading",
+      "type": "heading",
+      "level": 3,
+      "en": "Footnotes",
+      "vi": "Chú thích cuối trang",
+      "enClean": "Footnotes",
+      "viClean": "Chú thích cuối trang"
+    },
+    {
+      "id": "list",
+      "type": "list",
+      "ordered": false,
+      "listHtmlVi": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"vn\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus<sup>TM</sup> Professional, nhưng bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "listHtmlEn": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus<sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li></ul>",
+      "listHtmlBilingual": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\" class=\"reader-content-list\"><li class=\"eng sub-en\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\">The specific financial calculator in these examples is the Texas Instruments BA II Plus<sup>TM</sup> Professional model, but you can use other financial calculators for these types of calculations.</span></li><li class=\"vn sub-vi\" id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">2</a><span data-type=\"footnote-ref-content\">Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II Plus<sup>TM</sup> Professional, nhưng bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này.</span></li></ul>",
+      "items": [
+        {
+          "en": "2The specific financial calculator in these examples is the Texas Instruments BA II PlusTM Professional model, but you can use other financial calculators for these types of calculations.",
+          "vi": "2Máy tính tài chính cụ thể được sử dụng trong các ví dụ này là mẫu Texas Instruments BA II PlusTM Professional, nhưng bạn có thể sử dụng các loại máy tính tài chính khác để thực hiện những phép tính này."
+        }
+      ]
+    }
+  ]
+}
